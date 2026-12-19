@@ -21,7 +21,7 @@ Two engines, same contract:
 | Engine | Strength | Needs |
 |---|---|---|
 | 1 — Gemini | Any display language (Hindi, Nepali, Mongolian, Vietnamese, …) | A Google API key |
-| 2 — DharmaMitra | Buddhist-domain Tibetan/Sanskrit → English; trained on this literature | Public `cat-translate` API, no key |
+| 2 — DharmaMitra | Buddhist-domain Tibetan/Sanskrit → English; trained on this literature | Public `cat-translate` API (about 400 calls a day), or an API key in `DHARMAMITRA_API_KEY` for corpus runs |
 
 **Prefer DharmaMitra for Tibetan or Sanskrit into English** — it is trained on exactly
 this material and gets technical vocabulary right that a general model paraphrases.
@@ -176,7 +176,7 @@ Never from here. The `translation-upload` skill lints, parses, checks the live r
 
 Buddhist-domain API for Tibetan/Sanskrit → English.
 
-Translates a source file from `1-SOURCES/` into any target language by calling DharmaMitra's public `cat-translate` endpoint on **a small batch of adjacent block IDs** — three stanzas, say — and threading the preceding blocks of the same document back into each call as context, so terminology and register stay coherent across the text. Batched blocks are separated by `[[n]]` marker lines that the model echoes back, and the response is split apart on those markers; each block still gets its own ledger record and its own block ID. The output is a **machine baseline**: raw API output, block-ID aligned, no `2-RAILS/` involvement and no termbase, written to its own track folder and marked `status: draft`. It never touches `1-SOURCES/` and never overwrites a rails-governed or human translation.
+Translates a source file from `1-SOURCES/` into any target language by calling DharmaMitra's public `cat-translate` endpoint on **a batch of adjacent block IDs** (up to 10 blocks and 1,200 characters) and threading the preceding blocks of the same document back into each call as context, so terminology and register stay coherent across the text. Batched blocks are separated by `§n` marker lines that the model echoes back, and the response is split apart on those markers; each block still gets its own ledger record and its own block ID. The output is a **machine baseline**: raw API output, block-ID aligned, no `2-RAILS/` involvement and no termbase, written to its own track folder and marked `status: draft`. It never touches `1-SOURCES/` and never overwrites a rails-governed or human translation.
 
 Correct output is a track folder whose translation file carries one target-language block per source block ID, in source order, with every block ID preserved exactly and an Obsidian transclusion of the Tibetan block above each one; plus an append-only JSONL ledger recording the exact request behind every line, so any rendering can be traced to the call that produced it.
 
@@ -289,22 +289,46 @@ Rules the render obeys:
 - The block ID sits at the end of the **last line** of its translation — the same position the source uses.
 - A block present in the source but absent from the ledger renders as `*[not yet translated]* ^<id>`, never as a silent gap.
 
-One ledger record **per block** (`work/<source stem>-<tag>.jsonl`) — batching never collapses two blocks into one record — holding `block_id`, `heading`, `source`, `translation`, `target_language`, `focus`, `style_instruction`, the exact `context` string sent, `endpoint`, `elapsed_s`, `ts`, plus `batch_size`, `batch_block_ids` and `batch_fallback`. Heading records add `kind: heading`. Records imported from another vault add a `recut` object (see `4-SYSTEM/scripts/recut_liturgy_import.py`).
+One ledger record **per block** (`work/<source stem>-<tag>.jsonl`) — batching never collapses two blocks into one record — holding `block_id`, `heading`, `source`, `translation`, `elapsed_s`, `ts`, `batch_size`, `batch_block_ids` and `batch_fallback`, plus what was sent with it. Heading records add `kind: heading`. Records imported from another vault add a `recut` object (see `4-SYSTEM/scripts/recut_liturgy_import.py`).
+
+**Ledger format v2 (compact, 2026-12-19).** In v1 every record repeated the full `context`, `style_instruction`, `focus`, `target_language` and `endpoint` it was sent with, and the rolling context is mostly the preceding blocks' own source and translation, so a ledger was about 75% repetition. In v2 a record carries `"sent": "s-…"` instead, pointing to a `kind: sent` record (endpoint, focus, target language, a style ref, a context spec) that is written once per distinct call. Long strings (work header, style instruction) are `kind: text` records written once per ledger. The context spec names the header and the prior block records it was built from (`[block_id, hash of source+translation]`), so the exact string sent is rebuilt from the ledger itself; the writer rebuilds every spec before writing and stores the context as text instead whenever the rebuild would differ. Nothing that was sent is lost.
+
+- Read a record back in v1 shape with `dm_translate.expand_record(rec, dm_translate.LedgerIndex(ledger))`. Every reader must skip `kind: text` and `kind: sent` records (`is_meta_record`).
+- v1 records are still read unchanged. `dm_ledger_compact.py <ledgers…>` rewrites v1 ledgers into v2. It expands every new record and compares it with the original, field by field, and replaces a ledger only if all match.
+- Measured on the 9-text pilot: 2.60 MB → 0.69 MB on disk (26%). In git, which stores objects compressed, 155 KB → 129 KB. For the whole Nālandā corpus that is about 330 MB on disk and about 62 MB in the repository.
 
 ---
 
 ### Batching
 
-DharmaMitra's own agent chunks source into **3–5 sentences (~80–150 source words)** per `cat-translate` call. This skill follows that guidance at block granularity. Latency is nearly all fixed overhead (one block ≈ 8 s, five blocks ≈ 8 s), so the batch size, not the text length, decides how long a run takes.
+The defaults were set from measurements of the API made on 2026-12-19 (about 250 test calls with an API key). Server throughput was about 22,000 Tibetan characters a minute at 8 concurrent calls **whatever the batch size**, so the batch size is chosen for reliability, not speed.
 
 | Knob | Default | What it bounds |
 |---|---|---|
-| `--batch` | 3 | Blocks per call. `1` = one call per block. 5 is DharmaMitra's stated ceiling. |
-| `--batch-max-chars` | 900 | Source characters in one batch. |
-| `--batch-max-lines` | 32 | Source lines in one batch. |
+| `--batch` | 10 | Blocks per call. `1` = one call per block. |
+| `--batch-max-chars` | 1200 | Tibetan characters in one batch, and the size of each part of a split long block. Batches of up to ~1,200 characters kept their markers in every test; one of ~3,400 was cut off. |
+| `--batch-max-lines` | 64 | Source lines in one batch. |
 | `--payload-cap` | 6000 | context + style_instruction + source for the whole call. |
+| `--split-chars` | 1500 | A block longer than this is translated in parts (see below). |
+| `--heading-batch` | 20 | Headings (and the title) per call in `--headings` mode. |
+| `--sleep` | 4, or 0 with a key | Seconds between calls. |
 
-A batch is also closed at a **heading boundary** — sections are never mixed — and any block that alone busts a cap is sent on its own. **Marker protocol:** for a batch of more than one block the source is sent as `[[1]]`, block, `[[2]]`, block, … and a clause is appended to the style instruction telling the model to reproduce every marker verbatim. If the markers do not come back as exactly `[[1]]`…`[[N]]`, in order, the response is discarded and the batch is re-run one block per call. Alignment is never inferred from line counts.
+A batch is also closed at a **heading boundary** — sections are never mixed.
+
+**Marker protocol.** For a batch of more than one block the source is sent as `§1`, block, `§2`, block, … and a clause asks the model to start each segment's translation with the same `§` line. A marker may come back alone on its line or followed by the segment's first words (`§3 Compendium of Causes`); either way the response is split only if it carries exactly `§1`…`§n`, in order, with nothing before `§1`. The earlier `[[n]]` markers were dropped by the model in every test; so were `<sN>` and `N.`.
+
+**When the markers come back wrong:**
+
+1. A **verse** batch (every block two or more lines) is accepted if the response has exactly one blank-line-separated paragraph per block and every paragraph has exactly its stanza's line count. Recorded as `split_method: verse-blank-lines`.
+2. Otherwise — and always for **prose**, where line counts prove nothing — the batch is re-run one block per call (`batch_fallback: true`). Alignment is never guessed.
+
+**Long blocks.** A block over `--split-chars` (876 blocks in the Nālandā corpus, up to 5,651 characters) is cut at Tibetan sentence ends (`།` + space) or line ends into parts of at most `--batch-max-chars`, each part is translated in its own call with the block's context, and the translations are joined under the block's one ID. The record carries `split_parts` and `split_part_chars`. Single calls over about 2,000–2,500 characters timed out, were cut off, or failed.
+
+**Backend errors.** For oversized input the endpoint answers HTTP 200 with `Error in translation: 400 Client Error … /v1/chat/completions` followed by partial output. `call_api` treats any such response as a failed call and retries it; it is never saved as a translation.
+
+**What is sent.** Footnote (durchen) markers `[^…]` and `<small>` tags are removed from the source sent to the API and from the rolling context. The ledger's `source` keeps the block as written.
+
+**Headings and title.** `--headings` translates the `##`-and-deeper headings and the H1 (the work's title) up to `--heading-batch` per call, under `HEADING_STYLE`. The translated H1 becomes the frontmatter `title` (a title set with `--extra-fm`, or a researched title already in the file, still wins).
 
 ---
 
@@ -317,7 +341,9 @@ A batch is also closed at a **heading boundary** — sections are never mixed �
 5. **This output is never cited.** It may not be cited by any other `3-TRANSFORMATIONS/` output and must not be promoted past `status: draft` by an LLM. Its renderings may feed `2-RAILS/Bilingual-Glossaries/` only through `bilingual-glossary` (Phase 1).
 6. **`target_language` is a label, never an ISO code** (`"german"`, not `"de"`). The tag (`de`) is used only for folder and file naming.
 7. **Do not lower the 90 s timeout.** A Cloudflare cap at 100 s surfaces as HTTP 524.
-8. **Respect the rate limit — it is a DAILY quota** (400 requests per day, observed 2026-08-27). Count calls, not blocks; `--dry-run` prints the call count without spending any. A daily 429 aborts immediately; short-burst 429s back off 20 s → 180 s. Never run several instances in parallel.
+8. **Without a key, respect the DAILY quota** (400 requests per day, observed 2026-08-27). Count calls, not blocks; `--dry-run` prints the call count without spending any. A daily 429 aborts immediately; short-burst 429s back off 20 s → 180 s. Never run several instances in parallel against the public endpoint.
+8a. **With a key** (`DHARMAMITRA_API_KEY`), parallel runs are allowed, through `dm_corpus.py` only, with **at most 8 concurrent calls in total** across every session (shards × workers). More only makes each call slower. One text is only ever translated by one process (fixed shards plus a lock file per text).
+8b. **The key lives in the environment only.** It is sent as the `X-API-Key` header and nowhere else: never put it in a file, ledger, log, frontmatter, commit or chat.
 9. **The ledger is append-only.** Never hand-edit it. To change a rendering, edit `style.md` and re-run that block with `--force --only <id>`; the newest record wins at render time.
 10. **Report a partial run as partial.** `blocks_translated` / `blocks_total` must match reality.
 
@@ -401,6 +427,35 @@ Uploading is outward-facing and is done by the `translation-upload` skill, never
 - [ ] Nothing under `1-SOURCES/`, `2-RAILS/`, or any other translation track was modified
 
 ---
+
+### Corpus run — many texts, in parallel (`dm_corpus.py`)
+
+For a collection vault like this one the unit of work is the corpus. `dm_corpus.py` runs `dm_translate.py` on each text (blocks, then headings and title), one text per worker, and resumes wherever it stopped.
+
+```bash
+# 1. no calls: how the set splits into size-balanced shards
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set root --shards 2 --plan
+
+# 2. pilot a few texts and read them back
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set all --only Na_3CAN,At_3CFi_ --workers 2
+
+# 3. the run: one command per session, shards x workers <= 8
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set root --shards 2 --shard 0 --workers 4
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set root --shards 2 --shard 1 --workers 4
+
+# 4. progress and verification (no calls)
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set all --status
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_verify.py --set all
+```
+
+- `--set root|commentary|all` picks `1-SOURCES/Text/`, `1-SOURCES/Commentaries/` or both.
+- The same `--set` and `--shards` must be used by every session of one run, or the shards will not line up.
+- Each text's run log is `work/logs/<stem>.log`; a lock file in `work/locks/` marks a text in progress and is removed when it finishes (a lock left by a dead process is taken over).
+- The driver refuses to start without `DHARMAMITRA_API_KEY` unless `--public` is given, which forces one worker.
+
+`dm_verify.py` (no calls) passes a text only when every block and heading ID matches the source one for one, nothing is `*[not yet translated]*`, the title and headings are no longer Tibetan, and no Tibetan letters, `§` markers or API error text remain in a translated line. It reports line-count differences separately, as a quality note: the model sometimes reflows lines without losing alignment. It writes `work/verify-report.json` and exits 0 only when every text passes.
+
+Measured scale of the Nālandā corpus (2026-12-19): 41.7 million Tibetan characters (root texts 16.3 million, commentaries 25.4 million), about 32 hours of run time at 8 concurrent calls.
 
 ## After this skill
 

@@ -1,0 +1,75 @@
+
+===== 2026-12-19T15:26:08 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 38 total, 0 already in ledger, 38 to do
+batching   : 35 calls for 38 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/35] ^I-1  (1 blk, 96 src, 1037 payload) … 5.0s  An Explanation of the Noble Sūtra entitled “The Moun
+[2/35] ^1-1,^1-2  (2 blk, 506 src, 2063 payload) … 9.4s  In brief, [this consists of]: the excellence of the 
+[3/35] ^2-1  (1 blk, 81 src, 2799 payload) … 3.0s  The excellence of the harmonious listener should be 
+[4/35] ^2-2  (1 blk, 453 src, 3167 payload) … 11.8s  In that regard, the state of no-more-learning (*aśai
+[5/35] ^2-3  (1 blk, 105 src, 3276 payload) … 3.0s  One should understand that there are two ways in whi
+[6/35] ^3-1  (1 blk, 269 src, 3318 payload) … 2.6s  In this context, *samādhi* refers to the object to b
+[7/35] ^4-1  (1 blk, 910 src, 4353 payload) … 13.0s  In that regard, the purity of the cognizer is shown 
+[8/35] ^5-1  (1 blk, 144 src, 3608 payload) … 2.7s  In that regard, the objects to be analyzed are those
+[9/35] ^5-2  (1 blk, 118 src, 1653 payload) … 2.8s  In this regard, by establishing [the self] in a mann
+[10/35] ^5-3  (1 blk, 280 src, 2235 payload) … 2.5s  In that regard, the improper manner of the body shou
+[11/35] ^5-4  (1 blk, 259 src, 2923 payload) … 3.5s  The manner in which it is unreasonable for the mind 
+[12/35] ^5-5  (1 blk, 799 src, 3737 payload) … 11.6s  Regarding that, the meaning to be understood is that
+[13/35] ^5-6,^5-7  (2 blk, 781 src, 4359 payload) … 6.8s  Now, one should understand that whatever is thus com
+[14/35] ^6-1  (1 blk, 101 src, 3165 payload) … 1.9s  One should understand that he arose because the acti
+[15/35] ^7-1  (1 blk, 327 src, 3718 payload) … 3.9s  In this regard, the teaching is twofold: the teachin
+[16/35] ^7-2  (1 blk, 557 src, 3891 payload) … 7.1s  Why did the noble Mañjuśrī make this request? Becaus
+[17/35] ^8-1  (1 blk, 138 src, 2875 payload) … 1.8s  In that regard, the power of a bodhisattva’s qualiti
+[18/35] ^8-2  (1 blk, 563 src, 3688 payload) … 6.6s  Furthermore, the complete fulfillment of one’s inten
+[19/35] ^8-3  (1 blk, 1954 src, 4875 payload) … long block, 2 parts … 19.6s  Unimpeded eloquence should be understood as being ta
+[20/35] ^8-4  (1 blk, 236 src, 1293 payload) … 3.3s  The reason why he thoroughly questioned the noble Ma
+[21/35] ^9-1  (1 blk, 346 src, 1997 payload) … 3.8s  Regarding that, the classification of conduct subsum
+[22/35] ^9-2  (1 blk, 399 src, 2929 payload) … 5.7s  In that regard, the path of accumulation should be u
+[23/35] ^9-3  (1 blk, 386 src, 3985 payload) … 4.4s  The teaching on the path of complete purity should a
+[24/35] ^9-4  (1 blk, 538 src, 3692 payload) … 5.1s  Regarding that, the teaching on the accumulations of
+[25/35] ^9-5,^9-6  (2 blk, 427 src, 4221 payload) … 7.2s  Furthermore, the *bhūtakoṭi* (the limit of reality) 
+[26/35] ^9-7  (1 blk, 1735 src, 4024 payload) … long block, 2 parts … 15.2s  In that regard, primordial wisdom (*jñāna*) together
+[27/35] ^9-8  (1 blk, 618 src, 1675 payload) … 6.0s  Furthermore, the meaning of how that [realization] i
+[28/35] ^9-9  (1 blk, 308 src, 2956 payload) … 4.8s  That which is to be realized for its own sake is als
+[29/35] ^9-10  (1 blk, 471 src, 3897 payload) … 4.8s  The basis upon which one dwells and realizes [the tr
+[30/35] ^9-11  (1 blk, 593 src, 3664 payload) … 4.9s  The practice of the concordant Dharma is fully taugh
+[31/35] ^9-12  (1 blk, 182 src, 2790 payload) … 2.6s  Through these four types of exceptionally sublime pu
+[32/35] ^10-1  (1 blk, 85 src, 3186 payload) … 1.2s  One should understand that the meaning of "well-spok
+[33/35] ^11-1  (1 blk, 117 src, 3511 payload) … 2.2s  One should understand the meaning of the praise expr
+[34/35] ^b-1  (1 blk, 96 src, 2292 payload) … 1.8s  The Detailed Explanation of the Noble Sūtra entitled
+[35/35] ^b-2  (1 blk, 108 src, 2093 payload) … 1.1s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE9-en.md  (38/38 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE9-en.jsonl
+calls  35 planned for 38 blocks; 38 blocks translated
+note   21 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→11, ^2-2: 1→10, ^4-1: 1→19, ^5-3: 1→9, ^5-4: 1→6, ^5-5: 1→24, ^7-1: 1→5, ^7-2: 1→11, ^8-2: 1→16 …
+
+===== 2026-12-19T15:29:21 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 38 total, 0 already in ledger, 38 to do
+batching   : 2 call(s) for 38 heading(s)
+[1/2] 20 heading(s) ^I-0… 7.2s  ! marker split failed; retrying 20 singly
+[2/2] 18 heading(s) ^9-0… 5.9s  ! marker split failed; retrying 18 singly
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE9-en.md  (38 heading(s) translated this run)
+
+===== 2026-12-19T15:41:02 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 38 total, 38 already in ledger, 0 to do
+nothing to translate; re-rendered 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE9-en.md
+
+===== 2026-12-19T15:41:02 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 39 total, 38 already in ledger, 1 to do
+batching   : 1 call(s) for 1 heading(s)
+[1/1] 1 heading(s) ^0… 2.4s  The Detailed Exposition of Mount Gayāśīrṣa.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE9-en.md  (1 heading(s) translated this run)

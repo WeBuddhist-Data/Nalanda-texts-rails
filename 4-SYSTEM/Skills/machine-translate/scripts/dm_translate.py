@@ -30,6 +30,7 @@ Usage:
 
 import argparse
 import datetime as _dt
+import hashlib
 import json
 import os
 import pathlib
@@ -54,6 +55,11 @@ ENDPOINT = os.environ.get(
     "DHARMAMITRA_CAT_TRANSLATE_URL",
     "https://dharmamitra.org/api-search/cat-translate/v1/translate",
 )
+
+# Optional API key, sent as X-API-Key. A key lifts the public daily quota.
+# Read from the environment only: never put it in a file, a ledger, a log or a
+# commit. It is sent in the request headers and nowhere else.
+API_KEY = os.environ.get("DHARMAMITRA_API_KEY", "").strip()
 
 BLOCK_ID_RE = re.compile(r"[ \t]\^([A-Za-z0-9][A-Za-z0-9._-]*)[ \t]*$")
 
@@ -114,7 +120,7 @@ PRESERVE_FM_KEYS = [
 # Section headings are translated on their own (--headings), one call each,
 # under this instruction rather than style.md: a heading is a label, not verse.
 HEADING_STYLE = (
-    "This is a section heading of a Tibetan Buddhist liturgical text. Translate it "
+    "This is a section heading of a Tibetan Buddhist text. Translate it "
     "into the target language as a short heading: one line only, no sentence, no "
     "commentary, no explanation, no quotation marks. Keep any leading numeral such "
     "as '1.' exactly as it is. Keep proper names and mantra syllables in "
@@ -127,16 +133,76 @@ HEADING_STYLE = (
 # median block is 4 lines / ~152 chars, so 3 blocks lands squarely in that band.
 # Latency is near-constant in input size (1 block ~8s, 5 blocks ~8s), so the
 # batch is what turns a multi-hour run into a sub-hour one.
-MARKER_RE = re.compile(r"^[ \t]*\[\[(\d+)\]\][ \t]*$", re.M)
-MARKER_OVERHEAD = 8  # "[[12]]\n"
+#
+# Markers are "§1" … "§n" lines. Measured 2026-12-19: the model dropped "[[n]]",
+# "<sN>" and "N." marker lines in every test batch, but kept "§N" in 15 of 16
+# batches of 3-12 blocks (the one miss was a 3,400-character batch, cut off).
+# A marker opens a line, either alone ("§3") or followed by that segment's
+# first words ("§3 Compendium of Causes"): heading batches often come back in
+# the second form. Either way the sequence must be exactly §1..§n, in order.
+MARKER_RE = re.compile(r"^[ \t]*§(\d+)(?=[ \t]|$)[ \t]*", re.M)
+MARKER_INLINE_RE = re.compile(r"§\d+")
+MARKER_OVERHEAD = 5  # "§12\n"
 
 MARKER_CLAUSE = (
-    "\n\nSEGMENTS: the source is divided into {n} numbered segments by marker lines "
-    "of the form [[1]] through [[{n}]]. Translate every segment. Reproduce EVERY "
-    "marker line exactly as it appears, on its own line, immediately before that "
-    "segment's translation. Never translate, renumber, merge, split, reorder or "
-    "omit a marker, and never add a marker that is not in the source."
+    "\n\nSEGMENTS: the source has {n} segments, each starting with a line §1 … §{n}. "
+    "Start each segment's translation with the same § line, alone on its line. "
+    "Never merge, split, reorder or omit a segment."
 )
+
+# The endpoint sometimes answers HTTP 200 with its own backend error as the
+# "translation" (seen for inputs over ~2,500 characters), followed by partial
+# output. Such a response is a failed call, never a translation.
+API_ERROR_RE = re.compile(r"^\s*Error in translation\b|host\.docker\.internal|/v1/chat/completions")
+
+# Blocks longer than SPLIT_CHARS are translated in parts of at most
+# --batch-max-chars, split at Tibetan sentence ends, and joined back under their
+# one block ID. Single calls above ~2,000-2,500 characters time out, are cut
+# off, or fail outright (measured 2026-12-19).
+SPLIT_CHARS = 1500
+
+# Footnote (durchen) markers and yig-chung tags are transport, not text: they are
+# taken out of what is sent to the API. The ledger keeps the source as written.
+FOOTNOTE_RE = re.compile(r"\[\^[^\]\s]+\]")
+SMALL_TAG_RE = re.compile(r"</?small>", re.I)
+
+
+def clean_for_api(text):
+    """The source text as the API should see it: no footnote markers, no tags."""
+    return SMALL_TAG_RE.sub("", FOOTNOTE_RE.sub("", text))
+
+
+def split_long(text, cap):
+    """Split a long block into parts of at most `cap` characters.
+
+    Cuts only at line ends or after a shad followed by space (a Tibetan
+    sentence or clause end); a piece still over the cap is cut at the last
+    tsheg before it. Returns [(part, joiner)], where joiner is the string that
+    goes between this part's translation and the next one's ("\\n" when the cut
+    fell on a line end, " " otherwise).
+    """
+    pieces = []  # (piece, ends_line)
+    for li, line in enumerate(text.split("\n")):
+        sents = re.findall(r".+?(?:།\s+|$)", line)
+        sents = [s for s in sents if s.strip()] or [line]
+        for si, s in enumerate(sents):
+            last = si == len(sents) - 1
+            while len(s) > cap:
+                cut = s.rfind("་", 0, cap)
+                cut = cap if cut <= 0 else cut + 1
+                pieces.append((s[:cut], False))
+                s = s[cut:]
+            pieces.append((s, last))
+    parts, cur, cur_end = [], "", False
+    for p, ends_line in pieces:
+        if cur and len(cur) + len(p) > cap:
+            parts.append((cur.strip(), "\n" if cur_end else " "))
+            cur = ""
+        cur = (cur + ("\n" if cur_end and cur else "") + p) if cur else p
+        cur_end = ends_line
+    if cur.strip():
+        parts.append((cur.strip(), ""))
+    return parts
 
 SOURCE_LANG_FIELDS = {
     "tibetan": "input_tibetan",
@@ -246,7 +312,7 @@ def build_context(header, done, unit, glossary, window, char_cap):
     rolling = []
     for rec in done[-window:] if window > 0 else []:
         rolling.append(
-            f"[{rec['block_id']}] source:\n{rec['source']}\n"
+            f"[{rec['block_id']}] source:\n{clean_for_api(rec['source'])}\n"
             f"[{rec['block_id']}] translation already produced for this document:\n{rec['translation']}"
         )
     if rolling:
@@ -289,8 +355,8 @@ seeded: {today}
 A **machine baseline**, not a rails-governed translation track.
 
 Every file here is raw output of DharmaMitra's public `cat-translate` endpoint,
-produced in small batches of adjacent block IDs by
-`4-SYSTEM/Skills/dharmamitra-translate/scripts/dm_translate.py`, then split back
+produced in batches of adjacent block IDs by
+`4-SYSTEM/Skills/machine-translate/scripts/dm_translate.py`, then split back
 apart on segment markers so each block keeps its own record. Nothing in it
 passed through `2-RAILS/`: no verse-context package, no consolidated bilingual
 glossary, no per-track `termbase.md`, no human review. It therefore does **not**
@@ -312,22 +378,23 @@ transformation.
 | --- | --- |
 | `style.md` | The `style_instruction` string, sent **verbatim** to the API on every call. Edit it, then re-run with `--force` to regenerate. |
 | `context-header.md` | A work-NEUTRAL, track-wide preamble prepended to every call's `context`. The per-text `Work: …` line is derived from each source's own metadata and appended after it. |
-| `work/{tag}.jsonl` | Append-only ledger: one record per API call — source, translation, the exact context sent, timings. The audit trail and the resume point. |
+| `work/<source stem>-{tag}.jsonl` | Append-only ledger per text: one record per block — source, translation, the exact context sent, timings. The audit trail and the resume point. |
 | `{slug}-{tag}.md` | The rendered translation, block-ID aligned to the source. |
 
 ## Provenance
 
-- Endpoint: `{endpoint}` (public, unauthenticated)
+- Endpoint: `{endpoint}` (public quota, or an API key from `DHARMAMITRA_API_KEY`)
 - Source: [`{src}`]({src})
-- Granularity: up to 3 adjacent source block IDs per API call, never crossing a
-  heading; each block still gets its own ledger record and its own block ID.
+- Granularity: up to 10 adjacent source block IDs (1,200 characters) per API call,
+  never crossing a heading; each block still gets its own ledger record and its
+  own block ID. Longer blocks are translated in parts and joined.
 - Rolling context: the preceding translated blocks of this same document are
   threaded into each call so terminology and register stay coherent.
 
 Regenerate or extend with:
 
 ```bash
-python3 4-SYSTEM/Skills/dharmamitra-translate/scripts/dm_translate.py \\
+python3 4-SYSTEM/Skills/machine-translate/scripts/dm_translate.py \\
   --source "{src}" --lang {lang}
 ```
 """
@@ -379,7 +446,13 @@ def make_batches(todo, args):
     cap_chars = effective_char_cap(args)
     batches, cur, cur_chars, cur_lines = [], [], 0, 0
     for b in todo:
-        cost_c = len(b["text"]) + MARKER_OVERHEAD
+        if len(clean_for_api(b["text"])) > args.split_chars:
+            if cur:
+                batches.append(cur)
+                cur, cur_chars, cur_lines = [], 0, 0
+            batches.append([b])
+            continue
+        cost_c = len(clean_for_api(b["text"])) + MARKER_OVERHEAD
         cost_l = len(b["lines"]) + 1
         if cur and (
             len(cur) >= args.batch
@@ -401,33 +474,57 @@ def split_batch_response(text, n):
     """Split a marked response into n segments; None if the markers are wrong.
 
     None is the signal to re-run the batch one block per call. Alignment is
-    never guessed at -- a response that does not carry exactly [[1]]..[[n]],
-    in order, each followed by non-empty text, is not trusted to be split.
+    never guessed at -- a response that does not carry exactly §1..§n, in
+    order, each followed by non-empty text, is not trusted to be split.
     """
     if n == 1:
+        text = MARKER_RE.sub("", text) if MARKER_RE.match(text) else text
         return [text.strip()] if text.strip() else None
     hits = list(MARKER_RE.finditer(text))
     if [int(m.group(1)) for m in hits] != list(range(1, n + 1)):
         return None
+    if text[:hits[0].start()].strip():
+        return None  # text before §1 belongs to no segment
     segs = []
     for i, m in enumerate(hits):
         end = hits[i + 1].start() if i + 1 < len(hits) else len(text)
         # Strip any marker token that survived inline (own-line ones are the
         # split points); they are transport, never translation.
-        seg = re.sub(r"\[\[\d+\]\]", "", text[m.end():end]).strip()
+        seg = MARKER_INLINE_RE.sub("", text[m.end():end]).strip()
         if not seg:
             return None
         segs.append(seg)
     return segs
 
 
+def split_verse_by_blank_lines(text, batch):
+    """Second-tier split for a VERSE batch whose markers did not come back.
+
+    Accepted only when every block in the batch is verse (two or more lines),
+    the response has exactly one blank-line-separated paragraph per block, and
+    every paragraph has exactly as many lines as its source stanza. Line counts
+    make the alignment checkable for verse; for prose they prove nothing, so a
+    prose batch never takes this path. Returns None when any condition fails.
+    """
+    if len(batch) < 2 or any(len(u["lines"]) < 2 for u in batch):
+        return None
+    paras = [p.strip() for p in re.split(r"\n[ \t]*\n", text.strip()) if p.strip()]
+    if len(paras) != len(batch):
+        return None
+    if any(len(p.split("\n")) != len(u["lines"]) for p, u in zip(paras, batch)):
+        return None
+    if any(MARKER_INLINE_RE.search(p) for p in paras):
+        return None
+    return paras
+
+
 def build_body(batch, ctx, args):
     """Compose the request for one batch. Solo calls send style.md verbatim."""
     if len(batch) > 1:
-        src = "\n".join(f"[[{i}]]\n{u['text']}" for i, u in enumerate(batch, 1))
+        src = "\n".join(f"§{i}\n{clean_for_api(u['text'])}" for i, u in enumerate(batch, 1))
         style = args.style + MARKER_CLAUSE.format(n=len(batch))
     else:
-        src, style = batch[0]["text"], args.style
+        src, style = clean_for_api(batch[0]["text"]), args.style
     body = {"input_tibetan": "", "input_chinese": "", "input_pali": "",
             "input_sanskrit": "", "context": ctx, "focus": args.focus,
             "target_language": args.lang, "style_instruction": style}
@@ -441,19 +538,20 @@ def build_body(batch, ctx, args):
 def call_api(body, timeout, retries, verbose=False):
     """POST one block. Backs off hard on 429 — the endpoint is public and shared."""
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
+    headers = {"Content-Type": "application/json", "Accept": "application/json"}
+    if API_KEY:
+        headers["X-API-Key"] = API_KEY
     last = None
     for attempt in range(1, retries + 1):
-        req = urllib.request.Request(
-            ENDPOINT, data=data,
-            headers={"Content-Type": "application/json", "Accept": "application/json"},
-            method="POST",
-        )
+        req = urllib.request.Request(ENDPOINT, data=data, headers=headers, method="POST")
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 payload = json.loads(resp.read().decode("utf-8"))
             text = (payload.get("translation") or "").strip()
             if not text:
                 raise ValueError(f"empty translation in response: {payload!r}")
+            if API_ERROR_RE.search(text):
+                raise ValueError(f"backend error returned as translation: {text[:120]!r}")
             return text
         except urllib.error.HTTPError as exc:
             last = exc
@@ -523,10 +621,149 @@ def is_heading_record(rec):
     return rec.get("kind") == "heading"
 
 
+# ---------------------------------------------------------------- compact ledger
+#
+# Ledger format v2 (2026-12-19). A block or heading record no longer repeats
+# what was sent with it. Instead it names a `sent` record ("sent": ref), and
+# long shared strings (the work header, the style instruction) are `text`
+# records written once per ledger:
+#
+#   {"kind": "text", "ref": "t-…", "text": "…"}
+#   {"kind": "sent", "ref": "s-…", "endpoint": …, "focus": …,
+#    "target_language": …, "style": "t-…", "context": <context spec>}
+#
+# A context spec rebuilds the exact `context` string that was sent:
+#   {"header": "t-…", "glossary": [...], "prior": [[block_id, tr_hash], …],
+#    "cap": int}                               — rolling context, by reference
+#   {"text": "t-…"}                            — context stored as one text
+#   "<literal string>"                         — fallback, stored verbatim
+# The writer rebuilds every spec before writing it and stores the literal
+# string whenever the rebuild would differ, so the ledger never loses what was
+# sent. `expand_record` turns a v2 record back into the v1 shape (context,
+# style_instruction, focus, target_language, endpoint inline). v1 records, which
+# carry those fields themselves, are read unchanged.
+
+def _h(text, n=12):
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:n]
+
+
+def tr_hash(rec):
+    """Identifies one block record by its source and translation."""
+    return _h(rec["source"] + "\u0000" + rec["translation"], 10)
+
+
+class LedgerIndex:
+    """Lookup tables for `text` and `sent` records and for prior block records."""
+
+    def __init__(self, ledger):
+        self.texts, self.sent, self.blocks = {}, {}, {}
+        for r in ledger:
+            self.add(r)
+
+    def add(self, r):
+        k = r.get("kind")
+        if k == "text":
+            self.texts[r["ref"]] = r["text"]
+        elif k == "sent":
+            self.sent[r["ref"]] = r
+        elif k != "heading" and "block_id" in r:
+            self.blocks[(r["block_id"], tr_hash(r))] = r
+
+    def context(self, spec):
+        if isinstance(spec, str):
+            return spec
+        if "text" in spec:
+            return self.texts[spec["text"]]
+        prior = [self.blocks[(b, h)] for b, h in spec["prior"]]
+        header = self.texts[spec["header"]] if spec.get("header") else ""
+        glossary = [tuple(x) for x in spec.get("glossary", [])]
+        unit = {"text": "\u0000".join(s for s, _ in glossary)}
+        return build_context(header, prior, unit, glossary, len(prior), spec["cap"])
+
+
+def is_meta_record(rec):
+    return rec.get("kind") in ("text", "sent")
+
+
+def expand_record(rec, index):
+    """A v2 block/heading record with its sent fields inlined (v1 shape)."""
+    if "sent" not in rec:
+        return rec
+    sent = index.sent[rec["sent"]]
+    out = {k: v for k, v in rec.items() if k != "sent"}
+    out.update({
+        "target_language": sent["target_language"], "focus": sent["focus"],
+        "style_instruction": index.texts[sent["style"]],
+        "context": index.context(sent["context"]), "endpoint": sent["endpoint"],
+    })
+    return out
+
+
+class LedgerWriter:
+    """Appends records to a ledger in the compact v2 format."""
+
+    def __init__(self, path, ledger):
+        self.path = path
+        self.index = LedgerIndex(ledger)
+
+    def _append(self, rec):
+        with self.path.open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+    def text_ref(self, text):
+        ref = "t-" + _h(text)
+        if ref not in self.index.texts:
+            rec = {"kind": "text", "ref": ref, "text": text}
+            self._append(rec)
+            self.index.add(rec)
+        return ref
+
+    def context_spec(self, ctx, how):
+        """`how` is (header, prior records, glossary hits, cap) or None."""
+        if how is not None:
+            header, prior, hits, cap = how
+            spec = {"header": self.text_ref(header) if header.strip() else None,
+                    "glossary": [list(x) for x in hits],
+                    "prior": [[r["block_id"], tr_hash(r)] for r in prior], "cap": cap}
+            for r in prior:  # every referenced record must be findable
+                if (r["block_id"], tr_hash(r)) not in self.index.blocks:
+                    spec = None
+                    break
+            if spec is not None:
+                try:
+                    if self.index.context(spec) == ctx:
+                        return spec
+                except Exception:
+                    pass
+        if len(ctx) > 200:
+            spec = {"text": self.text_ref(ctx)}
+            if self.index.context(spec) == ctx:
+                return spec
+        return ctx
+
+    def sent_ref(self, ctx, style, focus, lang, endpoint, how=None):
+        spec = self.context_spec(ctx, how)
+        body = {"endpoint": endpoint, "focus": focus, "target_language": lang,
+                "style": self.text_ref(style), "context": spec}
+        ref = "s-" + _h(json.dumps(body, ensure_ascii=False, sort_keys=True))
+        if ref not in self.index.sent:
+            rec = {"kind": "sent", "ref": ref, **body}
+            self._append(rec)
+            self.index.add(rec)
+        return ref
+
+    def write(self, rec):
+        """Append a block or heading record that carries a "sent" ref."""
+        self._append(rec)
+        self.index.add(rec)
+
+
 def latest_by_id(ledger):
     """-> (blocks {id: rec}, headings {id: rec}) — the newest record per id."""
     blocks, heads = {}, {}
     for r in ledger:
+        if is_meta_record(r):
+            continue
         (heads if is_heading_record(r) else blocks)[r["block_id"]] = r
     return blocks, heads
 
@@ -587,8 +824,19 @@ def render(out_md, units, ledger, meta, args, source_rel, prov=None, extra_fm=No
         v = kept.get(key)
         return v if v not in (None, "") else default
 
+    h1 = next((u for u in units if u["kind"] == "heading" and u.get("level") == 1 and u["id"]), None)
+    title_rec = heads.get(h1["id"]) if h1 else None
+    if (extra_fm or {}).get("title"):
+        title = extra_fm["title"]
+    elif title_rec and title_rec["translation"].strip():
+        title = title_rec["translation"].strip().split("\n")[0]
+    elif kept.get("title") and not str(kept["title"]).endswith(f'— {prov["label"]} ({args.lang})'):
+        title = kept["title"]  # a researched title set by hand: keep it
+    else:
+        title = composite
+
     fm = {
-        "title": keep("title", composite),
+        "title": title,
         "track": f'{prov["label"]} ({args.lang})',
         "title_original": keep("title_original", meta.get("title_in_source") or meta.get("title") or ""),
         "title_attested": keep("title_attested"),
@@ -601,6 +849,9 @@ def render(out_md, units, ledger, meta, args, source_rel, prov=None, extra_fm=No
         "root_text": source_rel,
         "translation_of_text_id": keep("translation_of_text_id", meta.get("text_id") or ""),
         "translation_of_edition_id": keep("translation_of_edition_id", meta.get("edition_id") or ""),
+        # the vault linter's own name for the root's text_id; written here so
+        # linting a rendered file changes nothing
+        "translation_of": keep("translation_of", meta.get("text_id") or ""),
         "text_id": keep("text_id"),
         "edition_id": keep("edition_id"),
         "toc_id": keep("toc_id"),
@@ -616,12 +867,15 @@ def render(out_md, units, ledger, meta, args, source_rel, prov=None, extra_fm=No
         "generator": prov["generator"],
         "endpoint": prov["endpoint"],
         **prov["fields"],
-        "style_instruction": args.style,
+        "style_instruction": getattr(args, "block_style", None) or args.style,
+        "heading_style_instruction": args.heading_style,
         "rails_used": "none",
         "generated": _dt.date.today().isoformat(),
         "blocks_translated": n_blocks_done,
         "blocks_total": n_blocks_total,
-        "headings_translated": sum(1 for u in units if u["kind"] == "heading" and u["id"] in heads),
+        "headings_translated": sum(1 for u in units if u["kind"] == "heading"
+                                   and u.get("level", 2) >= 2 and u["id"] in heads),
+        "title_translated": bool(title_rec),
         "imported_from": keep("imported_from"),
         "import_note": keep("import_note"),
         # SINGLE-TEXT VAULT: the machine-baseline warning lives HERE, not as a
@@ -708,18 +962,24 @@ def main():
     p.add_argument("--context-blocks", type=int, default=3,
                    help="how many prior translated blocks to thread back in (0 disables)")
     p.add_argument("--context-cap", type=int, default=3000, help="max chars of context")
-    p.add_argument("--batch", type=int, default=3,
+    p.add_argument("--batch", type=int, default=10,
                    help="max blocks per API call (1 = one block per call, the old behaviour)")
-    p.add_argument("--batch-max-chars", type=int, default=900,
+    p.add_argument("--batch-max-chars", type=int, default=1200,
                    help="max source chars in one batch (~DharmaMitra's 80-150 source words)")
-    p.add_argument("--batch-max-lines", type=int, default=32,
+    p.add_argument("--batch-max-lines", type=int, default=64,
                    help="max source lines in one batch; caps how long the output can run")
     p.add_argument("--payload-cap", type=int, default=6000,
                    help="max chars of context + style_instruction + source per call")
+    p.add_argument("--split-chars", type=int, default=SPLIT_CHARS,
+                   help="blocks longer than this are translated in parts of at most "
+                        "--batch-max-chars and joined under their one block ID")
+    p.add_argument("--heading-batch", type=int, default=20,
+                   help="headings per call in --headings mode (1 = one call each)")
     p.add_argument("--only", default=None, help="comma-separated block IDs")
     p.add_argument("--limit", type=int, default=0, help="stop after N new blocks (0 = all)")
-    p.add_argument("--sleep", type=float, default=4.0,
-                   help="seconds between calls; the public endpoint rate-limits above ~10/min")
+    p.add_argument("--sleep", type=float, default=None,
+                   help="seconds between calls (default 4 on the public endpoint, which "
+                        "rate-limits above ~10/min; 0 when DHARMAMITRA_API_KEY is set)")
     p.add_argument("--timeout", type=int, default=90, help="per-call timeout (do not lower)")
     p.add_argument("--retries", type=int, default=6)
     p.add_argument("--layout", default="transclusion",
@@ -742,6 +1002,8 @@ def main():
     p.add_argument("--list", action="store_true", help="print parsed units and exit")
     p.add_argument("--dry-run", action="store_true", help="print request bodies, make no calls")
     args = p.parse_args()
+    if args.sleep is None:
+        args.sleep = 0.0 if API_KEY else 4.0
 
     src_path = pathlib.Path(args.source)
     if not src_path.exists():
@@ -812,6 +1074,7 @@ def main():
         for line in ledger_path.read_text(encoding="utf-8").split("\n"):
             if line.strip():
                 ledger.append(json.loads(line))
+    writer = LedgerWriter(ledger_path, ledger)
 
     # SINGLE-TEXT VAULT: the rendered file is ALWAYS <source stem>-<tag>.md,
     # never an English slug — the vault's linter/parser/uploader derive the
@@ -839,8 +1102,9 @@ def main():
 
     # --headings: the ^N-0 units (level >= 2) are the work list; blocks are not touched.
     if args.headings:
-        heading_units = [u for u in units
-                         if u["kind"] == "heading" and u["id"] and u.get("level", 2) >= 2]
+        # The H1 (the work's title) is translated with the headings, so the
+        # rendered file can carry an English `title` as the linter expects.
+        heading_units = [u for u in units if u["kind"] == "heading" and u["id"]]
         for hu in heading_units:
             hu["heading"] = None   # headings are never batched with each other's context
         _, done_heads = latest_by_id(ledger)
@@ -848,50 +1112,86 @@ def main():
         todo = [h for h in heading_units
                 if (wanted is None or h["id"] in wanted)
                 and (args.force or h["id"] not in done_heads)]
+        args.block_style = args.style
         args.style = args.heading_style
-        args.batch = 1
         print(f"source     : {src_path}")
         print(f"target     : {args.lang} ({args.lang_tag})   mode=headings")
         print(f"track      : {out_dir}")
         print(f"headings   : {len(heading_units)} total, {len(done_heads)} already in ledger, {len(todo)} to do")
         n_done = 0
-        for i, hu in enumerate(todo, 1):
-            body = build_body([hu], header, args)
-            print(f"[{i}/{len(todo)}] ^{hu['id']}  {hu['text'][:40]} … ", end="", flush=True)
+        # Headings go up to --heading-batch per call under § markers (a heading
+        # is short, so one call per heading was nearly all overhead). A chunk
+        # whose markers come back wrong is re-run one heading per call.
+        chunks, cur, cur_chars = [], [], 0
+        for hu in todo:
+            c = len(clean_for_api(hu["text"])) + MARKER_OVERHEAD
+            if cur and (len(cur) >= max(1, args.heading_batch)
+                        or cur_chars + c > args.batch_max_chars):
+                chunks.append(cur)
+                cur, cur_chars = [], 0
+            cur.append(hu)
+            cur_chars += c
+        if cur:
+            chunks.append(cur)
+
+        def head_record(hu, translation, el, ids, fell_back):
+            nonlocal n_done
+            translation = translation.strip().split("\n")[0].strip().strip('"').strip("'")
+            rec = {
+                "block_id": hu["id"], "kind": "heading", "heading": None,
+                "source": hu["text"], "translation": translation,
+                "sent": writer.sent_ref(header, args.style, args.focus, args.lang, ENDPOINT),
+                "batch_size": len(ids), "batch_block_ids": ids, "batch_fallback": fell_back,
+                "elapsed_s": round(el, 2),
+                "ts": _dt.datetime.now().isoformat(timespec="seconds"),
+            }
+            ledger.append(rec)
+            writer.write(rec)
+            n_done += 1
+
+        print(f"batching   : {len(chunks)} call(s) for {len(todo)} heading(s)")
+        stopped = False
+        for i, chunk in enumerate(chunks, 1):
+            ids = [hu["id"] for hu in chunk]
+            body = build_body(chunk, header, args)
+            print(f"[{i}/{len(chunks)}] {len(chunk)} heading(s) ^{ids[0]}… ", end="", flush=True)
             if args.dry_run:
                 print("(dry run)")
                 print(json.dumps(body, ensure_ascii=False, indent=2))
                 continue
             t0 = time.time()
             try:
-                one = call_api(body, args.timeout, args.retries)
+                out = call_api(body, args.timeout, args.retries)
             except RuntimeError as exc:
-                print(f"\nSTOPPED at ^{hu['id']}: {exc}", file=sys.stderr)
+                print(f"\nSTOPPED at ^{ids[0]}: {exc}", file=sys.stderr)
                 break
             el = time.time() - t0
-            translation = one.strip().split("\n")[0].strip().strip('"').strip("'")
-            rec = {
-                "block_id": hu["id"], "kind": "heading", "heading": None,
-                "source": hu["text"], "translation": translation,
-                "target_language": args.lang, "focus": args.focus,
-                "style_instruction": args.style, "context": header, "endpoint": ENDPOINT,
-                "batch_size": 1, "batch_block_ids": [hu["id"]], "batch_fallback": False,
-                "elapsed_s": round(el, 2),
-                "ts": _dt.datetime.now().isoformat(timespec="seconds"),
-            }
-            ledger.append(rec)
-            with ledger_path.open("a", encoding="utf-8") as fh:
-                fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            n_done += 1
-            print(f"{el:.1f}s  {translation[:60]}")
-            if args.sleep and i < len(todo):
+            segs = split_batch_response(out, len(chunk))
+            if segs is not None:
+                for hu, seg in zip(chunk, segs):
+                    head_record(hu, seg, el, ids, False)
+                print(f"{el:.1f}s  {segs[0].split(chr(10))[0][:52]}")
+            else:
+                print(f"{el:.1f}s  ! marker split failed; retrying {len(chunk)} singly", flush=True)
+                for hu in chunk:
+                    t0 = time.time()
+                    try:
+                        one = call_api(build_body([hu], header, args), args.timeout, args.retries)
+                    except RuntimeError as exc:
+                        print(f"\nSTOPPED at ^{hu['id']}: {exc}", file=sys.stderr)
+                        stopped = True
+                        break
+                    head_record(hu, one, time.time() - t0, [hu["id"]], True)
+            if stopped:
+                break
+            if args.sleep and i < len(chunks):
                 time.sleep(args.sleep)
         if not args.dry_run:
             render(out_md, units, latest_records(), meta, args, src_rel, extra_fm=extra_fm)
             print(f"\nwrote {out_md}  ({n_done} heading(s) translated this run)")
         return
 
-    done_ids = {r["block_id"] for r in ledger if not is_heading_record(r)}
+    done_ids = {r["block_id"] for r in ledger if not is_heading_record(r) and not is_meta_record(r)}
     wanted = [b.strip() for b in args.only.split(",")] if args.only else None
     todo = [b for b in blocks
             if (wanted is None or b["id"] in wanted)
@@ -916,7 +1216,7 @@ def main():
 
     fallbacks, diverged, n_done, stopped_at = [], [], 0, None
 
-    def record(unit, translation, elapsed, batch_ids, ctx, fell_back):
+    def record(unit, translation, elapsed, batch_ids, ctx, fell_back, extra=None):
         """Append one block's result to the ledger. One record per block ID."""
         nonlocal ledger
         rec = {
@@ -924,25 +1224,24 @@ def main():
             "heading": unit["heading"],
             "source": unit["text"],
             "translation": translation,
-            "target_language": args.lang,
-            "focus": args.focus,
-            "style_instruction": args.style,
-            "context": ctx,
-            "endpoint": ENDPOINT,
+            "sent": writer.sent_ref(ctx, args.style, args.focus, args.lang, ENDPOINT,
+                                    ctx_how.get(ctx)),
             "batch_size": len(batch_ids),
             "batch_block_ids": batch_ids,
             "batch_fallback": fell_back,
             "elapsed_s": round(elapsed, 2),
             "ts": _dt.datetime.now().isoformat(timespec="seconds"),
         }
-        ledger = [r for r in ledger if r["block_id"] != unit["id"]] + [rec]
-        with ledger_path.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        if extra:
+            rec.update(extra)
+        ledger = [r for r in ledger if r.get("block_id") != unit["id"]] + [rec]
+        writer.write(rec)
         got, want = len(translation.split("\n")), len(unit["lines"])
         if got != want:
             diverged.append((unit["id"], want, got))
 
     order = {b["id"]: i for i, b in enumerate(blocks)}
+    ctx_how = {}  # context string -> how it was built, for the compact ledger
 
     def context_for(batch):
         """Rolling context: the blocks of this text that PRECEDE the batch, in
@@ -953,8 +1252,12 @@ def main():
         prior = [r for i, r in sorted((order[b], r) for b, r in by_block.items()
                                       if b in order and b not in ids and order[b] < first_pos)]
         combined = {"text": "\n".join(u["text"] for u in batch)}
-        return build_context(header, prior, combined, glossary,
-                             args.context_blocks, args.context_cap)
+        ctx = build_context(header, prior, combined, glossary,
+                            args.context_blocks, args.context_cap)
+        window = prior[-args.context_blocks:] if args.context_blocks > 0 else []
+        hits = [(s, t) for s, t in glossary if s and s in combined["text"]][:15]
+        ctx_how[ctx] = (header, window, hits, args.context_cap)
+        return ctx
 
     for bi, batch in enumerate(batches, 1):
         ids = [u["id"] for u in batch]
@@ -967,9 +1270,42 @@ def main():
         print(f"[{bi}/{len(batches)}] {label}  ({len(batch)} blk, "
               f"{len(src_field)} src, {payload} payload) … ", end="", flush=True)
 
+        long_parts = None
+        if len(batch) == 1 and len(src_field) > args.split_chars:
+            long_parts = split_long(src_field, args.batch_max_chars)
+            print(f"long block, {len(long_parts)} parts … ", end="", flush=True)
+
         if args.dry_run:
             print("(dry run)")
-            print(json.dumps(body, ensure_ascii=False, indent=2))
+            if long_parts:
+                for part, _ in long_parts:
+                    pb = dict(body)
+                    pb[SOURCE_LANG_FIELDS[args.source_language]] = part
+                    print(json.dumps(pb, ensure_ascii=False, indent=2))
+            else:
+                print(json.dumps(body, ensure_ascii=False, indent=2))
+            continue
+
+        if long_parts:
+            # One call per part, each with the same rolling context; the parts'
+            # translations are joined back into the block's one record.
+            t0, outs = time.time(), []
+            try:
+                for part, joiner in long_parts:
+                    pb = dict(body)
+                    pb[SOURCE_LANG_FIELDS[args.source_language]] = part
+                    outs.append((call_api(pb, args.timeout, args.retries).strip(), joiner))
+            except RuntimeError as exc:
+                stopped_at = ids[0]
+                print(f"\nSTOPPED at ^{ids[0]}: {exc}", file=sys.stderr)
+                break
+            joined = "".join(o + j for o, j in outs).strip()
+            el = time.time() - t0
+            record(batch[0], joined, el, ids, ctx, False,
+                   {"split_parts": len(long_parts),
+                    "split_part_chars": [len(pt) for pt, _ in long_parts]})
+            n_done += 1
+            print(f"{el:.1f}s  {joined.split(chr(10))[0][:52]}")
             continue
 
         t0 = time.time()
@@ -985,9 +1321,14 @@ def main():
         elapsed = time.time() - t0
 
         segs = split_batch_response(translation, len(batch))
+        how = "markers"
+        if segs is None:
+            segs = split_verse_by_blank_lines(translation, batch)
+            how = "verse-blank-lines"
         if segs is not None:
             for unit, seg in zip(batch, segs):
-                record(unit, seg, elapsed, ids, ctx, False)
+                record(unit, seg, elapsed, ids, ctx, False,
+                       {"split_method": how} if len(batch) > 1 else None)
             n_done += len(batch)
             print(f"{elapsed:.1f}s  {segs[0].split(chr(10))[0][:52]}")
             if args.sleep and bi < len(batches):

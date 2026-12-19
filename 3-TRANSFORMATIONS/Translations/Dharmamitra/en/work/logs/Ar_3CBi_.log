@@ -1,0 +1,57 @@
+
+===== 2026-12-19T15:33:36 blocks
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 134 total, 0 already in ledger, 134 to do
+batching   : 18 calls for 134 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 165 src, 1328 payload) … 2.6s  In the language of India:
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1123 src, 2893 payload) … 17.6s  Homage to Mañjuśrī, the Youthful!
+[3/18] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1116 src, 3475 payload) … 17.0s  Mind precedes all phenomena;
+[4/18] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1115 src, 3439 payload) … 22.5s  Just like an illusion, a mirage, a city of *gandharv
+[5/18] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1081 src, 3482 payload) … 17.2s  If the precious mind is separated from the pigments 
+[6/18] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1085 src, 3506 payload) … 12.0s  Just as water is removed from water,
+[7/18] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (9 blk, 1187 src, 3463 payload) … 16.9s  In this way, when this very mind
+[8/18] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63  (9 blk, 1074 src, 3685 payload) … 13.0s  If one can endure sufferings such as cold and wind
+[9/18] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71  (8 blk, 1070 src, 3406 payload) … 17.3s  Attachment, aversion, and ignorance,
+[10/18] ^1-72,^1-73,^1-74,^1-75,^1-76,^1-77,^1-78,^1-79  (8 blk, 1125 src, 3606 payload) … 12.0s  The wish-fulfilling jewel of the mind,
+[11/18] ^1-80,^1-81,^1-82,^1-83,^1-84,^1-85,^1-86,^1-87,^1-88  (9 blk, 1190 src, 3623 payload) … 10.2s  Just as among ordinary worldly people,
+[12/18] ^1-89,^1-90,^1-91,^1-92,^1-93,^1-94,^1-95,^1-96,^1-97  (9 blk, 1158 src, 3769 payload) … 12.5s  Just as fire blazes forth
+[13/18] ^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104,^1-105  (8 blk, 1078 src, 3437 payload) … 17.1s  Semen is the nature of the five elements,
+[14/18] ^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112,^1-113,^1-114,^1-115  (10 blk, 1116 src, 3552 payload) … 11.3s  Having completely relinquished your own self-identit
+[15/18] ^1-116,^1-117,^1-118,^1-119,^1-120,^1-121,^1-122,^1-123,^1-124,^1-125  (10 blk, 1180 src, 3562 payload) … 11.4s  When the conceptually imputed vase
+[16/18] ^1-126,^1-127,^1-128,^1-129,^1-130  (5 blk, 639 src, 2898 payload) … 7.4s  Faults never exist at all.
+[17/18] ^a-1  (1 blk, 96 src, 2302 payload) … 2.5s  The treatise entitled *The Purification of Mental Ob
+[18/18] ^a-2  (1 blk, 54 src, 2166 payload) … 1.9s  Translated by Ācārya Jñānākara and the translator Ts
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBi_-en.md  (134/134 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBi_-en.jsonl
+calls  18 planned for 134 blocks; 134 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 5→6, ^1-28: 4→3, ^1-51: 2→3, ^1-94: 5→4
+
+===== 2026-12-19T15:37:19 --headings
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^I-0… 2.0s  The Preliminary Meaning (Introduction)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBi_-en.md  (5 heading(s) translated this run)
+
+===== 2026-12-19T15:41:02 blocks
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 134 total, 134 already in ledger, 0 to do
+nothing to translate; re-rendered 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBi_-en.md
+
+===== 2026-12-19T15:41:02 --headings
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 5 already in ledger, 1 to do
+batching   : 1 call(s) for 1 heading(s)
+[1/1] 1 heading(s) ^0… 2.2s  The Treatise entitled "Thoroughly Purifying the Obsc
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBi_-en.md  (1 heading(s) translated this run)

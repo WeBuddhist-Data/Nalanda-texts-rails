@@ -1,0 +1,43 @@
+
+===== 2026-12-19T15:33:36 blocks
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 134 src, 1279 payload) … 3.3s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1115 src, 2778 payload) … 19.2s  Great Vārāhī, the union of emptiness and compassion,
+[3/4] ^1-9  (1 blk, 127 src, 2287 payload) … 2.4s  In the realm of the eight charnel grounds,
+[4/4] ^a-1  (1 blk, 45 src, 2240 payload) … 2.7s  The praise composed by the paṇḍita Candrakīrti is co
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCP-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCP-en.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T15:34:04 --headings
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^I-0… 3.4s  The Preliminary Meaning (Introduction)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCP-en.md  (4 heading(s) translated this run)
+
+===== 2026-12-19T15:41:02 blocks
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 12 already in ledger, 0 to do
+nothing to translate; re-rendered 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCP-en.md
+
+===== 2026-12-19T15:41:02 --headings
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 4 already in ledger, 1 to do
+batching   : 1 call(s) for 1 heading(s)
+[1/1] 1 heading(s) ^0… 3.4s  Praise to Vajravārāhī Tārā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCP-en.md  (1 heading(s) translated this run)

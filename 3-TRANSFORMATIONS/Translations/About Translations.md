@@ -18,7 +18,9 @@ For the category-wide convention (what `requirements.md` and `termbase.md` must 
 
 ## Current tracks
 
-No tracks exist yet — add them as they are commissioned. Each track folder is named `<lang>-<descriptor>/` (e.g. `en-contemporary/`, `bn-scholarly/`). Each track's `requirements.md` is written **in its own target language** — the working language for that track's drafters and reviewers.
+No tracks exist yet — add them as they are commissioned.
+
+One **machine baseline** exists, and it is not a track: [`Dharmamitra/en/`](Dharmamitra/en/about.md), DharmaMitra's zero-shot English for the root texts and commentaries in `1-SOURCES/`. Read its `about.md` for what it is, how it was made and how to run it. Each track folder is named `<lang>-<descriptor>/` (e.g. `en-contemporary/`, `bn-scholarly/`). Each track's `requirements.md` is written **in its own target language** — the working language for that track's drafters and reviewers.
 
 **Keep to one naming convention.** A vault that accumulates `<lang>-<descriptor>/`, `<lang>-<audience>-audience/`, `<lang>-translate/` and an `AI_translation/<language>/` folder side by side has four conventions and no way to tell a governed track from a scratch folder. Use `<lang>-<descriptor>/` for tracks. Machine-baseline output goes in its own clearly-named folder and is never a track — see [`../About Transformations.md`](../About%20Transformations.md).
 

@@ -1,0 +1,72 @@
+
+===== 2026-12-19T15:33:36 blocks
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 149 total, 0 already in ledger, 149 to do
+batching   : 31 calls for 149 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/31] ^I-1,^I-2,^I-3,^I-4,^I-5  (5 blk, 652 src, 1797 payload) … 15.9s  In the language of India:
+[2/31] ^1-1,^1-2  (2 blk, 159 src, 2525 payload) … 2.9s  Its objects are twofold:
+[3/31] ^1-3,^1-4,^1-5,^1-6,^1-7  (5 blk, 612 src, 2667 payload) … 9.7s  Because that [reality] is the nature of cause, effec
+[4/31] ^2-1,^2-2,^2-3  (3 blk, 275 src, 2417 payload) … 9.9s  In this regard, there are two types based on the dis
+[5/31] ^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (6 blk, 524 src, 2761 payload) … 12.0s  Having abandoned such superimposed activities, if on
+[6/31] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 275 src, 2536 payload) … 7.0s  In that regard, there are four analogies: a beautifu
+[7/31] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15  (10 blk, 581 src, 2396 payload) … 25.9s  "Having taken the most excellent beautiful woman, sh
+[8/31] ^3-16,^3-17,^3-18,^3-19  (4 blk, 397 src, 2350 payload) … 7.1s  The second analogy:
+[9/31] ^3-20,^3-21,^3-22  (3 blk, 455 src, 2585 payload) … 8.3s  With reference to the third analogy:
+[10/31] ^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30,^3-31  (9 blk, 1154 src, 3629 payload) … 15.5s  In order to demonstrate the meaning of the fourth an
+[11/31] ^3-32,^3-33,^3-34,^3-35  (4 blk, 1074 src, 3267 payload) … 12.5s  Through peace, the arising and entering of these [ph
+[12/31] ^3-36,^3-37,^3-38,^3-39,^3-40,^3-41,^3-42  (7 blk, 1184 src, 4750 payload) … 15.6s  Regarding the analogy for how that which possesses s
+[13/31] ^3-43,^3-44,^3-45,^3-46  (4 blk, 1183 src, 3193 payload) … 9.1s  In this regard, the sequence is as follows:
+[14/31] ^3-47,^3-48,^3-49,^3-50,^3-51,^3-52,^3-53,^3-54,^3-55  (9 blk, 1184 src, 3935 payload) … 7.9s  The analogy for viewing without distraction through 
+[15/31] ^3-56,^3-57,^3-58,^3-59,^3-60,^3-61  (6 blk, 462 src, 3037 payload) … 7.3s  Therefore, because that wisdom does not arise in the
+[16/31] ^4-1  (1 blk, 43 src, 1825 payload) … 1.4s  There are two objects of observation for that: the n
+[17/31] ^4-2  (1 blk, 129 src, 1832 payload) … 3.1s  Seeing what does not exist refers to the cognition o
+[18/31] ^4-3  (1 blk, 88 src, 2166 payload) … 6.8s  There are two ways of perceiving the nature of exist
+[19/31] ^4-4  (1 blk, 119 src, 2213 payload) … 2.1s  If one asks, "How is luminosity seen?"
+[20/31] ^4-5,^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14  (10 blk, 1046 src, 3493 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.2s  If one asks, "How are the untainted qualities (*anās
+[21/31] ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24  (10 blk, 1166 src, 3302 payload) … 10.9s  What is it that is instructed? It is the *essence*, 
+[22/31] ^4-25,^4-26  (2 blk, 321 src, 2575 payload) … 3.5s  Now, in order to show that knowing the nature is the
+[23/31] ^5-1  (1 blk, 99 src, 2388 payload) … 1.8s  Regarding that, there are two examples:
+[24/31] ^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (8 blk, 876 src, 3413 payload) … 6.7s  The first [section] has two parts: the analogies of 
+[25/31] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16  (7 blk, 1187 src, 3852 payload) … 7.8s  Just as a vulture released from its bonds is free fr
+[26/31] ^5-17,^5-18,^5-19,^5-20,^5-21,^5-22  (6 blk, 1099 src, 4005 payload) … 12.0s  Regarding the second example, in terms of the proces
+[27/31] ^5-23,^5-24,^5-25,^5-26,^5-27,^5-28,^5-29,^5-30,^5-31  (9 blk, 1129 src, 4411 payload) … 11.0s  One might ask: “If everything is merely the practice
+[28/31] ^5-32,^5-33,^5-34  (3 blk, 412 src, 2947 payload) … 4.5s  Therefore, wise persons who desire their own welfare
+[29/31] ^a-1,^a-2,^a-3,^a-4,^a-5  (5 blk, 544 src, 2938 payload) … 5.2s  This ocean-like, profound system of Dharma
+[30/31] ^b-1  (1 blk, 89 src, 2057 payload) … 1.9s  The Clarification of the Meaning of the Vajra Song, 
+[31/31] ^b-2  (1 blk, 73 src, 1922 payload) … 1.2s  It was translated and finalized by that very paṇḍita
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFi_-en.md  (149/149 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFi_-en.jsonl
+calls  31 planned for 149 blocks; 149 blocks translated
+note   36 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-1: 1→3, ^1-3: 1→3, ^2-7: 1→3, ^3-1: 1→3, ^3-6: 1→2, ^3-16: 1→6, ^3-17: 1→2, ^3-19: 1→2, ^3-20: 1→8 …
+
+===== 2026-12-19T15:39:27 --headings
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 26 total, 0 already in ledger, 26 to do
+batching   : 2 call(s) for 26 heading(s)
+[1/2] 20 heading(s) ^I-0… 4.2s  The Meaning of the Introduction
+[2/2] 6 heading(s) ^5-1-2-0… 1.4s  The Example of Giving
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFi_-en.md  (26 heading(s) translated this run)
+
+===== 2026-12-19T15:41:02 blocks
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 149 total, 149 already in ledger, 0 to do
+nothing to translate; re-rendered 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFi_-en.md
+
+===== 2026-12-19T15:41:02 --headings
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 27 total, 26 already in ledger, 1 to do
+batching   : 1 call(s) for 1 heading(s)
+[1/1] 1 heading(s) ^0… 2.7s  A Commentary on the Vajra Song of Vajrāsana
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFi_-en.md  (1 heading(s) translated this run)

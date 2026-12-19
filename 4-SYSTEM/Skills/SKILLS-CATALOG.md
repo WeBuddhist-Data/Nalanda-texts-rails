@@ -278,7 +278,7 @@ The article pipeline: classify each queued term as a standalone subject, section
 **Lock the vocabulary before translating anything that will be published.** A machine or zero-shot output is a first look, not a release candidate.
 
 ### `machine-translate`
-Produces a machine baseline of a block-ID'd source by calling a translation API on small batches. A baseline, never a governed track.
+Produces a machine baseline of a block-ID'd source by calling a translation API (DharmaMitra or Gemini) on batches of adjacent blocks. A baseline, never a governed track. With a DharmaMitra API key, `dm_corpus.py` runs a whole corpus in parallel shards and `dm_verify.py` checks the result.
 → [`machine-translate/SKILL.md`](machine-translate/SKILL.md)
 
 ### `zeroshot-translate`
