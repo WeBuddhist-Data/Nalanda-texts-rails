@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "source": "0-INBOX/processed/commentaries/Dh_3CFB.md",
-  "validated_at": "2026-10-16T09:41:41.963481+00:00",
+  "source": "1-SOURCES/Commentaries/Dh_3CFB.md",
+  "validated_at": "2026-12-19T08:36:28.254211+00:00",
   "notes": [
     "wiki: not set (optional)",
     "translation_of: not set (optional)",
@@ -9,11 +9,11 @@
     "root_text: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 1834 from 1834 footnote definition(s)",
+    "durchens: 1834 from 1834 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 19 headers found"
   ],
   "warnings": [
-    "segment 415 (^4-254): footnote [^727] lemma 'འགྱུར་ལྡོག་པ། །' does not end at the marker — the durchen will span the syllable before it, 'འགྱུར༌'",
+    "segment 415 (^4-254): footnote [^d727] lemma 'འགྱུར་ལྡོག་པ། །' does not end at the marker — the durchen will span the syllable before it, 'འགྱུར༌'",
     "alt_titles: missing — ignored for now",
     "author 'Dharmakīrti I': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
   ],

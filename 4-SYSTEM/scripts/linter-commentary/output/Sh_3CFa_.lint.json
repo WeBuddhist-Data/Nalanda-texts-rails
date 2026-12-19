@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Sh_3CFa_.md",
+  "validated_at": "2026-12-19T08:36:30.439881+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 2273 from 2273 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 101 headers found"
+  ],
+  "warnings": [
+    "author 'Śākyaprabha': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": "WA0RT3463",
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "འཕགས་པ་གཞི་ཐམས་ཅད་ཡོད་པར་སྨྲ་བའི་དགེ་ཚུལ་གྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་འོད་ལྡན།"
+    },
+    "alt_titles": [
+      {
+        "bo": "འཕགས་པ་གཞི་ཐམས་ཅད་ཡོད་པར་སྨྲ་བའི་དགེ་ཚལ་གྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་འོད་ལྡན།"
+      },
+      {
+        "bo": "འཕགས་པ་གཞི་ཐམས་ཅད་ཡོད་པར་སྨྲ་བའི་དགེ་ཚུལ་གྱི་ཚིག་ལེའུར་བྱས་པའི་འགྲེལ་པ་འོད་ལྡ།"
+      }
+    ],
+    "language": "bo",
+    "category_id": "4wuvGxIgXNZ5mb0bDWvkC",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Ka_3CDT.md",
+  "validated_at": "2026-12-19T08:36:29.529963+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 212 from 212 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 62 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "འཕགས་པ་སཱ་ལུ་ལྗང་པའི་མདོ་སྡེའི་རྒྱ་ཆེར་འགྲེལ་པ།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "category_id": "XfCwZpoJMtfO7s0laQkdK",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

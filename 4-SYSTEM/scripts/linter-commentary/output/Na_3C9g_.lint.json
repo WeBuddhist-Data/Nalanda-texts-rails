@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Na_3C9g_.md",
+  "validated_at": "2026-12-19T08:36:29.951948+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: '6kB3PlLWXa1OhEJQ3eMSK'",
+    "root_text: '1-SOURCES/Text/Na_3C9e_.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 629 from 629 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 144 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "segment 397 (^12-1): footnote [^d619] lemma 'གསུངས་པས་' does not end at the marker — the durchen will span the syllable before it, 'པས༌'",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": "WA0RT0693",
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "བྱང་ཆུབ་སེམས་ཀྱི་འགྲེལ་པའི་རྣམ་པར་བཤད་པ།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": "6kB3PlLWXa1OhEJQ3eMSK",
+    "category_id": "REBGnT4qFooPfPEkR5pe5",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "source": "0-INBOX/processed/commentaries/Dh_3CF4.md",
-  "validated_at": "2026-10-16T09:41:38.006831+00:00",
+  "source": "1-SOURCES/Commentaries/Dh_3CF4.md",
+  "validated_at": "2026-12-19T08:36:28.177321+00:00",
   "notes": [
     "wiki: not set (optional)",
     "translation_of: not set (optional)",
@@ -9,14 +9,11 @@
     "root_text: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 3989 from 3989 footnote definition(s)",
+    "durchens: 3989 from 3989 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 40 headers found"
   ],
   "warnings": [
-    "segment 1061 (^9-18): footnote [^1188] lemma 'གྱུར་དང་། །' does not end at the marker — the durchen will span the syllable before it, 'བྱིན།'",
-    "segment 1602 (^16-11): footnote [^1970] lemma 'རྣམས་སྟོབས་ཆེ་ཞིང་དེའི་གནས་ན་འདུག་པ་དང་། དེ་མེད་ཀྱང་ཡུལ་གཞན་དུ་འགྲོ་བར་མི་ནུས་པ་དང་། དེ་མེད་ཀྱང་དགྲ་དང་ཉེ་བར་གནས་པ་སྟེ། རྒྱུ་འདི་གསུམ་ཡོད་པས་གདོན་མི་ཟ་བར་ཉ་རྣམས་འཇིགས་པའི་རྒྱུར་སྟོན་ཏོ། །' does not end at the marker — the durchen will span the syllable before it, 'རྣམས༌'",
-    "segment 2340 (^26-101): footnote [^3037] lemma 'སྨོས་ཏེ།' does not end at the marker — the durchen will span the syllable before it, 'སྨོས༌'",
-    "segment 3069 (^34-165): footnote [^3904] lemma 'ཡིན་ཏེ།' does not end at the marker — the durchen will span the syllable before it, 'ཡིན༌'",
+    "segment 1602 (^16-11): footnote [^d1970] lemma 'རྣམས་སྟོབས་ཆེ་ཞིང་དེའི་གནས་ན་འདུག་པ་དང་། དེ་མེད་ཀྱང་ཡུལ་གཞན་དུ་འགྲོ་བར་མི་ནུས་པ་དང་། དེ་མེད་ཀྱང་དགྲ་དང་ཉེ་བར་གནས་པ་སྟེ། རྒྱུ་འདི་གསུམ་ཡོད་པས་གདོན་མི་ཟ་བར་ཉ་རྣམས་འཇིགས་པའི་རྒྱུར་སྟོན་ཏོ། །' does not end at the marker — the durchen will span the syllable before it, 'རྣམས༌'",
     "alt_titles: missing — ignored for now",
     "author 'Dharmakīrti II': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
   ],

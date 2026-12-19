@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/At_3CGr_.md",
+  "validated_at": "2026-12-19T08:36:26.804626+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 54 from 54 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 41 headers found"
+  ],
+  "warnings": [
+    "author 'Atiśa': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": "WA0RT3168",
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "ཤེས་རབ་སྙིང་པོའི་རྣམ་པར་བཤད་པ།"
+    },
+    "alt_titles": [
+      {
+        "bo": "ཤེས་རབ་སྙིང་པོའི་རྣམ་པར་བཤད་པ་བཞུགས།"
+      },
+      {
+        "bo": "ཤེས་རབ་སྙིང་པོའི་རྣམ་བཤད།"
+      }
+    ],
+    "language": "bo",
+    "category_id": "uGpinx0GZlvU1uw44RyYS",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

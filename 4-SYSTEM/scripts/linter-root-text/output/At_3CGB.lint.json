@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/At_3CGB.md",
-  "validated_at": "2026-10-26T08:56:06.090898+00:00",
+  "validated_at": "2026-12-19T08:36:23.451725+00:00",
   "notes": [
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 61 from 61 durchen definition(s); generic notes: 0 (not sent — no note endpoint yet)",
+    "durchens: 61 from 61 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 6 headers found"
   ],
   "warnings": [

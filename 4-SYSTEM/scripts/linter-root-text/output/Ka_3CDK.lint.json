@@ -1,19 +1,17 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/Ka_3CDK.md",
-  "validated_at": "2026-10-26T20:18:29.016062+00:00",
+  "validated_at": "2026-12-19T08:36:24.834534+00:00",
   "notes": [
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 1316 from 1316 durchen definition(s); generic notes: 0 (not sent — no note endpoint yet)",
+    "durchens: 1316 from 1316 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 5 headers found"
   ],
   "warnings": [
-    "segment 280 (^1-275): footnote [^d251] lemma 'ཡིན་ནོ། །' does not end at the marker — the durchen will span the syllable before it, 'ཡིན༌'",
-    "segment 280 (^1-275): footnote [^d252] lemma 'འཚང་' does not end at the marker — the durchen will span the syllable before it, 'པར༌'",
     "author 'kamalashila': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
   ],
   "text_input": {

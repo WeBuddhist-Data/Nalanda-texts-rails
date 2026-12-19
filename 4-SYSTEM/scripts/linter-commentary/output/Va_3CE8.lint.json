@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Va_3CE8.md",
+  "validated_at": "2026-12-19T08:36:30.630688+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 17 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "author \"['Vasubandhu'\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "author \"'Jñānadatta']\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": "WA0RT3330",
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "འཕགས་པ་ཆོས་བཞི་པའི་རྣམ་པར་བཤད་པ།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "category_id": "XfCwZpoJMtfO7s0laQkdK",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

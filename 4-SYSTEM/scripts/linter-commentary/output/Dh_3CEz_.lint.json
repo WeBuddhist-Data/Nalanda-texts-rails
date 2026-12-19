@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "source": "0-INBOX/processed/commentaries/Dh_3CEz_.md",
-  "validated_at": "2026-10-18T13:35:26.458212+00:00",
+  "source": "1-SOURCES/Commentaries/Dh_3CEz_.md",
+  "validated_at": "2026-12-19T08:36:28.062904+00:00",
   "notes": [
     "wiki: not set (optional)",
     "translation_of: not set (optional)",
@@ -9,12 +9,12 @@
     "root_text: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 1366 from 1366 footnote definition(s)",
+    "durchens: 1366 from 1366 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 345 headers found"
   ],
   "warnings": [
-    "segment 525 (^1-367): footnote [^455] lemma '། །' does not end at the marker — the durchen will span the syllable before it, 'དང་།'",
-    "segment 1347 (^2-382): footnote [^1357] lemma 'བཅུ་།' does not end at the marker — the durchen will span the syllable before it, 'པ།།'",
+    "segment 525 (^1-367): footnote [^d455] lemma '། །' does not end at the marker — the durchen will span the syllable before it, 'དང་།'",
+    "segment 1347 (^2-382): footnote [^d1357] lemma 'བཅུ་།' does not end at the marker — the durchen will span the syllable before it, 'པ།།'",
     "author 'Dharmakīrti III': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
   ],
   "text_input": {

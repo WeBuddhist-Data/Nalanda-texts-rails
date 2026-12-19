@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "source": "0-INBOX/processed/commentaries/Va_3CEK.md",
-  "validated_at": "2026-10-18T13:20:21.594617+00:00",
+  "source": "1-SOURCES/Commentaries/Va_3CEK.md",
+  "validated_at": "2026-12-19T08:40:38.022507+00:00",
   "notes": [
     "wiki: not set (optional)",
     "translation_of: not set (optional)",
@@ -9,12 +9,11 @@
     "root_text: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 3605 from 3605 footnote definition(s)",
+    "durchens: 3604 from 3604 durchen definition(s); footnotes: 1 from 1 footnote definition(s), placed by position",
     "toc: 598 headers found"
   ],
   "warnings": [
     "contributions: author/translator missing — ignored for now",
-    "segment 1237 (^2-377): footnote [^1627] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'ལཾ།། །།'",
     "alt_titles: missing — ignored for now"
   ],
   "text_input": {

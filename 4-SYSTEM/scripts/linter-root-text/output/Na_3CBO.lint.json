@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/Na_3CBO.md",
-  "validated_at": "2026-10-26T08:58:55.662000+00:00",
+  "validated_at": "2026-12-19T08:36:25.414039+00:00",
   "notes": [
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 184 from 184 durchen definition(s); generic notes: 0 (not sent — no note endpoint yet)",
+    "durchens: 184 from 184 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 6 headers found"
   ],
   "warnings": [

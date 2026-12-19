@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Di_3CEo_.md",
+  "validated_at": "2026-12-19T08:36:28.359175+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 1710 from 1710 durchen definition(s); footnotes: 3 from 3 footnote definition(s), placed by position",
+    "toc: 323 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "ཆོས་མངོན་པའི་འགྲེལ་པ་གནད་ཀྱི་སྒྲོན་མ།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

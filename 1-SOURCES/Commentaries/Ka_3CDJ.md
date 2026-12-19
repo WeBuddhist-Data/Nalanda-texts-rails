@@ -22,6 +22,7 @@ text_id: "dktnNMAgpP3Lo1Tg2wZ5K"
 edition_id: "f4VpUXDiMXyA3pR0iYddD"
 toc_id: "5lPbOTihy5J2WB9HgM6f2"
 openpecha_text_id: "2s3G9cWCpRgjzSYd5arxW"
+commentary_of: W3TfCXvWsjtFPIig1kpmC
 ---
 
 # ༄༅། །དབུ་མའི་རྒྱན་གྱི་དཀའ་འགྲེལ། ^0

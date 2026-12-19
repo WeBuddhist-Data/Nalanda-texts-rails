@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Bh_3CCD.md",
+  "validated_at": "2026-12-19T08:36:26.963574+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 3079 from 3079 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 125 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "segment 2318 (^1-2222): footnote [^d1535] lemma 'དང་དགོས་པ་མ་ཡིན་པ་དག་གི་ཁྱད་པར་གང་ཞེ་ན། མི་གསལ་བ་དང་གསལ་བའི་བྱེ་བྲག་གིས་སོ། །སྒྲ་ཇི་བཞིན་པ་དང་། དགོངས་པས་བཤད་པ་དག་གི་ནི། མི་འགལ་བ་དང་འགལ་བའི་སྒྲའི་དབྱེ་བས་སོ། །' does not end at the marker — the durchen will span the syllable before it, 'དང་།'",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "སྒྲོན་མ་གསལ་བར་བྱེད་པའི་དགོངས་པ་རབ་གསལ་ཞེས་བྱ་བ་བཤད་པའི་ཊཱི་ཀཱ།སྟོད་ཆ།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "category_id": "REBGnT4qFooPfPEkR5pe5",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

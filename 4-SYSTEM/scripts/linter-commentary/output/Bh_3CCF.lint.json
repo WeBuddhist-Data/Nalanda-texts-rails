@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Commentaries/Bh_3CCF.md",
+  "validated_at": "2026-12-19T08:36:27.108085+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "translation_of: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: not set (optional)",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com/'",
+    "durchens: 164 from 164 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 21 headers found"
+  ],
+  "warnings": [
+    "author 'Bhāviveka': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": "WA0RT0657",
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "སྒྲོན་མ་གསལ་བར་བྱེད་པའི་དཀའ་བ་བཏུས་པའི་འགྲེལ་པ།"
+    },
+    "alt_titles": [
+      {
+        "bo": "སྒྲོན་མ་གསལ་བར་བྱེད་པའི་དཀའ་བ་བཏུས་པའི་འགྲེལ་པ་ཞེས་བྱ་བ།"
+      },
+      {
+        "bo": "སྒྲོན་མ་གསལ་བར་བྱེད་པའི་ཚིག་གི་༽དཀའ་བ་བཏུས་པའི་འགྲེལ་པ་ཞེས་བྱ་བ།"
+      }
+    ],
+    "language": "bo",
+    "category_id": "REBGnT4qFooPfPEkR5pe5",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

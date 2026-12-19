@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "source": "0-INBOX/processed/commentaries/Ka_3CDU.md",
-  "validated_at": "2026-10-16T09:41:28.557380+00:00",
+  "source": "1-SOURCES/Commentaries/Ka_3CDU.md",
+  "validated_at": "2026-12-19T08:36:29.545953+00:00",
   "notes": [
     "wiki: not set (optional)",
     "translation_of: not set (optional)",
@@ -9,7 +9,7 @@
     "root_text: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 503 from 503 footnote definition(s)",
+    "durchens: 503 from 503 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 66 headers found"
   ],
   "warnings": [

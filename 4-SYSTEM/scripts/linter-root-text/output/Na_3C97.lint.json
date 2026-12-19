@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/Na_3C97.md",
-  "validated_at": "2026-10-26T08:57:49.897836+00:00",
+  "validated_at": "2026-12-19T08:36:24.932798+00:00",
   "notes": [
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 8 from 8 durchen definition(s); generic notes: 0 (not sent — no note endpoint yet)",
+    "durchens: 8 from 8 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 6 headers found"
   ],
   "warnings": [

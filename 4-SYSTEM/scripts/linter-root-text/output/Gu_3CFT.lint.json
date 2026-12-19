@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/Gu_3CFT.md",
-  "validated_at": "2026-10-26T08:57:36.111734+00:00",
+  "validated_at": "2026-12-19T08:36:24.347105+00:00",
   "notes": [
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com/'",
-    "durchens: 2538 from 2538 durchen definition(s); generic notes: 0 (not sent — no note endpoint yet)",
+    "durchens: 2538 from 2538 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 20 headers found"
   ],
   "warnings": [
