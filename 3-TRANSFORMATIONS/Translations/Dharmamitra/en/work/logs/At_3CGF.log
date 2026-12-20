@@ -1,0 +1,28 @@
+
+===== 2026-12-19T21:41:05 blocks
+source     : 1-SOURCES/Text/At_3CGF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 6 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 190 src, 1349 payload) … 6.5s  In the language of India:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1168 src, 2978 payload) … 16.3s  To the dust of the Guru’s feet,
+[3/6] ^1-10,^1-11  (2 blk, 224 src, 2788 payload) … 5.2s  Visualize the wisdom [deity] in the sky before you.
+[4/6] ^2-1,^2-2,^2-3  (3 blk, 250 src, 2586 payload) … 5.3s  The Near-Essence:
+[5/6] ^a-1  (1 blk, 123 src, 2046 payload) … 5.4s  The *Sādhana* entitled "Preserving the Samaya of All
+[6/6] ^a-2  (1 blk, 72 src, 2139 payload) … 2.6s  Translated by that very paṇḍita and the Tibetan tran
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGF-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGF-en.jsonl
+calls  6 planned for 18 blocks; 18 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-1: 1→2
+
+===== 2026-12-19T21:41:46 --headings
+source     : 1-SOURCES/Text/At_3CGF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 4.3s  The Sādhana for Maintaining the Samaya of All the Ta
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGF-en.md  (7 heading(s) translated this run)

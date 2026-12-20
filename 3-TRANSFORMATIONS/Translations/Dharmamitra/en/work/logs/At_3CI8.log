@@ -1,0 +1,36 @@
+
+===== 2026-12-19T19:02:35 blocks
+source     : 1-SOURCES/Text/At_3CI8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 9 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1  (1 blk, 47 src, 1051 payload) … 1.8s  Homage to the glorious Vajravidāraṇa!
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1192 src, 2659 payload) … 55.9s  Desiring to liberate deceased sentient beings from a
+[3/9] ^1-6,^1-7  (2 blk, 313 src, 3367 payload) … 48.5s  Confer the empowerment with the vase water.
+[4/9] ^1-8,^1-9,^1-10  (3 blk, 321 src, 3252 payload) … 10.0s  ! marker split failed; retrying 3 blocks singly
+    ^1-8 … 2.3s  OṂ PRETA PRECA PATI HŪṂ.
+    ^1-9 … 16.0s  Hūṃ! You sentient beings, tormented by the ignorance
+    ^1-10 … 5.3s  Oṃ tiryaka mahābile hūṃ.
+[5/9] ^1-11,^1-12,^1-13  (3 blk, 306 src, 2626 payload) … 11.5s  Then, regarding the leading [the disciple] into the 
+[6/9] ^1-14,^1-15,^1-16  (3 blk, 283 src, 2640 payload) … 5.3s  Then, regarding the leading [of beings] to the realm
+[7/9] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (7 blk, 1176 src, 3406 payload) … 31.4s  Then, the invitation from the celestial realm:
+[8/9] ^1-24,^1-25,^1-26,^1-27  (4 blk, 647 src, 3364 payload) … 14.4s  From the homa-pit of desire, possessing manifold lig
+[9/9] ^a-1  (1 blk, 49 src, 2684 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+94.2s  This concludes the work composed by the great master
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI8-en.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CI8-en.jsonl
+calls  9 planned for 29 blocks; 29 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-8,^1-9,^1-10
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 1→4, ^1-8: 1→2, ^1-17: 1→10, ^1-20: 1→4, ^1-26: 1→3
+
+===== 2026-12-19T19:07:32 --headings
+source     : 1-SOURCES/Text/At_3CI8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 9.3s  The Ritual for Cremating the Corpse to Liberate Dece
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI8-en.md  (9 heading(s) translated this run)

@@ -1,0 +1,63 @@
+
+===== 2026-12-19T16:23:29 blocks
+source     : 1-SOURCES/Text/Ar_3CBg_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 190 total, 0 already in ledger, 190 to do
+batching   : 32 calls for 190 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 164 src, 1317 payload) … 5.8s  In the language of India:
+[2/32] ^II-1,^II-2  (2 blk, 371 src, 2139 payload) … 23.0s  To the four syllables and the mudrās,
+[3/32] ^1-1,^1-2,^1-3  (3 blk, 633 src, 3126 payload) … 24.6s  First, regarding this [practice] known as the *Śrī-C
+[4/32] ^2-1,^2-2,^2-3,^2-4  (4 blk, 765 src, 3722 payload) … 18.2s  Then, focusing on the first *samādhi*, one should pu
+[5/32] ^2-5,^2-6,^2-7,^2-8,^2-9  (5 blk, 1153 src, 3922 payload) … 17.3s  From the mass of clouds of light rays emanating from
+[6/32] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (6 blk, 1181 src, 3743 payload) … 19.9s  Having thus visualized the protection wheel, summon 
+[7/32] ^2-16,^2-17,^2-18,^2-19,^2-20,^2-21  (6 blk, 983 src, 3733 payload) … 18.8s  One should also recite the verse on one’s own *bodhi
+[8/32] ^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28  (7 blk, 1074 src, 3217 payload) … 20.1s  At the eastern gate, upon a lotus,
+[9/32] ^2-29,^2-30,^2-31,^2-32,^2-33,^2-34  (6 blk, 1106 src, 3498 payload) … 22.0s  Second, upon that, one should visualize the syllable
+[10/32] ^2-35,^2-36,^2-37,^2-38,^2-39  (5 blk, 1082 src, 3463 payload) … 15.7s  The *khaṭvāṅga* is held upright;
+[11/32] ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45  (6 blk, 1062 src, 3934 payload) … 20.2s  ! marker split failed; retrying 6 blocks singly
+    ^2-40 … 8.3s  OṂ HŪṂ ĀḤ SVĀHĀ.
+    ^2-41 … 3.2s  In order to clarify any attachment to the deity’s bo
+    ^2-42 … 3.8s  Then, method and wisdom having become thoroughly abs
+    ^2-43 … 5.1s  Perfectly arisen from the recitation of *SŪM*,
+    ^2-44 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.6s  Wearing an elephant hide as a lower garment,
+    ^2-45 … 2.9s  Arisen from the breath of the earth,
+[12/32] ^2-46,^2-47,^2-48,^2-49,^2-50,^2-51,^2-52,^2-53  (8 blk, 1144 src, 4073 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+99.7s  Having fully pressed down upon a peacock seat,
+[13/32] ^2-54,^2-55,^2-56,^2-57,^2-58,^2-59,^2-60  (7 blk, 1070 src, 3392 payload) … 22.6s  Wearing an elephant hide as a lower garment,
+[14/32] ^2-61,^2-62,^2-63,^2-64,^2-65,^2-66,^2-67  (7 blk, 1125 src, 3308 payload) … 19.4s  Arisen from the seed-syllable *LṜ*,
+[15/32] ^2-68,^2-69,^2-70,^2-71,^2-72,^2-73,^2-74,^2-75,^2-76  (9 blk, 1168 src, 3855 payload) … 24.6s  The Sucker (*Ācāmanī*) who arises from her own mantr
+[16/32] ^2-77,^2-78,^2-79,^2-80,^2-81,^2-82,^2-83,^2-84  (8 blk, 966 src, 3307 payload) … 29.9s  Lāsyā and Gandhā are in the northeast;
+[17/32] ^2-85,^2-86  (2 blk, 483 src, 2806 payload) … 12.6s  Thus, having established the deities of the maṇḍala 
+[18/32] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1188 src, 4035 payload) … 19.8s  Then, in order to teach the mudrās, it was said:
+[19/32] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17  (9 blk, 1178 src, 3364 payload) … 19.4s  Firmly bind this mudrā,
+[20/32] ^3-18,^3-19,^3-20,^3-21,^3-22,^3-23,^3-24,^3-25,^3-26  (9 blk, 1174 src, 3330 payload) … 20.8s  Firmly bind the *candra-muṣṭi* (moon-fist) mudrā
+[21/32] ^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33,^3-34,^3-35,^3-36  (10 blk, 1075 src, 3395 payload) … 11.3s  Joining both palms together,
+[22/32] ^3-37,^3-38,^3-39,^3-40,^3-41,^3-42,^3-43,^3-44,^3-45,^3-46  (10 blk, 1149 src, 3306 payload) … 11.5s  Firmly bind the *sūryamuṣṭi* (sun-fist) mudrā,
+[23/32] ^3-47,^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (7 blk, 1114 src, 3300 payload) … 18.2s  Binding that very [mudrā], offer incense.
+[24/32] ^3-54,^3-55,^3-56,^3-57,^3-58,^3-59  (6 blk, 1054 src, 3939 payload) … 18.4s  OṂ VAJRA GHAṆṬA HOḤ
+[25/32] ^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66,^3-67  (8 blk, 1151 src, 3871 payload) … 12.9s  Then, one should offer praise:
+[26/32] ^3-68,^3-69,^3-70,^3-71,^3-72,^3-73,^3-74,^3-75,^3-76  (9 blk, 1112 src, 3381 payload) … 21.8s  The eternal treasure of infinite space,
+[27/32] ^3-77,^3-78,^3-79,^3-80,^3-81,^3-82,^3-83,^3-84  (8 blk, 1120 src, 3437 payload) … 15.8s  *kiṃtu barabhisana ghorudaṇḍa |*
+[28/32] ^3-85,^3-86,^3-87,^3-88,^3-89,^3-90  (6 blk, 1158 src, 3542 payload) … 19.0s  Having made excellent offerings with devotion,
+[29/32] ^3-91,^3-92  (2 blk, 293 src, 3354 payload) … 3.8s  Reciting “Varakavacen oṃ tu,” and having bound the a
+[30/32] ^4-1,^4-2,^4-3  (3 blk, 314 src, 3231 payload) … 6.0s  Then, by means of the pith instructions for the ritu
+[31/32] ^a-1  (1 blk, 132 src, 2129 payload) … 5.7s  This concludes the *Sādhanopāya* (Method of Accompli
+[32/32] ^a-2  (1 blk, 113 src, 2174 payload) … 5.2s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBg_-en.md  (190/190 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBg_-en.jsonl
+calls  32 planned for 190 blocks; 190 blocks translated
+note   1 batch(es) fell back to one-block calls: ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45
+note   36 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 5→1, ^2-1: 5→1, ^2-2: 3→1, ^2-3: 4→1, ^2-4: 2→1, ^2-5: 9→5, ^2-6: 3→1, ^2-7: 5→6, ^2-9: 4→1 …
+
+===== 2026-12-19T16:36:01 --headings
+source     : 1-SOURCES/Text/Ar_3CBg_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 2.7s  The Sadhana of the Glorious *Catuḥpīṭha* Yoga Tantra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBg_-en.md  (10 heading(s) translated this run)

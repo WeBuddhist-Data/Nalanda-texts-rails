@@ -1,0 +1,32 @@
+
+===== 2026-12-19T18:48:22 blocks
+source     : 1-SOURCES/Text/At_3CHl_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 20 total, 0 already in ledger, 20 to do
+batching   : 10 calls for 20 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 84 src, 1274 payload) … 8.0s  Homage to the glorious Vajravidāraṇa!
+[2/10] ^1-1,^1-2,^1-3  (3 blk, 906 src, 2532 payload) … 21.0s  There are three points concerning the teaching on th
+[3/10] ^2-1,^2-2  (2 blk, 1092 src, 4417 payload) … 17.8s  Regarding the meditative concentration (*dhyāna*) th
+[4/10] ^2-3,^2-4  (2 blk, 841 src, 3834 payload) … 43.9s  Regarding the adjustment of body and mind: having th
+[5/10] ^2-5,^2-6  (2 blk, 793 src, 3118 payload) … 23.1s  Fourth, regarding how experiences arise and the pith
+[6/10] ^2-7,^2-8,^2-9  (3 blk, 1117 src, 4866 payload) … 27.3s  Fifth, the mode of being of the fruition, or the mod
+[7/10] ^2-10,^2-11  (2 blk, 797 src, 3761 payload) … 26.6s  Focusing on the deity consists of taking the meditat
+[8/10] ^2-12  (1 blk, 489 src, 3993 payload) … 9.9s  Regarding the visualization of radiating and absorbi
+[9/10] ^3-1,^3-2  (2 blk, 588 src, 3415 payload) … 6.5s  If one does not abide in sound in that manner:
+[10/10] ^a-1  (1 blk, 56 src, 3018 payload) … 4.3s  This concludes the work composed by the great master
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHl_-en.md  (20/20 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHl_-en.jsonl
+calls  10 planned for 20 blocks; 20 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4, ^1-2: 1→3, ^1-3: 1→4, ^2-1: 1→3, ^2-2: 1→7, ^2-3: 1→3, ^2-5: 1→11, ^2-12: 1→5, ^3-1: 1→6
+
+===== 2026-12-19T18:51:31 --headings
+source     : 1-SOURCES/Text/At_3CHl_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 5.4s  The Meditative Concentration Not Abiding in Sound: U
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHl_-en.md  (7 heading(s) translated this run)

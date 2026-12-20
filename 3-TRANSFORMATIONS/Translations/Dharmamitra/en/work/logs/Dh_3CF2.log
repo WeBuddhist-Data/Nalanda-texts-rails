@@ -1,0 +1,115 @@
+
+===== 2026-12-19T19:43:10 blocks
+source     : 1-SOURCES/Text/Dh_3CF2.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 251 total, 0 already in ledger, 251 to do
+batching   : 73 calls for 251 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/73] ^I-1,^I-2  (2 blk, 270 src, 1455 payload) … 3.9s  In the language of India: *Sarvadurgatipariśodhanama
+[2/73] ^II-1,^II-2  (2 blk, 306 src, 2325 payload) … 7.4s  To the Sugata, the Foremost, and his eldest son,
+[3/73] ^1-1  (1 blk, 302 src, 2573 payload) … 4.2s  First, having pleased the precious Guru, he introduc
+[4/73] ^2-1,^2-2,^2-3  (3 blk, 1181 src, 4192 payload) … 12.9s  Having gathered all the requisites for the maṇḍala,
+[5/73] ^2-4,^2-5  (2 blk, 264 src, 3978 payload) … 6.5s  In the case of temples and the like, or on the banks
+[6/73] ^3-1,^3-2,^3-3,^3-4  (4 blk, 915 src, 3559 payload) … 14.8s  Then, with pure devotion,
+[7/73] ^4-1,^4-2  (2 blk, 1139 src, 4795 payload) … 11.9s  One should select an auspicious time, such as a favo
+[8/73] ^4-3,^4-4  (2 blk, 1006 src, 4408 payload) … 23.7s  The preceptor named [Name], in order to bring the di
+[9/73] ^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (6 blk, 1119 src, 4755 payload) … 17.5s  Then, beginning from the northeast and proceeding cl
+[10/73] ^4-11,^4-12  (2 blk, 955 src, 3435 payload) … 12.7s  I am the self-natured Vajra-holder.
+[11/73] ^4-13,^4-14,^4-15,^4-16,^4-17  (5 blk, 1178 src, 4759 payload) … 16.2s  ! marker split failed; retrying 5 blocks singly
+    ^4-13 … 5.7s  Then, holding a kīla made of red sandalwood, adorned
+    ^4-14 … 10.8s  Then, expel the obstructing spirits with the three-p
+    ^4-15 … 10.7s  All the Buddhas, the Protectors,
+    ^4-16 … 2.3s  Just as the Protector, the Lion of the Śākyas,
+    ^4-17 … 11.2s  One should be victorious and then draw the maṇḍala. 
+[12/73] ^4-18,^4-19,^4-20,^4-21,^4-22,^4-23  (6 blk, 1116 src, 3716 payload) … 24.4s  Then, having anointed [the site] with fragrant scent
+[13/73] ^4-24,^4-25,^4-26,^4-27  (4 blk, 1109 src, 3405 payload) … 15.0s  ! marker split failed; retrying 4 blocks singly
+    ^4-24 … 13.6s  Having recited this three times, visualize as before
+    ^4-25 … 4.1s  Then, having requested the deities together with the
+    ^4-26 … 10.0s  Then, one should fashion a *vijaya* (victory) vase o
+    ^4-27 … 2.1s  Ha sa ha sa deva ste;
+[14/73] ^4-28,^4-29,^4-30,^4-31,^4-32  (5 blk, 1073 src, 4733 payload) … 30.3s  Husked rice, mung beans,
+[15/73] ^4-33,^4-34,^4-35,^4-36  (4 blk, 1124 src, 4669 payload) … 28.4s  Then, having recited the mantra for expelling obstru
+[16/73] ^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44  (8 blk, 1153 src, 4629 payload) … 11.4s  I, who am called by the name [so-and-so],
+[17/73] ^4-45,^4-46,^4-47,^4-48,^4-49,^4-50,^4-51  (7 blk, 1130 src, 3924 payload) … 17.1s  You, the Great Joy, are my teacher;
+[18/73] ^4-52,^4-53,^4-54,^4-55,^4-56,^4-57,^4-58,^4-59  (8 blk, 1104 src, 3507 payload) … 22.2s  Whatever negative actions I have committed,
+[19/73] ^4-60,^4-61,^4-62,^4-63,^4-64  (5 blk, 707 src, 3037 payload) … 13.3s  Regarding the delightful commitments
+[20/73] ^4-65,^4-66,^4-67,^4-68  (4 blk, 1192 src, 3824 payload) … 18.8s  Then, if performing the rite for the living, one sho
+[21/73] ^4-69,^4-70,^4-71  (3 blk, 935 src, 4185 payload) … 9.0s  Then, the lines of the maṇḍala should be struck. One
+[22/73] ^4-72,^4-73  (2 blk, 964 src, 4375 payload) … 15.7s  Then, having placed [the materials] properly in a go
+[23/73] ^4-74,^4-75  (2 blk, 1153 src, 3301 payload) … 19.4s  The sequence is as follows:
+[24/73] ^4-76,^4-77,^4-78,^4-79,^4-80,^4-81,^4-82  (7 blk, 964 src, 3239 payload) … 23.4s  Divide into four parts and divide two of them into e
+[25/73] ^4-83,^4-84  (2 blk, 1176 src, 3592 payload) … 14.0s  Regarding the *homa* hearth for a corpse, the Root T
+[26/73] ^4-85,^4-86,^4-87,^4-88,^4-89  (5 blk, 760 src, 3351 payload) … 7.4s  Furthermore, from the *Vajroṣṇīṣa Tantra*:
+[27/73] ^4-90,^4-91,^4-92,^4-93  (4 blk, 1180 src, 3537 payload) … 12.0s  Then, having consecrated the wood with the mantra fo
+[28/73] ^4-94,^4-95  (2 blk, 439 src, 3688 payload) … 7.0s  One should place [the corpse] inside the pit.
+[29/73] ^5-1,^5-2,^5-3  (3 blk, 1061 src, 3823 payload) … 16.0s  Next, the offering should also be visualized here up
+[30/73] ^5-4,^5-5,^5-6,^5-7,^5-8  (5 blk, 906 src, 3599 payload) … 24.4s  Regarding the sequence of the enclosures (*prākāra*)
+[31/73] ^5-9  (1 blk, 1252 src, 3593 payload) … 23.7s  In the center of the hearth, construct an eight-spok
+[32/73] ^5-10,^5-11  (2 blk, 406 src, 1707 payload) … 17.6s  ! marker split failed; retrying 2 blocks singly
+    ^5-10 … 3.0s  Alternatively, even if they are not arranged, there 
+    ^5-11 … 14.0s  Alternatively, one may arrange sixteen [offerings].
+[33/73] ^5-12  (1 blk, 792 src, 3120 payload) … 25.8s  Thus it is said. Furthermore, within the maṇḍala:
+[34/73] ^6-1  (1 blk, 841 src, 4029 payload) … 16.9s  Collect the remaining pigments, perform the confessi
+[35/73] ^6-2  (1 blk, 574 src, 3924 payload) … 7.3s  Visualize the fence and the lattice. Place the ornam
+[36/73] ^7-1  (1 blk, 194 src, 2744 payload) … 6.3s  From here on, there are certain masters who assert t
+[37/73] ^8-1  (1 blk, 604 src, 3783 payload) … 14.2s  Then, visualize a mandala that is entirely without l
+[38/73] ^8-2,^8-3,^8-4,^8-5  (4 blk, 1158 src, 4585 payload) … 29.8s  Regarding the examination of the distinctions of col
+[39/73] ^8-6  (1 blk, 331 src, 2564 payload) … 6.7s  Thus it was said.
+[40/73] ^9-1  (1 blk, 152 src, 2883 payload) … 7.3s  Immediately upon generating the bodhicitta for each 
+[41/73] ^10-1,^10-2  (2 blk, 986 src, 4058 payload) … 6.8s  Having reflected in that manner, one should perform 
+[42/73] ^10-3,^10-4,^10-5,^10-6  (4 blk, 1079 src, 4814 payload) … 10.2s  Facing the southern gate, bind the action mudrā of t
+[43/73] ^10-7,^10-8,^10-9  (3 blk, 1105 src, 4401 payload) … 21.5s  Regarding all *samayamudrās*, one says: *samayas tva
+[44/73] ^10-10,^10-11,^10-12  (3 blk, 1183 src, 4034 payload) … 16.7s  OṂ ŚODHANE ŚODHANE SARVA PĀPAṂ ANAYA HŪṂ.
+[45/73] ^10-13,^10-14,^10-15,^10-16,^10-17,^10-18  (6 blk, 1087 src, 3509 payload) … 13.6s  Then again:
+[46/73] ^11-1,^11-2,^11-3  (3 blk, 766 src, 4039 payload) … 20.6s  Then, one should perform the offerings. To do so, on
+[47/73] ^11-4,^11-5,^11-6,^11-7  (4 blk, 1102 src, 4624 payload) … 20.1s  Then, having generated the four offerings beginning 
+[48/73] ^11-8,^11-9  (2 blk, 421 src, 3194 payload) … 4.6s  Then, from the western direction, place the previous
+[49/73] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6  (6 blk, 1100 src, 4129 payload) … 24.8s  Then, one should perform the secret offerings.
+[50/73] ^12-7  (1 blk, 472 src, 2941 payload) … 13.3s  Then, one should offer a hundred pairs of cotton clo
+[51/73] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7  (7 blk, 1103 src, 4331 payload) … 21.8s  Next, the *bali* offering should be given outside. R
+[52/73] ^13-8,^13-9,^13-10,^13-11  (4 blk, 1144 src, 3377 payload) … 19.6s  Since you, the Great Joy, are my teacher,
+[53/73] ^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18,^13-19  (8 blk, 1121 src, 4805 payload) … 32.2s  Then, the master should offer a supplication to all 
+[54/73] ^13-20,^13-21,^13-22,^13-23,^13-24,^13-25,^13-26,^13-27  (8 blk, 1150 src, 4107 payload) … 13.0s  ! marker split failed; retrying 8 blocks singly
+    ^13-20 … 5.3s  Furthermore, these fourteen
+    ^13-21 … 2.6s  You shall not kill living beings.
+    ^13-22 … 17.6s  One should rely closely upon the sublime,
+    ^13-23 … 3.3s  Do not desire the Lesser Vehicle.
+    ^13-24 … 4.5s  Devas, asuras, and guhyakas—
+    ^13-25 … 1.6s  He, too, should speak as follows:
+    ^13-26 … 8.9s  While remaining here in the presence of the Master,
+    ^13-27 … 9.8s  Recite from the words “Thus it is said” up until “I 
+[55/73] ^13-28,^13-29,^13-30,^13-31,^13-32  (5 blk, 851 src, 2871 payload) … 40.7s  To one who does not take up the vows,
+[56/73] ^13-33,^13-34,^13-35,^13-36  (4 blk, 1123 src, 4149 payload) … 7.4s  Then, having likewise led [the disciple] into the ea
+[57/73] ^13-37,^13-38,^13-39,^13-40  (4 blk, 1096 src, 3750 payload) … 30.8s  Following that, one should visualize at one’s own he
+[58/73] ^13-41,^13-42,^13-43,^13-44,^13-45,^13-46  (6 blk, 1167 src, 4313 payload) … 19.9s  If [the descent] does not occur, do not confer [the 
+[59/73] ^13-47,^13-48,^13-49  (3 blk, 971 src, 3218 payload) … 16.6s  Then, having drawn a moon maṇḍala facing the eastern
+[60/73] ^13-50,^13-51,^13-52,^13-53,^13-54,^13-55  (6 blk, 1115 src, 4293 payload) … 25.0s  Then, seated upon a *kuśa* grass mat in the western 
+[61/73] ^13-56,^13-57  (2 blk, 969 src, 3769 payload) … 27.8s  Then, sitting upon *kuśa* grass in the auspicious cr
+[62/73] ^13-58,^13-59,^13-60,^13-61  (4 blk, 1122 src, 4110 payload) … 23.4s  Then, having consecrated the drinking water (*arghya
+[63/73] ^13-62,^13-63,^13-64  (3 blk, 948 src, 4780 payload) … 13.7s  First, there are three [offerings] to the Fire Deity
+[64/73] ^13-65,^13-66  (2 blk, 1009 src, 4583 payload) … 17.6s  Regarding those [offerings], first is the sequence o
+[65/73] ^13-67,^13-68,^13-69  (3 blk, 717 src, 3449 payload) … 10.5s  Furthermore, regarding the phrase “the assembly aris
+[66/73] ^13-70,^13-71,^13-72  (3 blk, 755 src, 4247 payload) … 10.3s  Furthermore, having invited the Tathāgatas and other
+[67/73] ^14-1,^14-2,^14-3  (3 blk, 1068 src, 4500 payload) … 16.3s  Thus, those who do not perform the practice should p
+[68/73] ^14-4  (1 blk, 617 src, 3636 payload) … 12.7s  Then, reciting *oṃ vajraratna abhiṣiñca*, bind the p
+[69/73] ^14-5,^14-6,^14-7  (3 blk, 1058 src, 4394 payload) … 9.8s  Then, having recollected the Tathāgata and the rest 
+[70/73] ^14-8,^14-9,^14-10  (3 blk, 956 src, 3575 payload) … 10.8s  Then, once [the body] has been reduced to ashes,
+[71/73] ^14-11,^14-12  (2 blk, 423 src, 3224 payload) … 10.3s  Then, while reciting: *ākāro mukhaṃ sarvadharmāṇām ā
+[72/73] ^a-1  (1 blk, 108 src, 3397 payload) … 12.7s  The Maṇḍala Rite extracted from the Noble Vajroṣṇīṣa
+[73/73] ^a-2  (1 blk, 104 src, 2628 payload) … 2.0s  It was finalized by the Indian preceptor Ācārya Dhar
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF2-en.md  (251/251 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF2-en.jsonl
+calls  73 planned for 251 blocks; 251 blocks translated
+note   4 batch(es) fell back to one-block calls: ^4-13,^4-14,^4-15,^4-16,^4-17; ^4-24,^4-25,^4-26,^4-27; ^5-10,^5-11; ^13-20,^13-21,^13-22,^13-23,^13-24,^13-25,^13-26,^13-27
+note   103 block(s) where the translation's line count differs from the source's (id: source→output): ^II-1: 1→4, ^II-2: 5→4, ^2-1: 1→7, ^2-2: 1→11, ^4-2: 1→11, ^4-5: 1→3, ^4-10: 1→3, ^4-12: 1→10, ^4-13: 1→8, ^4-14: 1→6 …
+
+===== 2026-12-19T20:05:05 --headings
+source     : 1-SOURCES/Text/Dh_3CF2.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 21.5s  The Ritual Manual for the Maṇḍala of the Fire Offeri
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF2-en.md  (20 heading(s) translated this run)

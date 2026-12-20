@@ -1,0 +1,51 @@
+
+===== 2026-12-20T01:23:03 blocks
+source     : 1-SOURCES/Text/Na_3C9i_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 94 total, 0 already in ledger, 94 to do
+batching   : 24 calls for 94 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 188 src, 1358 payload) … 2.7s  In the language of India:
+[2/24] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1098 src, 2910 payload) … 12.3s  ! marker split failed; retrying 4 blocks singly
+    ^1-1 … 2.6s  The fierce and wrathful one subdues hatred.
+    ^1-2 … 9.4s  In great sacred sites such as charnel grounds,
+    ^1-3 … 10.9s  Then, for the preliminary preparation of the deities
+    ^1-4 … 3.2s  To the Bhagavān, the supreme Vajradhara,
+[3/24] ^1-5,^1-6,^1-7,^1-8,^1-9  (5 blk, 879 src, 3480 payload) … 9.1s  Out of compassion for the disciples,
+[4/24] ^2-1,^2-2,^2-3  (3 blk, 900 src, 3238 payload) … 6.1s  Next, the preliminary preparation of the vases (*kal
+[5/24] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1068 src, 3548 payload) … 23.4s  Then, regarding the preparation of the disciples:
+[6/24] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11  (6 blk, 909 src, 4031 payload) … 11.4s  I prostrate to the Guru, the Vajra Master,
+[7/24] ^3-12,^3-13,^3-14  (3 blk, 841 src, 3319 payload) … 8.4s  Generating the Supreme Mind of Enlightenment
+[8/24] ^3-15,^3-16,^3-17,^3-18  (4 blk, 1151 src, 4591 payload) … 11.4s  Next, the vows are to be conferred:
+[9/24] ^3-19,^3-20,^3-21,^3-22  (4 blk, 779 src, 3876 payload) … 6.4s  Having properly honored [them] with the five offerin
+[10/24] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1123 src, 4263 payload) … 15.1s  Then, as for the laying of the lines:
+[11/24] ^5-1,^5-2,^5-3,^5-4  (4 blk, 1187 src, 4293 payload) … 30.8s  He himself is the Fierce One of the Four Families.
+[12/24] ^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (6 blk, 1082 src, 4632 payload) … 12.9s  Having thus generated the commitment (samaya),
+[13/24] ^5-11,^5-12  (2 blk, 368 src, 3066 payload) … 3.9s  To this, the following reply should be given:
+[14/24] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7  (7 blk, 974 src, 4203 payload) … 9.4s  The ethical discipline of the trainings,
+[15/24] ^6-8,^6-9,^6-10,^6-11,^6-12,^6-13,^6-14  (7 blk, 1160 src, 3817 payload) … 20.0s  Holding the vajra at the heart,
+[16/24] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 1073 src, 3318 payload) … 20.9s  Having introduced the deities, the empowerment is co
+[17/24] ^7-6,^7-7,^7-8,^7-9  (4 blk, 1124 src, 4356 payload) … 15.0s  Through the emanation and reabsorption that accompli
+[18/24] ^7-10,^7-11  (2 blk, 548 src, 4015 payload) … 6.9s  Then, regarding the prophecy and empowerment:
+[19/24] ^8-1,^8-2,^8-3,^8-4  (4 blk, 763 src, 4533 payload) … 10.6s  Then, as for the conferral of the secret empowerment
+[20/24] ^9-1,^9-2,^9-3,^9-4  (4 blk, 1009 src, 3777 payload) … 11.5s  Then, for the Wisdom-Gnosis Empowerment (*prajñājñān
+[21/24] ^9-5,^9-6,^9-7  (3 blk, 696 src, 4185 payload) … 12.8s  Within the *bhaga* of the Mother Prajñā,
+[22/24] ^10-1,^10-2,^10-3  (3 blk, 557 src, 3811 payload) … 7.0s  Fourth is the empowerment of the direct realization 
+[23/24] ^11-1,^11-2  (2 blk, 208 src, 2993 payload) … 9.9s  Then, regarding the four modes of conduct:
+[24/24] ^a-1  (1 blk, 108 src, 2180 payload) … 1.9s  The ritual manual for the maṇḍala of the Five Deitie
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9i_-en.md  (94/94 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9i_-en.jsonl
+calls  24 planned for 94 blocks; 94 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-1,^1-2,^1-3,^1-4
+note   28 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 10→11, ^1-6: 12→11, ^1-9: 1→6, ^2-1: 18→22, ^3-4: 17→16, ^3-12: 11→13, ^3-13: 7→8, ^3-14: 9→10, ^3-15: 17→18 …
+
+===== 2026-12-20T01:28:09 --headings
+source     : 1-SOURCES/Text/Na_3C9i_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 12.2s  The Ritual Manual for the Maṇḍala of the Five Deitie
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9i_-en.md  (15 heading(s) translated this run)

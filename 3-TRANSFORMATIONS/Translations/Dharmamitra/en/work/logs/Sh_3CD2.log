@@ -1,0 +1,87 @@
+
+===== 2026-12-20T02:05:50 blocks
+source     : 1-SOURCES/Text/Sh_3CD2.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 171 total, 0 already in ledger, 171 to do
+batching   : 52 calls for 171 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/52] ^I-1  (1 blk, 114 src, 1181 payload) … 2.8s  The Noble Dhāraṇī of the Stainless Radiance of the U
+[2/52] ^1-1,^1-2  (2 blk, 517 src, 2235 payload) … 18.4s  The Ritual for Constructing Five Stūpas, Compiled fr
+[3/52] ^1-3,^1-4  (2 blk, 922 src, 4052 payload) … 17.7s  A layperson should observe the vows of the one-day f
+[4/52] ^2-1  (1 blk, 979 src, 2675 payload) … 21.2s  Regarding the method for arranging the offerings, ap
+[5/52] ^2-2  (1 blk, 1757 src, 2940 payload) … long block, 2 parts … 15.7s  First, having arranged the offerings and assembled t
+[6/52] ^2-3  (1 blk, 3400 src, 4583 payload) … long block, 3 parts … 45.0s  Thus, after generating a mind of compassion and lovi
+[7/52] ^2-4,^2-5  (2 blk, 630 src, 2007 payload) … 5.3s  May the interior and exterior be filled and adorned 
+[8/52] ^3-1  (1 blk, 2427 src, 5227 payload) … long block, 3 parts … 28.8s  Invitation:
+[9/52] ^4-1  (1 blk, 2441 src, 3624 payload) … long block, 3 parts … 19.8s  Invoking all those who belong to the retinue of the 
+[10/52] ^4-2  (1 blk, 2856 src, 4039 payload) … long block, 3 parts … 34.8s  Śakra;
+[11/52] ^5-1,^5-2,^5-3,^5-4,^5-5  (5 blk, 1032 src, 2409 payload) … 12.0s  Praise and Prostration
+[12/52] ^6-1,^6-2,^6-3,^6-4,^6-5  (5 blk, 713 src, 4222 payload) … 5.5s  The Argha Offering for Welcoming the Stūpa
+[13/52] ^7-1,^7-2,^7-3,^7-4  (4 blk, 1029 src, 3647 payload) … 12.3s  ! marker split failed; retrying 4 blocks singly
+    ^7-1 … 1.6s  To those who belong to the retinue of the Three Jewe
+    ^7-2 … 5.5s  To the distinguished stūpas and their retinues,
+    ^7-3 … 2.4s  I offer stainless and perfect offerings,
+    ^7-4 … 6.5s  The physical remains are the *dharmakāya*, the facto
+[14/52] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6  (6 blk, 658 src, 3622 payload) … 12.0s  I request the Three Jewels and those belonging to th
+[15/52] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1089 src, 3376 payload) … 13.2s  I offer a ritual bath to the stūpa.
+[16/52] ^9-8,^9-9,^9-10,^9-11  (4 blk, 692 src, 3614 payload) … 7.7s  To the Dharmakāya of the Southern Stūpa of Jewels,
+[17/52] ^10-1,^10-2,^10-3  (3 blk, 440 src, 3241 payload) … 7.8s  The Ritual Bathing with the Five Rivers
+[18/52] ^11-1,^11-2,^11-3  (3 blk, 454 src, 3107 payload) … 14.4s  Then, wipe the body with a single piece of white cot
+[19/52] ^12-1  (1 blk, 283 src, 2805 payload) … 4.3s  Offering the Five Types of Offerings:
+[20/52] ^13-1,^13-2  (2 blk, 339 src, 3435 payload) … 7.3s  Offering Ornaments and Robes
+[21/52] ^14-1,^14-2  (2 blk, 466 src, 3571 payload) … 3.3s  Offerings of canopies,
+[22/52] ^15-1,^15-2  (2 blk, 292 src, 3948 payload) … 8.1s  The Offering of Food and Sustenance
+[23/52] ^16-1,^16-2,^16-3  (3 blk, 683 src, 4058 payload) … 7.2s  The five grains, medicines, incenses, essences,
+[24/52] ^17-1,^17-2  (2 blk, 403 src, 3704 payload) … 3.6s  May it be auspicious, warm with presence, and graced
+[25/52] ^18-1,^18-2,^18-3  (3 blk, 1095 src, 4455 payload) … 7.3s  The Prayer for the Opening of the Eyes
+[26/52] ^18-4,^18-5  (2 blk, 1117 src, 3612 payload) … 13.5s  By offering the five kinds of grain, may the harvest
+[27/52] ^18-6,^18-7,^18-8,^18-9,^18-10,^18-11,^18-12  (7 blk, 1111 src, 3990 payload) … 10.9s  ! marker split failed; retrying 7 blocks singly
+    ^18-6 … 1.4s  The precious reliquary containing the bodily remains
+    ^18-7 … 2.0s  Having made this profound aspiration with a devoted 
+    ^18-8 … 4.4s  Through the power of the great excellence of blessin
+    ^18-9 … 1.7s  Having realized selflessness through supreme wisdom,
+    ^18-10 … 1.8s  Having performed hardships for the sake of sentient 
+    ^18-11 … 2.4s  From long ago, throughout countless eons,
+    ^18-12 … 1.9s  Having brought to completion the conduct of skillful
+[28/52] ^18-13,^18-14,^18-15,^18-16,^18-17,^18-18,^18-19  (7 blk, 1117 src, 3914 payload) … 10.2s  The reliquary for the minute fragments of the physic
+[29/52] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6,^19-7,^19-8  (8 blk, 1191 src, 4048 payload) … 8.6s  Presenting Offerings
+[30/52] ^19-9,^19-10,^19-11,^19-12,^19-13,^19-14,^19-15,^19-16,^19-17  (9 blk, 1130 src, 3988 payload) … 11.3s  On the first tier are the four applications of mindf
+[31/52] ^19-18,^19-19,^19-20,^19-21,^19-22,^19-23,^19-24  (7 blk, 1158 src, 4058 payload) … 10.8s  The central pillar is the embodiment of the ten know
+[32/52] ^19-25,^19-26,^19-27,^19-28,^19-29  (5 blk, 818 src, 3724 payload) … 5.5s  With stone pillars, stairways, and makara victory ba
+[33/52] ^20-1,^20-2,^20-3  (3 blk, 884 src, 3758 payload) … 12.8s  Offering Argha to the Stūpa of the Noble Ones
+[34/52] ^20-4,^20-5,^20-6  (3 blk, 1004 src, 4779 payload) … 8.2s  The characteristics of the Mind Stūpa (Thugs kyi mch
+[35/52] ^20-7,^20-8,^20-9,^20-10  (4 blk, 1040 src, 3994 payload) … 15.7s  The natural stūpa, the body of primordial wisdom,
+[36/52] ^21-1,^21-2,^21-3,^21-4,^21-5  (5 blk, 928 src, 4312 payload) … 8.0s  Praise to the Stūpa of the Noble One
+[37/52] ^21-6,^21-7,^21-8,^21-9  (4 blk, 1025 src, 4012 payload) … 7.9s  The fourth tier of the throne is the excellence of t
+[38/52] ^21-10  (1 blk, 434 src, 3691 payload) … 3.2s  To the Great Sovereign of the Three Jewels,
+[39/52] ^22-1,^22-2  (2 blk, 523 src, 4160 payload) … 7.9s  Offerings and Praise to the Four Great Kings
+[40/52] ^22-3  (1 blk, 861 src, 3344 payload) … 11.8s  The Four Great Kings, great beings endowed with the 
+[41/52] ^23-1,^23-2,^23-3,^23-4,^23-5,^23-6,^23-7,^23-8,^23-9,^23-10  (10 blk, 1180 src, 4501 payload) … 15.3s  Praise and Offering to the Ten Guardians of the Dire
+[42/52] ^23-11,^23-12,^23-13  (3 blk, 1189 src, 3637 payload) … 11.5s  To all the assemblies of deities above,
+[43/52] ^23-14,^23-15,^23-16,^23-17  (4 blk, 541 src, 2578 payload) … 8.3s  To all those who are worthy of offerings,
+[44/52] ^24-1,^24-2  (2 blk, 544 src, 3175 payload) … 8.0s  Confession of Misdeeds
+[45/52] ^25-1,^25-2  (2 blk, 509 src, 4118 payload) … 8.2s  Rejoicing
+[46/52] ^26-1,^26-2  (2 blk, 552 src, 3370 payload) … 9.3s  Exhorting the Buddha, the Bhagavān, to Turn the Whee
+[47/52] ^27-1  (1 blk, 548 src, 3212 payload) … 3.6s  I pray that you remain and do not pass into parinirv
+[48/52] ^28-1,^28-2,^28-3  (3 blk, 547 src, 3422 payload) … 6.2s  Generating the Mind of Unsurpassed Enlightenment
+[49/52] ^29-1,^29-2  (2 blk, 568 src, 3554 payload) … 7.0s  Through the blessings of the Three Jewels,
+[50/52] ^30-1,^30-2,^30-3  (3 blk, 540 src, 3439 payload) … 5.7s  Dedicating merit to all sentient beings and the asse
+[51/52] ^31-1,^31-2,^31-3,^31-4,^31-5  (5 blk, 843 src, 3666 payload) … 6.6s  Dedicating their roots of virtue toward unsurpassed 
+[52/52] ^a-1  (1 blk, 47 src, 2762 payload) … 5.8s  This concludes the work composed by the great master
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD2-en.md  (171/171 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD2-en.jsonl
+calls  52 planned for 171 blocks; 171 blocks translated
+note   2 batch(es) fell back to one-block calls: ^7-1,^7-2,^7-3,^7-4; ^18-6,^18-7,^18-8,^18-9,^18-10,^18-11,^18-12
+note   30 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→3, ^2-1: 1→3, ^2-2: 1→13, ^2-3: 1→30, ^3-1: 1→9, ^4-1: 1→11, ^4-2: 1→133, ^6-1: 1→6, ^7-1: 1→2, ^8-4: 1→2 …
+
+===== 2026-12-20T02:15:59 --headings
+source     : 1-SOURCES/Text/Sh_3CD2.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 35 total, 0 already in ledger, 35 to do
+batching   : 2 call(s) for 35 heading(s)
+[1/2] 20 heading(s) ^0… 17.1s  The Ritual for Reciting the *Ārya-sarvato-mukha-prav
+[2/2] 15 heading(s) ^19-0… 7.9s  Presenting Offerings
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD2-en.md  (35 heading(s) translated this run)

@@ -1,0 +1,45 @@
+
+===== 2026-12-19T17:18:58 blocks
+source     : 1-SOURCES/Text/At_3CFb_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 112 total, 0 already in ledger, 112 to do
+batching   : 23 calls for 112 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/23] ^I-1,^I-2  (2 blk, 177 src, 1332 payload) … 4.0s  In the language of India:
+[2/23] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1187 src, 2945 payload) … 18.8s  To Heruka and Nairātmyā,
+[3/23] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (7 blk, 1181 src, 3465 payload) … 21.0s  In the southwest is red-colored Caṇḍālī;
+[4/23] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (7 blk, 1086 src, 3592 payload) … 11.6s  All phenomena grasped through verbal expression
+[5/23] ^1-24,^1-25,^1-26,^1-27,^1-28  (5 blk, 1085 src, 3928 payload) … 36.8s  The Dharma wheel, deer, and parasol,
+[6/23] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34  (6 blk, 1149 src, 4274 payload) … 25.4s  Out of compassion to protect those possessed by atta
+[7/23] ^1-35,^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42  (8 blk, 1103 src, 4083 payload) … 21.6s  In the south, atop Indra, is the red [Caurī];
+[8/23] ^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49  (7 blk, 1082 src, 3876 payload) … 22.0s  The body, speech, and mind dwelling in the intermedi
+[9/23] ^1-50,^1-51,^1-52,^1-53,^1-54  (5 blk, 1063 src, 3506 payload) … 21.4s  The upper face is smoke-colored, with bared fangs.
+[10/23] ^1-55  (1 blk, 239 src, 2945 payload) … 5.7s  When those [deities] are clear, meditate on their re
+[11/23] ^2-1  (1 blk, 294 src, 3104 payload) … 7.0s  Then, perform the blessing of the sense bases (*āyat
+[12/23] ^3-1,^3-2,^3-3  (3 blk, 737 src, 4027 payload) … 23.2s  The body, speech, and mind are also blessed;
+[13/23] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 921 src, 4259 payload) … 18.6s  Now, one should taste the nectar (*amṛta*).
+[14/23] ^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (7 blk, 1176 src, 3923 payload) … 22.0s  With these clearly and firmly visualized,
+[15/23] ^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19  (7 blk, 1058 src, 3635 payload) … 56.3s  At the heart, there are eight channel-petals.
+[16/23] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (6 blk, 1157 src, 4114 payload) … 27.9s  If you become weary or fatigued while training the m
+[17/23] ^4-26,^4-27,^4-28,^4-29,^4-30  (5 blk, 1098 src, 3085 payload) … 29.1s  To accumulate the two collections and to gather thos
+[18/23] ^4-31,^4-32,^4-33,^4-34,^4-35  (5 blk, 1122 src, 4241 payload) … 35.8s  Below, within the source of phenomena (*dharmodaya*)
+[19/23] ^4-36,^4-37,^4-38,^4-39,^4-40  (5 blk, 1163 src, 3789 payload) … 31.7s  *Kola iriṭṭhi apollā*
+[20/23] ^4-41,^4-42,^4-43,^4-44  (4 blk, 1149 src, 3992 payload) … 40.4s  Even the purity of the post-meditative state
+[21/23] ^4-45,^4-46,^4-47,^4-48,^4-49  (5 blk, 694 src, 4225 payload) … 7.9s  Through the purity of the aggregates, there are Gaur
+[22/23] ^a-1  (1 blk, 62 src, 1983 payload) … 11.3s  This concludes the work composed by the great master
+[23/23] ^a-2  (1 blk, 91 src, 1849 payload) … 1.9s  Translated and edited by the Indian preceptor and pa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFb_-en.md  (112/112 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFb_-en.jsonl
+calls  23 planned for 112 blocks; 112 blocks translated
+note   19 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→5, ^1-13: 6→7, ^1-14: 6→5, ^1-21: 4→5, ^1-30: 3→4, ^1-55: 8→6, ^2-1: 10→12, ^4-11: 4→3, ^4-20: 10→11 …
+
+===== 2026-12-19T17:27:20 --headings
+source     : 1-SOURCES/Text/At_3CFb_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 4.7s  The Jewel Lamp: A Sādhana of Hevajra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFb_-en.md  (9 heading(s) translated this run)

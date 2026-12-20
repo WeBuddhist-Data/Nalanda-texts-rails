@@ -1,0 +1,26 @@
+
+===== 2026-12-20T00:06:31 blocks
+source     : 1-SOURCES/Text/Na_3C9T.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 4 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 130 src, 1270 payload) … 2.0s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 688 src, 2339 payload) … 6.9s  From the state of meditating on emptiness according 
+[3/4] ^2-1  (1 blk, 427 src, 3391 payload) … 8.8s  Its mantra is as follows:
+[4/4] ^3-1,^3-2,^3-3,^3-4  (4 blk, 520 src, 3435 payload) … 10.5s  In this regard, the ritual application is as follows
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9T-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9T-en.jsonl
+calls  4 planned for 10 blocks; 10 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 1→3, ^2-1: 1→15, ^3-1: 1→3, ^3-4: 1→2
+
+===== 2026-12-20T00:07:00 --headings
+source     : 1-SOURCES/Text/Na_3C9T.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.5s  The Sādhana of Glorious Mahākāla
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9T-en.md  (5 heading(s) translated this run)

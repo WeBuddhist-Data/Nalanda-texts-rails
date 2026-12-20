@@ -1,0 +1,542 @@
+
+===== 2026-12-20T02:13:51 blocks
+source     : 1-SOURCES/Text/Sh_3CCt_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1424 total, 0 already in ledger, 1424 to do
+batching   : 424 calls for 1424 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/424] ^6-1  (1 blk, 122 src, 1064 payload) … 4.7s  The explanation of thoroughly abandoning fruitless c
+[2/424] ^6-2  (1 blk, 1343 src, 2762 payload) … 8.1s  These twelve forms of mindfulness serve to abandon f
+[3/424] ^6-3,^6-4  (2 blk, 872 src, 2124 payload) … 9.0s  That mindfulness also arises from profound reverence
+[4/424] ^6-5  (1 blk, 494 src, 3745 payload) … 10.0s  What is the greatness of that peace? It is the capac
+[5/424] ^6-6  (1 blk, 838 src, 3077 payload) … 6.0s  Impelled by that great compassion, one brings to ful
+[6/424] ^6-7,^6-8,^6-9  (3 blk, 1081 src, 4440 payload) … 15.0s  Therefore, in the *Ugraparipṛcchā-sūtra*, it is said
+[7/424] ^6-10,^6-11,^6-12,^6-13  (4 blk, 1063 src, 3908 payload) … 12.0s  Applying [the principle] in the same way:
+[8/424] ^6-14,^6-15,^6-16,^6-17,^6-18  (5 blk, 1002 src, 4119 payload) … 10.2s  Ethical discipline and meditative concentration mutu
+[9/424] ^6-19,^6-20,^6-21  (3 blk, 1002 src, 3648 payload) … 10.0s  ! marker split failed; retrying 3 blocks singly
+    ^6-19 … 7.6s  Therefore, I must thoroughly grasp my own mind, thor
+    ^6-20 … 1.5s  Also, from the *Ārya-Gandavyūha-sūtra*:
+    ^6-21 … 3.8s  Applying it in the same way:
+[10/424] ^6-22  (1 blk, 2255 src, 5713 payload) … long block, 3 parts … 13.9s  Likewise, from that same source:
+[11/424] ^6-23,^6-24,^6-25,^6-26,^6-27  (5 blk, 1116 src, 2368 payload) … 10.5s  ! marker split failed; retrying 5 blocks singly
+    ^6-23 … 7.9s  From the words “Thus it is said,” up to:
+    ^6-24 … 1.7s  Therefore, it is established that the very purificat
+    ^6-25 … 6.4s  One who possesses an unwavering mind,
+    ^6-26 … 5.5s  Even though one is a beginner, one possesses patienc
+    ^6-27 … 1.7s  By being entirely free from agitation, gentle,
+[12/424] ^6-28,^6-29,^6-30,^6-31,^6-32  (5 blk, 835 src, 3818 payload) … 13.4s  It is as follows:
+[13/424] ^6-33,^6-34,^6-35  (3 blk, 1176 src, 3428 payload) … 16.1s  ! marker split failed; retrying 3 blocks singly
+    ^6-33 … 17.4s  As it is said:
+    ^6-34 … 2.2s  Therefore, the *Dharmasaṃgīti-sūtra* also teaches: "
+    ^6-35 … 6.8s  Thus, whether in a secluded or non-secluded place, o
+[14/424] ^6-36,^6-37  (2 blk, 694 src, 3667 payload) … 13.3s  This ritual of showing respect and exercising restra
+[15/424] ^6-38,^6-39  (2 blk, 1064 src, 4189 payload) … 10.4s  ! marker split failed; retrying 2 blocks singly
+    ^6-38 … 8.4s  Fascicle Six
+    ^6-39 … 2.9s  Also, from the *Āryatathāgataguhyasūtra*:
+[16/424] ^6-40,^6-41  (2 blk, 821 src, 3083 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.9s  Also, from the *Āryadaśabhūmika-sūtra*:
+[17/424] ^6-42,^6-43,^6-44,^6-45  (4 blk, 1180 src, 4370 payload) … 16.4s  From the *Dharmasaṃgīti-sūtra*:
+[18/424] ^6-46,^6-47,^6-48,^6-49  (4 blk, 999 src, 3992 payload) … 8.9s  Regarding the reality that is free from faults,
+[19/424] ^6-50,^6-51  (2 blk, 1094 src, 4618 payload) … 13.9s  ! marker split failed; retrying 2 blocks singly
+    ^6-50 … 8.4s  From the *Noble Sūtra of the Heap of Jewels*:
+    ^6-51 … 11.6s  One should collect alms in successive order. One sho
+[20/424] ^6-52,^6-53  (2 blk, 984 src, 3491 payload) … 15.7s  One should generate a mind of loving-kindness and co
+[21/424] ^6-54,^6-55  (2 blk, 1026 src, 4603 payload) … 13.9s  Apply the same principle accordingly:
+[22/424] ^6-56,^6-57  (2 blk, 974 src, 4750 payload) … 10.0s  Why is that?
+[23/424] ^6-58,^6-59  (2 blk, 1197 src, 4674 payload) … 22.9s  Apply the same principle accordingly:
+[24/424] ^6-60,^6-61  (2 blk, 851 src, 3555 payload) … 12.7s  The same should be applied accordingly: in whichever
+[25/424] ^6-62,^6-63,^6-64,^6-65,^6-66,^6-67,^6-68  (7 blk, 1105 src, 4372 payload) … 7.0s  Without any mental distress, with a completely pure 
+[26/424] ^6-69,^6-70,^6-71,^6-72,^6-73,^6-74,^6-75,^6-76,^6-77,^6-78  (10 blk, 1179 src, 3279 payload) … 10.7s  Whoever transgresses the words of the Sage
+[27/424] ^6-79,^6-80,^6-81,^6-82,^6-83,^6-84,^6-85,^6-86  (8 blk, 966 src, 3172 payload) … 7.4s  Just as attachment acts as an obstacle to liberation
+[28/424] ^6-87,^6-88  (2 blk, 1042 src, 3477 payload) … 12.2s  From the *Āryaratnamegha-sūtra*:
+[29/424] ^6-89  (1 blk, 582 src, 2750 payload) … 12.6s  Also, from the *Āryaratnamegha-sūtra*:
+[30/424] ^6-90  (1 blk, 840 src, 4405 payload) … 5.0s  The application of the use of clothing is taught in 
+[31/424] ^6-91,^6-92  (2 blk, 1185 src, 4365 payload) … 10.7s  Regarding the punishment for this, the *Ratnarāśi-sū
+[32/424] ^6-93,^6-94,^6-95,^6-96  (4 blk, 764 src, 3229 payload) … 7.4s  Furthermore, from that same [text]:
+[33/424] ^6-97,^6-98  (2 blk, 1117 src, 3354 payload) … 7.4s  ! marker split failed; retrying 2 blocks singly
+    ^6-97 … 5.8s  Thus it is said. Furthermore, in the *Āryaratnarāśis
+    ^6-98 … 6.3s  “Kāśyapa, I permit two kinds of monks to enjoy what 
+[34/424] ^6-99,^6-100  (2 blk, 860 src, 3451 payload) … 7.7s  Why is that?
+[35/424] ^6-101,^6-102  (2 blk, 1128 src, 4383 payload) … 7.0s  Regarding the word "and so forth" (*ādi*), one shoul
+[36/424] ^6-103,^6-104,^6-105  (3 blk, 900 src, 3843 payload) … 5.7s  If one is afflicted by illness, one should drink med
+[37/424] ^6-106,^6-107  (2 blk, 887 src, 4684 payload) … 7.2s  ! marker split failed; retrying 2 blocks singly
+    ^6-106 … 4.6s  Thus it was said.
+    ^6-107 … 3.4s  In this regard, if one recites the mantras with addi
+[38/424] ^6-108,^6-109  (2 blk, 869 src, 4539 payload) … 15.3s  ! marker split failed; retrying 2 blocks singly
+    ^6-108 … 4.2s  Alternatively, one should provide protection with th
+    ^6-109 … 8.8s  Alternatively, all of these should be performed with
+[39/424] ^6-110,^6-111  (2 blk, 745 src, 4086 payload) … 7.3s  The method for neutralizing poison is as follows:
+[40/424] ^6-112,^6-113  (2 blk, 1007 src, 4743 payload) … 14.7s  It is as follows:
+[41/424] ^6-114,^6-115,^6-116,^6-117  (4 blk, 867 src, 4592 payload) … 18.6s  Padmākramasi | Parākramasi | Aparākramasi | Udakrama
+[42/424] ^6-118,^6-119  (2 blk, 775 src, 3211 payload) … 28.0s  Homage to the goddess Mārīcī!
+[43/424] ^6-120,^6-121,^6-122  (3 blk, 1160 src, 4682 payload) … 16.8s  "If one enjoys [resources] out of craving for onesel
+[44/424] ^6-123  (1 blk, 205 src, 3123 payload) … 5.2s  Thus, the teaching that protecting the body is for t
+[45/424] ^7-1,^7-2,^7-3  (3 blk, 1047 src, 4717 payload) … 17.3s  Thus, for the time being, one should understand how 
+[46/424] ^7-4,^7-5  (2 blk, 772 src, 4384 payload) … 24.5s  ! marker split failed; retrying 2 blocks singly
+    ^7-4 … 11.4s  With this in mind, it is also taught in the *Bodhisa
+    ^7-5 … 8.9s  Śāriputra, if a lay bodhisattva were to fill as many
+[47/424] ^7-6,^7-7  (2 blk, 1073 src, 4165 payload) … 28.2s  Apply [the following] in the same manner:
+[48/424] ^7-8,^7-9  (2 blk, 856 src, 2860 payload) … 23.5s  Regarding the refutation of non-renunciation:
+[49/424] ^7-10,^7-11  (2 blk, 1120 src, 4432 payload) … 16.1s  As it is said in the *Dharmasaṃgīti-sūtra*:
+[50/424] ^7-12,^7-13  (2 blk, 1110 src, 3084 payload) … 23.9s  This training of the bodhisattvas is as taught by th
+[51/424] ^7-14  (1 blk, 660 src, 4262 payload) … 19.7s  From the *Sūtra of the Miraculous Manifestation of T
+[52/424] ^7-15  (1 blk, 690 src, 3479 payload) … 18.2s  The protection of merit shall now be explained:
+[53/424] ^7-16  (1 blk, 627 src, 3425 payload) … 21.5s  Applying [the same principle] accordingly: a bodhisa
+[54/424] ^7-17,^7-18  (2 blk, 1048 src, 4048 payload) … 19.1s  Applying [the same logic] accordingly:
+[55/424] ^7-19,^7-20,^7-21  (3 blk, 1034 src, 2802 payload) … 22.4s  Furthermore, one who wishes to protect their merit
+[56/424] ^7-22,^7-23  (2 blk, 812 src, 2959 payload) … 10.8s  What are the four? They are as follows:
+[57/424] ^7-24,^7-25,^7-26  (3 blk, 996 src, 4598 payload) … 13.9s  The Blessed One has stated that the roots of virtue 
+[58/424] ^7-27  (1 blk, 729 src, 4255 payload) … 18.7s  How, then, should gains and honors be accepted? As i
+[59/424] ^7-28  (1 blk, 986 src, 4069 payload) … 13.5s  Likewise, from that same source:
+[60/424] ^7-29  (1 blk, 1030 src, 4388 payload) … 17.8s  Furthermore, it is said:
+[61/424] ^7-30,^7-31  (2 blk, 1149 src, 4911 payload) … 20.0s  ! marker split failed; retrying 2 blocks singly
+    ^7-30 … 14.1s  Fascicle Seven.
+    ^7-31 … 8.4s  Furthermore, from that same [text]: “Bhagavān, it is
+[62/424] ^7-32,^7-33  (2 blk, 1107 src, 3911 payload) … 24.1s  Also, from the *Noble Chapter on the Supramundane*:
+[63/424] ^7-34  (1 blk, 233 src, 3772 payload) … 18.4s  "This is the Dharma; this is the Vinaya; this is the
+[64/424] ^7-35  (1 blk, 1185 src, 2830 payload) … 22.6s  Desiring and cherishing high seats, seeking teaching
+[65/424] ^7-36,^7-37,^7-38,^7-39  (4 blk, 842 src, 2094 payload) … 19.2s  “O Sons of the Conqueror, it is said that once Bodhi
+[66/424] ^7-40,^7-41,^7-42  (3 blk, 1140 src, 3952 payload) … 23.7s  Therefore, the *Ratnatālā-dhāraṇī* also states:
+[67/424] ^7-43  (1 blk, 461 src, 3242 payload) … 7.6s  It is also taught in the *Āryagaṇḍavyūhasūtra*:
+[68/424] ^7-44  (1 blk, 931 src, 3752 payload) … 5.5s  "Noble son, it is like this:
+[69/424] ^7-45,^7-46,^7-47  (3 blk, 954 src, 4426 payload) … 11.9s  If there is no other such means, when approaching or
+[70/424] ^7-48,^7-49,^7-50,^7-51,^7-52,^7-53,^7-54,^7-55  (8 blk, 1176 src, 4742 payload) … 26.7s  Then the Venerable Ānanda washed the robes of that s
+[71/424] ^7-56,^7-57,^7-58,^7-59,^7-60,^7-61,^7-62,^7-63  (8 blk, 1186 src, 3615 payload) … 12.1s  Those through whose happiness the Sages are pleased,
+[72/424] ^7-64,^7-65,^7-66,^7-67,^7-68,^7-69,^7-70,^7-71,^7-72  (9 blk, 979 src, 3347 payload) … 17.4s  In this way, the guardians of hell
+[73/424] ^7-73,^7-74  (2 blk, 1055 src, 3120 payload) … 10.8s  Therefore, one should always abandon pride toward su
+[74/424] ^7-75,^7-76  (2 blk, 478 src, 4219 payload) … 5.3s  The summary of protecting merit is as follows: it is
+[75/424] ^8-1,^8-2,^8-3,^8-4  (4 blk, 1183 src, 4451 payload) … 9.7s  The protection of the three, beginning with the body
+[76/424] ^8-5  (1 blk, 1090 src, 4525 payload) … 18.4s  Śāntamati, it is like this: for example, the king of
+[77/424] ^8-6,^8-7,^8-8  (3 blk, 1167 src, 4993 payload) … 14.4s  Just as when a crop is covered by weeds,
+[78/424] ^8-9,^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17  (9 blk, 1116 src, 4956 payload) … 19.2s  Regarding that, how should one cultivate the practic
+[79/424] ^8-18,^8-19,^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26  (9 blk, 1088 src, 3430 payload) … 15.9s  At times of destitution and decline,
+[80/424] ^8-27,^8-28,^8-29,^8-30,^8-31,^8-32,^8-33,^8-34  (8 blk, 1120 src, 3358 payload) … 17.4s  In the worlds of the ten directions,
+[81/424] ^8-35,^8-36,^8-37,^8-38,^8-39,^8-40,^8-41,^8-42,^8-43  (9 blk, 1114 src, 3735 payload) … 14.8s  With your enlightened intent, O Buddhas,
+[82/424] ^8-44,^8-45,^8-46,^8-47,^8-48,^8-49,^8-50  (7 blk, 1071 src, 3319 payload) … 16.1s  Having abandoned the ten non-virtuous actions,
+[83/424] ^8-51,^8-52  (2 blk, 823 src, 3694 payload) … 12.6s  ! marker split failed; retrying 2 blocks singly
+    ^8-51 … 17.6s  Thus it was said.
+    ^8-52 … 3.9s  Why is that? Upāli, it is because hatred causes one 
+[84/424] ^8-53,^8-54  (2 blk, 969 src, 4216 payload) … 9.8s  What is the underlying intention here?
+[85/424] ^8-55,^8-56,^8-57  (3 blk, 644 src, 4384 payload) … 4.9s  Noble son, in the same way, it is said: “Even when a
+[86/424] ^8-58,^8-59,^8-60,^8-61,^8-62  (5 blk, 988 src, 4007 payload) … 6.3s  If one asks, “What fault is there in becoming angry 
+[87/424] ^8-63  (1 blk, 937 src, 3088 payload) … 13.9s  As it is said in the *Candrapradīpa-sūtra*:
+[88/424] ^8-64,^8-65  (2 blk, 750 src, 4321 payload) … 7.5s  In the world, when parents see their son being impal
+[89/424] ^8-66  (1 blk, 677 src, 3757 payload) … 8.6s  Is it possible for desire to create an obstacle for 
+[90/424] ^8-67  (1 blk, 676 src, 3235 payload) … 5.2s  Apply [the following] in the same manner:
+[91/424] ^8-68  (1 blk, 771 src, 3392 payload) … 13.0s  Furthermore, from that same source:
+[92/424] ^8-69,^8-70,^8-71,^8-72,^8-73  (5 blk, 945 src, 4016 payload) … 13.9s  ! marker split failed; retrying 5 blocks singly
+    ^8-69 … 6.4s  This is also made clear in the *Ratnamegha-sūtra*, b
+    ^8-70 … 10.6s  As for making these joyful aspirations again and aga
+    ^8-71 … 2.9s  That which causes other sentient beings to go to hel
+    ^8-72 … 2.0s  Apply [the same] in the same way.
+    ^8-73 … 10.4s  Whoever gives rise to anger toward the Bodhisattvas—
+[93/424] ^8-74,^8-75  (2 blk, 603 src, 2804 payload) … 6.5s  ! marker split failed; retrying 2 blocks singly
+    ^8-74 … 9.4s  Thus it was said. In that way, if there is no other 
+    ^8-75 … 3.2s  Thus, this has been mentioned incidentally and shall
+[94/424] ^8-76,^8-77,^8-78,^8-79  (4 blk, 1149 src, 4496 payload) … 11.2s  Applying it in the same manner:
+[95/424] ^8-80,^8-81,^8-82  (3 blk, 945 src, 3403 payload) … 6.9s  Homage to Śūradatta.
+[96/424] ^8-83  (1 blk, 1161 src, 4095 payload) … 20.5s  May all those Buddhas, the Blessed Ones, the Tathāga
+[97/424] ^8-84,^8-85,^8-86  (3 blk, 1181 src, 2433 payload) … 20.3s  May those Buddhas, the Blessed Ones, turn their atte
+[98/424] ^8-87,^8-88,^8-89,^8-90  (4 blk, 1014 src, 2880 payload) … 11.7s  Those bodhisattvas who possess the power of compassi
+[99/424] ^8-91,^8-92  (2 blk, 757 src, 4053 payload) … 5.4s  The practice of the remedial applications shall now 
+[100/424] ^8-93  (1 blk, 604 src, 3708 payload) … 10.2s  It is as follows:
+[101/424] ^8-94,^8-95  (2 blk, 1099 src, 4434 payload) … 9.8s  It is as follows: Among all forms of covetousness, t
+[102/424] ^8-96,^8-97,^8-98  (3 blk, 1181 src, 3177 payload) … 15.0s  Also, from the *Trisamayarāja*:
+[103/424] ^8-99,^8-100  (2 blk, 1130 src, 4124 payload) … 12.2s  In the same way, the sins of those who have committe
+[104/424] ^8-101  (1 blk, 1006 src, 3857 payload) … 15.0s  Also, from the *Sūtra of the Medicine Guru, King of 
+[105/424] ^8-102  (1 blk, 526 src, 4004 payload) … 3.8s  Then the Blessed One addressed the venerable Ānanda:
+[106/424] ^8-103,^8-104  (2 blk, 1132 src, 3590 payload) … 8.8s  Why is that? Because the Tathāgatas possess no impur
+[107/424] ^8-105  (1 blk, 1429 src, 5054 payload) … 19.1s  Furthermore, from that same [text]: "Any sons or dau
+[108/424] ^8-106,^8-107,^8-108,^8-109  (4 blk, 1053 src, 2305 payload) … 6.7s  ! marker split failed; retrying 4 blocks singly
+    ^8-106 … 2.1s  Fascicle Eight.
+    ^8-107 … 13.3s  To Jñānottara, Prabhāketu,
+    ^8-108 … 2.1s  It is said: "Whoever upholds the names of these bodh
+    ^8-109 … 18.4s  Now, the power of turning away from faults will be e
+[109/424] ^8-110,^8-111,^8-112,^8-113,^8-114,^8-115  (6 blk, 1123 src, 4767 payload) … 22.0s  Furthermore, noble son, any bodhisattva mahāsattva w
+[110/424] ^8-116,^8-117  (2 blk, 521 src, 2828 payload) … 6.5s  ! marker split failed; retrying 2 blocks singly
+    ^8-116 … 6.7s  Thus it was said. Likewise, one should recite [the v
+    ^8-117 … 10.6s  Apply this in the same manner:
+[111/424] ^8-118  (1 blk, 1177 src, 3958 payload) … 21.5s  In the same way, a single drop of the mercury-like e
+[112/424] ^8-119,^8-120  (2 blk, 1066 src, 2318 payload) … 15.4s  ! marker split failed; retrying 2 blocks singly
+    ^8-119 … 9.4s  It is also stated in the *Noble Inquiry of Upāli*:
+    ^8-120 … 5.8s  Even if a downfall occurs in the afternoon, if one r
+[113/424] ^8-121,^8-122,^8-123  (3 blk, 358 src, 4143 payload) … 9.1s  In that regard, if a bodhisattva experiences an outb
+[114/424] ^9-1  (1 blk, 814 src, 2929 payload) … 13.9s  Therefore, by guarding against the continuous arisin
+[115/424] ^9-2,^9-3,^9-4  (3 blk, 693 src, 4328 payload) … 9.8s  Regarding patience (*kṣānti*), the *Dharmasaṃgīti-sū
+[116/424] ^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (6 blk, 1188 src, 4210 payload) … 12.7s  Also, from the *Ārya-Ugraparipṛcchā*:
+[117/424] ^9-11  (1 blk, 316 src, 2569 payload) … 10.0s  Also, from the *Ārya-Gandavyūha*:
+[118/424] ^9-12  (1 blk, 1120 src, 3787 payload) … 13.7s  Once one becomes habituated, there is not the slight
+[119/424] ^9-13,^9-14  (2 blk, 385 src, 1637 payload) … 6.2s  In that regard, if one first habituates oneself to m
+[120/424] ^9-15  (1 blk, 1490 src, 3639 payload) … 25.1s  From the *Pitāputrasamāgama-sūtra* (The Sūtra of the
+[121/424] ^9-16  (1 blk, 1059 src, 2117 payload) … 13.2s  Why is that? Because when that bodhisattva mahāsattv
+[122/424] ^9-17  (1 blk, 420 src, 3777 payload) … 17.8s  It is said: “This application brings all forms of ge
+[123/424] ^9-18  (1 blk, 2543 src, 4586 payload) … long block, 3 parts … 55.3s  It is also taught in the *Āryākṣayamatinirdeśasūtra*
+[124/424] ^9-19,^9-20  (2 blk, 443 src, 1695 payload) … 6.5s  Regarding the bodhisattvas who have trained in this,
+[125/424] ^9-21  (1 blk, 1783 src, 4006 payload) … long block, 2 parts … 23.4s  The *Ārya-sāgaramati-paripṛcchā-sūtra* also teaches 
+[126/424] ^9-22  (1 blk, 496 src, 1554 payload) … 14.4s  For instance, this Mahāyāna sūtra is a vehicle that 
+[127/424] ^9-23  (1 blk, 730 src, 2922 payload) … 21.5s  Applying it in the same way:
+[128/424] ^9-24,^9-25  (2 blk, 947 src, 4011 payload) … 11.9s  Why is that?
+[129/424] ^9-26,^9-27  (2 blk, 1028 src, 4516 payload) … 20.5s  Applying it in the same way:
+[130/424] ^9-28,^9-29  (2 blk, 1121 src, 4935 payload) … 24.6s  The diligence by which one does not abandon the aspi
+[131/424] ^9-30,^9-31,^9-32  (3 blk, 1171 src, 3542 payload) … 9.7s  Applying it in the same way:
+[132/424] ^9-33,^9-34,^9-35  (3 blk, 805 src, 4332 payload) … 7.2s  Why is that?
+[133/424] ^10-1,^10-2,^10-3,^10-4  (4 blk, 553 src, 3776 payload) … 3.3s  Thus, having established oneself in patience, one sh
+[134/424] ^10-5  (1 blk, 781 src, 3032 payload) … 10.6s  Furthermore, having extensively recounted the Jātaka
+[135/424] ^10-6  (1 blk, 621 src, 4251 payload) … 11.2s  Apply [the following] in the same manner:
+[136/424] ^10-7  (1 blk, 2861 src, 5391 payload) … long block, 3 parts … 46.9s  What are the aspects of learning that are praised in
+[137/424] ^10-8  (1 blk, 1664 src, 2722 payload) … long block, 2 parts … 27.5s  Furthermore, it is said in that same [text]:
+[138/424] ^10-9,^10-10,^10-11,^10-12,^10-13,^10-14,^10-15  (7 blk, 1062 src, 2314 payload) … 12.1s  If one asks, “What should be heard?” the Blessed One
+[139/424] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9  (9 blk, 1111 src, 3204 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.9s  Thus, in accordance with the *Ugraparipṛcchā*, one s
+[140/424] ^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16,^11-17  (8 blk, 1096 src, 3357 payload) … 16.6s  If one dwells in a secluded place out of attachment 
+[141/424] ^11-18,^11-19,^11-20,^11-21,^11-22,^11-23,^11-24,^11-25,^11-26,^11-27  (10 blk, 1097 src, 3323 payload) … 13.7s  Those who have nothing whatsoever to which they clin
+[142/424] ^11-28,^11-29,^11-30,^11-31,^11-32,^11-33,^11-34  (7 blk, 1141 src, 3069 payload) … 18.2s  Abandoning delight in villages and cities,
+[143/424] ^11-35,^11-36,^11-37  (3 blk, 1077 src, 3484 payload) … 10.5s  If one who possesses learning, having found this per
+[144/424] ^11-38  (1 blk, 263 src, 3521 payload) … 2.9s  Dwelling in those places, he should recite three tim
+[145/424] ^11-39  (1 blk, 1080 src, 3979 payload) … 12.0s  If a king, a minister, or anyone else—whether a brah
+[146/424] ^11-40  (1 blk, 509 src, 4131 payload) … 7.3s  Fascicle Nine.
+[147/424] ^11-41  (1 blk, 2064 src, 4367 payload) … long block, 2 parts … 26.0s  Applying [the same logic] accordingly:
+[148/424] ^11-42,^11-43,^11-44  (3 blk, 1018 src, 2270 payload) … 13.2s  Apply the same principle accordingly:
+[149/424] ^11-45  (1 blk, 765 src, 4017 payload) … 8.7s  Applying [the same principle] accordingly:
+[150/424] ^11-46,^11-47,^11-48  (3 blk, 1045 src, 4787 payload) … 13.3s  Householder, it is like this: for example, although 
+[151/424] ^11-49,^11-50  (2 blk, 1135 src, 4908 payload) … 12.8s  Apply [the following] in the same manner:
+[152/424] ^11-51,^11-52  (2 blk, 700 src, 3992 payload) … 14.5s  Why is that?
+[153/424] ^11-53,^11-54  (2 blk, 857 src, 3842 payload) … 8.6s  Also, from the *Āryaratnarāśisūtra*:
+[154/424] ^11-55,^11-56  (2 blk, 970 src, 4324 payload) … 9.9s  If deities who have previously seen a Buddha should 
+[155/424] ^11-57,^11-58  (2 blk, 1102 src, 4801 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+82.1s  It is further said:
+[156/424] ^12-1,^12-2  (2 blk, 952 src, 4789 payload) … 10.2s  Thus, having dwelt in the wilderness, one should app
+[157/424] ^12-3  (1 blk, 746 src, 4302 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.2s  Likewise, when hearing sounds with the ear, smelling
+[158/424] ^12-4,^12-5,^12-6,^12-7,^12-8,^12-9  (6 blk, 1177 src, 4344 payload) … 11.7s  Applying it in the same way:
+[159/424] ^12-10,^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17  (8 blk, 1148 src, 3009 payload) … 10.6s  This is not true, being like an illusion.
+[160/424] ^12-18,^12-19,^12-20,^12-21,^12-22,^12-23,^12-24  (7 blk, 1109 src, 3766 payload) … 10.1s  The qualities of sensory desire are fraught with dan
+[161/424] ^12-25,^12-26,^12-27,^12-28,^12-29,^12-30,^12-31  (7 blk, 1105 src, 3735 payload) … 16.0s  ! marker split failed; retrying 7 blocks singly
+    ^12-25 … 14.2s  Just as people delight in a tree
+    ^12-26 … 5.1s  When one possesses wealth and a supreme form, like a
+    ^12-27 … 6.4s  When one is aged by old age and their vitality has f
+    ^12-28 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+100.9s  The multitudes of women and men are withered by old 
+    ^12-29 … 9.2s  Old age makes a beautiful form unattractive;
+    ^12-30 … 2.4s  Harassed by hundreds of diseases and the dense suffe
+    ^12-31 … 3.0s  For example, in late winter, fierce winds and heavy 
+[162/424] ^12-32,^12-33,^12-34,^12-35,^12-36  (5 blk, 649 src, 3288 payload) … 5.2s  Wealth, grain, and great riches are ultimately exhau
+[163/424] ^12-37,^12-38  (2 blk, 981 src, 3267 payload) … 9.3s  Also, from the *Sūtra of Advice to the King* (*Rājāv
+[164/424] ^12-39  (1 blk, 216 src, 3788 payload) … 3.0s  Great King, it is like this:
+[165/424] ^12-40  (1 blk, 1468 src, 3888 payload) … 8.2s  Great King, in the same way, when one is impaled by 
+[166/424] ^12-41  (1 blk, 106 src, 1164 payload) … 2.2s  Great King, at that time, in those days, the Dharma 
+[167/424] ^12-42  (1 blk, 2128 src, 3498 payload) … long block, 2 parts … 17.6s  Great King, it is like this: for example, fire for o
+[168/424] ^12-43,^12-44,^12-45,^12-46  (4 blk, 1057 src, 2309 payload) … 5.9s  Great King, at that time and at that moment, the Dha
+[169/424] ^12-47,^12-48,^12-49,^12-50,^12-51  (5 blk, 1142 src, 4638 payload) … 7.7s  Therefore, Great King, you should view [all things] 
+[170/424] ^12-52,^12-53  (2 blk, 1042 src, 4155 payload) … 8.5s  Great King, although you dwell thus among women, wit
+[171/424] ^12-54  (1 blk, 1264 src, 4772 payload) … 8.4s  Great King, furthermore, you may ride upon the neck 
+[172/424] ^12-55,^12-56,^12-57,^12-58  (4 blk, 646 src, 1898 payload) … 6.5s  “Great King, in that way, the bodies of all sentient
+[173/424] ^12-59,^12-60  (2 blk, 1016 src, 3607 payload) … 6.6s  Furthermore, what is the meditation on the unattract
+[174/424] ^12-61  (1 blk, 1093 src, 4612 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+104.1s  Subhūti, in the same way, when a bodhisattva mahāsat
+[175/424] ^12-62,^12-63,^12-64  (3 blk, 1080 src, 4771 payload) … 8.4s  Applying it in the same way:
+[176/424] ^12-65,^12-66,^12-67,^12-68  (4 blk, 942 src, 3476 payload) … 8.0s  Furthermore, whenever one sees in a charnel ground a
+[177/424] ^12-69,^12-70,^12-71,^12-72  (4 blk, 1042 src, 4379 payload) … 11.9s  Furthermore, Subhūti, when a bodhisattva mahāsattva 
+[178/424] ^12-73,^12-74  (2 blk, 547 src, 3815 payload) … 5.0s  Furthermore, there is [loving-kindness] focused on t
+[179/424] ^12-75  (1 blk, 1487 src, 4959 payload) … 7.7s  This application does not apply to focusing on the B
+[180/424] ^12-76,^12-77  (2 blk, 1192 src, 2444 payload) … 7.8s  In this way, having dedicated those roots of virtue 
+[181/424] ^12-78,^12-79  (2 blk, 973 src, 3209 payload) … 7.7s  He dedicates [the roots of virtue] in order to bring
+[182/424] ^12-80  (1 blk, 449 src, 3927 payload) … 3.0s  Applying [the same principle] accordingly:
+[183/424] ^12-81  (1 blk, 1417 src, 4687 payload) … 11.3s  Applying the same principle accordingly:
+[184/424] ^12-82,^12-83,^12-84  (3 blk, 1114 src, 2366 payload) … 7.0s  In order to turn those sentient beings away from tha
+[185/424] ^12-85,^12-86,^12-87,^12-88,^12-89,^12-90,^12-91,^12-92,^12-93,^12-94  (10 blk, 1107 src, 3231 payload) … 11.6s  By this sound of the great drum,
+[186/424] ^12-95,^12-96,^12-97,^12-98,^12-99,^12-100  (6 blk, 1120 src, 3333 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.5s  May all living beings in every realm
+[187/424] ^12-101,^12-102,^12-103,^12-104,^12-105,^12-106,^12-107,^12-108,^12-109  (9 blk, 1078 src, 3937 payload) … 13.4s  May no one be harmed by the sensation of suffering.
+[188/424] ^12-110,^12-111,^12-112,^12-113,^12-114,^12-115,^12-116  (7 blk, 736 src, 3238 payload) … 7.7s  May all inferior states of existence be abandoned;
+[189/424] ^12-117  (1 blk, 1061 src, 2959 payload) … 9.1s  Regarding that, dependent origination is taught in t
+[190/424] ^12-118,^12-119  (2 blk, 1099 src, 4718 payload) … 13.9s  How should one view the dependence upon conditions i
+[191/424] ^12-120,^12-121  (2 blk, 1193 src, 4445 payload) … 16.0s  In this regard, the earth element does not think, “I
+[192/424] ^12-122  (1 blk, 456 src, 2638 payload) … 5.5s  In that regard, what is ignorance?
+[193/424] ^12-123,^12-124  (2 blk, 995 src, 4488 payload) … 12.5s  Thus, because ignorance exists, attachment, aversion
+[194/424] ^12-125  (1 blk, 612 src, 1946 payload) … 10.6s  Apply [the following] in the same manner:
+[195/424] ^12-126  (1 blk, 636 src, 3751 payload) … 10.4s  Furthermore, ignorance is the lack of knowledge that
+[196/424] ^12-127,^12-128  (2 blk, 1067 src, 3842 payload) … 12.0s  Name and form are likewise. As name and form develop
+[197/424] ^12-129,^12-130  (2 blk, 1005 src, 3143 payload) … 11.4s  Applying [the same logic] accordingly:
+[198/424] ^12-131  (1 blk, 1017 src, 3336 payload) … 10.7s  In this regard, karma does not think, “I shall perfo
+[199/424] ^12-132  (1 blk, 673 src, 4204 payload) … 6.6s  It is as follows:
+[200/424] ^12-133,^12-134,^12-135  (3 blk, 1182 src, 4062 payload) … 11.7s  In this regard, the eye does not think, “I shall per
+[201/424] ^12-136,^12-137,^12-138  (3 blk, 1046 src, 3745 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+81.6s  For example, it is like this:
+[202/424] ^12-139  (1 blk, 993 src, 3932 payload) … 10.0s  If one asks, "In what way is it not eternal?"
+[203/424] ^12-140,^12-141  (2 blk, 1173 src, 5011 payload) … 15.7s  Venerable Śāriputra, if anyone, with right wisdom, p
+[204/424] ^12-142,^12-143,^12-144,^12-145  (4 blk, 815 src, 2832 payload) … 8.8s  Applying it in the same way:
+[205/424] ^13-1,^13-2  (2 blk, 986 src, 3774 payload) … 6.8s  Once the mind has thus become serviceable, one engag
+[206/424] ^13-3,^13-4  (2 blk, 1060 src, 4692 payload) … 6.3s  When examining it, one thinks: “This body is equal t
+[207/424] ^13-5,^13-6,^13-7  (3 blk, 1109 src, 4255 payload) … 7.7s  Also, from the *Āryaratnacūḍasūtra*:
+[208/424] ^13-8  (1 blk, 1453 src, 4854 payload) … 9.3s  Also, from the *Sūtra Requested by the Householder V
+[209/424] ^13-9,^13-10,^13-11,^13-12,^13-13,^13-14  (6 blk, 1140 src, 2392 payload) … 10.2s  It is also said:
+[210/424] ^13-15,^13-16  (2 blk, 610 src, 4047 payload) … 4.9s  Regarding the application of mindfulness to feelings
+[211/424] ^13-17  (1 blk, 748 src, 3374 payload) … 4.5s  Whenever they experience a pleasant feeling, they co
+[212/424] ^13-18,^13-19,^13-20,^13-21,^13-22,^13-23,^13-24  (7 blk, 1174 src, 4232 payload) … 8.0s  Whatever feelings they experience, they know and exp
+[213/424] ^13-25,^13-26  (2 blk, 786 src, 2651 payload) … 5.4s  Regarding the application of mindfulness to the mind
+[214/424] ^13-27  (1 blk, 545 src, 3737 payload) … 6.2s  “Kāśyapa, the mind is like an illusion; through unre
+[215/424] ^13-28  (1 blk, 1110 src, 4461 payload) … 7.5s  Apply [the following] in the same manner:
+[216/424] ^13-29  (1 blk, 361 src, 3949 payload) … 3.3s  Kāśyapa, although one searches everywhere for the mi
+[217/424] ^13-30  (1 blk, 1026 src, 2937 payload) … 8.2s  Also, from the *Āryaratnacūḍasūtra*:
+[218/424] ^13-31,^13-32  (2 blk, 821 src, 4355 payload) … 7.6s  Apply [the following] in the same way:
+[219/424] ^13-33  (1 blk, 897 src, 3917 payload) … 6.6s  Regarding the recollection of the Dharma, it is stat
+[220/424] ^13-34,^13-35,^13-36,^13-37,^13-38  (5 blk, 1152 src, 4582 payload) … 6.8s  Also, from the *Āryaratnacūḍa-sūtra*:
+[221/424] ^13-39,^13-40,^13-41,^13-42,^13-43,^13-44,^13-45  (7 blk, 1058 src, 3285 payload) … 6.4s  Conditioned phenomena (*saṃskāra*) are like the flic
+[222/424] ^13-46,^13-47,^13-48,^13-49,^13-50,^13-51,^13-52,^13-53,^13-54  (9 blk, 1180 src, 3727 payload) … 9.2s  Although the relief of a seal appears from a seal,
+[223/424] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7  (7 blk, 1101 src, 3257 payload) … 9.6s  Once the mind has become thus prepared, one should f
+[224/424] ^14-8,^14-9,^14-10,^14-11  (4 blk, 1078 src, 3817 payload) … 9.6s  They will never be born in the lower realms.
+[225/424] ^14-12,^14-13,^14-14  (3 blk, 938 src, 4386 payload) … 8.1s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[226/424] ^14-15,^14-16  (2 blk, 1170 src, 4911 payload) … 8.3s  Regarding the statement, “This person consists of th
+[227/424] ^14-17,^14-18,^14-19  (3 blk, 1083 src, 3599 payload) … 9.0s  Apply [the following] in the same manner:
+[228/424] ^14-20,^14-21,^14-22  (3 blk, 823 src, 4661 payload) … 6.6s  Great King, in that regard, both the conceptualizati
+[229/424] ^14-23  (1 blk, 1057 src, 4126 payload) … 6.4s  Great King, there comes a time when this world-syste
+[230/424] ^14-24,^14-25  (2 blk, 977 src, 4485 payload) … 7.5s  Great King, there comes a time when this world is de
+[231/424] ^14-26,^14-27  (2 blk, 881 src, 4309 payload) … 6.5s  Great King, in that way, the arising of the earth el
+[232/424] ^14-28  (1 blk, 691 src, 3934 payload) … 3.8s  Apply [the following] in the same manner:
+[233/424] ^14-29  (1 blk, 677 src, 3429 payload) … 5.1s  Great King, there comes a time when this world is fo
+[234/424] ^14-30  (1 blk, 553 src, 3171 payload) … 3.3s  Great King, there comes a time when this world is de
+[235/424] ^14-31,^14-32  (2 blk, 1106 src, 3573 payload) … 8.3s  Then, five suns appear in the world. With the appear
+[236/424] ^14-33,^14-34,^14-35  (3 blk, 1129 src, 3102 payload) … 9.2s  The fire element (*tejo-dhātu*) is of two kinds:
+[237/424] ^14-36,^14-37  (2 blk, 1037 src, 4467 payload) … 9.4s  In that regard, what is the internal wind element?
+[238/424] ^14-38,^14-39,^14-40  (3 blk, 1181 src, 4932 payload) … 8.4s  ! marker split failed; retrying 3 blocks singly
+    ^14-38 … 7.7s  Fascicle Eleven
+    ^14-39 … 1.9s  What is the external space element?
+    ^14-40 … 2.9s  Great King, there is a time when the sense bases (*ā
+[239/424] ^14-41,^14-42,^14-43,^14-44  (4 blk, 1192 src, 3516 payload) … 6.6s  Great King, there is a time when form disintegrates 
+[240/424] ^14-45  (1 blk, 742 src, 4232 payload) … 6.0s  Great King, in that regard, what is the consciousnes
+[241/424] ^14-46,^14-47,^14-48  (3 blk, 1045 src, 4783 payload) … 7.9s  Great King, that consciousness element (*vijñānadhāt
+[242/424] ^14-49,^14-50,^14-51  (3 blk, 1064 src, 3450 payload) … 7.6s  Likewise, up to the clarity of the wind element, it 
+[243/424] ^14-52,^14-53  (2 blk, 537 src, 3653 payload) … 5.1s  Apply [the same] accordingly:
+[244/424] ^14-54  (1 blk, 871 src, 3806 payload) … 5.2s  In this context, the statement “the eye encounters r
+[245/424] ^14-55  (1 blk, 837 src, 3979 payload) … 5.9s  "Great King, in this regard, the sense faculties sho
+[246/424] ^14-56  (1 blk, 906 src, 3918 payload) … 8.6s  The Blessed One said:
+[247/424] ^14-57,^14-58  (2 blk, 975 src, 4428 payload) … 5.3s  Great King, through the two conditions of the power 
+[248/424] ^14-59,^14-60  (2 blk, 992 src, 4557 payload) … 6.3s  Why is that? Because they lack intrinsic nature (*ni
+[249/424] ^14-61,^14-62  (2 blk, 1111 src, 4787 payload) … 6.5s  The Blessed One said:
+[250/424] ^14-63,^14-64  (2 blk, 432 src, 4248 payload) … 2.8s  ! marker split failed; retrying 2 blocks singly
+    ^14-63 … 3.5s  The Blessed One said:
+    ^14-64 … 2.6s  Being utterly deluded, one becomes thoroughly afflic
+[251/424] ^14-65,^14-66  (2 blk, 1065 src, 3413 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+68.3s  “Great King, it is like this: For example, suppose a
+[252/424] ^14-67,^14-68,^14-69  (3 blk, 995 src, 4792 payload) … 5.2s  Apply [the following] in the same manner:
+[253/424] ^14-70,^14-71  (2 blk, 1122 src, 4855 payload) … 7.2s  Then the Great King Priyaṃkara spoke these words to 
+[254/424] ^14-72,^14-73,^14-74  (3 blk, 1127 src, 2845 payload) … 11.6s  Great King, it is like this: for example, the nature
+[255/424] ^14-75,^14-76,^14-77,^14-78,^14-79  (5 blk, 1012 src, 4641 payload) … 10.4s  ! marker split failed; retrying 5 blocks singly
+    ^14-75 … 2.1s  So that beings may develop faith in the Sugata for t
+    ^14-76 … 3.1s  Regarding the six classes of beings taught for the m
+    ^14-77 … 2.3s  Likewise, the low castes and the high castes,
+    ^14-78 … 6.4s  And so forth. Furthermore, it is said:
+    ^14-79 … 1.6s  Why is that?
+[256/424] ^14-80,^14-81,^14-82  (3 blk, 1055 src, 4127 payload) … 12.0s  Applying it in the same way:
+[257/424] ^14-83,^14-84,^14-85,^14-86,^14-87,^14-88,^14-89  (7 blk, 1146 src, 4188 payload) … 8.7s  The gods of the Heaven of Controlling Others’ Emanat
+[258/424] ^14-90,^14-91,^14-92,^14-93,^14-94,^14-95,^14-96  (7 blk, 1123 src, 3731 payload) … 7.6s  Just as when a person sees a rainbow in the sky,
+[259/424] ^14-97,^14-98,^14-99,^14-100,^14-101,^14-102  (6 blk, 1187 src, 3781 payload) … 9.1s  Just as when a person strikes a drum,
+[260/424] ^14-103,^14-104,^14-105,^14-106  (4 blk, 1085 src, 4377 payload) … 10.2s  It is said: “In order to pacify suffering, one shoul
+[261/424] ^14-107,^14-108,^14-109,^14-110,^14-111,^14-112,^14-113,^14-114,^14-115,^14-116  (10 blk, 1166 src, 4589 payload) … 8.7s  Just as a great rain falls in a dream,
+[262/424] ^14-117,^14-118,^14-119,^14-120,^14-121  (5 blk, 738 src, 3075 payload) … 4.5s  Furthermore, regarding those who claim that the accu
+[263/424] ^14-122,^14-123,^14-124  (3 blk, 1058 src, 3584 payload) … 6.7s  The Bodhisattva Anārambha said:
+[264/424] ^14-125,^14-126  (2 blk, 744 src, 3553 payload) … 4.5s  Blessed One, all phenomena are non-dual; they do not
+[265/424] ^14-127,^14-128,^14-129,^14-130,^14-131  (5 blk, 1081 src, 4862 payload) … 5.0s  Whoever understands in that way does not dispute wit
+[266/424] ^14-132,^14-133,^14-134  (3 blk, 787 src, 3168 payload) … 9.6s  For one who asserts emptiness—that which is the basi
+[267/424] ^14-135,^14-136,^14-137  (3 blk, 1166 src, 4361 payload) … 7.2s  As it is said in the *Āryadharmasaṃgīti-sūtra*:
+[268/424] ^14-138,^14-139,^14-140,^14-141,^14-142,^14-143,^14-144,^14-145,^14-146,^14-147  (10 blk, 1186 src, 3285 payload) … 8.2s  If sentient beings and the aggregates
+[269/424] ^14-148,^14-149,^14-150,^14-151,^14-152,^14-153,^14-154,^14-155,^14-156  (9 blk, 1012 src, 3310 payload) … 5.4s  Prostrations and the like do not become the Dharma;
+[270/424] ^15-1,^15-2,^15-3  (3 blk, 894 src, 3143 payload) … 7.6s  Through the purification of right livelihood,
+[271/424] ^15-4,^15-5,^15-6  (3 blk, 976 src, 4488 payload) … 6.9s  How is it that one does not practice mental hypocris
+[272/424] ^15-7,^15-8,^15-9  (3 blk, 1013 src, 4636 payload) … 7.5s  One should not speak such words as: “This person, pe
+[273/424] ^15-10,^15-11,^15-12  (3 blk, 1012 src, 4157 payload) … 5.4s  How is it that a bodhisattva is free from impure gai
+[274/424] ^15-13  (1 blk, 366 src, 3915 payload) … 3.9s  They give that gift which is the complete purificati
+[275/424] ^15-14  (1 blk, 1460 src, 4002 payload) … 9.0s  Just as space is limitless, one gives that gift havi
+[276/424] ^15-15,^15-16  (2 blk, 636 src, 1888 payload) … 4.7s  Also, from the *Āryākṣayamatinirdeśa-sūtra*:
+[277/424] ^15-17,^15-18  (2 blk, 742 src, 3632 payload) … 4.5s  From the *Ugraparipṛcchā-sūtra*:
+[278/424] ^15-19,^15-20,^15-21  (3 blk, 1146 src, 4906 payload) … 7.5s  Regarding the purity of ethical discipline (*śīla-vi
+[279/424] ^15-22  (1 blk, 242 src, 2820 payload) … 4.2s  From the *Āryaratnacūḍasūtra*:
+[280/424] ^15-23  (1 blk, 1332 src, 4577 payload) … 12.5s  Likewise, having donned the armor of great loving-ki
+[281/424] ^15-24,^15-25  (2 blk, 163 src, 1415 payload) … 2.0s  By means of this, one should also understand the com
+[282/424] ^16-1,^16-2,^16-3  (3 blk, 307 src, 2099 payload) … 4.9s  Now, the increase through all three [aspects] shall 
+[283/424] ^16-4  (1 blk, 1181 src, 3214 payload) … 9.8s  What is meant by "the development of the body"?
+[284/424] ^16-5,^16-6,^16-7  (3 blk, 771 src, 2023 payload) … 4.5s  What is the generation of non-laziness?
+[285/424] ^16-8,^16-9,^16-10  (3 blk, 1026 src, 4171 payload) … 6.9s  That which has emptiness and compassion as its essen
+[286/424] ^16-11  (1 blk, 279 src, 3848 payload) … 5.1s  This verse is spoken so that, in order to train the 
+[287/424] ^16-12  (1 blk, 2797 src, 5277 payload) … long block, 3 parts … 15.7s  In that regard, what is meant by making diligence fi
+[288/424] ^16-13,^16-14  (2 blk, 1188 src, 2440 payload) … 8.7s  Also, from the *Āryākṣayamatinirdeśasūtra*:
+[289/424] ^16-15  (1 blk, 444 src, 3361 payload) … 6.6s  Also, from the *Āryavajradhvaja-sūtra*:
+[290/424] ^16-16  (1 blk, 784 src, 3154 payload) … 8.2s  Likewise, the bodhisattva mahāsattva—who possesses m
+[291/424] ^16-17,^16-18,^16-19  (3 blk, 846 src, 4089 payload) … 6.0s  Applying it in the same way: Whatever mass of suffer
+[292/424] ^16-20,^16-21  (2 blk, 1080 src, 4412 payload) … 12.4s  Having liberated all wandering beings, I shall compl
+[293/424] ^16-22,^16-23  (2 blk, 1004 src, 2946 payload) … 6.5s  I myself have taken upon me the mass of suffering of
+[294/424] ^16-24,^16-25  (2 blk, 699 src, 4281 payload) … 8.1s  Why is that?
+[295/424] ^16-26,^16-27  (2 blk, 1132 src, 4134 payload) … 10.3s  Therefore, this very indulgence is the source from w
+[296/424] ^16-28  (1 blk, 650 src, 2924 payload) … 3.0s  Apply the same principle accordingly:
+[297/424] ^16-29  (1 blk, 1117 src, 3682 payload) … 7.1s  Apply [the analogy] in the same way:
+[298/424] ^16-30,^16-31  (2 blk, 988 src, 2240 payload) … 6.5s  Also, from the *Āryākṣayamatinirdeśasūtra*:
+[299/424] ^16-32,^16-33  (2 blk, 1196 src, 4996 payload) … 7.2s  Also, from the *Ārya-ratnamegha-sūtra*:
+[300/424] ^16-34,^16-35  (2 blk, 874 src, 2375 payload) … 5.9s  Now, the stabilization of the intention (*āśaya*) sh
+[301/424] ^16-36,^16-37  (2 blk, 888 src, 4463 payload) … 7.2s  Blessed One, it is like this: for example, whoever p
+[302/424] ^16-38,^16-39,^16-40,^16-41  (4 blk, 1093 src, 4568 payload) … 10.7s  ! marker split failed; retrying 4 blocks singly
+    ^16-38 … 3.4s  If one asks, "What is this so-called 'intention' (*ā
+    ^16-39 … 2.9s  Engaging in this very practice in order to attain su
+    ^16-40 … 1.4s  I am a refuge for those without refuge.
+    ^16-41 … 2.1s  It is straightforwardness for those who are crooked.
+[303/424] ^16-42,^16-43  (2 blk, 1035 src, 4076 payload) … 6.4s  Being grateful toward those who are ungrateful;
+[304/424] ^16-44,^16-45,^16-46  (3 blk, 1075 src, 4807 payload) … 5.8s  Blessed One, it is like this:
+[305/424] ^16-47,^16-48  (2 blk, 670 src, 3943 payload) … 4.7s  In the same way, great compassion is also the precur
+[306/424] ^16-49  (1 blk, 1362 src, 4575 payload) … 12.1s  As it is said in the *Noble Ten Stages Sūtra* (*Daśa
+[307/424] ^16-50  (1 blk, 908 src, 1966 payload) … 8.2s  Furthermore, it is said in that same [text]:
+[308/424] ^16-51,^16-52,^16-53  (3 blk, 1129 src, 4704 payload) … 7.4s  Alas! These sentient beings are beset by manifold su
+[309/424] ^16-54,^16-55  (2 blk, 524 src, 3792 payload) … 3.0s  Regarding that, prostration is, for example, saying,
+[310/424] ^16-56  (1 blk, 1172 src, 4673 payload) … 7.2s  "Whatever incense trees, fragrance trees, jewel tree
+[311/424] ^16-57,^16-58,^16-59  (3 blk, 819 src, 2071 payload) … 8.3s  Confession is exactly as previously described.
+[312/424] ^16-60  (1 blk, 437 src, 3819 payload) … 5.8s  It is as follows:
+[313/424] ^16-61  (1 blk, 768 src, 4007 payload) … 8.1s  It is as follows:
+[314/424] ^16-62  (1 blk, 662 src, 3647 payload) … 3.8s  It is as follows:
+[315/424] ^16-63  (1 blk, 699 src, 3370 payload) … 6.8s  It is as follows:
+[316/424] ^16-64,^16-65  (2 blk, 1172 src, 4107 payload) … 9.7s  It is as follows:
+[317/424] ^16-66  (1 blk, 916 src, 3438 payload) … 12.7s  They are as follows:
+[318/424] ^16-67  (1 blk, 647 src, 3776 payload) … 6.7s  It is as follows:
+[319/424] ^16-68  (1 blk, 1180 src, 3851 payload) … 13.9s  They are as follows:
+[320/424] ^16-69,^16-70  (2 blk, 698 src, 1950 payload) … 9.5s  When meditating on this, one should apply the phrase
+[321/424] ^16-71,^16-72,^16-73,^16-74  (4 blk, 1168 src, 4141 payload) … 9.0s  I dedicate [these roots of virtue] in order to pacif
+[322/424] ^16-75  (1 blk, 59 src, 2162 payload) … 2.4s  Thus it is said.
+[323/424] ^17-1,^17-2,^17-3,^17-4,^17-5,^17-6,^17-7,^17-8,^17-9  (9 blk, 1154 src, 3411 payload) … 8.9s  ! marker split failed; retrying 9 blocks singly
+    ^17-1 … 2.7s  Fascicle Thirteen.
+    ^17-2 … 1.9s  I have taught those eight states of no leisure;
+    ^17-3 … 1.7s  Possessing a radiant complexion and a perfect form,
+    ^17-4 … 1.8s  They will become wealthy and possess great riches;
+    ^17-5 … 2.2s  They will be born into prosperous merchant household
+    ^17-6 … 2.0s  Throughout the entire land, as far as the surroundin
+    ^17-7 … 2.6s  A universal monarch of great miraculous power,
+    ^17-8 … 2.2s  Having passed away from here, one will go to the hig
+    ^17-9 … 1.7s  For anyone who circumambulates
+[324/424] ^17-10,^17-11,^17-12,^17-13,^17-14,^17-15,^17-16,^17-17  (8 blk, 1104 src, 3437 payload) … 8.8s  Whoever, having generated the mind of awakening (*bo
+[325/424] ^17-18,^17-19,^17-20,^17-21,^17-22,^17-23,^17-24,^17-25  (8 blk, 1045 src, 3372 payload) … 7.8s  Those who offer garlands to a *stūpa*
+[326/424] ^17-26,^17-27,^17-28,^17-29,^17-30,^17-31,^17-32  (7 blk, 1120 src, 3544 payload) … 9.3s  They will be endowed with merit and travel in all di
+[327/424] ^17-33,^17-34,^17-35,^17-36,^17-37,^17-38,^17-39  (7 blk, 1147 src, 3813 payload) … 11.3s  They will not give rise to a mind that harms others.
+[328/424] ^17-40,^17-41,^17-42,^17-43,^17-44,^17-45,^17-46  (7 blk, 1044 src, 3776 payload) … 11.0s  With pure ethical discipline and great wisdom, they 
+[329/424] ^17-47,^17-48,^17-49,^17-50,^17-51,^17-52,^17-53  (7 blk, 1113 src, 3734 payload) … 14.4s  Whoever sweeps the stūpa of a Blessed One who has pa
+[330/424] ^17-54,^17-55,^17-56,^17-57,^17-58,^17-59,^17-60  (7 blk, 1111 src, 3822 payload) … 9.8s  If one clears away cobwebs from a stūpa of the Bless
+[331/424] ^17-61,^17-62,^17-63,^17-64,^17-65,^17-66,^17-67  (7 blk, 1100 src, 3697 payload) … 10.1s  If one sweeps away the withered flowers
+[332/424] ^17-68,^17-69,^17-70,^17-71,^17-72,^17-73,^17-74  (7 blk, 970 src, 3619 payload) … 15.2s  Possessing merit, intelligence, and mindfulness, the
+[333/424] ^17-75,^17-76  (2 blk, 1162 src, 3462 payload) … 13.5s  Also, from the *Mahākaruṇāpuṇḍarīka-sūtra*:
+[334/424] ^17-77,^17-78  (2 blk, 1163 src, 3854 payload) … 12.3s  “Ānanda, let alone those who pay homage to me in per
+[335/424] ^17-79,^17-80,^17-81,^17-82,^17-83,^17-84,^17-85,^17-86,^17-87,^17-88  (10 blk, 1081 src, 3801 payload) … 13.9s  If one asks, “What is the need for meeting a Buddha 
+[336/424] ^17-89,^17-90,^17-91,^17-92,^17-93,^17-94  (6 blk, 706 src, 2799 payload) … 10.2s  It would be better to burn in the unbearable
+[337/424] ^17-95,^17-96  (2 blk, 1068 src, 3350 payload) … 13.2s  If even merely seeing an image of the Tathāgatas yie
+[338/424] ^17-97,^17-98  (2 blk, 801 src, 4624 payload) … 12.5s  Furthermore, from that same [text]:
+[339/424] ^17-99,^17-100  (2 blk, 935 src, 4380 payload) … 11.8s  Furthermore, from that same [text]:
+[340/424] ^17-101,^17-102,^17-103  (3 blk, 1167 src, 4671 payload) … 15.3s  Furthermore, O Great Kings, compared to those kings 
+[341/424] ^17-104,^17-105,^17-106  (3 blk, 1171 src, 4376 payload) … 20.2s  This is the unsurpassed offering and service to the 
+[342/424] ^17-107,^17-108  (2 blk, 811 src, 4036 payload) … 8.5s  The benefits of rejoicing (*anumodanā*) are taught i
+[343/424] ^17-109,^17-110  (2 blk, 819 src, 3972 payload) … 7.1s  ! marker split failed; retrying 2 blocks singly
+    ^17-109 … 3.3s  When he had spoken those words, Śakra, Lord of the G
+    ^17-110 … 3.1s  The Blessed One said: “Kauśika, those sons or daught
+[344/424] ^17-111,^17-112  (2 blk, 827 src, 4541 payload) … 5.7s  By means of those roots of virtue arising from the v
+[345/424] ^17-113  (1 blk, 1432 src, 4367 payload) … 9.7s  Furthermore, from that same source:
+[346/424] ^17-114,^17-115,^17-116  (3 blk, 370 src, 1622 payload) … 4.8s  This very method is also taught in the context of co
+[347/424] ^18-1,^18-2  (2 blk, 1047 src, 3383 payload) … 5.8s  Furthermore, there is another cause for this: namely
+[348/424] ^18-3,^18-4  (2 blk, 1163 src, 4952 payload) … 7.7s  ! marker split failed; retrying 2 blocks singly
+    ^18-3 … 2.7s  Alternatively, it refers to others such as faith and
+    ^18-4 … 9.3s  In that regard, what is the faculty of faith (*śradd
+[349/424] ^18-5,^18-6,^18-7,^18-8,^18-9  (5 blk, 955 src, 4483 payload) … 7.8s  In that regard, what is the faculty of diligence (*v
+[350/424] ^18-10,^18-11,^18-12,^18-13  (4 blk, 1138 src, 4170 payload) … 8.3s  One should also constantly cultivate the powers, suc
+[351/424] ^18-14,^18-15,^18-16,^18-17,^18-18,^18-19,^18-20  (7 blk, 1091 src, 3674 payload) … 6.7s  To you who possess the supreme marks, with a face li
+[352/424] ^18-21,^18-22,^18-23,^18-24,^18-25,^18-26,^18-27  (7 blk, 1096 src, 3685 payload) … 8.3s  The Bhagavan’s body is adorned with the [major] mark
+[353/424] ^18-28,^18-29,^18-30,^18-31,^18-32,^18-33,^18-34,^18-35  (8 blk, 1068 src, 3714 payload) … 8.7s  Constantly beholding beings who are terrified
+[354/424] ^18-36,^18-37,^18-38,^18-39,^18-40,^18-41,^18-42  (7 blk, 1057 src, 3655 payload) … 8.1s  By generating faith in you, the peerless one,
+[355/424] ^18-43,^18-44,^18-45,^18-46,^18-47  (5 blk, 637 src, 3223 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+97.4s  Your vast renown and fame
+[356/424] ^18-48  (1 blk, 1330 src, 3371 payload) … 9.3s  Alternatively, as it is stated in the *Dharmasaṃgīti
+[357/424] ^18-49  (1 blk, 244 src, 1302 payload) … 2.6s  By recollecting them in that way, one applies onesel
+[358/424] ^18-50  (1 blk, 1058 src, 2742 payload) … 9.8s  From this very [text], the recollection of the Dharm
+[359/424] ^18-51  (1 blk, 2111 src, 3169 payload) … long block, 2 parts … 14.6s  Furthermore, a bodhisattva reflects as follows:
+[360/424] ^18-52,^18-53,^18-54,^18-55  (4 blk, 1114 src, 2366 payload) … 7.5s  In that way, because a bodhisattva establishes mindf
+[361/424] ^18-56,^18-57,^18-58,^18-59,^18-60,^18-61,^18-62,^18-63,^18-64  (9 blk, 1082 src, 4779 payload) … 10.2s  When all the worlds are being consumed,
+[362/424] ^18-65,^18-66,^18-67,^18-68,^18-69,^18-70,^18-71,^18-72,^18-73  (9 blk, 1126 src, 3451 payload) … 11.4s  However many Buddha-fields there may be,
+[363/424] ^18-74,^18-75,^18-76,^18-77,^18-78,^18-79,^18-80,^18-81,^18-82  (9 blk, 1171 src, 3487 payload) … 6.8s  Having attained the five superknowledges (*pañcābhij
+[364/424] ^18-83,^18-84,^18-85,^18-86,^18-87,^18-88,^18-89  (7 blk, 1074 src, 3609 payload) … 9.5s  With vast quantities of garlands and canopies of gar
+[365/424] ^18-90,^18-91,^18-92,^18-93,^18-94,^18-95,^18-96  (7 blk, 1102 src, 3674 payload) … 7.0s  Emitting intense rays of light from the array of sup
+[366/424] ^18-97,^18-98,^18-99,^18-100,^18-101,^18-102,^18-103  (7 blk, 1081 src, 3767 payload) … 8.2s  Some [tame beings] through the gateways of the power
+[367/424] ^18-104,^18-105,^18-106,^18-107,^18-108,^18-109,^18-110  (7 blk, 1098 src, 3744 payload) … 9.8s  Those steadfast ones, their bodies adorned with the 
+[368/424] ^18-111,^18-112,^18-113,^18-114,^18-115,^18-116,^18-117  (7 blk, 1128 src, 3756 payload) … 9.3s  As a cause to completely liberate all wandering bein
+[369/424] ^18-118,^18-119,^18-120,^18-121,^18-122,^18-123,^18-124  (7 blk, 1131 src, 3745 payload) … 7.3s  They appear as sovereign poets who compose poetry,
+[370/424] ^18-125,^18-126,^18-127,^18-128,^18-129,^18-130,^18-131,^18-132  (8 blk, 1189 src, 3841 payload) … 8.8s  Among those who uphold the doctrines of the Ājīvikas
+[371/424] ^18-133,^18-134,^18-135,^18-136,^18-137,^18-138,^18-139  (7 blk, 1077 src, 3611 payload) … 8.4s  To some, through the words of human speech,
+[372/424] ^18-140,^18-141,^18-142,^18-143,^18-144,^18-145,^18-146  (7 blk, 1087 src, 3639 payload) … 10.4s  Whichever sentient beings are inspired by that light
+[373/424] ^18-147,^18-148,^18-149,^18-150,^18-151,^18-152,^18-153  (7 blk, 1108 src, 3724 payload) … 6.6s  By dedicating ponds, wells, rivers, springs, and lak
+[374/424] ^18-154,^18-155,^18-156,^18-157,^18-158,^18-159,^18-160  (7 blk, 1095 src, 3673 payload) … 11.2s  When performing that boundless offering,
+[375/424] ^18-161,^18-162,^18-163,^18-164,^18-165,^18-166,^18-167  (7 blk, 1107 src, 3743 payload) … 6.8s  They emit the light rays endowed with generosity;
+[376/424] ^18-168,^18-169,^18-170,^18-171,^18-172,^18-173,^18-174  (7 blk, 1174 src, 3718 payload) … 5.7s  Having made offerings to the Three Jewels with prope
+[377/424] ^18-175,^18-176,^18-177,^18-178,^18-179,^18-180,^18-181  (7 blk, 1110 src, 3918 payload) … 7.0s  By describing the greatness of the Buddha, the Buddh
+[378/424] ^18-182,^18-183,^18-184,^18-185,^18-186,^18-187,^18-188  (7 blk, 1110 src, 3696 payload) … 9.2s  They emit the light rays of "Proclaiming the Supreme
+[379/424] ^18-189,^18-190,^18-191,^18-192,^18-193,^18-194,^18-195  (7 blk, 1110 src, 3721 payload) … 7.2s  By praising and extolling the Great Sage, the King, 
+[380/424] ^18-196,^18-197,^18-198,^18-199,^18-200,^18-201,^18-202  (7 blk, 1120 src, 3692 payload) … 6.2s  They emit light rays that bring about utter clarity,
+[381/424] ^18-203,^18-204,^18-205,^18-206,^18-207,^18-208,^18-209  (7 blk, 1149 src, 3743 payload) … 8.1s  They emit light rays that thoroughly purify the nose
+[382/424] ^18-210,^18-211,^18-212,^18-213,^18-214,^18-215,^18-216  (7 blk, 1074 src, 3735 payload) … 7.8s  They emit light rays that purify tastes,
+[383/424] ^18-217,^18-218,^18-219,^18-220,^18-221,^18-222,^18-223  (7 blk, 1058 src, 3576 payload) … 7.7s  By whatever qualities each ray of light is accomplis
+[384/424] ^18-224,^18-225,^18-226,^18-227,^18-228,^18-229,^18-230  (7 blk, 1103 src, 3638 payload) … 9.6s  Those who, having heard this classification of light
+[385/424] ^18-231,^18-232,^18-233,^18-234,^18-235,^18-236,^18-237  (7 blk, 1070 src, 3608 payload) … 7.1s  They accomplish the sublime *samādhi* that pervades 
+[386/424] ^18-238,^18-239,^18-240,^18-241,^18-242,^18-243,^18-244  (7 blk, 1050 src, 3567 payload) … 7.8s  Likewise, throughout the realms of the ten direction
+[387/424] ^18-245,^18-246,^18-247,^18-248,^18-249,^18-250,^18-251  (7 blk, 1066 src, 3714 payload) … 7.2s  They rest in meditative equipoise upon the path of t
+[388/424] ^18-252,^18-253,^18-254,^18-255,^18-256,^18-257,^18-258  (7 blk, 1105 src, 3761 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.1s  They rest in meditative equipoise within the bodies 
+[389/424] ^18-259,^18-260,^18-261,^18-262,^18-263,^18-264,^18-265,^18-266  (8 blk, 1069 src, 3700 payload) … 6.4s  ! marker split failed; retrying 8 blocks singly
+    ^18-259 … 1.9s  They rest in meditative equipoise within the space o
+    ^18-260 … 1.7s  Resting in meditative equipoise upon a single atom,
+    ^18-261 … 2.8s  Resting in meditative equipoise upon the vajra found
+    ^18-262 … 3.2s  Resting in meditative equipoise upon the gateway of 
+    ^18-263 … 1.8s  Having settled in meditative equipoise upon the path
+    ^18-264 … 1.4s  Having settled in meditative equipoise upon the grou
+    ^18-265 … 1.5s  Of those who have accumulated infinite qualities,
+    ^18-266 … 1.9s  These samādhis and liberations are inconceivable;
+[390/424] ^18-267,^18-268,^18-269,^18-270,^18-271,^18-272,^18-273  (7 blk, 1109 src, 3310 payload) … 6.2s  The ripening of the karma of beings is inconceivable
+[391/424] ^18-274,^18-275,^18-276,^18-277,^18-278,^18-279,^18-280  (7 blk, 1083 src, 3650 payload) … 6.3s  In a clear lake, an army of four divisions
+[392/424] ^18-281,^18-282,^18-283,^18-284,^18-285,^18-286,^18-287  (7 blk, 1104 src, 3724 payload) … 5.2s  Even a master of illusions, possessed of attachment 
+[393/424] ^18-288,^18-289,^18-290,^18-291,^18-292,^18-293,^18-294  (7 blk, 1111 src, 3575 payload) … 6.4s  Even an elephant, possessed of attachment, aversion,
+[394/424] ^18-295,^18-296,^18-297,^18-298,^18-299,^18-300,^18-301  (7 blk, 1070 src, 3686 payload) … 7.4s  The divine drum that exhorts the gods,
+[395/424] ^18-302,^18-303,^18-304,^18-305,^18-306,^18-307,^18-308  (7 blk, 1111 src, 3684 payload) … 7.4s  Exhorted by the drum, the gods are filled with supre
+[396/424] ^18-309,^18-310,^18-311,^18-312,^18-313,^18-314,^18-315,^18-316  (8 blk, 1122 src, 3777 payload) … 7.3s  Even Brahmā, the lord of the abodes of the trichilio
+[397/424] ^18-317  (1 blk, 82 src, 2178 payload) … 1.4s  This is the eighteenth chapter, on the Recollection 
+[398/424] ^19-1  (1 blk, 586 src, 2481 payload) … 4.1s  Furthermore, for the sake of increasing merit, one s
+[399/424] ^19-2  (1 blk, 712 src, 3692 payload) … 4.9s  When entering a temple, one should generate the inte
+[400/424] ^19-3,^19-4  (2 blk, 984 src, 3967 payload) … 5.7s  When walking for the sake of the body, one should ge
+[401/424] ^19-5  (1 blk, 690 src, 4138 payload) … 3.5s  Alternatively, it is as stated in the *Prajñāpāramit
+[402/424] ^19-6  (1 blk, 1033 src, 4302 payload) … 6.4s  Śāriputra, if a bodhisattva mahāsattva enters a wild
+[403/424] ^19-7  (1 blk, 1000 src, 4369 payload) … 5.8s  Śāriputra, if one enters a waterless wilderness, a b
+[404/424] ^19-8,^19-9  (2 blk, 1116 src, 4643 payload) … 6.2s  Furthermore, Śāriputra, if a bodhisattva mahāsattva 
+[405/424] ^19-10  (1 blk, 902 src, 2378 payload) … 4.9s  Furthermore:
+[406/424] ^19-11  (1 blk, 509 src, 3745 payload) … 3.0s  It is also stated in the *Prajñāpāramitā*:
+[407/424] ^19-12  (1 blk, 936 src, 3153 payload) … 5.0s  "Ānanda, suppose that through the previous teaching 
+[408/424] ^19-13,^19-14,^19-15,^19-16,^19-17,^19-18  (6 blk, 1162 src, 4579 payload) … 6.0s  Applying it in the same way:
+[409/424] ^19-19,^19-20,^19-21,^19-22,^19-23,^19-24  (6 blk, 1091 src, 3591 payload) … 5.6s  Having sat upon that Dharma throne,
+[410/424] ^19-25,^19-26,^19-27,^19-28,^19-29,^19-30,^19-31  (7 blk, 760 src, 3389 payload) … 4.2s  For the sake of the gift of the Dharma,
+[411/424] ^19-32  (1 blk, 1083 src, 2975 payload) … 6.2s  Also, from the *Ārya-Sāgaramatiparipṛcchā-sūtra*:
+[412/424] ^19-33,^19-34,^19-35  (3 blk, 819 src, 4564 payload) … 5.1s  Furthermore, it is stated in that same [text]:
+[413/424] ^19-36,^19-37,^19-38,^19-39  (4 blk, 974 src, 4399 payload) … 4.9s  In this regard, the statement, “One generates the de
+[414/424] ^19-40  (1 blk, 537 src, 2945 payload) … 3.6s  As it is taught in the *Tathāgataguhyasūtra*:
+[415/424] ^19-41,^19-42,^19-43,^19-44,^19-45  (5 blk, 1141 src, 4542 payload) … 6.4s  Lord of Secrets, whoever possesses faith and possess
+[416/424] ^19-46,^19-47,^19-48,^19-49,^19-50,^19-51,^19-52,^19-53  (8 blk, 1059 src, 3223 payload) … 5.8s  If, because their suffering
+[417/424] ^19-54,^19-55,^19-56,^19-57,^19-58,^19-59,^19-60,^19-61  (8 blk, 1068 src, 3397 payload) … 8.4s  In this way, apart from the qualities (*guṇa*),
+[418/424] ^19-62,^19-63,^19-64,^19-65,^19-66,^19-67,^19-68,^19-69,^19-70  (9 blk, 1109 src, 3564 payload) … 6.2s  If compassion results in so much suffering,
+[419/424] ^19-71,^19-72,^19-73,^19-74,^19-75,^19-76,^19-77,^19-78,^19-79  (9 blk, 1100 src, 3410 payload) … 6.1s  The sons of the Victorious Ones, the Perfect Buddhas
+[420/424] ^19-80,^19-81,^19-82,^19-83,^19-84,^19-85,^19-86,^19-87,^19-88  (9 blk, 1122 src, 3415 payload) … 6.7s  For the sake of all sentient beings,
+[421/424] ^19-89,^19-90,^19-91,^19-92,^19-93,^19-94,^19-95,^19-96  (8 blk, 1084 src, 3496 payload) … 6.1s  Having understood and brought these to mind,
+[422/424] ^19-97,^19-98,^19-99,^19-100,^19-101,^19-102,^19-103,^19-104  (8 blk, 935 src, 3270 payload) … 7.7s  Since I alone am unable to take upon myself
+[423/424] ^a-1  (1 blk, 40 src, 2098 payload) … 1.5s  This concludes the work composed by the master Śānti
+[424/424] ^a-2  (1 blk, 239 src, 1888 payload) … 1.9s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCt_-en.md  (1424/1424 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCt_-en.jsonl
+calls  424 planned for 1424 blocks; 1424 blocks translated
+note   25 batch(es) fell back to one-block calls: ^6-19,^6-20,^6-21; ^6-23,^6-24,^6-25,^6-26,^6-27; ^6-33,^6-34,^6-35; ^6-38,^6-39; ^6-50,^6-51 …
+note   460 block(s) where the translation's line count differs from the source's (id: source→output): ^6-2: 1→16, ^6-4: 1→3, ^6-5: 1→7, ^6-6: 1→9, ^6-7: 1→3, ^6-8: 1→2, ^6-9: 1→2, ^6-10: 1→3, ^6-11: 1→4, ^6-20: 1→3 …
+
+===== 2026-12-20T03:48:38 --headings
+source     : 1-SOURCES/Text/Sh_3CCt_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 18 total, 0 already in ledger, 18 to do
+batching   : 1 call(s) for 18 heading(s)
+[1/1] 18 heading(s) ^0… 4.0s  The Compendium of Trainings (Śikṣāsamuccaya), Part T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCt_-en.md  (18 heading(s) translated this run)

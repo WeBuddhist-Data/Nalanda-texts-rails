@@ -1,0 +1,40 @@
+
+===== 2026-12-20T02:14:59 blocks
+source     : 1-SOURCES/Text/Sh_3CCu_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 66 total, 0 already in ledger, 66 to do
+batching   : 16 calls for 66 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^1-1,^1-2  (2 blk, 1012 src, 2174 payload) … 9.0s  Now, the divination of dice-casting shall be explain
+[2/16] ^1-3,^1-4,^1-5  (3 blk, 860 src, 4609 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.8s  Adada.
+[3/16] ^1-6,^1-7,^1-8  (3 blk, 883 src, 4325 payload) … 19.8s  Adava!
+[4/16] ^1-9,^1-10,^1-11  (3 blk, 980 src, 4532 payload) … 12.9s  *Ada a!*
+[5/16] ^1-12,^1-13,^1-14,^1-15,^1-16  (5 blk, 1060 src, 4871 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.0s  It appears that your previous intention will not be 
+[6/16] ^1-17,^1-18,^1-19,^1-20  (4 blk, 1049 src, 4075 payload) … 15.5s  This purpose will be swiftly accomplished.
+[7/16] ^1-21,^1-22,^1-23  (3 blk, 962 src, 4451 payload) … 6.6s  Vada va.
+[8/16] ^1-24,^1-25,^1-26,^1-27,^1-28  (5 blk, 1182 src, 5021 payload) … 6.3s  Vadada.
+[9/16] ^1-29,^1-30,^1-31,^1-32,^1-33  (5 blk, 1183 src, 3993 payload) … 15.2s  This objective will not be attained; many enemies wi
+[10/16] ^1-34,^1-35,^1-36,^1-37,^1-38  (5 blk, 1157 src, 4558 payload) … 16.1s  This task will be successfully accomplished.
+[11/16] ^1-39,^1-40,^1-41,^1-42,^1-43  (5 blk, 1151 src, 4572 payload) … 8.5s  Ya va va.
+[12/16] ^1-44,^1-45,^1-46,^1-47,^1-48  (5 blk, 1161 src, 4327 payload) … 15.6s  Ya ya a.
+[13/16] ^1-49,^1-50,^1-51,^1-52,^1-53  (5 blk, 1110 src, 4021 payload) … 10.6s  Listen to what you are thinking! This matter of your
+[14/16] ^1-54,^1-55,^1-56,^1-57,^1-58  (5 blk, 1148 src, 4083 payload) … 13.3s  Now, now!
+[15/16] ^1-59,^1-60,^1-61,^1-62  (4 blk, 835 src, 3783 payload) … 17.7s  This undertaking is exceedingly difficult to accompl
+[16/16] ^1-63,^1-64,^1-65,^1-66  (4 blk, 946 src, 4022 payload) … 21.7s  These tasks have arrived. Do not undergo change base
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCu_-en.md  (66/66 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCu_-en.jsonl
+calls  16 planned for 66 blocks; 66 blocks translated
+note   47 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→12, ^1-2: 1→4, ^1-3: 1→2, ^1-4: 1→2, ^1-5: 1→2, ^1-6: 1→11, ^1-7: 1→9, ^1-8: 1→9, ^1-9: 1→2, ^1-11: 1→2 …
+
+===== 2026-12-20T02:21:34 --headings
+source     : 1-SOURCES/Text/Sh_3CCu_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 1.4s  The Exposition of the Divination for Casting Dice, S
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCu_-en.md  (2 heading(s) translated this run)

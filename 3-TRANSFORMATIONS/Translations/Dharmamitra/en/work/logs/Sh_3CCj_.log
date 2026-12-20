@@ -1,0 +1,27 @@
+
+===== 2026-12-20T01:43:48 blocks
+source     : 1-SOURCES/Text/Sh_3CCj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 4 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 102 src, 1233 payload) … 3.3s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4  (4 blk, 622 src, 2221 payload) … 11.7s  From the forest of emptiness, flowers bloom in full 
+[3/4] ^a-1  (1 blk, 53 src, 2492 payload) … 4.4s  This concludes the work composed by the Lord of Yogi
+[4/4] ^a-2  (1 blk, 69 src, 2262 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+68.2s  Translated by the master Dhirishrījñāna and the tran
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCj_-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCj_-en.jsonl
+calls  4 planned for 8 blocks; 8 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T01:45:15 --headings
+source     : 1-SOURCES/Text/Sh_3CCj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  The Song of Coemergence
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCj_-en.md  (6 heading(s) translated this run)

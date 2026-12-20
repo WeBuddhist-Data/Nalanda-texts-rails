@@ -1,0 +1,124 @@
+
+===== 2026-12-19T16:23:30 blocks
+source     : 1-SOURCES/Text/Ar_3CBa_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 637 total, 0 already in ledger, 637 to do
+batching   : 91 calls for 637 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/91] ^I-2,^I-3  (2 blk, 266 src, 1463 payload) … 8.5s  In the language of India:
+[2/91] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1180 src, 3195 payload) … 29.3s  To Nāgārjuna, preceded by the four syllables,
+[3/91] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 606 src, 3009 payload) … 15.9s  This treatise, which relies upon the ultimate meanin
+[4/91] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1022 src, 3452 payload) … 16.0s  First, for the time being, the master
+[5/91] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16  (9 blk, 1182 src, 3547 payload) … 30.4s  Sound, Youth, and the Possessor of the Bindu—
+[6/91] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1121 src, 3395 payload) … 16.5s  Then, through exertion in the mantra approach (*sevā
+[7/91] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (8 blk, 1162 src, 3701 payload) … 26.0s  Joining the wind with the wind at the heart,
+[8/91] ^3-17,^3-18,^3-19,^3-20,^3-21,^3-22  (6 blk, 734 src, 3510 payload) … 19.5s  *Kroṭika* and *joṭika*,
+[9/91] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8  (8 blk, 1110 src, 3556 payload) … 13.9s  Next, I shall explain the ritual of the maṇḍala,
+[10/91] ^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16  (8 blk, 1135 src, 3941 payload) … 14.8s  Oṃ! Whatever lords of the locality there may be, dep
+[11/91] ^4-17,^4-18,^4-19  (3 blk, 286 src, 2582 payload) … 4.0s  Just as in the ancient mantras,
+[12/91] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 1114 src, 3360 payload) … 13.6s  With the five colors applied,
+[13/91] ^5-9,^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16  (8 blk, 1117 src, 3605 payload) … 19.7s  Square and possessing four gates,
+[14/91] ^5-17  (1 blk, 77 src, 2547 payload) … 2.5s  The thread of primordial wisdom, the purification of
+[15/91] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1097 src, 3574 payload) … 24.4s  Then, having emanated one’s own body
+[16/91] ^6-7,^6-8,^6-9,^6-10,^6-11,^6-12,^6-13,^6-14  (8 blk, 1188 src, 3916 payload) … 27.6s  Standing in the direction of the southern gate,
+[17/91] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1061 src, 3622 payload) … 21.8s  Then the mantrin, abiding in the samādhi of Vajradāk
+[18/91] ^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17  (8 blk, 1134 src, 3401 payload) … 35.2s  Having donned the armors,
+[19/91] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 986 src, 3508 payload) … 16.8s  Then, commence the Great Yoga (*mahāyoga*).
+[20/91] ^8-8,^8-9,^8-10,^8-11,^8-12,^8-13,^8-14,^8-15  (8 blk, 1181 src, 3673 payload) … 23.4s  Above, an arrow should be placed.
+[21/91] ^8-16,^8-17,^8-18,^8-19,^8-20,^8-21,^8-22,^8-23  (8 blk, 1168 src, 3808 payload) … 19.6s  To the north of that is the goddess,
+[22/91] ^8-24,^8-25,^8-26,^8-27,^8-28,^8-29,^8-30  (7 blk, 1077 src, 3600 payload) … 20.1s  The two-armed goddess laughs with "Ha Ha!"
+[23/91] ^8-31,^8-32,^8-33,^8-34,^8-35,^8-36  (6 blk, 1027 src, 3558 payload) … 17.9s  Holding a battle-axe, a lasso, and the threatening g
+[24/91] ^8-37,^8-38,^8-39,^8-40,^8-41,^8-42,^8-43,^8-44,^8-45,^8-46  (10 blk, 1016 src, 3710 payload) … 24.3s  Haraṇī is at the southern gate;
+[25/91] ^8-47,^8-48,^8-49,^8-50,^8-51,^8-52  (6 blk, 462 src, 2408 payload) … 12.9s  HŪṂ HŪṂ
+[26/91] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1184 src, 3249 payload) … 27.3s  From the syllable *Me*, Ākāśeśvara is placed in the 
+[27/91] ^9-8,^9-9,^9-10,^9-11,^9-12,^9-13,^9-14,^9-15  (8 blk, 1171 src, 3785 payload) … 35.1s  To his right, arising from the syllable *laṃ*,
+[28/91] ^9-16,^9-17,^9-18,^9-19,^9-20,^9-21,^9-22  (7 blk, 1133 src, 3875 payload) … 22.2s  In the southeast is the lord of wealth known as Kube
+[29/91] ^9-23,^9-24,^9-25,^9-26  (4 blk, 530 src, 3231 payload) … 5.1s  To her right, arising from the syllable BHAṂ,
+[30/91] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8,^10-9,^10-10  (10 blk, 1118 src, 3431 payload) … 33.8s  On the circular outer perimeter,
+[31/91] ^10-11,^10-12,^10-13,^10-14,^10-15,^10-16,^10-17,^10-18,^10-19,^10-20  (10 blk, 923 src, 3178 payload) … 12.6s  From the central square of the south,
+[32/91] ^10-21,^10-22,^10-23,^10-24,^10-25,^10-26,^10-27  (7 blk, 748 src, 2812 payload) … 7.1s  In its second square,
+[33/91] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6  (6 blk, 1106 src, 3251 payload) … 10.2s  Then, having generated the entire maṇḍala,
+[34/91] ^11-7,^11-8,^11-9,^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16  (10 blk, 1174 src, 3958 payload) … 15.8s  Having consecrated it with the previously taught man
+[35/91] ^11-17,^11-18,^11-19,^11-20,^11-21,^11-22,^11-23,^11-24  (8 blk, 847 src, 3071 payload) … 20.0s  Then, with fragrant water
+[36/91] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9,^12-10  (10 blk, 1158 src, 3195 payload) … 18.6s  Then the Tathāgata
+[37/91] ^12-11,^12-12,^12-13,^12-14,^12-15  (5 blk, 484 src, 2722 payload) … 12.6s  That itself consists of smoke and the three stains.
+[38/91] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1112 src, 3260 payload) … 15.5s  For others, together with their consorts,
+[39/91] ^13-9,^13-10,^13-11,^13-12,^13-13,^13-14  (6 blk, 763 src, 3406 payload) … 15.0s  Having placed those very fists,
+[40/91] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7  (7 blk, 1120 src, 3227 payload) … 19.5s  Then, having bound the vajra-palms,
+[41/91] ^14-8,^14-9,^14-10  (3 blk, 329 src, 2569 payload) … 11.2s  Oṃ pinādatārāya svāhā |
+[42/91] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6,^15-7,^15-8,^15-9,^15-10  (10 blk, 1020 src, 3205 payload) … 10.0s  With these and other such four mudrās,
+[43/91] ^15-11,^15-12,^15-13,^15-14,^15-15,^15-16,^15-17,^15-18,^15-19,^15-20  (10 blk, 1116 src, 3353 payload) … 23.6s  Having firmly bound that very [mudrā],
+[44/91] ^15-21,^15-22,^15-23,^15-24,^15-25,^15-26,^15-27  (7 blk, 1110 src, 3582 payload) … 19.7s  Extending the hand of the Moon,
+[45/91] ^15-28,^15-29,^15-30,^15-31,^15-32,^15-33  (6 blk, 1058 src, 3640 payload) … 17.9s  Extending the solar hand,
+[46/91] ^15-34,^15-35  (2 blk, 355 src, 3253 payload) … 9.4s  Having thus sealed [the deity] with the four mudrās,
+[47/91] ^16-1,^16-2,^16-3,^16-4,^16-5,^16-6,^16-7,^16-8  (8 blk, 1110 src, 4091 payload) … 41.4s  Then, preceded by the lotus-circling gesture (*padma
+[48/91] ^16-9,^16-10,^16-11,^16-12,^16-13,^16-14,^16-15,^16-16  (8 blk, 1033 src, 3256 payload) … 35.5s  Having applied consciousness to the fearful,
+[49/91] ^16-17,^16-18,^16-19,^16-20,^16-21,^16-22  (6 blk, 710 src, 3026 payload) … 11.4s  With the sound of the vajra and bell,
+[50/91] ^17-1,^17-2,^17-3,^17-4,^17-5,^17-6,^17-7,^17-8,^17-9  (9 blk, 1179 src, 3393 payload) … 24.8s  Moving from the wisdom of equality,
+[51/91] ^17-10,^17-11,^17-12,^17-13,^17-14,^17-15  (6 blk, 700 src, 3132 payload) … 12.1s  Vajra wrathful one, great wrathful one,
+[52/91] ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8  (8 blk, 1046 src, 3357 payload) … 20.4s  Then, accompanied by the sound of the vajra and bell
+[53/91] ^18-9,^18-10,^18-11,^18-12,^18-13,^18-14,^18-15,^18-16,^18-17  (9 blk, 1157 src, 3513 payload) … 22.3s  Beautiful with a blue lattice of light rays,
+[54/91] ^18-18,^18-19,^18-20,^18-21  (4 blk, 519 src, 2978 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.4s  Glorious, the sovereign of supreme reality, beautifu
+[55/91] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6,^19-7,^19-8  (8 blk, 1155 src, 3272 payload) … 23.9s  Then, the wise one,
+[56/91] ^19-9,^19-10,^19-11,^19-12,^19-13,^19-14,^19-15,^19-16,^19-17  (9 blk, 1178 src, 3470 payload) … 28.0s  All the *Bhata*s and the Lord of the Assembly,
+[57/91] ^19-18,^19-19,^19-20,^19-21,^19-22,^19-23,^19-24  (7 blk, 1176 src, 3591 payload) … 21.0s  Sāgara and Mahāsāgara,
+[58/91] ^19-25,^19-26,^19-27,^19-28,^19-29,^19-30,^19-31,^19-32  (8 blk, 1115 src, 3683 payload) … 15.1s  OṂ DĀNA ADHIPATAYE VATTĀLI PHUṂ SVĀHĀ.
+[59/91] ^19-33,^19-34,^19-35,^19-36,^19-37,^19-38,^19-39,^19-40  (8 blk, 1016 src, 3151 payload) … 12.3s  Hārīṇī and Dīpikā,
+[60/91] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7,^20-8  (8 blk, 1122 src, 3377 payload) … 19.2s  Then, to the east or the north,
+[61/91] ^20-9,^20-10,^20-11,^20-12,^20-13,^20-14,^20-15,^20-16,^20-17,^20-18  (10 blk, 1190 src, 3950 payload) … 21.8s  In the Buddha, the Dharma, and the Saṅgha,
+[62/91] ^20-19,^20-20,^20-21  (3 blk, 380 src, 2631 payload) … 21.9s  Then, in his own place, the master,
+[63/91] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6,^21-7,^21-8,^21-9  (9 blk, 1180 src, 3625 payload) … 35.7s  Then, one should commence the fire offering (*homaka
+[64/91] ^21-10,^21-11,^21-12,^21-13,^21-14,^21-15,^21-16,^21-17,^21-18  (9 blk, 1184 src, 3572 payload) … 32.0s  With sacrificial wood (*samidh*) from the five types
+[65/91] ^21-19,^21-20,^21-21,^21-22,^21-23,^21-24,^21-25  (7 blk, 1131 src, 3804 payload) … 30.7s  Then, together with clarified butter and milk,
+[66/91] ^21-26,^21-27,^21-28,^21-29,^21-30  (5 blk, 687 src, 3740 payload) … 15.3s  Then, through the yoga of the past,
+[67/91] ^22-1,^22-2,^22-3,^22-4,^22-5,^22-6,^22-7,^22-8  (8 blk, 1136 src, 3683 payload) … 24.1s  Then, the five hooks and so forth
+[68/91] ^22-9,^22-10,^22-11,^22-12,^22-13,^22-14  (6 blk, 835 src, 3489 payload) … 23.3s  HŪṂ HŪṂ HŪṂ
+[69/91] ^23-1,^23-2,^23-3,^23-4,^23-5,^23-6,^23-7,^23-8  (8 blk, 1152 src, 3480 payload) … 12.1s  Then, the mind of the hero, together with the yoginī
+[70/91] ^23-9,^23-10,^23-11,^23-12,^23-13,^23-14,^23-15,^23-16  (8 blk, 1063 src, 3589 payload) … 11.4s  Having placed the moon within the sun,
+[71/91] ^23-17,^23-18,^23-19,^23-20  (4 blk, 618 src, 3092 payload) … 7.3s  Kīlikīlī, she of the great sound,
+[72/91] ^24-1,^24-2,^24-3,^24-4,^24-5,^24-6,^24-7,^24-8  (8 blk, 1056 src, 3478 payload) … 13.8s  Then, those five substances,
+[73/91] ^24-9,^24-10,^24-11,^24-12,^24-13,^24-14,^24-15,^24-16  (8 blk, 1119 src, 3589 payload) … 19.5s  A is the supreme of all syllables;
+[74/91] ^24-17,^24-18,^24-19,^24-20,^24-21,^24-22,^24-23,^24-24  (8 blk, 1075 src, 3518 payload) … 12.6s  ! marker split failed; retrying 8 blocks singly
+    ^24-17 … 1.8s  OṂ JÑĀNA-CAKṢU HŪṂ ĀḤ SVĀHĀ.
+    ^24-18 … 3.2s  The source of the thirty elements,
+    ^24-19 … 4.8s  Arisen from the mirror-like primordial wisdom,
+    ^24-20 … 4.4s  Arisen from the primordial wisdom of equality,
+    ^24-21 … 15.3s  Through the thorough investigation of the ten non-vi
+    ^24-22 … 1.7s  Arisen from the All-Creating Action,
+    ^24-23 … 4.7s  The tiger, lion, owl, and jackal
+    ^24-24 … 3.5s  The ḍākinīs Jvālāmukhī and Ākarṣaṇī,
+[75/91] ^24-25,^24-26,^24-27,^24-28,^24-29,^24-30,^24-31  (7 blk, 849 src, 3349 payload) … 12.7s  Pauṣṇī is Juhvā, the Caṇḍālī;
+[76/91] ^25-1,^25-2,^25-3,^25-4,^25-5,^25-6  (6 blk, 1187 src, 3323 payload) … 34.8s  Then, bowing with the five limbs,
+[77/91] ^25-7,^25-8  (2 blk, 189 src, 2937 payload) … 4.1s  By means of apprehending that very reality individua
+[78/91] ^26-1,^26-2,^26-3,^26-4,^26-5,^26-6,^26-7,^26-8  (8 blk, 1152 src, 3522 payload) … 17.2s  Then, in order to confer the empowerment,
+[79/91] ^26-9,^26-10,^26-11,^26-12,^26-13,^26-14,^26-15,^26-16,^26-17,^26-18  (10 blk, 1188 src, 3819 payload) … 18.1s  Having given everything away,
+[80/91] ^26-19,^26-20,^26-21,^26-22,^26-23,^26-24,^26-25,^26-26,^26-27,^26-28  (10 blk, 916 src, 3340 payload) … 22.3s  This is the nature of all the Buddhas,
+[81/91] ^26-29,^26-30,^26-31,^26-32,^26-33,^26-34,^26-35,^26-36,^26-37,^26-38  (10 blk, 842 src, 3044 payload) … 6.7s  Incense.
+[82/91] ^26-39,^26-40,^26-41,^26-42,^26-43,^26-44,^26-45,^26-46  (8 blk, 1027 src, 3111 payload) … 15.7s  The Conch.
+[83/91] ^26-47,^26-48,^26-49,^26-50,^26-51,^26-52,^26-53,^26-54,^26-55  (9 blk, 1173 src, 3556 payload) … 13.1s  Preceded by the practice of patience,
+[84/91] ^26-56  (1 blk, 62 src, 2266 payload) … 2.5s  This is the twenty-sixth [chapter], concerning all e
+[85/91] ^27-1,^27-2,^27-3,^27-4,^27-5,^27-6  (6 blk, 1083 src, 3298 payload) … 19.0s  Then, the wise disciple
+[86/91] ^27-7,^27-8,^27-9,^27-10,^27-11,^27-12,^27-13  (7 blk, 807 src, 3718 payload) … 24.1s  Having pleased the eight yoginīs with the garland-ma
+[87/91] ^28-1,^28-2,^28-3,^28-4,^28-5,^28-6,^28-7,^28-8  (8 blk, 1129 src, 3516 payload) … 16.7s  Then, having firmly bound the vajra-muṣṭi,
+[88/91] ^28-9,^28-10,^28-11,^28-12,^28-13,^28-14,^28-15  (7 blk, 1031 src, 3382 payload) … 13.8s  That which is the yoga of space
+[89/91] ^28-16,^28-17,^28-18,^28-19  (4 blk, 734 src, 3453 payload) … 15.2s  In the three realms of existence, his body is posses
+[90/91] ^a-1  (1 blk, 141 src, 2773 payload) … 13.0s  This concludes the *Essential Compendium of the Mand
+[91/91] ^a-2  (1 blk, 114 src, 2730 payload) … 3.1s  Translated, edited, and finalized by the great India
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBa_-en.md  (637/637 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBa_-en.jsonl
+calls  91 planned for 637 blocks; 637 blocks translated
+note   1 batch(es) fell back to one-block calls: ^24-17,^24-18,^24-19,^24-20,^24-21,^24-22,^24-23,^24-24
+note   51 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→4, ^1-1: 4→5, ^3-5: 5→4, ^3-6: 5→4, ^3-16: 8→7, ^4-9: 1→2, ^7-1: 4→3, ^7-16: 7→8, ^9-18: 4→5, ^12-4: 4→2 …
+
+===== 2026-12-19T16:53:31 --headings
+source     : 1-SOURCES/Text/Ar_3CBa_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 33 total, 0 already in ledger, 33 to do
+batching   : 2 call(s) for 33 heading(s)
+[1/2] 17 heading(s) ^0… 21.9s  ! marker split failed; retrying 17 singly
+[2/2] 16 heading(s) ^16-0… 21.1s  Sixteenth: The Ritual for Offering Tormas at the Fou
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBa_-en.md  (33 heading(s) translated this run)

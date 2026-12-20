@@ -1,0 +1,33 @@
+
+===== 2026-12-20T01:48:14 blocks
+source     : 1-SOURCES/Text/Na_3CAl_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 65 total, 0 already in ledger, 65 to do
+batching   : 10 calls for 65 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 151 src, 1295 payload) … 3.2s  In the language of India:
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1103 src, 2828 payload) … 10.1s  I prostrate to that Lord of Sages,
+[3/10] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1080 src, 3406 payload) … 9.9s  If the aggregates (*skandha*) have not ceased,
+[4/10] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1079 src, 3476 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+73.9s  Those who conceptually construct
+[5/10] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1080 src, 3449 payload) … 12.1s  Like a plantain tree, it lacks a core;
+[6/10] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (10 blk, 1182 src, 3490 payload) … 11.6s  As long as the mind wavers,
+[7/10] ^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (9 blk, 1114 src, 3402 payload) … 10.2s  If there is an assertion of functional entities,
+[8/10] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61  (6 blk, 749 src, 3044 payload) … 5.6s  Childish beings are attached to form;
+[9/10] ^a-1  (1 blk, 103 src, 2291 payload) … 1.8s  The *Yuktiṣaṣṭikākārikā*, composed by the venerable 
+[10/10] ^a-2  (1 blk, 105 src, 2176 payload) … 2.1s  It was revised and finalized by the Indian preceptor
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAl_-en.md  (65/65 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAl_-en.jsonl
+calls  10 planned for 65 blocks; 65 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-52: 4→5
+
+===== 2026-12-20T01:50:34 --headings
+source     : 1-SOURCES/Text/Na_3CAl_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.9s  The Verses on Reasoning in Sixty Stanzas (*Yuktiṣaṣṭ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAl_-en.md  (6 heading(s) translated this run)

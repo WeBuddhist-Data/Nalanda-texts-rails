@@ -1,0 +1,79 @@
+
+===== 2026-12-20T00:18:46 blocks
+source     : 1-SOURCES/Text/Na_3C9n_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 198 total, 0 already in ledger, 198 to do
+batching   : 40 calls for 198 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/40] ^I-1,^I-2  (2 blk, 244 src, 1427 payload) … 2.1s  In the language of India:
+[2/40] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1108 src, 3055 payload) … 10.2s  To Vajrapāṇi, who has attained mastery
+[3/40] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (7 blk, 963 src, 3497 payload) … 11.3s  Then, summon all the Buddhas,
+[4/40] ^2-1,^2-2  (2 blk, 232 src, 2743 payload) … 6.0s  For the sake of a well-bestowed site,
+[5/40] ^3-1  (1 blk, 296 src, 2389 payload) … 2.9s  When filling the site with excellent earth,
+[6/40] ^4-1,^4-2,^4-3  (3 blk, 375 src, 3265 payload) … 7.9s  Then, light emerges from the syllable *la*.
+[7/40] ^5-1,^5-2,^5-3,^5-4  (4 blk, 635 src, 3035 payload) … 8.6s  From this day forward, O Blue-Robed One,
+[8/40] ^6-1,^6-2  (2 blk, 190 src, 2738 payload) … 3.9s  Having obtained empowerment, recite the secret mantr
+[9/40] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 1083 src, 3135 payload) … 13.5s  Then, in the four directions, visualize the four yog
+[10/40] ^7-11,^7-12  (2 blk, 176 src, 2283 payload) … 3.6s  Then, the four wrathful deities of the four directio
+[11/40] ^8-1,^8-2,^8-3  (3 blk, 457 src, 2499 payload) … 14.3s  From this moment forth, O Blue-Robed One,
+[12/40] ^9-1,^9-2,^9-3,^9-4,^9-5  (5 blk, 755 src, 3358 payload) … 9.7s  Resting the bell in the crook of the left arm,
+[13/40] ^10-1,^10-2  (2 blk, 137 src, 2712 payload) … 1.8s  From the *Śrīnīlāmbaragarbha*:
+[14/40] ^11-1,^11-2  (2 blk, 196 src, 2572 payload) … 4.4s  Then, with the feet in the vajra posture,
+[15/40] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6  (6 blk, 1185 src, 3263 payload) … 16.8s  It is taught that from this day forward,
+[16/40] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1078 src, 3974 payload) … 17.1s  From this day forward, for the Blue-Robed One,
+[17/40] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9  (9 blk, 1155 src, 3359 payload) … 19.8s  Next, the ritual for examining the disciple should b
+[18/40] ^14-10,^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17  (8 blk, 988 src, 3211 payload) … 11.8s  Regarding the delightful commitments
+[19/40] ^14-18,^14-19,^14-20,^14-21,^14-22,^14-23  (6 blk, 1101 src, 3915 payload) … 15.7s  Then, having consecrated the protection cord:
+[20/40] ^14-24,^14-25,^14-26,^14-27,^14-28,^14-29  (6 blk, 1131 src, 3703 payload) … 8.9s  The *udumbara* flower, which appears in accordance w
+[21/40] ^15-1,^15-2,^15-3  (3 blk, 564 src, 3240 payload) … 9.3s  One should perform the ritual for laying the lines.
+[22/40] ^16-1,^16-2,^16-3,^16-4,^16-5  (5 blk, 974 src, 3982 payload) … 11.4s  Then, one should begin the colored powder [maṇḍala].
+[23/40] ^17-1,^17-2,^17-3,^17-4  (4 blk, 497 src, 3373 payload) … 6.1s  ! marker split failed; retrying 4 blocks singly
+    ^17-1 … 1.8s  Then, commence the ritual of offering.
+    ^17-2 … 2.8s  Arising from the mantra *vajrapuṣpe*,
+    ^17-3 … 4.3s  The green goddess of perfumed water offers water for
+    ^17-4 … 14.6s  First, having generated the awakening mind and prost
+[24/40] ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8,^18-9  (9 blk, 1040 src, 3582 payload) … 11.9s  ! marker split failed; retrying 9 blocks singly
+    ^18-1 … 6.3s  Then, the disciples should be introduced.
+    ^18-2 … 8.6s  "O delightful Great Yogin,
+    ^18-3 … 6.2s  This maṇḍala of the Supreme Secret Blue Robe
+    ^18-4 … 1.2s  This is the oral instruction.
+    ^18-5 … 4.5s  If you should speak of this to him,
+    ^18-6 … 2.8s  This explains the faults.
+    ^18-7 … 4.3s  Then, generate the sattva within the heart.
+    ^18-8 … 5.4s  Alternatively, having given the scented water, say:
+    ^18-9 … 3.8s  Oṃ vajrasattva hūṃ mahāpañcāmṛta |
+[25/40] ^18-10,^18-11,^18-12,^18-13,^18-14,^18-15,^18-16,^18-17,^18-18,^18-19  (10 blk, 1126 src, 3308 payload) … 19.6s  From this day forward, my son,
+[26/40] ^18-20,^18-21,^18-22,^18-23,^18-24,^18-25,^18-26,^18-27,^18-28,^18-29  (10 blk, 1037 src, 3379 payload) … 33.5s  Having looked with a startled gaze,
+[27/40] ^18-30,^18-31,^18-32,^18-33,^18-34,^18-35,^18-36,^18-37,^18-38,^18-39  (10 blk, 957 src, 3060 payload) … 25.6s  Oṃ! To the one who bears the signs of the five primo
+[28/40] ^18-40,^18-41,^18-42,^18-43,^18-44,^18-45,^18-46,^18-47  (8 blk, 736 src, 2820 payload) … 18.7s  Thus it is said.
+[29/40] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6  (6 blk, 1005 src, 3117 payload) … 14.7s  For individuals seeking either attachment or liberat
+[30/40] ^19-7,^19-8  (2 blk, 443 src, 3183 payload) … 10.9s  Regarding the physical image of the Tathāgata,
+[31/40] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7  (7 blk, 1041 src, 4093 payload) … 19.7s  Then, the secret empowerment is conferred.
+[32/40] ^20-8,^20-9  (2 blk, 280 src, 3283 payload) … 4.7s  It thoroughly awakens those facing death,
+[33/40] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6,^21-7,^21-8,^21-9  (9 blk, 1137 src, 3743 payload) … 16.3s  Then, the wisdom-gnosis empowerment (*prajñājñānābhi
+[34/40] ^21-10  (1 blk, 717 src, 2989 payload) … 11.3s  Then, having spread out a comfortable seat,
+[35/40] ^22-1,^22-2  (2 blk, 318 src, 4041 payload) … 9.4s  Then, the prophecy is given:
+[36/40] ^23-1,^23-2  (2 blk, 206 src, 2394 payload) … 11.0s  ! marker split failed; retrying 2 blocks singly
+    ^23-1 … 5.0s  In whatever manner beings are to be tamed,
+    ^23-2 … 3.1s  Thus it is said:
+[37/40] ^24-1,^24-2  (2 blk, 301 src, 2408 payload) … 7.7s  Then, that noble disciple
+[38/40] ^25-1,^25-2,^25-3,^25-4,^25-5  (5 blk, 898 src, 3356 payload) … 15.6s  Next, the samaya should be conferred:
+[39/40] ^26-1,^26-2,^26-3,^26-4  (4 blk, 1074 src, 3709 payload) … 20.3s  From this moment forth, one should offer
+[40/40] ^a-1  (1 blk, 84 src, 3275 payload) … 11.5s  The Maṇḍala Rite of the Glorious Nīlāmbaradhara, com
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9n_-en.md  (198/198 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9n_-en.jsonl
+calls  40 planned for 198 blocks; 198 blocks translated
+note   3 batch(es) fell back to one-block calls: ^17-1,^17-2,^17-3,^17-4; ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8,^18-9; ^23-1,^23-2
+note   37 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-5: 6→7, ^1-8: 1→11, ^3-1: 1→11, ^4-3: 1→4, ^5-1: 1→7, ^7-4: 1→2, ^7-7: 1→7, ^7-8: 1→2, ^9-2: 1→5 …
+
+===== 2026-12-20T00:28:00 --headings
+source     : 1-SOURCES/Text/Na_3C9n_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 30 total, 0 already in ledger, 30 to do
+batching   : 2 call(s) for 30 heading(s)
+[1/2] 20 heading(s) ^0… 7.5s  The Complete Ritual Manual for the Maṇḍala of the No
+[2/2] 10 heading(s) ^19-0… 14.3s  The Ritual for Condensing the Eightfold Maṇḍala Ritu
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9n_-en.md  (30 heading(s) translated this run)

@@ -1,0 +1,29 @@
+
+===== 2026-12-20T01:50:51 blocks
+source     : 1-SOURCES/Text/Sh_3CCy_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 7 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 184 src, 1353 payload) … 6.9s  In the language of India: *Hevajrodabhava-kurukullay
+[2/7] ^1-1,^1-2  (2 blk, 655 src, 2532 payload) … 8.9s  Impelled by the supreme vital wind (*prāṇa-vāyu*) fr
+[3/7] ^2-1,^2-2  (2 blk, 286 src, 3467 payload) … 7.6s  As before, having emerged from the arrow, it enters 
+[4/7] ^3-1,^3-2  (2 blk, 291 src, 2522 payload) … 2.3s  Having clearly seen [the deity] residing in the cent
+[5/7] ^4-1,^4-2  (2 blk, 146 src, 2466 payload) … 8.2s  With the form of a steady lamp,
+[6/7] ^5-1,^5-2,^5-3  (3 blk, 592 src, 2482 payload) … 4.8s  Clearly abiding upon a wind maṇḍala, her heart is pi
+[7/7] ^a-1  (1 blk, 586 src, 3254 payload) … 17.3s  The Five Great Pith Instructions on Kurukullā derive
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCy_-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCy_-en.jsonl
+calls  7 planned for 14 blocks; 14 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 8→7, ^a-1: 1→18
+
+===== 2026-12-20T01:51:47 --headings
+source     : 1-SOURCES/Text/Sh_3CCy_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 5.3s  The Five Great Pith Instructions of Kurukullā Derive
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCy_-en.md  (9 heading(s) translated this run)

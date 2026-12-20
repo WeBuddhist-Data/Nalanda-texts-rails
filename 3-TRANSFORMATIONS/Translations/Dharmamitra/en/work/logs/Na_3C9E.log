@@ -1,0 +1,26 @@
+
+===== 2026-12-20T00:01:56 blocks
+source     : 1-SOURCES/Text/Na_3C9E.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 4 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 183 src, 1339 payload) … 2.2s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1097 src, 2878 payload) … 26.2s  You have not come, nor do you go;
+[3/4] ^1-10,^1-11  (2 blk, 221 src, 2649 payload) … 3.8s  Without end and without middle,
+[4/4] ^a-1  (1 blk, 113 src, 2240 payload) … 5.5s  The *Ultimate Praise of the Noble and Venerable Mañj
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9E-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9E-en.jsonl
+calls  4 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T00:02:34 --headings
+source     : 1-SOURCES/Text/Na_3C9E.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.2s  The Ultimate Praise of the Noble and Venerable Mañju
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9E-en.md  (5 heading(s) translated this run)

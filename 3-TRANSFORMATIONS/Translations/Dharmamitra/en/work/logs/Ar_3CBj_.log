@@ -1,0 +1,42 @@
+
+===== 2026-12-19T16:25:17 blocks
+source     : 1-SOURCES/Text/Ar_3CBj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 57 total, 0 already in ledger, 57 to do
+batching   : 10 calls for 57 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 148 src, 1298 payload) … 10.1s  In the language of India:
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1109 src, 2825 payload) … 22.6s  ! marker split failed; retrying 9 blocks singly
+    ^1-1 … 3.8s  I prostrate to the body of primordial wisdom,
+    ^1-2 … 3.6s  However many conceptualizations there are of "existe
+    ^1-3 … 8.6s  However many conceptualizations there are of non-exi
+    ^1-4 … 2.9s  Whatever conceptualization arises in the middle
+    ^1-5 … 3.0s  The nature of the bodies of the Buddhas,
+    ^1-6 … 5.5s  That which pervades all the three worlds, both anima
+    ^1-7 … 1.9s  Purity and vows are not required here;
+    ^1-8 … 9.6s  Whoever understands it in this way,
+    ^1-9 … 4.1s  The yogi who abides in illusion—
+[3/10] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (8 blk, 980 src, 3319 payload) … 9.9s  Great Vajra and Great Powerful One,
+[4/10] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (6 blk, 960 src, 3286 payload) … 14.7s  From clear light (*prabhāsvara*) comes the great voi
+[5/10] ^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (7 blk, 1136 src, 3537 payload) … 17.9s  Like an illusion, a mirage, a city of *gandharvas*,
+[6/10] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (7 blk, 1059 src, 3783 payload) … 12.7s  The passage of excrement, urine, and so forth,
+[7/10] ^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (9 blk, 1143 src, 3601 payload) … 26.6s  Through the illusion-like samādhi,
+[8/10] ^1-47,^1-48,^1-49,^1-50,^1-51,^1-52  (6 blk, 1053 src, 3367 payload) … 18.7s  Bodies, abodes, and enjoyments,
+[9/10] ^1-53,^1-54  (2 blk, 392 src, 3185 payload) … 12.4s  Whatever mountains and eight great oceans there are,
+[10/10] ^a-1  (1 blk, 78 src, 2802 payload) … 1.7s  The *Stages of Self-Consecration* (Svādhiṣṭhānakrama
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBj_-en.md  (57/57 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBj_-en.jsonl
+calls  10 planned for 57 blocks; 57 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 4→3, ^1-50: 4→5
+
+===== 2026-12-19T16:28:27 --headings
+source     : 1-SOURCES/Text/Ar_3CBj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 7.1s  The Detailed Analysis of the Stages of Self-Consecra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBj_-en.md  (5 heading(s) translated this run)

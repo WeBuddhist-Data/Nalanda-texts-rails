@@ -1,0 +1,55 @@
+
+===== 2026-12-20T02:01:55 blocks
+source     : 1-SOURCES/Text/Na_3CBP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 274 total, 0 already in ledger, 274 to do
+batching   : 33 calls for 274 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/33] ^I-1,^I-2  (2 blk, 141 src, 1282 payload) … 5.3s  In the language of India:
+[2/33] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1132 src, 2827 payload) … 40.3s  One should subdue unruly people,
+[3/33] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1185 src, 3576 payload) … 27.1s  To misunderstand secret mantras (*vidyā-mantra*) is 
+[4/33] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (9 blk, 1140 src, 3422 payload) … 22.4s  Not being treated with contempt is the root of being
+[5/33] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38  (10 blk, 1105 src, 3405 payload) … 13.7s  Like an anthill, honey,
+[6/33] ^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (10 blk, 1125 src, 3419 payload) … 22.6s  As long as the path is seen,
+[7/33] ^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57  (9 blk, 1130 src, 3447 payload) … 16.8s  Profitless trade, harming those with a retinue,
+[8/33] ^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66  (9 blk, 1141 src, 3494 payload) … 13.2s  When illness and hardship arise,
+[9/33] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75  (9 blk, 1074 src, 3309 payload) … 11.7s  The happiness and suffering of human beings
+[10/33] ^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84  (9 blk, 1170 src, 3565 payload) … 19.2s  Whatever great task a person intends to perform,
+[11/33] ^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94  (10 blk, 1166 src, 3766 payload) … 16.3s  In times of strife, a king should secure his wealth;
+[12/33] ^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104  (10 blk, 1189 src, 3196 payload) … 13.7s  Though young, they delight in the tranquility of the
+[13/33] ^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112  (8 blk, 1156 src, 3657 payload) … 15.4s  Having completely forsaken the Buddha, the Protector
+[14/33] ^1-113,^1-114,^1-115,^1-116,^1-117,^1-118,^1-119,^1-120,^1-121  (9 blk, 1180 src, 3546 payload) … 19.7s  Regarding wealth accumulated through great effort,
+[15/33] ^1-122,^1-123,^1-124,^1-125,^1-126,^1-127,^1-128,^1-129  (8 blk, 1116 src, 3538 payload) … 16.8s  In the supreme forest, frequented by tigers and lord
+[16/33] ^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138  (9 blk, 1172 src, 3951 payload) … 14.9s  Shave away the defects of your faults!
+[17/33] ^1-139,^1-140,^1-141,^1-142,^1-143,^1-144,^1-145,^1-146,^1-147,^1-148  (10 blk, 1132 src, 3519 payload) … 14.5s  The wise should study at all times,
+[18/33] ^1-149,^1-150,^1-151,^1-152,^1-153,^1-154,^1-155,^1-156,^1-157  (9 blk, 1128 src, 3527 payload) … 9.2s  When something rises,
+[19/33] ^1-158,^1-159,^1-160,^1-161,^1-162,^1-163,^1-164,^1-165,^1-166,^1-167  (10 blk, 1183 src, 3641 payload) … 15.9s  The renown of the wise increases
+[20/33] ^1-168,^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175,^1-176,^1-177  (10 blk, 1153 src, 3282 payload) … 13.4s  Because the poor are destitute of the Dharma,
+[21/33] ^1-178,^1-179,^1-180,^1-181,^1-182,^1-183,^1-184,^1-185  (8 blk, 1081 src, 3363 payload) … 8.2s  Just as the moon waxes and wanes,
+[22/33] ^1-186,^1-187,^1-188,^1-189,^1-190,^1-191,^1-192,^1-193,^1-194,^1-195  (10 blk, 1169 src, 3653 payload) … 11.9s  The words spoken from the mouth are one thing,
+[23/33] ^1-196,^1-197,^1-198,^1-199,^1-200,^1-201,^1-202,^1-203,^1-204  (9 blk, 1081 src, 3450 payload) … 9.3s  Abandon all worldly bustle and distraction.
+[24/33] ^1-205,^1-206,^1-207,^1-208,^1-209,^1-210,^1-211,^1-212  (8 blk, 1077 src, 3409 payload) … 9.8s  In this world, those who perform labor
+[25/33] ^1-213,^1-214,^1-215,^1-216,^1-217,^1-218,^1-219,^1-220,^1-221  (9 blk, 1150 src, 3524 payload) … 9.4s  If one possesses wealth but does not give,
+[26/33] ^1-222,^1-223,^1-224,^1-225,^1-226,^1-227,^1-228,^1-229,^1-230  (9 blk, 1151 src, 3509 payload) … 12.0s  Who among those who speak of knowing
+[27/33] ^1-231,^1-232,^1-233,^1-234,^1-235,^1-236,^1-237,^1-238,^1-239  (9 blk, 1104 src, 3493 payload) … 14.9s  Whatever the initial undertaking may be,
+[28/33] ^1-240,^1-241,^1-242,^1-243,^1-244,^1-245,^1-246,^1-247,^1-248  (9 blk, 1071 src, 3418 payload) … 16.1s  A person who lacks noble lineage and friends
+[29/33] ^1-249,^1-250,^1-251,^1-252,^1-253,^1-254,^1-255,^1-256,^1-257,^1-258  (10 blk, 1160 src, 3422 payload) … 14.4s  A two-legged beast in plain sight—
+[30/33] ^1-259,^1-260,^1-261,^1-262,^1-263,^1-264,^1-265,^1-266,^1-267,^1-268  (10 blk, 1187 src, 3449 payload) … 20.2s  Even if one has not witnessed the conduct of a fathe
+[31/33] ^1-269,^1-270  (2 blk, 168 src, 2509 payload) … 6.9s  It is said that at the time of the ocean’s destructi
+[32/33] ^a-1  (1 blk, 81 src, 2050 payload) … 1.4s  The second chapter, translated separately from the w
+[33/33] ^a-2  (1 blk, 79 src, 1961 payload) … 1.8s  Translated, edited, and finalized by the translator 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBP-en.md  (274/274 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBP-en.jsonl
+calls  33 planned for 274 blocks; 274 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-20: 4→3, ^1-27: 4→3, ^1-85: 4→5, ^1-124: 3→4, ^1-128: 3→4, ^1-180: 4→3, ^1-195: 4→3, ^1-210: 4→3, ^1-219: 4→3 …
+
+===== 2026-12-20T02:09:53 --headings
+source     : 1-SOURCES/Text/Na_3CBP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.7s  The Treatise on Ethics: The Staff of Wisdom (*Prajñā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBP-en.md  (6 heading(s) translated this run)

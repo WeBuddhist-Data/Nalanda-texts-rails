@@ -1,0 +1,34 @@
+
+===== 2026-12-19T18:11:40 blocks
+source     : 1-SOURCES/Text/At_3CGa_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 12 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 37 src, 964 payload) … 9.4s  Homage to the Great Compassionate One.
+[2/12] ^1-1  (1 blk, 440 src, 1627 payload) … 4.7s  Having prepared the ritual implements for the water 
+[3/12] ^2-1  (1 blk, 437 src, 2763 payload) … 17.4s  As for the contents, within each vessel, visualize t
+[4/12] ^3-1  (1 blk, 292 src, 3746 payload) … 13.5s  Light rays radiate from those syllables, invoking th
+[5/12] ^4-1  (1 blk, 170 src, 3154 payload) … 3.3s  Then, from the practitioner’s own heart, light rays 
+[6/12] ^5-1  (1 blk, 459 src, 3911 payload) … 8.1s  One should perform the offering by forming the vajra
+[7/12] ^6-1  (1 blk, 87 src, 3681 payload) … 1.7s  Then, as for the gift of Dharma, one should perform 
+[8/12] ^7-1  (1 blk, 23 src, 3124 payload) … 1.3s  Then, one should offer aspiration prayers.
+[9/12] ^8-1  (1 blk, 281 src, 3050 payload) … 16.9s  Then, the invocation of truth is as follows:
+[10/12] ^9-1,^9-2,^9-3,^9-4  (4 blk, 488 src, 2928 payload) … 6.1s  Then, the aspiration prayer:
+[11/12] ^a-1  (1 blk, 154 src, 2560 payload) … 9.2s  This completes the text of the Stainless Water Offer
+[12/12] ^a-2  (1 blk, 177 src, 2575 payload) … 13.0s  The petitioner, Kantön Lekpai Sherab, requested this
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGa_-en.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGa_-en.jsonl
+calls  12 planned for 15 blocks; 15 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^2-1: 1→3, ^5-1: 1→9, ^8-1: 1→10, ^9-2: 4→5
+
+===== 2026-12-19T18:13:25 --headings
+source     : 1-SOURCES/Text/At_3CGa_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 9.2s  The Ritual for Water Torma Offerings (Chutor Gyi Cho
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGa_-en.md  (14 heading(s) translated this run)

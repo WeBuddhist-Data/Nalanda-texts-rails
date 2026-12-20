@@ -1,0 +1,31 @@
+
+===== 2026-12-20T02:57:15 blocks
+source     : 1-SOURCES/Text/Va_3CEc_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 33 total, 0 already in ledger, 33 to do
+batching   : 9 calls for 33 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 118 src, 1238 payload) … 2.4s  In the language of India:
+[2/9] ^1-1,^1-2  (2 blk, 239 src, 1894 payload) … 8.5s  "What accumulation of merit and
+[3/9] ^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (7 blk, 1155 src, 3248 payload) … 13.0s  One should give away both body and life
+[4/9] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 1087 src, 4145 payload) … 12.2s  These living beings are submerged in the river of su
+[5/9] ^1-16,^1-17,^1-18,^1-19,^1-20  (5 blk, 1090 src, 4069 payload) … 12.1s  As for those gods who indulge in sensual desires,
+[6/9] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (7 blk, 1087 src, 4227 payload) … 14.1s  Just as a lamp that burns for a long time
+[7/9] ^1-28,^1-29  (2 blk, 351 src, 3109 payload) … 4.9s  Generosity, pleasant speech,
+[8/9] ^a-1  (1 blk, 58 src, 2493 payload) … 1.4s  The *Saṃghakathā* composed by the master Vasubandhu 
+[9/9] ^a-2  (1 blk, 110 src, 2357 payload) … 6.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEc_-en.md  (33/33 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEc_-en.jsonl
+calls  9 planned for 33 blocks; 33 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-17: 10→8, ^1-21: 8→10
+
+===== 2026-12-20T02:58:30 --headings
+source     : 1-SOURCES/Text/Va_3CEc_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.3s  The Discourse on the Accumulations
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEc_-en.md  (8 heading(s) translated this run)

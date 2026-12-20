@@ -1,0 +1,28 @@
+
+===== 2026-12-20T01:01:59 blocks
+source     : 1-SOURCES/Text/Na_3CAf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 6 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2,^I-3  (3 blk, 211 src, 1353 payload) … 4.0s  The Sādhana of the Sole Principal Deity, the Four-Ar
+[2/6] ^1-1,^1-2  (2 blk, 760 src, 2750 payload) … 14.2s  First, the mantrin should fully perfect the identity
+[3/6] ^1-3,^1-4  (2 blk, 1028 src, 4489 payload) … 12.8s  Then, from the total transformation of the syllable 
+[4/6] ^1-5,^1-6,^1-7  (3 blk, 849 src, 2712 payload) … 12.1s  Then, one should offer the five nectars (*pañcāmṛta*
+[5/6] ^a-1  (1 blk, 52 src, 3208 payload) … 2.7s  This concludes the work composed by the venerable ma
+[6/6] ^a-2  (1 blk, 78 src, 1836 payload) … 6.1s  It was translated in the presence of the great accom
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAf_-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAf_-en.jsonl
+calls  6 planned for 12 blocks; 12 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→2, ^1-5: 1→10, ^1-6: 1→5
+
+===== 2026-12-20T01:02:51 --headings
+source     : 1-SOURCES/Text/Na_3CAf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 1.5s  ༄༅།
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAf_-en.md  (6 heading(s) translated this run)

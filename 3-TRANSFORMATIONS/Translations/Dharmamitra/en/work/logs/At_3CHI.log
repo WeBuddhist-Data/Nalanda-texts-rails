@@ -1,0 +1,30 @@
+
+===== 2026-12-19T22:03:51 blocks
+source     : 1-SOURCES/Text/At_3CHI.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 62 total, 0 already in ledger, 62 to do
+batching   : 8 calls for 62 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 132 src, 1270 payload) … 9.7s  In the language of India:
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 920 src, 2563 payload) … 16.4s  Homage to the Venerable Tārā!
+[3/8] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 622 src, 2756 payload) … 16.0s  Abandon gain and honor,
+[4/8] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (10 blk, 1033 src, 2868 payload) … 16.0s  Toward extraordinary persons,
+[5/8] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (10 blk, 789 src, 2812 payload) … 16.8s  Whatever task was first undertaken,
+[6/8] ^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (10 blk, 850 src, 2790 payload) … 25.1s  When desire, malice, sleep, and lethargy,
+[7/8] ^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59  (9 blk, 1116 src, 2984 payload) … 24.1s  Always show reverence to the Triple Gem,
+[8/8] ^a-1  (1 blk, 65 src, 2113 payload) … 4.6s  Translated by the translator, the bhikṣu Tsultrim Gy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHI-en.md  (62/62 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHI-en.jsonl
+calls  8 planned for 62 blocks; 62 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-56: 4→6, ^1-58: 2→3, ^a-1: 1→2
+
+===== 2026-12-19T22:06:00 --headings
+source     : 1-SOURCES/Text/At_3CHI.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.0s  The Stainless Precious Letter
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHI-en.md  (5 heading(s) translated this run)

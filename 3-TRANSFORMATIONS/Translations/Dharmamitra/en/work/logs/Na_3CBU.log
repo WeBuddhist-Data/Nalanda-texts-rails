@@ -1,0 +1,25 @@
+
+===== 2026-12-20T02:10:38 blocks
+source     : 1-SOURCES/Text/Na_3CBU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 3 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1153 src, 2344 payload) … 10.0s  Homage to the Three Jewels.
+[2/3] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (6 blk, 1097 src, 3366 payload) … 16.5s  May all become skilled in means,
+[3/3] ^1-17,^1-18,^1-19,^1-20,^1-21  (5 blk, 624 src, 3286 payload) … 6.7s  Like earth, water, fire, and wind,
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBU-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBU-en.jsonl
+calls  3 planned for 21 blocks; 21 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 3→4
+
+===== 2026-12-20T02:11:12 --headings
+source     : 1-SOURCES/Text/Na_3CBU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.4s  From *The Precious Garland: Advice to a King*, here 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBU-en.md  (2 heading(s) translated this run)

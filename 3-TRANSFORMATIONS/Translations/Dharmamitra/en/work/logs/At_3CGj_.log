@@ -1,0 +1,42 @@
+
+===== 2026-12-19T21:52:36 blocks
+source     : 1-SOURCES/Text/At_3CGj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 34 total, 0 already in ledger, 34 to do
+batching   : 12 calls for 34 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 276 src, 1424 payload) … 13.1s  The Sadhana of Acala, the King of Wrathful Deities, 
+[2/12] ^1-1,^1-2  (2 blk, 852 src, 2840 payload) … 21.8s  Homage to the Noble Mañjuśrī, the manifest deity, an
+[3/12] ^1-3,^1-4,^1-5  (3 blk, 1000 src, 4757 payload) … 26.7s  From that, light of five colors radiates forth, clea
+[4/12] ^1-6,^1-7,^1-8,^1-9  (4 blk, 1010 src, 4754 payload) … 25.0s  Following that, preceded by the recitation of the ma
+[5/12] ^1-10,^1-11  (2 blk, 977 src, 4313 payload) … 40.7s  Then, in their presence, kneeling with the kneecaps 
+[6/12] ^1-12  (1 blk, 768 src, 4185 payload) … 17.5s  Having thus generated the accumulation of merit, in 
+[7/12] ^1-13  (1 blk, 505 src, 4088 payload) … 14.6s  One should gaze upon the three worlds, including all
+[8/12] ^1-14  (1 blk, 1374 src, 3820 payload) … 23.7s  From that, light rays radiate and pervade everywhere
+[9/12] ^1-15,^1-16,^1-17  (3 blk, 1184 src, 2448 payload) … 25.0s  Following that, one should visualize at the heart of
+[10/12] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (7 blk, 1112 src, 4007 payload) … 21.4s  If one becomes weary from meditation, one should per
+[11/12] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (7 blk, 796 src, 3101 payload) … 22.1s  ! marker split failed; retrying 7 blocks singly
+    ^1-25 … 3.0s  If one meditates in such a manner, with devotion, fo
+    ^1-26 … 3.5s  Ordinary conceptual thoughts are reversed.
+    ^1-27 … 7.8s  When the mind becomes utterly stable
+    ^1-28 … 3.7s  Then, through becoming familiar with the stages
+    ^1-29 … 9.4s  Having cleared away the cataracts of conceptualizati
+    ^1-30 … 6.7s  The siddhi of Mahāmudrā,
+    ^1-31 … 1.7s  The Sadhana of Acala, the King of Wrathful Deities
+[12/12] ^a-1  (1 blk, 55 src, 2403 payload) … 4.0s  This concludes the work composed by the master, the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGj_-en.md  (34/34 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGj_-en.jsonl
+calls  12 planned for 34 blocks; 34 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→8, ^1-2: 1→7, ^1-3: 1→3, ^1-12: 1→9, ^1-13: 1→3, ^1-14: 1→5, ^1-25: 3→1
+
+===== 2026-12-19T21:57:27 --headings
+source     : 1-SOURCES/Text/At_3CGj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.6s  The Method for Accomplishing Acala, the King of Wrat
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGj_-en.md  (5 heading(s) translated this run)

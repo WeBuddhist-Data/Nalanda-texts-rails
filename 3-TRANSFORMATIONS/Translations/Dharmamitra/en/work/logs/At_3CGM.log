@@ -1,0 +1,30 @@
+
+===== 2026-12-19T17:59:15 blocks
+source     : 1-SOURCES/Text/At_3CGM.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 8 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 118 src, 1250 payload) … 2.9s  In the language of India:
+[2/8] ^1-1,^1-2,^1-3  (3 blk, 686 src, 2304 payload) … 20.4s  Having bowed deeply at the lotus feet of Tārā,
+[3/8] ^1-4,^1-5,^1-6,^1-7,^1-8  (5 blk, 1136 src, 4202 payload) … 17.9s  Then, in the center of a great lotus arising from *p
+[4/8] ^1-9,^1-10,^1-11  (3 blk, 706 src, 2975 payload) … 13.3s  Then, when one wishes to arise [from meditation], li
+[5/8] ^2-1,^2-2  (2 blk, 1149 src, 4262 payload) … 17.6s  Now, the application of protection will be briefly e
+[6/8] ^2-3,^2-4  (2 blk, 426 src, 3298 payload) … 11.3s  Likewise, if one travels along a path while maintain
+[7/8] ^a-1  (1 blk, 72 src, 2215 payload) … 13.9s  The sādhana of the Noble Tārā composed by the glorio
+[8/8] ^a-2  (1 blk, 116 src, 2487 payload) … 18.7s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGM-en.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGM-en.jsonl
+calls  8 planned for 19 blocks; 19 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→4, ^1-2: 12→10, ^1-3: 1→3, ^1-10: 1→3, ^2-1: 1→5, ^2-2: 1→8, ^2-3: 1→8, ^2-4: 1→2
+
+===== 2026-12-19T18:01:11 --headings
+source     : 1-SOURCES/Text/At_3CGM.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.1s  The Sadhana of Noble Tārā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGM-en.md  (7 heading(s) translated this run)

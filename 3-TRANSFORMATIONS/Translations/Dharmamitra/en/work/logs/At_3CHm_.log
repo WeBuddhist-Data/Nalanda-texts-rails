@@ -1,0 +1,41 @@
+
+===== 2026-12-19T18:51:34 blocks
+source     : 1-SOURCES/Text/At_3CHm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 15 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1  (1 blk, 47 src, 1014 payload) … 2.0s  Homage to the glorious Vajravidāraṇa!
+[2/15] ^1-1  (1 blk, 905 src, 2141 payload) … 15.6s  **The Pith Instructions on the Gradualist Path**
+[3/15] ^1-2  (1 blk, 698 src, 1781 payload) … 9.8s  Having first established the characteristics of enga
+[4/15] ^1-3  (1 blk, 326 src, 3377 payload) … 19.1s  First, regarding the presentation of the stages of h
+[5/15] ^1-4,^1-5  (2 blk, 1163 src, 3360 payload) … 26.8s  Regarding the transference of the elements into thei
+[6/15] ^1-6,^1-7,^1-8  (3 blk, 785 src, 2814 payload) … 8.2s  Regarding the transition of the deity’s color and po
+[7/15] ^1-9  (1 blk, 596 src, 3998 payload) … 11.6s  Regarding the identification of one’s own mind and t
+[8/15] ^1-10,^1-11  (2 blk, 487 src, 4206 payload) … 6.4s  Seeking the Abode of the Mind:
+[9/15] ^1-12  (1 blk, 199 src, 2815 payload) … 5.1s  Regarding resting in the state of natural abiding: d
+[10/15] ^1-13  (1 blk, 247 src, 3546 payload) … 8.4s  Regarding the time for reaching a definitive resolut
+[11/15] ^1-14,^1-15  (2 blk, 524 src, 3586 payload) … 17.7s  Regarding the practice of the yoga of the mind—how t
+[12/15] ^1-16  (1 blk, 315 src, 3658 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.8s  Regarding the final stage, when one has entered the 
+[13/15] ^1-17  (1 blk, 415 src, 4028 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+41.0s  Regarding the arising of the view that does not clin
+[14/15] ^1-18,^1-19  (2 blk, 542 src, 4096 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+124.2s  Regarding the measure of definitively entering medit
+[15/15] ^a-1  (1 blk, 95 src, 2723 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+96.7s  This concludes the compilation of the completion sta
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHm_-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHm_-en.jsonl
+calls  15 planned for 21 blocks; 21 blocks translated
+note   10 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→21, ^1-2: 1→11, ^1-3: 1→5, ^1-4: 1→9, ^1-9: 1→7, ^1-10: 1→5, ^1-13: 1→7, ^1-14: 1→5, ^1-16: 1→8, ^1-17: 1→5
+
+===== 2026-12-19T19:00:01 --headings
+source     : 1-SOURCES/Text/At_3CHm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 30.1s  Severing the Connection Between Body and Mind for th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHm_-en.md  (14 heading(s) translated this run)

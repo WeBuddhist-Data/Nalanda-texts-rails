@@ -1,0 +1,31 @@
+
+===== 2026-12-19T21:57:32 blocks
+source     : 1-SOURCES/Text/At_3CGs_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 9 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 111 src, 1237 payload) … 10.2s  In the language of India:
+[2/9] ^1-1  (1 blk, 61 src, 1483 payload) … 4.2s  The Dharma taught by the Buddhas
+[3/9] ^1-2,^1-3,^1-4  (3 blk, 296 src, 2116 payload) … 5.1s  There is the worldly conventional truth,
+[4/9] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (7 blk, 1118 src, 3314 payload) … 41.2s  The ultimate truth is one alone;
+[5/9] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (8 blk, 1055 src, 3522 payload) … 37.0s  Direct perception and inference are unnecessary;
+[6/9] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (7 blk, 1096 src, 3393 payload) … 21.9s  Without relying upon the conventional,
+[7/9] ^1-27  (1 blk, 145 src, 2734 payload) … 9.4s  King Gurupāla of Suvarṇadvīpa
+[8/9] ^a-1  (1 blk, 89 src, 2719 payload) … 3.1s  *Entering the Two Truths*, composed by the great lea
+[9/9] ^a-2  (1 blk, 74 src, 2598 payload) … 10.2s  It was translated, edited, and finalized by that ver
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGs_-en.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGs_-en.jsonl
+calls  9 planned for 31 blocks; 31 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-20: 6→5, ^1-26: 8→9
+
+===== 2026-12-19T21:59:55 --headings
+source     : 1-SOURCES/Text/At_3CGs_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 9.7s  The Entrance into the Two Truths
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGs_-en.md  (8 heading(s) translated this run)

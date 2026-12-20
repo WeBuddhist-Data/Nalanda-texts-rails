@@ -1,0 +1,34 @@
+
+===== 2026-12-19T23:51:31 blocks
+source     : 1-SOURCES/Text/Ka_3CDN.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 38 total, 0 already in ledger, 38 to do
+batching   : 12 calls for 38 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 110 src, 1249 payload) … 2.8s  In the language of India:
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1186 src, 2811 payload) … 25.8s  The commentary on the awakening mind (*bodhicitta*) 
+[3/12] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1072 src, 4522 payload) … 17.5s  The aggregate of form (*rūpaskandha*) is, for the ti
+[4/12] ^1-11,^1-12  (2 blk, 674 src, 3432 payload) … 16.0s  The Blessed One has taught that the mind is without 
+[5/12] ^1-13,^1-14  (2 blk, 1045 src, 4548 payload) … 8.0s  The aggregate of formations (*saṃskāra-skandha*) is 
+[6/12] ^1-15,^1-16,^1-17  (3 blk, 771 src, 3239 payload) … 5.9s  Mental consciousness arises in dependence upon the m
+[7/12] ^1-18,^1-19  (2 blk, 1028 src, 4369 payload) … 6.6s  First, how is it that the apprehended object does no
+[8/12] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (6 blk, 1082 src, 4796 payload) … 13.7s  Why is that? Lord of Secrets, it is because that min
+[9/12] ^1-26,^1-27,^1-28,^1-29,^1-30  (5 blk, 1131 src, 3503 payload) … 16.5s  Thus, the Bhagavān has also said:
+[10/12] ^1-31,^1-32,^1-33,^1-34  (4 blk, 670 src, 3830 payload) … 10.2s  To meditate in that manner is to meditate on the min
+[11/12] ^a-1  (1 blk, 83 src, 2636 payload) … 2.1s  Thus ends the *Bhāvanākrama* (Cultivation of Bodhici
+[12/12] ^a-2  (1 blk, 76 src, 2564 payload) … 1.6s  Translated at Drathang by the translator of Zhalu, t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDN-en.md  (38/38 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDN-en.jsonl
+calls  12 planned for 38 blocks; 38 blocks translated
+note   16 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→3, ^1-3: 1→4, ^1-4: 1→10, ^1-5: 1→3, ^1-15: 1→3, ^1-18: 1→8, ^1-19: 1→4, ^1-21: 1→5, ^1-22: 1→2 …
+
+===== 2026-12-19T23:53:38 --headings
+source     : 1-SOURCES/Text/Ka_3CDN.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 1.6s  The Cultivation of Bodhicitta
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDN-en.md  (6 heading(s) translated this run)

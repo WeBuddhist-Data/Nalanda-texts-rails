@@ -1,0 +1,74 @@
+
+===== 2026-12-20T01:16:54 blocks
+source     : 1-SOURCES/Text/Na_3C9h_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 288 total, 0 already in ledger, 288 to do
+batching   : 39 calls for 288 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/39] ^I-1,^I-2  (2 blk, 100 src, 1218 payload) … 2.9s  In the language of India: *Pañcakrama*
+[2/39] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1123 src, 2722 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.3s  Bowing to the glorious Mañjuśrī,
+[3/39] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 996 src, 3253 payload) … 9.3s  First of all, one should engage with the words of th
+[4/39] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 1160 src, 3420 payload) … 13.5s  ! marker split failed; retrying 10 blocks singly
+    ^1-20 … 5.7s  Thus it was said; and furthermore, regarding this ve
+    ^1-21 … 2.6s  Regarding the phrase "white mustard seed at the tip 
+    ^1-22 … 9.1s  Emerging from the upper nostril,
+    ^1-23 … 5.0s  At the throat, the heart, the navel,
+    ^1-24 … 1.3s  The element that emerges from the right
+    ^1-25 … 1.2s  The element that arises from the left
+    ^1-26 … 1.8s  The element arising from both
+    ^1-27 … 7.4s  The element that is still and without movement,
+    ^1-28 … 1.5s  The wind that abides throughout the entire body,
+    ^1-29 … 5.0s  This clarity of the reality of the winds
+[5/39] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (7 blk, 980 src, 3263 payload) … 9.9s  Having thus taught the reality (*tattva*) of the win
+[6/39] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44  (8 blk, 1079 src, 3798 payload) … 14.1s  Having understood merely the methods of accomplishme
+[7/39] ^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (10 blk, 874 src, 3212 payload) … 10.5s  Whichever syllables were previously explained,
+[8/39] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63  (9 blk, 1127 src, 3377 payload) … 16.5s  That which was taught as nine hundred,
+[9/39] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72  (9 blk, 1148 src, 3823 payload) … 21.0s  By means of the application of the first syllable,
+[10/39] ^1-73,^1-74,^1-75,^1-76,^1-77,^1-78,^1-79,^1-80  (8 blk, 1049 src, 3410 payload) … 20.3s  In the respective maṇḍalas of fire, wind, the great 
+[11/39] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 835 src, 3277 payload) … 20.5s  I prostrate, I bow, I prostrate and bow.
+[12/39] ^2-8,^2-9,^2-10,^2-11  (4 blk, 945 src, 3247 payload) … 13.9s  Detachment, neutrality, and likewise the intense;
+[13/39] ^2-12,^2-13,^2-14,^2-15  (4 blk, 1167 src, 3488 payload) … 15.0s  Attachment, clinging, and likewise joy,
+[14/39] ^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (8 blk, 1135 src, 3749 payload) … 15.7s  The seed-syllable and the bindu are not distinct;
+[15/39] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (9 blk, 1081 src, 3502 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.4s  Just as the attainment of appearance occurs,
+[16/39] ^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40,^2-41  (9 blk, 1107 src, 3381 payload) … 19.3s  Having committed the acts of immediate retribution a
+[17/39] ^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48,^2-49  (8 blk, 1135 src, 3390 payload) … 17.9s  It is described as the emptiness of all things;
+[18/39] ^2-50,^2-51,^2-52,^2-53,^2-54,^2-55,^2-56,^2-57,^2-58  (9 blk, 1076 src, 3851 payload) … 20.0s  The body is neither straight,
+[19/39] ^2-59,^2-60,^2-61,^2-62,^2-63,^2-64,^2-65,^2-66  (8 blk, 1092 src, 3281 payload) … 25.5s  The union of all Buddhas
+[20/39] ^2-67,^2-68,^2-69,^2-70,^2-71,^2-72,^2-73,^2-74  (8 blk, 1117 src, 3765 payload) … 14.0s  Through the source of phenomena (*dharmodaya*), the 
+[21/39] ^2-75,^2-76,^2-77,^2-78,^2-79,^2-80  (6 blk, 1126 src, 3724 payload) … 13.7s  Thus, a disciple of inferior character and base natu
+[22/39] ^2-81  (1 blk, 144 src, 2891 payload) … 8.9s  Furthermore, another title for this work is *The Uns
+[23/39] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1137 src, 3907 payload) … 20.4s  To the Lord of all Vajra-holders,
+[24/39] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (9 blk, 1114 src, 3367 payload) … 11.6s  Whether walking, sitting, or likewise sleeping,
+[25/39] ^3-15,^3-16,^3-17,^3-18,^3-19,^3-20,^3-21,^3-22  (8 blk, 981 src, 3209 payload) … 8.5s  Through the meditative absorption of self-consecrati
+[26/39] ^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (8 blk, 1085 src, 3378 payload) … 13.0s  Form and feeling themselves,
+[27/39] ^3-31,^3-32,^3-33,^3-34,^3-35,^3-36,^3-37,^3-38,^3-39  (9 blk, 1076 src, 3366 payload) … 8.6s  Pacifying and enriching,
+[28/39] ^3-40,^3-41,^3-42,^3-43,^3-44,^3-45,^3-46,^3-47,^3-48  (9 blk, 1094 src, 3381 payload) … 12.9s  Existence will be severed,
+[29/39] ^3-49,^3-50,^3-51,^3-52  (4 blk, 465 src, 2755 payload) … 6.8s  The master removes negativity;
+[30/39] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9  (9 blk, 1072 src, 3306 payload) … 11.8s  Having prostrated to Vajrasattva,
+[31/39] ^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17  (8 blk, 1113 src, 3338 payload) … 12.2s  Without conceptualization and without discursive tho
+[32/39] ^4-18,^4-19,^4-20,^4-21,^4-22,^4-23  (6 blk, 1179 src, 3837 payload) … 15.4s  The limit of the junction is indestructible; it is w
+[33/39] ^4-24,^4-25,^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32  (9 blk, 1120 src, 4036 payload) … 19.6s  Whoever realizes suchness exhausts all faults.
+[34/39] ^4-33,^4-34,^4-35,^4-36,^4-37,^4-38  (6 blk, 1060 src, 3318 payload) … 12.3s  Eating everything and beholding all,
+[35/39] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (10 blk, 1173 src, 4028 payload) … 6.5s  To the Protector, the embodiment of all Buddhas,
+[36/39] ^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18,^5-19,^5-20  (10 blk, 1184 src, 3402 payload) … 19.3s  Having understood the stages of knowing reality,
+[37/39] ^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27,^5-28,^5-29  (9 blk, 1114 src, 3337 payload) … 17.0s  Those who conceive of the deities as being utterly p
+[38/39] ^5-30,^5-31,^5-32,^5-33,^5-34  (5 blk, 1077 src, 3415 payload) … 15.7s  Just as oneself, so is the enemy;
+[39/39] ^a-1  (1 blk, 219 src, 2377 payload) … 10.6s  It was translated and edited by the Indian preceptor
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9h_-en.md  (288/288 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9h_-en.jsonl
+calls  39 planned for 288 blocks; 288 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29
+note   14 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 4→5, ^1-35: 2→1, ^1-37: 8→6, ^1-65: 2→4, ^1-73: 4→3, ^2-8: 20→19, ^2-16: 3→4, ^2-54: 4→5, ^3-11: 4→3 …
+
+===== 2026-12-20T01:30:05 --headings
+source     : 1-SOURCES/Text/Na_3C9h_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 9.6s  The Five Stages (*Pañcakrama*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9h_-en.md  (9 heading(s) translated this run)

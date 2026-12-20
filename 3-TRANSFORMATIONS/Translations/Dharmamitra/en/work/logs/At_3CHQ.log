@@ -1,0 +1,28 @@
+
+===== 2026-12-19T22:13:40 blocks
+source     : 1-SOURCES/Text/At_3CHQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 6 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1050 payload) … 5.5s  Homage to the glorious Vajravidāraṇa!
+[2/6] ^1-1,^1-2  (2 blk, 918 src, 2384 payload) … 18.0s  For those sentient beings who wish to increase their
+[3/6] ^1-3,^1-4,^1-5  (3 blk, 905 src, 3073 payload) … 9.7s  Then, arrange the various types of offerings, the ei
+[4/6] ^1-6,^1-7,^1-8,^1-9  (4 blk, 1067 src, 4904 payload) … 6.7s  Form the left hand into the shape of a wheel and the
+[5/6] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 1060 src, 4315 payload) … 15.9s  Fully extending both hands, recite *oṃ bhi svāhā*. T
+[6/6] ^a-1  (1 blk, 121 src, 2875 payload) … 3.2s  This concludes “The Bestower of the Excellent Path: 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHQ-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHQ-en.jsonl
+calls  6 planned for 17 blocks; 17 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^1-2: 1→2, ^1-13: 1→5
+
+===== 2026-12-19T22:14:39 --headings
+source     : 1-SOURCES/Text/At_3CHQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 8.7s  The Bestowing of Empowerment in the Maṇḍala of the E
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHQ-en.md  (5 heading(s) translated this run)

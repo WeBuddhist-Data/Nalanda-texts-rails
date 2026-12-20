@@ -1,0 +1,33 @@
+
+===== 2026-12-19T21:38:49 blocks
+source     : 1-SOURCES/Text/At_3CG9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 11 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 176 src, 1329 payload) … 8.4s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3  (3 blk, 1027 src, 2829 payload) … 16.7s  First, the mantrin should wash his face and perform 
+[3/11] ^1-4  (1 blk, 1044 src, 3828 payload) … 19.4s  Following that, one should perform offerings through
+[4/11] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (6 blk, 1155 src, 4744 payload) … 18.2s  Having thus performed the offerings, one should, in 
+[5/11] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 1131 src, 3511 payload) … 23.0s  Upon an *utpala* flower, she perfectly holds a volum
+[6/11] ^1-16,^1-17,^1-18,^1-19  (4 blk, 831 src, 3262 payload) … 16.7s  The Empowerment of the Great Vajra,
+[7/11] ^2-1  (1 blk, 214 src, 3159 payload) … 3.4s  Regarding that, the verse for requesting the Jñānasa
+[8/11] ^3-1  (1 blk, 350 src, 3700 payload) … 16.8s  In that regard, the hundred-syllable mantra of the e
+[9/11] ^4-1,^4-2  (2 blk, 252 src, 3494 payload) … 4.1s  Regarding that, the mantra for recitation is:
+[10/11] ^a-1  (1 blk, 62 src, 2643 payload) … 3.0s  This concludes the work composed by the great master
+[11/11] ^a-2  (1 blk, 115 src, 2096 payload) … 3.0s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG9-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG9-en.jsonl
+calls  11 planned for 27 blocks; 27 blocks translated
+note   8 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-4: 1→13, ^1-8: 1→4, ^1-11: 1→2, ^1-12: 1→2, ^2-1: 1→7, ^3-1: 1→15, ^4-1: 1→6
+
+===== 2026-12-19T21:41:02 --headings
+source     : 1-SOURCES/Text/At_3CG9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 3.0s  The Sadhana of Mañjughoṣa as the Solitary Hero
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG9-en.md  (9 heading(s) translated this run)

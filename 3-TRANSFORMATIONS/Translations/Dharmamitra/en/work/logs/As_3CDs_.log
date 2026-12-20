@@ -1,0 +1,116 @@
+
+===== 2026-12-19T16:36:04 blocks
+source     : 1-SOURCES/Text/As_3CDs_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 219 total, 0 already in ledger, 219 to do
+batching   : 91 calls for 219 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/91] ^I-1  (1 blk, 60 src, 989 payload) … 1.6s  The Compendium of Enumerations from the *Yogācārabhū
+[2/91] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1018 src, 2479 payload) … 28.3s  The White Side and the Black Side.
+[3/91] ^1-11,^1-12,^1-13  (3 blk, 1140 src, 4128 payload) … 18.0s  “Leading” means repeatedly clearing away the doubts 
+[4/91] ^1-14  (1 blk, 423 src, 3151 payload) … 8.4s  "Manifest conviction" means having manifest convicti
+[5/91] ^1-15  (1 blk, 1076 src, 4280 payload) … 11.6s  Aspiration (*chanda*) is the desire to perform that 
+[6/91] ^1-16,^1-17  (2 blk, 938 src, 2177 payload) … 14.3s  Faith (*śraddhā*) is as follows: it is the faith one
+[7/91] ^1-18,^1-19  (2 blk, 873 src, 4563 payload) … 19.4s  Brahmacarya is the Noble Eightfold Path; non-brahmac
+[8/91] ^1-20,^1-21  (2 blk, 740 src, 4140 payload) … 13.2s  Furthermore, it is *supreme* because it is common to
+[9/91] ^1-22  (1 blk, 911 src, 3851 payload) … 14.3s  Sentient beings without legs are, for example, snake
+[10/91] ^1-23,^1-24  (2 blk, 858 src, 4177 payload) … 18.3s  What is called “the attainment of wisdom” is any wis
+[11/91] ^1-25,^1-26  (2 blk, 656 src, 4074 payload) … 17.0s  Profound wisdom is the thorough knowledge of phenome
+[12/91] ^1-27,^1-28  (2 blk, 1086 src, 4862 payload) … 22.2s  The eye of wisdom is innate wisdom (*sahaja-prajñā*)
+[13/91] ^1-29,^1-30,^1-31,^1-32  (4 blk, 1097 src, 3405 payload) … 31.7s  The sword of wisdom and the weapon of wisdom sever a
+[14/91] ^1-33,^1-34,^1-35,^1-36  (4 blk, 873 src, 4158 payload) … 33.3s  It is said:
+[15/91] ^1-37,^1-38  (2 blk, 1031 src, 4354 payload) … 18.3s  "Well-spoken" (*svākhyāta*) refers to the excellence
+[16/91] ^1-39  (1 blk, 502 src, 4133 payload) … 10.0s  The Blessed One’s teaching of the Dharma is said to 
+[17/91] ^1-40,^1-41  (2 blk, 946 src, 4457 payload) … 10.9s  Giving freely is giving that is not connected to its
+[18/91] ^1-42  (1 blk, 959 src, 4361 payload) … 8.1s  Ethical discipline (*śīla*) means to pacify the torm
+[19/91] ^1-43,^1-44,^1-45,^1-46,^1-47  (5 blk, 1102 src, 4777 payload) … 10.1s  *Dharma* belongs to the category of reason (*nyāya*)
+[20/91] ^1-48  (1 blk, 887 src, 2566 payload) … 6.2s  Regarding the "intense and great aspiration" for the
+[21/91] ^1-49,^1-50,^1-51  (3 blk, 1051 src, 4886 payload) … 8.1s  Regarding the correct abandonments (*samyakprahāṇa*)
+[22/91] ^1-52,^1-53,^1-54  (3 blk, 1124 src, 4125 payload) … 10.4s  In that regard, *vitarka* (initial inquiry) is the a
+[23/91] ^1-55,^1-56  (2 blk, 1001 src, 4754 payload) … 13.3s  *Ābhoga* is the mental engagement with an object pre
+[24/91] ^1-57,^1-58,^1-59,^1-60,^1-61  (5 blk, 893 src, 3341 payload) … 11.3s  "Not to do" means that one does not do it oneself, n
+[25/91] ^1-62  (1 blk, 747 src, 2466 payload) … 14.3s  What is called "knowledge" (*jñāna*) is the wisdom p
+[26/91] ^1-63  (1 blk, 645 src, 4166 payload) … 13.2s  "Teaching" refers to providing a prophetic response 
+[27/91] ^1-64  (1 blk, 769 src, 3459 payload) … 19.2s  Virtuous in the beginning means that it generates su
+[28/91] ^1-65,^1-66  (2 blk, 930 src, 4019 payload) … 17.3s  “Listen!” means to engage in the correct application
+[29/91] ^1-67,^1-68  (2 blk, 834 src, 4450 payload) … 21.5s  “Solitary” means having gone to a secluded dwelling 
+[30/91] ^1-69  (1 blk, 1189 src, 4379 payload) … 10.4s  “Regarding phenomena” refers to those that abide as 
+[31/91] ^1-70,^1-71,^1-72  (3 blk, 1127 src, 2366 payload) … 26.1s  Regarding the detailed explanation that "[it] appear
+[32/91] ^1-73,^1-74,^1-75,^1-76,^1-77  (5 blk, 1186 src, 4988 payload) … 21.1s  Pleasant feeling is suffering by virtue of the suffe
+[33/91] ^1-78,^1-79,^1-80  (3 blk, 806 src, 3539 payload) … 38.0s  What is called “emptiness” (*śūnyatā*) is the absenc
+[34/91] ^1-81,^1-82  (2 blk, 961 src, 4656 payload) … 31.5s  “Self” (ātman) is the active engagement in viewing t
+[35/91] ^1-83,^1-84  (2 blk, 1096 src, 3638 payload) … 16.2s  “Birth is exhausted” refers to the eighth rebirth an
+[36/91] ^1-85  (1 blk, 525 src, 2461 payload) … 11.1s  Liberation is presented in terms of the three fetter
+[37/91] ^1-86  (1 blk, 858 src, 4257 payload) … 17.3s  Regarding the phrase "for the benefit and happiness 
+[38/91] ^1-87,^1-88,^1-89,^1-90,^1-91  (5 blk, 1054 src, 4371 payload) … 16.7s  Substantial entities (*dravya*) consist of the five 
+[39/91] ^1-92,^1-93  (2 blk, 1197 src, 2998 payload) … 22.7s  Regarding the term “Tathāgata, Arhat, Samyaksaṃbuddh
+[40/91] ^1-94  (1 blk, 981 src, 3302 payload) … 13.6s  “Unsurpassed” means possessing incomparable knowledg
+[41/91] ^1-95,^1-96,^1-97  (3 blk, 1064 src, 4792 payload) … 21.2s  In the sūtras, what is called "cultivating the perce
+[42/91] ^1-98,^1-99  (2 blk, 1192 src, 4694 payload) … 12.5s  Excitement is taught because it accords with attachm
+[43/91] ^1-100  (1 blk, 711 src, 2426 payload) … 18.2s  The four obstacles to proceeding upon the path consi
+[44/91] ^1-101  (1 blk, 539 src, 4051 payload) … 14.5s  “Being fraught with danger” means there is the threa
+[45/91] ^1-102  (1 blk, 803 src, 3251 payload) … 12.0s  Immovability is being free from all signs (*nimitta*
+[46/91] ^1-103,^1-104  (2 blk, 1126 src, 4352 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.0s  “May I not come to be; may mine not come to be” refe
+[47/91] ^1-105,^1-106,^1-107,^1-108,^1-109  (5 blk, 1076 src, 3890 payload) … 19.9s  Impermanence (*anityatā*) is that which has the natu
+[48/91] ^1-110,^1-111  (2 blk, 1165 src, 2950 payload) … 26.0s  Because they are called “impermanent,” “hollow,” “va
+[49/91] ^1-112,^1-113  (2 blk, 784 src, 3014 payload) … 10.2s  “Impurities” is the brief thematic summary.
+[50/91] ^1-114  (1 blk, 609 src, 3724 payload) … 8.5s  "Well-spoken" (*suvyakta*) means having excellent me
+[51/91] ^1-115  (1 blk, 649 src, 3389 payload) … 9.5s  Regarding the opening of the opportunity [for practi
+[52/91] ^1-116  (1 blk, 892 src, 3749 payload) … 18.5s  Regarding "speaking at the proper time": it means kn
+[53/91] ^1-117  (1 blk, 1126 src, 4374 payload) … 24.3s  Being endowed with reason means being possessed of t
+[54/91] ^1-118  (1 blk, 1508 src, 2553 payload) … long block, 2 parts … 29.4s  Regarding listening to the Dharma at the proper time
+[55/91] ^1-119  (1 blk, 1175 src, 2220 payload) … 23.6s  “The Saṅgha of the Blessed One’s śrāvakas has entere
+[56/91] ^1-120  (1 blk, 947 src, 1992 payload) … 9.0s  "Sons of the Teacher" is a term used as a brief summ
+[57/91] ^1-121,^1-122  (2 blk, 757 src, 4330 payload) … 31.3s  The basis consists of the condition (*pratyaya*), th
+[58/91] ^1-123  (1 blk, 709 src, 3944 payload) … 14.9s  The Bhagavān is called the "root of all phenomena" b
+[59/91] ^1-124  (1 blk, 637 src, 3454 payload) … 17.8s  Disenchantment refers to the path of seeing (*darśan
+[60/91] ^1-125  (1 blk, 603 src, 3294 payload) … 28.0s  Regarding the term *brāhmaṇa*: it refers to one who 
+[61/91] ^1-126  (1 blk, 938 src, 3699 payload) … 22.7s  Regarding that, what is called "attachment" consists
+[62/91] ^1-127  (1 blk, 855 src, 4186 payload) … 23.9s  Furthermore, to summarize another enumeration, the r
+[63/91] ^1-128,^1-129,^1-130  (3 blk, 1117 src, 4642 payload) … 25.0s  Conceptualization (*vikalpa*),
+[64/91] ^1-131,^1-132,^1-133,^1-134  (4 blk, 1169 src, 3804 payload) … 41.8s  To "make fully known" is by means of the wisdom aris
+[65/91] ^1-135,^1-136,^1-137,^1-138  (4 blk, 860 src, 4410 payload) … 33.2s  How is it that form is like a mass of foam? It is be
+[66/91] ^1-139,^1-140  (2 blk, 712 src, 3450 payload) … 21.4s  It is as follows:
+[67/91] ^1-141,^1-142  (2 blk, 613 src, 3849 payload) … 9.5s  “Magician” is a metaphor for the consciousness that 
+[68/91] ^2-1,^2-2,^2-3  (3 blk, 770 src, 3700 payload) … 10.1s  The Summary:
+[69/91] ^2-4  (1 blk, 854 src, 3948 payload) … 19.4s  Aging is the complete transformation of one’s age, w
+[70/91] ^2-5,^2-6,^2-7,^2-8  (4 blk, 1156 src, 4609 payload) … 17.7s  “Passing away” (*cyuti*) is the complete casting off
+[71/91] ^2-9,^2-10,^2-11  (3 blk, 713 src, 3923 payload) … 17.4s  One regards as "mine" the six sense bases (*ṣaḍāyata
+[72/91] ^2-12,^2-13  (2 blk, 1183 src, 4394 payload) … 32.5s  In brief, these four terms—"desirable" (*kāma*), "at
+[73/91] ^2-14,^2-15  (2 blk, 1070 src, 3230 payload) … 21.3s  They are "associated with desire" (*kāmapratisaṃyukt
+[74/91] ^2-16,^2-17,^2-18,^2-19  (4 blk, 1113 src, 4832 payload) … 22.6s  Because one engages in misconduct due to those cause
+[75/91] ^2-20,^2-21,^2-22  (3 blk, 1002 src, 4450 payload) … 11.2s  Because they are born from the *kleśas* (afflictions
+[76/91] ^2-23,^2-24,^2-25,^2-26  (4 blk, 1089 src, 4132 payload) … 31.4s  They are called *āsava* (outflows) because they prod
+[77/91] ^2-27,^2-28,^2-29  (3 blk, 751 src, 4158 payload) … 13.1s  They are called “fires” because they cause even thos
+[78/91] ^2-30,^2-31  (2 blk, 934 src, 4365 payload) … 22.8s  Immoral conduct (*dauḥśīlya*) is so called because i
+[79/91] ^2-32,^2-33  (2 blk, 947 src, 4572 payload) … 16.6s  "Behaving like a donkey" refers to [acting] in the a
+[80/91] ^2-34,^2-35,^2-36,^2-37  (4 blk, 1041 src, 3427 payload) … 26.9s  Regarding attachment (*rāga*), aversion (*dveṣa*), d
+[81/91] ^2-38,^2-39,^2-40,^2-41  (4 blk, 1096 src, 4560 payload) … 23.5s  That which leads to attachment (*rakta*) is the basi
+[82/91] ^2-42,^2-43,^2-44  (3 blk, 807 src, 4219 payload) … 12.3s  Attachment (*rāga*) is the longing for pleasant sens
+[83/91] ^2-45,^2-46,^2-47,^2-48  (4 blk, 985 src, 4536 payload) … 32.6s  Regarding the phrase "to be haughty," it should be u
+[84/91] ^2-49,^2-50,^2-51  (3 blk, 881 src, 3778 payload) … 20.4s  The unattractive (*aśubha*) refers to that which is 
+[85/91] ^2-52,^2-53,^2-54,^2-55  (4 blk, 995 src, 4583 payload) … 32.6s  When afflictions arise, they thoroughly afflict the 
+[86/91] ^2-56,^2-57,^2-58  (3 blk, 1031 src, 3709 payload) … 34.7s  *Parājaya* (defeat) is that which acts in opposition
+[87/91] ^2-59,^2-60,^2-61  (3 blk, 979 src, 4215 payload) … 36.9s  Thus, being completely deluded regarding impermanenc
+[88/91] ^2-62,^2-63,^2-64  (3 blk, 1141 src, 4098 payload) … 15.6s  Ignorance regarding suffering and so forth is, as ca
+[89/91] ^2-65,^2-66,^2-67  (3 blk, 1070 src, 4468 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+205.3s  "In this or that" refers to what has been explained 
+[90/91] ^2-68,^2-69,^2-70,^2-71  (4 blk, 1091 src, 3766 payload) … 48.6s  Regarding the phrase “not having listened with respe
+[91/91] ^2-72,^2-73,^2-74,^2-75,^2-76  (5 blk, 961 src, 4743 payload) … 17.3s  Regarding “not discriminating” and “not individually
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDs_-en.md  (219/219 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDs_-en.jsonl
+calls  91 planned for 219 blocks; 219 blocks translated
+note   129 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-11: 1→4, ^1-12: 1→5, ^1-13: 1→8, ^1-14: 1→7, ^1-15: 1→13, ^1-16: 1→6, ^1-17: 1→4, ^1-22: 1→10, ^1-23: 1→6 …
+
+===== 2026-12-19T17:10:09 --headings
+source     : 1-SOURCES/Text/As_3CDs_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 6.7s  The Compendium of Enumerations (Paryāyasaṃgrahaṇī)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDs_-en.md  (4 heading(s) translated this run)

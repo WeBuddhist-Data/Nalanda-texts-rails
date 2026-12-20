@@ -1,0 +1,99 @@
+
+===== 2026-12-19T20:44:45 blocks
+source     : 1-SOURCES/Text/As_3CDt_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 133 total, 0 already in ledger, 133 to do
+batching   : 77 calls for 133 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/77] ^I-1  (1 blk, 81 src, 1009 payload) … 2.8s  The Compendium of Explanations from the *Yogācārabhū
+[2/77] ^1-1,^1-2,^1-3  (3 blk, 281 src, 1753 payload) … 7.5s  What is the compendium of explanations (*vyākhyā-saṃ
+[3/77] ^1-4,^1-5,^1-6,^1-7  (4 blk, 761 src, 2904 payload) … 9.4s  In brief, the body of the *sūtra* is of two types: t
+[4/77] ^1-8  (1 blk, 1014 src, 4227 payload) … 17.4s  Regarding those, names derived from metaphorical des
+[5/77] ^1-9,^1-10  (2 blk, 1135 src, 4920 payload) … 18.4s  In that regard, the collection of phrases (*padakāya
+[6/77] ^1-11,^1-12,^1-13  (3 blk, 768 src, 4117 payload) … 21.0s  In that regard, the collection of syllables consists
+[7/77] ^1-14,^1-15  (2 blk, 743 src, 4112 payload) … 13.8s  Regarding that which the Blessed One has extensively
+[8/77] ^1-16,^1-17  (2 blk, 810 src, 4089 payload) … 10.4s  In brief, speech should be understood as possessing 
+[9/77] ^1-18,^1-19  (2 blk, 1025 src, 4292 payload) … 16.6s  In that regard, "endowment" (*yoga*) is so called be
+[10/77] ^1-20  (1 blk, 740 src, 2848 payload) … 18.2s  In that regard, the "teaching" refers to the basis u
+[11/77] ^1-21,^1-22,^1-23  (3 blk, 1023 src, 4208 payload) … 33.5s  If all those syllables are condensed, they are terme
+[12/77] ^1-24,^1-25  (2 blk, 903 src, 3827 payload) … 22.6s  In this regard, the meaning of “characteristic” (*la
+[13/77] ^1-26,^1-27  (2 blk, 1023 src, 4067 payload) … 19.8s  There are nine thorough knowledges (*parijñā*).
+[14/77] ^1-28  (1 blk, 261 src, 1795 payload) … 16.2s  In this regard, one should begin the thorough invest
+[15/77] ^1-29  (1 blk, 1131 src, 3476 payload) … 34.8s  In brief, the meaning of "bringing under influence" 
+[16/77] ^1-30  (1 blk, 811 src, 1855 payload) … 27.1s  In that regard, the higher realms (*sugati*) consist
+[17/77] ^1-31  (1 blk, 957 src, 4093 payload) … 18.0s  In that regard, conduct pertaining to desire (*kāmac
+[18/77] ^1-32  (1 blk, 775 src, 4365 payload) … 9.2s  The conduct of thorough affliction (*saṃkleśa*), in 
+[19/77] ^1-33,^1-34  (2 blk, 897 src, 4053 payload) … 21.5s  Briefly stated, the conduct of complete purification
+[20/77] ^1-35  (1 blk, 755 src, 4051 payload) … 14.4s  In that regard, turning back aspiration consists of 
+[21/77] ^1-36  (1 blk, 1217 src, 4198 payload) … 28.5s  There are cases where one turns back someone’s incli
+[22/77] ^1-37  (1 blk, 1136 src, 2180 payload) … 25.0s  In that regard, there are instances where conduct in
+[23/77] ^1-38,^1-39  (2 blk, 856 src, 2094 payload) … 21.9s  These constitute three categories of entities (*vast
+[24/77] ^1-40  (1 blk, 470 src, 3632 payload) … 11.3s  In brief, the meaning of "benefit" is to praise the 
+[25/77] ^1-41,^1-42,^1-43,^1-44  (4 blk, 1054 src, 4578 payload) … 12.9s  Regarding that, the summarized meaning (*piṇḍārtha*)
+[26/77] ^1-45  (1 blk, 291 src, 2341 payload) … 13.0s  Thus, a teacher of the Dharma should engage in expla
+[27/77] ^1-46  (1 blk, 3027 src, 5606 payload) … long block, 3 parts … 74.2s  In brief, the Dharma consists of the twelve branches
+[28/77] ^1-47,^1-48,^1-49  (3 blk, 1184 src, 2422 payload) … 22.9s  Regarding that, the motivation is threefold. It shou
+[29/77] ^1-50,^1-51  (2 blk, 471 src, 4029 payload) … 12.5s  Regarding that, the classification by way of essenti
+[30/77] ^1-52,^1-53  (2 blk, 864 src, 4687 payload) … 11.9s  In that regard, the provisional classifications shou
+[31/77] ^1-54,^1-55  (2 blk, 1068 src, 4802 payload) … 22.6s  In that regard, whether one raises an objection ones
+[32/77] ^1-56  (1 blk, 893 src, 3254 payload) … 31.7s  Regarding these, answering categorically (*ekāṃśavyā
+[33/77] ^1-57  (1 blk, 1203 src, 4672 payload) … 29.2s  In that regard, there are three types of transitions
+[34/77] ^1-58  (1 blk, 1603 src, 2647 payload) … long block, 2 parts … 34.1s  In that regard, a Dharma teacher who possesses ten q
+[35/77] ^1-59  (1 blk, 227 src, 1271 payload) … 6.6s  Regarding that, there are eight modes of exposition:
+[36/77] ^1-60  (1 blk, 151 src, 1818 payload) … 3.7s  In that regard, there are five types of retinues:
+[37/77] ^1-61  (1 blk, 1136 src, 3276 payload) … 27.7s  In that regard, majestic discourse should be underst
+[38/77] ^1-62  (1 blk, 463 src, 1507 payload) … 15.6s  Regarding that, for the assembly of householders, on
+[39/77] ^1-63,^1-64,^1-65,^1-66  (4 blk, 828 src, 3324 payload) … 28.7s  When teaching the Dharma by speaking in such a manne
+[40/77] ^1-67  (1 blk, 419 src, 3364 payload) … 6.4s  There are also four [benefits]: by listening to the 
+[41/77] ^1-68,^1-69  (2 blk, 1150 src, 4744 payload) … 16.4s  There are also five aspects: the Blessed One has sta
+[42/77] ^1-70,^1-71  (2 blk, 599 src, 4438 payload) … 14.5s  There are also seven ways:
+[43/77] ^1-72  (1 blk, 720 src, 4270 payload) … 14.7s  There are also nine [reasons]:
+[44/77] ^1-73  (1 blk, 1750 src, 4582 payload) … long block, 2 parts … 33.0s  There are ten [benefits]: by listening to the Dharma
+[45/77] ^1-74  (1 blk, 1114 src, 2158 payload) … 24.6s  Fascicle Two
+[46/77] ^1-75  (1 blk, 2544 src, 3588 payload) … long block, 3 parts … 53.8s  Regarding the extensive praise of the Bhagavān: beca
+[47/77] ^1-76  (1 blk, 1745 src, 2789 payload) … long block, 2 parts … 62.2s  Likewise, he is one who has perfectly completed the 
+[48/77] ^1-77,^1-78  (2 blk, 1081 src, 2319 payload) … 20.3s  In that regard, "stainless" (*vimala*) is because th
+[49/77] ^1-79  (1 blk, 771 src, 3862 payload) … 21.3s  In that regard, when a Dharma teacher establishes th
+[50/77] ^1-80,^1-81  (2 blk, 1002 src, 4109 payload) … 22.8s  For one who thus becomes wise, there are five benefi
+[51/77] ^1-82,^1-83,^1-84  (3 blk, 1152 src, 4751 payload) … 30.6s  Regarding the meaning: “this teaching on the levels 
+[52/77] ^1-85,^1-86  (2 blk, 1069 src, 3780 payload) … 27.4s  Regarding the objective (*adhipati*), it refers to t
+[53/77] ^1-87,^1-88  (2 blk, 459 src, 2827 payload) … 17.0s  The summarized meaning consists of the section begin
+[54/77] ^1-89  (1 blk, 1485 src, 4979 payload) … 61.7s  The motivation (*samutthāna*) should be explained in
+[55/77] ^1-90,^1-91  (2 blk, 969 src, 2207 payload) … 17.7s  Regarding this, the summarized meaning is shown here
+[56/77] ^1-92  (1 blk, 505 src, 3969 payload) … 12.5s  Regarding that, first, in terms of the classificatio
+[57/77] ^1-93  (1 blk, 1045 src, 4691 payload) … 26.0s  Regarding that, by way of the classification of stag
+[58/77] ^1-94,^1-95  (2 blk, 834 src, 4634 payload) … 22.2s  Regarding the classification of persons (*pudgala*),
+[59/77] ^1-96,^1-97  (2 blk, 870 src, 4517 payload) … 23.8s  In this context, “benefit” (*anuśaṃsa*), “quality” (
+[60/77] ^1-98,^1-99  (2 blk, 784 src, 4241 payload) … 13.6s  “Abide,” “let the time pass,” “meditate,” and “culti
+[61/77] ^1-100  (1 blk, 658 src, 3606 payload) … 14.3s  In this regard, "liberation," "abandonment," "disjun
+[62/77] ^1-101,^1-102  (2 blk, 1104 src, 4080 payload) … 32.2s  In this context, “mindfulness,” “non-forgetfulness b
+[63/77] ^1-103,^1-104  (2 blk, 1141 src, 3744 payload) … 27.0s  Since the Blessed One has taught the three trainings
+[64/77] ^1-105,^1-106,^1-107  (3 blk, 1104 src, 2843 payload) … 34.8s  Why is it said, “Abide in the benefits of the traini
+[65/77] ^1-108  (1 blk, 1249 src, 3979 payload) … 16.1s  Regarding the meaning of the phrases beginning with 
+[66/77] ^1-109,^1-110,^1-111,^1-112,^1-113,^1-114  (6 blk, 1113 src, 2351 payload) … 24.3s  In brief, these ten benefits are subsumed within thr
+[67/77] ^1-115  (1 blk, 950 src, 2764 payload) … 15.2s  Thus, one who possesses such certain ethical discipl
+[68/77] ^1-116,^1-117,^1-118  (3 blk, 901 src, 4465 payload) … 24.9s  In that regard, although the Bhagavān has taught man
+[69/77] ^1-119  (1 blk, 456 src, 4008 payload) … 19.3s  The Bhagavān taught various forms of mindfulness, su
+[70/77] ^1-120  (1 blk, 801 src, 3843 payload) … 14.9s  Regarding the connection [between the topics]: here,
+[71/77] ^1-121,^1-122,^1-123  (3 blk, 958 src, 4286 payload) … 29.7s  He is the Teacher because he instructs the *śrāvakas
+[72/77] ^1-124,^1-125  (2 blk, 620 src, 4455 payload) … 21.2s  In this context, the phrase “the holy life (brahmaca
+[73/77] ^1-126,^1-127  (2 blk, 1180 src, 4184 payload) … 24.2s  "This is for your benefit" refers to that which pert
+[74/77] ^1-128  (1 blk, 493 src, 2985 payload) … 13.6s  Regarding the statement, “My aggregate of ethical di
+[75/77] ^1-129,^1-130  (2 blk, 944 src, 3581 payload) … 31.5s  Furthermore, the explanation of the sūtras should be
+[76/77] ^1-131  (1 blk, 410 src, 3884 payload) … 16.8s  This *Yogācāryabhūmi* was composed by the noble Asaṅ
+[77/77] ^a-1  (1 blk, 172 src, 2522 payload) … 18.6s  Edited and finalized by the chief editor-translator,
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDt_-en.md  (133/133 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDt_-en.jsonl
+calls  77 planned for 133 blocks; 133 blocks translated
+note   91 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→2, ^1-2: 1→2, ^1-8: 1→17, ^1-9: 1→7, ^1-10: 1→5, ^1-11: 1→6, ^1-12: 1→2, ^1-13: 1→6, ^1-16: 1→3 …
+
+===== 2026-12-19T21:13:13 --headings
+source     : 1-SOURCES/Text/As_3CDt_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 6.4s  The Compendium of Explanations (*Vyākhyā-saṃgraha*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDt_-en.md  (12 heading(s) translated this run)

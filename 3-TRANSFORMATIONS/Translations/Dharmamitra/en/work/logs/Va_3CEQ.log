@@ -1,0 +1,43 @@
+
+===== 2026-12-20T02:37:49 blocks
+source     : 1-SOURCES/Text/Va_3CEQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 21 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/21] ^I-1,^I-2  (2 blk, 153 src, 1307 payload) … 7.5s  In the language of India:
+[2/21] ^1-1  (1 blk, 2219 src, 3763 payload) … long block, 2 parts … 25.4s  Those teachings which are virtuous in the beginning,
+[3/21] ^1-2,^1-3,^1-4  (3 blk, 510 src, 1780 payload) … 13.3s  Just as a one-hoofed animal has no horns,
+[4/21] ^1-5  (1 blk, 1628 src, 4079 payload) … long block, 2 parts … 16.7s  And so it is said:
+[5/21] ^1-6,^1-7  (2 blk, 626 src, 1896 payload) … 5.9s  Some people in this world die, thinking: "Food and d
+[6/21] ^1-8  (1 blk, 1081 src, 3604 payload) … 11.2s  “Through attachment to views, through excessive clin
+[7/21] ^1-9,^1-10  (2 blk, 998 src, 2268 payload) … 13.8s  Having realized that conditioned phenomena (*saṃskār
+[8/21] ^1-11,^1-12  (2 blk, 948 src, 4521 payload) … 16.6s  "Just as it is with form, so it is with everything u
+[9/21] ^1-13  (1 blk, 1474 src, 4847 payload) … 15.5s  Thus it is said:
+[10/21] ^1-14  (1 blk, 2269 src, 3345 payload) … long block, 2 parts … 31.1s  These two, the sun and the moon, which possess such 
+[11/21] ^1-15  (1 blk, 1999 src, 3075 payload) … long block, 2 parts … 16.2s  One enters [the path] with the thought, "I shall not
+[12/21] ^1-16  (1 blk, 2212 src, 3288 payload) … long block, 2 parts … 32.5s  “Monks, when the perception of impermanence is fully
+[13/21] ^1-17  (1 blk, 3400 src, 4476 payload) … long block, 3 parts … 37.4s  Likewise, by thoroughly teaching, cultivating, and r
+[14/21] ^1-18  (1 blk, 2688 src, 3764 payload) … long block, 3 parts … 33.4s  “Monks, if it were impossible to abandon wrong view,
+[15/21] ^1-19  (1 blk, 2396 src, 3472 payload) … long block, 3 parts … 22.1s  Just as it is with attachment, so it is with hatred 
+[16/21] ^1-20  (1 blk, 1809 src, 2885 payload) … long block, 2 parts … 22.6s  When he observes in that manner, covetousness, menta
+[17/21] ^1-21  (1 blk, 3307 src, 4383 payload) … long block, 3 parts … 31.4s  “Monks, this physical body is coarse, composed of th
+[18/21] ^1-22  (1 blk, 2123 src, 3199 payload) … long block, 2 parts … 37.6s  “Monks, in the same way, when there is karma, and wh
+[19/21] ^1-23  (1 blk, 1914 src, 2990 payload) … long block, 2 parts … 46.1s  Whatever is without a self, all that is not the self
+[20/21] ^1-24  (1 blk, 54 src, 1130 payload) … 10.7s  The Indian preceptors Viśuddhasimha and Sarvajñādeva
+[21/21] ^a-1  (1 blk, 108 src, 1362 payload) … 4.6s  Translated by the translator-monk Tsang Devendrarakṣ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEQ-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEQ-en.jsonl
+calls  21 planned for 27 blocks; 27 blocks translated
+note   18 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→46, ^1-5: 1→20, ^1-6: 4→3, ^1-7: 1→3, ^1-8: 1→15, ^1-10: 1→16, ^1-13: 1→15, ^1-14: 1→38, ^1-15: 1→20 …
+
+===== 2026-12-20T02:45:21 --headings
+source     : 1-SOURCES/Text/Va_3CEQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 9.6s  The Hundred Sections of the Sūtra of Reasoning: An E
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEQ-en.md  (5 heading(s) translated this run)

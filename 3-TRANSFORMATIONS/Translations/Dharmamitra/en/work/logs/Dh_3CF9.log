@@ -1,0 +1,28 @@
+
+===== 2026-12-19T23:35:57 blocks
+source     : 1-SOURCES/Text/Dh_3CF9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 6 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 135 src, 1278 payload) … 2.2s  In the language of India:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1188 src, 2888 payload) … 10.0s  If a relationship exists solely through dependence o
+[3/6] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (8 blk, 1079 src, 3452 payload) … 15.3s  Some say that the relationship consists of two entit
+[4/6] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 747 src, 3161 payload) … 13.4s  Even if that which possesses inherence (*samavāyin*)
+[5/6] ^a-1  (1 blk, 58 src, 2026 payload) … 1.6s  This concludes the work composed by the great learne
+[6/6] ^a-2  (1 blk, 145 src, 1943 payload) … 3.3s  Translated by the Indian preceptor Jñānagarbha and t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF9-en.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF9-en.jsonl
+calls  6 planned for 29 blocks; 29 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 4→3
+
+===== 2026-12-19T23:36:42 --headings
+source     : 1-SOURCES/Text/Dh_3CF9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  The Treatise Examining Relations (*Saṃbandhaparīkṣāp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF9-en.md  (6 heading(s) translated this run)

@@ -1,0 +1,27 @@
+
+===== 2026-12-19T21:51:05 blocks
+source     : 1-SOURCES/Text/At_3CGf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 539 src, 1665 payload) … 19.9s  There are five mandalas: first, the mandala of empow
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 1095 src, 3898 payload) … 18.6s  There is no purpose in lacking the *samaya*.
+[3/5] ^2-1  (1 blk, 421 src, 3590 payload) … 16.4s  Furthermore, after [attaining] liberation, this hero
+[4/5] ^3-1  (1 blk, 1306 src, 4052 payload) … 27.2s  Thus, through the recollection of perception,
+[5/5] ^3-2  (1 blk, 45 src, 1093 payload) … 2.9s  The pith instructions for training in bodhicitta are
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGf_-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGf_-en.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→6, ^1-1: 1→9, ^1-2: 1→10, ^1-3: 1→4, ^2-1: 1→12, ^3-1: 1→29
+
+===== 2026-12-19T21:52:30 --headings
+source     : 1-SOURCES/Text/At_3CGf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.0s  The Treatise for Those at the Point of Death
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGf_-en.md  (5 heading(s) translated this run)

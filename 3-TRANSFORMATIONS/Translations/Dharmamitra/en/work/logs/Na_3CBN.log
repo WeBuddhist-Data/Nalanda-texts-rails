@@ -1,0 +1,59 @@
+
+===== 2026-12-20T01:33:21 blocks
+source     : 1-SOURCES/Text/Na_3CBN.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 146 total, 0 already in ledger, 146 to do
+batching   : 35 calls for 146 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/35] ^I-1,^I-2  (2 blk, 161 src, 1317 payload) … 6.3s  In the language of India:
+[2/35] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1178 src, 2907 payload) … 11.7s  Having bowed my head to the Buddha, the ocean of qua
+[3/35] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1117 src, 4081 payload) … 17.2s  On the ninth day is the six sense bases (*ṣaḍāyatana
+[4/35] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (6 blk, 1062 src, 3782 payload) … 18.0s  On the twelfth day, the six sense bases (*ṣaḍāyatana
+[5/35] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 1174 src, 3750 payload) … 24.9s  On the first day of the last month of summer (*dbyar
+[6/35] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (6 blk, 1084 src, 3660 payload) … 11.5s  On the seventh day is the six sense bases (*ṣaḍāyata
+[7/35] ^1-32,^1-33,^1-34,^1-35  (4 blk, 1175 src, 4255 payload) … 8.7s  A child born on the day of Consciousness (*vijñāna*)
+[8/35] ^1-36,^1-37,^1-38,^1-39  (4 blk, 1171 src, 4809 payload) … 16.3s  Regarding a son born on the day of *vedanā* (feeling
+[9/35] ^1-40,^1-41  (2 blk, 450 src, 4001 payload) … 8.7s  A son born on the day of Birth (Jāti-sūrya):
+[10/35] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1073 src, 4407 payload) … 12.5s  Regarding the activities to be performed on the day 
+[11/35] ^2-5,^2-6,^2-7,^2-8  (4 blk, 1177 src, 4843 payload) … 11.3s  Regarding the activities to be performed on the day 
+[12/35] ^2-9,^2-10,^2-11,^2-12,^2-13  (5 blk, 1056 src, 4740 payload) … 10.3s  Regarding the activities to be performed on the day 
+[13/35] ^3-1,^3-2,^3-3,^3-4  (4 blk, 990 src, 4392 payload) … 8.7s  If one travels toward the eastern direction during t
+[14/35] ^3-5,^3-6,^3-7,^3-8,^3-9  (5 blk, 1047 src, 4480 payload) … 13.5s  If one travels to the eastern direction on the day o
+[15/35] ^3-10,^3-11,^3-12,^3-13  (4 blk, 996 src, 3817 payload) … 11.5s  If one travels to the eastern direction on the day o
+[16/35] ^3-14  (1 blk, 228 src, 3489 payload) … 6.6s  If one travels toward the eastern direction on the d
+[17/35] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1184 src, 4626 payload) … 22.3s  If property is lost during the day of Ignorance (*av
+[18/35] ^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (6 blk, 1023 src, 4073 payload) … 20.2s  If property is lost on the day of *vedanā* (feeling)
+[19/35] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (10 blk, 1052 src, 3713 payload) … 17.6s  If one is afflicted by illness on the day of Ignoran
+[20/35] ^5-11,^5-12  (2 blk, 266 src, 2475 payload) … 10.5s  If one falls ill on the day of birth, provided one d
+[21/35] ^6-1,^6-2  (2 blk, 938 src, 3303 payload) … 18.2s  If the left eye twitches during the solar day of ign
+[22/35] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 915 src, 3643 payload) … 15.0s  On the day of Ignorance (*avidyā*), if the right ear
+[23/35] ^7-11,^7-12  (2 blk, 237 src, 2405 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+93.7s  On the day of Birth (*jāti*), if the right ear weeps
+[24/35] ^8-1  (1 blk, 582 src, 2690 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.7s  If a sound resonates from the throat during the sun 
+[25/35] ^9-1  (1 blk, 592 src, 4203 payload) … 17.0s  If the palate moves during the day of Ignorance (*av
+[26/35] ^10-1  (1 blk, 612 src, 3431 payload) … 12.4s  If one is hungry on the day of Ignorance (*avidyā*),
+[27/35] ^11-1  (1 blk, 636 src, 3460 payload) … 18.3s  If one’s feet go numb on the day of Ignorance (*avid
+[28/35] ^12-1,^12-2,^12-3  (3 blk, 976 src, 4015 payload) … 13.1s  If the sound of footsteps is heard during the day of
+[29/35] ^12-4,^12-5,^12-6,^12-7  (4 blk, 941 src, 3998 payload) … 16.8s  If a sound is heard from the feet on the day of *nām
+[30/35] ^12-8,^12-9,^12-10,^12-11,^12-12  (5 blk, 1051 src, 4020 payload) … 21.4s  If a sound is heard from the feet on the day of *ved
+[31/35] ^12-13,^12-14,^12-15  (3 blk, 994 src, 4089 payload) … 20.0s  If a sound is heard from the feet on the day of *bha
+[32/35] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1188 src, 4311 payload) … 17.9s  If ignorance touches the sun,
+[33/35] ^13-9,^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17  (9 blk, 1175 src, 3418 payload) … 16.7s  Through *vedanā*, one will obtain food, drink, and t
+[34/35] ^13-18  (1 blk, 57 src, 2401 payload) … 1.3s  The wheel of the twelvefold dependent origination.
+[35/35] ^a-1  (1 blk, 56 src, 2216 payload) … 3.3s  The deeds of the venerable master Nāgārjuna are here
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBN-en.md  (146/146 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBN-en.jsonl
+calls  35 planned for 146 blocks; 146 blocks translated
+note   53 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→5, ^1-7: 1→5, ^1-9: 1→5, ^1-11: 1→5, ^1-14: 7→1, ^1-16: 6→1, ^1-19: 1→12, ^1-20: 1→12, ^1-23: 1→3 …
+
+===== 2026-12-20T01:44:21 --headings
+source     : 1-SOURCES/Text/Na_3CBN.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 8.3s  The Reality of Dependent Origination
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBN-en.md  (17 heading(s) translated this run)

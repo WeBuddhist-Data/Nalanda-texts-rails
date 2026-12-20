@@ -1,0 +1,129 @@
+
+===== 2026-12-19T19:09:56 blocks
+source     : 1-SOURCES/Text/Ch_3CCX.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 233 total, 0 already in ledger, 233 to do
+batching   : 95 calls for 233 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/95] ^I-1,^I-2  (2 blk, 110 src, 1262 payload) … 16.3s  In the language of India:
+[2/95] ^1-1,^1-2  (2 blk, 181 src, 1822 payload) … 2.8s  Homage to the Noble Mañjuśrī Kumārabhūta.
+[3/95] ^1-3  (1 blk, 1115 src, 2862 payload) … 18.6s  Regarding that, the five aggregates (*skandha*) are:
+[4/95] ^1-4,^1-5  (2 blk, 1125 src, 4959 payload) … 18.5s  Furthermore, it is of two types:
+[5/95] ^1-6,^1-7  (2 blk, 710 src, 3155 payload) … 16.5s  Wherever one of these great elements (*mahābhūta*) e
+[6/95] ^1-8  (1 blk, 1237 src, 4193 payload) … 38.5s  Furthermore, just as these great elements (*mahābhūt
+[7/95] ^1-9,^1-10  (2 blk, 1078 src, 2346 payload) … 18.4s  This also accords with the text of the *Prakaraṇapād
+[8/95] ^1-11  (1 blk, 557 src, 3402 payload) … 11.5s  The same should be understood for the ear and the ot
+[9/95] ^1-12  (1 blk, 832 src, 3448 payload) … 21.8s  When distinguished by their individual classificatio
+[10/95] ^1-13  (1 blk, 1096 src, 4029 payload) … 11.7s  Sound is of eight types.
+[11/95] ^1-14,^1-15,^1-16,^1-17  (4 blk, 1116 src, 2384 payload) … 13.7s  Others say that there are also sounds caused by both
+[12/95] ^1-18,^1-19,^1-20  (3 blk, 903 src, 4229 payload) … 17.4s  The appearance of a Buddha is bliss;
+[13/95] ^1-21  (1 blk, 933 src, 4533 payload) … 17.2s  What is non-informative form (*avijñapti*)?
+[14/95] ^1-22,^1-23  (2 blk, 915 src, 4502 payload) … 19.7s  Some perform [these practices] by taking the Buddha 
+[15/95] ^1-24,^1-25  (2 blk, 1023 src, 4720 payload) … 8.2s  Non-restraint (*asaṃvara*) belongs to fishermen and 
+[16/95] ^1-26  (1 blk, 1176 src, 3941 payload) … 23.2s  Regarding the discussion in terms of the aggregate o
+[17/95] ^1-27,^1-28  (2 blk, 847 src, 2115 payload) … 26.7s  Furthermore, such feeling is of two kinds: 
+[18/95] ^1-29,^1-30  (2 blk, 1041 src, 4415 payload) … 11.5s  Furthermore, that very feeling (*vedanā*) becomes fi
+[19/95] ^1-31,^1-32  (2 blk, 1106 src, 3378 payload) … 11.0s  Furthermore, that very feeling (vedanā) becomes sixf
+[20/95] ^1-33,^1-34  (2 blk, 694 src, 4232 payload) … 10.8s  Such a perception (saṃjñā) functions by joining a na
+[21/95] ^1-35  (1 blk, 1244 src, 4198 payload) … 22.2s  Regarding the aggregate of formations (*saṃskāra-ska
+[22/95] ^1-36,^1-37,^1-38  (3 blk, 1076 src, 2344 payload) … 18.0s  Furthermore, those other conditioned phenomena (*saṃ
+[23/95] ^1-39,^1-40  (2 blk, 870 src, 3565 payload) … 19.0s  In that regard, what is contact (*sparśa*)?
+[24/95] ^1-41  (1 blk, 794 src, 4147 payload) … 12.5s  Mental engagement (*manasikāra*) is the mind’s invol
+[25/95] ^1-42  (1 blk, 866 src, 4006 payload) … 17.8s  Furthermore, that is of three types:
+[26/95] ^1-43  (1 blk, 603 src, 3947 payload) … 11.8s  Aspiration (*chanda*) is the very desire for the act
+[27/95] ^1-44  (1 blk, 696 src, 3255 payload) … 15.4s  Likewise, the mind, through its association with men
+[28/95] ^1-45  (1 blk, 895 src, 3762 payload) … 19.4s  If a certain kind of aspiration characterized by the
+[29/95] ^1-46,^1-47  (2 blk, 1089 src, 4656 payload) … 37.2s  Interest (*adhimokṣa*) is the mind’s intense desire 
+[30/95] ^1-48,^1-49  (2 blk, 775 src, 3614 payload) … 23.6s  Furthermore, just as the water-purifying jewel (*uda
+[31/95] ^1-50  (1 blk, 658 src, 3794 payload) … 9.9s  Wisdom (*prajñā*) is the thorough discernment of phe
+[32/95] ^1-51  (1 blk, 1304 src, 4143 payload) … 19.6s  In this context, what is called a "person" (*pudgala
+[33/95] ^1-52,^1-53  (2 blk, 1146 src, 2414 payload) … 9.7s  If something were to exist substantially, it would n
+[34/95] ^1-54  (1 blk, 1163 src, 3408 payload) … 23.3s  Such a self is not established independently of the 
+[35/95] ^1-55,^1-56  (2 blk, 920 src, 2188 payload) … 15.3s  Furthermore, the Bhagavān said: “Ānanda, to assert t
+[36/95] ^1-57  (1 blk, 959 src, 4489 payload) … 15.0s  To summarize, phenomena (*dharma*) are of two types:
+[37/95] ^1-58  (1 blk, 380 src, 1454 payload) … 24.7s  Therefore, these exist as established in mutual depe
+[38/95] ^1-59  (1 blk, 1432 src, 3545 payload) … 30.4s  One might think as follows: "Even though the intrins
+[39/95] ^1-60  (1 blk, 713 src, 1787 payload) … 17.4s  Furthermore, the essence of form that is subtler tha
+[40/95] ^1-61  (1 blk, 571 src, 3460 payload) … 12.4s  Furthermore, since each [atom] cannot be established
+[41/95] ^1-62  (1 blk, 1134 src, 3768 payload) … 13.0s  Therefore, in this way, the five sense faculties, su
+[42/95] ^1-63,^1-64,^1-65  (3 blk, 1016 src, 2284 payload) … 28.1s  First, the scriptural authority is as follows:
+[43/95] ^1-66  (1 blk, 502 src, 4121 payload) … 24.2s  Thus it was said. Furthermore, their reasoning is as
+[44/95] ^1-67  (1 blk, 1102 src, 4737 payload) … 14.7s  Nevertheless, scripture is unable to establish the e
+[45/95] ^1-68,^1-69,^1-70,^1-71,^1-72  (5 blk, 1065 src, 4749 payload) … 24.1s  ! marker split failed; retrying 5 blocks singly
+    ^1-68 … 14.2s  Therefore, the intrinsic nature (*svabhāva*) of depe
+    ^1-69 … 1.9s  Therefore, the Bhagavān also said:
+    ^1-70 … 4.2s  This has no essence whatsoever.
+    ^1-71 … 3.7s  Form is like a mass of foam;
+    ^1-72 … 7.9s  Thus, by analyzing the aggregates,
+[46/95] ^1-73,^1-74  (2 blk, 1185 src, 3938 payload) … 27.3s  And furthermore, as it is said in the *Sūtra*:
+[47/95] ^1-75,^1-76,^1-77,^1-78,^1-79  (5 blk, 659 src, 3100 payload) … 23.1s  The five aggregates are without intrinsic reality;
+[48/95] ^1-80  (1 blk, 657 src, 2868 payload) … 17.3s  Thus it is said:
+[49/95] ^1-81  (1 blk, 908 src, 3909 payload) … 20.7s  They will also think in this way:
+[50/95] ^1-82,^1-83,^1-84,^1-85  (4 blk, 1080 src, 4463 payload) … 11.5s  ! marker split failed; retrying 4 blocks singly
+    ^1-82 … 10.9s  Therefore, a wise person endowed with realization sh
+    ^1-83 … 1.3s  Furthermore, the Blessed One said:
+    ^1-84 … 4.9s  Whatever is born from conditions is unborn;
+    ^1-85 … 1.9s  Thus it was said. Furthermore, the Master himself al
+[51/95] ^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93  (8 blk, 1067 src, 3053 payload) … 13.7s  Whatever is the nature of dependent arising,
+[52/95] ^1-94,^1-95  (2 blk, 814 src, 3205 payload) … 11.2s  ! marker split failed; retrying 2 blocks singly
+    ^1-94 … 14.2s  Thus it is said.
+    ^1-95 … 11.1s  When associated with which mental factor (*caitasika
+[53/95] ^1-96  (1 blk, 391 src, 3621 payload) … 4.6s  According to the Abhidharma, three types of conceptu
+[54/95] ^1-97  (1 blk, 1076 src, 3202 payload) … 15.1s  Furthermore, as it is said:
+[55/95] ^1-98  (1 blk, 1176 src, 2250 payload) … 30.8s  Heedlessness (*pramāda*) is the failure to cultivate
+[56/95] ^1-99,^1-100  (2 blk, 1060 src, 2328 payload) … 8.3s  Furthermore, there are two types:
+[57/95] ^1-101,^1-102,^1-103  (3 blk, 1159 src, 3964 payload) … 21.2s  Which mental factor, when conjoined, constitutes *vi
+[58/95] ^1-104,^1-105,^1-106  (3 blk, 1188 src, 4756 payload) … 20.0s  Liberation (*vimukti*) is the mind’s freedom from st
+[59/95] ^1-107  (1 blk, 844 src, 3610 payload) … 9.0s  There are three neutral roots (*avyākṛtamūla*): crav
+[60/95] ^1-108  (1 blk, 658 src, 3874 payload) … 6.8s  The fetters (*saṃyojana*) are nine in number, namely
+[61/95] ^1-109  (1 blk, 1088 src, 3675 payload) … 12.9s  They are as follows: pride (*māna*),
+[62/95] ^1-110  (1 blk, 920 src, 1994 payload) … 8.1s  To think, "I am equal to these," regarding those who
+[63/95] ^1-111  (1 blk, 873 src, 4354 payload) … 10.4s  That is empty, being merely designated in dependence
+[64/95] ^1-112,^1-113  (2 blk, 938 src, 4684 payload) … 14.2s  What is the fetter of ignorance (*avidyā-saṃyojana*)
+[65/95] ^1-114  (1 blk, 627 src, 3283 payload) … 9.6s  Likewise, by taking each factor up to consciousness 
+[66/95] ^1-115  (1 blk, 601 src, 3349 payload) … 6.1s  Such a view of extremes is the view of grasping at e
+[67/95] ^1-116,^1-117  (2 blk, 1182 src, 3941 payload) … 33.2s  How many are the fetters of grasping at the supreme 
+[68/95] ^1-118,^1-119  (2 blk, 805 src, 3141 payload) … 6.5s  Doubt (*vicikitsā*) is the nature of the fetter (*sa
+[69/95] ^1-120,^1-121  (2 blk, 726 src, 4053 payload) … 6.4s  Because these fetters thoroughly bind the three real
+[70/95] ^1-122,^1-123  (2 blk, 1128 src, 4719 payload) … 24.2s  Regarding that, the desire realm (*kāmadhātu*) consi
+[71/95] ^1-124,^1-125,^1-126  (3 blk, 851 src, 3944 payload) … 17.1s  Because the formless realm (*ārūpyadhātu*) is devoid
+[72/95] ^1-127  (1 blk, 761 src, 4262 payload) … 15.3s  In that regard, when one attends to the truth of suf
+[73/95] ^1-128,^1-129  (2 blk, 1099 src, 4567 payload) … 15.7s  Among those twenty-eight latent dispositions (*anuśa
+[74/95] ^1-130,^1-131,^1-132,^1-133  (4 blk, 1195 src, 3864 payload) … 37.3s  Likewise, when one attends to the four aspects of th
+[75/95] ^1-134,^1-135,^1-136,^1-137,^1-138,^1-139,^1-140  (7 blk, 1056 src, 4097 payload) … 37.4s  Regarding the sequential engagement:
+[76/95] ^1-141,^1-142  (2 blk, 1100 src, 3746 payload) … 27.6s  Regarding the sequence of their arising: first, ther
+[77/95] ^1-143,^1-144,^1-145,^1-146,^1-147  (5 blk, 1134 src, 3132 payload) … 15.4s  Each of these also arises from three causes:
+[78/95] ^1-148,^1-149,^1-150,^1-151,^1-152,^1-153,^1-154  (7 blk, 1185 src, 3868 payload) … 32.3s  Violence (*vihiṃsā*) is the causal phenomenon that, 
+[79/95] ^1-155,^1-156,^1-157,^1-158,^1-159,^1-160  (6 blk, 865 src, 3607 payload) … 17.0s  Sleep (*middha*) is that factor which is incompatibl
+[80/95] ^1-161,^1-162,^1-163,^1-164  (4 blk, 1036 src, 3489 payload) … 27.8s  Anger (*krodha*) is the thorough agitation of the mi
+[81/95] ^1-165,^1-166,^1-167,^1-168,^1-169,^1-170  (6 blk, 1184 src, 4442 payload) … 36.6s  As for the outflows (*āsrava*), there are three: the
+[82/95] ^1-171,^1-172,^1-173,^1-174  (4 blk, 1112 src, 3688 payload) … 23.9s  There are four types of clinging (*upādāna*):
+[83/95] ^1-175,^1-176,^1-177  (3 blk, 1042 src, 4000 payload) … 25.3s  In this context, "outflow" (*āsrava*) refers to the 
+[84/95] ^1-178,^1-179,^1-180  (3 blk, 873 src, 3706 payload) … 32.9s  Regarding the term “obscurations” (*nīvaraṇa*), ther
+[85/95] ^1-181,^1-182,^1-183,^1-184,^1-185  (5 blk, 1108 src, 4316 payload) … 17.7s  What is subsequent knowledge (*anvaya-jñāna*)?
+[86/95] ^1-186,^1-187,^1-188,^1-189  (4 blk, 859 src, 3736 payload) … 12.8s  What is the knowledge of the origin (*samudaya-jñāna
+[87/95] ^1-190,^1-191,^1-192  (3 blk, 803 src, 3923 payload) … 12.3s  What is the knowledge of non-arising (*anutpādajñāna
+[88/95] ^1-193,^1-194,^1-195,^1-196  (4 blk, 1106 src, 4574 payload) … 13.9s  The factors dissociated from mind (*cittaviprayukta*
+[89/95] ^1-197,^1-198,^1-199,^1-200,^1-201,^1-202,^1-203,^1-204,^1-205,^1-206  (10 blk, 717 src, 3598 payload) … 13.9s  What is non-perception (*asaṃjñika*)?
+[90/95] ^1-207,^1-208,^1-209,^1-210,^1-211,^1-212,^1-213  (7 blk, 1040 src, 2938 payload) … 20.3s  What is the collection of names (*nāmakāya*)?
+[91/95] ^1-214,^1-215,^1-216,^1-217,^1-218,^1-219,^1-220,^1-221  (8 blk, 765 src, 4191 payload) … 17.7s  Furthermore, when that consciousness is divided, the
+[92/95] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 879 src, 2815 payload) … 13.7s  The twelve *āyatanas* (sources) shall now be explain
+[93/95] ^3-1,^3-2  (2 blk, 419 src, 2285 payload) … 12.3s  When those very bases (*āyatana*), such as the eye a
+[94/95] ^a-1  (1 blk, 78 src, 2517 payload) … 8.5s  The treatise entitled *The Five Aggregates*, compose
+[95/95] ^a-2  (1 blk, 232 src, 2773 payload) … 2.0s  By the command of the glorious Lhatsün Bodhirāja and
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCX-en.md  (233/233 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCX-en.jsonl
+calls  95 planned for 233 blocks; 233 blocks translated
+note   3 batch(es) fell back to one-block calls: ^1-68,^1-69,^1-70,^1-71,^1-72; ^1-82,^1-83,^1-84,^1-85; ^1-94,^1-95
+note   129 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→7, ^1-4: 1→15, ^1-5: 1→11, ^1-8: 1→7, ^1-11: 1→7, ^1-12: 1→9, ^1-13: 1→15, ^1-19: 1→3, ^1-21: 1→15 …
+
+===== 2026-12-19T19:39:24 --headings
+source     : 1-SOURCES/Text/Ch_3CCX.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 12.9s  The Treatise on the Five Aggregates (Pañcaskandhapra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCX-en.md  (8 heading(s) translated this run)

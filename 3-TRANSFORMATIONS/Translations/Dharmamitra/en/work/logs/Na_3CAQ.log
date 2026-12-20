@@ -1,0 +1,33 @@
+
+===== 2026-12-20T01:42:31 blocks
+source     : 1-SOURCES/Text/Na_3CAQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 11 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 184 src, 1360 payload) … 9.9s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1110 src, 2904 payload) … 24.4s  To her whom, by the mere act of recollection,
+[3/11] ^1-6,^1-7  (2 blk, 938 src, 3460 payload) … 24.0s  Oṃ śūnyatājñānavajrasvabhāvātmako ’ham.
+[4/11] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 956 src, 4677 payload) … 17.6s  Thus, having generated the *samayasattva*, one shoul
+[5/11] ^1-14  (1 blk, 270 src, 2556 payload) … 4.2s  Thus, preceded by the offering of tormas such as tho
+[6/11] ^2-1  (1 blk, 61 src, 2922 payload) … 3.3s  In the second month, one will find an exquisite feas
+[7/11] ^3-1  (1 blk, 42 src, 2772 payload) … 2.2s  Third, one will obtain various kinds of clothing.
+[8/11] ^4-1  (1 blk, 62 src, 2238 payload) … 1.7s  Fourth, one will find various kinds of tooth-pastes 
+[9/11] ^5-1  (1 blk, 107 src, 1786 payload) … 2.9s  In the fifth [stage], one will find companions in th
+[10/11] ^6-1,^6-2,^6-3  (3 blk, 1047 src, 3017 payload) … 13.3s  In the sixth month, one will meet with charming wome
+[11/11] ^a-1  (1 blk, 117 src, 3103 payload) … 1.9s  The prose *Sādhana* of Kurukullā derived from the *T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAQ-en.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAQ-en.jsonl
+calls  11 planned for 24 blocks; 24 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 1→2, ^1-8: 1→3, ^1-13: 1→6
+
+===== 2026-12-20T01:44:17 --headings
+source     : 1-SOURCES/Text/Na_3CAQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 4.7s  The Prose *Kurukullā-sādhana* Derived from the *Tārā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAQ-en.md  (10 heading(s) translated this run)

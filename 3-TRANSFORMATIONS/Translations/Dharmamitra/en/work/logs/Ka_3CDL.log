@@ -1,0 +1,110 @@
+
+===== 2026-12-19T23:59:28 blocks
+source     : 1-SOURCES/Text/Ka_3CDL.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 747 total, 0 already in ledger, 747 to do
+batching   : 87 calls for 747 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/87] ^I-1,^I-2  (2 blk, 161 src, 1314 payload) … 2.8s  In the language of India:
+[2/87] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1108 src, 2842 payload) … 13.8s  Having fully attained the genuine nectar, pray tell 
+[3/87] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1173 src, 3462 payload) … 12.7s  Since they are mutually incompatible,
+[4/87] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 1185 src, 3527 payload) … 18.9s  Even if that pervasion were established,
+[5/87] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39  (10 blk, 1157 src, 3619 payload) … 8.3s  Treatises defining the characteristics of valid cogn
+[6/87] ^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (9 blk, 1124 src, 3460 payload) … 14.9s  In dreams, the objects of things
+[7/87] ^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56  (8 blk, 1094 src, 3424 payload) … 11.0s  Furthermore, if those things such as blue and so for
+[8/87] ^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66  (10 blk, 1184 src, 3732 payload) … 16.0s  If the nature of the parts is non-erroneous,
+[9/87] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75,^1-76  (10 blk, 1163 src, 3473 payload) … 18.1s  Because even the cognitions in which things performi
+[10/87] ^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84,^1-85  (9 blk, 1082 src, 3479 payload) … 12.5s  Therefore, because the mind does not perceive
+[11/87] ^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94,^1-95  (10 blk, 1169 src, 3474 payload) … 20.1s  That which is connected with arising and ceasing
+[12/87] ^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104,^1-105  (10 blk, 1171 src, 3656 payload) … 21.2s  That which is never established,
+[13/87] ^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112,^1-113,^1-114  (9 blk, 1165 src, 3449 payload) … 17.9s  If the nature of another were established through di
+[14/87] ^1-115,^1-116,^1-117,^1-118,^1-119,^1-120,^1-121,^1-122,^1-123,^1-124  (10 blk, 1131 src, 3487 payload) … 16.7s  Since you admit that each individual [atom] is the o
+[15/87] ^1-125,^1-126,^1-127,^1-128,^1-129,^1-130,^1-131,^1-132,^1-133  (9 blk, 1180 src, 3452 payload) … 20.3s  If cognition and the aspect are not distinct,
+[16/87] ^1-134,^1-135,^1-136,^1-137,^1-138,^1-139,^1-140,^1-141,^1-142  (9 blk, 1127 src, 3792 payload) … 23.7s  Because it is not a cause at the time of equality,
+[17/87] ^1-143,^1-144,^1-145,^1-146,^1-147,^1-148,^1-149,^1-150,^1-151  (9 blk, 1077 src, 3417 payload) … 8.3s  Even by a cognition that is empty of appearances,
+[18/87] ^1-152,^1-153,^1-154,^1-155,^1-156,^1-157,^1-158,^1-159,^1-160,^1-161  (10 blk, 1182 src, 3604 payload) … 16.0s  Between the object of realization and the object [of
+[19/87] ^1-162,^1-163,^1-164,^1-165,^1-166,^1-167,^1-168,^1-169,^1-170  (9 blk, 1158 src, 3591 payload) … 11.0s  Those who attempt to refute things that are commonly
+[20/87] ^1-171,^1-172,^1-173,^1-174,^1-175,^1-176,^1-177,^1-178,^1-179,^1-180  (10 blk, 1177 src, 3627 payload) … 22.7s  Since it is not experienced at all times exactly as 
+[21/87] ^1-181,^1-182,^1-183,^1-184,^1-185,^1-186,^1-187,^1-188,^1-189  (9 blk, 1072 src, 3338 payload) … 22.9s  If someone has never, even once,
+[22/87] ^1-190,^1-191,^1-192,^1-193,^1-194,^1-195,^1-196,^1-197,^1-198  (9 blk, 1080 src, 3422 payload) … 21.8s  The existence of things is real,
+[23/87] ^1-199,^1-200,^1-201,^1-202,^1-203,^1-204,^1-205,^1-206,^1-207  (9 blk, 1071 src, 3429 payload) … 12.7s  For those who abide in the state of the Buddhas,
+[24/87] ^1-208,^1-209,^1-210,^1-211,^1-212,^1-213,^1-214,^1-215,^1-216  (9 blk, 1166 src, 3429 payload) … 10.4s  Those such as the Śrāvakas,
+[25/87] ^1-217,^1-218,^1-219,^1-220,^1-221,^1-222,^1-223,^1-224  (8 blk, 1125 src, 3579 payload) … 16.9s  Immeasurable, marvelous, and inconceivable,
+[26/87] ^1-225,^1-226,^1-227,^1-228,^1-229,^1-230  (6 blk, 1113 src, 3433 payload) … 18.9s  For those who meditate on the selflessness of phenom
+[27/87] ^1-231,^1-232,^1-233,^1-234,^1-235,^1-236,^1-237  (7 blk, 1108 src, 4164 payload) … 17.1s  Even though falsehoods are utterly abandoned,
+[28/87] ^1-238,^1-239,^1-240,^1-241,^1-242,^1-243,^1-244,^1-245,^1-246  (9 blk, 1084 src, 3754 payload) … 13.3s  Because the two identities of distinct times
+[29/87] ^1-247,^1-248,^1-249,^1-250,^1-251,^1-252,^1-253,^1-254,^1-255  (9 blk, 1118 src, 3440 payload) … 17.8s  Consciousness arises in the aspect of water and so f
+[30/87] ^1-256,^1-257,^1-258,^1-259,^1-260,^1-261,^1-262,^1-263  (8 blk, 1117 src, 3657 payload) … 11.5s  Since there is no certainty regarding the relationsh
+[31/87] ^1-264,^1-265,^1-266,^1-267,^1-268,^1-269,^1-270,^1-271  (8 blk, 1078 src, 3725 payload) … 15.3s  Fire is known from smoke,
+[32/87] ^1-272,^1-273,^1-274,^1-275,^1-276,^1-277,^1-278,^1-279,^1-280  (9 blk, 1086 src, 3651 payload) … 10.1s  However, for the sake of those who are utterly delud
+[33/87] ^1-281,^1-282,^1-283,^1-284,^1-285,^1-286,^1-287,^1-288  (8 blk, 1174 src, 3410 payload) … 16.6s  Alternatively, if [you argue that] it is established
+[34/87] ^1-289,^1-290,^1-291,^1-292,^1-293,^1-294,^1-295,^1-296  (8 blk, 1148 src, 3723 payload) … 10.7s  By the mere fact of not being seen,
+[35/87] ^1-297,^1-298,^1-299,^1-300,^1-301,^1-302,^1-303,^1-304  (8 blk, 1150 src, 3734 payload) … 11.3s  Thus, even by means of inference,
+[36/87] ^1-305,^1-306,^1-307,^1-308,^1-309,^1-310,^1-311,^1-312  (8 blk, 1073 src, 3693 payload) … 14.6s  Because it is imputed by ignorant delusion,
+[37/87] ^1-313,^1-314,^1-315,^1-316,^1-317,^1-318,^1-319,^1-320,^1-321,^1-322  (10 blk, 1183 src, 3709 payload) … 13.3s  Even if the external object is non-deceptive,
+[38/87] ^1-323,^1-324,^1-325,^1-326,^1-327,^1-328,^1-329,^1-330,^1-331  (9 blk, 1096 src, 3517 payload) … 17.3s  In non-dual cognition,
+[39/87] ^1-332,^1-333,^1-334,^1-335,^1-336,^1-337,^1-338,^1-339,^1-340  (9 blk, 1181 src, 3682 payload) … 11.4s  Regarding the subject, consciousness itself,
+[40/87] ^1-341,^1-342,^1-343,^1-344,^1-345,^1-346,^1-347,^1-348,^1-349  (9 blk, 1125 src, 3795 payload) … 20.7s  If the essences of duality and non-duality
+[41/87] ^1-350,^1-351,^1-352,^1-353,^1-354,^1-355,^1-356,^1-357  (8 blk, 1078 src, 3378 payload) … 16.2s  Since external objects are not contradictory
+[42/87] ^1-358,^1-359,^1-360,^1-361,^1-362,^1-363,^1-364,^1-365,^1-366  (9 blk, 1077 src, 3775 payload) … 24.5s  If everything were without intrinsic entity (*niḥsva
+[43/87] ^1-367,^1-368,^1-369,^1-370,^1-371,^1-372,^1-373,^1-374,^1-375  (9 blk, 1084 src, 3572 payload) … 17.5s  In establishing the absence of entities,
+[44/87] ^1-376,^1-377,^1-378,^1-379,^1-380,^1-381,^1-382,^1-383,^1-384  (9 blk, 1186 src, 3469 payload) … 13.2s  Whatever is delusion, as that very delusion,
+[45/87] ^1-385,^1-386,^1-387,^1-388,^1-389,^1-390,^1-391,^1-392  (8 blk, 1126 src, 3711 payload) … 11.8s  Just like a dream, all things
+[46/87] ^1-393,^1-394,^1-395,^1-396,^1-397,^1-398,^1-399,^1-400  (8 blk, 1161 src, 3653 payload) … 20.6s  Although the apprehended and the apprehender, as wel
+[47/87] ^1-401,^1-402,^1-403,^1-404,^1-405,^1-406,^1-407,^1-408  (8 blk, 1183 src, 3535 payload) … 21.3s  If something is established by valid cognition (*pra
+[48/87] ^1-409,^1-410,^1-411,^1-412,^1-413,^1-414,^1-415  (7 blk, 1076 src, 3808 payload) … 9.5s  Therefore, having clearly elucidated the specific su
+[49/87] ^1-416,^1-417,^1-418,^1-419,^1-420,^1-421,^1-422  (7 blk, 1081 src, 3464 payload) … 12.1s  In this way, regarding the refutation of the permane
+[50/87] ^1-423,^1-424,^1-425,^1-426,^1-427,^1-428  (6 blk, 1082 src, 3654 payload) … 17.7s  If that [cognition] does not occur here,
+[51/87] ^1-429,^1-430,^1-431,^1-432,^1-433,^1-434,^1-435,^1-436  (8 blk, 1146 src, 4187 payload) … 9.4s  The object to be proven and the means of proof
+[52/87] ^1-437,^1-438,^1-439,^1-440,^1-441,^1-442,^1-443,^1-444  (8 blk, 979 src, 3566 payload) … 5.7s  Regarding the statement, "It is an action
+[53/87] ^1-445,^1-446,^1-447,^1-448,^1-449,^1-450,^1-451  (7 blk, 1158 src, 3386 payload) … 10.7s  Furthermore, the second [point] is that [the non-exi
+[54/87] ^1-452,^1-453,^1-454,^1-455,^1-456,^1-457,^1-458,^1-459,^1-460,^1-461  (10 blk, 1164 src, 3965 payload) … 6.4s  That which is non-erroneous cannot be negated.
+[55/87] ^1-462,^1-463,^1-464,^1-465,^1-466,^1-467,^1-468,^1-469,^1-470  (9 blk, 1159 src, 3456 payload) … 6.6s  Whether one is the proponent or the opponent,
+[56/87] ^1-471,^1-472,^1-473,^1-474,^1-475,^1-476,^1-477,^1-478,^1-479  (9 blk, 1096 src, 3399 payload) … 6.9s  Regarding the establishment of the existence of phen
+[57/87] ^1-480,^1-481,^1-482,^1-483,^1-484,^1-485,^1-486,^1-487,^1-488,^1-489  (10 blk, 1167 src, 3562 payload) … 10.7s  For those who assert [things] in terms of ultimate r
+[58/87] ^1-490,^1-491,^1-492,^1-493,^1-494,^1-495,^1-496,^1-497,^1-498  (9 blk, 1085 src, 3400 payload) … 7.1s  Those such as the Sāṃkhyas and others,
+[59/87] ^1-499,^1-500,^1-501,^1-502,^1-503,^1-504,^1-505,^1-506,^1-507,^1-508  (10 blk, 1166 src, 3607 payload) … 10.1s  Therefore, to claim that [the self] is unestablished
+[60/87] ^1-509,^1-510,^1-511,^1-512,^1-513,^1-514,^1-515,^1-516,^1-517  (9 blk, 1150 src, 3471 payload) … 9.2s  If you assert that even contradictory phenomena
+[61/87] ^1-518,^1-519,^1-520,^1-521,^1-522,^1-523,^1-524,^1-525,^1-526  (9 blk, 1145 src, 3480 payload) … 8.3s  If that phenomenon existed previously,
+[62/87] ^1-527,^1-528,^1-529,^1-530,^1-531,^1-532,^1-533,^1-534,^1-535  (9 blk, 1066 src, 3476 payload) … 10.4s  Since it lacks capacity even conventionally,
+[63/87] ^1-536,^1-537,^1-538,^1-539,^1-540,^1-541,^1-542,^1-543,^1-544  (9 blk, 1170 src, 3546 payload) … 14.2s  Thus, the effect is not [produced] from the action e
+[64/87] ^1-545,^1-546,^1-547,^1-548,^1-549,^1-550  (6 blk, 1002 src, 3573 payload) … 12.0s  This very occasion is a thorough investigation
+[65/87] ^1-551,^1-552,^1-553,^1-554,^1-555,^1-556  (6 blk, 1051 src, 4081 payload) … 15.7s  Because the effect [exists], the cause does not [exi
+[66/87] ^1-557,^1-558,^1-559,^1-560,^1-561,^1-562  (6 blk, 1169 src, 4071 payload) … 15.6s  At the time when the effect arises,
+[67/87] ^1-563,^1-564,^1-565,^1-566,^1-567,^1-568,^1-569,^1-570,^1-571,^1-572  (10 blk, 1181 src, 3839 payload) … 10.5s  If a functional entity (*bhāva*) is not established,
+[68/87] ^1-573,^1-574,^1-575,^1-576,^1-577,^1-578,^1-579,^1-580  (8 blk, 1157 src, 3563 payload) … 8.1s  When all things, in their true nature,
+[69/87] ^1-581,^1-582,^1-583,^1-584,^1-585,^1-586,^1-587,^1-588,^1-589  (9 blk, 1190 src, 3563 payload) … 9.5s  If you maintain that things are produced
+[70/87] ^1-590,^1-591,^1-592,^1-593,^1-594,^1-595,^1-596,^1-597  (8 blk, 1165 src, 3466 payload) … 11.2s  Because the negation and affirmation of the ultimate
+[71/87] ^1-598,^1-599,^1-600,^1-601,^1-602,^1-603,^1-604,^1-605,^1-606,^1-607  (10 blk, 1175 src, 3764 payload) … 14.6s  If, however, the contradiction is a sublation (*bādh
+[72/87] ^1-608,^1-609,^1-610,^1-611,^1-612,^1-613,^1-614,^1-615,^1-616  (9 blk, 1070 src, 3332 payload) … 10.9s  When these are analyzed exactly as they are,
+[73/87] ^1-617,^1-618,^1-619,^1-620,^1-621,^1-622,^1-623,^1-624,^1-625  (9 blk, 1174 src, 3493 payload) … 12.4s  That which is entirely devoid of all capacities,
+[74/87] ^1-626,^1-627,^1-628,^1-629,^1-630,^1-631,^1-632,^1-633,^1-634  (9 blk, 1090 src, 3430 payload) … 10.4s  If the intrinsic nature of things were established,
+[75/87] ^1-635,^1-636,^1-637,^1-638,^1-639,^1-640,^1-641,^1-642,^1-643  (9 blk, 1068 src, 3315 payload) … 8.7s  Because truth and falsehood are contradictory,
+[76/87] ^1-644,^1-645,^1-646,^1-647,^1-648,^1-649,^1-650,^1-651  (8 blk, 1067 src, 3349 payload) … 12.1s  If you say that even for false things such as [illus
+[77/87] ^1-652,^1-653,^1-654,^1-655,^1-656,^1-657,^1-658,^1-659,^1-660  (9 blk, 1094 src, 3753 payload) … 7.8s  Therefore, although arising has been refuted,
+[78/87] ^1-661,^1-662,^1-663,^1-664,^1-665,^1-666,^1-667,^1-668,^1-669,^1-670  (10 blk, 1076 src, 3360 payload) … 9.4s  If the ultimate entity
+[79/87] ^1-671,^1-672,^1-673,^1-674,^1-675,^1-676,^1-677,^1-678,^1-679,^1-680  (10 blk, 1077 src, 3181 payload) … 11.3s  Even if the conventional is slight,
+[80/87] ^1-681,^1-682,^1-683,^1-684,^1-685,^1-686,^1-687,^1-688,^1-689,^1-690  (10 blk, 1182 src, 3448 payload) … 11.2s  Even if the ultimate is nothing at all,
+[81/87] ^1-691,^1-692,^1-693,^1-694,^1-695,^1-696,^1-697,^1-698,^1-699,^1-700  (10 blk, 1068 src, 3397 payload) … 13.9s  Just as in that case, one’s own entity
+[82/87] ^1-701,^1-702,^1-703,^1-704,^1-705,^1-706,^1-707,^1-708,^1-709,^1-710  (10 blk, 1178 src, 3227 payload) … 11.7s  Regarding the distinction between well-spoken and po
+[83/87] ^1-711,^1-712,^1-713,^1-714,^1-715,^1-716,^1-717,^1-718,^1-719  (9 blk, 1155 src, 3459 payload) … 13.7s  If one describes the very nature of things
+[84/87] ^1-720,^1-721,^1-722,^1-723,^1-724,^1-725,^1-726,^1-727,^1-728,^1-729  (10 blk, 1158 src, 3378 payload) … 13.8s  Otherwise, how could those things
+[85/87] ^1-730,^1-731,^1-732,^1-733,^1-734,^1-735,^1-736,^1-737,^1-738  (9 blk, 1172 src, 3473 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.4s  That which transcends common renown,
+[86/87] ^1-739,^1-740,^1-741,^1-742,^1-743,^1-744  (6 blk, 631 src, 2938 payload) … 3.9s  Because they correctly discern [reality] as distinct
+[87/87] ^a-1  (1 blk, 40 src, 2049 payload) … 4.0s  This concludes the work composed by the master Kamal
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDL-en.md  (747/747 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDL-en.jsonl
+calls  87 planned for 747 blocks; 747 blocks translated
+note   71 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-28: 4→5, ^1-30: 4→2, ^1-31: 4→2, ^1-32: 4→2, ^1-35: 5→3, ^1-57: 4→5, ^1-66: 4→5, ^1-67: 4→3, ^1-69: 4→3 …
+
+===== 2026-12-20T00:20:26 --headings
+source     : 1-SOURCES/Text/Ka_3CDL.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.1s  The Treatise Entitled *The Appearance of Reality* (*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDL-en.md  (5 heading(s) translated this run)

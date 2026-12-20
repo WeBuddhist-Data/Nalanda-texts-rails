@@ -1,0 +1,26 @@
+
+===== 2026-12-20T00:40:33 blocks
+source     : 1-SOURCES/Text/Na_3CA8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 4 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 127 src, 1268 payload) … 12.1s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 1139 src, 2770 payload) … 11.9s  One who wishes to meditate on the venerable Lord of 
+[3/4] ^1-4,^1-5,^1-6  (3 blk, 465 src, 4006 payload) … 4.3s  Furthermore, light rays radiate from the syllable *h
+[4/4] ^a-1  (1 blk, 58 src, 2427 payload) … 1.3s  Translated in a concise form by the translator Chag 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA8-en.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CA8-en.jsonl
+calls  4 planned for 9 blocks; 9 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T00:41:03 --headings
+source     : 1-SOURCES/Text/Na_3CA8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 1.9s  The Sadhana of Lokeśvara
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA8-en.md  (5 heading(s) translated this run)

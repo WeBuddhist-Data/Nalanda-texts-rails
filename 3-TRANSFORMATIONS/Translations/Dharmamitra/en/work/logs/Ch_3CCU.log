@@ -1,0 +1,22 @@
+
+===== 2026-12-19T19:07:41 blocks
+source     : 1-SOURCES/Text/Ch_3CCU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 1 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 175 src, 1361 payload) … 3.8s  Spoken by Candrakīrti:
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCU-en.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCU-en.jsonl
+calls  1 planned for 5 blocks; 5 blocks translated
+
+===== 2026-12-19T19:07:45 --headings
+source     : 1-SOURCES/Text/Ch_3CCU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 1.7s  The Garland of Light-Spheres: An Account of the Real
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCU-en.md  (2 heading(s) translated this run)

@@ -1,0 +1,28 @@
+
+===== 2026-12-19T21:36:41 blocks
+source     : 1-SOURCES/Text/At_3CG3.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 6 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 125 src, 1260 payload) … 4.9s  In the language of India:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 900 src, 2584 payload) … 16.7s  Arisen from the power of initial compassion,
+[3/6] ^1-8  (1 blk, 444 src, 2656 payload) … 16.3s  Perfection in ethical discipline,
+[4/6] ^1-9,^1-10  (2 blk, 128 src, 3350 payload) … 2.4s  The opposite is the discordant side.
+[5/6] ^a-1  (1 blk, 106 src, 2791 payload) … 6.9s  The chapter on the accumulations for meditative conc
+[6/6] ^a-2  (1 blk, 110 src, 1937 payload) … 2.1s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG3-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG3-en.jsonl
+calls  6 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T21:37:30 --headings
+source     : 1-SOURCES/Text/At_3CG3.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.8s  The Chapter on the Requisites for Meditative Concent
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG3-en.md  (8 heading(s) translated this run)

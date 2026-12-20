@@ -1,0 +1,52 @@
+
+===== 2026-12-19T17:10:16 blocks
+source     : 1-SOURCES/Text/As_3CDw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 97 total, 0 already in ledger, 97 to do
+batching   : 30 calls for 97 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 147 src, 1289 payload) … 9.7s  In the language of India:
+[2/30] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 667 src, 2391 payload) … 7.2s  The Summary:
+[3/30] ^2-1,^2-2,^2-3  (3 blk, 589 src, 3161 payload) … 10.8s  In that regard, what is actual *śamatha*? It is the 
+[4/30] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1107 src, 4033 payload) … 32.0s  What are the causes of *śamatha* (calm abiding)?
+[5/30] ^3-5,^3-6,^3-7  (3 blk, 1094 src, 4239 payload) … 32.1s  What is meant by “by way of the object”? It is that 
+[6/30] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (6 blk, 753 src, 3286 payload) … 18.5s  As it is stated, and from another source:
+[7/30] ^3-14,^3-15  (2 blk, 1115 src, 3366 payload) … 22.5s  If one asks how this occurs through one’s own experi
+[8/30] ^3-16,^3-17  (2 blk, 841 src, 3348 payload) … 11.2s  What is it like in terms of location?
+[9/30] ^3-18,^3-19,^3-20  (3 blk, 1189 src, 4612 payload) … 58.6s  How is it transformed by food?
+[10/30] ^3-21,^3-22,^3-23,^3-24,^3-25  (5 blk, 645 src, 3789 payload) … 10.0s  If one asks, “By means of separation, how does it co
+[11/30] ^4-1  (1 blk, 100 src, 2437 payload) … 12.8s  In that regard, what are the aids to śamatha? They a
+[12/30] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 1084 src, 3565 payload) … 13.1s  What is the preliminary practice?
+[13/30] ^5-9,^5-10,^5-11,^5-12,^5-13  (5 blk, 534 src, 2545 payload) … 8.1s  Therefore, I shall possess the fruit;
+[14/30] ^5-14  (1 blk, 927 src, 2764 payload) … 25.6s  Regarding that, there is also the method of holding 
+[15/30] ^5-15,^5-16,^5-17  (3 blk, 1083 src, 4921 payload) … 24.4s  There is also the method of holding the mind by mean
+[16/30] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1084 src, 4190 payload) … 13.7s  Next, the subsequent ritual procedures shall be expl
+[17/30] ^6-7  (1 blk, 186 src, 2234 payload) … 4.2s  What is meant by "gauging the measure of the element
+[18/30] ^7-1  (1 blk, 196 src, 2493 payload) … 13.4s  If one asks what the measure of meditation is, there
+[19/30] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 1150 src, 4035 payload) … 34.0s  What is the mode of conduct (*īryāpatha*)?
+[20/30] ^8-8,^8-9,^8-10,^8-11  (4 blk, 391 src, 2613 payload) … 14.4s  All that appears to oneself and appears to others
+[21/30] ^9-1,^9-2,^9-3,^9-4  (4 blk, 948 src, 3071 payload) … 24.0s  If one asks, "What are the experiences of the mind?"
+[22/30] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7  (7 blk, 688 src, 4334 payload) … 9.0s  In that regard, what is the method of correction?
+[23/30] ^11-1,^11-2,^11-3  (3 blk, 838 src, 3179 payload) … 13.3s  In that regard, what are the qualities of meditative
+[24/30] ^12-1  (1 blk, 287 src, 3744 payload) … 10.8s  What is the sequence?
+[25/30] ^13-1  (1 blk, 387 src, 2903 payload) … 11.8s  What is the classification?
+[26/30] ^14-1  (1 blk, 59 src, 3217 payload) … 4.6s  What is its application? It is the non-duality of śa
+[27/30] ^15-1  (1 blk, 50 src, 3299 payload) … 12.4s  What is its result? It is a single aspect of enlight
+[28/30] ^16-1,^16-2,^16-3  (3 blk, 1151 src, 3962 payload) … 35.6s  Regarding a person who possesses *śamatha* (calm abi
+[29/30] ^16-4,^16-5,^16-6  (3 blk, 649 src, 2347 payload) … 12.7s  The Victorious One, who reveals all great and excell
+[30/30] ^a-1  (1 blk, 106 src, 3050 payload) … 6.3s  The Lamp of Meditative Concentration, composed by th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDw_-en.md  (97/97 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDw_-en.jsonl
+calls  30 planned for 97 blocks; 97 blocks translated
+note   54 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→7, ^1-5: 1→4, ^3-1: 1→15, ^3-2: 1→2, ^3-3: 1→2, ^3-4: 1→2, ^3-8: 1→6, ^3-9: 1→2, ^3-12: 1→2 …
+
+===== 2026-12-19T17:18:52 --headings
+source     : 1-SOURCES/Text/As_3CDw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 5.5s  The Pith Instruction entitled *The Lamp of Meditativ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDw_-en.md  (20 heading(s) translated this run)

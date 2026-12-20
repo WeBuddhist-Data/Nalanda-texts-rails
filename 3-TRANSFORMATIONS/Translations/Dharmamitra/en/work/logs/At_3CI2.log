@@ -1,0 +1,27 @@
+
+===== 2026-12-19T19:00:51 blocks
+source     : 1-SOURCES/Text/At_3CI2.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 5 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1313 payload) … 5.8s  Homage to the glorious Vajravidāraṇa!
+[2/5] ^1-1  (1 blk, 565 src, 2091 payload) … 7.7s  In a pleasing location, having first performed the r
+[3/5] ^1-2  (1 blk, 810 src, 3855 payload) … 47.3s  Arrange five sets of five specific offerings (*pūjā*
+[4/5] ^1-3,^1-4  (2 blk, 826 src, 4119 payload) … 25.8s  In the north, visualize a yellow-green goddess arisi
+[5/5] ^a-1  (1 blk, 67 src, 3364 payload) … 2.5s  The *Vimalaratna* (The Stainless Jewel), composed by
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI2-en.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CI2-en.jsonl
+calls  5 planned for 7 blocks; 7 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^1-2: 1→14, ^1-3: 1→10, ^1-4: 1→3
+
+===== 2026-12-19T19:02:20 --headings
+source     : 1-SOURCES/Text/At_3CI2.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 15.0s  The Ritual for Bestowing Empowerment in the Maṇḍala 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI2-en.md  (5 heading(s) translated this run)

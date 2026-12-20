@@ -1,0 +1,27 @@
+
+===== 2026-12-19T18:42:22 blocks
+source     : 1-SOURCES/Text/At_3CHX.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 5 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1036 payload) … 20.0s  Homage to the glorious Vajravidāraṇa!
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1164 src, 2616 payload) … 30.4s  Desiring to complete the ritual for satisfying the b
+[3/5] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1130 src, 3578 payload) … 22.8s  Then, reciting *namaḥ samantavajrāṇām* and forming t
+[4/5] ^1-13,^1-14,^1-15,^1-16  (4 blk, 414 src, 3781 payload) … 6.4s  As for those who have become guests of compassion:
+[5/5] ^a-1  (1 blk, 115 src, 2045 payload) … 5.0s  This concludes “The Ocean of Nectar Torma Relying on
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHX-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHX-en.jsonl
+calls  5 planned for 18 blocks; 18 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→6
+
+===== 2026-12-19T18:43:47 --headings
+source     : 1-SOURCES/Text/At_3CHX.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.0s  The Torma Offering Based on Water that Pleases the N
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHX-en.md  (5 heading(s) translated this run)

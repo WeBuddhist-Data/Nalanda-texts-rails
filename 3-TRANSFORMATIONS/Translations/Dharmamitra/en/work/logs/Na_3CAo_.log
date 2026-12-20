@@ -1,0 +1,33 @@
+
+===== 2026-12-20T01:50:38 blocks
+source     : 1-SOURCES/Text/Na_3CAo_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 78 total, 0 already in ledger, 78 to do
+batching   : 11 calls for 78 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 153 src, 1304 payload) … 2.4s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1116 src, 2846 payload) … 18.6s  If the intrinsic nature (*svabhāva*) of all things
+[3/11] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1190 src, 3582 payload) … 11.9s  Even if an intrinsic nature (*svabhāva*) exists,
+[4/11] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 1116 src, 3485 payload) … 9.8s  If that which lacks intrinsic nature (*svabhāva*)
+[5/11] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39  (10 blk, 1133 src, 3258 payload) … 12.6s  Therefore, I have that fault.
+[6/11] ^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49  (10 blk, 1178 src, 3433 payload) … 11.6s  To say that light is produced at the very moment fir
+[7/11] ^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (9 blk, 1080 src, 3543 payload) … 9.0s  If the objects of comprehension establish the means 
+[8/11] ^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (10 blk, 1175 src, 3608 payload) … 10.9s  To the person who says, "That which possesses an int
+[9/11] ^1-69,^1-70,^1-71,^1-72,^1-73,^1-74  (6 blk, 649 src, 2956 payload) … 16.8s  If grasping possessed an intrinsic nature,
+[10/11] ^a-1  (1 blk, 59 src, 1962 payload) … 4.4s  This concludes the work composed by the venerable ma
+[11/11] ^a-2  (1 blk, 161 src, 1963 payload) … 2.1s  Translated by the Indian preceptor Jñānagarbha and t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAo_-en.md  (78/78 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAo_-en.jsonl
+calls  11 planned for 78 blocks; 78 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-14: 4→3, ^1-48: 4→5, ^1-53: 4→3, ^1-59: 4→3
+
+===== 2026-12-20T01:52:28 --headings
+source     : 1-SOURCES/Text/Na_3CAo_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 10.3s  The Refutation of Objections (*Vigrahavyāvartanī-kār
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAo_-en.md  (6 heading(s) translated this run)

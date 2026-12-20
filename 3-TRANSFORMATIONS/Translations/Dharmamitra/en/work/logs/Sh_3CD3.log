@@ -1,0 +1,111 @@
+
+===== 2026-12-20T02:18:19 blocks
+source     : 1-SOURCES/Text/Sh_3CD3.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 147 total, 0 already in ledger, 147 to do
+batching   : 86 calls for 147 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/86] ^I-1  (1 blk, 178 src, 1172 payload) … 2.1s  The Ritual for Reciting the Sūtra titled *The Extens
+[2/86] ^1-1  (1 blk, 1229 src, 2835 payload) … 8.1s  Regarding the reading of the *Sūtra of the Seven Tat
+[3/86] ^1-2,^1-3,^1-4  (3 blk, 1022 src, 2326 payload) … 6.4s  The number of days for performing the offerings shou
+[4/86] ^1-5  (1 blk, 825 src, 3600 payload) … 5.2s  Then, visualizing the assembly of noble ones (*ārya-
+[5/86] ^1-6  (1 blk, 1794 src, 5099 payload) … long block, 2 parts … 16.5s  On the right and left, arrange appropriate *an-khri*
+[6/86] ^1-7  (1 blk, 594 src, 1704 payload) … 6.5s  In front of the arranged offerings, lay out the seat
+[7/86] ^1-8  (1 blk, 280 src, 3175 payload) … 2.9s  First, in accordance with the ritual procedures foun
+[8/86] ^1-9  (1 blk, 913 src, 2835 payload) … 8.4s  Thereafter, arising from meditative absorption, one 
+[9/86] ^1-10  (1 blk, 876 src, 4162 payload) … 17.3s  Furthermore, one should think as follows:
+[10/86] ^1-11  (1 blk, 3238 src, 6476 payload) … long block, 3 parts … 36.1s  The Declaration of Truth and Mental Dedication:
+[11/86] ^1-12  (1 blk, 280 src, 1390 payload) … 5.8s  Furthermore, following that, recite three times: "By
+[12/86] ^1-13  (1 blk, 2447 src, 4268 payload) … long block, 3 parts … 39.9s  Invoking the Noble Ones:
+[13/86] ^1-14  (1 blk, 1227 src, 2337 payload) … 17.9s  Although our current teacher, the Buddha Bhagavān, t
+[14/86] ^1-15  (1 blk, 1697 src, 2807 payload) … long block, 2 parts … 17.2s  Formerly, when the Tathāgatas assembled in a great g
+[15/86] ^1-16,^1-17,^1-18  (3 blk, 1196 src, 2500 payload) … 10.0s  World-protectors and guardians of the directions, en
+[16/86] ^1-19,^1-20,^1-21,^1-22,^1-23  (5 blk, 1040 src, 4488 payload) … 13.8s  Having generally prostrated to and made offerings to
+[17/86] ^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (7 blk, 1189 src, 4014 payload) … 13.9s  I prostrate to the Tathāgata, Arhat, Samyaksaṃbuddha
+[18/86] ^1-31,^1-32  (2 blk, 1025 src, 3315 payload) … 17.9s  To all these assemblies of Noble Ones, I offer whate
+[19/86] ^1-33  (1 blk, 1743 src, 5370 payload) … long block, 2 parts … 23.7s  Blessed Ones, Great Assembly, please turn your atten
+[20/86] ^1-34,^1-35  (2 blk, 1135 src, 2439 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+86.0s  Thereafter, one should present offerings to each of 
+[21/86] ^1-36,^1-37  (2 blk, 1160 src, 4482 payload) … 15.7s  May all the karmic obscurations, such as the five de
+[22/86] ^1-38  (1 blk, 563 src, 2858 payload) … 5.5s  May all sentient beings, including ourselves, who ha
+[23/86] ^1-39,^1-40,^1-41  (3 blk, 1144 src, 3859 payload) … 10.1s  May all sentient beings, including ourselves, who ha
+[24/86] ^1-42  (1 blk, 1095 src, 3142 payload) … 20.4s  Now, in the presence of the assembly of Victors and 
+[25/86] ^1-43,^1-44,^1-45  (3 blk, 982 src, 4811 payload) … 23.0s  May all those sentient beings, ourselves and others,
+[26/86] ^1-46,^1-47  (2 blk, 793 src, 4499 payload) … 14.7s  May all sentient beings, including ourselves, who wa
+[27/86] ^1-48  (1 blk, 402 src, 3547 payload) … 5.4s  May all sentient beings, including ourselves, who ar
+[28/86] ^1-49  (1 blk, 865 src, 4065 payload) … 14.8s  May all sentient beings, including ourselves, who at
+[29/86] ^1-50,^1-51  (2 blk, 646 src, 3881 payload) … 8.8s  Furthermore, may we and all sentient beings be held 
+[30/86] ^1-52  (1 blk, 1168 src, 3715 payload) … 26.5s  Now, in the presence of the assembly of the Victors 
+[31/86] ^1-53  (1 blk, 497 src, 1607 payload) … 11.3s  May all sentient beings, including ourselves, who ar
+[32/86] ^1-54  (1 blk, 1707 src, 4074 payload) … long block, 2 parts … 43.7s  *Tadyathā:*
+[33/86] ^1-55,^1-56,^1-57  (3 blk, 1193 src, 2497 payload) … 22.3s  One should respectfully prostrate to the Blessed One
+[34/86] ^1-58  (1 blk, 444 src, 3976 payload) … 7.8s  For ourselves and all other sentient beings who, hav
+[35/86] ^1-59,^1-60,^1-61,^1-62  (4 blk, 1193 src, 4800 payload) … 21.8s  May all sentient beings, including ourselves, who ar
+[36/86] ^1-63  (1 blk, 659 src, 2867 payload) … 21.9s  Now, in the presence of the assembly of the Victors 
+[37/86] ^1-64,^1-65  (2 blk, 1026 src, 4563 payload) … 17.6s  For ourselves and all other sentient beings who are 
+[38/86] ^1-66,^1-67  (2 blk, 989 src, 4796 payload) … 22.2s  Whatever sentient beings, ourselves included, have c
+[39/86] ^1-68,^1-69,^1-70  (3 blk, 1074 src, 4638 payload) … 28.5s  Furthermore, may all the misdeeds of ourselves and a
+[40/86] ^1-71,^1-72,^1-73  (3 blk, 938 src, 4128 payload) … 20.3s  May all sentient beings, including ourselves, who ha
+[41/86] ^1-74,^1-75  (2 blk, 730 src, 4364 payload) … 21.7s  After passing away from here, may I be born miraculo
+[42/86] ^1-76,^1-77  (2 blk, 1163 src, 4104 payload) … 17.5s  Now, in the presence of the assembly of the Victors 
+[43/86] ^1-78,^1-79  (2 blk, 667 src, 3309 payload) … 10.1s  Through the immeasurable wisdom and skillful means o
+[44/86] ^1-80,^1-81,^1-82  (3 blk, 1063 src, 4035 payload) … 16.0s  May all sentient beings, including ourselves—whoever
+[45/86] ^1-83  (1 blk, 479 src, 2748 payload) … 19.4s  May all sentient beings, including ourselves—whoever
+[46/86] ^1-84  (1 blk, 889 src, 4382 payload) … 18.1s  May we and all other sentient beings who are naked a
+[47/86] ^1-85,^1-86  (2 blk, 1058 src, 4469 payload) … 22.3s  Furthermore, may all those sentient beings such as o
+[48/86] ^1-87  (1 blk, 816 src, 2223 payload) … 15.8s  May all sentient beings, including ourselves, who—un
+[49/86] ^1-88,^1-89  (2 blk, 627 src, 4125 payload) … 23.4s  Whosoever among sentient beings delight in slander a
+[50/86] ^1-90  (1 blk, 819 src, 3557 payload) … 13.6s  May all sentient beings, including ourselves, who as
+[51/86] ^1-91,^1-92,^1-93  (3 blk, 1130 src, 4855 payload) … 20.3s  May all those who have experienced sinful dreams, se
+[52/86] ^1-94  (1 blk, 1157 src, 3903 payload) … 18.6s  *Tadyathā:*
+[53/86] ^1-95  (1 blk, 323 src, 3927 payload) … 2.8s  Beginning from the Teacher, the Blessed One, the glo
+[54/86] ^1-96  (1 blk, 1765 src, 3675 payload) … long block, 2 parts … 20.7s  The Teacher, the Blessed One, the Tathāgata, the Glo
+[55/86] ^1-97  (1 blk, 1582 src, 2692 payload) … long block, 2 parts … 21.9s  "Furthermore, after passing away from this life, all
+[56/86] ^1-98  (1 blk, 528 src, 1638 payload) … 6.7s  Furthermore, it is said: Those who hear the name of 
+[57/86] ^1-99  (1 blk, 798 src, 3207 payload) … 12.3s  "Wherever one thinks of being born, immediately upon
+[58/86] ^1-100  (1 blk, 654 src, 3608 payload) … 9.6s  Furthermore, it is said:
+[59/86] ^1-101  (1 blk, 1517 src, 4287 payload) … long block, 2 parts … 18.6s  In that regard, those who, when they were formerly h
+[60/86] ^1-102,^1-103  (2 blk, 911 src, 2215 payload) … 21.4s  Furthermore, Mañjuśrī, those sentient beings who pra
+[61/86] ^1-104  (1 blk, 807 src, 4118 payload) … 13.6s  "Furthermore, Mañjuśrī, there are some sentient bein
+[62/86] ^1-105  (1 blk, 1230 src, 4285 payload) … 13.7s  Mañjuśrī, furthermore, among the fourfold assembly, 
+[63/86] ^1-106  (1 blk, 823 src, 1933 payload) … 19.9s  Mañjuśrī, having fashioned an image of that Tathāgat
+[64/86] ^1-107,^1-108  (2 blk, 1180 src, 4449 payload) … 14.2s  If anyone has had sinful dreams, or has seen crows o
+[65/86] ^1-109,^1-110  (2 blk, 562 src, 3039 payload) … 5.5s  If any woman, at the time of giving birth, experienc
+[66/86] ^1-111  (1 blk, 3029 src, 5574 payload) … long block, 3 parts … 32.3s  “Ānanda, the Buddha-field of the Buddhas is difficul
+[67/86] ^1-112  (1 blk, 1439 src, 2549 payload) … 14.9s  “Bhagavān, the noble Mañjuśrī, out of compassion for
+[68/86] ^1-113  (1 blk, 602 src, 1712 payload) … 8.4s  Those who uphold this sūtra shall not meet with an u
+[69/86] ^1-114  (1 blk, 1371 src, 3991 payload) … 26.3s  The Bhagavān, the Noble Trāṇamukta, out of compassio
+[70/86] ^1-115  (1 blk, 705 src, 1815 payload) … 6.4s  Regarding the practice of making offerings: Venerabl
+[71/86] ^1-116  (1 blk, 936 src, 3782 payload) … 14.3s  Furthermore, Venerable Ānanda, if a consecrated Kṣat
+[72/86] ^1-117,^1-118  (2 blk, 788 src, 4346 payload) … 13.0s  It has been taught that at that time, the life span,
+[73/86] ^1-119  (1 blk, 1024 src, 4025 payload) … 13.4s  The Bodhisattva Mahāsattva Vajrapāṇi, Brahmā, Śakra 
+[74/86] ^1-120  (1 blk, 440 src, 3849 payload) … 4.5s  We are grateful to the Tathāgata and to all sentient
+[75/86] ^1-121,^1-122  (2 blk, 877 src, 3205 payload) … 15.0s  Tadyathā:
+[76/86] ^1-123  (1 blk, 2043 src, 5218 payload) … long block, 2 parts … 31.9s  *Tadyathā:*
+[77/86] ^1-124,^1-125,^1-126,^1-127,^1-128,^1-129  (6 blk, 1110 src, 2414 payload) … 18.6s  Whether arising from immediate conditions, or whethe
+[78/86] ^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136  (7 blk, 591 src, 2577 payload) … 9.3s  Homage to the great yakṣa general Saṇṭhila!
+[79/86] ^1-137  (1 blk, 603 src, 2411 payload) … 6.7s  O noble lay devotees endowed with power and glory,
+[80/86] ^1-138  (1 blk, 888 src, 3878 payload) … 8.1s  Specifically, in whatever village, city, town, or mo
+[81/86] ^1-139  (1 blk, 1425 src, 4582 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+75.2s  In particular, regarding the *Sūtra of the Detailed 
+[82/86] ^1-140  (1 blk, 1590 src, 2700 payload) … long block, 2 parts … 23.7s  The Teacher, the Bhagavān, the Tathāgata, the glorio
+[83/86] ^1-141  (1 blk, 1236 src, 2346 payload) … 14.9s  In general, one should present offerings and make as
+[84/86] ^1-142,^1-143,^1-144  (3 blk, 920 src, 2224 payload) … 9.4s  May [the Sovereign] be free from physical ailment, p
+[85/86] ^1-145  (1 blk, 1576 src, 5095 payload) … long block, 2 parts … 15.4s  At the time of parting, I request your forbearance a
+[86/86] ^1-146  (1 blk, 277 src, 1387 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+81.1s  For the purpose of prolonging the life of the glorio
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD3-en.md  (147/147 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD3-en.jsonl
+calls  86 planned for 147 blocks; 147 blocks translated
+note   63 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→11, ^1-5: 1→5, ^1-6: 1→14, ^1-10: 1→4, ^1-11: 1→11, ^1-12: 1→3, ^1-13: 1→21, ^1-14: 1→5, ^1-15: 1→14, ^1-17: 1→2 …
+
+===== 2026-12-20T02:44:18 --headings
+source     : 1-SOURCES/Text/Sh_3CD3.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 27.7s  The Pith Instructions for the Sūtra of the Detailed 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD3-en.md  (10 heading(s) translated this run)

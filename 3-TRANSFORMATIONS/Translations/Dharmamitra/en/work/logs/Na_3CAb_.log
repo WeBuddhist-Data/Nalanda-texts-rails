@@ -1,0 +1,31 @@
+
+===== 2026-12-20T00:58:39 blocks
+source     : 1-SOURCES/Text/Na_3CAb_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 37 total, 0 already in ledger, 37 to do
+batching   : 8 calls for 37 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 165 src, 1329 payload) … 2.4s  In the language of India:
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1010 src, 2791 payload) … 11.7s  The stream of the precious nectar of pith instructio
+[3/8] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 1028 src, 3597 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+98.7s  Vajrapāṇi of Power and Might
+[4/8] ^1-12,^1-13,^1-14,^1-15  (4 blk, 650 src, 3312 payload) … 13.7s  Form the vajra-rākṣasa fist.
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 801 src, 3362 payload) … 12.9s  Next, the method for reciting the secret mantra:
+[6/8] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 1115 src, 3824 payload) … 11.9s  Then, as for the blessing:
+[7/8] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (8 blk, 1086 src, 3640 payload) … 16.4s  Whatever capacity I possess, O Lord,
+[8/8] ^a-1  (1 blk, 44 src, 1926 payload) … 5.1s  The work composed by the master Nāgārjuna is hereby 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAb_-en.md  (37/37 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAb_-en.jsonl
+calls  8 planned for 37 blocks; 37 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 8→7, ^1-12: 7→8, ^3-1: 13→14, ^3-3: 4→5, ^3-5: 3→4
+
+===== 2026-12-20T01:01:32 --headings
+source     : 1-SOURCES/Text/Na_3CAb_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 2.2s  The Sadhana of the Great Wrathful Caṇḍavajrapāṇi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAb_-en.md  (7 heading(s) translated this run)

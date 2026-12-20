@@ -1,0 +1,23 @@
+
+===== 2026-12-20T01:30:14 blocks
+source     : 1-SOURCES/Text/Na_3C9v_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 1 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 646 src, 1773 payload) … 13.7s  Abiding in emptiness, the very nature of compassion,
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9v_-en.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9v_-en.jsonl
+calls  1 planned for 5 blocks; 5 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 5→4
+
+===== 2026-12-20T01:30:27 --headings
+source     : 1-SOURCES/Text/Na_3C9v_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.4s  The Songs of Nāgārjuna
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9v_-en.md  (2 heading(s) translated this run)

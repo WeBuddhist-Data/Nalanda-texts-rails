@@ -1,0 +1,24 @@
+
+===== 2026-12-19T23:55:28 blocks
+source     : 1-SOURCES/Text/Ka_3CDY.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 2 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 910 src, 2066 payload) … 14.6s  Homage to the Three Jewels!
+[2/2] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (7 blk, 613 src, 2718 payload) … 10.6s  Homage to the Three Jewels.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDY-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDY-en.jsonl
+calls  2 planned for 17 blocks; 17 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 5→4
+
+===== 2026-12-19T23:55:53 --headings
+source     : 1-SOURCES/Text/Ka_3CDY.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.0s  The Two-Part Aspiration Prayer of the Master Kamalaś
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDY-en.md  (2 heading(s) translated this run)

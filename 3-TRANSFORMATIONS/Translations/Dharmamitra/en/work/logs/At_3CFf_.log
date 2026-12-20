@@ -1,0 +1,38 @@
+
+===== 2026-12-19T21:16:50 blocks
+source     : 1-SOURCES/Text/At_3CFf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 16 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1,^I-2  (2 blk, 154 src, 1296 payload) … 7.2s  In the language of India:
+[2/16] ^1-1  (1 blk, 71 src, 1604 payload) … 8.3s  At the very outset, the powerful lord of yogins shou
+[3/16] ^2-1,^2-2,^2-3  (3 blk, 729 src, 2702 payload) … 20.2s  Then, one should generate the divine pride (*ahaṃkār
+[4/16] ^2-4,^2-5  (2 blk, 947 src, 4135 payload) … 39.7s  Then, light radiates from the *hūṃ* at the heart of 
+[5/16] ^2-6  (1 blk, 371 src, 3723 payload) … 11.6s  Then, light rays from the syllable HŪṂ upon a moon d
+[6/16] ^3-1  (1 blk, 702 src, 3655 payload) … 12.2s  From within the state of that luminosity, the syllab
+[7/16] ^3-2  (1 blk, 1020 src, 3869 payload) … 16.9s  From the complete transformation of all those [eleme
+[8/16] ^3-3,^3-4  (2 blk, 722 src, 1980 payload) … 9.9s  In front of him is the Consort, red in color, with o
+[9/16] ^4-1  (1 blk, 446 src, 3455 payload) … 22.6s  Then, for the blessing of the body, speech, and mind
+[10/16] ^5-1  (1 blk, 452 src, 3696 payload) … 14.4s  Then, one should contemplate the armor (*kavaca*):
+[11/16] ^6-1  (1 blk, 215 src, 3539 payload) … 5.0s  Having thus donned the armor, the invitation of the 
+[12/16] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 899 src, 3984 payload) … 22.4s  Then, in order to confer the empowerment, light rays
+[13/16] ^8-1  (1 blk, 546 src, 3248 payload) … 19.1s  Thus, having performed the generation stage, one sho
+[14/16] ^9-1  (1 blk, 112 src, 3550 payload) … 2.8s  Then, arising from meditative equipoise, gradually d
+[15/16] ^10-1,^10-2,^10-3  (3 blk, 364 src, 3983 payload) … 10.8s  Then, for one who wishes to enter the completion sta
+[16/16] ^a-1  (1 blk, 116 src, 2336 payload) … 4.6s  Composed by the Indian preceptor Śrī Dīpaṃkaraśrījñā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFf_-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFf_-en.jsonl
+calls  16 planned for 27 blocks; 27 blocks translated
+note   15 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-1: 1→7, ^2-2: 1→6, ^2-3: 1→6, ^2-4: 1→8, ^2-5: 1→11, ^2-6: 1→5, ^3-1: 1→10, ^3-2: 1→3, ^4-1: 1→11 …
+
+===== 2026-12-19T21:20:37 --headings
+source     : 1-SOURCES/Text/At_3CFf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 15.2s  The Abhisamaya of the Glorious Bhagavān
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFf_-en.md  (14 heading(s) translated this run)

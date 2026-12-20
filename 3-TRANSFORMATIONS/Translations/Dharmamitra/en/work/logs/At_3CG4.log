@@ -1,0 +1,26 @@
+
+===== 2026-12-19T21:37:34 blocks
+source     : 1-SOURCES/Text/At_3CG4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 4 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 159 src, 1304 payload) … 5.0s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 983 src, 2707 payload) … 20.8s  Homage to the glorious Vajrasattva.
+[3/4] ^1-8  (1 blk, 298 src, 2829 payload) … 4.8s  Engaging with objective referents is entirely worldl
+[4/4] ^a-1  (1 blk, 156 src, 3136 payload) … 4.0s  The Ritual of the Seven Limbs Transcending the World
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG4-en.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG4-en.jsonl
+calls  4 planned for 11 blocks; 11 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 8→7, ^1-7: 6→7, ^1-8: 10→9
+
+===== 2026-12-19T21:38:09 --headings
+source     : 1-SOURCES/Text/At_3CG4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.6s  The Ritual of the Seven Branches for Transcending th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG4-en.md  (5 heading(s) translated this run)

@@ -1,0 +1,29 @@
+
+===== 2026-12-19T22:02:35 blocks
+source     : 1-SOURCES/Text/At_3CH9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 7 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 124 src, 1261 payload) … 8.6s  In the language of India:
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 952 src, 2607 payload) … 11.4s  Those who wish to attain a happy rebirth should aban
+[3/7] ^1-6  (1 blk, 844 src, 3736 payload) … 9.8s  Sexual misconduct is of four types:
+[4/7] ^2-1,^2-2,^2-3,^2-4  (4 blk, 521 src, 3909 payload) … 8.3s  Regarding that which is called "lying": it occurs wh
+[5/7] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 813 src, 2777 payload) … 16.4s  Covetousness (*abhidhyā*) is an insatiable mind of a
+[6/7] ^a-1  (1 blk, 70 src, 2691 payload) … 8.1s  This concludes the work composed by the presence of 
+[7/7] ^a-2  (1 blk, 109 src, 2151 payload) … 9.7s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH9-en.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CH9-en.jsonl
+calls  7 planned for 19 blocks; 19 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 1→15
+
+===== 2026-12-19T22:03:47 --headings
+source     : 1-SOURCES/Text/At_3CH9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.6s  The Exposition of the Ten Paths of Non-Virtuous Acti
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH9-en.md  (8 heading(s) translated this run)

@@ -1,0 +1,145 @@
+
+===== 2026-12-19T18:13:34 blocks
+source     : 1-SOURCES/Text/At_3CGv_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 232 total, 0 already in ledger, 232 to do
+batching   : 80 calls for 232 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/80] ^I-1,^I-2  (2 blk, 174 src, 1321 payload) … 8.9s  In the language of India:
+[2/80] ^II-1  (1 blk, 87 src, 1725 payload) … 4.0s  Homage to the Three Jewels!
+[3/80] ^1-1,^1-2,^1-3  (3 blk, 1163 src, 3257 payload) … 26.1s  This concerns a person who, by recollecting the begi
+[4/80] ^1-4,^1-5,^1-6  (3 blk, 937 src, 2717 payload) … 13.0s  ! marker split failed; retrying 3 blocks singly
+    ^1-4 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+103.0s  Thus it was said; and furthermore, from the presence
+    ^1-5 … 5.3s  Dwelling within the prison of cyclic existence,
+    ^1-6 … 18.8s  Having spoken thus, recognizing their kindness, one 
+[5/80] ^1-7,^1-8  (2 blk, 964 src, 4717 payload) … 36.2s  All of these become the *dharmadhātu*. When one exam
+[6/80] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1076 src, 2900 payload) … 32.5s  Then, open your eyes and think: “Ema! How wondrous! 
+[7/80] ^1-15,^1-16,^1-17,^1-18  (4 blk, 1020 src, 3089 payload) … 25.9s  When the meaning of primordial non-arising
+[8/80] ^1-19,^1-20,^1-21,^1-22,^1-23  (5 blk, 898 src, 4433 payload) … 18.2s  Free from all entities,
+[9/80] ^1-24,^1-25,^1-26,^1-27  (4 blk, 870 src, 3542 payload) … 14.2s  Having familiarized themselves with the Mahāyāna thr
+[10/80] ^2-1  (1 blk, 303 src, 2833 payload) … 10.6s  One should become skilled in the causes for the aris
+[11/80] ^2-2  (1 blk, 928 src, 3901 payload) … 11.3s  In that regard, the cause is possessing the signs of
+[12/80] ^2-3,^2-4,^2-5  (3 blk, 1109 src, 4718 payload) … 42.8s  There are two conditions:
+[13/80] ^2-6,^2-7,^2-8  (3 blk, 992 src, 3334 payload) … 28.8s  Whoever goes for refuge to the Three,
+[14/80] ^2-9  (1 blk, 904 src, 4204 payload) … 9.4s  Regarding the conditions for the intention (*cetanā*
+[15/80] ^2-10  (1 blk, 425 src, 3695 payload) … 6.7s  The noble Asaṅga taught the four conditions and the 
+[16/80] ^2-11  (1 blk, 386 src, 2543 payload) … 3.5s  The essential nature of its arising is as follows: a
+[17/80] ^2-12  (1 blk, 470 src, 3646 payload) … 15.5s  This refers to the specific qualities or distinction
+[18/80] ^2-13,^2-14  (2 blk, 449 src, 3852 payload) … 14.0s  To purify that [mind], one should repeatedly bring t
+[19/80] ^2-15,^2-16,^2-17  (3 blk, 1104 src, 4651 payload) … 12.7s  Regarding the adoption of the *bodhicitta*, one shou
+[20/80] ^2-18,^2-19,^2-20,^2-21  (4 blk, 1161 src, 3772 payload) … 21.5s  Not abandoning sentient beings who cause one harm me
+[21/80] ^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31  (10 blk, 1113 src, 3983 payload) … 13.1s  Not Abandoning Sentient Beings Who Are Actually Suff
+[22/80] ^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40,^2-41  (10 blk, 1123 src, 3449 payload) … 13.0s  When one sees a noble person who dwells in the pursu
+[23/80] ^2-42,^2-43,^2-44,^2-45,^2-46  (5 blk, 1145 src, 3415 payload) … 16.5s  ! marker split failed; retrying 5 blocks singly
+    ^2-42 … 2.2s  Thus it was said; for a detailed account, one should
+    ^2-43 … 6.0s  The eight thoughts of a sublime being (*satpuruṣa*) 
+    ^2-44 … 6.5s  Skillfulness in internal methods consists of: taking
+    ^2-45 … 5.0s  The bodhisattva is unattached to his own happiness,
+    ^2-46 … 6.0s  Thus it was said.
+[24/80] ^2-47  (1 blk, 261 src, 3070 payload) … 7.5s  Skill in external means consists of the four means o
+[25/80] ^2-48  (1 blk, 1156 src, 4055 payload) … 44.2s  One should never abandon sentient beings by means of
+[26/80] ^2-49,^2-50,^2-51,^2-52  (4 blk, 608 src, 1871 payload) … 16.7s  Through the fault of lacking introspection (*sampraj
+[27/80] ^2-53,^2-54  (2 blk, 1049 src, 3764 payload) … 28.2s  Guarding the bodhicitta consists of protecting it fr
+[28/80] ^2-55  (1 blk, 941 src, 4542 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.4s  From the *Sūtra Requested by the Nāga King Sāgara*:
+[29/80] ^2-56  (1 blk, 472 src, 3726 payload) … 12.5s  The causes for the occurrence of downfalls are: lack
+[30/80] ^2-57  (1 blk, 371 src, 2637 payload) … 31.7s  Regarding the faults of abandonment: if all the sent
+[31/80] ^2-58  (1 blk, 132 src, 3426 payload) … 2.8s  Regarding the benefits of rejoicing in the generatio
+[32/80] ^2-59,^2-60  (2 blk, 326 src, 3035 payload) … 34.0s  The benefits of causing others to generate [the bodh
+[33/80] ^2-61,^2-62,^2-63  (3 blk, 573 src, 3124 payload) … 12.3s  Regarding the faults of creating obstacles to the ge
+[34/80] ^2-64,^2-65,^2-66,^2-67,^2-68  (5 blk, 1049 src, 4036 payload) … 23.4s  Regarding the cultivation of the mind of awakening (
+[35/80] ^2-69,^2-70,^2-71,^2-72  (4 blk, 583 src, 3532 payload) … 8.0s  As it has been said, such an individual of noble lin
+[36/80] ^2-73,^2-74  (2 blk, 1125 src, 3626 payload) … 15.9s  ! marker split failed; retrying 2 blocks singly
+    ^2-73 … 17.2s  Thus it was said.
+    ^2-74 … 6.7s  If calculated according to the mental continuum of a
+[37/80] ^2-75  (1 blk, 884 src, 2664 payload) … 14.1s  With reference to the ethical discipline of familiar
+[38/80] ^2-76,^2-77  (2 blk, 1100 src, 4482 payload) … 19.6s  In that regard, the benefits of the mind of enlighte
+[39/80] ^2-78,^2-79,^2-80,^2-81,^2-82,^2-83,^2-84  (7 blk, 972 src, 2695 payload) … 28.4s  Like the supreme form of an alchemical elixir,
+[40/80] ^2-85  (1 blk, 746 src, 2935 payload) … 7.3s  In this way, the Blessed One, the Protector of the Ś
+[41/80] ^2-86  (1 blk, 715 src, 4203 payload) … 18.4s  In this way, because saṃsāra has neither beginning n
+[42/80] ^2-87  (1 blk, 519 src, 3449 payload) … 8.3s  Because the Buddhas and Bodhisattvas have never fors
+[43/80] ^2-88  (1 blk, 698 src, 2990 payload) … 15.6s  All the Buddhas and Bodhisattvas have undergone imme
+[44/80] ^2-89  (1 blk, 665 src, 3306 payload) … 24.8s  Even in these present times, in this world of Jambud
+[45/80] ^2-90  (1 blk, 702 src, 3376 payload) … 12.9s  Formerly, while I was staying in the forests of Soma
+[46/80] ^2-91  (1 blk, 709 src, 3478 payload) … 10.6s  Bodhicitta is the root of all the teachings of the M
+[47/80] ^2-92,^2-93,^2-94  (3 blk, 1137 src, 4113 payload) … 26.5s  The meaning of this should be examined in detail in 
+[48/80] ^2-95,^2-96,^2-97  (3 blk, 1195 src, 3833 payload) … 35.1s  From the *Tarkajvālā* (Blaze of Reasoning):
+[49/80] ^2-98,^2-99  (2 blk, 208 src, 2370 payload) … 8.6s  ! marker split failed; retrying 2 blocks singly
+    ^2-98 … 15.3s  Thus it was said.
+    ^2-99 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.4s  Those with dull faculties—beginners, novices whose m
+[50/80] ^2-100  (1 blk, 1117 src, 3290 payload) … 16.4s  When that beginner is not in formal meditative equip
+[51/80] ^2-101,^2-102,^2-103,^2-104,^2-105,^2-106,^2-107,^2-108  (8 blk, 794 src, 2057 payload) … 9.6s  Examine your own faults as if with keen eyes;
+[52/80] ^2-109,^2-110,^2-111  (3 blk, 961 src, 2994 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.9s  ! marker split failed; retrying 3 blocks singly
+    ^2-109 … 21.6s  Thus it was said.
+    ^2-110 … 6.0s  Whoever desires to definitely emerge through this Bu
+    ^2-111 … 3.3s  One should act in accordance with what has been thus
+[53/80] ^2-112  (1 blk, 680 src, 2623 payload) … 17.3s  In that way, with devotion, for a long duration, and
+[54/80] ^2-113,^2-114  (2 blk, 1170 src, 4994 payload) … 26.5s  By cultivating the four applications of mindfulness 
+[55/80] ^2-115,^2-116,^2-117,^2-118,^2-119,^2-120  (6 blk, 1071 src, 3783 payload) … 19.9s  When one attains the ultimate conceptualization, the
+[56/80] ^2-121,^2-122,^2-123,^2-124,^2-125,^2-126  (6 blk, 768 src, 3561 payload) … 6.4s  O Noble One, you whose qualities are perfected,
+[57/80] ^2-127,^2-128,^2-129  (3 blk, 969 src, 3588 payload) … 20.2s  "What is the nature of liberation?"
+[58/80] ^2-130,^2-131,^2-132,^2-133  (4 blk, 1130 src, 4889 payload) … 20.9s  Those who, due to their attachment to entities since
+[59/80] ^2-134,^2-135,^2-136,^2-137,^2-138,^2-139,^2-140  (7 blk, 1079 src, 4097 payload) … 40.1s  In whom there is neither meditative equipoise nor no
+[60/80] ^2-141,^2-142,^2-143,^2-144,^2-145,^2-146,^2-147,^2-148,^2-149,^2-150  (10 blk, 1054 src, 3699 payload) … 15.4s  ! marker split failed; retrying 10 blocks singly
+    ^2-141 … 9.4s  Thus it was said that the master Nāgārjuna spoke the
+    ^2-142 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+76.1s  O Protector, although you are without volition
+    ^2-143 … 1.4s  Furthermore,
+    ^2-144 … 6.7s  Though unmoved by any of the red winds of conceptual
+    ^2-145 … 2.5s  Furthermore:
+    ^2-146 … 4.2s  Furthermore,
+    ^2-147 … 4.3s  The perfect fulfillment of the welfare of others
+    ^2-148 … 3.2s  Thus he spoke. Furthermore, the master Āryadeva said
+    ^2-149 … 9.9s  Throughout many countless eons,
+    ^2-150 … 3.2s  Therefore, a bodhisattva
+[61/80] ^2-151,^2-152,^2-153,^2-154,^2-155,^2-156,^2-157  (7 blk, 1124 src, 3390 payload) … 33.2s  The supreme being who constantly practices
+[62/80] ^2-158,^2-159,^2-160,^2-161,^2-162,^2-163,^2-164,^2-165  (8 blk, 1051 src, 3831 payload) … 18.1s  To the disciples of the Buddhas,
+[63/80] ^2-166  (1 blk, 744 src, 3036 payload) … 23.4s  The masters of old each composed works on specific i
+[64/80] ^2-167  (1 blk, 578 src, 4037 payload) … 9.4s  The masters Candragomin, Āryaśūra, Sāgaramegha, Śānt
+[65/80] ^2-168  (1 blk, 661 src, 2916 payload) … 11.1s  In this regard, the masters Buddhaguhya, Śākyamitra,
+[66/80] ^2-169  (1 blk, 667 src, 4302 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+108.3s  From the presence of the Master himself, this was a 
+[67/80] ^2-170  (1 blk, 1211 src, 4221 payload) … 34.7s  Furthermore, upon those [works], he composed the *Mū
+[68/80] ^2-171,^2-172  (2 blk, 1061 src, 2324 payload) … 11.2s  Since that sublime being is an actual Buddha, one sh
+[69/80] ^2-173,^2-174  (2 blk, 980 src, 4540 payload) … 11.7s  “Sons of the gods, many hundreds of years after I ha
+[70/80] ^2-175  (1 blk, 575 src, 3982 payload) … 16.7s  Furthermore, following that, it is said: "Those who 
+[71/80] ^2-176,^2-177,^2-178,^2-179,^2-180,^2-181  (6 blk, 1001 src, 4595 payload) … 17.6s  Furthermore, following that, when he passes away, my
+[72/80] ^2-182  (1 blk, 306 src, 1980 payload) … 8.6s  From the passage beginning with these words:
+[73/80] ^2-183  (1 blk, 1696 src, 4017 payload) … long block, 2 parts … 42.1s  Furthermore, the master Candrakīrti also stated in t
+[74/80] ^2-184  (1 blk, 464 src, 1533 payload) … 6.6s  The ripened physical body of the master Ārya Nāgārju
+[75/80] ^2-185  (1 blk, 743 src, 2936 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+115.1s  Even now, his head and torso are placed upon a jewel
+[76/80] ^2-186,^2-187,^2-188  (3 blk, 1160 src, 4227 payload) … 20.6s  Having cast aside one’s own suffering, those of the 
+[77/80] ^2-189,^2-190,^2-191,^2-192,^2-193,^2-194,^2-195,^2-196,^2-197  (9 blk, 1144 src, 2910 payload) … 21.7s  ! marker split failed; retrying 9 blocks singly
+    ^2-189 … 6.7s  Thus it was said. From the lips of my own guru, the 
+    ^2-190 … 2.7s  Even that which is abandoned by the two vehicles,
+    ^2-191 … 3.7s  Although the goal is the same, the Secret Mantra Veh
+    ^2-192 … 12.9s  Thus it was said.
+    ^2-193 … 3.4s  Content with one’s own wife,
+    ^2-194 … 2.4s  Thus it is said in the sutra.
+    ^2-195 … 17.6s  In order to swiftly purify the two obscurations
+    ^2-196 … 3.2s  A sharp-witted Śākya bhikṣu,
+    ^2-197 … 8.4s  At the request of the excellent disciple named Tsult
+[78/80] ^2-198,^2-199,^2-200  (3 blk, 356 src, 2439 payload) … 4.2s  In the great monastic college known as Śīla,
+[79/80] ^a-1  (1 blk, 65 src, 2187 payload) … 6.8s  This concludes the work composed by the presence of 
+[80/80] ^a-2  (1 blk, 160 src, 2148 payload) … 10.0s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGv_-en.md  (232/232 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGv_-en.jsonl
+calls  80 planned for 232 blocks; 232 blocks translated
+note   7 batch(es) fell back to one-block calls: ^1-4,^1-5,^1-6; ^2-42,^2-43,^2-44,^2-45,^2-46; ^2-73,^2-74; ^2-98,^2-99; ^2-109,^2-110,^2-111 …
+note   84 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^II-1: 1→2, ^1-1: 1→3, ^1-5: 7→6, ^1-6: 1→3, ^1-7: 1→3, ^1-16: 1→13, ^1-17: 1→2, ^1-20: 1→2, ^1-23: 1→6 …
+
+===== 2026-12-19T18:52:10 --headings
+source     : 1-SOURCES/Text/At_3CGv_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 22 total, 0 already in ledger, 22 to do
+batching   : 2 call(s) for 22 heading(s)
+[1/2] 20 heading(s) ^0… 14.5s  Opening the Precious Casket of Pith Instructions on 
+[2/2] 2 heading(s) ^a-1-0… 2.2s  Colophon of the Author
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGv_-en.md  (22 heading(s) translated this run)

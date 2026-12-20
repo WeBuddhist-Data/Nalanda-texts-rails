@@ -1,0 +1,30 @@
+
+===== 2026-12-20T01:48:46 blocks
+source     : 1-SOURCES/Text/Na_3CAm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 42 total, 0 already in ledger, 42 to do
+batching   : 8 calls for 42 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 138 src, 1282 payload) … 1.4s  In the language of India:
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1185 src, 2884 payload) … 12.9s  Out of the pride of knowing logic,
+[3/8] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 1185 src, 3489 payload) … 10.4s  If direct perception (*pratyakṣa*) and the rest are 
+[4/8] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (7 blk, 1122 src, 3538 payload) … 13.3s  It is not so, because it is equivalent to the *sādhy
+[5/8] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (10 blk, 1051 src, 4025 payload) … 17.2s  Pseudo-reasons (*hetvābhāsa*) do not exist. This is 
+[6/8] ^1-38  (1 blk, 35 src, 2188 payload) … 2.5s  The Sūtra entitled "The Thorough Pulverization of Su
+[7/8] ^a-1  (1 blk, 59 src, 1993 payload) … 2.4s  This concludes the work composed by the venerable ma
+[8/8] ^a-2  (1 blk, 77 src, 1745 payload) … 5.0s  Translated by the Kashmiri Paṇḍita Ananta and the tr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAm_-en.md  (42/42 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAm_-en.jsonl
+calls  8 planned for 42 blocks; 42 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→3, ^1-31: 1→2, ^1-35: 1→2
+
+===== 2026-12-20T01:49:51 --headings
+source     : 1-SOURCES/Text/Na_3CAm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 10.0s  The Sūtra entitled *The Thorough Refutation of Subtl
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAm_-en.md  (6 heading(s) translated this run)

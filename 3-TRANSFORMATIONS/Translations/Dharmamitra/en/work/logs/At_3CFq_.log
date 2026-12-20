@@ -1,0 +1,25 @@
+
+===== 2026-12-19T17:38:26 blocks
+source     : 1-SOURCES/Text/At_3CFq_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 39 src, 985 payload) … 2.5s  Praise to Tārā and the Three Jewels
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 410 src, 1809 payload) … 12.4s  Having abandoned the sleep of ignorance and misconce
+[3/3] ^a-1  (1 blk, 151 src, 2055 payload) … 3.1s  In the presence of the Indian preceptor Dīpaṃkaraśrī
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFq_-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFq_-en.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 4→3
+
+===== 2026-12-19T17:38:44 --headings
+source     : 1-SOURCES/Text/At_3CFq_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 9.8s  A Praise to Tārā and the Three Jewels
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFq_-en.md  (5 heading(s) translated this run)

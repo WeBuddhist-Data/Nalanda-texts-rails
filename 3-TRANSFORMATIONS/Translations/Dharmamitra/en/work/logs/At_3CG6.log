@@ -1,0 +1,30 @@
+
+===== 2026-12-19T17:50:36 blocks
+source     : 1-SOURCES/Text/At_3CG6.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 8 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 137 src, 1268 payload) … 6.5s  In the language of India:
+[2/8] ^II-1  (1 blk, 56 src, 1509 payload) … 5.8s  I prostrate to Akṣobhya,
+[3/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1189 src, 3022 payload) … 42.3s  Possessing the freedoms and endowments, the great li
+[4/8] ^1-7,^1-8,^1-9,^1-10  (4 blk, 963 src, 3481 payload) … 25.3s  From the recitation of the eight root mantras:
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 840 src, 3421 payload) … 20.0s  Regarding the samādhi of drawing forth the dhāraṇī:
+[6/8] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1013 src, 3587 payload) … 21.0s  Regarding the recitation for accomplishing *siddhi*:
+[7/8] ^a-1  (1 blk, 95 src, 3405 payload) … 5.2s  The extensive sadhana of the Blessed One Akṣobhya, c
+[8/8] ^a-2  (1 blk, 95 src, 3083 payload) … 1.4s  It was translated, edited, and finalized by that ver
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG6-en.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG6-en.jsonl
+calls  8 planned for 24 blocks; 24 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-7: 17→18, ^2-2: 3→5, ^2-3: 3→8
+
+===== 2026-12-19T17:52:43 --headings
+source     : 1-SOURCES/Text/At_3CG6.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 7.8s  The Sadhana of Akṣobhya
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG6-en.md  (9 heading(s) translated this run)

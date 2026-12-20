@@ -1,0 +1,154 @@
+
+===== 2026-12-20T01:44:56 blocks
+source     : 1-SOURCES/Text/Na_3CAV.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 540 total, 0 already in ledger, 540 to do
+batching   : 116 calls for 540 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/116] ^I-1,^I-2  (2 blk, 154 src, 1302 payload) … 2.7s  In the language of India:
+[2/116] ^II-1,^II-2,^II-3,^II-4,^II-5,^II-6,^II-7,^II-8,^II-9  (9 blk, 1122 src, 2833 payload) … 17.6s  To the one whose nature is the five primordial wisdo
+[3/116] ^II-10,^II-11,^II-12,^II-13,^II-14,^II-15,^II-16,^II-17,^II-18  (9 blk, 1104 src, 3432 payload) … 20.7s  Why is it that sentient beings in this way
+[4/116] ^II-19,^II-20,^II-21  (3 blk, 364 src, 2654 payload) … 12.0s  Not sleeping by day or night,
+[5/116] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1088 src, 3492 payload) … 14.8s  Here, some present the following preliminary positio
+[6/116] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1103 src, 3434 payload) … 9.3s  Nevertheless, the Buddhas have taught
+[7/116] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (9 blk, 1114 src, 3482 payload) … 11.4s  Having transformed [the substances] into the five ne
+[8/116] ^1-27,^1-28,^1-29  (3 blk, 373 src, 2725 payload) … 6.4s  Having thus commenced the various sections,
+[9/116] ^2-1,^2-2  (2 blk, 580 src, 2954 payload) … 4.1s  First, regarding this sequence:
+[10/116] ^2-3  (1 blk, 1240 src, 4251 payload) … 14.3s  In that regard, first, the deities, *nāgas*, *yakṣas
+[11/116] ^2-4  (1 blk, 2917 src, 3987 payload) … long block, 3 parts … 36.5s  Then, following the *bali* mantras that will be expl
+[12/116] ^2-5  (1 blk, 575 src, 1645 payload) … 5.2s  Likewise, in the west are those known as Intense Des
+[13/116] ^2-6  (1 blk, 728 src, 3291 payload) … 5.6s  Form two vajra fists, extend the middle and index fi
+[14/116] ^2-7  (1 blk, 1610 src, 4170 payload) … long block, 2 parts … 23.4s  Extending the left hand, join the thumb and ring fin
+[15/116] ^2-8,^2-9,^2-10  (3 blk, 895 src, 2159 payload) … 7.9s  Immediately following the arrangement of the deities
+[16/116] ^2-11  (1 blk, 1279 src, 4576 payload) … 18.0s  Then, forming the vajra-palms at the heart and placi
+[17/116] ^2-12,^2-13,^2-14  (3 blk, 954 src, 2218 payload) … 14.9s  Then, having prepared the maṇḍala according to the p
+[18/116] ^2-15  (1 blk, 586 src, 3870 payload) … 8.6s  Then, the yogin who has proceeded toward the western
+[19/116] ^2-16,^2-17,^2-18  (3 blk, 1170 src, 4595 payload) … 18.7s  In exactly the same manner, standing facing south an
+[20/116] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1121 src, 3112 payload) … 16.2s  Regarding the inner maṇḍalas,
+[21/116] ^3-9,^3-10,^3-11  (3 blk, 370 src, 2844 payload) … 4.2s  Having filled the mouth with nectar (*amṛta*),
+[22/116] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 842 src, 3182 payload) … 7.0s  Regarding the manner in which the four Great Kings
+[23/116] ^4-7,^4-8  (2 blk, 592 src, 3106 payload) … 6.8s  OṂ DHṚTARĀṢṬRĀYA GANDHARVASENĀDHIPATAYE IMAṂ BALIṂ P
+[24/116] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1182 src, 4146 payload) … 12.2s  As taught in the ritual of Cakrasaṃvara,
+[25/116] ^5-10,^5-11,^5-12  (3 blk, 580 src, 2753 payload) … 8.6s  Oṃ kha kha khāhi khāhi |
+[26/116] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1119 src, 3862 payload) … 20.1s  Furthermore, O Vajraḍākinī,
+[27/116] ^6-7,^6-8,^6-9,^6-10,^6-11,^6-12,^6-13  (7 blk, 1087 src, 3231 payload) … 9.7s  The deity above is intensely white.
+[28/116] ^6-14,^6-15,^6-16  (3 blk, 421 src, 3042 payload) … 12.8s  Then, having performed the rite of the *bali* offeri
+[29/116] ^7-1  (1 blk, 239 src, 2630 payload) … 3.9s  Whenever a yogin performs the previously explained
+[30/116] ^7-2  (1 blk, 1005 src, 3607 payload) … 10.7s  First, for a time, the yogi should contemplate all p
+[31/116] ^7-3  (1 blk, 871 src, 4382 payload) … 15.8s  Then, through the concise sequence of the moon, the 
+[32/116] ^7-4  (1 blk, 819 src, 4092 payload) … 5.3s  Following that, visualize the yakṣas, rākṣasas, piśā
+[33/116] ^7-5  (1 blk, 615 src, 3690 payload) … 10.6s  Then, having uttered the terrifying sound of the syl
+[34/116] ^7-6  (1 blk, 1049 src, 3678 payload) … 20.1s  Following that, one should fill a large-sized earthe
+[35/116] ^7-7  (1 blk, 1228 src, 4580 payload) … 15.1s  Oṃ indra |
+[36/116] ^7-8,^7-9,^7-10,^7-11  (4 blk, 992 src, 2256 payload) … 14.9s  Here, the mudrā is also presented:
+[37/116] ^7-12,^7-13  (2 blk, 431 src, 4160 payload) … 8.1s  Then, the colored powders of the maṇḍala should be c
+[38/116] ^8-1,^8-2,^8-3  (3 blk, 599 src, 3011 payload) … 10.2s  In order to satisfy the malevolent spirits (*graha*)
+[39/116] ^8-4,^8-5,^8-6  (3 blk, 1099 src, 3986 payload) … 11.4s  Whatever spirits dwell upon Mount Meru,
+[40/116] ^8-7,^8-8,^8-9,^8-10,^8-11,^8-12,^8-13,^8-14  (8 blk, 1166 src, 3111 payload) … 10.4s  To the lords of Fire, Yama, and the Rākṣasas of the 
+[41/116] ^8-15  (1 blk, 55 src, 2224 payload) … 1.5s  This is the ritual for the torma offerings to the ma
+[42/116] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1088 src, 3310 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+91.5s  In order to satisfy all the maṇḍalas,
+[43/116] ^9-8,^9-9,^9-10,^9-11  (4 blk, 948 src, 3590 payload) … 11.3s  Next, these are the words of the mantra for purifica
+[44/116] ^9-12,^9-13,^9-14,^9-15  (4 blk, 1152 src, 4357 payload) … 13.4s  KA KĀ KHA KHĀ GA GĀ GHA GHĀ ṄA ṄĀ |
+[45/116] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7  (7 blk, 1119 src, 4630 payload) … 8.9s  Whose body is fully developed,
+[46/116] ^10-8,^10-9,^10-10,^10-11,^10-12,^10-13,^10-14  (7 blk, 1146 src, 3764 payload) … 10.5s  To the left, likewise, there appears a yellow [deity
+[47/116] ^10-15,^10-16,^10-17  (3 blk, 677 src, 3042 payload) … 10.8s  Oṃ namo bhagavate apāyabhirukatejorājāya tathāgatāyā
+[48/116] ^11-1  (1 blk, 118 src, 2866 payload) … 2.8s  To accomplish good fortune for oneself,
+[49/116] ^11-2  (1 blk, 1266 src, 3539 payload) … 14.7s  Construct a square maṇḍala. Anoint it thoroughly wit
+[50/116] ^11-3,^11-4,^11-5  (3 blk, 569 src, 1833 payload) … 12.4s  Oṃ gandharva-sarva-adhipataye |
+[51/116] ^12-1,^12-2,^12-3,^12-4  (4 blk, 934 src, 3646 payload) … 18.5s  Those who protect the fields
+[52/116] ^12-5,^12-6,^12-7,^12-8,^12-9,^12-10,^12-11  (7 blk, 1081 src, 4180 payload) … 22.6s  Aja, Jala, and likewise Ida,
+[53/116] ^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18  (7 blk, 1178 src, 3106 payload) … 21.5s  Having offered incense accompanied by the sound of a
+[54/116] ^12-19,^12-20,^12-21  (3 blk, 311 src, 2587 payload) … 5.7s  ! marker split failed; retrying 3 blocks singly
+    ^12-19 … 2.2s  Whether one is lying down or walking,
+    ^12-20 … 8.4s  Whoever wishes to swiftly provide protection
+    ^12-21 … 2.0s  This is the ritual for the torma offering to the Lor
+[55/116] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9  (9 blk, 1071 src, 3255 payload) … 15.7s  By means of which, the yogi
+[56/116] ^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18,^13-19  (10 blk, 1175 src, 3738 payload) … 22.1s  One who possesses a wrathful mind and is difficult t
+[57/116] ^13-20,^13-21,^13-22,^13-23,^13-24  (5 blk, 612 src, 2731 payload) … 15.3s  In that regard, the mantra for the *bali* offering i
+[58/116] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6  (6 blk, 889 src, 3140 payload) … 14.8s  From the Great Tantra, the *Māyājāla*:
+[59/116] ^14-7,^14-8,^14-9,^14-10,^14-11,^14-12,^14-13,^14-14  (8 blk, 1071 src, 3403 payload) … 14.5s  ! marker split failed; retrying 8 blocks singly
+    ^14-7 … 8.3s  Then, from that transformation,
+    ^14-8 … 7.5s  Upon the eyes and so forth, place ignorance and the 
+    ^14-9 … 1.5s  Having generated [the deity], [one should cultivate]
+    ^14-10 … 4.3s  One should place the syllable HŪṂ at the joints.
+    ^14-11 … 1.5s  From the syllable HŪṂ at the heart,
+    ^14-12 … 8.5s  Then, [the speech] of the Lord of the Garuḍas...
+    ^14-13 … 2.9s  Having visualized the maṇḍala in its entirety,
+    ^14-14 … 10.6s  OṂ PAKṢI SVĀHĀ.
+[60/116] ^14-15,^14-16,^14-17  (3 blk, 913 src, 3338 payload) … 17.7s  Likewise, the summoning mudrā of the Garuḍa arises:
+[61/116] ^14-18,^14-19,^14-20,^14-21  (4 blk, 1185 src, 4633 payload) … 23.5s  Oṃ namo bhagavatyai ārya-paramāśvāya |
+[62/116] ^14-22,^14-23,^14-24,^14-25,^14-26  (5 blk, 602 src, 3594 payload) … 17.8s  Therefore, in order to make offerings to the Garuḍa,
+[63/116] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6,^15-7  (7 blk, 942 src, 3085 payload) … 27.1s  Regarding the accomplishment of the *vetāla* torma:
+[64/116] ^15-8,^15-9,^15-10,^15-11,^15-12,^15-13  (6 blk, 1083 src, 3303 payload) … 20.8s  Likewise, when raising a *vetāla* (reanimated corpse
+[65/116] ^15-14,^15-15,^15-16,^15-17,^15-18,^15-19  (6 blk, 1142 src, 3969 payload) … 27.6s  Then the heroic practitioner,
+[66/116] ^15-20,^15-21,^15-22,^15-23,^15-24,^15-25,^15-26  (7 blk, 1019 src, 4108 payload) … 23.6s  Whatever activity is desired in the mind,
+[67/116] ^15-27,^15-28,^15-29,^15-30,^15-31,^15-32,^15-33,^15-34  (8 blk, 1122 src, 3932 payload) … 34.9s  HŪṂ VAJRAKARAMUKHĀYA NAMAḤ | ŚRĪVAJRARĀGASAMAYĀYA NA
+[68/116] ^15-35,^15-36  (2 blk, 197 src, 2440 payload) … 3.8s  Then, having performed the dismissal,
+[69/116] ^16-1,^16-2,^16-3,^16-4,^16-5,^16-6,^16-7,^16-8,^16-9  (9 blk, 1150 src, 3341 payload) … 17.8s  Regarding the extensive rites performed through the 
+[70/116] ^16-10,^16-11,^16-12,^16-13,^16-14  (5 blk, 1148 src, 3120 payload) … 29.4s  With two hands, he sits in the bodhisattva posture (
+[71/116] ^16-15,^16-16,^16-17,^16-18,^16-19,^16-20,^16-21,^16-22,^16-23,^16-24  (10 blk, 1104 src, 4203 payload) … 23.7s  One should arrange the seed syllables *oṃ jruṃ puṃ b
+[72/116] ^16-25,^16-26,^16-27,^16-28,^16-29  (5 blk, 1099 src, 3317 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+93.8s  Whoever offers water *bali* offerings
+[73/116] ^16-30  (1 blk, 96 src, 2759 payload) … 5.3s  This is the ritual for the water *bali* offering of 
+[74/116] ^17-1,^17-2,^17-3  (3 blk, 1067 src, 3754 payload) … 17.8s  Next, regarding the accomplishment of the *bali* off
+[75/116] ^17-4,^17-5,^17-6,^17-7,^17-8  (5 blk, 578 src, 4202 payload) … 11.9s  Here, the mantra is: *oṃ ehy ehi riteyāpaśu putra śa
+[76/116] ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8,^18-9  (9 blk, 1156 src, 3474 payload) … 23.7s  Regarding the sequence of the *khecarī* torma offeri
+[77/116] ^18-10,^18-11,^18-12,^18-13,^18-14,^18-15,^18-16,^18-17  (8 blk, 1099 src, 3449 payload) … 15.7s  One should also visualize oneself as the ḍākinī Kākā
+[78/116] ^18-18,^18-19,^18-20,^18-21,^18-22,^18-23,^18-24  (7 blk, 849 src, 3223 payload) … 8.7s  By that, the earth is made to tremble intensely;
+[79/116] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6,^19-7,^19-8  (8 blk, 1145 src, 3329 payload) … 13.8s  The sequence of the outer *bali* offering,
+[80/116] ^19-9,^19-10,^19-11,^19-12,^19-13,^19-14,^19-15,^19-16,^19-17,^19-18  (10 blk, 1122 src, 3489 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.1s  In order to accomplish one’s desired aim,
+[81/116] ^19-19  (1 blk, 56 src, 2100 payload) … 5.5s  This is the ritual for the dog *bali* offering of th
+[82/116] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7,^20-8  (8 blk, 1090 src, 3229 payload) … 11.7s  That by which the earth is anointed with gold,
+[83/116] ^20-9,^20-10,^20-11,^20-12,^20-13,^20-14,^20-15,^20-16,^20-17  (9 blk, 1182 src, 3651 payload) … 12.5s  Oṃ ehy ehi mahābala-vīrya-parākrama |
+[84/116] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6  (6 blk, 1065 src, 3200 payload) … 20.0s  In whichever of the four modes of conduct,
+[85/116] ^21-7,^21-8,^21-9,^21-10,^21-11,^21-12,^21-13,^21-14  (8 blk, 1143 src, 4246 payload) … 13.5s  One should visualize in the left hands a *kundikā* (
+[86/116] ^21-15,^21-16,^21-17,^21-18,^21-19,^21-20,^21-21,^21-22,^21-23  (9 blk, 1140 src, 3420 payload) … 10.0s  With the playful gesture of the garments, the two ha
+[87/116] ^22-1,^22-2,^22-3,^22-4,^22-5,^22-6,^22-7,^22-8  (8 blk, 1139 src, 3336 payload) … 9.6s  If performed, it yields infinite merit
+[88/116] ^22-9,^22-10,^22-11,^22-12,^22-13,^22-14  (6 blk, 1069 src, 3347 payload) … 11.6s  Then, the vessels for the argha-offering
+[89/116] ^22-15,^22-16,^22-17,^22-18,^22-19,^22-20,^22-21  (7 blk, 780 src, 3073 payload) … 10.6s  Then, by means of this secret mantra,
+[90/116] ^23-1  (1 blk, 114 src, 2165 payload) … 10.1s  The ḍākinīs of the three wheels
+[91/116] ^23-2  (1 blk, 1683 src, 3856 payload) … long block, 2 parts … 13.2s  First, in the center of a moon-stūpa in the sky abov
+[92/116] ^23-3,^23-4  (2 blk, 656 src, 1920 payload) … 5.0s  Then, having summoned one boy and eight girls before
+[93/116] ^23-5,^23-6,^23-7  (3 blk, 985 src, 3951 payload) … 9.1s  Here, the mantra also appears:
+[94/116] ^24-1,^24-2,^24-3,^24-4,^24-5,^24-6  (6 blk, 1118 src, 4759 payload) … 13.3s  Whoever shall, for as long as the earth endures,
+[95/116] ^24-7,^24-8,^24-9,^24-10,^24-11  (5 blk, 1103 src, 4306 payload) … 7.4s  Likewise, his retinue consists of
+[96/116] ^24-12,^24-13  (2 blk, 1071 src, 3440 payload) … 9.3s  Having summoned and bound him with the very mantra p
+[97/116] ^24-14,^24-15,^24-16  (3 blk, 1151 src, 4885 payload) … 11.2s  OṂ MAHĀKĀLA AYATI MAHĀVIHARA PĀLANĀYA |
+[98/116] ^24-17,^24-18  (2 blk, 282 src, 3800 payload) … 2.6s  That [practice] will also cause the Noble Saṅgha
+[99/116] ^25-1,^25-2,^25-3,^25-4,^25-5,^25-6,^25-7,^25-8  (8 blk, 1178 src, 3867 payload) … 9.4s  For those individuals who commit sinful deeds,
+[100/116] ^25-9,^25-10,^25-11,^25-12,^25-13  (5 blk, 1175 src, 3599 payload) … 9.9s  If one recites this mantra into the ear,
+[101/116] ^25-14,^25-15,^25-16,^25-17,^25-18  (5 blk, 880 src, 3620 payload) … 6.1s  Through these excellent and supreme mantras,
+[102/116] ^25-19,^25-20,^25-21,^25-22,^25-23  (5 blk, 1034 src, 4116 payload) … 8.4s  Perfectly endowed with the eight wrathful deities,
+[103/116] ^25-24,^25-25,^25-26  (3 blk, 1098 src, 3656 payload) … 10.8s  After requesting the departure of the maṇḍala deitie
+[104/116] ^25-27,^25-28,^25-29  (3 blk, 504 src, 4341 payload) … 7.7s  By means of this, the stūpa should be consecrated. F
+[105/116] ^26-1,^26-2,^26-3,^26-4,^26-5,^26-6  (6 blk, 1108 src, 3681 payload) … 13.3s  Then, at the conclusion of the meal,
+[106/116] ^26-7,^26-8,^26-9,^26-10  (4 blk, 997 src, 4155 payload) … 8.3s  The fierce goddess holds a curved knife and a vessel
+[107/116] ^26-11,^26-12  (2 blk, 543 src, 2710 payload) … 7.9s  Oṃ kuru kuru |
+[108/116] ^27-1,^27-2,^27-3,^27-4,^27-5,^27-6,^27-7,^27-8,^27-9  (9 blk, 1095 src, 4041 payload) … 9.2s  At the time of sleep, during a consecration,
+[109/116] ^27-10,^27-11,^27-12,^27-13,^27-14,^27-15,^27-16  (7 blk, 836 src, 3178 payload) … 14.7s  Oṃ namaḥ samantabuddhebhyaḥ hulu hulu |
+[110/116] ^27-17,^27-18,^27-19,^27-20,^27-21  (5 blk, 1155 src, 3352 payload) … 17.4s  Oṃ namaḥ samantabuddhānām |
+[111/116] ^27-22  (1 blk, 172 src, 3154 payload) … 3.4s  Through the yoga of one’s own chosen deity,
+[112/116] ^28-1,^28-2,^28-3,^28-4,^28-5,^28-6,^28-7  (7 blk, 1191 src, 4280 payload) … 11.3s  By practicing which, the lord of yogis
+[113/116] ^28-8,^28-9,^28-10,^28-11,^28-12,^28-13  (6 blk, 1094 src, 3456 payload) … 10.8s  The Eight Branches of the Accomplishment of Substanc
+[114/116] ^28-14,^28-15,^28-16,^28-17,^28-18,^28-19  (6 blk, 727 src, 2878 payload) … 9.5s  From the ocean of various tantras,
+[115/116] ^a-1  (1 blk, 96 src, 2373 payload) … 1.3s  This concludes the ritual for torma offerings, compi
+[116/116] ^a-2  (1 blk, 130 src, 2177 payload) … 5.4s  Translated and edited by the Indian preceptor and gr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAV-en.md  (540/540 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAV-en.jsonl
+calls  116 planned for 540 blocks; 540 blocks translated
+note   2 batch(es) fell back to one-block calls: ^12-19,^12-20,^12-21; ^14-7,^14-8,^14-9,^14-10,^14-11,^14-12,^14-13,^14-14
+note   122 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^II-9: 4→3, ^1-1: 8→7, ^1-2: 4→3, ^1-15: 4→5, ^1-17: 4→5, ^2-3: 1→19, ^2-4: 1→41, ^2-5: 1→3, ^2-6: 1→7 …
+
+===== 2026-12-20T02:14:44 --headings
+source     : 1-SOURCES/Text/Na_3CAV.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 34 total, 0 already in ledger, 34 to do
+batching   : 2 call(s) for 34 heading(s)
+[1/2] 20 heading(s) ^0… 6.3s  The Torma Ritual Compiled from Various Tantras
+[2/2] 14 heading(s) ^18-0… 8.3s  The Sequence of the Khecarī Torma Offering
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAV-en.md  (34 heading(s) translated this run)

@@ -1,0 +1,27 @@
+
+===== 2026-12-20T01:26:23 blocks
+source     : 1-SOURCES/Text/Na_3CBG.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 5 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 128 src, 1259 payload) … 3.1s  In the language of India: *Bhāvasaṃkrāntiparikathā*
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1088 src, 2777 payload) … 9.5s  A non-entity does not arise from an entity,
+[3/5] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1037 src, 3428 payload) … 8.7s  By relying upon generosity, ethical discipline, pati
+[4/5] ^a-1  (1 blk, 73 src, 2135 payload) … 4.0s  The discourse on transcending cyclic existence, comp
+[5/5] ^a-2  (1 blk, 81 src, 2064 payload) … 2.1s  Translated by the Kashmiri Paṇḍita Śrīratna and the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBG-en.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBG-en.jsonl
+calls  5 planned for 22 blocks; 22 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2
+
+===== 2026-12-20T01:26:50 --headings
+source     : 1-SOURCES/Text/Na_3CBG.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.4s  The Discourse on Transcending Existence
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBG-en.md  (6 heading(s) translated this run)

@@ -1,0 +1,73 @@
+
+===== 2026-12-19T16:48:39 blocks
+source     : 1-SOURCES/Text/Ar_3CC1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 426 total, 0 already in ledger, 426 to do
+batching   : 50 calls for 426 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/50] ^I-1,^I-2  (2 blk, 151 src, 1306 payload) … 2.5s  In the language of India:
+[2/50] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1084 src, 2805 payload) … 12.9s  For one who is the sovereign of the three worlds,
+[3/50] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (9 blk, 1065 src, 3257 payload) … 24.4s  That which is called "living" for anyone at all
+[4/50] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (8 blk, 941 src, 3346 payload) … 10.2s  As if distributing suffering,
+[5/50] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (9 blk, 1110 src, 3392 payload) … 16.2s  Although the body is seen as an enemy,
+[6/50] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (10 blk, 1180 src, 3507 payload) … 14.0s  Just as time passes,
+[7/50] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25,^2-26  (7 blk, 839 src, 3121 payload) … 16.1s  For humans, there is never any lasting happiness
+[8/50] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1169 src, 3433 payload) … 37.6s  Even over an exceedingly long duration,
+[9/50] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (10 blk, 1185 src, 3498 payload) … 20.2s  Even though you are constantly devoted to her,
+[10/50] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26  (6 blk, 721 src, 2930 payload) … 9.3s  By whatever means, the interior of the body
+[11/50] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9  (9 blk, 1103 src, 3356 payload) … 9.3s  Who among the noble ones in cyclic existence
+[12/50] ^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17,^4-18  (9 blk, 1076 src, 3333 payload) … 31.3s  The cause that produces joy for oneself
+[13/50] ^4-19,^4-20,^4-21,^4-22,^4-23,^4-24,^4-25,^4-26  (8 blk, 940 src, 3248 payload) … 12.3s  Even when a king has passed away,
+[14/50] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1107 src, 3369 payload) … 18.7s  There is not the slightest movement of the Buddhas
+[15/50] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1071 src, 3469 payload) … 23.4s  Whatever anyone delights in,
+[16/50] ^5-19,^5-20,^5-21,^5-22,^5-23,^5-24,^5-25,^5-26  (8 blk, 925 src, 3292 payload) … 17.8s  Death, the Dharma, and other states of existence
+[17/50] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9  (9 blk, 1108 src, 3284 payload) … 24.0s  If pleasure causes desire to increase,
+[18/50] ^6-10,^6-11,^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18,^6-19  (10 blk, 1185 src, 3506 payload) … 23.7s  Just as the body faculty pervades the body,
+[19/50] ^6-20,^6-21,^6-22,^6-23,^6-24,^6-25,^6-26  (7 blk, 794 src, 3105 payload) … 17.4s  Since there is not even the slightest virtue
+[20/50] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1091 src, 3338 payload) … 31.7s  If this ocean of suffering
+[21/50] ^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17,^7-18  (9 blk, 1089 src, 3375 payload) … 26.4s  When even for a single effect,
+[22/50] ^7-19,^7-20,^7-21,^7-22,^7-23,^7-24,^7-25,^7-26  (8 blk, 955 src, 3324 payload) … 20.1s  Whatever the worldly conventions may be,
+[23/50] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9,^8-10  (10 blk, 1165 src, 3439 payload) … 21.5s  Just as among people who are discordant,
+[24/50] ^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17,^8-18,^8-19  (9 blk, 1076 src, 3391 payload) … 34.9s  Through non-action, one passes beyond suffering (*ni
+[25/50] ^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26  (7 blk, 804 src, 3119 payload) … 26.1s  Existence, non-existence, both existence and non-exi
+[26/50] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (10 blk, 1189 src, 3378 payload) … 35.5s  Since everything arises for the sake of a result,
+[27/50] ^9-11,^9-12,^9-13,^9-14,^9-15,^9-16,^9-17,^9-18,^9-19,^9-20  (10 blk, 1166 src, 3444 payload) … 19.8s  How could an entity produced from a permanent cause
+[28/50] ^9-21,^9-22,^9-23,^9-24,^9-25,^9-26  (6 blk, 663 src, 2907 payload) … 19.2s  In nirvāṇa, the aggregates do not exist,
+[29/50] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8,^10-9,^10-10  (10 blk, 1182 src, 3461 payload) … 44.2s  When the self is not female,
+[30/50] ^10-11,^10-12,^10-13,^10-14,^10-15,^10-16,^10-17,^10-18,^10-19,^10-20  (10 blk, 1146 src, 3481 payload) … 42.9s  Just as a substance, in accordance with its activity
+[31/50] ^10-21,^10-22,^10-23,^10-24,^10-25,^10-26  (6 blk, 680 src, 3002 payload) … 21.7s  If liberation truly exists,
+[32/50] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9,^11-10  (10 blk, 1131 src, 3347 payload) … 13.9s  The present pot does not exist
+[33/50] ^11-11,^11-12,^11-13,^11-14,^11-15,^11-16,^11-17,^11-18,^11-19,^11-20  (10 blk, 1164 src, 3431 payload) … 31.4s  If one sees a future entity,
+[34/50] ^11-21,^11-22,^11-23,^11-24,^11-25,^11-26  (6 blk, 664 src, 2929 payload) … 18.0s  Wherever impermanence is weak,
+[35/50] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9,^12-10  (10 blk, 1083 src, 3338 payload) … 16.2s  One who is impartial, intelligent, and seeking the t
+[36/50] ^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18,^12-19  (9 blk, 1074 src, 3203 payload) … 18.2s  Whoever is obscured by ignorance alone,
+[37/50] ^12-20,^12-21,^12-22,^12-23,^12-24,^12-25,^12-26,^12-27  (8 blk, 950 src, 3232 payload) … 21.1s  The Śākyas, the Nirgranthas, and the Brāhmaṇas—
+[38/50] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9  (9 blk, 1095 src, 3350 payload) … 9.9s  When a form is seen, the vase
+[39/50] ^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18,^13-19  (10 blk, 1076 src, 3359 payload) … 38.3s  By the arising of the object of vision, the pot
+[40/50] ^13-20,^13-21,^13-22,^13-23,^13-24,^13-25,^13-26,^13-27  (8 blk, 931 src, 2959 payload) … 24.4s  If sound is apprehended through contact,
+[41/50] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9,^14-10  (10 blk, 1189 src, 3445 payload) … 17.2s  If any entity whatsoever
+[42/50] ^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17,^14-18,^14-19,^14-20  (10 blk, 1049 src, 3389 payload) … 43.0s  If you maintain that form is distinct from taste and
+[43/50] ^14-21,^14-22,^14-23,^14-24,^14-25,^14-26,^14-27  (7 blk, 805 src, 2829 payload) … 16.4s  If it is asserted that where those entities
+[44/50] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6,^15-7,^15-8,^15-9,^15-10  (10 blk, 1153 src, 3408 payload) … 37.2s  That which is non-existent at the end would have to 
+[45/50] ^15-11,^15-12,^15-13,^15-14,^15-15,^15-16,^15-17,^15-18,^15-19  (9 blk, 1099 src, 3374 payload) … 46.1s  Arising, abiding, and ceasing
+[46/50] ^15-20,^15-21,^15-22,^15-23,^15-24,^15-25,^15-26,^15-27  (8 blk, 805 src, 3206 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.2s  At the very time when it has arisen,
+[47/50] ^16-1,^16-2,^16-3,^16-4,^16-5,^16-6,^16-7,^16-8,^16-9  (9 blk, 1107 src, 3414 payload) … 43.6s  Even though it is empty of certain causes,
+[48/50] ^16-10,^16-11,^16-12,^16-13,^16-14,^16-15,^16-16,^16-17,^16-18  (9 blk, 1099 src, 3380 payload) … 30.7s  If, having seen an entity, the notion that
+[49/50] ^16-19,^16-20,^16-21,^16-22,^16-23,^16-24,^16-25,^16-26,^16-27,^16-28  (10 blk, 1139 src, 3458 payload) … 22.8s  If, because all things are non-existent,
+[50/50] ^a-1  (1 blk, 102 src, 2005 payload) … 4.2s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC1-en.md  (426/426 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CC1-en.jsonl
+calls  50 planned for 426 blocks; 426 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-14: 4→3, ^2-24: 4→3, ^3-19: 4→3, ^3-20: 4→3, ^4-2: 4→5, ^9-17: 4→3, ^11-12: 4→5, ^14-22: 4→5
+
+===== 2026-12-19T17:09:18 --headings
+source     : 1-SOURCES/Text/Ar_3CC1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 11.7s  The Verses Known as the *Catuḥśataka* Treatise Resid
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC1-en.md  (20 heading(s) translated this run)

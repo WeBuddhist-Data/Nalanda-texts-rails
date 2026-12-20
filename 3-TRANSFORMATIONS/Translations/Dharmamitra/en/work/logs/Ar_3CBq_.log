@@ -1,0 +1,35 @@
+
+===== 2026-12-19T16:42:12 blocks
+source     : 1-SOURCES/Text/Ar_3CBq_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 45 total, 0 already in ledger, 45 to do
+batching   : 13 calls for 45 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^1-1,^1-2  (2 blk, 287 src, 1440 payload) … 7.8s  Having received [the teachings],
+[2/13] ^2-1,^2-2,^2-3,^2-4  (4 blk, 493 src, 2632 payload) … 16.4s  The root mantra of that [deity] is explained here:
+[3/13] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1081 src, 3442 payload) … 20.1s  Furthermore, in order to accomplish the *siddhis*,
+[4/13] ^3-6,^3-7,^3-8,^3-9,^3-10  (5 blk, 1078 src, 4192 payload) … 16.7s  When the mantra practitioner has acted in accordance
+[5/13] ^3-11,^3-12,^3-13,^3-14  (4 blk, 919 src, 3948 payload) … 23.8s  Having made offerings, one should sit before [the de
+[6/13] ^3-15,^3-16,^3-17  (3 blk, 874 src, 3997 payload) … 18.3s  Oṃ, am, īm, um—simultaneously in the cardinal direct
+[7/13] ^3-18,^3-19  (2 blk, 946 src, 4611 payload) … 22.9s  Placing the excellent central wheel at the heart:
+[8/13] ^3-20,^3-21,^3-22  (3 blk, 1013 src, 3464 payload) … 11.8s  Regarding the sublime ascetic observance (*vrata*) a
+[9/13] ^3-23,^3-24,^3-25  (3 blk, 839 src, 3889 payload) … 29.2s  With a fair countenance and the graceful form of a y
+[10/13] ^4-1,^4-2,^4-3  (3 blk, 801 src, 4479 payload) … 23.6s  Furthermore, I shall now explain the analytical proc
+[11/13] ^4-4,^4-5,^4-6  (3 blk, 1023 src, 4431 payload) … 21.7s  Having filled the alms bowl with sublime milk porrid
+[12/13] ^4-7,^4-8,^4-9,^4-10,^4-11  (5 blk, 1149 src, 3947 payload) … 34.9s  When the realgar (*manaḥśilā*) has been perfected, t
+[13/13] ^4-12,^4-13,^4-14  (3 blk, 494 src, 2975 payload) … 15.2s  A mantra practitioner who maintains great purity and
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBq_-en.md  (45/45 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBq_-en.jsonl
+calls  13 planned for 45 blocks; 45 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^2-4: 2→3, ^3-3: 4→5, ^3-8: 6→7, ^4-7: 12→11
+
+===== 2026-12-19T16:46:35 --headings
+source     : 1-SOURCES/Text/Ar_3CBq_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.2s  The Medical Analysis of the Bhagavān Mañjughoṣa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBq_-en.md  (5 heading(s) translated this run)

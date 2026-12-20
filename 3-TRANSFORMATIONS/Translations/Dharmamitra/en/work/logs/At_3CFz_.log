@@ -1,0 +1,26 @@
+
+===== 2026-12-19T21:33:55 blocks
+source     : 1-SOURCES/Text/At_3CFz_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 4 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 173 src, 1326 payload) … 11.3s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1134 src, 2902 payload) … 24.8s  To the one who possesses mindfulness of sentient bei
+[3/4] ^1-9,^1-10,^1-11,^1-12,^1-13  (5 blk, 546 src, 3311 payload) … 8.7s  HŪṂ. Vajra of the samaya, vajra speech,
+[4/4] ^a-1  (1 blk, 117 src, 2164 payload) … 8.6s  This concludes the work composed by the Indian prece
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFz_-en.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFz_-en.jsonl
+calls  4 planned for 16 blocks; 16 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T21:34:48 --headings
+source     : 1-SOURCES/Text/At_3CFz_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.7s  The Sādhana of Padma Yamāntaka Prajñāsukhāvatī
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFz_-en.md  (5 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-19T21:49:43 blocks
+source     : 1-SOURCES/Text/At_3CGe_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 4 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 176 src, 1295 payload) … 10.3s  If a yogi has a short lifespan and dies without havi
+[2/4] ^1-1,^1-2  (2 blk, 1170 src, 3016 payload) … 23.8s  Regarding the method for experiential realization:
+[3/4] ^1-3  (1 blk, 852 src, 3801 payload) … 16.9s  During the summer mirage season, in a secluded place
+[4/4] ^2-1,^2-2,^2-3  (3 blk, 720 src, 4305 payload) … 17.3s  Regarding the ritual for averting [death]:
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGe_-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGe_-en.jsonl
+calls  4 planned for 8 blocks; 8 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→7, ^1-2: 1→18, ^1-3: 1→5, ^2-1: 1→5, ^2-2: 1→6
+
+===== 2026-12-19T21:50:52 --headings
+source     : 1-SOURCES/Text/At_3CGe_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 12.6s  Deceiving Death
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGe_-en.md  (4 heading(s) translated this run)

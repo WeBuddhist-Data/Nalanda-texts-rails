@@ -1,0 +1,52 @@
+
+===== 2026-12-20T01:30:06 blocks
+source     : 1-SOURCES/Text/Na_3C9u_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 50 total, 0 already in ledger, 50 to do
+batching   : 19 calls for 50 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/19] ^I-1  (1 blk, 47 src, 989 payload) … 1.1s  From the presence of the master Ācārya Nāgārjunagarb
+[2/19] ^1-1,^1-2,^1-3  (3 blk, 1175 src, 2598 payload) … 20.1s  Hope is like the woman Kapilā;
+[3/19] ^1-4,^1-5  (2 blk, 204 src, 3167 payload) … 2.5s  Whoever has expectations toward anything
+[4/19] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 835 src, 3899 payload) … 8.4s  ! marker split failed; retrying 5 blocks singly
+    ^2-1 … 10.8s  In former times, there was a prince named Atithiṃbha
+    ^2-2 … 3.2s  Just as my father instructed me,
+    ^2-3 … 1.8s  Thus it was said, and the brahmin spoke:
+    ^2-4 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+97.0s  With a mind full of suspicion, one finds no peace;
+    ^2-5 … 2.0s  This is the second instruction: how to become free f
+[5/19] ^3-1,^3-2,^3-3  (3 blk, 418 src, 2398 payload) … 8.5s  Long ago, on Mount Kukkutapāda, the bhikṣu Aśvajit a
+[6/19] ^4-1  (1 blk, 790 src, 3020 payload) … 9.2s  Long ago, King Ūruja had five hundred queens and a t
+[7/19] ^5-1,^5-2,^5-3  (3 blk, 658 src, 4443 payload) … 6.6s  Formerly, in the Jeta Grove, Prince Sarvārthasiddha 
+[8/19] ^6-1  (1 blk, 1135 src, 3947 payload) … 7.5s  Long ago, in the city of Kapilavastu, there lived a 
+[9/19] ^7-1,^7-2,^7-3  (3 blk, 1088 src, 4870 payload) … 9.2s  ! marker split failed; retrying 3 blocks singly
+    ^7-1 … 6.3s  Long ago, in the human realm of Magadha, there lived
+    ^7-2 … 6.2s  Having bathed in the waters of valid cognition,
+    ^7-3 … 3.3s  When he said this, [the other] was unable to relinqu
+[10/19] ^7-4,^7-5  (2 blk, 304 src, 2691 payload) … 6.1s  Not proceeding by the power of the mind,
+[11/19] ^8-1,^8-2,^8-3  (3 blk, 728 src, 3609 payload) … 5.9s  Formerly, in the land of Kośala, there was a bhikṣu 
+[12/19] ^9-1  (1 blk, 474 src, 3580 payload) … 9.0s  Long ago, in a dream while the brahmin named Dhāraṇa
+[13/19] ^10-1,^10-2,^10-3  (3 blk, 800 src, 4387 payload) … 4.6s  Formerly, the daughter of the king named Bhadrapāla 
+[14/19] ^11-1,^11-2,^11-3,^11-4,^11-5  (5 blk, 779 src, 3982 payload) … 5.4s  From the *Śrīparamādya-tantra*:
+[15/19] ^12-1,^12-2,^12-3  (3 blk, 1101 src, 4054 payload) … 9.3s  A disciple of the glorious Ḍombi Heruka named Śrī Si
+[16/19] ^13-1,^13-2,^13-3  (3 blk, 896 src, 4688 payload) … 5.4s  A daughter of King Dharmapāla named Gaṅgāmā examined
+[17/19] ^14-1,^14-2,^14-3  (3 blk, 648 src, 4097 payload) … 9.3s  A son of the King of Karṇa named Kṛṣṇa, having eleva
+[18/19] ^15-1,^15-2  (2 blk, 1063 src, 4113 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.8s  A king named Thang bzang glu received empowerment fr
+[19/19] ^15-3,^15-4,^15-5  (3 blk, 813 src, 3580 payload) … 18.1s  First, the phenomena of functional entities
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9u_-en.md  (50/50 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9u_-en.jsonl
+calls  19 planned for 50 blocks; 50 blocks translated
+note   2 batch(es) fell back to one-block calls: ^2-1,^2-2,^2-3,^2-4,^2-5; ^7-1,^7-2,^7-3
+note   20 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→6, ^1-5: 1→2, ^2-1: 1→5, ^3-3: 1→2, ^4-1: 1→10, ^6-1: 1→15, ^7-1: 1→7, ^8-1: 1→3, ^9-1: 1→7, ^10-1: 1→8 …
+
+===== 2026-12-20T01:36:38 --headings
+source     : 1-SOURCES/Text/Na_3C9u_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 11.9s  The Four and a Half Verses
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9u_-en.md  (17 heading(s) translated this run)

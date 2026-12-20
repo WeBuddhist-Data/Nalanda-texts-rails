@@ -1,0 +1,64 @@
+
+===== 2026-12-19T18:13:11 blocks
+source     : 1-SOURCES/Text/At_3CGq_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 165 total, 0 already in ledger, 165 to do
+batching   : 32 calls for 165 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 179 src, 1331 payload) … 3.9s  In the language of India:
+[2/32] ^II-1  (1 blk, 118 src, 1700 payload) … 3.0s  To the Mother who gives birth to the Victors of the 
+[3/32] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1100 src, 3256 payload) … 25.6s  There are four types of clear realization (*abhisama
+[4/32] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1167 src, 3876 payload) … 31.2s  Regarding the explanation of the summarized meaning:
+[5/32] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (9 blk, 1113 src, 4107 payload) … 25.5s  Regarding the teaching on the desire for the fruit:
+[6/32] ^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (7 blk, 1153 src, 3870 payload) … 13.7s  The knowledge of the bases (*vastujñāna*) is likewis
+[7/32] ^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (7 blk, 967 src, 4014 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+146.3s  The divisions of the serial training are likewise.
+[8/32] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 1161 src, 3645 payload) … 47.5s  From the detailed explanation of that very [topic]:
+[9/32] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (7 blk, 1184 src, 3947 payload) … 27.6s  ! marker split failed; retrying 7 blocks singly
+    ^3-7 … 3.3s  The instructions are of eight types;
+    ^3-8 … 12.9s  It is held that its function is to cause the attainm
+    ^3-9 … 6.9s  This is the sequence of their arising.
+    ^3-10 … 2.5s  The divisions of the stages leading to penetration (
+    ^3-11 … 13.4s  The *nirvedhabhāgīya* of the Śrāvaka’s knowledge of 
+    ^3-12 … 4.0s  Definitive penetration is the realization of the tru
+    ^3-13 … 3.0s  The distinctions regarding the basis are clear in th
+[10/32] ^3-14,^3-15,^3-16,^3-17,^3-18,^3-19  (6 blk, 1111 src, 3787 payload) … 33.4s  The boundaries are clear regarding the six dharmas;
+[11/32] ^3-20,^3-21,^3-22,^3-23,^3-24,^3-25,^3-26  (7 blk, 1074 src, 3871 payload) … 38.7s  Regarding the abandonment that is like a *vajra*:
+[12/32] ^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33,^3-34  (8 blk, 1059 src, 3834 payload) … 27.6s  Some say that because it is a practice (*sādhana*),
+[13/32] ^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41  (7 blk, 1124 src, 3791 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.5s  Through the Dharma, one endures the observation of t
+[14/32] ^3-42,^3-43,^3-44,^3-45,^3-46,^3-47  (6 blk, 1184 src, 3710 payload) … 46.1s  Some claim that there is no subsequent cognition (*a
+[15/32] ^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (6 blk, 1069 src, 4156 payload) … 31.5s  Regarding the divisions, there are three sets of nin
+[16/32] ^3-54,^3-55,^3-56,^3-57,^3-58  (5 blk, 1084 src, 4279 payload) … 28.7s  Regarding the attainment of purity, there is that wh
+[17/32] ^3-59,^3-60,^3-61,^3-62,^3-63  (5 blk, 930 src, 3878 payload) … 18.3s  Regarding the essential nature while connecting the 
+[18/32] ^3-64,^3-65,^3-66,^3-67,^3-68,^3-69  (6 blk, 1131 src, 4213 payload) … 22.3s  Regarding the essence, there are differing assertion
+[19/32] ^3-70,^3-71,^3-72,^3-73,^3-74  (5 blk, 1174 src, 4110 payload) … 16.2s  The boundaries for abandoning faults are not fixed.
+[20/32] ^3-75,^3-76,^3-77,^3-78  (4 blk, 1076 src, 4260 payload) … 27.3s  Illustrated by means of liberation and the aids to p
+[21/32] ^3-79,^3-80,^3-81,^3-82  (4 blk, 951 src, 4563 payload) … 14.8s  Regarding the four truths at the stage of small pati
+[22/32] ^3-83,^3-84,^3-85,^3-86,^3-87,^3-88  (6 blk, 1072 src, 4200 payload) … 30.2s  Although there is no ultimate reversal,
+[23/32] ^3-89,^3-90,^3-91,^3-92,^3-93  (5 blk, 1017 src, 3530 payload) … 23.5s  Taking the dream of being swept away by water as an 
+[24/32] ^3-94,^3-95,^3-96,^3-97  (4 blk, 1134 src, 4098 payload) … 33.8s  Regarding the seven peaks, there is the peak of heat
+[25/32] ^3-98,^3-99,^3-100,^3-101,^3-102,^3-103  (6 blk, 1141 src, 4804 payload) … 26.7s  Although the supreme mundane dharmas (*agradharma*) 
+[26/32] ^3-104,^3-105,^3-106,^3-107,^3-108  (5 blk, 961 src, 4187 payload) … 18.8s  Just as rivers flow into the ocean,
+[27/32] ^3-109,^3-110,^3-111,^3-112  (4 blk, 1054 src, 3934 payload) … 18.9s  The six perfections in successive order,
+[28/32] ^3-113,^3-114,^3-115,^3-116,^3-117  (5 blk, 1040 src, 4287 payload) … 16.9s  As for the essence of the *svabhāvakāya*:
+[29/32] ^3-118,^3-119,^3-120,^3-121,^3-122,^3-123  (6 blk, 1105 src, 3763 payload) … 22.0s  Although the thirty-two major marks
+[30/32] ^3-124  (1 blk, 119 src, 2813 payload) … 9.6s  By attaining that which is stainless,
+[31/32] ^a-1  (1 blk, 101 src, 2406 payload) … 2.4s  The *Prajñāpāramitāpiṇḍārthapradīpa*, composed by th
+[32/32] ^a-2  (1 blk, 69 src, 2145 payload) … 7.2s  By that very paṇḍita and the great, great scholar-tr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGq_-en.md  (165/165 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGq_-en.jsonl
+calls  32 planned for 165 blocks; 165 blocks translated
+note   1 batch(es) fell back to one-block calls: ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13
+note   30 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-5: 5→4, ^1-6: 4→3, ^3-1: 6→7, ^3-8: 8→5, ^3-11: 5→4, ^3-17: 7→6, ^3-22: 4→5, ^3-44: 6→7, ^3-45: 8→9 …
+
+===== 2026-12-19T18:29:49 --headings
+source     : 1-SOURCES/Text/At_3CGq_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 7.8s  The Lamp Summarizing the Meaning of the *Prajñāpāram
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGq_-en.md  (9 heading(s) translated this run)

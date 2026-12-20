@@ -1,0 +1,60 @@
+
+===== 2026-12-20T00:50:51 blocks
+source     : 1-SOURCES/Text/Na_3CAX.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 181 total, 0 already in ledger, 181 to do
+batching   : 36 calls for 181 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1,^I-2  (2 blk, 132 src, 1268 payload) … 3.0s  In the language of India: Piṇḍīkramasādhanam
+[2/36] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1073 src, 2763 payload) … 27.0s  Liberated from the conduct of the three worlds, equa
+[3/36] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1079 src, 3422 payload) … 32.9s  Radiating blazing light, causing terror,
+[4/36] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (8 blk, 1041 src, 3606 payload) … 28.6s  One should clearly visualize the King Sumbharāja,
+[5/36] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (9 blk, 1093 src, 3343 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.8s  The four maṇḍalas are perfectly condensed.
+[6/36] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (9 blk, 1110 src, 3378 payload) … 22.0s  Lokeshvara and Mañjughoṣa
+[7/36] ^2-19,^2-20,^2-21,^2-22,^2-23,^2-24  (6 blk, 731 src, 3074 payload) … 14.5s  Discriminating perception (*saṃjñā*) and the fire el
+[8/36] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 580 src, 2646 payload) … 8.6s  The arising shall also be taught:
+[9/36] ^4-1  (1 blk, 181 src, 2124 payload) … 5.9s  One should then undertake the *anuyoga*.
+[10/36] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1109 src, 3405 payload) … 26.2s  One should correctly undertake the Atiyoga.
+[11/36] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1189 src, 3623 payload) … 12.0s  Having placed the syllable *ṬLĪM* in the eyes,
+[12/36] ^5-19,^5-20,^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27,^5-28  (10 blk, 1172 src, 3520 payload) … 13.1s  Then, visualize the Vajra of Body
+[13/36] ^5-29,^5-30,^5-31,^5-32,^5-33,^5-34,^5-35,^5-36,^5-37,^5-38  (10 blk, 1179 src, 3527 payload) … 9.4s  All Buddhas residing in the ten directions,
+[14/36] ^5-39  (1 blk, 45 src, 2120 payload) … 1.8s  Oṃ sarvatathāgatacittavajrasvabhāvātmako ’ham.
+[15/36] ^6-1,^6-2,^6-3,^6-4  (4 blk, 531 src, 2589 payload) … 6.7s  Thus, having performed the respective blessings
+[16/36] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 1142 src, 3372 payload) … 16.5s  One should begin the accomplishment of the mudrā.
+[17/36] ^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17  (7 blk, 1017 src, 3285 payload) … 12.6s  Likewise, from the syllable ĀḤ,
+[18/36] ^7-18,^7-19,^7-20,^7-21,^7-22,^7-23  (6 blk, 1075 src, 3670 payload) … 11.5s  Having emerged from the heart center,
+[19/36] ^7-24,^7-25,^7-26,^7-27,^7-28,^7-29  (6 blk, 1104 src, 3553 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.1s  From the mantra *Ratnadhr̥k*, the wise should emanat
+[20/36] ^7-30,^7-31,^7-32,^7-33,^7-34,^7-35,^7-36  (7 blk, 1040 src, 4087 payload) … 14.8s  A sword, a crossed vajra (*viśvavajra*),
+[21/36] ^7-37,^7-38,^7-39,^7-40,^7-41  (5 blk, 1134 src, 3697 payload) … 20.0s  Just like the Vajra and the Wheel,
+[22/36] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 917 src, 4034 payload) … 15.9s  In the second stage, the yogin should emanate
+[23/36] ^8-6,^8-7  (2 blk, 1100 src, 3704 payload) … 11.9s  On the eastern frieze of the third tier,
+[24/36] ^8-8,^8-9  (2 blk, 973 src, 3156 payload) … 6.0s  Arising from the mantra *Prajñāntakṛt*,
+[25/36] ^8-10,^8-11  (2 blk, 964 src, 4740 payload) … 15.1s  Arising from the *Vighnāntakṛt* mantra,
+[26/36] ^8-12,^8-13  (2 blk, 814 src, 4476 payload) … 14.9s  Complete from the syllables of one’s own mantra,
+[27/36] ^8-14,^8-15  (2 blk, 932 src, 4217 payload) … 12.4s  Arising from the syllables of his own mantra,
+[28/36] ^8-16,^8-17  (2 blk, 633 src, 4253 payload) … 7.2s  Complete from the syllables of his own mantra,
+[29/36] ^9-1,^9-2,^9-3  (3 blk, 816 src, 3694 payload) … 5.7s  Then, begin the subtle yoga (*sūkṣmayoga*).
+[30/36] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6  (6 blk, 1027 src, 4452 payload) … 11.1s  By means of these four verses,
+[31/36] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7  (7 blk, 1006 src, 3683 payload) … 16.3s  The Tathāgatas offer praise:
+[32/36] ^11-8,^11-9  (2 blk, 602 src, 3143 payload) … 16.0s  When the mantrin, focused in meditative absorption (
+[33/36] ^12-1,^12-2  (2 blk, 332 src, 3689 payload) … 12.7s  First, visualize a conch at the throat.
+[34/36] ^13-1,^13-2,^13-3,^13-4  (4 blk, 681 src, 3545 payload) … 7.3s  This too is the inner fire offering (*antar-homa*).
+[35/36] ^a-1  (1 blk, 63 src, 2056 payload) … 1.7s  This concludes the work composed by the presence of 
+[36/36] ^a-2  (1 blk, 324 src, 2207 payload) … 2.1s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAX-en.md  (181/181 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAX-en.jsonl
+calls  36 planned for 181 blocks; 181 blocks translated
+note   13 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-2: 4→3, ^1-3: 4→3, ^1-9: 5→8, ^1-14: 1→12, ^2-19: 4→3, ^6-1: 5→6, ^7-2: 6→5, ^7-8: 4→3, ^7-24: 6→5 …
+
+===== 2026-12-20T01:01:50 --headings
+source     : 1-SOURCES/Text/Na_3CAX.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 18 total, 0 already in ledger, 18 to do
+batching   : 1 call(s) for 18 heading(s)
+[1/1] 18 heading(s) ^0… 8.9s  The Sādhanā of the Condensed Stages
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAX-en.md  (18 heading(s) translated this run)

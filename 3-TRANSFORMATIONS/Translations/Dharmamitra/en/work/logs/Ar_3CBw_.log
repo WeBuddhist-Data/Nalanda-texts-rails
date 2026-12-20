@@ -1,0 +1,27 @@
+
+===== 2026-12-19T16:25:28 blocks
+source     : 1-SOURCES/Text/Ar_3CBw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 5 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 139 src, 1292 payload) … 16.0s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1002 src, 2779 payload) … 21.8s  To the Devourer, the Fierce One, who liberates enemi
+[3/5] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (7 blk, 1187 src, 4815 payload) … 14.4s  Fragrances, divine cakes, offering substances, and m
+[4/5] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (10 blk, 1099 src, 3641 payload) … 17.2s  BHAYANA JALA JALA HŪṂ
+[5/5] ^1-22,^1-23,^1-24,^1-25  (4 blk, 408 src, 2696 payload) … 5.4s  Make supplications for all desired aims.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBw_-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBw_-en.jsonl
+calls  5 planned for 27 blocks; 27 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→4, ^1-2: 1→16, ^1-3: 1→6, ^1-5: 1→9, ^1-7: 1→6, ^1-16: 1→6, ^1-18: 1→3, ^1-20: 1→11
+
+===== 2026-12-19T16:26:43 --headings
+source     : 1-SOURCES/Text/Ar_3CBw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 2.2s  The Ritual Procedure for the Fire Offering of the Wr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBw_-en.md  (3 heading(s) translated this run)

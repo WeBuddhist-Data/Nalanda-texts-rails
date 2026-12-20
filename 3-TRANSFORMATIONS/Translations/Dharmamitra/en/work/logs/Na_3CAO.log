@@ -1,0 +1,39 @@
+
+===== 2026-12-20T00:44:00 blocks
+source     : 1-SOURCES/Text/Na_3CAO.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 43 total, 0 already in ledger, 43 to do
+batching   : 9 calls for 43 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 117 src, 1265 payload) … 1.4s  In the language of India:
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1166 src, 2804 payload) … 10.9s  By means of the ritual procedure for the fire offeri
+[3/9] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1134 src, 3465 payload) … 9.7s  ! marker split failed; retrying 7 blocks singly
+    ^1-7 … 3.0s  Yellow, black, white, and red—
+    ^1-8 … 6.3s  Holding an *utpala* flower, a bow, a vajra,
+    ^1-9 … 6.8s  In front of her is Puṣpatārā,
+    ^1-10 … 2.0s  In the south is Dhūpa Tārā,
+    ^1-11 … 4.3s  In the west is Dīpā Tārā,
+    ^1-12 … 5.0s  In the north is Gandhatārā,
+    ^1-13 … 4.7s  These [deities] each have one face and two arms.
+[4/9] ^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (9 blk, 1141 src, 3616 payload) … 14.9s  Having thus visualized the entire mandala cycle, inv
+[5/9] ^1-23,^1-24,^1-25  (3 blk, 330 src, 2573 payload) … 7.6s  OṂ TĀRE TUTTĀRE TURE SVĀHĀ.
+[6/9] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1071 src, 3340 payload) … 24.4s  Regarding this, the practical application is as foll
+[7/9] ^2-6,^2-7,^2-8  (3 blk, 992 src, 3868 payload) … 11.2s  Next, regarding another application:
+[8/9] ^2-9,^2-10,^2-11  (3 blk, 942 src, 4647 payload) … 15.1s  Next, regarding another application: Recite the *Tār
+[9/9] ^2-12,^2-13,^2-14,^2-15,^2-16  (5 blk, 926 src, 4612 payload) … 12.3s  Furthermore, another application is as follows: smea
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAO-en.md  (43/43 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAO-en.jsonl
+calls  9 planned for 43 blocks; 43 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13
+note   14 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→3, ^1-2: 1→4, ^1-3: 1→2, ^1-4: 1→2, ^1-7: 7→6, ^1-23: 1→2, ^2-2: 1→3, ^2-3: 1→3, ^2-4: 1→3 …
+
+===== 2026-12-20T00:46:19 --headings
+source     : 1-SOURCES/Text/Na_3CAO.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 1.5s  The Sadhana of Vajratārā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAO-en.md  (4 heading(s) translated this run)

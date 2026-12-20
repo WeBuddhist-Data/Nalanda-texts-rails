@@ -1,0 +1,107 @@
+
+===== 2026-12-19T20:34:24 blocks
+source     : 1-SOURCES/Text/As_3CDr_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 201 total, 0 already in ledger, 201 to do
+batching   : 74 calls for 201 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/74] ^I-1,^I-2  (2 blk, 98 src, 1243 payload) … 13.9s  From the *Yogācārabhūmi*: The Compendium of Vinaya
+[2/74] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1178 src, 2763 payload) … 19.1s  The summary of the *Mātṛkā-vinaya* is as follows:
+[3/74] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 1048 src, 3810 payload) … 20.8s  ! marker split failed; retrying 10 blocks singly
+    ^1-11 … 6.8s  The Dharma that compiles the Vinaya, in brief, consi
+    ^1-12 … 6.5s  One should understand that there are four types of n
+    ^1-13 … 6.5s  The life-force of the higher realms and of the śrama
+    ^1-14 … 4.1s  Because it is an obstacle to the proper way, whateve
+    ^1-15 … 9.4s  That which leads to rebirth in the lower realms,
+    ^1-16 … 1.4s  The permission is the reverse of that.
+    ^1-17 … 11.0s  The practice is of three kinds:
+    ^1-18 … 9.5s  By failing to perform what should be done,
+    ^1-19 … 3.0s  The causes for that are also fourfold:
+    ^1-20 … 2.5s  The lightness and so forth of the downfalls
+[4/74] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (8 blk, 1183 src, 3434 payload) … 17.0s  The tasks of the assembly, the tasks of purification
+[5/74] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (9 blk, 1163 src, 3866 payload) … 20.5s  A śramaṇa who dwells in such a manner,
+[6/74] ^1-38,^1-39,^1-40,^1-41,^1-42  (5 blk, 804 src, 2803 payload) … 11.5s  The two accumulations, the four, the five, and the t
+[7/74] ^1-43,^1-44,^1-45,^1-46,^1-47  (5 blk, 1053 src, 3701 payload) … 27.5s  Likewise, proclaiming a self,
+[8/74] ^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (8 blk, 1085 src, 3799 payload) … 32.2s  Based upon the excellence of the place, the instruct
+[9/74] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64  (9 blk, 993 src, 3318 payload) … 13.7s  Through diligence in the training of the Vinaya,
+[10/74] ^1-65,^1-66,^1-67,^1-68,^1-69,^1-70  (6 blk, 864 src, 3454 payload) … 24.5s  It is free from dispute and abandons the six roots.
+[11/74] ^1-71,^1-72  (2 blk, 1038 src, 3491 payload) … 30.7s  Having correctly perceived ten benefits, the Tathāga
+[12/74] ^1-73,^1-74  (2 blk, 1178 src, 3505 payload) … 22.8s  The establishment of the Saṅgha in well-being should
+[13/74] ^2-1,^2-2  (2 blk, 584 src, 3089 payload) … 6.4s  To summarize, the classes of downfalls (*āpatti*) ar
+[14/74] ^2-3  (1 blk, 870 src, 3582 payload) … 9.7s  Regarding that, if all the classes of downfalls are 
+[15/74] ^2-4  (1 blk, 837 src, 4216 payload) … 28.8s  Regarding that, although a beginner may incur the fa
+[16/74] ^2-5  (1 blk, 628 src, 3755 payload) … 11.7s  Regarding those items—such as the religious robes (*
+[17/74] ^2-6  (1 blk, 1154 src, 3775 payload) … 13.4s  One should recognize that the following constitute t
+[18/74] ^2-7  (1 blk, 1264 src, 2331 payload) … 15.4s  One should understand that acts such as striving to 
+[19/74] ^3-1,^3-2,^3-3  (3 blk, 956 src, 2217 payload) … 12.6s  These five are the dharmas that comprise the Vinaya.
+[20/74] ^3-4,^3-5,^3-6,^3-7  (4 blk, 1033 src, 4816 payload) … 24.6s  What is prohibition?
+[21/74] ^3-8,^3-9,^3-10  (3 blk, 1048 src, 4170 payload) … 34.0s  How does it arise through negligence?
+[22/74] ^3-11,^3-12,^3-13,^3-14  (4 blk, 1029 src, 4485 payload) … 17.9s  The small, middling, and great degrees of downfalls 
+[23/74] ^3-15,^3-16,^3-17  (3 blk, 1193 src, 4703 payload) … 28.5s  One should understand that even when the basis is of
+[24/74] ^3-18  (1 blk, 855 src, 3672 payload) … 17.5s  In that regard, the activities of the assembly (*saṃ
+[25/74] ^3-19,^3-20  (2 blk, 1033 src, 4760 payload) … 20.2s  What is the absence of downfalls?
+[26/74] ^3-21  (1 blk, 807 src, 2334 payload) … 20.4s  In this regard, when someone here commits any kind o
+[27/74] ^3-22  (1 blk, 1042 src, 4561 payload) … 34.6s  How do these five aspects clear away remorse?
+[28/74] ^4-1,^4-2,^4-3  (3 blk, 1141 src, 2402 payload) … 30.5s  It should be understood that these five are the dhar
+[29/74] ^4-4,^4-5,^4-6  (3 blk, 1047 src, 4572 payload) … 16.8s  What are the locations?
+[30/74] ^4-7,^4-8  (2 blk, 587 src, 4160 payload) … 13.2s  One must certainly not dwell in the quarters of bhik
+[31/74] ^4-9  (1 blk, 730 src, 4229 payload) … 16.2s  In that regard, residing in whatever region of a cou
+[32/74] ^4-10,^4-11  (2 blk, 1074 src, 4705 payload) … 10.5s  What are the objects of enjoyment?
+[33/74] ^4-12,^4-13  (2 blk, 878 src, 2529 payload) … 13.8s  What is action (*karman*)?
+[34/74] ^4-14,^4-15  (2 blk, 989 src, 4736 payload) … 34.3s  One should understand that those formal acts (*karma
+[35/74] ^4-16,^4-17,^4-18,^4-19  (4 blk, 1032 src, 2685 payload) … 24.4s  When a monk who is diligent in the training of the V
+[36/74] ^4-20,^4-21,^4-22  (3 blk, 806 src, 4204 payload) … 19.8s  What are the obstacles to the higher training in min
+[37/74] ^4-23,^4-24  (2 blk, 979 src, 4356 payload) … 20.1s  Obstacles to acquisitions (*lābha*) are as follows:
+[38/74] ^4-25,^4-26,^4-27  (3 blk, 680 src, 4347 payload) … 21.0s  Perceiving what is not the Dharma as the Dharma,
+[39/74] ^4-28  (1 blk, 708 src, 3661 payload) … 18.5s  To corrupt the sūtras spoken by the Tathāgata by alt
+[40/74] ^4-29  (1 blk, 571 src, 4147 payload) … 10.8s  Some individuals might say: "The Blessed One has pra
+[41/74] ^4-30  (1 blk, 653 src, 3139 payload) … 10.4s  If someone were to say, “Since the Blessed One has p
+[42/74] ^4-31  (1 blk, 1307 src, 3916 payload) … 25.0s  Some say, "This world is led and drawn by the mind; 
+[43/74] ^4-32  (1 blk, 598 src, 1665 payload) … 14.0s  Some, being naturally and utterly deluded, provide i
+[44/74] ^4-33  (1 blk, 1156 src, 3791 payload) … 15.2s  If some, while possessing the capacity to receive or
+[45/74] ^4-34,^4-35  (2 blk, 840 src, 2101 payload) … 11.7s  If one does not subdue those who are violent and tho
+[46/74] ^4-36,^4-37  (2 blk, 887 src, 4236 payload) … 22.7s  In brief, one should recognize as a spiritual friend
+[47/74] ^4-38  (1 blk, 984 src, 4545 payload) … 25.6s  Regarding that, from the phrase "not having gone for
+[48/74] ^4-39  (1 blk, 411 src, 3899 payload) … 4.9s  In that regard, by relying on the existence of a pro
+[49/74] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7  (7 blk, 1082 src, 3395 payload) … 27.0s  There are five qualities for a monk who is diligent 
+[50/74] ^5-8,^5-9,^5-10  (3 blk, 1172 src, 4237 payload) … 29.1s  In that regard, any action whatsoever of the body an
+[51/74] ^5-11  (1 blk, 373 src, 2690 payload) … 15.6s  In that regard, through the power of the guru himsel
+[52/74] ^5-12  (1 blk, 921 src, 4194 payload) … 24.7s  The four wheels should be understood as being establ
+[53/74] ^5-13,^5-14  (2 blk, 974 src, 4450 payload) … 29.2s  One should understand that there are five types of s
+[54/74] ^5-15,^5-16,^5-17  (3 blk, 1162 src, 4806 payload) … 15.2s  Furthermore, one who has performed merit in the past
+[55/74] ^5-18,^5-19  (2 blk, 1196 src, 3841 payload) … 31.5s  Regarding service, one should first of all serve the
+[56/74] ^5-20,^5-21  (2 blk, 1033 src, 3682 payload) … 21.2s  Concerning the pacification of disputes: when a *saṃ
+[57/74] ^5-22  (1 blk, 635 src, 4270 payload) … 33.3s  If a monk becomes mentally disturbed or otherwise de
+[58/74] ^5-23,^5-24,^5-25  (3 blk, 1121 src, 3923 payload) … 20.6s  In the midst of the Saṃgha, when a monk reproves ano
+[59/74] ^5-26,^5-27  (2 blk, 1004 src, 3669 payload) … 15.6s  A great many bhikṣus reproach one another for their 
+[60/74] ^5-28,^5-29,^5-30  (3 blk, 639 src, 4143 payload) … 21.5s  For a monk who is diligent in the training of the Vi
+[61/74] ^5-31  (1 blk, 961 src, 3954 payload) … 13.2s  Regarding that, the thorough understanding of downfa
+[62/74] ^5-32,^5-33,^5-34  (3 blk, 1168 src, 4466 payload) … 25.0s  In brief, with respect to entities, there are two ty
+[63/74] ^5-35  (1 blk, 854 src, 4178 payload) … 20.4s  In that regard, the thorough knowledge of persons sh
+[64/74] ^5-36,^5-37  (2 blk, 1022 src, 4592 payload) … 21.6s  Regarding the classification of investigation: the p
+[65/74] ^5-38  (1 blk, 631 src, 2444 payload) … 10.2s  In that regard, whatever acquired substance is appro
+[66/74] ^5-39,^5-40  (2 blk, 1117 src, 4608 payload) … 15.6s  Regarding the acceptance of goods for the purpose of
+[67/74] ^5-41,^5-42,^5-43  (3 blk, 1182 src, 3625 payload) … 18.8s  What is the thorough understanding of harm?
+[68/74] ^5-44,^5-45,^5-46,^5-47  (4 blk, 781 src, 4390 payload) … 38.0s  Furthermore, there are others who, while other means
+[69/74] ^6-1  (1 blk, 255 src, 2835 payload) … 2.6s  There are five qualities of a monk who strives in th
+[70/74] ^6-2  (1 blk, 1034 src, 3738 payload) … 22.7s  In that regard, the perfection of ethical discipline
+[71/74] ^6-3  (1 blk, 679 src, 1746 payload) … 16.6s  The six roots of dispute should also be understood a
+[72/74] ^6-4,^6-5  (2 blk, 991 src, 3836 payload) … 13.7s  A monk may act with deceit and be of a nature that r
+[73/74] ^7-1,^7-2,^7-3,^7-4  (4 blk, 674 src, 4314 payload) … 12.9s  It should be understood that the correct application
+[74/74] ^a-1  (1 blk, 79 src, 2309 payload) … 9.8s  Translated, edited, and finalized by the chief edito
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDr_-en.md  (201/201 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDr_-en.jsonl
+calls  74 planned for 201 blocks; 201 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20
+note   75 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 5→4, ^1-9: 5→4, ^1-11: 6→5, ^1-12: 6→5, ^1-14: 3→1, ^1-27: 3→2, ^1-29: 4→3, ^1-35: 2→3, ^1-40: 2→3, ^1-43: 16→15 …
+
+===== 2026-12-19T20:59:39 --headings
+source     : 1-SOURCES/Text/As_3CDr_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 8.8s  The Compendium of Vinaya from the *Yogācārabhūmi*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDr_-en.md  (11 heading(s) translated this run)

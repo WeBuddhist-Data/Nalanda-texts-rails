@@ -1,0 +1,27 @@
+
+===== 2026-12-20T01:01:50 blocks
+source     : 1-SOURCES/Text/Na_3CAd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 5 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 142 src, 1284 payload) … 7.9s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1126 src, 2819 payload) … 14.8s  In the noble lady’s palace, the Acacia Forest, Tara 
+[3/5] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (6 blk, 1124 src, 4092 payload) … 8.9s  Your lovely lotus-face is as full as the moon;
+[4/5] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 839 src, 3673 payload) … 8.5s  I am unable to describe the Venerable One’s infinite
+[5/5] ^a-1  (1 blk, 50 src, 2431 payload) … 2.4s  This concludes the work composed by the master Ārya 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAd_-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAd_-en.jsonl
+calls  5 planned for 18 blocks; 18 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T01:02:32 --headings
+source     : 1-SOURCES/Text/Na_3CAd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 7.6s  A Praise to Tārā of the Acacia Forest (Khadiravaṇī T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAd_-en.md  (5 heading(s) translated this run)

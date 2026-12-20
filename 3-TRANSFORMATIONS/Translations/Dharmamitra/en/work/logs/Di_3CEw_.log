@@ -1,0 +1,42 @@
+
+===== 2026-12-19T23:52:52 blocks
+source     : 1-SOURCES/Text/Di_3CEw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 51 total, 0 already in ledger, 51 to do
+batching   : 20 calls for 51 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2  (2 blk, 138 src, 1287 payload) … 13.4s  In the Chinese language:
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1176 src, 2930 payload) … 7.8s  That which is capable of proving and capable of refu
+[3/20] ^1-8,^1-9,^1-10,^1-11  (4 blk, 968 src, 3648 payload) … 11.1s  Examples are also of two kinds: first, the example o
+[4/20] ^2-1,^2-2,^2-3  (3 blk, 1139 src, 4440 payload) … 8.7s  Even if one intends to establish something, if it is
+[5/20] ^2-4  (1 blk, 191 src, 3309 payload) … 6.4s  Because these various expressions are clear in their
+[6/20] ^3-1,^3-2  (2 blk, 714 src, 3499 payload) … 13.7s  Now, the fallacious reasons (*hetvābhāsa*) shall be 
+[7/20] ^3-3,^3-4  (2 blk, 748 src, 4008 payload) … 12.3s  There are six types of the inconclusive (*anaikāntik
+[8/20] ^3-5,^3-6  (2 blk, 1008 src, 4430 payload) … 11.3s  That which applies to one part of the similar class 
+[9/20] ^3-7,^3-8  (2 blk, 623 src, 2925 payload) … 8.9s  Engaging with only one side of both [the similar and
+[10/20] ^3-9  (1 blk, 1276 src, 3992 payload) … 10.6s  There are four types of contradictory reasons (*viru
+[11/20] ^3-10  (1 blk, 30 src, 1101 payload) … 2.3s  The explanation of fallacious reasons is complete.
+[12/20] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1076 src, 2492 payload) … 17.4s  Now, the pseudo-examples shall be discussed.
+[13/20] ^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (7 blk, 1160 src, 4307 payload) … 18.3s  An *anupanaya* (non-application) is when there is no
+[14/20] ^4-13  (1 blk, 106 src, 2311 payload) … 3.1s  Thus, the thesis, the logical reasons, and the examp
+[15/20] ^5-1,^5-2,^5-3  (3 blk, 683 src, 2859 payload) … 7.1s  Therefore, one should understand for oneself:
+[16/20] ^6-1,^6-2  (2 blk, 457 src, 3818 payload) … 3.8s  Conceptual cognitions are also pseudo-perceptions (*
+[17/20] ^7-1  (1 blk, 345 src, 3227 payload) … 4.3s  Then, if one correctly articulates the faults of the
+[18/20] ^8-1,^8-2,^8-3  (3 blk, 670 src, 4106 payload) … 4.3s  If one does not clearly state the faults of a proof,
+[19/20] ^a-1  (1 blk, 95 src, 3048 payload) … 4.6s  The treatise on valid cognition entitled *Nyāyaprave
+[20/20] ^a-2  (1 blk, 447 src, 2319 payload) … 8.9s  It was first translated from Sanskrit into Chinese b
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEw_-en.md  (51/51 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEw_-en.jsonl
+calls  20 planned for 51 blocks; 51 blocks translated
+note   16 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^3-1: 1→2, ^3-2: 1→10, ^3-3: 1→9, ^3-5: 1→4, ^3-7: 1→4, ^3-8: 1→2, ^3-9: 1→15, ^4-1: 1→7, ^4-2: 1→6 …
+
+===== 2026-12-19T23:55:50 --headings
+source     : 1-SOURCES/Text/Di_3CEw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 6.6s  The Treatise on Valid Cognition Entitled *Introducti
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEw_-en.md  (13 heading(s) translated this run)

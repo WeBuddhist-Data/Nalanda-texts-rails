@@ -1,0 +1,52 @@
+
+===== 2026-12-19T18:00:29 blocks
+source     : 1-SOURCES/Text/At_3CGP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 76 total, 0 already in ledger, 76 to do
+batching   : 30 calls for 76 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 170 src, 1316 payload) … 9.4s  In the language of India:
+[2/30] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1077 src, 2837 payload) … 21.4s  The glorious merit alone, which has conquered all st
+[3/30] ^1-8,^1-9,^1-10,^1-11,^1-12  (5 blk, 1088 src, 3332 payload) … 17.9s  To summarize, the bodhicitta
+[4/30] ^1-13,^1-14,^1-15,^1-16  (4 blk, 654 src, 3958 payload) … 14.0s  In this regard, this is one aspect of the cause, a b
+[5/30] ^2-1,^2-2  (2 blk, 885 src, 3626 payload) … 12.9s  Now, the meaning of the subsidiary sections will be 
+[6/30] ^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (6 blk, 1176 src, 4821 payload) … 23.4s  Regarding the term *torma*, it is because method and
+[7/30] ^2-9,^2-10  (2 blk, 1099 src, 3061 payload) … 12.5s  Following that, in an instant, one should bring the 
+[8/30] ^2-11,^2-12,^2-13  (3 blk, 887 src, 4217 payload) … 35.1s  Furthermore, in order to demonstrate the cause for t
+[9/30] ^2-14,^2-15  (2 blk, 789 src, 4363 payload) … 36.2s  Furthermore, in order to demonstrate the method of c
+[10/30] ^2-16  (1 blk, 859 src, 4319 payload) … 21.2s  Then, in order to teach the method of purification i
+[11/30] ^2-17,^2-18  (2 blk, 1150 src, 4650 payload) … 32.1s  To show the method for that, the passage beginning w
+[12/30] ^2-19,^2-20  (2 blk, 1054 src, 3020 payload) … 28.5s  Following that, in order to make the nectar itself e
+[13/30] ^2-21,^2-22  (2 blk, 854 src, 3826 payload) … 36.9s  Regarding the term *de la* (“therein”), it signifies
+[14/30] ^2-23,^2-24  (2 blk, 1018 src, 4666 payload) … 13.9s  “Three fingers” refers to the middle finger, the rin
+[15/30] ^2-25,^2-26  (2 blk, 887 src, 4696 payload) … 10.4s  Next, in order to teach the mantra for transforming 
+[16/30] ^2-27,^2-28,^2-29,^2-30  (4 blk, 605 src, 4082 payload) … 14.9s  Then, in order to teach the mantra that brings about
+[17/30] ^2-31  (1 blk, 756 src, 2397 payload) … 10.3s  Then, in order to show the complete dedication of th
+[18/30] ^2-32,^2-33  (2 blk, 1155 src, 4652 payload) … 19.2s  "All" means without exception; it refers to everyone
+[19/30] ^2-34  (1 blk, 569 src, 2987 payload) … 11.8s  Furthermore, what are these? They are the gift of th
+[20/30] ^2-35  (1 blk, 762 src, 3358 payload) … 13.1s  “Enjoyment” (*bhoga*) refers to the aforementioned [
+[21/30] ^2-36,^2-37,^2-38  (3 blk, 1080 src, 4094 payload) … 44.9s  Then, immediately following the performance of the d
+[22/30] ^2-39,^2-40,^2-41,^2-42  (4 blk, 1049 src, 3862 payload) … 55.9s  “Truth” (*satya*) refers to the unerring reality (*t
+[23/30] ^2-43,^2-44  (2 blk, 1087 src, 3532 payload) … 35.0s  "Blessing" (*adhiṣṭhāna*) refers to the power and ef
+[24/30] ^2-45  (1 blk, 642 src, 3656 payload) … 29.0s  If one asks from what they arise:
+[25/30] ^2-46,^2-47  (2 blk, 1183 src, 4326 payload) … 31.1s  Now, in order to demonstrate the enjoyment of the Dh
+[26/30] ^2-48  (1 blk, 779 src, 2969 payload) … 12.1s  The phrase "in brief" is used to present a summary o
+[27/30] ^2-49,^2-50  (2 blk, 888 src, 4173 payload) … 12.8s  Next, to demonstrate another distinction of the resu
+[28/30] ^2-51  (1 blk, 1185 src, 4650 payload) … 17.6s  Then, in order to show its result, the words "suffer
+[29/30] ^2-52,^2-53,^2-54,^2-55,^2-56,^2-57  (6 blk, 905 src, 2167 payload) … 19.2s  Furthermore, it is for the purpose of moistening the
+[30/30] ^a-1  (1 blk, 103 src, 2755 payload) … 11.3s  Composed and translated by the Indian preceptor Dīpa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGP-en.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGP-en.jsonl
+calls  30 planned for 76 blocks; 76 blocks translated
+note   37 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→2, ^1-2: 1→3, ^1-9: 1→2, ^1-11: 1→2, ^1-12: 1→5, ^2-2: 1→6, ^2-4: 1→2, ^2-8: 1→3, ^2-11: 1→10 …
+
+===== 2026-12-19T18:11:33 --headings
+source     : 1-SOURCES/Text/At_3CGP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.1s  The Ritual for Torma Offerings Entitled *Amṛtodbhava
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGP-en.md  (6 heading(s) translated this run)

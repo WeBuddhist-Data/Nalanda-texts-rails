@@ -1,0 +1,30 @@
+
+===== 2026-12-19T22:28:49 blocks
+source     : 1-SOURCES/Text/At_3CHy_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 33 total, 0 already in ledger, 33 to do
+batching   : 8 calls for 33 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 192 src, 1364 payload) … 14.0s  In the language of India:
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1117 src, 2946 payload) … 20.3s  Having prostrated to the Speaker of Truth,
+[3/8] ^1-11,^1-12,^1-13  (3 blk, 364 src, 2943 payload) … 12.9s  With the essence-mantras of the lords,
+[4/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 1027 src, 3389 payload) … 17.9s  As it has been stated, the specific details here are
+[5/8] ^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (7 blk, 1174 src, 3837 payload) … 20.1s  All are in the bodhisattva posture (*sattvaparyaṅka*
+[6/8] ^2-16  (1 blk, 87 src, 2556 payload) … 4.3s  By the merit of having written this,
+[7/8] ^a-1  (1 blk, 66 src, 2476 payload) … 8.6s  The mandala ritual composed by the master Dīpaṃkara 
+[8/8] ^a-2  (1 blk, 54 src, 2175 payload) … 3.8s  It was translated by that very paṇḍita and the trans
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHy_-en.md  (33/33 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHy_-en.jsonl
+calls  8 planned for 33 blocks; 33 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-9: 5→12
+
+===== 2026-12-19T22:30:31 --headings
+source     : 1-SOURCES/Text/At_3CHy_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 10.3s  The Ritual Manual for the Maṇḍala Entitled “The Comp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHy_-en.md  (7 heading(s) translated this run)

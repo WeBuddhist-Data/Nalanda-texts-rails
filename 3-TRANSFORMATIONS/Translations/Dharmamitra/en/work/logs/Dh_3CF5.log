@@ -1,0 +1,335 @@
+
+===== 2026-12-19T22:45:32 blocks
+source     : 1-SOURCES/Text/Dh_3CF5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1712 total, 0 already in ledger, 1712 to do
+batching   : 181 calls for 1712 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/181] ^I-1,^I-2,^I-3  (3 blk, 152 src, 1299 payload) … 2.8s  In the language of India:
+[2/181] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1104 src, 2910 payload) … 19.7s  To him who has completely cleared away the web of co
+[3/181] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1104 src, 3582 payload) … 15.1s  That which is an inference
+[4/181] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (10 blk, 1190 src, 3556 payload) … 18.8s  As an antidote to error,
+[5/181] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1080 src, 3440 payload) … 12.5s  Therefore, regarding the dissimilar example (*vipakṣ
+[6/181] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1104 src, 3507 payload) … 10.2s  ! marker split failed; retrying 9 blocks singly
+    ^1-37 … 6.4s  Because that which lacks a cause does not depend on 
+    ^1-38 … 5.9s  If the fire on the crown of Śakra’s head
+    ^1-39 … 1.4s  Just as smoke arises from that [fire],
+    ^1-40 … 6.1s  Through positive and negative concomitance,
+    ^1-41 … 2.1s  It does not arise without its own nature;
+    ^1-42 … 1.3s  Because all things, by their very nature,
+    ^1-43 … 4.8s  Therefore, whatever the object may be,
+    ^1-44 … 1.8s  Therefore, whatever specific quality is a phenomenon
+    ^1-45 … 5.8s  Therefore, although they appear to abide as distinct
+[7/181] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (10 blk, 1163 src, 3543 payload) … 15.2s  From seeing a similarity in form,
+[8/181] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65  (10 blk, 1142 src, 3645 payload) … 17.4s  Because they are related to the entity itself,
+[9/181] ^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74  (9 blk, 1079 src, 3451 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.0s  Desiring to understand that meaning,
+[10/181] ^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (9 blk, 1133 src, 3480 payload) … 15.2s  Therefore, this conceptualization that grasps
+[11/181] ^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93  (10 blk, 1142 src, 3662 payload) … 18.9s  Although they are alike in being errors, [this one] 
+[12/181] ^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102  (9 blk, 1128 src, 3640 payload) … 20.1s  Its essence is excluded from everything else.
+[13/181] ^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112  (10 blk, 1182 src, 3536 payload) … 13.6s  If one is always cognizing only those [particulars],
+[14/181] ^1-113,^1-114,^1-115,^1-116,^1-117,^1-118,^1-119,^1-120,^1-121  (9 blk, 1085 src, 3344 payload) … 19.1s  Furthermore, it is devoid of that which does not pos
+[15/181] ^1-122,^1-123,^1-124,^1-125,^1-126,^1-127,^1-128,^1-129  (8 blk, 1126 src, 3395 payload) … 12.2s  Regarding the cognition known as "realizing one":
+[16/181] ^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138  (9 blk, 1044 src, 3521 payload) … 14.4s  Otherwise, the exclusion of an entity
+[17/181] ^1-139,^1-140,^1-141,^1-142,^1-143,^1-144,^1-145,^1-146,^1-147,^1-148  (10 blk, 1052 src, 3558 payload) … 8.8s  In order to fully demonstrate its result:
+[18/181] ^1-149,^1-150,^1-151,^1-152,^1-153,^1-154,^1-155,^1-156,^1-157,^1-158  (10 blk, 1118 src, 3438 payload) … 16.0s  Through analysis, it is shown to be illogical
+[19/181] ^1-159,^1-160,^1-161,^1-162,^1-163,^1-164,^1-165,^1-166,^1-167,^1-168  (10 blk, 1184 src, 3347 payload) … 13.0s  If the genus (*jāti*) exists in all [individuals],
+[20/181] ^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175,^1-176,^1-177  (9 blk, 1112 src, 3412 payload) … 22.2s  Cooperative conditions would be purposeless.
+[21/181] ^1-178,^1-179,^1-180,^1-181,^1-182,^1-183,^1-184,^1-185  (8 blk, 1099 src, 3468 payload) … 31.5s  Even if they are distinct, by the very nature of thi
+[22/181] ^1-186,^1-187,^1-188,^1-189,^1-190,^1-191,^1-192,^1-193,^1-194,^1-195  (10 blk, 1110 src, 3693 payload) … 24.3s  ! marker split failed; retrying 10 blocks singly
+    ^1-186 … 16.5s  If that by which a distinction is established were i
+    ^1-187 … 2.6s  The cognition and the sound would not be distinct.
+    ^1-188 … 3.1s  The very expression of the essence is the object of 
+    ^1-189 … 7.9s  Whether dependent upon the particularities of a natu
+    ^1-190 … 1.4s  If the reason itself possesses an intrinsic nature,
+    ^1-191 … 5.0s  In particular, the absence of positive concomitance 
+    ^1-192 … 18.2s  If [the reason] were established merely as a particu
+    ^1-193 … 2.6s  If the qualification is taken as the probandum here,
+    ^1-194 … 2.1s  When establishing mere existence
+    ^1-195 … 2.3s  That which is unestablished possesses no existent pr
+[23/181] ^1-196,^1-197,^1-198,^1-199,^1-200,^1-201,^1-202,^1-203,^1-204  (9 blk, 1116 src, 3646 payload) … 33.4s  In that regard, the ascertainment of the intrinsic n
+[24/181] ^1-205,^1-206,^1-207,^1-208,^1-209,^1-210,^1-211,^1-212,^1-213  (9 blk, 1168 src, 3724 payload) … 34.6s  ! marker split failed; retrying 9 blocks singly
+    ^1-205 … 2.4s  If the cause is not known,
+    ^1-206 … 5.1s  If, by some logical reason,
+    ^1-207 … 10.1s  Even if a contradictory entity were to exist,
+    ^1-208 … 2.9s  Arising from beginningless habitual tendencies,
+    ^1-209 … 5.2s  That [entity] lacks a substantial cause (*upādāna*);
+    ^1-210 … 3.9s  Since the ultimate is of a singular nature,
+    ^1-211 … 2.5s  Furthermore, because even some words would not posse
+    ^1-212 … 4.1s  In establishing a proof that denies the literal mean
+    ^1-213 … 5.1s  Those who do not deny the meaning of words
+[25/181] ^1-214,^1-215,^1-216,^1-217,^1-218,^1-219,^1-220,^1-221,^1-222  (9 blk, 1188 src, 3650 payload) … 16.7s  That which is incapable of performing a function—
+[26/181] ^1-223,^1-224,^1-225,^1-226,^1-227,^1-228,^1-229,^1-230,^1-231  (9 blk, 1059 src, 3434 payload) … 24.2s  All things that depend on decrease or excellence
+[27/181] ^1-232,^1-233,^1-234,^1-235,^1-236,^1-237,^1-238,^1-239  (8 blk, 1108 src, 3391 payload) … 20.7s  If there were a manifest connection with multiple me
+[28/181] ^1-240,^1-241,^1-242,^1-243,^1-244,^1-245,^1-246,^1-247,^1-248  (9 blk, 1171 src, 3804 payload) … 26.3s  If an existent substance depended on another,
+[29/181] ^1-249,^1-250,^1-251,^1-252,^1-253,^1-254,^1-255,^1-256,^1-257,^1-258  (10 blk, 928 src, 3195 payload) … 10.6s  Since the letters are no different from others,
+[30/181] ^1-259,^1-260,^1-261,^1-262,^1-263,^1-264,^1-265,^1-266,^1-267,^1-268  (10 blk, 894 src, 2962 payload) … 10.4s  If the sense faculties are well-prepared,
+[31/181] ^1-269,^1-270,^1-271,^1-272,^1-273,^1-274,^1-275,^1-276,^1-277,^1-278  (10 blk, 937 src, 3042 payload) … 16.3s  Since the established object is known by itself,
+[32/181] ^1-279,^1-280,^1-281,^1-282,^1-283,^1-284,^1-285,^1-286,^1-287  (9 blk, 1099 src, 3001 payload) … 10.6s  If things distinct from fire were to arise,
+[33/181] ^1-288,^1-289,^1-290,^1-291,^1-292,^1-293,^1-294,^1-295,^1-296  (9 blk, 1167 src, 3321 payload) … 26.6s  That which is said to be "non-existent"
+[34/181] ^1-297,^1-298,^1-299,^1-300,^1-301,^1-302,^1-303,^1-304,^1-305,^1-306  (10 blk, 1123 src, 3462 payload) … 13.5s  Even if the reason (*hetu*) is not explicitly stated
+[35/181] ^1-307,^1-308,^1-309,^1-310,^1-311,^1-312,^1-313,^1-314,^1-315  (9 blk, 1098 src, 3320 payload) … 20.3s  If that cognition is clear, and if that [clarity] is
+[36/181] ^1-316,^1-317,^1-318,^1-319,^1-320,^1-321,^1-322,^1-323  (8 blk, 1127 src, 3698 payload) … 13.3s  Furthermore, the sequence of syllables
+[37/181] ^1-324,^1-325,^1-326,^1-327,^1-328,^1-329,^1-330,^1-331,^1-332  (9 blk, 1085 src, 3856 payload) … 17.1s  Whose words are non-deceptive by virtue of being aut
+[38/181] ^1-333,^1-334,^1-335,^1-336,^1-337,^1-338,^1-339,^1-340,^1-341,^1-342  (10 blk, 918 src, 3256 payload) … 17.5s  For those who have not perceived the determinants,
+[39/181] ^1-343,^1-344,^1-345,^1-346,^1-347,^1-348,^1-349,^1-350,^1-351,^1-352  (10 blk, 1163 src, 3506 payload) … 12.0s  Because they are similar in taste and identical in e
+[40/181] ^1-353,^1-354  (2 blk, 162 src, 2211 payload) … 8.6s  To claim that one undertakes ascetic austerities in 
+[41/181] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1104 src, 3199 payload) … 9.4s  Valid cognition (*pramāṇa*) is a non-deceptive aware
+[42/181] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 1119 src, 3290 payload) … 18.8s  Whether it be staying, moving, the distinction of sh
+[43/181] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (10 blk, 1103 src, 3548 payload) … 19.4s  Even if the word is not established, if the entity i
+[44/181] ^2-30,^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39  (10 blk, 962 src, 3334 payload) … 8.5s  Since individual atoms lack capacity,
+[45/181] ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48,^2-49  (10 blk, 1126 src, 3019 payload) … 8.7s  Because the non-existent basis has been refuted:
+[46/181] ^2-50,^2-51,^2-52,^2-53,^2-54,^2-55,^2-56,^2-57,^2-58,^2-59  (10 blk, 1052 src, 2895 payload) … 14.0s  Each preceding moment
+[47/181] ^2-60,^2-61,^2-62,^2-63,^2-64,^2-65,^2-66,^2-67,^2-68,^2-69  (10 blk, 1051 src, 2986 payload) … 13.2s  ! marker split failed; retrying 10 blocks singly
+    ^2-60 … 2.3s  From the decrease of those objects,
+    ^2-61 … 7.2s  Other projecting factors for [the state of] abiding
+    ^2-62 … 1.3s  If, like a wick and so forth,
+    ^2-63 … 1.9s  When the faults have been diminished by death,
+    ^2-64 … 6.7s  If it is argued that even though the fire is extingu
+    ^2-65 … 3.6s  It is not so, because there is the *poṣadha* (restor
+    ^2-66 … 2.0s  Some [causes] produce [an effect] such that it does 
+    ^2-67 … 5.1s  Even if small at first, it does not turn back.
+    ^2-68 … 2.6s  Is it because a healer is difficult to find,
+    ^2-69 … 8.0s  Without the transformation of the appropriated [caus
+[48/181] ^2-70,^2-71,^2-72,^2-73,^2-74,^2-75,^2-76,^2-77,^2-78,^2-79  (10 blk, 1113 src, 3896 payload) … 16.3s  If a thing undergoes transformation,
+[49/181] ^2-80,^2-81,^2-82,^2-83,^2-84,^2-85,^2-86,^2-87,^2-88  (9 blk, 1108 src, 3259 payload) … 21.1s  If an entity perishes due to something else,
+[50/181] ^2-89,^2-90,^2-91,^2-92,^2-93,^2-94,^2-95,^2-96,^2-97,^2-98  (10 blk, 1050 src, 3504 payload) … 14.4s  Just as, by relying upon the mind,
+[51/181] ^2-99,^2-100,^2-101,^2-102,^2-103,^2-104,^2-105,^2-106,^2-107,^2-108  (10 blk, 1115 src, 3414 payload) … 9.5s  By this, the absence of obscuring factors and the li
+[52/181] ^2-109,^2-110,^2-111,^2-112,^2-113,^2-114,^2-115,^2-116,^2-117,^2-118  (10 blk, 1054 src, 3553 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.3s  By means of words that express a functional entity (
+[53/181] ^2-119,^2-120,^2-121,^2-122,^2-123,^2-124,^2-125,^2-126,^2-127,^2-128  (10 blk, 1035 src, 3062 payload) … 13.8s  Even in a single breath, there are multiple objects.
+[54/181] ^2-129,^2-130,^2-131,^2-132,^2-133,^2-134,^2-135,^2-136,^2-137  (9 blk, 1067 src, 3424 payload) … 18.8s  If the body ceases,
+[55/181] ^2-138,^2-139,^2-140,^2-141,^2-142,^2-143,^2-144,^2-145,^2-146,^2-147  (10 blk, 1036 src, 3786 payload) … 21.3s  Even if a distinction increases, it is not the natur
+[56/181] ^2-148,^2-149,^2-150,^2-151,^2-152,^2-153,^2-154,^2-155,^2-156  (9 blk, 1067 src, 3264 payload) … 13.2s  Out of compassion, in order to eliminate suffering,
+[57/181] ^2-157,^2-158,^2-159,^2-160,^2-161,^2-162,^2-163,^2-164,^2-165  (9 blk, 1126 src, 3442 payload) … 13.5s  Birth and defects are explained as being subject to 
+[58/181] ^2-166,^2-167,^2-168,^2-169,^2-170,^2-171,^2-172,^2-173,^2-174,^2-175  (10 blk, 1122 src, 3611 payload) … 13.8s  If you argue that there is no fault, just as in the 
+[59/181] ^2-176,^2-177,^2-178,^2-179,^2-180,^2-181,^2-182,^2-183,^2-184,^2-185  (10 blk, 1093 src, 3653 payload) … 12.5s  Since the engagement of desire and so forth
+[60/181] ^2-186,^2-187,^2-188,^2-189,^2-190,^2-191,^2-192,^2-193,^2-194,^2-195  (10 blk, 815 src, 2916 payload) … 6.3s  Even if the cause is analyzed a hundred times,
+[61/181] ^2-196,^2-197,^2-198,^2-199,^2-200,^2-201,^2-202,^2-203,^2-204,^2-205  (10 blk, 1160 src, 3610 payload) … 7.8s  Whatever qualities belong to another,
+[62/181] ^2-206,^2-207,^2-208,^2-209,^2-210,^2-211,^2-212,^2-213,^2-214  (9 blk, 1097 src, 3338 payload) … 11.8s  That [existence] also exists in those [beings].
+[63/181] ^2-215,^2-216,^2-217,^2-218,^2-219,^2-220,^2-221,^2-222,^2-223,^2-224  (10 blk, 1168 src, 3545 payload) … 11.5s  If it is argued that there is no liberation because 
+[64/181] ^2-225,^2-226,^2-227,^2-228,^2-229,^2-230,^2-231,^2-232  (8 blk, 1089 src, 3621 payload) … 15.3s  When one desires, "May I not become happy or suffer,
+[65/181] ^2-233,^2-234,^2-235,^2-236,^2-237,^2-238,^2-239,^2-240,^2-241  (9 blk, 1113 src, 3513 payload) … 16.2s  Even if they possess the capacity to cause harm,
+[66/181] ^2-242,^2-243,^2-244,^2-245,^2-246,^2-247,^2-248,^2-249,^2-250,^2-251  (10 blk, 1115 src, 3509 payload) … 13.6s  Seeing qualities, one craves them completely.
+[67/181] ^2-252,^2-253,^2-254,^2-255,^2-256,^2-257,^2-258,^2-259,^2-260,^2-261  (10 blk, 819 src, 3178 payload) … 25.9s  ! marker split failed; retrying 10 blocks singly
+    ^2-252 … 4.5s  When the senses and so forth are grasped
+    ^2-253 … 8.3s  Regarding the hair and so forth shed from the body,
+    ^2-254 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+64.0s  In that regard, through the connection of aggregatio
+    ^2-255 … 1.1s  Even if there is no aggregation and so forth,
+    ^2-256 … 5.8s  Because it produces suffering, it is like a finger;
+    ^2-257 … 10.6s  In one respect, it is not suffering.
+    ^2-258 … 3.5s  For the most part, it is like food mixed with poison
+    ^2-259 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+94.7s  Through craving for exceptional pleasure,
+    ^2-260 … 1.6s  Through attachment to an inconceivable self, one eng
+    ^2-261 … 1.4s  When women are not found,
+[68/181] ^2-262,^2-263,^2-264,^2-265,^2-266,^2-267,^2-268,^2-269,^2-270,^2-271  (10 blk, 1148 src, 3075 payload) … 13.8s  Whatever is the self,
+[69/181] ^2-272,^2-273,^2-274,^2-275,^2-276,^2-277,^2-278,^2-279,^2-280,^2-281  (10 blk, 991 src, 3416 payload) … 16.1s  Attachment arising from seeing qualities
+[70/181] ^2-282,^2-283,^2-284,^2-285,^2-286,^2-287,^2-288,^2-289,^2-290,^2-291  (10 blk, 868 src, 3258 payload) … 11.4s  Because of having abandoned what is to be accepted a
+[71/181] ^2-292,^2-293,^2-294,^2-295,^2-296,^2-297,^2-298,^2-299,^2-300,^2-301  (10 blk, 1119 src, 3508 payload) … 13.0s  Regarding the ritual for establishing the seed-sylla
+[72/181] ^2-302,^2-303,^2-304,^2-305,^2-306,^2-307,^2-308,^2-309,^2-310,^2-311  (10 blk, 979 src, 3431 payload) … 19.0s  Because that which is permanent is independent,
+[73/181] ^2-312,^2-313,^2-314,^2-315,^2-316,^2-317,^2-318,^2-319,^2-320,^2-321  (10 blk, 864 src, 3149 payload) … 16.4s  ! marker split failed; retrying 10 blocks singly
+    ^2-312 … 13.5s  Therefore, by means of that inference, [it is clear 
+    ^2-313 … 5.0s  The result produced by those [causes] in various way
+    ^2-314 … 1.8s  Regarding the experience of the result:
+    ^2-315 … 11.2s  One will abandon everything without afflictions.
+    ^2-316 … 1.3s  The capacities do not become mixed and so forth; the
+    ^2-317 … 1.6s  In order to destroy the fault of the desire to arise
+    ^2-318 … 6.9s  Faults do not arise from karma itself;
+    ^2-319 … 6.6s  Without erroneous conceptualization,
+    ^2-320 … 1.8s  From protection, reality, and stability,
+    ^2-321 … 12.7s  Because he surpasses even those beyond training,
+[74/181] ^2-322,^2-323,^2-324,^2-325,^2-326,^2-327  (6 blk, 637 src, 2814 payload) … 8.9s  Out of that, it is compassion; for the sake of other
+[75/181] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 978 src, 3363 payload) … 10.3s  Because there are two objects of comprehension, ther
+[76/181] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (10 blk, 673 src, 2644 payload) … 4.8s  It has the universal as its object of engagement,
+[77/181] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (10 blk, 945 src, 3146 payload) … 12.8s  Even if it is asserted [to be the self], it is not d
+[78/181] ^3-31,^3-32,^3-33,^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40  (10 blk, 1089 src, 3397 payload) … 15.9s  Whether it possesses power or is powerless,
+[79/181] ^3-41,^3-42,^3-43,^3-44,^3-45,^3-46,^3-47,^3-48,^3-49,^3-50  (10 blk, 1077 src, 3361 payload) … 22.8s  Because a universal is seen as a universal
+[80/181] ^3-51,^3-52,^3-53,^3-54,^3-55,^3-56,^3-57,^3-58,^3-59,^3-60  (10 blk, 1091 src, 3209 payload) … 18.1s  Because it apprehends only the generality,
+[81/181] ^3-61,^3-62,^3-63,^3-64,^3-65,^3-66,^3-67,^3-68,^3-69,^3-70  (10 blk, 883 src, 2967 payload) … 19.2s  Those classes of things that appear as bodies
+[82/181] ^3-71,^3-72,^3-73,^3-74,^3-75,^3-76,^3-77,^3-78,^3-79,^3-80  (10 blk, 924 src, 3205 payload) … 13.4s  Because the intention is never deceptive,
+[83/181] ^3-81,^3-82,^3-83,^3-84,^3-85,^3-86,^3-87,^3-88,^3-89,^3-90  (10 blk, 714 src, 2908 payload) … 26.2s  Therefore, because the objects of comprehension are 
+[84/181] ^3-91,^3-92,^3-93,^3-94,^3-95,^3-96,^3-97,^3-98,^3-99,^3-100  (10 blk, 812 src, 3031 payload) … 18.9s  If it is argued that in some cases [cognition] is un
+[85/181] ^3-101,^3-102,^3-103,^3-104,^3-105,^3-106,^3-107,^3-108,^3-109,^3-110  (10 blk, 982 src, 3162 payload) … 17.0s  If the object of comprehension (*prameya*) were alre
+[86/181] ^3-111,^3-112,^3-113,^3-114,^3-115,^3-116,^3-117,^3-118,^3-119,^3-120  (10 blk, 990 src, 3445 payload) … 9.8s  Therefore, regarding the object to be realized,
+[87/181] ^3-121,^3-122,^3-123,^3-124,^3-125,^3-126,^3-127,^3-128,^3-129,^3-130  (10 blk, 1032 src, 3289 payload) … 14.9s  Because there is no establishment of a contradiction
+[88/181] ^3-131,^3-132,^3-133,^3-134,^3-135,^3-136,^3-137,^3-138,^3-139,^3-140  (10 blk, 877 src, 3273 payload) … 18.8s  In this system, it is held that the apprehension
+[89/181] ^3-141,^3-142,^3-143,^3-144,^3-145,^3-146,^3-147,^3-148,^3-149,^3-150  (10 blk, 742 src, 2800 payload) … 12.9s  By way of exclusion (*vyāvṛtti*) from everything,
+[90/181] ^3-151,^3-152,^3-153,^3-154,^3-155,^3-156,^3-157,^3-158,^3-159,^3-160  (10 blk, 981 src, 3070 payload) … 20.0s  Because there is no connection, by that [reasoning],
+[91/181] ^3-161,^3-162,^3-163,^3-164,^3-165,^3-166,^3-167,^3-168,^3-169,^3-170  (10 blk, 879 src, 3029 payload) … 9.7s  The wise understand that attachment
+[92/181] ^3-171,^3-172,^3-173,^3-174,^3-175,^3-176,^3-177,^3-178,^3-179,^3-180  (10 blk, 962 src, 2813 payload) … 12.1s  Regarding the relation expressed as "this belongs to
+[93/181] ^3-181,^3-182,^3-183,^3-184,^3-185,^3-186,^3-187,^3-188,^3-189,^3-190  (10 blk, 875 src, 2853 payload) … 13.3s  Because that [cognition] which reaches the limit of 
+[94/181] ^3-191,^3-192,^3-193,^3-194,^3-195,^3-196,^3-197,^3-198,^3-199,^3-200  (10 blk, 1000 src, 2975 payload) … 16.3s  Whatever establishes [the object] for the childish,
+[95/181] ^3-201,^3-202,^3-203,^3-204,^3-205,^3-206,^3-207,^3-208,^3-209,^3-210  (10 blk, 1125 src, 3330 payload) … 12.0s  Some superimpose a cause,
+[96/181] ^3-211,^3-212,^3-213,^3-214,^3-215,^3-216,^3-217,^3-218,^3-219,^3-220  (10 blk, 1112 src, 3571 payload) … 18.8s  Even though they are distinct, by means of the actua
+[97/181] ^3-221,^3-222,^3-223,^3-224,^3-225,^3-226,^3-227,^3-228,^3-229,^3-230  (10 blk, 1110 src, 3653 payload) … 12.6s  Cognition is projected by words as being determined;
+[98/181] ^3-231,^3-232,^3-233,^3-234,^3-235,^3-236,^3-237,^3-238,^3-239,^3-240  (10 blk, 1103 src, 3549 payload) … 9.8s  One would have to remember the past;
+[99/181] ^3-241,^3-242,^3-243,^3-244,^3-245,^3-246,^3-247,^3-248,^3-249,^3-250  (10 blk, 861 src, 3374 payload) … 15.7s  If the two are causes in succession,
+[100/181] ^3-251,^3-252,^3-253,^3-254,^3-255,^3-256,^3-257,^3-258,^3-259,^3-260  (10 blk, 839 src, 3083 payload) … 15.1s  Because they are directly connected to other objects
+[101/181] ^3-261,^3-262,^3-263,^3-264,^3-265,^3-266,^3-267,^3-268,^3-269,^3-270  (10 blk, 935 src, 3101 payload) … 15.5s  The differentiation of blue and so forth
+[102/181] ^3-271,^3-272,^3-273,^3-274,^3-275,^3-276,^3-277,^3-278,^3-279,^3-280  (10 blk, 829 src, 3131 payload) … 19.0s  To whatever extent one contemplates an object,
+[103/181] ^3-281,^3-282,^3-283,^3-284,^3-285,^3-286,^3-287,^3-288,^3-289,^3-290  (10 blk, 1150 src, 3451 payload) … 12.7s  Through the distinctions of the aggregates and so fo
+[104/181] ^3-291,^3-292,^3-293,^3-294,^3-295,^3-296,^3-297,^3-298,^3-299,^3-300  (10 blk, 1144 src, 3323 payload) … 12.5s  Without seeing the dewlap and so forth,
+[105/181] ^3-301,^3-302,^3-303,^3-304,^3-305,^3-306,^3-307,^3-308,^3-309  (9 blk, 1091 src, 3411 payload) … 13.7s  The supports of the mind are various and distinct.
+[106/181] ^3-310,^3-311,^3-312,^3-313,^3-314,^3-315,^3-316,^3-317,^3-318,^3-319  (10 blk, 985 src, 3394 payload) … 24.2s  Dependent upon an object that conforms to its own na
+[107/181] ^3-320,^3-321,^3-322,^3-323,^3-324,^3-325,^3-326,^3-327,^3-328,^3-329  (10 blk, 994 src, 3155 payload) … 11.4s  When the sense faculties are intact,
+[108/181] ^3-330,^3-331,^3-332,^3-333,^3-334,^3-335,^3-336,^3-337,^3-338,^3-339  (10 blk, 970 src, 3128 payload) … 7.8s  If pleasure and so forth were experienced
+[109/181] ^3-340,^3-341,^3-342,^3-343,^3-344,^3-345,^3-346,^3-347,^3-348,^3-349  (10 blk, 914 src, 3021 payload) … 13.9s  ! marker split failed; retrying 10 blocks singly
+    ^3-340 … 4.4s  Therefore, it is explained that the object is experi
+    ^3-341 … 1.1s  Some [assert] that pleasure and so forth exist exter
+    ^3-342 … 1.3s  Those who assert [the existence of] external objects
+    ^3-343 … 3.9s  How can that which is apprehended by a mind to which
+    ^3-344 … 4.2s  If joy and intense anguish are present in the mind,
+    ^3-345 … 7.3s  If the types [of consciousness] were distinct,
+    ^3-346 … 2.6s  By this, cause and effect are refuted.
+    ^3-347 … 6.6s  Therefore, that is indeed the internal itself.
+    ^3-348 … 2.2s  Because it is the very object of experience, it is t
+    ^3-349 … 2.1s  That whose nature is not experienced,
+[110/181] ^3-350,^3-351,^3-352,^3-353,^3-354,^3-355,^3-356,^3-357,^3-358,^3-359  (10 blk, 1022 src, 2807 payload) … 22.0s  If that [object] is not of the same nature [as the c
+[111/181] ^3-360,^3-361,^3-362,^3-363,^3-364,^3-365,^3-366,^3-367,^3-368,^3-369  (10 blk, 1042 src, 3265 payload) … 9.4s  Even in a dream, that memory
+[112/181] ^3-370,^3-371,^3-372,^3-373,^3-374,^3-375,^3-376,^3-377,^3-378  (9 blk, 1101 src, 3392 payload) … 16.2s  ! marker split failed; retrying 9 blocks singly
+    ^3-370 … 3.4s  Thus, when experience is devoid of mindfulness,
+    ^3-371 … 9.8s  Here, the fourth [point] is the exception:
+    ^3-372 … 4.2s  Furthermore, some claim that it is "mental"; however
+    ^3-373 … 5.7s  If [the object] were the cause through a causal chai
+    ^3-374 … 5.7s  Whatever the basis for the faculties may be,
+    ^3-375 … 4.8s  Here too, just like the delusion of a snake and so f
+    ^3-376 … 7.5s  Likewise, in the mental continuum of another,
+    ^3-377 … 1.8s  Whether one is asleep or awake,
+    ^3-378 … 6.0s  Therefore, even though it is non-conceptual,
+[113/181] ^3-379,^3-380,^3-381,^3-382,^3-383,^3-384,^3-385,^3-386,^3-387,^3-388  (10 blk, 950 src, 3337 payload) … 10.7s  It is said that [cognition] "accomplishes the activi
+[114/181] ^3-389,^3-390,^3-391,^3-392,^3-393,^3-394,^3-395,^3-396,^3-397,^3-398  (10 blk, 1044 src, 3133 payload) … 9.8s  For example, because an effect arises
+[115/181] ^3-399,^3-400,^3-401,^3-402,^3-403,^3-404,^3-405,^3-406,^3-407,^3-408  (10 blk, 790 src, 3160 payload) … 8.1s  It does not arise from the conditioned, for its own 
+[116/181] ^3-409,^3-410,^3-411,^3-412,^3-413,^3-414,^3-415,^3-416,^3-417,^3-418  (10 blk, 1007 src, 3089 payload) … 13.9s  Regarding the statements, "This is seen" or "This is
+[117/181] ^3-419,^3-420,^3-421,^3-422,^3-423,^3-424,^3-425,^3-426,^3-427,^3-428  (10 blk, 1132 src, 3256 payload) … 20.1s  Therefore, since there is no cognition of another,
+[118/181] ^3-429,^3-430,^3-431,^3-432,^3-433,^3-434,^3-435,^3-436,^3-437,^3-438  (10 blk, 976 src, 3386 payload) … 16.0s  Even if [the two] are admitted,
+[119/181] ^3-439,^3-440,^3-441,^3-442,^3-443,^3-444,^3-445,^3-446,^3-447,^3-448  (10 blk, 1082 src, 3288 payload) … 15.9s  Therefore, the objects are not distinct.
+[120/181] ^3-449,^3-450,^3-451,^3-452,^3-453,^3-454,^3-455,^3-456,^3-457,^3-458  (10 blk, 1183 src, 3280 payload) … 14.9s  When any entity is thoroughly analyzed,
+[121/181] ^3-459,^3-460,^3-461,^3-462,^3-463,^3-464,^3-465,^3-466,^3-467,^3-468  (10 blk, 989 src, 3333 payload) … 22.6s  Although other things and objects are equal in being
+[122/181] ^3-469,^3-470,^3-471,^3-472,^3-473,^3-474,^3-475,^3-476,^3-477,^3-478  (10 blk, 1085 src, 3168 payload) … 15.1s  If, due to similarity, they were one,
+[123/181] ^3-479,^3-480,^3-481,^3-482,^3-483,^3-484,^3-485,^3-486,^3-487,^3-488  (10 blk, 1079 src, 3423 payload) … 25.1s  Otherwise, the first [cognition] would be unique.
+[124/181] ^3-489,^3-490,^3-491,^3-492,^3-493,^3-494,^3-495,^3-496,^3-497,^3-498  (10 blk, 1077 src, 3384 payload) … 12.2s  In that regard, the cognition in which smoke appears
+[125/181] ^3-499,^3-500,^3-501,^3-502,^3-503,^3-504,^3-505,^3-506,^3-507,^3-508  (10 blk, 820 src, 2862 payload) … 20.4s  For one whose clear eyes have been purified of catar
+[126/181] ^3-509,^3-510,^3-511,^3-512,^3-513,^3-514,^3-515,^3-516,^3-517,^3-518  (10 blk, 984 src, 3267 payload) … 16.6s  Why is that appearance not clear?
+[127/181] ^3-519,^3-520,^3-521,^3-522,^3-523,^3-524,^3-525,^3-526,^3-527,^3-528  (10 blk, 998 src, 3044 payload) … 11.8s  Regarding the other meaning of "coemergent" (*sahaja
+[128/181] ^3-529,^3-530,^3-531,^3-532,^3-533,^3-534,^3-535,^3-536,^3-537,^3-538  (10 blk, 971 src, 3108 payload) … 18.6s  Cognition possessing the appearance of an object
+[129/181] ^3-539,^3-540,^3-541,^3-542,^3-543,^3-544,^3-545,^3-546,^3-547,^3-548  (10 blk, 976 src, 3372 payload) … 11.2s  Just as blue and so forth are asserted to be experie
+[130/181] ^3-549,^3-550,^3-551,^3-552,^3-553,^3-554,^3-555,^3-556,^3-557,^3-558  (10 blk, 1061 src, 3473 payload) … 11.8s  If it does not cognize its own entity,
+[131/181] ^3-559,^3-560,^3-561,^3-562,^3-563,^3-564,^3-565,^3-566,^3-567,^3-568  (10 blk, 876 src, 3305 payload) … 8.1s  That which is not grasped is not even the slightest 
+[132/181] ^3-569,^3-570,^3-571,^3-572,^3-573,^3-574,^3-575,^3-576,^3-577,^3-578  (10 blk, 791 src, 2900 payload) … 8.9s  Therefore, for all cognitions,
+[133/181] ^3-579,^3-580,^3-581,^3-582,^3-583,^3-584,^3-585,^3-586,^3-587,^3-588  (10 blk, 907 src, 3164 payload) … 10.1s  Furthermore, is it known or unknown?
+[134/181] ^3-589,^3-590,^3-591,^3-592,^3-593,^3-594,^3-595,^3-596,^3-597,^3-598  (10 blk, 747 src, 3036 payload) … 5.9s  How could signs of realization
+[135/181] ^3-599,^3-600,^3-601,^3-602,^3-603,^3-604,^3-605,^3-606,^3-607,^3-608  (10 blk, 954 src, 3152 payload) … 9.9s  If one asserts that the mind perceives the mind,
+[136/181] ^3-609,^3-610,^3-611,^3-612,^3-613,^3-614,^3-615,^3-616,^3-617,^3-618  (10 blk, 1039 src, 3102 payload) … 16.7s  Because [sounds] are perceived out of order,
+[137/181] ^3-619,^3-620,^3-621,^3-622,^3-623,^3-624,^3-625,^3-626,^3-627,^3-628  (10 blk, 1007 src, 3258 payload) … 12.4s  Since the mind also lasts for only a single moment,
+[138/181] ^3-629,^3-630,^3-631,^3-632,^3-633,^3-634,^3-635,^3-636,^3-637  (9 blk, 1093 src, 3181 payload) … 19.0s  Since there is a vivid appearance, how could such a 
+[139/181] ^3-638,^3-639,^3-640,^3-641,^3-642,^3-643,^3-644,^3-645,^3-646,^3-647  (10 blk, 1081 src, 3462 payload) … 18.8s  Regarding that which possesses the characteristic of
+[140/181] ^3-648,^3-649,^3-650,^3-651,^3-652,^3-653,^3-654,^3-655,^3-656,^3-657  (10 blk, 848 src, 3389 payload) … 10.4s  Dependence is thoroughly established.
+[141/181] ^3-658,^3-659,^3-660,^3-661,^3-662,^3-663,^3-664,^3-665,^3-666,^3-667  (10 blk, 1061 src, 3415 payload) … 17.3s  Apart from the definition of the apprehended (*grāhy
+[142/181] ^3-668,^3-669,^3-670,^3-671  (4 blk, 444 src, 2859 payload) … 7.5s  If, when shifting to another object,
+[143/181] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (10 blk, 1095 src, 3486 payload) … 8.4s  Because it is intended to be shown to others,
+[144/181] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20  (10 blk, 894 src, 3285 payload) … 17.8s  Knowledge of existence is dependent.
+[145/181] ^4-21,^4-22,^4-23,^4-24,^4-25,^4-26,^4-27,^4-28,^4-29,^4-30  (10 blk, 1110 src, 3538 payload) … 20.6s  By the mere statement of the *sādhya* (that which is
+[146/181] ^4-31,^4-32,^4-33,^4-34,^4-35,^4-36,^4-37,^4-38,^4-39  (9 blk, 1115 src, 3561 payload) … 22.0s  If stating the established [probandum] is for the sa
+[147/181] ^4-40,^4-41,^4-42,^4-43,^4-44,^4-45,^4-46,^4-47,^4-48,^4-49  (10 blk, 997 src, 3425 payload) … 8.5s  Because that very [entity] has no other referent,
+[148/181] ^4-50,^4-51,^4-52,^4-53,^4-54,^4-55,^4-56,^4-57,^4-58,^4-59  (10 blk, 1019 src, 3381 payload) … 14.0s  If, because one accepts a treatise,
+[149/181] ^4-60,^4-61,^4-62,^4-63,^4-64,^4-65,^4-66,^4-67,^4-68,^4-69  (10 blk, 997 src, 3420 payload) … 7.6s  Because it is improper to consider that [the reason]
+[150/181] ^4-70,^4-71,^4-72,^4-73,^4-74,^4-75,^4-76,^4-77,^4-78,^4-79  (10 blk, 1135 src, 3534 payload) … 15.6s  That [reason] is certain as a logical mark (*hetu*) 
+[151/181] ^4-80,^4-81,^4-82,^4-83,^4-84,^4-85,^4-86,^4-87,^4-88,^4-89  (10 blk, 1120 src, 3260 payload) … 11.2s  If [a treatise] did not exist, the probandum would n
+[152/181] ^4-90,^4-91,^4-92,^4-93,^4-94,^4-95,^4-96,^4-97,^4-98,^4-99  (10 blk, 1084 src, 3511 payload) … 21.3s  By way of the context of analysis itself,
+[153/181] ^4-100,^4-101,^4-102,^4-103,^4-104,^4-105,^4-106,^4-107,^4-108,^4-109  (10 blk, 1028 src, 3322 payload) … 15.6s  ! marker split failed; retrying 10 blocks singly
+    ^4-100 … 1.9s  The word "intended" (iṣṭa) excludes that which is no
+    ^4-101 … 2.6s  The definition of a thesis is that which is accepted
+    ^4-102 … 2.6s  Even if one understands the definitive meaning by ex
+    ^4-103 … 8.3s  Because it is connected to the limit of agency,
+    ^4-104 … 1.6s  In this context of the intended [reason], it is not 
+    ^4-105 … 5.1s  It is also unreasonable because it is not the expres
+    ^4-106 … 1.7s  Therefore, when even what is desired is undermined b
+    ^4-107 … 2.8s  Furthermore, that very admission is held to be unref
+    ^4-108 … 2.6s  Through the divisions of inference,
+    ^4-109 … 1.3s  Furthermore, for one who wishes to express that whic
+[154/181] ^4-110,^4-111,^4-112,^4-113,^4-114,^4-115,^4-116,^4-117,^4-118,^4-119  (10 blk, 903 src, 3371 payload) … 15.1s  Just as if the self were not a valid authority,
+[155/181] ^4-120,^4-121,^4-122,^4-123,^4-124,^4-125,^4-126,^4-127,^4-128,^4-129  (10 blk, 1054 src, 3078 payload) … 16.5s  Therefore, having accepted [a position],
+[156/181] ^4-130,^4-131,^4-132,^4-133,^4-134,^4-135,^4-136,^4-137,^4-138,^4-139  (10 blk, 1112 src, 3538 payload) … 27.0s  That phenomenon which arises from convention
+[157/181] ^4-140,^4-141,^4-142,^4-143,^4-144,^4-145,^4-146,^4-147,^4-148  (9 blk, 1091 src, 3500 payload) … 17.3s  Therefore, since things are neither existent nor non
+[158/181] ^4-149,^4-150,^4-151,^4-152,^4-153,^4-154,^4-155,^4-156,^4-157  (9 blk, 1105 src, 3547 payload) … 10.0s  By this, it is stated that for words
+[159/181] ^4-158,^4-159,^4-160,^4-161,^4-162,^4-163,^4-164,^4-165,^4-166,^4-167  (10 blk, 1120 src, 3696 payload) … 15.8s  Whatever property is intended by the proponent
+[160/181] ^4-168,^4-169,^4-170,^4-171,^4-172,^4-173,^4-174,^4-175,^4-176,^4-177  (10 blk, 988 src, 3141 payload) … 9.1s  Pleasure and so forth cannot be produced by somethin
+[161/181] ^4-178,^4-179,^4-180,^4-181,^4-182,^4-183,^4-184,^4-185,^4-186,^4-187  (10 blk, 610 src, 2832 payload) … 12.0s  ! marker split failed; retrying 10 blocks singly
+    ^4-178 … 6.5s  That which is not seen is not a qualified [object],
+    ^4-179 … 1.6s  If it is not seen, there is no result;
+    ^4-180 … 1.3s  If one were to establish that there exists something
+    ^4-181 … 8.5s  If this were heavy, it would go downward;
+    ^4-182 … 1.5s  Therefore, qualities are not something to be produce
+    ^4-183 … 2.8s  Therefore, because the essence of the fruit is not s
+    ^4-184 … 4.8s  Therefore, that which does not arise in its absence
+    ^4-185 … 1.6s  Starting from the minute, the series of substances,
+    ^4-186 … 7.9s  Others say that its weight is not perceived, just li
+    ^4-187 … 2.2s  Their collections of atoms, whether possessed simult
+[162/181] ^4-188,^4-189,^4-190,^4-191,^4-192,^4-193,^4-194,^4-195,^4-196,^4-197  (10 blk, 1119 src, 3094 payload) … 21.8s  When weighed individually and together,
+[163/181] ^4-198,^4-199,^4-200,^4-201,^4-202,^4-203,^4-204,^4-205,^4-206,^4-207  (10 blk, 909 src, 3290 payload) … 8.5s  Because everything is unestablished in every respect
+[164/181] ^4-208,^4-209,^4-210,^4-211,^4-212,^4-213,^4-214,^4-215,^4-216,^4-217  (10 blk, 732 src, 2867 payload) … 5.0s  Regarding the dependence on faults in another positi
+[165/181] ^4-218,^4-219,^4-220,^4-221,^4-222,^4-223,^4-224,^4-225,^4-226  (9 blk, 1082 src, 3142 payload) … 18.0s  Because the object of knowledge and the knower are d
+[166/181] ^4-227,^4-228,^4-229,^4-230,^4-231,^4-232,^4-233,^4-234,^4-235,^4-236  (10 blk, 874 src, 3344 payload) … 12.4s  ! marker split failed; retrying 10 blocks singly
+    ^4-227 … 6.3s  The meaning of the classification of logical reasons
+    ^4-228 … 7.5s  By employing distinct grammatical particles of the D
+    ^4-229 … 1.8s  The activities are described together.
+    ^4-230 … 2.6s  Even if that [term] is not explicitly joined, throug
+    ^4-231 … 2.4s  For example, just as one might say, "Citra is skille
+    ^4-232 … 3.3s  One will come to realize the actual objects;
+    ^4-233 … 1.8s  Therefore, by means of the exclusion of non-possessi
+    ^4-234 … 3.3s  The subject is a qualification of the phenomenon;
+    ^4-235 … 2.3s  For the purpose of establishing the fruition of the 
+    ^4-236 … 1.9s  There are two types of reasons and two types of excl
+[167/181] ^4-237,^4-238,^4-239,^4-240,^4-241,^4-242,^4-243,^4-244,^4-245,^4-246  (10 blk, 660 src, 2798 payload) … 12.2s  ! marker split failed; retrying 10 blocks singly
+    ^4-237 … 3.2s  Other than by way of its very nature,
+    ^4-238 … 1.2s  It does not pervade that which is to be understood,
+    ^4-239 … 5.8s  As for the cognition that existed previously:
+    ^4-240 … 2.9s  It is not certain that [the object] arises immediate
+    ^4-241 … 0.9s  At some time, without dependence,
+    ^4-242 … 2.4s  Because it is contradictory for [a cause] not to pro
+    ^4-243 … 2.2s  By this very [means], it is the nature itself.
+    ^4-244 … 4.5s  Even though [the reason] is established, making it d
+    ^4-245 … 2.7s  In order to realize the meaning expressed by the log
+    ^4-246 … 3.2s  Thus, here, by means of the sign of the result:
+[168/181] ^4-247,^4-248,^4-249,^4-250,^4-251,^4-252,^4-253,^4-254,^4-255,^4-256  (10 blk, 858 src, 3020 payload) … 15.3s  The Explanation of Dependence on a Single Nature
+[169/181] ^4-257,^4-258,^4-259,^4-260,^4-261,^4-262,^4-263,^4-264,^4-265,^4-266  (10 blk, 1020 src, 3060 payload) … 19.4s  ! marker split failed; retrying 10 blocks singly
+    ^4-257 … 13.7s  If [the attributes] such as the life-force were to b
+    ^4-258 … 2.4s  Because it is not possible for others to turn back.
+    ^4-259 … 5.8s  If you ask, "Does that self arise from that?"
+    ^4-260 … 2.4s  If it is not realized, this will be established.
+    ^4-261 … 1.5s  Possessing an essence that is unseen by others.
+    ^4-262 … 5.4s  From what [source] is it known that [the breath and 
+    ^4-263 … 2.3s  Since certain causes are absent,
+    ^4-264 … 7.7s  If, because of some slight similarity in their prope
+    ^4-265 … 10.2s  If you say it is not desired, then valid cognition i
+    ^4-266 … 2.1s  Life-force, the opening of the eyes, and so forth,
+[170/181] ^4-267,^4-268,^4-269,^4-270,^4-271,^4-272,^4-273,^4-274,^4-275,^4-276  (10 blk, 1000 src, 3466 payload) … 19.3s  Dependence arises from its own class.
+[171/181] ^4-277,^4-278,^4-279,^4-280,^4-281,^4-282,^4-283,^4-284,^4-285,^4-286  (10 blk, 1078 src, 3311 payload) … 7.1s  Apart from affirmation and negation,
+[172/181] ^4-287,^4-288,^4-289,^4-290,^4-291,^4-292,^4-293,^4-294,^4-295,^4-296  (10 blk, 1002 src, 3074 payload) … 16.7s  Without analyzing suchness,
+[173/181] ^4-297,^4-298,^4-299,^4-300,^4-301,^4-302,^4-303,^4-304,^4-305,^4-306  (10 blk, 986 src, 3236 payload) … 20.4s  Even if it were granted that [the reason] is exclude
+[174/181] ^4-307,^4-308,^4-309,^4-310,^4-311,^4-312,^4-313,^4-314,^4-315,^4-316  (10 blk, 827 src, 3115 payload) … 11.5s  If the one were of multiple natures,
+[175/181] ^4-317,^4-318,^4-319,^4-320,^4-321,^4-322,^4-323,^4-324,^4-325  (9 blk, 1107 src, 3221 payload) … 10.2s  Because fire is designated as the basis for the tran
+[176/181] ^4-326,^4-327,^4-328,^4-329,^4-330,^4-331,^4-332,^4-333,^4-334  (9 blk, 1085 src, 3481 payload) … 9.9s  Since the convention that "if an appearance is not s
+[177/181] ^4-335,^4-336,^4-337,^4-338,^4-339,^4-340,^4-341,^4-342,^4-343  (9 blk, 1092 src, 3515 payload) … 20.7s  Otherwise, the very non-existence of the object
+[178/181] ^4-344,^4-345,^4-346,^4-347,^4-348  (5 blk, 866 src, 3207 payload) … 13.5s  If it is argued that without dependence [on causes],
+[179/181] ^a-1  (1 blk, 234 src, 3020 payload) … 4.5s  This *Pramāṇavārttika-kārikā* was composed by the gl
+[180/181] ^a-2,^a-3,^a-4,^a-5,^a-6,^a-7,^a-8  (7 blk, 1001 src, 3794 payload) … 7.2s  Translated by the Indian preceptor Subhūtiśrīśānti a
+[181/181] ^a-9  (1 blk, 420 src, 2682 payload) … 7.7s  To the east of the great city Anupama lies the regio
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF5-en.md  (1712/1712 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF5-en.jsonl
+calls  181 planned for 1712 blocks; 1712 blocks translated
+note   13 batch(es) fell back to one-block calls: ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45; ^1-186,^1-187,^1-188,^1-189,^1-190,^1-191,^1-192,^1-193,^1-194,^1-195; ^1-205,^1-206,^1-207,^1-208,^1-209,^1-210,^1-211,^1-212,^1-213; ^2-60,^2-61,^2-62,^2-63,^2-64,^2-65,^2-66,^2-67,^2-68,^2-69; ^2-252,^2-253,^2-254,^2-255,^2-256,^2-257,^2-258,^2-259,^2-260,^2-261 …
+note   369 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^I-2: 1→2, ^1-2: 4→1, ^1-3: 3→4, ^1-4: 4→5, ^1-5: 4→5, ^1-6: 4→3, ^1-12: 1→4, ^1-14: 4→5, ^1-15: 4→5 …
+
+===== 2026-12-19T23:45:36 --headings
+source     : 1-SOURCES/Text/Dh_3CF5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 8.0s  The Extensive Treatise: Pramāṇavārttika (Commentary 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF5-en.md  (9 heading(s) translated this run)

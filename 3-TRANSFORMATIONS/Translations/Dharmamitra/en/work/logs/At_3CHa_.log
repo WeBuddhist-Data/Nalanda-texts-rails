@@ -1,0 +1,27 @@
+
+===== 2026-12-19T22:18:23 blocks
+source     : 1-SOURCES/Text/At_3CHa_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 5 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1003 payload) … 5.1s  Homage to the glorious Vajravidāraṇa!
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 625 src, 2044 payload) … 6.9s  When the worldly deities have turned their backs [on
+[3/5] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1103 src, 4102 payload) … 7.7s  Then, the praise and the offering of the *torma*:
+[4/5] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 950 src, 3928 payload) … 11.6s  In the southwest is Gaṇapati:
+[5/5] ^a-1  (1 blk, 59 src, 2089 payload) … 4.5s  This concludes "The Accomplishment of the Purpose," 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHa_-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHa_-en.jsonl
+calls  5 planned for 17 blocks; 17 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 2→1, ^2-11: 1→2, ^2-12: 1→2
+
+===== 2026-12-19T22:18:59 --headings
+source     : 1-SOURCES/Text/At_3CHa_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.8s  The Fulfillment of Aims: Pleasing the Deities of the
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHa_-en.md  (6 heading(s) translated this run)

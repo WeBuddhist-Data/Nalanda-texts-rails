@@ -1,0 +1,272 @@
+
+===== 2026-12-20T01:12:34 blocks
+source     : 1-SOURCES/Text/Na_3CB4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 386 total, 0 already in ledger, 386 to do
+batching   : 228 calls for 386 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/228] ^I-1,^I-2  (2 blk, 139 src, 1266 payload) … 6.0s  In the language of India:
+[2/228] ^1-1,^1-2  (2 blk, 985 src, 2651 payload) … 5.2s  The appearance of a Buddha is extremely difficult to
+[3/228] ^1-3,^1-4  (2 blk, 885 src, 4689 payload) … 7.2s  What is that flower like? Where and when does it gro
+[4/228] ^1-5,^1-6,^1-7,^1-8  (4 blk, 688 src, 4110 payload) … 7.3s  Also, from the *Bodhisattvapiṭaka*:
+[5/228] ^1-9  (1 blk, 571 src, 2237 payload) … 4.9s  Also, from the *Sūtra of the Fortunate Aeon* (*Bhadr
+[6/228] ^2-1  (1 blk, 1311 src, 4200 payload) … 8.0s  To become a human being is extremely difficult to fi
+[7/228] ^3-1  (1 blk, 2169 src, 3218 payload) … long block, 2 parts … 20.0s  The freedoms and endowments are difficult to find.
+[8/228] ^3-2,^3-3  (2 blk, 1073 src, 2316 payload) … 9.7s  There is but one occasion of leisure for a person ab
+[9/228] ^3-4  (1 blk, 361 src, 1840 payload) … 12.4s  Furthermore, from that same source:
+[10/228] ^4-1,^4-2  (2 blk, 913 src, 3561 payload) … 9.2s  It is difficult to find faith in the teaching of the
+[11/228] ^4-3  (1 blk, 1123 src, 4480 payload) … 10.1s  Also, from the *Sūtra on Completely Overcoming Doubt
+[12/228] ^4-4  (1 blk, 623 src, 1672 payload) … 4.7s  From the *Sūtra on Developing the Power of Faith*:
+[13/228] ^4-5  (1 blk, 627 src, 3208 payload) … 5.5s  Furthermore, from that same source:
+[14/228] ^4-6  (1 blk, 1217 src, 3844 payload) … 17.2s  Also, from the *Bodhisattvapiṭaka*:
+[15/228] ^4-7,^4-8,^4-9,^4-10  (4 blk, 907 src, 2150 payload) … 12.7s  What is conscientiousness (*apramāda*)?
+[16/228] ^4-11  (1 blk, 932 src, 3939 payload) … 14.8s  What are the five?
+[17/228] ^4-12,^4-13  (2 blk, 1106 src, 4625 payload) … 12.0s  Even rarer than those are the sentient beings who ha
+[18/228] ^4-14,^4-15,^4-16  (3 blk, 1088 src, 2748 payload) … 12.4s  Noble son, it is like this: for example, there is a 
+[19/228] ^4-17,^4-18,^4-19  (3 blk, 984 src, 4407 payload) … 8.6s  Noble son, it is like this:
+[20/228] ^4-20,^4-21,^4-22  (3 blk, 1133 src, 4661 payload) … 12.5s  Noble son, it is like this:
+[21/228] ^4-23  (1 blk, 1322 src, 3863 payload) … 11.8s  Also, from the *Prasenajit-paripṛcchā*:
+[22/228] ^4-24  (1 blk, 482 src, 1531 payload) … 4.3s  Also, from the *Sūtra of the Miraculous Manifestatio
+[23/228] ^4-25  (1 blk, 756 src, 3072 payload) … 6.4s  Also, from the *Noble Chapter of Ajātaśatru*, the no
+[24/228] ^4-26  (1 blk, 758 src, 3717 payload) … 5.4s  Also, from the *Ratnarāśi Sūtra*:
+[25/228] ^4-27,^4-28  (2 blk, 595 src, 3543 payload) … 9.3s  Also, from the *Kāśyapa-parivarta*:
+[26/228] ^4-29,^4-30,^4-31,^4-32  (4 blk, 1123 src, 3764 payload) … 15.6s  Also, from the *Pitāputrasamāgama-sūtra*:
+[27/228] ^4-33,^4-34,^4-35  (3 blk, 923 src, 3042 payload) … 10.1s  However many aggregates of merit
+[28/228] ^4-36,^4-37,^4-38  (3 blk, 809 src, 4270 payload) … 6.7s  Even a minor root of virtue that has been fully dedi
+[29/228] ^4-39  (1 blk, 941 src, 4021 payload) … 9.0s  Also, from the *Bhadrakalpika-sūtra*:
+[30/228] ^4-40,^4-41  (2 blk, 865 src, 4162 payload) … 9.6s  Furthermore, from the *Ratnarāśi-sūtra*:
+[31/228] ^4-42,^4-43,^4-44  (3 blk, 965 src, 4221 payload) … 12.3s  Great compassion for sentient beings is difficult to
+[32/228] ^4-45  (1 blk, 708 src, 4028 payload) … 7.7s  Also, from the *Sūtra Requested by the Householder V
+[33/228] ^4-46,^4-47  (2 blk, 964 src, 4222 payload) … 15.6s  Bodhisattvas are the very embodiment of compassion. 
+[34/228] ^4-48  (1 blk, 2455 src, 5919 payload) … long block, 3 parts … 27.4s  Also, from the *Dhāraṇīśvararājaparipṛcchā*:
+[35/228] ^4-49  (1 blk, 212 src, 1261 payload) … 3.7s  Even rarer than these are those sentient beings who 
+[36/228] ^5-1  (1 blk, 1320 src, 2885 payload) … 10.7s  Regarding the harming of a bodhisattva, it is stated
+[37/228] ^5-2  (1 blk, 1437 src, 2486 payload) … 9.9s  Suppose someone were to gouge out the eyes of as man
+[38/228] ^5-3,^5-4,^5-5  (3 blk, 777 src, 2020 payload) … 7.5s  Why is that? Because the Tathāgatas are born from Bo
+[39/228] ^5-6,^5-7,^5-8,^5-9,^5-10,^5-11  (6 blk, 1156 src, 4334 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.1s  Also, from the *Ārya-maitreya-siṃhanāda-sūtra*:
+[40/228] ^6-1,^6-2  (2 blk, 891 src, 2966 payload) … 20.6s  The extremely great merit of performing virtuous dee
+[41/228] ^6-3  (1 blk, 1700 src, 5247 payload) … long block, 2 parts … 24.7s  Fascicle Two
+[42/228] ^6-4,^6-5  (2 blk, 1009 src, 2252 payload) … 10.0s  If someone were to show such honor to as many bodhis
+[43/228] ^6-6  (1 blk, 715 src, 4191 payload) … 5.5s  In that regard, what are the bodhisattvas who travel
+[44/228] ^6-7  (1 blk, 559 src, 3297 payload) … 12.5s  In that regard, who is the bodhisattva who travels l
+[45/228] ^6-8  (1 blk, 660 src, 3068 payload) … 11.8s  The Blessed One said:
+[46/228] ^6-9,^6-10  (2 blk, 862 src, 3678 payload) … 7.0s  In that regard, what is a bodhisattva who proceeds l
+[47/228] ^6-11,^6-12  (2 blk, 1135 src, 4490 payload) … 14.1s  ! marker split failed; retrying 2 blocks singly
+    ^6-11 … 5.7s  The Blessed One said:
+    ^6-12 … 7.9s  What is a bodhisattva who travels by means of the mi
+[48/228] ^6-13  (1 blk, 748 src, 3732 payload) … 9.9s  In that regard, what is a bodhisattva who travels by
+[49/228] ^7-1,^7-2  (2 blk, 1074 src, 4269 payload) … 11.1s  Abandoning the sublime Dharma is an extremely grave 
+[50/228] ^7-3  (1 blk, 224 src, 3782 payload) … 9.8s  Śāradvatīputra asked:
+[51/228] ^8-1,^8-2  (2 blk, 819 src, 2652 payload) … 7.7s  The deeds of Māra for bodhisattvas are set forth in 
+[52/228] ^8-3  (1 blk, 445 src, 3994 payload) … 8.6s  Also, from the *Mañjuśrī-vikurvaṇa-parivarta*:
+[53/228] ^8-4  (1 blk, 882 src, 3149 payload) … 14.0s  Likewise, to be fixated upon the mind of ethical dis
+[54/228] ^8-5  (1 blk, 847 src, 4044 payload) … 12.6s  The son of the gods asked:
+[55/228] ^8-6,^8-7  (2 blk, 1185 src, 4463 payload) … 26.9s  Furthermore, from that same [text]: “These twenty th
+[56/228] ^8-8,^8-9  (2 blk, 1034 src, 3604 payload) … 11.0s  Seeking the total exhaustion of all afflictions with
+[57/228] ^8-10  (1 blk, 1007 src, 4651 payload) … 8.9s  Also, from the *Sāgaramati-paripṛcchā-sūtra*:
+[58/228] ^8-11,^8-12  (2 blk, 322 src, 4060 payload) … 5.5s  Furthermore, it is stated in that same [text]:
+[59/228] ^9-1  (1 blk, 760 src, 2696 payload) … 7.5s  Regarding that, what is the practice of lay bodhisat
+[60/228] ^10-1  (1 blk, 1229 src, 4418 payload) … 9.1s  What is the wrong practice of householders? It is as
+[61/228] ^10-2  (1 blk, 693 src, 1742 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+67.5s  For example, suppose a certain person falls into a p
+[62/228] ^10-3  (1 blk, 574 src, 3299 payload) … 3.7s  They bring about those illnesses and sorrows. For ex
+[63/228] ^10-4  (1 blk, 2459 src, 4955 payload) … long block, 3 parts … 26.9s  It is also stated in the *Sūtra Requested by King Śa
+[64/228] ^10-5,^10-6,^10-7,^10-8,^10-9,^10-10  (6 blk, 556 src, 1799 payload) … 6.0s  Also, from the *Candrapradīpa-sūtra*:
+[65/228] ^10-11  (1 blk, 1442 src, 3316 payload) … 13.2s  This should also be applied to the unattractive. It 
+[66/228] ^10-12,^10-13  (2 blk, 781 src, 2024 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.3s  If one asks what the result of that is:
+[67/228] ^10-14  (1 blk, 1075 src, 4041 payload) … 11.9s  Regarding sexual misconduct: A woman is being swept 
+[68/228] ^10-15  (1 blk, 1657 src, 2706 payload) … long block, 2 parts … 15.7s  Attachment to wealth and life is also a mistaken pur
+[69/228] ^10-16,^10-17  (2 blk, 870 src, 2113 payload) … 10.6s  Great King, it is like this: For example, suppose fr
+[70/228] ^10-18  (1 blk, 1817 src, 4866 payload) … long block, 2 parts … 19.5s  Great King, it is like this:
+[71/228] ^10-19,^10-20  (2 blk, 1139 src, 2382 payload) … 15.2s  Therefore, Great King, you should view [all things] 
+[72/228] ^10-21  (1 blk, 1047 src, 4101 payload) … 18.5s  Great King, although you thus dwell at home amidst w
+[73/228] ^10-22  (1 blk, 1297 src, 4724 payload) … 14.8s  Great King, furthermore, it may happen that you ride
+[74/228] ^10-23,^10-24,^10-25  (3 blk, 950 src, 2193 payload) … 9.5s  Great King, such is the nature of the bodies of all 
+[75/228] ^10-26  (1 blk, 809 src, 4284 payload) … 15.4s  One should always cultivate the meditation on the re
+[76/228] ^10-27  (1 blk, 848 src, 4335 payload) … 10.3s  It also appears in the *Sūtra of the Ascertainment o
+[77/228] ^10-28,^10-29,^10-30  (3 blk, 903 src, 3951 payload) … 9.2s  “Monks, it is like this:
+[78/228] ^10-31,^10-32,^10-33,^10-34  (4 blk, 1074 src, 4549 payload) … 13.8s  Also, from the *Sūtra Requested by Śrīgupta*:
+[79/228] ^10-35,^10-36,^10-37,^10-38  (4 blk, 477 src, 2746 payload) … 7.9s  From its nose, pus drips away;
+[80/228] ^10-39  (1 blk, 795 src, 2894 payload) … 10.8s  Also, from the *Āryavimalakīrtinirdeśa*:
+[81/228] ^10-40,^10-41  (2 blk, 1036 src, 4709 payload) … 10.8s  Friends, this body is a vessel for many diseases; th
+[82/228] ^10-42,^10-43  (2 blk, 773 src, 4457 payload) … 8.0s  This body is the locus of the great elements; it is 
+[83/228] ^10-44,^10-45  (2 blk, 1155 src, 4310 payload) … 12.9s  Friends, the body of the Tathāgata is the *dharmakāy
+[84/228] ^11-1  (1 blk, 616 src, 1765 payload) … 8.6s  Even if one attains the status of a sovereign (*īśva
+[85/228] ^11-2  (1 blk, 1357 src, 4145 payload) … 9.0s  Great King, regarding the way in which one dwells wi
+[86/228] ^11-3  (1 blk, 526 src, 1575 payload) … 5.2s  Also, from the *Sūtra on Thoroughly Overcoming Doubt
+[87/228] ^12-1  (1 blk, 1604 src, 3947 payload) … long block, 2 parts … 19.3s  What is the complete abandonment of non-virtue? It i
+[88/228] ^12-2  (1 blk, 629 src, 1678 payload) … 5.6s  If one seizes, appropriates for oneself, or causes o
+[89/228] ^12-3  (1 blk, 957 src, 3505 payload) … 8.8s  If, by some chance, they should die and pass away fr
+[90/228] ^12-4  (1 blk, 295 src, 3734 payload) … 7.1s  Also, from the chapter of Ākāśagarbha:
+[91/228] ^12-5  (1 blk, 1303 src, 3140 payload) … 11.0s  What are the five? Noble son, if a *kṣatriya* who ha
+[92/228] ^12-6,^12-7  (2 blk, 1008 src, 2251 payload) … 9.7s  Furthermore, there are five root downfalls of a mini
+[93/228] ^12-8,^12-9  (2 blk, 1153 src, 4909 payload) … 12.4s  Also, from the *Candragarbha-parivarta*:
+[94/228] ^12-10  (1 blk, 618 src, 3051 payload) … 7.0s  "If a king should inflict physical punishment, such 
+[95/228] ^12-11,^12-12  (2 blk, 1189 src, 3858 payload) … 13.7s  Also, from the *Ārya-Kṣitigarbha-sūtra*:
+[96/228] ^12-13  (1 blk, 1026 src, 3024 payload) … 11.3s  Even those who have fallen into the miserable states
+[97/228] ^12-14,^12-15  (2 blk, 1010 src, 2253 payload) … 6.6s  Furthermore, there will arise those ranging from out
+[98/228] ^12-16  (1 blk, 328 src, 3732 payload) … 6.5s  The Bodhisattva Kṣitigarbha addressed the Buddha:
+[99/228] ^12-17  (1 blk, 1297 src, 3714 payload) … 11.5s  The Bodhisattva Kṣitigarbha addressed the Buddha:
+[100/228] ^12-18,^12-19  (2 blk, 1122 src, 2365 payload) … 11.3s  Furthermore, it is stated in that same [text]:
+[101/228] ^12-20,^12-21  (2 blk, 1071 src, 3499 payload) … 11.8s  "We shall protect that virtuous kṣatriya, together w
+[102/228] ^13-1,^13-2  (2 blk, 693 src, 4263 payload) … 6.9s  One who wishes to abide in the practice of the Dharm
+[103/228] ^13-3  (1 blk, 511 src, 3232 payload) … 4.1s  Also, from the *Ajātaśatru Sūtra*:
+[104/228] ^14-1  (1 blk, 393 src, 3845 payload) … 3.7s  One should not take delight in talk. As it appears i
+[105/228] ^15-1,^15-2  (2 blk, 807 src, 4303 payload) … 9.1s  For those who engage in objective referents, there i
+[106/228] ^15-3,^15-4  (2 blk, 1066 src, 4248 payload) … 10.6s  If there were as many bodhisattvas as would fill the
+[107/228] ^15-5,^15-6  (2 blk, 1051 src, 4861 payload) … 9.1s  Also, from the *Ajātaśatru-sūtra*:
+[108/228] ^15-7,^15-8,^15-9  (3 blk, 807 src, 4507 payload) … 19.8s  One must also completely abandon those factors that 
+[109/228] ^15-10  (1 blk, 848 src, 4033 payload) … 6.1s  Those who wish to accomplish the Dharma should compl
+[110/228] ^15-11,^15-12,^15-13  (3 blk, 1120 src, 4405 payload) … 16.4s  Having investigated thoroughly, one should direct th
+[111/228] ^15-14  (1 blk, 809 src, 2737 payload) … 11.0s  Those who wish to practice with diligence should rel
+[112/228] ^15-15,^15-16  (2 blk, 1061 src, 4720 payload) … 14.2s  Bodhisattvas who are correctly embraced by a spiritu
+[113/228] ^15-17,^15-18,^15-19  (3 blk, 1155 src, 4895 payload) … 18.4s  Therefore, noble son, you should attend upon the spi
+[114/228] ^15-20,^15-21,^15-22  (3 blk, 1086 src, 4152 payload) … 16.4s  Also, from the *Ratnarāśi-sūtra*:
+[115/228] ^15-23,^15-24  (2 blk, 927 src, 3502 payload) … 17.1s  Also, from the *Mahākaruṇā-sūtra*:
+[116/228] ^15-25  (1 blk, 500 src, 3846 payload) … 11.6s  Ānanda, consider how great the power of making offer
+[117/228] ^15-26  (1 blk, 730 src, 3358 payload) … 15.2s  It is like this: for example, suppose a fisherman, i
+[118/228] ^15-27,^15-28  (2 blk, 963 src, 4084 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.2s  From the *Sāgaranāgarājaparipṛcchā*:
+[119/228] ^15-29  (1 blk, 349 src, 3752 payload) … 4.1s  Furthermore, from that same source: “If one offers f
+[120/228] ^15-30  (1 blk, 864 src, 3787 payload) … 14.0s  Also, from the chapter on the forms of the Tathāgata
+[121/228] ^15-31  (1 blk, 754 src, 3938 payload) … 7.8s  It is taught that even if one possesses the ten path
+[122/228] ^15-32  (1 blk, 1651 src, 4504 payload) … long block, 2 parts … 27.5s  Furthermore, from the *Ratnarāśi Sūtra* itself:
+[123/228] ^15-33,^15-34,^15-35  (3 blk, 849 src, 2092 payload) … 18.7s  Also, from the *Anupūrvasamudgataparivarta-sūtra*:
+[124/228] ^15-36,^15-37  (2 blk, 984 src, 4344 payload) … 21.6s  One should also constantly exert oneself in the ulti
+[125/228] ^15-38  (1 blk, 1256 src, 4691 payload) … 21.5s  Those sentient beings who have faith, exactly as it 
+[126/228] ^15-39,^15-40  (2 blk, 897 src, 2140 payload) … 10.3s  Why is that? It is because those [phenomena] are fro
+[127/228] ^15-41,^15-42  (2 blk, 1039 src, 4371 payload) … 18.6s  Furthermore, O Son of the Victorious One, the expres
+[128/228] ^15-43,^15-44  (2 blk, 1145 src, 4836 payload) … 15.5s  The bodhisattva Śrīsaṃbhavatathāgatavaṃśa said:
+[129/228] ^15-45,^15-46,^15-47  (3 blk, 958 src, 4353 payload) … 21.1s  ! marker split failed; retrying 3 blocks singly
+    ^15-45 … 8.2s  He said:
+    ^15-46 … 11.1s  Furthermore, O Son of the Victorious One, to those s
+    ^15-47 … 1.7s  The bodhisattva Śrīsaṃbhavatathāgatagotra said:
+[130/228] ^15-48  (1 blk, 682 src, 4036 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.2s  He said:
+[131/228] ^15-49  (1 blk, 760 src, 3534 payload) … 7.7s  "Furthermore, O Son of the Victorious One, it is lik
+[132/228] ^15-50  (1 blk, 1213 src, 3989 payload) … 14.5s  He said:
+[133/228] ^15-51,^15-52,^15-53,^15-54  (4 blk, 964 src, 2207 payload) … 7.7s  Also, from the *Prajñāpāramitā*:
+[134/228] ^15-55,^15-56,^15-57  (3 blk, 851 src, 4242 payload) … 9.4s  Also, from the *Lokottaraparivarta*:
+[135/228] ^15-58  (1 blk, 1558 src, 4633 payload) … long block, 2 parts … 24.8s  At that time, in that buddhafield, there was a certa
+[136/228] ^15-59,^15-60,^15-61  (3 blk, 1153 src, 2396 payload) … 10.8s  Maudgalyāyana, what do you think? If you should thin
+[137/228] ^15-62,^15-63,^15-64,^15-65,^15-66,^15-67,^15-68  (7 blk, 1040 src, 4468 payload) … 13.7s  Some came to possess the bliss of meditative absorpt
+[138/228] ^15-69,^15-70  (2 blk, 1122 src, 3190 payload) … 10.6s  From the *Ārya-Saddharmapuṇḍarīka-sūtra*:
+[139/228] ^15-71,^15-72  (2 blk, 1056 src, 2873 payload) … 10.9s  Why is that? It is because the Tathāgata is free fro
+[140/228] ^15-73,^15-74  (2 blk, 761 src, 3009 payload) … 17.6s  Also, from the *Prajñāpāramitā*:
+[141/228] ^15-75,^15-76  (2 blk, 845 src, 4029 payload) … 8.6s  Also, from the *Ārya-Dhāraṇīśvararāja-paripṛcchā-sūt
+[142/228] ^15-77  (1 blk, 779 src, 4414 payload) … 9.7s  In the same way, the Tathāgata, having recognized th
+[143/228] ^15-78,^15-79  (2 blk, 899 src, 4591 payload) … 11.1s  Also, from the *Avaivartikacakra-sūtra*:
+[144/228] ^15-80  (1 blk, 350 src, 3533 payload) … 6.3s  Also, from the *Ārya-laṅkāvatāra-sūtra*:
+[145/228] ^15-81  (1 blk, 2009 src, 4625 payload) … long block, 2 parts … 23.8s  Nevertheless, because the accumulations of virtue an
+[146/228] ^15-82,^15-83  (2 blk, 913 src, 2156 payload) … 6.6s  A bodhisattva should always thoroughly uphold the su
+[147/228] ^15-84,^15-85  (2 blk, 1043 src, 4513 payload) … 12.3s  Also, from the *Āryasāgaramatiparipṛcchā-sūtra*:
+[148/228] ^15-86  (1 blk, 836 src, 2917 payload) … 9.8s  What are the four?
+[149/228] ^15-87  (1 blk, 928 src, 4011 payload) … 10.6s  Also, from the *Ārya-ratnamegha-sūtra*:
+[150/228] ^15-88,^15-89  (2 blk, 561 src, 4088 payload) … 15.7s  Also, from the *Sūtra of the Miraculous Manifestatio
+[151/228] ^15-90  (1 blk, 1115 src, 3578 payload) … 14.0s  Then, when a thousand years had passed, the Blessed 
+[152/228] ^15-91,^15-92,^15-93,^15-94  (4 blk, 783 src, 4560 payload) … 10.3s  Also, from the *Āryatathāgataguhyasūtra*:
+[153/228] ^15-95,^15-96  (2 blk, 718 src, 3584 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.3s  ! marker split failed; retrying 2 blocks singly
+    ^15-95 … 6.1s  If a bodhisattva dwells in conduct characterized by 
+    ^15-96 … 3.7s  Then, it is as it has been said: "I have fully perfe
+[154/228] ^15-97  (1 blk, 638 src, 3958 payload) … 5.5s  Bodhisattvas who lack devotion to the profound Dharm
+[155/228] ^15-98  (1 blk, 867 src, 3659 payload) … 7.4s  What is the profound Dharma?
+[156/228] ^15-99,^15-100  (2 blk, 977 src, 4254 payload) … 10.4s  He trains in this way:
+[157/228] ^15-101  (1 blk, 844 src, 4290 payload) … 15.9s  When a bodhisattva applies themselves in such a prop
+[158/228] ^15-102,^15-103,^15-104  (3 blk, 1096 src, 4279 payload) … 11.0s  Furthermore, one trains in this way:
+[159/228] ^15-105  (1 blk, 1082 src, 3786 payload) … 14.3s  Also, from the *Pitāputrasamāgama-sūtra*:
+[160/228] ^15-106  (1 blk, 872 src, 4251 payload) … 6.0s  Great King, when this world is destroyed, there come
+[161/228] ^15-107  (1 blk, 440 src, 3354 payload) … 6.2s  Likewise, when this great trichiliocosm world-system
+[162/228] ^15-108  (1 blk, 765 src, 2916 payload) … 7.3s  Also, from the *Ajātaśatru-parivarta*:
+[163/228] ^15-109,^15-110  (2 blk, 1060 src, 4031 payload) … 8.4s  “Mañjuśrī, with what intention did you say that?”
+[164/228] ^15-111,^15-112  (2 blk, 909 src, 4691 payload) … 4.5s  Mañjuśrī said:
+[165/228] ^15-113  (1 blk, 827 src, 4462 payload) … 8.3s  Great King, all phenomena are empty of intrinsic nat
+[166/228] ^15-114  (1 blk, 797 src, 3852 payload) … 7.1s  Great King, because all phenomena are naturally lumi
+[167/228] ^15-115  (1 blk, 1091 src, 4116 payload) … 7.1s  Great King, all phenomena are permanent in the manne
+[168/228] ^15-116,^15-117,^15-118  (3 blk, 957 src, 2200 payload) … 10.7s  Great King, because all phenomena do not exist in th
+[169/228] ^15-119,^15-120  (2 blk, 649 src, 4280 payload) … 14.2s  “Great King, since all phenomena are selfless and th
+[170/228] ^15-121  (1 blk, 851 src, 3557 payload) … 4.7s  Then the king did not see Mañjuśrī, but heard a voic
+[171/228] ^15-122,^15-123,^15-124  (3 blk, 956 src, 4138 payload) … 6.0s  Furthermore, Great King, just as you do not see any 
+[172/228] ^15-125  (1 blk, 1436 src, 4771 payload) … 11.4s  This profound *dharmatā* is also taught by way of an
+[173/228] ^15-126,^15-127,^15-128  (3 blk, 716 src, 1959 payload) … 6.7s  From the *Sūtra of the Questions of Brahmā Viśeṣacin
+[174/228] ^15-129  (1 blk, 883 src, 3771 payload) … 10.2s  Also, from the *Saptashatika Prajnaparamita*:
+[175/228] ^15-130,^15-131  (2 blk, 1121 src, 4752 payload) … 12.9s  ! marker split failed; retrying 2 blocks singly
+    ^15-130 … 17.9s  From the Chapter on the Miraculous Manifestations of
+    ^15-131 … 13.7s  The son of the gods asked:
+[176/228] ^15-132  (1 blk, 897 src, 3672 payload) … 10.0s  The son of the gods asked:
+[177/228] ^15-133  (1 blk, 753 src, 4076 payload) … 7.6s  All phenomena are non-referential and devoid of voli
+[178/228] ^15-134  (1 blk, 783 src, 3497 payload) … 9.9s  Furthermore, from that same sutra:
+[179/228] ^15-135  (1 blk, 794 src, 3719 payload) … 10.6s  Why is that? Blessed One, if a sentient being existe
+[180/228] ^15-136  (1 blk, 642 src, 3591 payload) … 7.5s  “Bhagavān, it is like this:
+[181/228] ^15-137  (1 blk, 657 src, 3240 payload) … 4.4s  Furthermore, from that same sūtra:
+[182/228] ^15-138,^15-139,^15-140  (3 blk, 1067 src, 3837 payload) … 12.1s  Blessed One, by relying upon correct analytical disc
+[183/228] ^15-141,^15-142  (2 blk, 472 src, 3097 payload) … 7.9s  Furthermore, from that same [text], the bodhisattva 
+[184/228] ^15-143  (1 blk, 1122 src, 4237 payload) … 13.3s  From the *Prajñāpāramitā*:
+[185/228] ^15-144,^15-145  (2 blk, 906 src, 2149 payload) … 11.7s  Why is that?
+[186/228] ^15-146,^15-147  (2 blk, 900 src, 4275 payload) … 7.6s  Furthermore, from that very *Prajñāpāramitā*:
+[187/228] ^15-148  (1 blk, 717 src, 3836 payload) … 8.8s  In that regard, what is the non-counterfeit *prajñāp
+[188/228] ^15-149,^15-150  (2 blk, 1017 src, 3863 payload) … 16.8s  Furthermore, it is taught as follows:
+[189/228] ^15-151,^15-152  (2 blk, 941 src, 4638 payload) … 19.8s  Subhūti asked:
+[190/228] ^15-153,^15-154  (2 blk, 1164 src, 4668 payload) … 8.7s  Furthermore, from that same [text], the Blessed One 
+[191/228] ^15-155,^15-156  (2 blk, 1126 src, 3819 payload) … 8.7s  Furthermore, it is stated in that same [text]:
+[192/228] ^15-157  (1 blk, 870 src, 3499 payload) … 11.4s  The Tathāgata, by means of various gateways of the M
+[193/228] ^15-158  (1 blk, 671 src, 3716 payload) … 10.5s  The Blessed One said:
+[194/228] ^15-159  (1 blk, 582 src, 3146 payload) … 6.1s  Mahāmati, for example, a potter produces various kin
+[195/228] ^15-160,^15-161  (2 blk, 1047 src, 3641 payload) … 8.7s  Mahāmati, in that way, the Tathāgatas teach the *tat
+[196/228] ^15-162,^15-163,^15-164,^15-165  (4 blk, 1160 src, 4865 payload) … 9.9s  ! marker split failed; retrying 4 blocks singly
+    ^15-162 … 3.0s  Furthermore, the Blessed One himself declared in tha
+    ^15-163 … 1.7s  Throughout thousands of world systems,
+    ^15-164 … 8.5s  All the Buddhas, however many there may be,
+    ^15-165 … 7.0s  Thus it was said.
+[197/228] ^15-166,^15-167,^15-168  (3 blk, 1173 src, 4730 payload) … 9.3s  Also, from the *Vajracchedikā*:
+[198/228] ^15-169,^15-170  (2 blk, 819 src, 3226 payload) … 15.4s  From the *Prajñāpāramitā*, Śāriputra addressed the B
+[199/228] ^15-171  (1 blk, 782 src, 3837 payload) … 12.5s  It is as follows:
+[200/228] ^15-172,^15-173  (2 blk, 900 src, 4019 payload) … 10.2s  Kāśyapa, if a single sentient being were to be posse
+[201/228] ^15-174  (1 blk, 1574 src, 4978 payload) … long block, 2 parts … 32.0s  Also, from the Chapter on Subduing Māra:
+[202/228] ^15-175,^15-176,^15-177,^15-178  (4 blk, 1171 src, 2414 payload) … 18.7s  Also, from the *Āryājātaśatru-sūtra*:
+[203/228] ^15-179,^15-180,^15-181  (3 blk, 766 src, 4343 payload) … 11.3s  What is the bondage of skillful means not embraced b
+[204/228] ^15-182  (1 blk, 1047 src, 4104 payload) … 28.0s  That which takes *saṃsāra* as its sphere of activity
+[205/228] ^15-183  (1 blk, 1320 src, 2369 payload) … 21.3s  Also, from the *Māradamanasūtra*:
+[206/228] ^15-184  (1 blk, 723 src, 1772 payload) … 19.0s  Also, from the *Āryākṣayamatinirdeśa*:
+[207/228] ^15-185,^15-186  (2 blk, 1138 src, 4424 payload) … 16.1s  Also, from the *Āryavimalakīrtinirdeśa*:
+[208/228] ^15-187  (1 blk, 438 src, 2726 payload) … 7.9s  For two reasons, a bodhisattva who has faith in the 
+[209/228] ^16-1  (1 blk, 891 src, 4326 payload) … 19.2s  Those sentient beings who enter into the vast majest
+[210/228] ^16-2  (1 blk, 570 src, 3618 payload) … 19.4s  Why is that? Venerable Mahākāśyapa, it is because bo
+[211/228] ^16-3  (1 blk, 3250 src, 5699 payload) … long block, 3 parts … 70.9s  As it is said in the *Ārya-Gaṇḍavyūha-sūtra*, the bo
+[212/228] ^16-4  (1 blk, 1144 src, 2193 payload) … 14.9s  All those bodhisattvas, together with their retinues
+[213/228] ^16-5  (1 blk, 1377 src, 2426 payload) … 18.2s  Furthermore, from that very *Gaṇḍavyūha Sūtra*, the 
+[214/228] ^16-6  (1 blk, 831 src, 1880 payload) … 10.4s  Just as he saw this world system, he likewise saw al
+[215/228] ^16-7  (1 blk, 1173 src, 4140 payload) … 12.8s  In the same way, he also beheld all the infinite Bud
+[216/228] ^16-8  (1 blk, 1175 src, 4784 payload) … 17.4s  Just as he saw the bodhisattva mahāsattva Samantabha
+[217/228] ^16-9  (1 blk, 122 src, 3743 payload) … 1.8s  This has been a brief mention of the vast greatness 
+[218/228] ^17-1  (1 blk, 1803 src, 3207 payload) … long block, 2 parts … 39.5s  In that regard, what is the power of the greatness o
+[219/228] ^17-2  (1 blk, 221 src, 1270 payload) … 7.4s  Also, from the *Sūtra Teaching the Entrance into the
+[220/228] ^17-3  (1 blk, 1321 src, 2954 payload) … 18.4s  Some perceived him as having gone forth into homeles
+[221/228] ^17-4  (1 blk, 425 src, 1474 payload) … 4.5s  Some perceive that after the Blessed One has passed 
+[222/228] ^17-5  (1 blk, 2868 src, 4986 payload) … long block, 3 parts … 33.1s  Also, from the *Ārya-Buddhāvataṃsaka-sūtra*:
+[223/228] ^17-6  (1 blk, 1142 src, 2191 payload) … 6.3s  By demonstrating an uninterrupted stream of blessing
+[224/228] ^17-7  (1 blk, 641 src, 1690 payload) … 7.2s  Mañjuśrī, it is like this: for example, at midnight 
+[225/228] ^17-8  (1 blk, 694 src, 3315 payload) … 6.0s  Regarding those profound and extensive *sūtras* that
+[226/228] ^17-9,^17-10  (2 blk, 672 src, 3534 payload) … 6.0s  Mañjuśrī, if some son of noble family or daughter of
+[227/228] ^a-1  (1 blk, 44 src, 2844 payload) … 5.5s  This concludes the work composed by the Ācārya Ārya 
+[228/228] ^a-2  (1 blk, 128 src, 3105 payload) … 2.5s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB4-en.md  (386/386 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB4-en.jsonl
+calls  228 planned for 386 blocks; 386 blocks translated
+note   5 batch(es) fell back to one-block calls: ^6-11,^6-12; ^15-45,^15-46,^15-47; ^15-95,^15-96; ^15-130,^15-131; ^15-162,^15-163,^15-164,^15-165
+note   265 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-1: 1→4, ^1-2: 1→2, ^1-3: 1→2, ^1-5: 1→6, ^1-7: 4→5, ^1-9: 1→3, ^2-1: 1→12, ^3-1: 1→14, ^3-4: 1→3 …
+
+===== 2026-12-20T02:08:05 --headings
+source     : 1-SOURCES/Text/Na_3CB4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 22 total, 0 already in ledger, 22 to do
+batching   : 2 call(s) for 22 heading(s)
+[1/2] 20 heading(s) ^0… 6.5s  ! marker split failed; retrying 20 singly
+    ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+[2/2] 2 heading(s) ^a-1-0… 1.5s  Colophon of Composition
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB4-en.md  (22 heading(s) translated this run)

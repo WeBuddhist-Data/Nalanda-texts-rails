@@ -1,0 +1,101 @@
+
+===== 2026-12-20T00:15:57 blocks
+source     : 1-SOURCES/Text/Na_3C9k_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 375 total, 0 already in ledger, 375 to do
+batching   : 73 calls for 375 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/73] ^I-1,^I-2  (2 blk, 204 src, 1333 payload) … 3.6s  In the language of India:
+[2/73] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1098 src, 2897 payload) … 8.3s  To him who dispels every suffering without exception
+[3/73] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 1078 src, 3752 payload) … 11.9s  First, perform the protection.
+[4/73] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (8 blk, 1162 src, 4231 payload) … 10.7s  I prostrate and offer incense, flowers,
+[5/73] ^1-20,^1-21,^1-22,^1-23,^1-24  (5 blk, 964 src, 3404 payload) … 9.7s  With the five kinds of nectar and the *torma*,
+[6/73] ^1-25,^1-26  (2 blk, 1094 src, 4264 payload) … 10.8s  In that regard, from the *bodhicitta* of whoever [pr
+[7/73] ^1-27,^1-28,^1-29  (3 blk, 864 src, 3835 payload) … 8.5s  Having invited the Buddhas of the ten directions,
+[8/73] ^1-30,^1-31  (2 blk, 1040 src, 4617 payload) … 14.5s  Arising as the body of ultimate bliss,
+[9/73] ^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (6 blk, 1189 src, 4852 payload) … 11.2s  They emanate individually and dispel the malevolent.
+[10/73] ^1-38,^1-39,^1-40,^1-41  (4 blk, 965 src, 4131 payload) … 9.2s  In the intermediate directions, such as the southeas
+[11/73] ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47  (6 blk, 953 src, 4416 payload) … 14.0s  From the ritual of the three seats and the three pro
+[12/73] ^1-48,^1-49,^1-50,^1-51,^1-52  (5 blk, 1179 src, 4209 payload) … 16.4s  Regarding that, the method for holding the mind in *
+[13/73] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (6 blk, 1094 src, 4482 payload) … 9.1s  If everything does not become clear,
+[14/73] ^1-59,^1-60,^1-61,^1-62  (4 blk, 884 src, 3921 payload) … 9.8s  Regarding the maṇḍala of the deity’s mudrā,
+[15/73] ^1-63,^1-64,^1-65,^1-66  (4 blk, 1011 src, 3961 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+115.3s  Through the meditation on the deity, which purifies 
+[16/73] ^1-67,^1-68,^1-69,^1-70,^1-71  (5 blk, 1183 src, 4459 payload) … 15.6s  Through the union of the deity and *śamatha*,
+[17/73] ^1-72,^1-73,^1-74,^1-75  (4 blk, 723 src, 3773 payload) … 7.1s  Conceptual thoughts born from the origin of sufferin
+[18/73] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1189 src, 3872 payload) … 16.9s  "When one does not dwell in meditation,
+[19/73] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 1101 src, 3931 payload) … 11.1s  If the signs do not appear,
+[20/73] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (6 blk, 950 src, 3269 payload) … 12.0s  Light radiates forth; whatever [power] belongs to wh
+[21/73] ^2-19  (1 blk, 1166 src, 3917 payload) … 14.9s  Oṃ namo nīlāmbaradharāya |
+[22/73] ^2-20,^2-21,^2-22  (3 blk, 244 src, 3948 payload) … 3.5s  Regarding the approach practice, the root mantra and
+[23/73] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9  (9 blk, 1048 src, 3165 payload) … 10.0s  For those who desire the excellence of the accumulat
+[24/73] ^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19  (10 blk, 1063 src, 3476 payload) … 7.7s  Regarding the ritual for purification through activi
+[25/73] ^3-20  (1 blk, 44 src, 1987 payload) … 6.7s  This concludes the third chapter, the teaching on th
+[26/73] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (10 blk, 1066 src, 3121 payload) … 9.8s  Then, a son or daughter of noble family,
+[27/73] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19  (9 blk, 1102 src, 3652 payload) … 11.7s  From the seed-syllable of self-perfection,
+[28/73] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25,^4-26,^4-27  (8 blk, 1183 src, 3195 payload) … 10.3s  Sesame expels diseases of the heart.
+[29/73] ^4-28,^4-29,^4-30,^4-31  (4 blk, 327 src, 3192 payload) … 4.3s  Two cycles, three cycles, and so forth—
+[30/73] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1044 src, 3183 payload) … 21.8s  For engaging in all activities without exception,
+[31/73] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1141 src, 3354 payload) … 21.4s  Even for the extensive outer *bali* offering,
+[32/73] ^5-19,^5-20,^5-21,^5-22  (4 blk, 384 src, 2961 payload) … 7.4s  All foods and so forth, including all nectars (*amṛt
+[33/73] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (8 blk, 1114 src, 3335 payload) … 24.3s  For those who have no interest in meditative concent
+[34/73] ^6-9,^6-10,^6-11,^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18  (10 blk, 955 src, 3403 payload) … 42.0s  Visualize before you an immeasurable assembly of god
+[35/73] ^6-19,^6-20,^6-21,^6-22,^6-23,^6-24,^6-25  (7 blk, 1032 src, 2911 payload) … 21.3s  From the mantra of Padmakrodhī,
+[36/73] ^6-26,^6-27,^6-28,^6-29,^6-30,^6-31  (6 blk, 1077 src, 3632 payload) … 31.5s  Regarding the pith instructions for accumulating the
+[37/73] ^6-32,^6-33,^6-34,^6-35,^6-36,^6-37  (6 blk, 1154 src, 4124 payload) … 25.5s  Having offered worship to the non-dual,
+[38/73] ^6-38,^6-39,^6-40,^6-41,^6-42  (5 blk, 861 src, 3932 payload) … 21.1s  Having prostrated and made mental offerings,
+[39/73] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6  (6 blk, 1143 src, 3924 payload) … 27.6s  When gathering the accumulations in such a manner,
+[40/73] ^7-7,^7-8,^7-9,^7-10,^7-11  (5 blk, 1060 src, 4422 payload) … 31.2s  Lacking devotion for the sublime ones,
+[41/73] ^7-12,^7-13  (2 blk, 238 src, 3217 payload) … 16.6s  If one does not know how to examine the māras,
+[42/73] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 1107 src, 3575 payload) … 15.2s  Regarding the pith instructions on the authentic sig
+[43/73] ^8-8,^8-9,^8-10,^8-11,^8-12,^8-13,^8-14,^8-15  (8 blk, 1010 src, 3692 payload) … 21.6s  If an impure form arises within the body,
+[44/73] ^8-16,^8-17,^8-18,^8-19,^8-20,^8-21,^8-22,^8-23  (8 blk, 1102 src, 3590 payload) … 19.9s  Furthermore, the signs of accomplishment are shown:
+[45/73] ^8-24,^8-25,^8-26,^8-27  (4 blk, 1090 src, 3431 payload) … 17.3s  The empowerment bestowed by the goddess Ākāśadevī,
+[46/73] ^8-28,^8-29,^8-30,^8-31,^8-32  (5 blk, 1029 src, 3865 payload) … 16.8s  Such examples are immeasurable;
+[47/73] ^8-33,^8-34,^8-35,^8-36,^8-37  (5 blk, 854 src, 4008 payload) … 25.0s  In this interval before rushing away,
+[48/73] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8  (8 blk, 1109 src, 3408 payload) … 22.0s  To avert the signs of Māra
+[49/73] ^9-9,^9-10,^9-11,^9-12,^9-13,^9-14  (6 blk, 962 src, 3471 payload) … 22.1s  The supreme is that all these entities,
+[50/73] ^9-15,^9-16,^9-17,^9-18,^9-19  (5 blk, 873 src, 3591 payload) … 26.6s  Some maintain that although things lack intrinsic na
+[51/73] ^9-20,^9-21,^9-22,^9-23,^9-24  (5 blk, 1105 src, 3733 payload) … 26.6s  All these things that appear as entities
+[52/73] ^9-25,^9-26  (2 blk, 247 src, 3162 payload) … 5.5s  For an individual who has realized in such a way,
+[53/73] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7  (7 blk, 987 src, 3603 payload) … 30.7s  By engaging with the five nectars (*pañcāmṛta*)
+[54/73] ^10-8,^10-9,^10-10,^10-11,^10-12  (5 blk, 825 src, 3263 payload) … 16.3s  In actuality, in meditative experiences, and so fort
+[55/73] ^11-1,^11-2,^11-3,^11-4  (4 blk, 1128 src, 3179 payload) … 22.1s  It creates obstacles to the vital essence and life-f
+[56/73] ^11-5,^11-6,^11-7,^11-8  (4 blk, 1158 src, 4552 payload) … 20.7s  Whichever directional protector is to be subdued,
+[57/73] ^11-9,^11-10,^11-11,^11-12,^11-13  (5 blk, 981 src, 4129 payload) … 13.6s  Alternatively, two fires perform the burning.
+[58/73] ^11-14,^11-15,^11-16,^11-17  (4 blk, 1115 src, 4140 payload) … 13.1s  Furthermore, from the syllable *nṛ*, the form [of th
+[59/73] ^12-1,^12-2,^12-3  (3 blk, 787 src, 4434 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.8s  The rites for subduing those with physical forms are
+[60/73] ^12-4,^12-5,^12-6,^12-7,^12-8,^12-9  (6 blk, 1072 src, 4452 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+35.1s  Alternatively, regarding the application of the *mām
+[61/73] ^12-10,^12-11,^12-12,^12-13  (4 blk, 623 src, 3200 payload) … 10.6s  Alternatively, from the syllable *raṃ* at the heart,
+[62/73] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1104 src, 3655 payload) … 21.8s  For those who desire extraordinary accomplishments (
+[63/73] ^13-9,^13-10,^13-11,^13-12,^13-13  (5 blk, 499 src, 2577 payload) … 5.6s  The vajra, bell, and rosary—
+[64/73] ^14-1,^14-2  (2 blk, 498 src, 2641 payload) … 4.6s  Regarding that, through its application,
+[65/73] ^15-1,^15-2,^15-3,^15-4,^15-5  (5 blk, 866 src, 3620 payload) … 10.4s  For those who desire the supreme *siddhi* from that,
+[66/73] ^15-6,^15-7,^15-8,^15-9  (4 blk, 1163 src, 3911 payload) … 16.3s  At the heart are eight, sixteen, and four.
+[67/73] ^15-10,^15-11,^15-12,^15-13,^15-14  (5 blk, 1015 src, 4373 payload) … 10.3s  Furthermore, regarding these purifications:
+[68/73] ^15-15,^15-16  (2 blk, 288 src, 2957 payload) … 8.1s  Through meditation on various skillful means,
+[69/73] ^16-1,^16-2,^16-3  (3 blk, 1127 src, 3597 payload) … 26.6s  Alternatively, by abandoning the application of the 
+[70/73] ^16-4,^16-5,^16-6  (3 blk, 977 src, 4317 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.1s  To anyone who possesses these secret pith instructio
+[71/73] ^16-7,^16-8,^16-9,^16-10  (4 blk, 1062 src, 4060 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+115.0s  This was not produced by the influence of others; jo
+[72/73] ^a-1  (1 blk, 95 src, 3292 payload) … 7.6s  The Great Sadhana entitled *The Illumination of the 
+[73/73] ^a-2  (1 blk, 204 src, 3027 payload) … 3.4s  Translated by the paṇḍita Guru Padmasambhava and the
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9k_-en.md  (375/375 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9k_-en.jsonl
+calls  73 planned for 375 blocks; 375 blocks translated
+note   37 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-2: 2→7, ^1-14: 8→9, ^1-15: 4→3, ^1-28: 10→9, ^1-31: 3→22, ^1-41: 9→8, ^1-50: 11→10, ^1-55: 5→6, ^1-75: 2→3 …
+
+===== 2026-12-20T00:41:17 --headings
+source     : 1-SOURCES/Text/Na_3C9k_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 21 total, 0 already in ledger, 21 to do
+batching   : 2 call(s) for 21 heading(s)
+[1/2] 20 heading(s) ^0… 8.4s  The Lamp of Suchness (*Tattvapradyota*)
+[2/2] 1 heading(s) ^a-2-0… 5.3s  Translator's Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9k_-en.md  (21 heading(s) translated this run)

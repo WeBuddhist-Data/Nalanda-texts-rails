@@ -1,0 +1,31 @@
+
+===== 2026-12-19T21:49:10 blocks
+source     : 1-SOURCES/Text/At_3CGc_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 9 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 159 src, 1284 payload) … 7.0s  In the language of India:
+[2/9] ^1-1  (1 blk, 317 src, 1879 payload) … 17.6s  For those who wish to accumulate the collection of m
+[3/9] ^2-1  (1 blk, 331 src, 2743 payload) … 9.4s  Second, the presentation of the consecration and arr
+[4/9] ^3-1  (1 blk, 553 src, 3635 payload) … 13.0s  Third, regarding the teaching on the object of *pūjā
+[5/9] ^3-2  (1 blk, 672 src, 3326 payload) … 18.7s  The Source of Phenomena (*dharmodaya*).
+[6/9] ^4-1  (1 blk, 247 src, 3066 payload) … 6.7s  Fourth, the manner of making offerings is shown. Thi
+[7/9] ^5-1  (1 blk, 681 src, 4204 payload) … 15.2s  Fifth, the teaching on how the deities act for the b
+[8/9] ^5-2  (1 blk, 723 src, 4321 payload) … 14.4s  Then, in order to purify both the sensory objects of
+[9/9] ^6-1,^6-2  (2 blk, 292 src, 3503 payload) … 14.5s  The sixth [section], which demonstrates the benefits
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGc_-en.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGc_-en.jsonl
+calls  9 planned for 11 blocks; 11 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-1: 1→3, ^3-1: 1→5, ^3-2: 1→18, ^5-1: 1→5, ^5-2: 1→7, ^6-1: 1→3
+
+===== 2026-12-19T21:51:07 --headings
+source     : 1-SOURCES/Text/At_3CGc_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 13.0s  The Stages of Offering to the Deities
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGc_-en.md  (8 heading(s) translated this run)

@@ -1,0 +1,35 @@
+
+===== 2026-12-19T23:53:40 blocks
+source     : 1-SOURCES/Text/Ka_3CDV.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 10 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 276 src, 1243 payload) … 12.1s  A disciple named Lho-za Tsangpa’i Dbyangs scattered 
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1090 src, 3067 payload) … 10.3s  From counting back through beginningless time,
+[3/10] ^1-8,^1-9  (2 blk, 291 src, 3001 payload) … 3.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-8 … 6.2s  At the time of emergence, it is as if being pulled t
+    ^1-9 … 1.4s  An arrow struck each pore of my skin;
+[4/10] ^2-1,^2-2  (2 blk, 418 src, 3092 payload) … 10.8s  Old age will inevitably come upon these aggregates.
+[5/10] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 778 src, 3585 payload) … 9.6s  Illness will inevitably come to these aggregates.
+[6/10] ^4-1,^4-2,^4-3  (3 blk, 759 src, 3302 payload) … 10.1s  The suffering of seeking what does not exist and fai
+[7/10] ^5-1  (1 blk, 302 src, 3708 payload) … 9.8s  The great suffering of being unable to find what one
+[8/10] ^6-1  (1 blk, 203 src, 3643 payload) … 2.5s  The suffering of fearing an encounter with a hostile
+[9/10] ^7-1,^7-2  (2 blk, 527 src, 3884 payload) … 9.4s  The suffering of fearing separation from beloved kin
+[10/10] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 950 src, 4357 payload) … 19.3s  These eight sufferings are the aggregates of graspin
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDV-en.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDV-en.jsonl
+calls  10 planned for 29 blocks; 29 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-8,^1-9
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^7-2: 6→7, ^8-1: 5→6
+
+===== 2026-12-19T23:55:24 --headings
+source     : 1-SOURCES/Text/Ka_3CDV.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 3.5s  The Teaching on the Specific Types of Suffering for 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDV-en.md  (10 heading(s) translated this run)

@@ -155,6 +155,19 @@ MARKER_CLAUSE = (
 # output. Such a response is a failed call, never a translation.
 API_ERROR_RE = re.compile(r"^\s*Error in translation\b|host\.docker\.internal|/v1/chat/completions")
 
+# The same input refused this many times by the backend is not retried further:
+# the refusal is about the input (seen: a 400 from the model server for one long
+# list-like block), so the caller rescues it instead (see rescue_block in main).
+BACKEND_REFUSALS = 2
+
+
+class BackendErrorText(ValueError):
+    """The endpoint answered 200 with its backend's error as the translation."""
+
+
+class BackendRefused(RuntimeError):
+    """The backend keeps refusing this exact input; retrying it unchanged won't help."""
+
 # Blocks longer than SPLIT_CHARS are translated in parts of at most
 # --batch-max-chars, split at Tibetan sentence ends, and joined back under their
 # one block ID. Single calls above ~2,000-2,500 characters time out, are cut
@@ -541,7 +554,7 @@ def call_api(body, timeout, retries, verbose=False):
     headers = {"Content-Type": "application/json", "Accept": "application/json"}
     if API_KEY:
         headers["X-API-Key"] = API_KEY
-    last = None
+    last, refusals = None, 0
     for attempt in range(1, retries + 1):
         req = urllib.request.Request(ENDPOINT, data=data, headers=headers, method="POST")
         try:
@@ -551,7 +564,7 @@ def call_api(body, timeout, retries, verbose=False):
             if not text:
                 raise ValueError(f"empty translation in response: {payload!r}")
             if API_ERROR_RE.search(text):
-                raise ValueError(f"backend error returned as translation: {text[:120]!r}")
+                raise BackendErrorText(f"backend error returned as translation: {text[:120]!r}")
             return text
         except urllib.error.HTTPError as exc:
             last = exc
@@ -578,6 +591,10 @@ def call_api(body, timeout, retries, verbose=False):
             time.sleep(wait)
         except Exception as exc:  # noqa: BLE001 — network/parse failures, then back off
             last = exc
+            if isinstance(exc, BackendErrorText):
+                refusals += 1
+                if refusals >= BACKEND_REFUSALS:
+                    raise BackendRefused(f"backend refused this input {refusals} times: {exc}") from exc
             if attempt < retries:
                 wait = 2 ** attempt
                 print(f"    ! attempt {attempt}/{retries} failed ({exc}); retrying in {wait}s",
@@ -1259,6 +1276,46 @@ def main():
         ctx_how[ctx] = (header, window, hits, args.context_cap)
         return ctx
 
+    def rescue_block(unit, why):
+        """Translate one block the backend refused in its usual request.
+
+        Step 1: the same block with a minimal context (the work header only: no
+        rolling blocks, no glossary). Step 2: the block in smaller parts, cut at
+        Tibetan sentence ends, each with that minimal context, joined back under
+        the one block ID. Returns (translation, context_sent, extra ledger fields);
+        raises RuntimeError if every step is refused.
+        """
+        ctx0 = build_context(header, [], {"text": unit["text"]}, [], 0, args.context_cap)
+        ctx_how[ctx0] = (header, [], [], args.context_cap)
+        body0 = build_body([unit], ctx0, args)
+        print(f"\n    ! {why}\n    rescue ^{unit['id']}: minimal context … ", end="", flush=True)
+        try:
+            return (call_api(body0, args.timeout, args.retries).strip(), ctx0,
+                    {"rescue": "minimal-context"})
+        except BackendRefused as exc:
+            last = exc
+        src = clean_for_api(unit["text"])
+        n, half = len(src), max(200, args.batch_max_chars // 2)
+        caps = sorted({max(200, min(-(-n // d) + 20, half)) for d in (2, 4)}, reverse=True)
+        for cap in caps:
+            parts = split_long(src, cap)
+            if len(parts) < 2:
+                continue
+            print(f"refused; {len(parts)} parts … ", end="", flush=True)
+            try:
+                outs = []
+                for part, joiner in parts:
+                    pb = dict(body0)
+                    pb[SOURCE_LANG_FIELDS[args.source_language]] = part
+                    outs.append((call_api(pb, args.timeout, args.retries).strip(), joiner))
+            except BackendRefused as exc:
+                last = exc
+                continue
+            return ("".join(o + j for o, j in outs).strip(), ctx0,
+                    {"rescue": f"split-{len(parts)}", "split_parts": len(parts),
+                     "split_part_chars": [len(pt) for pt, _ in parts]})
+        raise RuntimeError(f"rescue failed: {last}")
+
     for bi, batch in enumerate(batches, 1):
         ids = [u["id"] for u in batch]
         ctx = context_for(batch)
@@ -1295,22 +1352,32 @@ def main():
                     pb = dict(body)
                     pb[SOURCE_LANG_FIELDS[args.source_language]] = part
                     outs.append((call_api(pb, args.timeout, args.retries).strip(), joiner))
+                joined, ctx_used = "".join(o + j for o, j in outs).strip(), ctx
+                extra = {"split_parts": len(long_parts),
+                         "split_part_chars": [len(pt) for pt, _ in long_parts]}
+            except BackendRefused as exc:
+                try:
+                    joined, ctx_used, extra = rescue_block(batch[0], str(exc))
+                except RuntimeError as exc2:
+                    stopped_at = ids[0]
+                    print(f"\nSTOPPED at ^{ids[0]}: {exc2}", file=sys.stderr)
+                    break
             except RuntimeError as exc:
                 stopped_at = ids[0]
                 print(f"\nSTOPPED at ^{ids[0]}: {exc}", file=sys.stderr)
                 break
-            joined = "".join(o + j for o, j in outs).strip()
             el = time.time() - t0
-            record(batch[0], joined, el, ids, ctx, False,
-                   {"split_parts": len(long_parts),
-                    "split_part_chars": [len(pt) for pt, _ in long_parts]})
+            record(batch[0], joined, el, ids, ctx_used, False, extra)
             n_done += 1
             print(f"{el:.1f}s  {joined.split(chr(10))[0][:52]}")
             continue
 
         t0 = time.time()
+        refused = None
         try:
             translation = call_api(body, args.timeout, args.retries)
+        except BackendRefused as exc:
+            refused = exc
         except RuntimeError as exc:
             stopped_at = ids[0]
             print(f"\nSTOPPED at ^{ids[0]}: {exc}", file=sys.stderr)
@@ -1320,11 +1387,25 @@ def main():
             break
         elapsed = time.time() - t0
 
-        segs = split_batch_response(translation, len(batch))
-        how = "markers"
-        if segs is None:
-            segs = split_verse_by_blank_lines(translation, batch)
-            how = "verse-blank-lines"
+        if refused is not None and len(batch) == 1:
+            try:
+                one, ctx_used, extra = rescue_block(batch[0], str(refused))
+            except RuntimeError as exc:
+                stopped_at = ids[0]
+                print(f"\nSTOPPED at ^{ids[0]}: {exc}", file=sys.stderr)
+                break
+            el = time.time() - t0
+            record(batch[0], one, el, ids, ctx_used, False, extra)
+            n_done += 1
+            print(f"{el:.1f}s  {one.split(chr(10))[0][:52]}")
+            continue
+
+        segs, how = None, "markers"
+        if refused is None:
+            segs = split_batch_response(translation, len(batch))
+            if segs is None:
+                segs = split_verse_by_blank_lines(translation, batch)
+                how = "verse-blank-lines"
         if segs is not None:
             for unit, seg in zip(batch, segs):
                 record(unit, seg, elapsed, ids, ctx, False,
@@ -1337,8 +1418,8 @@ def main():
 
         # Markers came back wrong -- never guess the split. Re-run one per call.
         fallbacks.append(ids)
-        print(f"{elapsed:.1f}s  ! marker split failed; retrying {len(batch)} blocks singly",
-              flush=True)
+        why = "backend refused the batch" if refused is not None else "marker split failed"
+        print(f"{elapsed:.1f}s  ! {why}; retrying {len(batch)} blocks singly", flush=True)
         for unit in batch:
             if args.sleep:
                 time.sleep(args.sleep)
@@ -1346,14 +1427,22 @@ def main():
             solo = build_body([unit], solo_ctx, args)
             print(f"    ^{unit['id']} … ", end="", flush=True)
             t0 = time.time()
+            extra = None
             try:
                 one = call_api(solo, args.timeout, args.retries)
+            except BackendRefused as exc:
+                try:
+                    one, solo_ctx, extra = rescue_block(unit, str(exc))
+                except RuntimeError as exc2:
+                    stopped_at = unit["id"]
+                    print(f"\nSTOPPED at ^{unit['id']}: {exc2}", file=sys.stderr)
+                    break
             except RuntimeError as exc:
                 stopped_at = unit["id"]
                 print(f"\nSTOPPED at ^{unit['id']}: {exc}", file=sys.stderr)
                 break
             el = time.time() - t0
-            record(unit, one.strip(), el, [unit["id"]], solo_ctx, True)
+            record(unit, one.strip(), el, [unit["id"]], solo_ctx, True, extra)
             n_done += 1
             print(f"{el:.1f}s  {one.strip().split(chr(10))[0][:52]}")
         if stopped_at:

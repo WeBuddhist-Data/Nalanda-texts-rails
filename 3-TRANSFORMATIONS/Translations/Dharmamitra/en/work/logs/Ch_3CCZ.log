@@ -1,0 +1,33 @@
+
+===== 2026-12-19T19:10:04 blocks
+source     : 1-SOURCES/Text/Ch_3CCZ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 72 total, 0 already in ledger, 72 to do
+batching   : 11 calls for 72 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 137 src, 1283 payload) … 3.8s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1111 src, 2812 payload) … 6.8s  Taking refuge in the Three Jewels is the root of the
+[3/11] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1098 src, 3373 payload) … 20.1s  That primordial wisdom (*jñāna*) free from conceptua
+[4/11] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1095 src, 3428 payload) … 14.6s  Although the wish-fulfilling jewel
+[5/11] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1089 src, 3506 payload) … 18.8s  Exhaustion, dispassion, and *nirvāṇa*;
+[6/11] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1082 src, 3463 payload) … 38.7s  Those who have not given rise to the noble path,
+[7/11] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (9 blk, 1127 src, 3468 payload) … 18.6s  In that, there is no nirvāṇa;
+[8/11] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62  (8 blk, 1120 src, 3471 payload) … 18.9s  Likewise, in the extensive *Piṭaka*,
+[9/11] ^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (6 blk, 645 src, 3452 payload) … 14.0s  The primordial wisdom of omniscience
+[10/11] ^a-1  (1 blk, 52 src, 2029 payload) … 19.5s  This concludes the work composed by the venerable ma
+[11/11] ^a-2  (1 blk, 138 src, 1944 payload) … 5.2s  Translated, edited, and finalized by the great India
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCZ-en.md  (72/72 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCZ-en.jsonl
+calls  11 planned for 72 blocks; 72 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→3, ^1-3: 4→3, ^1-8: 4→3, ^1-22: 4→5, ^1-33: 4→3
+
+===== 2026-12-19T19:13:03 --headings
+source     : 1-SOURCES/Text/Ch_3CCZ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 10.5s  The Seventy Verses on Taking Refuge in the Three Jew
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCZ-en.md  (6 heading(s) translated this run)

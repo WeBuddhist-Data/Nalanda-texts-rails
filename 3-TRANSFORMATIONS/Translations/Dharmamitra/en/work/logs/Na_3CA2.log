@@ -1,0 +1,34 @@
+
+===== 2026-12-20T01:30:52 blocks
+source     : 1-SOURCES/Text/Na_3CA2.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 12 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 131 src, 1273 payload) … 2.7s  In the language of India:
+[2/12] ^1-1,^1-2  (2 blk, 118 src, 1789 payload) … 2.2s  To the lotus feet of the Guru,
+[3/12] ^1-3  (1 blk, 30 src, 1652 payload) … 4.5s  Taking [the essence] through the power of wisdom, an
+[4/12] ^1-4  (1 blk, 32 src, 1669 payload) … 1.2s  One takes its nectar through the power [of the pract
+[5/12] ^1-5  (1 blk, 27 src, 1700 payload) … 2.8s  Not concealing [the teachings] from those who are un
+[6/12] ^1-6  (1 blk, 28 src, 1581 payload) … 4.3s  Engaging in disputes within the assembly.
+[7/12] ^1-7  (1 blk, 28 src, 1564 payload) … 1.1s  Teaching other dharmas to those endowed with faith, 
+[8/12] ^1-8  (1 blk, 27 src, 1560 payload) … 0.9s  Dwell among the śrāvakas for seven nights.
+[9/12] ^1-9  (1 blk, 34 src, 1533 payload) … 7.8s  One assumes the pride of a yogi through falsehood.
+[10/12] ^1-10  (1 blk, 143 src, 1657 payload) … 4.1s  Teaching the Dharma to those without faith—
+[11/12] ^a-1  (1 blk, 85 src, 1914 payload) … 1.7s  The *Sthūlāpatti* of the Vajrayāna, composed by the 
+[12/12] ^a-2  (1 blk, 270 src, 2214 payload) … 2.0s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA2-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CA2-en.jsonl
+calls  12 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T01:31:27 --headings
+source     : 1-SOURCES/Text/Na_3CA2.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 6.2s  The Gross Downfalls of the Vajrayāna
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA2-en.md  (14 heading(s) translated this run)

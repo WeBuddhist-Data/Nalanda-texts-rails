@@ -1,0 +1,30 @@
+
+===== 2026-12-20T01:31:28 blocks
+source     : 1-SOURCES/Text/Na_3CBK.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 8 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1  (1 blk, 53 src, 1013 payload) … 5.4s  The Ritual of the Avā Medicine as Expounded by the M
+[2/8] ^1-1  (1 blk, 489 src, 1754 payload) … 11.2s  This medicine, *ava*, is for the treatment of fractu
+[3/8] ^2-1  (1 blk, 101 src, 2763 payload) … 2.2s  Regarding the selection of constellations:
+[4/8] ^3-1  (1 blk, 220 src, 3305 payload) … 8.0s  As for the method of administering the medicine, reg
+[5/8] ^4-1,^4-2  (2 blk, 1125 src, 4893 payload) … 20.9s  The varieties of benefits are as follows:
+[6/8] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1190 src, 4383 payload) … 18.3s  Furthermore, regarding another formulation:
+[7/8] ^5-7,^5-8,^5-9,^5-10  (4 blk, 773 src, 3744 payload) … 13.6s  Boil *avasoṃarāja* in goat’s milk and drink it.
+[8/8] ^a-1  (1 blk, 57 src, 3006 payload) … 2.1s  The ritual of the medicinal plant *ava* composed by 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBK-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBK-en.jsonl
+calls  8 planned for 17 blocks; 17 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→21, ^2-1: 1→3, ^3-1: 1→6, ^4-1: 1→13, ^4-2: 1→26, ^5-1: 1→13, ^5-3: 4→3, ^5-7: 3→2, ^5-10: 14→13
+
+===== 2026-12-20T01:32:50 --headings
+source     : 1-SOURCES/Text/Na_3CBK.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 4.1s  The Ritual of the Avā Medicine as Expounded by the M
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBK-en.md  (9 heading(s) translated this run)

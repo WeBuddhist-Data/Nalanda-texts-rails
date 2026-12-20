@@ -1,0 +1,26 @@
+
+===== 2026-12-19T21:42:13 blocks
+source     : 1-SOURCES/Text/At_3CGK.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 4 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 44 src, 980 payload) … 1.3s  Homage to the Bhagavatī Tārā.
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 1052 src, 2440 payload) … 14.5s  The Lord of Yogins enters a meditation cell, sits up
+[3/4] ^2-1,^2-2,^2-3  (3 blk, 457 src, 3917 payload) … 17.8s  One should engage in the recitation of the defects.
+[4/4] ^a-1  (1 blk, 84 src, 2463 payload) … 2.4s  This concludes the work composed by the learned mast
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGK-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGK-en.jsonl
+calls  4 planned for 8 blocks; 8 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-1: 1→3
+
+===== 2026-12-19T21:42:49 --headings
+source     : 1-SOURCES/Text/At_3CGK.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  The Protection from the Eight Fears
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGK-en.md  (6 heading(s) translated this run)

@@ -1,0 +1,28 @@
+
+===== 2026-12-19T22:44:32 blocks
+source     : 1-SOURCES/Text/Ch_3CCf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 20 total, 0 already in ledger, 20 to do
+batching   : 6 calls for 20 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 143 src, 1280 payload) … 9.8s  In the language of India: *Madhyamikāvatāraprajñā-nā
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1037 src, 2768 payload) … 12.5s  I shall explain the meaning of entering the wisdom o
+[3/6] ^1-8,^1-9  (2 blk, 293 src, 2935 payload) … 5.4s  Within the state of primordial non-arising,
+[4/6] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 959 src, 3544 payload) … 8.8s  Its meaning is that which is to be meditated upon:
+[5/6] ^a-1  (1 blk, 49 src, 1908 payload) … 5.8s  This concludes the work composed by the great master
+[6/6] ^a-2  (1 blk, 63 src, 1666 payload) … 2.9s  This was translated by that very paṇḍita and the tra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCf_-en.md  (20/20 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCf_-en.jsonl
+calls  6 planned for 20 blocks; 20 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-6: 4→3, ^2-3: 5→4
+
+===== 2026-12-19T22:45:18 --headings
+source     : 1-SOURCES/Text/Ch_3CCf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 14.0s  The Entrance to Wisdom: A Treatise on the Middle Way
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCf_-en.md  (7 heading(s) translated this run)

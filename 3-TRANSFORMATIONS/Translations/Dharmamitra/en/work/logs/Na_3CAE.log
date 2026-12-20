@@ -1,0 +1,32 @@
+
+===== 2026-12-20T00:41:45 blocks
+source     : 1-SOURCES/Text/Na_3CAE.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 10 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 114 src, 1246 payload) … 3.9s  In the language of India:
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1109 src, 2728 payload) … 8.1s  To the Blessed One Hayagrīva, the Bestower of Bliss,
+[3/10] ^1-6  (1 blk, 156 src, 3357 payload) … 1.4s  I rejoice in all virtuous deeds.
+[4/10] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1119 src, 4259 payload) … 11.4s  Following that, meditate on the four immeasurable ab
+[5/10] ^2-7,^2-8,^2-9  (3 blk, 1077 src, 4583 payload) … 10.0s  I myself am the Bhagavan, glorious Hayagrīva.
+[6/10] ^2-10  (1 blk, 159 src, 2531 payload) … 3.8s  Upon the handle of that crossed-vajra (*viśvavajra*)
+[7/10] ^3-1,^3-2  (2 blk, 1065 src, 4117 payload) … 8.2s  If one becomes weary from meditation,
+[8/10] ^3-3,^3-4,^3-5,^3-6,^3-7  (5 blk, 1020 src, 2943 payload) … 6.7s  By meditating on oneself as Hayagrīva,
+[9/10] ^a-1  (1 blk, 41 src, 2447 payload) … 1.5s  This concludes the work composed by the master Nāgār
+[10/10] ^a-2  (1 blk, 28 src, 1853 payload) … 2.4s  Translated by the bhikṣu Bari.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAE-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAE-en.jsonl
+calls  10 planned for 27 blocks; 27 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 3→4, ^1-4: 11→15, ^2-4: 10→9, ^2-6: 11→10
+
+===== 2026-12-20T00:42:42 --headings
+source     : 1-SOURCES/Text/Na_3CAE.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 2.3s  The Sadhana of Hayagrīva
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAE-en.md  (8 heading(s) translated this run)

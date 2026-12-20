@@ -1,0 +1,26 @@
+
+===== 2026-12-20T01:25:11 blocks
+source     : 1-SOURCES/Text/Na_3CBC.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 4 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^1-1,^1-2  (2 blk, 380 src, 1506 payload) … 4.6s  Master, please attend to me.
+[2/4] ^2-1,^2-2  (2 blk, 752 src, 2975 payload) … 8.0s  Venerable Master, please attend to me.
+[3/4] ^3-1  (1 blk, 346 src, 3409 payload) … 8.0s  Master, please attend to me.
+[4/4] ^a-1  (1 blk, 126 src, 3730 payload) … 1.4s  "Thus, twice and thrice"—this concludes the ritual f
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBC-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBC-en.jsonl
+calls  4 planned for 6 blocks; 6 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→6, ^2-1: 1→22, ^3-1: 1→13
+
+===== 2026-12-20T01:25:33 --headings
+source     : 1-SOURCES/Text/Na_3CBC.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.2s  The Ritual for the Ten Trainings
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBC-en.md  (6 heading(s) translated this run)

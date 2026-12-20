@@ -1,0 +1,40 @@
+
+===== 2026-12-19T23:51:39 blocks
+source     : 1-SOURCES/Text/Di_3CEv_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 30 total, 0 already in ledger, 30 to do
+batching   : 18 calls for 30 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 167 src, 1324 payload) … 4.7s  In the language of India:
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1148 src, 2894 payload) … 23.2s  Proof and refutation,
+[3/18] ^1-6,^1-7  (2 blk, 916 src, 4508 payload) … 18.5s  Examples are divided into two types:
+[4/18] ^1-8,^1-9  (2 blk, 1105 src, 4941 payload) … 11.9s  Even among those things intended to be proven, those
+[5/18] ^1-10  (1 blk, 162 src, 2272 payload) … 2.0s  These statements are gateways for negating the intri
+[6/18] ^2-1  (1 blk, 595 src, 3125 payload) … 11.9s  The three—unestablished, inconclusive, and contradic
+[7/18] ^2-2  (1 blk, 685 src, 3814 payload) … 5.9s  The uncertain (*anaikāntika*) is divided into six ty
+[8/18] ^2-3,^2-4  (2 blk, 926 src, 4121 payload) … 10.0s  That which exists in one part of the similar class (
+[9/18] ^2-5,^2-6  (2 blk, 661 src, 4486 payload) … 15.0s  Regarding that which exists in only one part of both
+[10/18] ^2-7  (1 blk, 1376 src, 4350 payload) … 11.4s  Contradictory reasons (*viruddha*) are divided into 
+[11/18] ^3-1  (1 blk, 392 src, 1471 payload) … 6.6s  The fallacious examples (*dṛṣṭāntābhāsa*) are as fol
+[12/18] ^3-2  (1 blk, 989 src, 3206 payload) … 12.9s  Regarding that, the non-establishment of the probans
+[13/18] ^3-3,^3-4  (2 blk, 1032 src, 4836 payload) … 11.1s  A reversed positive concomitance (*anvaya*) is, for 
+[14/18] ^4-1,^4-2  (2 blk, 955 src, 4772 payload) … 12.4s  Regarding the objects to be thoroughly realized by o
+[15/18] ^5-1  (1 blk, 362 src, 2461 payload) … 6.4s  The expressions of faults in a proof are refutations
+[16/18] ^6-1,^6-2  (2 blk, 645 src, 3988 payload) … 11.0s  Those who voice criticisms against a proof that is f
+[17/18] ^a-1  (1 blk, 81 src, 2840 payload) … 6.7s  Thus ends "The Gateway to Reasoning," composed by th
+[18/18] ^a-2  (1 blk, 141 src, 3127 payload) … 2.8s  Translated by the Śākya bhikṣu Drakpa Gyaltsen Palza
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEv_-en.md  (30/30 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEv_-en.jsonl
+calls  18 planned for 30 blocks; 30 blocks translated
+note   18 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 1→11, ^1-7: 1→8, ^1-8: 1→15, ^1-9: 1→5, ^2-1: 1→8, ^2-2: 1→11, ^2-3: 1→5, ^2-4: 1→4, ^2-5: 1→4 …
+
+===== 2026-12-19T23:54:43 --headings
+source     : 1-SOURCES/Text/Di_3CEv_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 13.1s  The Treatise Entitled *The Gateway to Engaging in Va
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEv_-en.md  (11 heading(s) translated this run)

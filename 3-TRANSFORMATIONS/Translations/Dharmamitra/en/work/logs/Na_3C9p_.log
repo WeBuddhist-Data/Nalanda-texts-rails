@@ -1,0 +1,28 @@
+
+===== 2026-12-20T01:28:22 blocks
+source     : 1-SOURCES/Text/Na_3C9p_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 28 total, 0 already in ledger, 28 to do
+batching   : 6 calls for 28 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 107 src, 1235 payload) … 1.8s  In the language of India:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1098 src, 2713 payload) … 18.1s  To the Sovereign Vajra-holder,
+[3/6] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1108 src, 3788 payload) … 19.1s  When the requisites for offering are complete,
+[4/6] ^1-18,^1-19,^1-20,^1-21,^1-22  (5 blk, 678 src, 3154 payload) … 9.9s  With two *torma* offerings, present the great *torma
+[5/6] ^2-1,^2-2,^2-3  (3 blk, 386 src, 2231 payload) … 9.2s  Regarding the external funeral rites for the decease
+[6/6] ^a-1  (1 blk, 39 src, 2370 payload) … 8.4s  This concludes the work composed by the Bhikṣu Nāgār
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9p_-en.md  (28/28 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9p_-en.jsonl
+calls  6 planned for 28 blocks; 28 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-5: 6→5, ^1-19: 6→14, ^1-20: 1→2
+
+===== 2026-12-20T01:29:28 --headings
+source     : 1-SOURCES/Text/Na_3C9p_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 1.7s  The Ornament of Consecration
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9p_-en.md  (6 heading(s) translated this run)

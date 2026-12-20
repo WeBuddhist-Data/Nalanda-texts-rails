@@ -1,0 +1,104 @@
+
+===== 2026-12-19T21:01:22 blocks
+source     : 1-SOURCES/Text/At_3CFd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 209 total, 0 already in ledger, 209 to do
+batching   : 61 calls for 209 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/61] ^I-1,^I-2  (2 blk, 143 src, 1279 payload) … 6.6s  In the language of India:
+[2/61] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 736 src, 2436 payload) … 12.9s  Blazing like the fire at the end of an eon,
+[3/61] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 1136 src, 3897 payload) … 20.3s  Wisdom is twofold: wisdom with an object of observat
+[4/61] ^1-12,^1-13,^1-14,^1-15  (4 blk, 1062 src, 3420 payload) … 41.9s  ! marker split failed; retrying 4 blocks singly
+    ^1-12 … 16.2s  Thus it was said.
+    ^1-13 … 7.4s  Now, here is the protection of yoga:
+    ^1-14 … 3.3s  From what is one to be protected?
+    ^1-15 … 8.5s  These are the discordant factors:
+[5/61] ^1-16,^1-17,^1-18  (3 blk, 1077 src, 3486 payload) … 15.8s  Regarding the instruction, “Then, one should generat
+[6/61] ^1-19,^1-20  (2 blk, 457 src, 3827 payload) … 12.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-19 … 9.4s  Furthermore, it is said:
+    ^1-20 … 31.5s  Form is entirely emptiness;
+[7/61] ^1-21  (1 blk, 1147 src, 4075 payload) … 19.3s  Thus it was said:
+[8/61] ^1-22,^1-23,^1-24,^1-25  (4 blk, 1135 src, 2387 payload) … 27.5s  Regarding the phrase "In that way," and so forth:
+[9/61] ^1-26,^1-27,^1-28,^1-29,^1-30  (5 blk, 1180 src, 4207 payload) … 21.4s  Thus, the method for taming various [beings] is for 
+[10/61] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (6 blk, 885 src, 3481 payload) … 26.6s  Now, it is universally renowned that there is no one
+[11/61] ^1-37,^1-38,^1-39  (3 blk, 1010 src, 3912 payload) … 31.5s  Thus, for the yogin endowed with the wisdom of selfl
+[12/61] ^1-40  (1 blk, 593 src, 2615 payload) … 21.0s  In this regard, the meaning is as follows:
+[13/61] ^1-41,^1-42  (2 blk, 849 src, 4417 payload) … 25.5s  Then, preceded by the recitation of the mantra *oṃ ś
+[14/61] ^1-43  (1 blk, 884 src, 4194 payload) … 35.8s  Then, in order to generate the deities of the suppor
+[15/61] ^1-44,^1-45,^1-46  (3 blk, 912 src, 4540 payload) … 16.4s  The moon possesses five qualities: it is white; it h
+[16/61] ^1-47,^1-48  (2 blk, 1081 src, 4641 payload) … 23.2s  Regarding the nature of Vajrasattva:
+[17/61] ^1-49  (1 blk, 878 src, 2872 payload) … 16.7s  Now, in order to demonstrate the characteristics of 
+[18/61] ^1-50,^1-51,^1-52,^1-53  (4 blk, 1144 src, 4606 payload) … 19.3s  In that regard, the yogin dwelling in seclusion with
+[19/61] ^1-54,^1-55,^1-56,^1-57,^1-58  (5 blk, 752 src, 3732 payload) … 14.5s  Conceptualization is a great demon;
+[20/61] ^1-59,^1-60  (2 blk, 871 src, 3503 payload) … 35.0s  Through realizing the non-dual union, there is non-d
+[21/61] ^1-61,^1-62,^1-63  (3 blk, 981 src, 4551 payload) … 35.3s  The face is unpleasant due to dissatisfaction with w
+[22/61] ^1-64  (1 blk, 744 src, 3597 payload) … 19.1s  Regarding the passage beginning with “In her presenc
+[23/61] ^1-65,^1-66  (2 blk, 711 src, 4134 payload) … 25.9s  The four [deities] beginning with Ḍākinī should also
+[24/61] ^1-67  (1 blk, 1211 src, 4257 payload) … 35.0s  Here, the yogi knows the five aggregates to be unbor
+[25/61] ^1-68,^1-69  (2 blk, 1147 src, 2399 payload) … 24.5s  In order to demonstrate the meditation on the thirty
+[26/61] ^1-70,^1-71  (2 blk, 596 src, 3450 payload) … 16.1s  The mantras of the six yoginīs are *oṃ vaṃ* and so f
+[27/61] ^1-72,^1-73  (2 blk, 1179 src, 4098 payload) … 40.6s  Now, in order to teach the pith instructions for con
+[28/61] ^1-74,^1-75,^1-76,^1-77,^1-78,^1-79,^1-80  (7 blk, 884 src, 3141 payload) … 12.8s  This is called the generation of the *samayasattva*.
+[29/61] ^1-81,^1-82  (2 blk, 840 src, 3083 payload) … 36.4s  To demonstrate that, [it says]:
+[30/61] ^1-83,^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90  (8 blk, 1077 src, 4755 payload) … 25.1s  Having visualized them directly and made offerings, 
+[31/61] ^1-91,^1-92,^1-93  (3 blk, 795 src, 2862 payload) … 17.7s  In order to teach the conferral of empowerment, whic
+[32/61] ^1-94,^1-95,^1-96  (3 blk, 1186 src, 4882 payload) … 30.3s  ! marker split failed; retrying 3 blocks singly
+    ^1-94 … 24.6s  Thus it is said.
+    ^1-95 … 19.4s  In order to demonstrate the commitments (*samaya*) t
+    ^1-96 … 7.5s  The first joy is the Hero (vīra);
+[33/61] ^1-97,^1-98,^1-99,^1-100,^1-101  (5 blk, 1185 src, 4188 payload) … 41.8s  Thus it was said.
+[34/61] ^1-102,^1-103,^1-104,^1-105  (4 blk, 1122 src, 4420 payload) … 32.7s  Thus, a yogin who possesses the aspiration for the s
+[35/61] ^1-106,^1-107,^1-108  (3 blk, 978 src, 4237 payload) … 26.0s  Visualize a square vajra fence. In the directions, s
+[36/61] ^1-109,^1-110  (2 blk, 1104 src, 4946 payload) … 36.1s  Then, from the *hūṃ* at the heart, [emanate] the whi
+[37/61] ^1-111,^1-112  (2 blk, 831 src, 2548 payload) … 31.6s  Then, having invited [the deities] with faith as bef
+[38/61] ^1-113,^1-114  (2 blk, 1015 src, 4489 payload) … 36.7s  Thus, within the excellent form of the syllable *E*,
+[39/61] ^1-115,^1-116  (2 blk, 1139 src, 3460 payload) … 28.1s  Then, having meditated upon the body mandala:
+[40/61] ^1-117,^1-118,^1-119,^1-120,^1-121  (5 blk, 1153 src, 4260 payload) … 43.3s  ! marker split failed; retrying 5 blocks singly
+    ^1-117 … 2.9s  Then, once again, invite the thirty-seven [deities] 
+    ^1-118 … 5.0s  The great bliss of the empowerment music,
+    ^1-119 … 4.3s  A-la-la-ho!
+    ^1-120 … 5.8s  Then, the four consorts dissolve into Vārāhī. One sh
+    ^1-121 … 6.6s  Then the glorious Heruka said: “Son of noble family,
+[41/61] ^1-122  (1 blk, 419 src, 3892 payload) … 6.4s  Thus, not seeing anything whatsoever as having an in
+[42/61] ^1-123  (1 blk, 892 src, 4196 payload) … 29.3s  Then, visualize that the deities who conferred the e
+[43/61] ^1-124,^1-125,^1-126,^1-127,^1-128,^1-129  (6 blk, 898 src, 4506 payload) … 22.4s  Then, as before, perform the consecration of the vaj
+[44/61] ^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138  (9 blk, 1172 src, 3643 payload) … 32.9s  Thus it is said: non-conceptuality is *samādhi*. Fol
+[45/61] ^1-139,^1-140,^1-141  (3 blk, 713 src, 3021 payload) … 20.3s  In order to dispel such faults and provide relief to
+[46/61] ^1-142,^1-143,^1-144,^1-145  (4 blk, 995 src, 4357 payload) … 24.4s  ! marker split failed; retrying 4 blocks singly
+    ^1-142 … 8.9s  Thus it is said.
+    ^1-143 … 5.6s  Possessing the causes for accomplishment in such a m
+    ^1-144 … 4.3s  That too is a fault.
+    ^1-145 … 3.5s  If one asks, "What should be done in that regard?"
+[47/61] ^1-146,^1-147,^1-148,^1-149,^1-150  (5 blk, 1145 src, 3973 payload) … 17.4s  "One must certainly protect [oneself] with the *sama
+[48/61] ^1-151,^1-152,^1-153,^1-154  (4 blk, 832 src, 3878 payload) … 26.5s  “Engaging in the conduct of the five families” means
+[49/61] ^1-155,^1-156  (2 blk, 787 src, 3613 payload) … 23.3s  ! marker split failed; retrying 2 blocks singly
+    ^1-155 … 23.5s  Thus it was said.
+    ^1-156 … 7.7s  Then, during the post-meditation intervals, as befor
+[50/61] ^1-157,^1-158  (2 blk, 862 src, 4312 payload) … 20.0s  Now, in order to teach the completion stage (*niṣpan
+[51/61] ^1-159,^1-160  (2 blk, 929 src, 4676 payload) … 31.4s  In this regard, the pith instruction is as follows:
+[52/61] ^2-1,^2-2,^2-3  (3 blk, 1056 src, 4862 payload) … 47.8s  Now, in order to teach the non-dual *mahāmudrā* of u
+[53/61] ^2-4  (1 blk, 169 src, 3033 payload) … 4.3s  Regarding that, the pith instruction is as follows:
+[54/61] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9  (9 blk, 1131 src, 4704 payload) … 41.8s  Now, in order to demonstrate the benefits of that sa
+[55/61] ^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19  (10 blk, 824 src, 3255 payload) … 23.0s  “Deathless” means that because views such as eternal
+[56/61] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1083 src, 2937 payload) … 38.5s  First, the purity of transference shall be explained
+[57/61] ^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (6 blk, 870 src, 3946 payload) … 14.5s  Regarding the passage beginning with, “Although it a
+[58/61] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1019 src, 2920 payload) … 20.5s  Now, in order to demonstrate the benefits of abiding
+[59/61] ^5-7,^5-8,^5-9,^5-10  (4 blk, 709 src, 3437 payload) … 32.3s  Through unbearable austerities and vows,
+[60/61] ^a-1  (1 blk, 175 src, 2211 payload) … 4.9s  This concludes the exposition of the meaning of the 
+[61/61] ^a-2  (1 blk, 87 src, 2433 payload) … 5.7s  It was translated, edited, and finalized by that ver
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFd_-en.md  (209/209 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFd_-en.jsonl
+calls  61 planned for 209 blocks; 209 blocks translated
+note   6 batch(es) fell back to one-block calls: ^1-12,^1-13,^1-14,^1-15; ^1-19,^1-20; ^1-94,^1-95,^1-96; ^1-117,^1-118,^1-119,^1-120,^1-121; ^1-142,^1-143,^1-144,^1-145 …
+note   73 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-12: 1→11, ^1-13: 1→2, ^1-15: 1→6, ^1-16: 1→2, ^1-17: 1→3, ^1-19: 1→7, ^1-21: 1→6, ^1-22: 1→4, ^1-23: 1→2 …
+
+===== 2026-12-19T21:30:14 --headings
+source     : 1-SOURCES/Text/At_3CFd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 9.1s  The Analysis of Clear Realization (Abhisamayavibhaṅg
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFd_-en.md  (10 heading(s) translated this run)

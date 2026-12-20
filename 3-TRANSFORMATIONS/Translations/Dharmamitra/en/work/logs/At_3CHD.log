@@ -1,0 +1,27 @@
+
+===== 2026-12-19T18:32:29 blocks
+source     : 1-SOURCES/Text/At_3CHD.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 5 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 115 src, 1242 payload) … 7.0s  In the language of India:
+[2/5] ^1-1  (1 blk, 1161 src, 2592 payload) … 15.6s  Venerable Saṅgha, please attend to me.
+[3/5] ^1-2  (1 blk, 1979 src, 3028 payload) … long block, 2 parts … 26.8s  Venerable Saṅgha, please attend to me.
+[4/5] ^a-1  (1 blk, 81 src, 1130 payload) … 2.7s  The ritual for the confession of downfalls composed 
+[5/5] ^a-2  (1 blk, 115 src, 1424 payload) … 3.2s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHD-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHD-en.jsonl
+calls  5 planned for 6 blocks; 6 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→11, ^1-2: 1→30
+
+===== 2026-12-19T18:33:25 --headings
+source     : 1-SOURCES/Text/At_3CHD.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.9s  The Ritual for Confessing Downfalls
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHD-en.md  (6 heading(s) translated this run)

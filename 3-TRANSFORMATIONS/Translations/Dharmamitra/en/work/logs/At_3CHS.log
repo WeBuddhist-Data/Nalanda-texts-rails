@@ -1,0 +1,25 @@
+
+===== 2026-12-19T18:38:44 blocks
+source     : 1-SOURCES/Text/At_3CHS.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3 total, 0 already in ledger, 3 to do
+batching   : 3 calls for 3 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 1007 payload) … 2.2s  Homage to the glorious Vajravidāraṇa!
+[2/3] ^1-1  (1 blk, 1278 src, 2507 payload) … 12.9s  A practitioner possessing the samaya who wishes to c
+[3/3] ^a-1  (1 blk, 82 src, 1158 payload) … 2.5s  This concludes the Wheel for Entrusting the Object o
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHS-en.md  (3/3 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHS-en.jsonl
+calls  3 planned for 3 blocks; 3 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3
+
+===== 2026-12-19T18:39:02 --headings
+source     : 1-SOURCES/Text/At_3CHS.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 19.3s  The Glorious Wheel for Subjecting the Object of Acco
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHS-en.md  (5 heading(s) translated this run)

@@ -1,0 +1,264 @@
+
+===== 2026-12-19T20:59:48 blocks
+source     : 1-SOURCES/Text/As_3CDv_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1044 total, 0 already in ledger, 1044 to do
+batching   : 234 calls for 1044 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/234] ^I-1,^I-2  (2 blk, 140 src, 1271 payload) … 16.3s  In the language of India: *Abhidharmasamuccaya*
+[2/234] ^1-1,^1-2,^1-3  (3 blk, 290 src, 1992 payload) … 5.2s  The Summary:
+[3/234] ^1-4  (1 blk, 902 src, 2902 payload) … 42.4s  How many aggregates (*skandha*) are there?
+[4/234] ^1-5,^1-6,^1-7,^1-8,^1-9  (5 blk, 1075 src, 2322 payload) … 28.8s  Why are there exactly five aggregates (*skandha*)?
+[5/234] ^1-10,^1-11,^1-12,^1-13,^1-14  (5 blk, 1010 src, 3949 payload) … 21.1s  What is the definition of the aggregate of form (*rū
+[6/234] ^1-15,^1-16,^1-17,^1-18  (4 blk, 998 src, 3773 payload) … 19.8s  What is the characteristic of conditioned phenomena 
+[7/234] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 1192 src, 4542 payload) … 20.8s  What is the definition of the visual consciousness e
+[8/234] ^1-26,^1-27,^1-28,^1-29,^1-30  (5 blk, 952 src, 3479 payload) … 36.5s  What is the ear faculty (*śrotra-indriya*)?
+[9/234] ^1-31,^1-32,^1-33  (3 blk, 874 src, 4016 payload) … 39.6s  What is sound?
+[10/234] ^1-34,^1-35  (2 blk, 580 src, 4132 payload) … 17.8s  What is the portion of the tangible?
+[11/234] ^1-36,^1-37  (2 blk, 1118 src, 4442 payload) … 31.5s  What is the formal presentation of the aggregate of 
+[12/234] ^1-38,^1-39  (2 blk, 240 src, 4034 payload) … 9.8s  What is that which is accompanied by material things
+[13/234] ^2-1,^2-2,^2-3  (3 blk, 924 src, 3479 payload) … 43.6s  What is the presentation of the aggregate of percept
+[14/234] ^3-1  (1 blk, 491 src, 4110 payload) … 7.7s  What is the presentation of the aggregate of formati
+[15/234] ^3-2,^3-3,^3-4,^3-5  (4 blk, 1145 src, 4410 payload) … 56.3s  What, then, are they?
+[16/234] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15  (10 blk, 1158 src, 3374 payload) … 40.2s  What is aspiration (*chanda*)?
+[17/234] ^3-16,^3-17,^3-18,^3-19,^3-20,^3-21  (6 blk, 1187 src, 3598 payload) … 22.2s  What is non-delusion (*amoha*)?
+[18/234] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (7 blk, 1076 src, 4097 payload) … 30.8s  What is attachment (*rāga*)?
+[19/234] ^3-29,^3-30,^3-31  (3 blk, 946 src, 3673 payload) … 14.5s  What is the dogmatic adherence to views (*dṛṣṭiparām
+[20/234] ^3-32,^3-33,^3-34,^3-35  (4 blk, 846 src, 4468 payload) … 22.2s  Among these five views, how many are views of superi
+[21/234] ^3-36,^3-37,^3-38,^3-39,^3-40  (5 blk, 1081 src, 4099 payload) … 33.2s  Regarding the twenty extreme views of the transitory
+[22/234] ^3-41,^3-42,^3-43,^3-44,^3-45,^3-46  (6 blk, 1076 src, 3711 payload) … 21.2s  What is concealment (*mrakṣa*)?
+[23/234] ^3-47,^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (7 blk, 1174 src, 3935 payload) … 33.7s  What is haughtiness (*mada*)?
+[24/234] ^3-54,^3-55,^3-56,^3-57,^3-58,^3-59,^3-60,^3-61  (8 blk, 1146 src, 3651 payload) … 33.3s  What is laziness (*kausīdya*)?
+[25/234] ^3-62,^3-63,^3-64,^3-65,^3-66,^3-67  (6 blk, 1093 src, 3180 payload) … 29.6s  What is distraction of signs (*nimitta-vikṣepa*)?
+[26/234] ^3-68,^3-69,^3-70,^3-71,^3-72  (5 blk, 1145 src, 4022 payload) … 28.0s  What is investigation (*vicāra*)?
+[27/234] ^3-73,^3-74,^3-75,^3-76,^3-77,^3-78,^3-79,^3-80,^3-81  (9 blk, 1142 src, 4780 payload) … 21.2s  What is the meditative attainment of cessation (*nir
+[28/234] ^3-82,^3-83,^3-84,^3-85,^3-86,^3-87,^3-88,^3-89,^3-90,^3-91  (10 blk, 1017 src, 3269 payload) … 17.4s  What is the collection of phrases (*padakāya*)?
+[29/234] ^3-92,^3-93  (2 blk, 143 src, 2257 payload) … 7.1s  What is number?
+[30/234] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7  (7 blk, 1136 src, 3272 payload) … 30.6s  What is the presentation of the aggregate of conscio
+[31/234] ^4-8,^4-9,^4-10  (3 blk, 266 src, 2320 payload) … 4.1s  What is tongue-consciousness (*jihvā-vijñāna*)?
+[32/234] ^5-1,^5-2,^5-3,^5-4  (4 blk, 1185 src, 3354 payload) … 29.8s  What is the presentation of the *dhātus* (elements)?
+[33/234] ^5-5,^5-6,^5-7,^5-8,^5-9,^5-10,^5-11,^5-12,^5-13,^5-14  (10 blk, 1158 src, 4113 payload) … 22.0s  Why is it called “emptiness” (*śūnyatā*)?
+[34/234] ^5-15  (1 blk, 218 src, 2601 payload) … 6.7s  Whatever consists of the five types of form, the agg
+[35/234] ^6-1,^6-2,^6-3  (3 blk, 1155 src, 4090 payload) … 27.4s  What is the presentation of the sense bases (*āyatan
+[36/234] ^6-4,^6-5  (2 blk, 969 src, 4235 payload) … 22.1s  Is whatever is the mind (*manas*) also the mind-elem
+[37/234] ^6-6,^6-7  (2 blk, 885 src, 4608 payload) … 20.3s  Those born in the desire realm (*kāmadhātu*) smell o
+[38/234] ^6-8,^6-9  (2 blk, 1094 src, 4601 payload) … 25.9s  Why are the aggregates (*skandha*) arranged in this 
+[39/234] ^6-10,^6-11,^6-12,^6-13  (4 blk, 1015 src, 3255 payload) … 29.6s  Having taken the internal elements (*dhātu*) as the 
+[40/234] ^6-14  (1 blk, 399 src, 3666 payload) … 8.7s  Regarding the statement: “Form is like a mass of foa
+[41/234] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 1039 src, 4083 payload) … 27.0s  What are the classifications of the aggregates (*ska
+[42/234] ^7-6  (1 blk, 243 src, 3774 payload) … 12.0s  In what sense does something exist ultimately?
+[43/234] ^7-7  (1 blk, 1021 src, 4361 payload) … 20.6s  In what way are they to be known?
+[44/234] ^7-8,^7-9  (2 blk, 948 src, 4717 payload) … 42.4s  Furthermore, knowable phenomena (*jñeya-dharma*) are
+[45/234] ^7-10,^7-11  (2 blk, 970 src, 3262 payload) … 23.8s  In what way are they to be directly known (*abhiññey
+[46/234] ^7-12,^7-13,^7-14  (3 blk, 812 src, 4436 payload) … 29.3s  In what sense are they non-material (*arūpin*)?
+[47/234] ^7-15,^7-16  (2 blk, 904 src, 4377 payload) … 20.3s  In what sense are things "with resistance" (*saprati
+[48/234] ^7-17,^7-18  (2 blk, 725 src, 4526 payload) … 23.0s  In what sense are things *sāsrava* (with outflows)?
+[49/234] ^7-19,^7-20  (2 blk, 757 src, 4073 payload) … 18.2s  In what way are things "with strife" (*saraṇa*)?
+[50/234] ^7-21,^7-22,^7-23  (3 blk, 1160 src, 4433 payload) … 21.5s  In what way are they "with material things" (*sāmiṣa
+[51/234] ^7-24,^7-25,^7-26,^7-27  (4 blk, 1141 src, 4289 payload) … 33.0s  In what sense is it “based on renunciation”?
+[52/234] ^7-28,^7-29,^7-30  (3 blk, 1072 src, 4539 payload) … 18.1s  Regarding what the Blessed One said, “The conditione
+[53/234] ^7-31,^7-32  (2 blk, 1110 src, 4942 payload) … 21.7s  In what sense is something “arisen”?
+[54/234] ^7-33,^7-34  (2 blk, 822 src, 2711 payload) … 16.5s  In what way is there grasping (*grāhaka*)?
+[55/234] ^7-35,^7-36  (2 blk, 722 src, 4453 payload) … 16.7s  How is it that [the mind] is outward-looking?
+[56/234] ^7-37,^7-38  (2 blk, 843 src, 4622 payload) … 14.9s  In what way are things afflicted (*kliṣṭa*)?
+[57/234] ^7-39,^7-40  (2 blk, 973 src, 4410 payload) … 21.7s  In what sense is something "past"?
+[58/234] ^7-41,^7-42,^7-43,^7-44,^7-45  (5 blk, 1165 src, 4990 payload) … 35.3s  What is the present?
+[59/234] ^7-46,^7-47,^7-48,^7-49,^7-50,^7-51,^7-52,^7-53  (8 blk, 1102 src, 4218 payload) … 26.5s  What is virtue by way of subsequent connection?
+[60/234] ^7-54,^7-55,^7-56,^7-57  (4 blk, 1119 src, 3871 payload) … 35.3s  What is virtue by way of the antidote (*pratipakṣa*)
+[61/234] ^7-58,^7-59,^7-60,^7-61,^7-62,^7-63,^7-64,^7-65  (8 blk, 1135 src, 4175 payload) … 34.4s  What is non-virtue by its very nature (*svabhāva*)?
+[62/234] ^7-66,^7-67,^7-68,^7-69,^7-70  (5 blk, 1005 src, 4014 payload) … 25.7s  What is non-virtue by way of causing harm?
+[63/234] ^7-71,^7-72,^7-73,^7-74,^7-75,^7-76,^7-77  (7 blk, 950 src, 4277 payload) … 23.8s  What is that which is indeterminate by its very natu
+[64/234] ^7-78,^7-79,^7-80,^7-81,^7-82,^7-83,^7-84  (7 blk, 1059 src, 3456 payload) … 39.9s  What is the indeterminate through dedication (*abhim
+[65/234] ^7-85,^7-86,^7-87,^7-88  (4 blk, 1055 src, 3279 payload) … 30.4s  Furthermore, they should be viewed as virtuous, non-
+[66/234] ^7-89,^7-90,^7-91  (3 blk, 1187 src, 4601 payload) … 14.4s  How is one associated with the formless (*ārūpya*)?
+[67/234] ^7-92,^7-93,^7-94,^7-95,^7-96,^7-97,^7-98,^7-99,^7-100  (9 blk, 1097 src, 4035 payload) … 30.9s  What is detachment through affliction (*upaghātavaiv
+[68/234] ^7-101,^7-102,^7-103  (3 blk, 981 src, 3397 payload) … 34.3s  How is one a *śaikṣa* (in training)?
+[69/234] ^7-104,^7-105,^7-106  (3 blk, 1079 src, 4332 payload) … 19.4s  In what way are things to be abandoned by seeing (*d
+[70/234] ^7-107,^7-108,^7-109,^7-110,^7-111  (5 blk, 1192 src, 4184 payload) … 47.7s  In what way is it dependent origination (*pratītyasa
+[71/234] ^7-112,^7-113,^7-114,^7-115,^7-116,^7-117,^7-118,^7-119,^7-120,^7-121  (10 blk, 1124 src, 3836 payload) … 26.9s  What are the projected branches?
+[72/234] ^7-122,^7-123,^7-124,^7-125,^7-126,^7-127,^7-128  (7 blk, 1015 src, 3248 payload) … 28.7s  What is the function of feeling (*vedanā*)?
+[73/234] ^7-129,^7-130,^7-131  (3 blk, 1024 src, 4072 payload) … 22.3s  In what sense is it [profound]?
+[74/234] ^7-132,^7-133,^7-134,^7-135,^7-136  (5 blk, 1136 src, 3934 payload) … 33.1s  How is it [to be understood] by way of classificatio
+[75/234] ^7-137  (1 blk, 1731 src, 4589 payload) … long block, 2 parts … 44.0s  If one asks what the classifications are:
+[76/234] ^7-138,^7-139,^7-140,^7-141,^7-142,^7-143  (6 blk, 888 src, 2135 payload) … 14.9s  What is meant by “by way of companions”?
+[77/234] ^7-144,^7-145  (2 blk, 781 src, 3276 payload) … 29.7s  What is the objective condition (*ālambana-pratyaya*
+[78/234] ^7-146,^7-147  (2 blk, 741 src, 4243 payload) … 14.3s  In what sense are they "functioning in unison" (*sab
+[79/234] ^7-148,^7-149  (2 blk, 957 src, 4461 payload) … 34.1s  In what sense are they faculties (*indriya*)?
+[80/234] ^7-150,^7-151,^7-152  (3 blk, 978 src, 3175 payload) … 21.8s  In what way is it the suffering of change (*vipariṇā
+[81/234] ^7-153,^7-154,^7-155  (3 blk, 933 src, 3871 payload) … 26.3s  In what sense are they associated with maturation (*
+[82/234] ^7-156,^7-157,^7-158,^7-159,^7-160  (5 blk, 1101 src, 4040 payload) … 19.0s  In what sense are things “with a superior” (*sottara
+[83/234] ^7-161,^7-162,^7-163,^7-164,^7-165,^7-166,^7-167,^7-168  (8 blk, 1172 src, 4129 payload) … 25.4s  What is the classification by way of the characteris
+[84/234] ^7-169,^7-170,^7-171,^7-172,^7-173,^7-174,^7-175,^7-176,^7-177  (9 blk, 1136 src, 3353 payload) … 10.8s  What is fully understood by one who is skilled in th
+[85/234] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 1004 src, 3389 payload) … 13.5s  What is inclusion (*saṃgraha*)?
+[86/234] ^8-6,^8-7,^8-8,^8-9,^8-10,^8-11  (6 blk, 1072 src, 3785 payload) … 14.1s  What is inclusion by way of association (*sahāya-saṃ
+[87/234] ^8-12,^8-13,^8-14,^8-15,^8-16,^8-17  (6 blk, 1121 src, 3816 payload) … 14.7s  If one asks, “By how many elements (*dhātu*) and how
+[88/234] ^8-18,^8-19,^8-20,^8-21,^8-22  (5 blk, 1056 src, 4094 payload) … 24.6s  If one asks: By how many aggregates (*skandha*) and 
+[89/234] ^8-23  (1 blk, 171 src, 3149 payload) … 5.2s  If one asks what benefits are gained by one who is s
+[90/234] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 942 src, 4222 payload) … 12.7s  What is association (*saṃprayoga*)?
+[91/234] ^9-8,^9-9,^9-10,^9-11,^9-12  (5 blk, 1154 src, 3553 payload) … 12.9s  Furthermore, that association through concordant rea
+[92/234] ^9-13,^9-14  (2 blk, 645 src, 3280 payload) … 16.5s  Familiar association (*paricita-saṃprayoga*) refers 
+[93/234] ^10-1,^10-2  (2 blk, 1197 src, 4785 payload) … 12.6s  What is possession (*samanvāgama*)?
+[94/234] ^10-3,^10-4,^10-5,^10-6,^10-7,^10-8  (6 blk, 1108 src, 2355 payload) … 16.1s  What is possession through mastery (*vaśitā-samanvāg
+[95/234] ^11-1,^11-2,^11-3,^11-4  (4 blk, 1090 src, 3353 payload) … 21.4s  What is *viniścaya* (ascertainment)?
+[96/234] ^11-5  (1 blk, 1222 src, 4558 payload) … 24.3s  What is the locus of birth? It is the vessel-world (
+[97/234] ^11-6,^11-7,^11-8  (3 blk, 1113 src, 2360 payload) … 23.3s  A thousand *sāhasra-cūḍika* world systems are called
+[98/234] ^11-9,^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16  (8 blk, 1095 src, 4323 payload) … 18.6s  Therefore, because they are the domain of the Buddha
+[99/234] ^11-17,^11-18,^11-19  (3 blk, 955 src, 2988 payload) … 11.6s  Why, in brief, are the five appropriated aggregates 
+[100/234] ^11-20,^11-21,^11-22,^11-23,^11-24,^11-25  (6 blk, 1188 src, 4943 payload) … 14.6s  Regarding the statement that there is suffering in t
+[101/234] ^11-26,^11-27,^11-28,^11-29,^11-30,^11-31,^11-32,^11-33  (8 blk, 997 src, 3163 payload) … 20.4s  What is the characteristic of separation?
+[102/234] ^11-34,^11-35,^11-36,^11-37  (4 blk, 1128 src, 4024 payload) … 15.5s  What are the characteristics of the destruction and 
+[103/234] ^11-38,^11-39,^11-40,^11-41  (4 blk, 1184 src, 4727 payload) … 19.4s  What is meant by the exhaustion of karma? It is the 
+[104/234] ^11-42,^11-43,^11-44,^11-45  (4 blk, 941 src, 4688 payload) … 12.9s  If one asks, “What is absent from what?”
+[105/234] ^11-46,^11-47  (2 blk, 949 src, 4344 payload) … 9.4s  With this in mind, the Blessed One said, “All phenom
+[106/234] ^11-48,^11-49,^11-50,^11-51  (4 blk, 1179 src, 4756 payload) … 21.7s  “Whatever form there may be, all of it consists of t
+[107/234] ^11-52,^11-53,^11-54,^11-55,^11-56,^11-57,^11-58  (7 blk, 749 src, 3806 payload) … 17.4s  What is "attenuated"?
+[108/234] ^11-59,^11-60,^11-61,^11-62  (4 blk, 1172 src, 3554 payload) … 14.3s  Regarding the statement, “Death is suffering,” there
+[109/234] ^11-63,^11-64,^11-65,^11-66  (4 blk, 1126 src, 4207 payload) … 18.6s  It has the physical form of the place where it is to
+[110/234] ^11-67,^11-68,^11-69,^11-70  (4 blk, 739 src, 4333 payload) … 18.5s  What are the afflictions (*kleśa*)?
+[111/234] ^11-71,^11-72  (2 blk, 936 src, 3756 payload) … 17.5s  What is the object of observation (*ālambana*)?
+[112/234] ^11-73,^11-74,^11-75  (3 blk, 1101 src, 4767 payload) … 35.0s  View is not associated with anger or doubt.
+[113/234] ^11-76,^11-77,^11-78,^11-79,^11-80  (5 blk, 1078 src, 4414 payload) … 21.8s  The fetter of attachment (*anunaya-saṃyojana*) is th
+[114/234] ^11-81,^11-82,^11-83,^11-84,^11-85,^11-86  (6 blk, 1009 src, 3694 payload) … 9.2s  What is the pride of thinking “I am”? It is the infl
+[115/234] ^11-87,^11-88,^11-89  (3 blk, 1048 src, 4155 payload) … 18.7s  The fetter of views (*dṛṣṭi-saṃyojana*) consists of 
+[116/234] ^11-90,^11-91,^11-92  (3 blk, 1175 src, 4271 payload) … 9.8s  The fetter of envy (*īrṣyā-saṃyojana*) is an interna
+[117/234] ^11-93,^11-94  (2 blk, 907 src, 4224 payload) … 17.6s  There are seven latent tendencies (*anuśaya*):
+[118/234] ^11-95,^11-96  (2 blk, 1032 src, 2812 payload) … 25.6s  Because one has not abandoned the pursuit of a false
+[119/234] ^11-97,^11-98,^11-99  (3 blk, 864 src, 4579 payload) … 19.3s  There are eight *paryavasthānas* (entanglements): le
+[120/234] ^11-100,^11-101  (2 blk, 1165 src, 4720 payload) … 12.9s  There are four types of clinging (*upādāna*):
+[121/234] ^11-102,^11-103,^11-104  (3 blk, 1150 src, 3572 payload) … 14.0s  There are four ties (*grantha*):
+[122/234] ^11-105,^11-106,^11-107,^11-108  (4 blk, 1171 src, 4019 payload) … 16.1s  There are three stains:
+[123/234] ^11-109,^11-110,^11-111  (3 blk, 977 src, 4101 payload) … 16.8s  There are three types of misconduct (*duścarita*):
+[124/234] ^11-112,^11-113,^11-114  (3 blk, 962 src, 3604 payload) … 23.3s  There are three types of torment (*paridāha*):
+[125/234] ^11-115,^11-116,^11-117  (3 blk, 960 src, 4661 payload) … 18.6s  There are three fevers:
+[126/234] ^11-118,^11-119,^11-120,^11-121  (4 blk, 984 src, 4594 payload) … 28.4s  What is meant by "engaging erroneously"?
+[127/234] ^11-122,^11-123,^11-124  (3 blk, 1185 src, 4026 payload) … 24.3s  Anger (*pratigha*) is associated with suffering (*du
+[128/234] ^11-125,^11-126,^11-127  (3 blk, 729 src, 4109 payload) … 29.5s  In the desire realm (*kāmadhātu*), attachment (*rāga
+[129/234] ^11-128,^11-129,^11-130  (3 blk, 937 src, 4189 payload) … 24.0s  In the desire realm (*kāmadhātu*), there are ten [af
+[130/234] ^11-131,^11-132,^11-133,^11-134  (4 blk, 1096 src, 3631 payload) … 25.7s  If one asks, “How are they abandoned?”
+[131/234] ^11-135,^11-136,^11-137  (3 blk, 916 src, 4411 payload) … 29.5s  Furthermore, there are five types of action (*karman
+[132/234] ^11-138,^11-139,^11-140  (3 blk, 1135 src, 4547 payload) … 23.1s  Regarding the expression “karma arising from volitio
+[133/234] ^11-141,^11-142,^11-143,^11-144  (4 blk, 955 src, 4029 payload) … 21.4s  Through virtuous and non-virtuous actions, one shoul
+[134/234] ^11-145,^11-146  (2 blk, 1031 src, 4256 payload) … 20.0s  Regarding the statement: “Conditioned by ignorance a
+[135/234] ^11-147,^11-148,^11-149  (3 blk, 1075 src, 4852 payload) … 28.0s  It is also said that there is "common karma" (*sādhā
+[136/234] ^11-150,^11-151  (2 blk, 751 src, 4080 payload) … 13.3s  Any non-virtuous action arising from the intention o
+[137/234] ^11-152  (1 blk, 1526 src, 4431 payload) … long block, 2 parts … 38.3s  Regarding what the Blessed One said: “If someone wer
+[138/234] ^11-153,^11-154,^11-155,^11-156,^11-157  (5 blk, 1134 src, 2381 payload) … 23.9s  The classification of karma is as follows:
+[139/234] ^11-158,^11-159,^11-160,^11-161  (4 blk, 1094 src, 3769 payload) … 27.3s  Are the *upāsaka* vows prohibited for *ṣaṇḍha* and *
+[140/234] ^11-162,^11-163,^11-164,^11-165,^11-166  (5 blk, 1163 src, 4363 payload) … 30.6s  What is that which is neither restraint (*saṃvara*) 
+[141/234] ^11-167,^11-168,^11-169  (3 blk, 1053 src, 4585 payload) … 18.7s  What is action that is black and has a black ripenin
+[142/234] ^11-170,^11-171,^11-172,^11-173  (4 blk, 1136 src, 4054 payload) … 21.0s  How should one understand the perfection of the obje
+[143/234] ^11-174,^11-175,^11-176,^11-177  (4 blk, 907 src, 4371 payload) … 15.1s  How is it that the conduct of body and speech is vir
+[144/234] ^11-178,^11-179,^11-180  (3 blk, 1068 src, 4062 payload) … 42.3s  How is it that the conduct of body and speech is wit
+[145/234] ^11-181,^11-182  (2 blk, 745 src, 3813 payload) … 14.4s  What are superior and inferior sentient beings?
+[146/234] ^11-183  (1 blk, 546 src, 3761 payload) … 14.9s  The karma that brings about the manifest accomplishm
+[147/234] ^11-184,^11-185,^11-186  (3 blk, 1134 src, 3675 payload) … 39.4s  To summarize these, one should understand the charac
+[148/234] ^11-187,^11-188,^11-189,^11-190  (4 blk, 1150 src, 3621 payload) … 15.6s  Where the eye and the ear,
+[149/234] ^11-191,^11-192,^11-193,^11-194,^11-195,^11-196,^11-197,^11-198,^11-199  (9 blk, 1152 src, 4402 payload) … 24.4s  What is [cessation] by way of convention (*saṃketa*)
+[150/234] ^11-200,^11-201,^11-202,^11-203,^11-204,^11-205,^11-206,^11-207,^11-208,^11-209  (10 blk, 909 src, 3212 payload) … 19.4s  What are the synonyms?
+[151/234] ^11-210,^11-211,^11-212,^11-213,^11-214,^11-215,^11-216,^11-217,^11-218,^11-219  (10 blk, 803 src, 2867 payload) … 22.4s  Why is it called “difficult to behold”?
+[152/234] ^11-220,^11-221,^11-222,^11-223,^11-224,^11-225,^11-226,^11-227,^11-228,^11-229  (10 blk, 853 src, 2938 payload) … 11.3s  Why is it called "without death and transmigration"?
+[153/234] ^11-230,^11-231,^11-232,^11-233,^11-234,^11-235,^11-236,^11-237,^11-238,^11-239  (10 blk, 916 src, 2880 payload) … 25.6s  If one asks, “Why is it called ‘unborn’ (*ajāta*)?”
+[154/234] ^11-240,^11-241,^11-242,^11-243,^11-244  (5 blk, 1106 src, 3166 payload) … 30.9s  What is the truth of the path (*mārgasatya*)? It is 
+[155/234] ^11-245,^11-246,^11-247,^11-248  (4 blk, 754 src, 4403 payload) … 21.6s  What are the *mūrdhāna* (summits)? They consist of t
+[156/234] ^11-249,^11-250,^11-251,^11-252,^11-253  (5 blk, 1131 src, 4300 payload) … 41.2s  Furthermore, if one were to categorize the path of s
+[157/234] ^11-254,^11-255,^11-256,^11-257,^11-258  (5 blk, 1106 src, 3646 payload) … 20.7s  What is the *dharmajñāna* (knowledge of phenomena) r
+[158/234] ^11-259,^11-260,^11-261  (3 blk, 1057 src, 4292 payload) … 21.3s  Because the path is purified through thorough knowle
+[159/234] ^11-262,^11-263,^11-264,^11-265,^11-266  (5 blk, 1117 src, 4027 payload) … 17.6s  What is the mundane path?
+[160/234] ^11-267,^11-268  (2 blk, 1104 src, 4267 payload) … 15.2s  How are the branches established?
+[161/234] ^11-269,^11-270,^11-271  (3 blk, 1106 src, 3678 payload) … 38.0s  How is the presentation of the measure established?
+[162/234] ^11-272,^11-273,^11-274  (3 blk, 1080 src, 3643 payload) … 34.1s  What is the supramundane path? It consists of the kn
+[163/234] ^11-275,^11-276,^11-277,^11-278,^11-279,^11-280,^11-281,^11-282  (8 blk, 1168 src, 3903 payload) … 15.2s  What is the middling path?
+[164/234] ^11-283,^11-284,^11-285,^11-286,^11-287,^11-288,^11-289,^11-290,^11-291,^11-292  (10 blk, 1128 src, 3764 payload) … 14.2s  What is cultivation for the sake of attainment?
+[165/234] ^11-293,^11-294,^11-295,^11-296  (4 blk, 1078 src, 3001 payload) … 15.8s  Furthermore, the path of thoroughly investigating en
+[166/234] ^11-297,^11-298,^11-299,^11-300,^11-301,^11-302,^11-303,^11-304,^11-305,^11-306  (10 blk, 1083 src, 3388 payload) … 16.1s  What is cultivation (*bhāvanā*)?
+[167/234] ^11-307,^11-308,^11-309,^11-310,^11-311,^11-312  (6 blk, 1091 src, 3617 payload) … 21.2s  One cultivates aspiration as the antidote to the sec
+[168/234] ^11-313,^11-314,^11-315,^11-316,^11-317,^11-318,^11-319,^11-320,^11-321  (9 blk, 1027 src, 3215 payload) … 16.3s  The basis is aspiration.
+[169/234] ^11-322,^11-323,^11-324,^11-325  (4 blk, 1120 src, 3399 payload) … 22.3s  Furthermore, the *samādhi* of aspiration (*chanda*) 
+[170/234] ^11-326,^11-327,^11-328,^11-329,^11-330,^11-331,^11-332  (7 blk, 1063 src, 4358 payload) … 21.5s  What is their essential nature (*svabhāva*)?
+[171/234] ^11-333,^11-334,^11-335,^11-336,^11-337  (5 blk, 1081 src, 3523 payload) … 36.0s  What is their essential nature (*svabhāva*)?
+[172/234] ^11-338,^11-339,^11-340,^11-341,^11-342  (5 blk, 1012 src, 3719 payload) … 23.1s  What is their essential nature?
+[173/234] ^11-343,^11-344,^11-345,^11-346  (4 blk, 1141 src, 3419 payload) … 29.9s  What are the four paths?
+[174/234] ^11-347,^11-348,^11-349,^11-350,^11-351,^11-352  (6 blk, 949 src, 4169 payload) … 22.3s  Furthermore, based on *śamatha* (calm abiding) and *
+[175/234] ^11-353,^11-354  (2 blk, 751 src, 3087 payload) … 23.7s  When cultivating the path belonging to the level of 
+[176/234] ^11-355,^11-356,^11-357  (3 blk, 895 src, 4571 payload) … 65.3s  What are all the *dauṣṭhulya* (dysfunctional tendenc
+[177/234] ^11-358,^11-359,^11-360,^11-361,^11-362,^11-363  (6 blk, 1124 src, 4777 payload) … 27.2s  What is the vajra-like meditative stabilization (*va
+[178/234] ^11-364,^11-365,^11-366,^11-367,^11-368,^11-369,^11-370  (7 blk, 1098 src, 3653 payload) … 23.1s  Furthermore, the aspects of the truth of the path (*
+[179/234] ^11-371,^11-372,^11-373,^11-374  (4 blk, 1195 src, 4412 payload) … 25.5s  What is the definitive determination of the Dharma (
+[180/234] ^11-375,^11-376,^11-377,^11-378,^11-379,^11-380,^11-381,^11-382,^11-383,^11-384  (10 blk, 957 src, 4540 payload) … 17.2s  What is the *gāthā* (verse) collection?
+[181/234] ^11-385,^11-386,^11-387,^11-388  (4 blk, 1102 src, 3180 payload) … 29.7s  What is the category of marvelous teachings (*adbhut
+[182/234] ^11-389,^11-390,^11-391,^11-392,^11-393,^11-394,^11-395  (7 blk, 1111 src, 4681 payload) … 19.0s  Furthermore, the *Sūtra-piṭaka* is established in or
+[183/234] ^11-396,^11-397,^11-398,^11-399,^11-400,^11-401,^11-402,^11-403,^11-404  (9 blk, 1126 src, 3191 payload) … 22.9s  What are the classifications of the objects of obser
+[184/234] ^11-405,^11-406,^11-407,^11-408,^11-409  (5 blk, 1057 src, 2829 payload) … 24.7s  What is the object of observation for purifying cond
+[185/234] ^11-410,^11-411,^11-412,^11-413,^11-414,^11-415,^11-416,^11-417,^11-418  (9 blk, 1181 src, 4035 payload) … 22.2s  When one who is diligent in the Dharma investigates 
+[186/234] ^11-419,^11-420,^11-421,^11-422,^11-423,^11-424,^11-425,^11-426  (8 blk, 1156 src, 3685 payload) … 32.5s  What is the thorough investigation of the designatio
+[187/234] ^11-427,^11-428,^11-429,^11-430,^11-431,^11-432,^11-433,^11-434,^11-435,^11-436  (10 blk, 721 src, 3070 payload) … 15.7s  What is generation? It is proper mental engagement d
+[188/234] ^11-437,^11-438,^11-439,^11-440  (4 blk, 938 src, 2943 payload) … 14.3s  How is one skilled in the syllables (*akṣara*)?
+[189/234] ^11-441,^11-442,^11-443,^11-444  (4 blk, 838 src, 4408 payload) … 15.6s  Why is the *Vaipulya* called the *Bodhisattvapāramit
+[190/234] ^11-445  (1 blk, 973 src, 3436 payload) … 18.1s  With this in mind, the Blessed One spoke in the *Dha
+[191/234] ^11-446,^11-447,^11-448,^11-449,^11-450  (5 blk, 1110 src, 4493 payload) … 25.4s  Regarding what is stated in the *Vaipulya* scripture
+[192/234] ^11-451,^11-452,^11-453,^11-454,^11-455,^11-456  (6 blk, 1127 src, 4096 payload) … 19.4s  How should one understand a bodhisattva’s expertise 
+[193/234] ^11-457,^11-458,^11-459,^11-460  (4 blk, 584 src, 2953 payload) … 21.3s  What is the classification by way of conduct?
+[194/234] ^11-461,^11-462  (2 blk, 1134 src, 3475 payload) … 32.5s  What is the classification by way of the fruits?
+[195/234] ^11-463,^11-464,^11-465,^11-466,^11-467,^11-468  (6 blk, 1014 src, 2847 payload) … 19.0s  Those who course in the desire realm (*kāmadhātu*),
+[196/234] ^11-469,^11-470  (2 blk, 1172 src, 3976 payload) … 12.6s  What is one who belongs to the *pratyekabuddha-yāna*
+[197/234] ^11-471,^11-472,^11-473  (3 blk, 549 src, 2982 payload) … 9.2s  What is one who has not accumulated the collections 
+[198/234] ^11-474,^11-475,^11-476  (3 blk, 1104 src, 4204 payload) … 12.8s  Furthermore, one who has not accumulated the provisi
+[199/234] ^11-477,^11-478,^11-479,^11-480,^11-481,^11-482,^11-483,^11-484  (8 blk, 876 src, 3159 payload) … 13.0s  What is the follower of the Dharma (*dharmānusārī*)?
+[200/234] ^11-485,^11-486,^11-487,^11-488,^11-489  (5 blk, 1170 src, 3489 payload) … 18.3s  The path of seeing (*darśanamārga*) is the entry int
+[201/234] ^11-490,^11-491,^11-492,^11-493,^11-494,^11-495,^11-496,^11-497  (8 blk, 1158 src, 4045 payload) … 18.8s  What is the one entering the fruit of a non-returner
+[202/234] ^11-498,^11-499,^11-500,^11-501,^11-502,^11-503  (6 blk, 1170 src, 3653 payload) … 9.8s  What is the "one who takes rebirth at most seven tim
+[203/234] ^11-504,^11-505,^11-506,^11-507,^11-508,^11-509  (6 blk, 1159 src, 4624 payload) … 10.7s  What is parinirvāṇa with application of effort (*sāb
+[204/234] ^11-510,^11-511,^11-512,^11-513,^11-514,^11-515,^11-516  (7 blk, 1122 src, 3992 payload) … 19.3s  What is the person who is unshakable from their stat
+[205/234] ^11-517,^11-518,^11-519,^11-520,^11-521,^11-522,^11-523  (7 blk, 1084 src, 3506 payload) … 16.2s  What is a bodhisattva who courses in the desire real
+[206/234] ^11-524,^11-525,^11-526  (3 blk, 1171 src, 3581 payload) … 10.0s  Who is the person who practices without volitional e
+[207/234] ^11-527,^11-528,^11-529,^11-530,^11-531,^11-532  (6 blk, 1134 src, 3429 payload) … 13.5s  What is the clear realization of the Dharma (*dharmā
+[208/234] ^11-533,^11-534,^11-535,^11-536,^11-537  (5 blk, 1002 src, 3775 payload) … 12.0s  What is the ultimate clear realization (*abhisamaya*
+[209/234] ^11-538,^11-539  (2 blk, 1134 src, 4720 payload) … 13.6s  The distinctions of the fruition should be understoo
+[210/234] ^11-540,^11-541,^11-542,^11-543,^11-544,^11-545  (6 blk, 1169 src, 4299 payload) … 16.1s  What is loving-kindness (*maitrī*)?
+[211/234] ^11-546,^11-547,^11-548  (3 blk, 1129 src, 4326 payload) … 6.1s  What is the dwelling having personally realized and 
+[212/234] ^11-549,^11-550,^11-551  (3 blk, 1172 src, 4284 payload) … 12.3s  The four spheres of mastery (*abhibhvāyatana*) are t
+[213/234] ^11-552,^11-553,^11-554,^11-555,^11-556,^11-557,^11-558,^11-559  (8 blk, 1076 src, 4129 payload) … 18.3s  What is the knowledge resulting from reflection (*ci
+[214/234] ^11-560,^11-561,^11-562,^11-563,^11-564,^11-565  (6 blk, 1090 src, 3635 payload) … 23.5s  What is the superknowledge of recollecting former ab
+[215/234] ^11-566,^11-567,^11-568,^11-569,^11-570,^11-571  (6 blk, 1129 src, 4041 payload) … 16.0s  What is the complete purity of the mind?
+[216/234] ^11-572,^11-573,^11-574,^11-575,^11-576,^11-577,^11-578  (7 blk, 1120 src, 4206 payload) … 21.7s  What is the fearlessness regarding obstructive pheno
+[217/234] ^11-579,^11-580,^11-581  (3 blk, 1083 src, 3546 payload) … 22.1s  What are the unshared qualities of a Buddha (*āveṇik
+[218/234] ^11-582,^11-583,^11-584,^11-585,^11-586,^11-587,^11-588  (7 blk, 1156 src, 4231 payload) … 24.7s  These qualities are of two kinds: those that are pre
+[219/234] ^11-589,^11-590,^11-591,^11-592,^11-593  (5 blk, 1161 src, 3397 payload) … 28.1s  What is the function of the *pratisaṃvid*s (perfect 
+[220/234] ^11-594,^11-595,^11-596,^11-597,^11-598,^11-599,^11-600,^11-601  (8 blk, 1033 src, 4655 payload) … 23.5s  What is the function of the fearlessnesses (*vaiśāra
+[221/234] ^11-602,^11-603,^11-604  (3 blk, 995 src, 3671 payload) … 38.6s  When one attains a path that is progressively more e
+[222/234] ^11-605,^11-606,^11-607,^11-608  (4 blk, 1001 src, 3874 payload) … 21.9s  After Bodhisattvas have realized the truths, they cu
+[223/234] ^11-609  (1 blk, 765 src, 3308 payload) … 26.3s  What is unreal conceptualization (*abhūtaparikalpa*)
+[224/234] ^11-610,^11-611,^11-612,^11-613  (4 blk, 1043 src, 4649 payload) … 37.0s  What is non-conceptuality (*nirvikalpatā*)?
+[225/234] ^11-614,^11-615,^11-616  (3 blk, 1100 src, 4011 payload) … 19.8s  What is the definitive determination of meaning?
+[226/234] ^11-617,^11-618,^11-619  (3 blk, 1014 src, 4689 payload) … 9.7s  Furthermore, there are fourteen gates of explanation
+[227/234] ^11-620,^11-621,^11-622  (3 blk, 1122 src, 3855 payload) … 17.4s  What is the definitive determination of the compendi
+[228/234] ^11-623,^11-624,^11-625,^11-626,^11-627  (5 blk, 1178 src, 4544 payload) … 9.9s  The adjudicators of discourse are: the presiding kin
+[229/234] ^11-628,^11-629,^11-630,^11-631,^11-632  (5 blk, 916 src, 4428 payload) … 11.4s  Defeat in debate consists of: the termination of the
+[230/234] ^11-633  (1 blk, 1244 src, 3979 payload) … 11.5s  Furthermore, one who desires their own welfare shoul
+[231/234] ^11-634,^11-635,^11-636,^11-637,^11-638,^11-639,^11-640  (7 blk, 884 src, 2131 payload) … 11.7s  ! marker split failed; retrying 7 blocks singly
+    ^11-634 … 5.0s  What is the definitive determination of the intentio
+    ^11-635 … 7.4s  Having slain both father and mother,
+    ^11-636 … 2.0s  Thus it is said. Furthermore, as it is stated:
+    ^11-637 … 2.1s  One who lacks faith and is ungrateful,
+    ^11-638 … 8.0s  Perceiving the essence in that which is essenceless,
+    ^11-639 … 1.6s  Thus it has been said.
+    ^11-640 … 16.6s  Furthermore, as it is said:
+[232/234] ^11-641,^11-642,^11-643,^11-644  (4 blk, 644 src, 3153 payload) … 10.1s  Furthermore, as it is said:
+[233/234] ^a-1  (1 blk, 39 src, 1954 payload) … 7.3s  The composition by the master Asaṅga is complete.
+[234/234] ^a-2  (1 blk, 128 src, 1895 payload) … 2.8s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDv_-en.md  (1044/1044 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDv_-en.jsonl
+calls  234 planned for 1044 blocks; 1044 blocks translated
+note   1 batch(es) fell back to one-block calls: ^11-634,^11-635,^11-636,^11-637,^11-638,^11-639,^11-640
+note   833 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-4: 1→44, ^1-5: 1→3, ^1-6: 1→2, ^1-7: 1→2, ^1-8: 1→2, ^1-9: 1→2, ^1-10: 1→2, ^1-11: 1→2, ^1-12: 1→2 …
+
+===== 2026-12-19T22:25:59 --headings
+source     : 1-SOURCES/Text/As_3CDv_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 26.3s  The Compendium of Abhidharma (Abhidharmasamuccaya)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDv_-en.md  (16 heading(s) translated this run)

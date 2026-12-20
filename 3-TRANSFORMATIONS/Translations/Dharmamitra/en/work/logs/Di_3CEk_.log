@@ -1,0 +1,28 @@
+
+===== 2026-12-19T23:36:52 blocks
+source     : 1-SOURCES/Text/Di_3CEk_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 6 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 134 src, 1274 payload) … 2.4s  In the language of India:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1016 src, 2675 payload) … 14.2s  By merely pointing the threatening gesture (*tarjanī
+[3/6] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (8 blk, 1191 src, 3614 payload) … 23.4s  Just as the reflection of the moon appears
+[4/6] ^1-17,^1-18  (2 blk, 165 src, 2520 payload) … 10.7s  Through the increase of merit arising from
+[5/6] ^a-1  (1 blk, 81 src, 2021 payload) … 1.9s  This concludes the work composed by the master Dignā
+[6/6] ^a-2  (1 blk, 106 src, 1908 payload) … 1.6s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEk_-en.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEk_-en.jsonl
+calls  6 planned for 22 blocks; 22 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T23:37:46 --headings
+source     : 1-SOURCES/Text/Di_3CEk_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 16.9s  The Praise to the Noble Mañjughoṣa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEk_-en.md  (6 heading(s) translated this run)

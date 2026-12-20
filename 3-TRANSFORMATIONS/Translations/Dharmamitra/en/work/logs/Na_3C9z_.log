@@ -1,0 +1,33 @@
+
+===== 2026-12-20T01:30:38 blocks
+source     : 1-SOURCES/Text/Na_3C9z_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 46 total, 0 already in ledger, 46 to do
+batching   : 11 calls for 46 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 134 src, 1263 payload) … 7.2s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 714 src, 2420 payload) … 6.5s  That upon which one relies for purification,
+[3/11] ^2-1  (1 blk, 134 src, 2248 payload) … 2.9s  The family commitment (*samaya*) and the suitability
+[4/11] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1091 src, 3471 payload) … 11.6s  I have explained it in three ways:
+[5/11] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (6 blk, 1039 src, 3448 payload) … 6.7s  Because he does not turn back from saṃsāra,
+[6/11] ^3-14,^3-15  (2 blk, 302 src, 3187 payload) … 7.8s  Furthermore, it is the awakening of emptiness;
+[7/11] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8  (8 blk, 1046 src, 3804 payload) … 13.2s  Through the throne, the proclamation of the supplica
+[8/11] ^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15  (7 blk, 1124 src, 3708 payload) … 10.6s  Phenomena transcend words and letters;
+[9/11] ^4-16,^4-17,^4-18,^4-19,^4-20  (5 blk, 616 src, 3298 payload) … 11.8s  The supreme, perfectly complete awakening—
+[10/11] ^a-1  (1 blk, 63 src, 2178 payload) … 6.3s  The exposition of the stages of empowerment composed
+[11/11] ^a-2  (1 blk, 114 src, 2113 payload) … 7.7s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9z_-en.md  (46/46 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9z_-en.jsonl
+calls  11 planned for 46 blocks; 46 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^4-18: 4→3
+
+===== 2026-12-20T01:32:10 --headings
+source     : 1-SOURCES/Text/Na_3C9z_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 2.3s  The Presentation of the Stages of Empowerment
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9z_-en.md  (9 heading(s) translated this run)

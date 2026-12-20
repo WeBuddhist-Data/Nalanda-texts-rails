@@ -1,0 +1,33 @@
+
+===== 2026-12-19T21:49:17 blocks
+source     : 1-SOURCES/Text/At_3CGd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 11 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 170 src, 1295 payload) … 3.5s  In the language of India:
+[2/11] ^1-1  (1 blk, 245 src, 1853 payload) … 13.6s  First, the accumulation of merit is taught: at the v
+[3/11] ^2-1  (1 blk, 284 src, 2643 payload) … 18.2s  Second, through the five rituals for manifesting as 
+[4/11] ^3-1  (1 blk, 249 src, 3008 payload) … 4.5s  Third, the manner of establishing the protective bou
+[5/11] ^4-1  (1 blk, 263 src, 3597 payload) … 7.5s  Fourth, in order to complete the accumulation of pri
+[6/11] ^5-1  (1 blk, 464 src, 3838 payload) … 16.0s  Fifth, regarding the instruction on generating the c
+[7/11] ^6-1  (1 blk, 275 src, 3415 payload) … 6.6s  Sixth, the meditation on the *samayasattva* is taugh
+[8/11] ^7-1  (1 blk, 158 src, 3251 payload) … 19.4s  Seventh, showing the abiding of primordial wisdom: T
+[9/11] ^8-1,^8-2  (2 blk, 313 src, 4036 payload) … 17.8s  Eighth, regarding the teaching on the longevity prac
+[10/11] ^a-1  (1 blk, 97 src, 2491 payload) … 4.6s  He bestows blessings so that one may remain for as l
+[11/11] ^9-1  (1 blk, 140 src, 2413 payload) … 9.3s  Ninth: The definitive enumeration of the benefits.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGd_-en.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGd_-en.jsonl
+calls  11 planned for 13 blocks; 13 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-1: 1→5, ^3-1: 1→3, ^4-1: 1→5, ^5-1: 1→5, ^6-1: 1→6, ^9-1: 1→3
+
+===== 2026-12-19T21:51:18 --headings
+source     : 1-SOURCES/Text/At_3CGd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 13.7s  The Method for Accomplishing Longevity
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGd_-en.md  (13 heading(s) translated this run)

@@ -1,0 +1,57 @@
+
+===== 2026-12-19T22:35:30 blocks
+source     : 1-SOURCES/Text/Ch_3CCR.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 131 total, 0 already in ledger, 131 to do
+batching   : 30 calls for 131 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 137 src, 1287 payload) … 3.2s  In the language of India:
+[2/30] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1102 src, 2779 payload) … 27.2s  Those belonging to the lineage of the manifest reali
+[3/30] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1131 src, 3994 payload) … 19.1s  In this regard, those who follow with devotion and f
+[4/30] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (7 blk, 1115 src, 4838 payload) … 28.6s  In a region of a great wilderness,
+[5/30] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (7 blk, 1184 src, 4409 payload) … 42.8s  Likewise, abiding in the *samādhi* of Dveṣavajra, th
+[6/30] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (9 blk, 1175 src, 4356 payload) … 20.8s  In that regard, the mantra is as follows:
+[7/30] ^1-32,^1-33,^1-34,^1-35,^1-36  (5 blk, 1191 src, 3320 payload) … 22.3s  Regarding this, the verse is as follows:
+[8/30] ^1-37,^1-38,^1-39  (3 blk, 1047 src, 4814 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+117.9s  Regarding the sūtra for this, from the eighth chapte
+[9/30] ^1-40,^1-41,^1-42  (3 blk, 743 src, 4224 payload) … 33.5s  Likewise, on the eastern ledge of the third tier are
+[10/30] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1184 src, 4315 payload) … 24.1s  Having thus cultivated the conviction that the thirt
+[11/30] ^2-8,^2-9,^2-10  (3 blk, 596 src, 2909 payload) … 18.0s  ! marker split failed; retrying 3 blocks singly
+    ^2-8 … 1.8s  Thus it was said.
+    ^2-9 … 7.5s  In that way, having caused the external maṇḍala to b
+    ^2-10 … 14.8s  The sūtra for this is found in the seventh chapter:
+[12/30] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1163 src, 4010 payload) … 14.8s  Thus, having cleared away all stains of the afflicti
+[13/30] ^3-5,^3-6,^3-7  (3 blk, 1058 src, 3525 payload) … 21.2s  Thus it was said. Having thus generated oneself as t
+[14/30] ^3-8,^3-9  (2 blk, 1026 src, 4470 payload) … 32.9s  Oṃ, the seed syllable of Kṣitigarbha, the nature of 
+[15/30] ^3-10,^3-11,^3-12,^3-13,^3-14  (5 blk, 997 src, 4764 payload) … 31.9s  Regarding the sūtra for this, the first chapter stat
+[16/30] ^3-15,^3-16,^3-17,^3-18,^3-19,^3-20,^3-21  (7 blk, 1088 src, 3098 payload) … 17.9s  "Now, may the Vajra Body grant its blessing,
+[17/30] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (7 blk, 1073 src, 3413 payload) … 16.2s  By meditating on the three indivisible vajras,
+[18/30] ^3-29,^3-30,^3-31,^3-32,^3-33,^3-34,^3-35  (7 blk, 1183 src, 3736 payload) … 16.2s  Immediately upon making this supplication, one shoul
+[19/30] ^3-36,^3-37,^3-38,^3-39,^3-40  (5 blk, 694 src, 3369 payload) … 9.3s  Endowed with the excellence of all aspects,
+[20/30] ^4-1,^4-2  (2 blk, 1061 src, 3607 payload) … 15.7s  Thus, having generated the supreme King of Samādhis—
+[21/30] ^4-3,^4-4,^4-5,^4-6,^4-7  (5 blk, 923 src, 3695 payload) … 7.5s  Then, preceded by the union of the vajra and lotus, 
+[22/30] ^4-8,^4-9  (2 blk, 952 src, 3198 payload) … 12.5s  Having thus established certainty regarding the seal
+[23/30] ^4-10,^4-11  (2 blk, 874 src, 4540 payload) … 13.4s  Having thus performed the visualization, one should 
+[24/30] ^4-12,^4-13,^4-14  (3 blk, 1146 src, 4756 payload) … 13.2s  Then, as the deities of the body maṇḍala experience 
+[25/30] ^4-15,^4-16,^4-17,^4-18,^4-19  (5 blk, 1189 src, 4170 payload) … 19.7s  The Blessed One himself pacifies the illnesses and o
+[26/30] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (6 blk, 1098 src, 3864 payload) … 15.1s  In this regard, the song is as follows:
+[27/30] ^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34  (9 blk, 1128 src, 4074 payload) … 18.8s  Akṣobhya is the great Vajra;
+[28/30] ^4-35  (1 blk, 565 src, 2258 payload) … 5.8s  Thus, a beginner who abides by the commitments (*sam
+[29/30] ^a-1  (1 blk, 137 src, 3210 payload) … 4.3s  The *Vajrasattvasādhana* according to the stages of 
+[30/30] ^a-2  (1 blk, 374 src, 3446 payload) … 3.2s  The extent of this treatise is two hundred verses an
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCR-en.md  (131/131 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCR-en.jsonl
+calls  30 planned for 131 blocks; 131 blocks translated
+note   1 batch(es) fell back to one-block calls: ^2-8,^2-9,^2-10
+note   34 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-7: 1→6, ^1-15: 1→4, ^1-20: 1→5, ^1-23: 1→13, ^1-24: 4→3, ^1-26: 1→3, ^1-32: 5→6, ^1-35: 1→8, ^1-37: 5→6 …
+
+===== 2026-12-19T22:46:42 --headings
+source     : 1-SOURCES/Text/Ch_3CCR.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 7.3s  The Sādhana of Vajrasattva
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCR-en.md  (9 heading(s) translated this run)

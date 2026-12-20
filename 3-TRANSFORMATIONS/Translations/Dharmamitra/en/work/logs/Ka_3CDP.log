@@ -1,0 +1,82 @@
+
+===== 2026-12-20T00:45:11 blocks
+source     : 1-SOURCES/Text/Ka_3CDP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 92 total, 0 already in ledger, 92 to do
+batching   : 53 calls for 92 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/53] ^I-1,^I-2  (2 blk, 108 src, 1234 payload) … 7.9s  In the language of India: *Bhāvanākrama*
+[2/53] ^1-1,^1-2,^1-3  (3 blk, 1104 src, 2706 payload) … 10.7s  A brief explanation of the stages of meditation for 
+[3/53] ^1-4,^1-5  (2 blk, 1158 src, 4422 payload) … 13.1s  Therefore, those who desire that fruit should rely u
+[4/53] ^1-6,^1-7  (2 blk, 735 src, 3176 payload) … 9.4s  It is also stated in the *Dharmasaṃgīti*:
+[5/53] ^1-8,^1-9,^1-10  (3 blk, 980 src, 3899 payload) … 9.6s  Regarding that, the stages of cultivating compassion
+[6/53] ^1-11  (1 blk, 1429 src, 4982 payload) … 11.0s  Since all sentient beings of the three realms are, i
+[7/53] ^1-12  (1 blk, 1097 src, 2145 payload) … 8.6s  Therefore, one should perceive that all wandering be
+[8/53] ^1-13  (1 blk, 254 src, 1302 payload) … 2.4s  Cultivating loving-kindness (*maitrī*) consists of t
+[9/53] ^1-14,^1-15  (2 blk, 1111 src, 3077 payload) … 7.6s  Therefore, having familiarized oneself with fundamen
+[10/53] ^1-16,^1-17,^1-18  (3 blk, 1128 src, 3872 payload) … 24.0s  Since these two encompass all forms of meditative co
+[11/53] ^1-19,^1-20,^1-21  (3 blk, 946 src, 3120 payload) … 8.9s  ! marker split failed; retrying 3 blocks singly
+    ^1-19 … 13.5s  Thus it was said. Furthermore, from the *Bodhisattva
+    ^1-20 … 6.2s  As it is said, it is also taught in the Noble Ratnak
+    ^1-21 … 7.4s  Abiding in ethical discipline, one attains meditativ
+[12/53] ^1-22  (1 blk, 426 src, 3910 payload) … 14.6s  Thus he spoke.
+[13/53] ^1-23  (1 blk, 1013 src, 3793 payload) … 5.8s  Insight (*vipaśyanā*) alone, when divorced from calm
+[14/53] ^1-24,^1-25,^1-26,^1-27  (4 blk, 1098 src, 4682 payload) … 9.8s  First of all, a yogin should rely upon the accumulat
+[15/53] ^1-28,^1-29  (2 blk, 1032 src, 3440 payload) … 10.4s  What is pure ethical discipline (*śīla-viśuddhi*)? I
+[16/53] ^1-30,^1-31,^1-32  (3 blk, 1073 src, 3319 payload) … 11.7s  What are the accumulations for *vipaśyanā*? They are
+[17/53] ^1-33  (1 blk, 202 src, 2684 payload) … 7.4s  At all times while meditating, a yogi should abstain
+[18/53] ^1-34  (1 blk, 1210 src, 4241 payload) … 27.0s  Regarding that, when the yogin is at the time of med
+[19/53] ^1-35  (1 blk, 416 src, 1464 payload) … 4.0s  In that regard, one should first of all accomplish *
+[20/53] ^1-36  (1 blk, 983 src, 3047 payload) … 16.2s  Also, from the *Ārya-saṃdhinirmocana-sūtra*:
+[21/53] ^1-37,^1-38,^1-39  (3 blk, 1187 src, 4552 payload) … 18.2s  Having attained that physical pliancy (*kāya-praśrab
+[22/53] ^1-40,^1-41,^1-42  (3 blk, 1125 src, 3949 payload) … 13.9s  ! marker split failed; retrying 3 blocks singly
+    ^1-40 … 3.5s  Thus it has been said. In that way, having placed th
+    ^1-41 … 7.6s  In that regard, if the mind becomes lax due to being
+    ^1-42 … 9.6s  Whenever the mind is seen to be agitated or suspecte
+[23/53] ^1-43,^1-44  (2 blk, 1027 src, 4484 payload) … 16.1s  When laxity and excitement are absent and the mind i
+[24/53] ^1-45,^1-46  (2 blk, 966 src, 4758 payload) … 11.2s  If one asks, "What is suchness (*tattva*) like?"
+[25/53] ^1-47,^1-48  (2 blk, 898 src, 4592 payload) … 15.3s  The selflessness of phenomena (*dharmanairātmya*) sh
+[26/53] ^1-49  (1 blk, 598 src, 4003 payload) … 12.9s  One investigates in this way:
+[27/53] ^1-50  (1 blk, 674 src, 3149 payload) … 8.6s  When one thus analyzes the essential nature of the m
+[28/53] ^1-51,^1-52  (2 blk, 1161 src, 3935 payload) … 19.3s  When he investigates in that way, he does not truly 
+[29/53] ^1-53,^1-54,^1-55  (3 blk, 1117 src, 3421 payload) … 20.1s  If one does not meditate by means of wisdom after ha
+[30/53] ^1-56,^1-57  (2 blk, 863 src, 3918 payload) … 26.6s  In that way, having investigated the intrinsic natur
+[31/53] ^1-58,^1-59  (2 blk, 921 src, 4516 payload) … 10.1s  Whenever the mind becomes distracted outwardly by at
+[32/53] ^1-60,^1-61  (2 blk, 826 src, 4434 payload) … 10.2s  When, having become free from laxity and excitement,
+[33/53] ^1-62,^1-63  (2 blk, 886 src, 4262 payload) … 14.2s  If harm should befall the body or other [faculties],
+[34/53] ^1-64  (1 blk, 887 src, 4109 payload) … 12.8s  Then, if one so desires, one should arise from medit
+[35/53] ^1-65  (1 blk, 653 src, 3925 payload) … 12.9s  Thereafter, one should apply oneself with diligence 
+[36/53] ^1-66  (1 blk, 610 src, 3346 payload) … 5.9s  A bodhisattva must certainly rely upon virtuous prac
+[37/53] ^1-67  (1 blk, 1326 src, 3805 payload) … 16.6s  Thus it is also taught in the *Ārya-sarvadharmavaipu
+[38/53] ^1-68  (1 blk, 649 src, 1697 payload) … 17.8s  If separated from skillful means, a bodhisattva’s wi
+[39/53] ^1-69  (1 blk, 725 src, 3340 payload) … 13.4s  Because the śrāvakas are devoid of great compassion,
+[40/53] ^1-70  (1 blk, 519 src, 3260 payload) … 15.0s  Also, from the *Āryavimalakīrtinirdeśa*:
+[41/53] ^1-71,^1-72  (2 blk, 1049 src, 3532 payload) … 14.4s  If a bodhisattva relies on wisdom alone, they will f
+[42/53] ^1-73  (1 blk, 665 src, 4134 payload) … 6.8s  If one relies exclusively on skillful means alone, a
+[43/53] ^1-74,^1-75  (2 blk, 1000 src, 4585 payload) … 33.8s  Therefore, because bodhisattvas do not abandon saṃsā
+[44/53] ^1-76,^1-77  (2 blk, 1183 src, 3265 payload) … 20.4s  Furthermore, this is the path of the bodhisattvas’ e
+[45/53] ^1-78,^1-79  (2 blk, 806 src, 2390 payload) … 17.4s  The wise understand the three realms of existence
+[46/53] ^1-80  (1 blk, 604 src, 4009 payload) … 11.9s  In that way, by cultivating compassion, skillful mea
+[47/53] ^1-81  (1 blk, 642 src, 3267 payload) … 9.6s  Then, by the power of miraculous abilities (*ṛddhiba
+[48/53] ^1-82  (1 blk, 1177 src, 3842 payload) … 17.8s  If one thus meditates for a long time with constant 
+[49/53] ^1-83  (1 blk, 753 src, 1801 payload) … 5.4s  When that primordial wisdom (*jñāna*) arises, one ha
+[50/53] ^1-84,^1-85,^1-86,^1-87  (4 blk, 1108 src, 4321 payload) … 7.1s  Upon entering the ocean of omniscience (*sarvajñatā*
+[51/53] ^1-88  (1 blk, 109 src, 2126 payload) … 1.4s  Through having thus explained the Middle Way,
+[52/53] ^a-1  (1 blk, 62 src, 2288 payload) … 6.7s  The *Bhāvanākrama* composed by the Ācārya Kamalaśīla
+[53/53] ^a-2  (1 blk, 93 src, 2011 payload) … 2.0s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDP-en.md  (92/92 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDP-en.jsonl
+calls  53 planned for 92 blocks; 92 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-19,^1-20,^1-21; ^1-40,^1-41,^1-42
+note   41 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-4: 1→9, ^1-6: 1→2, ^1-11: 1→15, ^1-12: 1→5, ^1-14: 1→3, ^1-15: 1→3, ^1-16: 1→5, ^1-19: 1→5, ^1-22: 1→5 …
+
+===== 2026-12-20T00:57:05 --headings
+source     : 1-SOURCES/Text/Ka_3CDP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 6.1s  The Intermediate Stages of Meditation (Bhāvanākrama 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDP-en.md  (9 heading(s) translated this run)

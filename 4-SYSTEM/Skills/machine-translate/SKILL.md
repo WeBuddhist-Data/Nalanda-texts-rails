@@ -326,6 +326,8 @@ A batch is also closed at a **heading boundary** — sections are never mixed.
 
 **Backend errors.** For oversized input the endpoint answers HTTP 200 with `Error in translation: 400 Client Error … /v1/chat/completions` followed by partial output. `call_api` treats any such response as a failed call and retries it; it is never saved as a translation.
 
+**Blocks the backend refuses.** The same refusal can also come back for one particular block of ordinary length (seen: a 1,441-character list-like block of As_3CDn_, sent with 4,759 characters of request in all). Two refusals of the same input end the retries (`BACKEND_REFUSALS`), and `rescue_block` takes over: first the block alone with a minimal context (the work header, no rolling blocks, no glossary); then the block in smaller parts (about a half, then a quarter of its length, at most half of `--batch-max-chars`), cut at Tibetan sentence ends and joined back under its one block ID. A refused multi-block batch is re-sent one block per call, each rescued the same way if refused. The ledger record carries `rescue: minimal-context` or `rescue: split-N` with `split_parts` and `split_part_chars`. The run stops at a block only if every step is refused.
+
 **What is sent.** Footnote (durchen) markers `[^…]` and `<small>` tags are removed from the source sent to the API and from the rolling context. The ledger's `source` keeps the block as written.
 
 **Headings and title.** `--headings` translates the `##`-and-deeper headings and the H1 (the work's title) up to `--heading-batch` per call, under `HEADING_STYLE`. The translated H1 becomes the frontmatter `title` (a title set with `--extra-fm`, or a researched title already in the file, still wins).

@@ -1,0 +1,25 @@
+
+===== 2026-12-20T01:07:02 blocks
+source     : 1-SOURCES/Text/Na_3C95.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 3 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 122 src, 1258 payload) … 5.4s  In the language of India: *Cittavajrastava*
+[2/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 857 src, 2530 payload) … 16.6s  That which clears away the web of mental factors
+[3/3] ^a-1  (1 blk, 69 src, 2254 payload) … 3.7s  The *Cittavajrastotra* (Praise to the Vajra of Mind)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C95-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C95-en.jsonl
+calls  3 planned for 10 blocks; 10 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2
+
+===== 2026-12-20T01:07:28 --headings
+source     : 1-SOURCES/Text/Na_3C95.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  The Praise to the Vajra of the Mind
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C95-en.md  (5 heading(s) translated this run)

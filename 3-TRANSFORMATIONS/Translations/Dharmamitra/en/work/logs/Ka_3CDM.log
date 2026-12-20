@@ -1,0 +1,92 @@
+
+===== 2026-12-19T23:40:24 blocks
+source     : 1-SOURCES/Text/Ka_3CDM.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 167 total, 0 already in ledger, 167 to do
+batching   : 66 calls for 167 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/66] ^I-1,^I-2  (2 blk, 76 src, 1226 payload) … 6.2s  The Establishment that All Phenomena Lack Intrinsic 
+[2/66] ^1-1,^1-2  (2 blk, 1141 src, 2703 payload) … 11.6s  Because the afflictions (*saṃkleśa*) of those who po
+[3/66] ^1-3,^1-4,^1-5  (3 blk, 1068 src, 4267 payload) … 19.1s  In this regard, those possessed of discernment will 
+[4/66] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (7 blk, 1101 src, 4314 payload) … 13.2s  For those proponents of the "internal knowable" (*ad
+[5/66] ^1-13,^1-14  (2 blk, 1043 src, 3489 payload) … 9.2s  Such external objects as a double moon and so forth,
+[6/66] ^1-15,^1-16,^1-17,^1-18  (4 blk, 961 src, 3717 payload) … 24.2s  Nevertheless, these [things] also appear with determ
+[7/66] ^1-19,^1-20,^1-21  (3 blk, 1041 src, 4411 payload) … 13.1s  Therefore, although the logical reason establishes t
+[8/66] ^1-22,^1-23  (2 blk, 996 src, 4355 payload) … 12.4s  In the *Āryalaṅkāvatāra-sūtra*, it is taught: “A bod
+[9/66] ^1-24,^1-25  (2 blk, 916 src, 3293 payload) … 7.8s  One should also not suspect that the reason (*hetu*)
+[10/66] ^1-26,^1-27  (2 blk, 885 src, 4674 payload) … 14.3s  If you conceive of distinct states (*avasthā*) as be
+[11/66] ^1-28  (1 blk, 718 src, 4195 payload) … 18.9s  That very thing does not become something else, beca
+[12/66] ^1-29,^1-30  (2 blk, 1164 src, 4962 payload) … 24.7s  Furthermore, if there were such a thing as transform
+[13/66] ^1-31,^1-32  (2 blk, 900 src, 3938 payload) … 8.7s  Furthermore, if that subject (*dharmin*) were stable
+[14/66] ^2-1  (1 blk, 662 src, 3996 payload) … 5.4s  Nor is it logical for the object of knowledge to ari
+[15/66] ^2-2,^2-3  (2 blk, 1067 src, 4123 payload) … 8.4s  Even if a cause possesses unimpeded capacity, it is 
+[16/66] ^2-4,^2-5  (2 blk, 843 src, 2960 payload) … 8.6s  ! marker split failed; retrying 2 blocks singly
+    ^2-4 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.4s  Therefore, why should an entity that is asserted to 
+    ^2-5 … 4.8s  If one thinks that [the effect] does not conform to 
+[17/66] ^2-6,^2-7,^2-8  (3 blk, 1179 src, 4548 payload) … 19.2s  If you think, "Therefore, it is not contradictory fo
+[18/66] ^2-9,^2-10  (2 blk, 1071 src, 4252 payload) … 11.9s  It is also not logical for that which is empty of al
+[19/66] ^2-11,^2-12  (2 blk, 1076 src, 3611 payload) … 19.9s  Otherwise, the permanence of that permanent entity w
+[20/66] ^2-13,^2-14,^2-15  (3 blk, 508 src, 3474 payload) … 7.6s  However, those rational persons who, seeking to acco
+[21/66] ^2-16,^2-17  (2 blk, 838 src, 3569 payload) … 11.2s  Nor does it arise from the impermanent. 
+[22/66] ^2-18,^2-19,^2-20,^2-21  (4 blk, 1088 src, 4905 payload) … 20.5s  Even so, it is not logical for an effect to arise fr
+[23/66] ^2-22,^2-23  (2 blk, 576 src, 3692 payload) … 12.0s  If the activity (*kāritra*) were indeed a separate e
+[24/66] ^2-24  (1 blk, 1110 src, 4461 payload) … 10.5s  Since an entity does not provide assistance, the cla
+[25/66] ^2-25,^2-26,^2-27  (3 blk, 982 src, 2248 payload) … 11.9s  If the nature of both [the entity and] the activity—
+[26/66] ^2-28,^2-29  (2 blk, 796 src, 3068 payload) … 11.4s  Furthermore, if it is claimed that the future is so 
+[27/66] ^2-30  (1 blk, 812 src, 4086 payload) … 5.9s  The position that there is such a thing as a "presen
+[28/66] ^2-31  (1 blk, 1379 src, 4496 payload) … 14.1s  Furthermore, if you think: "Because the specific cha
+[29/66] ^2-32,^2-33  (2 blk, 1188 src, 2454 payload) … 8.7s  Therefore, how could it not be contradictory for a s
+[30/66] ^2-34,^2-35  (2 blk, 1033 src, 3828 payload) … 9.2s  The position that “many arise from one” in the ultim
+[31/66] ^2-36,^2-37  (2 blk, 808 src, 4620 payload) … 11.6s  The position that [cause and effect] are simultaneou
+[32/66] ^2-38  (1 blk, 1171 src, 4374 payload) … 13.6s  Nor is it the second position. For when the subseque
+[33/66] ^2-39  (1 blk, 632 src, 1704 payload) … 7.2s  Even if cause and effect were uninterrupted, they wo
+[34/66] ^2-40,^2-41  (2 blk, 1039 src, 3913 payload) … 6.4s  Regarding what is called "non-existence": there is n
+[35/66] ^2-42  (1 blk, 1070 src, 4718 payload) … 12.5s  Even the analogy of the rising and falling of the ar
+[36/66] ^2-43,^2-44  (2 blk, 712 src, 1978 payload) … 16.1s  The masters, however, maintain that because the conv
+[37/66] ^2-45,^2-46  (2 blk, 1043 src, 4275 payload) … 15.7s  Those who assert that all things are causeless becau
+[38/66] ^2-47,^2-48  (2 blk, 1042 src, 2915 payload) … 12.5s  Furthermore, because fire, smoke, and so forth are e
+[39/66] ^2-49,^2-50,^2-51,^2-52  (4 blk, 1122 src, 3559 payload) … 16.1s  We do not explain this proof as having the nature of
+[40/66] ^2-53,^2-54  (2 blk, 1113 src, 4411 payload) … 15.6s  Furthermore, if the manifestation of an entity (*bhā
+[41/66] ^2-55  (1 blk, 805 src, 2777 payload) … 7.9s  It is also illogical for [an obscuration] to act as 
+[42/66] ^2-56,^2-57  (2 blk, 842 src, 4214 payload) … 5.9s  If, however, you accept that it possesses capacity, 
+[43/66] ^2-58  (1 blk, 1023 src, 4247 payload) … 8.8s  Even granting that the sense faculty is being refine
+[44/66] ^2-59,^2-60,^2-61,^2-62  (4 blk, 1182 src, 4953 payload) … 11.6s  Furthermore, according to your system, since all cat
+[45/66] ^2-63,^2-64,^2-65,^2-66,^2-67  (5 blk, 1078 src, 3995 payload) … 14.6s  In order to refute ultimate arising:
+[46/66] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 702 src, 4250 payload) … 12.8s  This is also to be established by means of scripture
+[47/66] ^3-11,^3-12,^3-13,^3-14  (4 blk, 1057 src, 3016 payload) … 17.0s  For example, if a person seeking a core
+[48/66] ^3-15,^3-16,^3-17,^3-18,^3-19  (5 blk, 1012 src, 4497 payload) … 24.7s  Also, from the *Ārya-satyadvayāvatāra*:
+[49/66] ^3-20,^3-21,^3-22  (3 blk, 1190 src, 3459 payload) … 11.9s  Also, from the *Ratnakaraṇḍa*:
+[50/66] ^3-23,^3-24,^3-25,^3-26,^3-27  (5 blk, 494 src, 3937 payload) … 12.7s  If it is argued that because arising and so forth ar
+[51/66] ^3-28  (1 blk, 1024 src, 3071 payload) … 17.5s  Therefore, the Bhagavān, in such works as the *Ārya-
+[52/66] ^3-29,^3-30,^3-31  (3 blk, 1085 src, 2351 payload) … 16.8s  In order to cause disciples who are attached to aris
+[53/66] ^3-32  (1 blk, 660 src, 2968 payload) … 8.7s  That which was thus explained is not capable of demo
+[54/66] ^3-33,^3-34,^3-35,^3-36  (4 blk, 1187 src, 4494 payload) … 7.9s  Furthermore, the phrase “when excluded by the intell
+[55/66] ^3-37,^3-38,^3-39,^3-40,^3-41,^3-42  (6 blk, 1020 src, 3832 payload) … 8.6s  When things are thoroughly analyzed by the intellect
+[56/66] ^3-43,^3-44  (2 blk, 1025 src, 3853 payload) … 11.2s  If one thinks: “If consciousness does not ultimately
+[57/66] ^3-45,^3-46,^3-47,^3-48,^3-49  (5 blk, 983 src, 4769 payload) … 5.6s  Since the two are also similar to that, it is unreas
+[58/66] ^3-50,^3-51  (2 blk, 1027 src, 2964 payload) … 9.3s  Therefore, those endowed with realization who wish t
+[59/66] ^3-52,^3-53  (2 blk, 1074 src, 3957 payload) … 8.2s  That which is ultimately non-erroneous is entirely n
+[60/66] ^3-54  (1 blk, 822 src, 4452 payload) … 10.9s  Because the error regarding entities and so forth pe
+[61/66] ^3-55,^3-56  (2 blk, 1045 src, 4375 payload) … 8.6s  Therefore, those who wish to attain the state of omn
+[62/66] ^3-57,^3-58  (2 blk, 1121 src, 4957 payload) … 13.7s  Therefore, having generated the mind of awakening (*
+[63/66] ^3-59,^3-60,^3-61  (3 blk, 1093 src, 3777 payload) … 8.7s  In the same way, although a bodhisattva contemplates
+[64/66] ^3-62,^3-63,^3-64  (3 blk, 315 src, 3549 payload) … 7.4s  Like an ocean that is never satiated by water,
+[65/66] ^a-1  (1 blk, 42 src, 2046 payload) … 1.5s  This concludes the work composed by the master Kamal
+[66/66] ^a-2  (1 blk, 120 src, 1887 payload) … 9.7s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDM-en.md  (167/167 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDM-en.jsonl
+calls  66 planned for 167 blocks; 167 blocks translated
+note   1 batch(es) fell back to one-block calls: ^2-4,^2-5
+note   44 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-2: 1→5, ^1-3: 1→3, ^1-26: 1→3, ^1-28: 1→3, ^1-29: 1→5, ^1-30: 1→5, ^1-31: 1→3, ^2-1: 1→5, ^2-2: 1→3 …
+
+===== 2026-12-19T23:55:24 --headings
+source     : 1-SOURCES/Text/Ka_3CDM.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.2s  The Establishment of All Phenomena as Being Without 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDM-en.md  (8 heading(s) translated this run)

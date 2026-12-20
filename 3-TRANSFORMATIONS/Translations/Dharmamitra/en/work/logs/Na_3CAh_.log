@@ -1,0 +1,34 @@
+
+===== 2026-12-20T01:46:41 blocks
+source     : 1-SOURCES/Text/Na_3CAh_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 7 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2,^I-3  (3 blk, 325 src, 1478 payload) … 3.3s  The Ritual for Accomplishing the Wish-Fulfilling Gem
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1029 src, 3302 payload) … 12.3s  For those who wish to dispel the suffering of povert
+[3/7] ^1-6,^1-7,^1-8  (3 blk, 1144 src, 3941 payload) … 8.3s  Tadyathā:
+[4/7] ^1-9,^1-10,^1-11,^1-12  (4 blk, 1137 src, 2973 payload) … 8.1s  ! marker split failed; retrying 4 blocks singly
+    ^1-9 … 5.8s  Then, having drawn the seven precious jewels upon wh
+    ^1-10 … 2.8s  Furthermore, on white Chinese paper,
+    ^1-11 … 12.6s  The general and specific measures of the wealthy, su
+    ^1-12 … 1.9s  The fur of nine types of wealthy, long-haired sheep;
+[5/7] ^1-13,^1-14,^1-15,^1-16  (4 blk, 546 src, 3896 payload) … 11.7s  Recite the *Pratītyasamutpādahṛdaya* one hundred and
+[6/7] ^2-1  (1 blk, 470 src, 2869 payload) … 8.0s  The method for placing [the image] is as follows:
+[7/7] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 822 src, 4178 payload) … 12.1s  The qualities of having practiced in this way are as
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAh_-en.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAh_-en.jsonl
+calls  7 planned for 25 blocks; 25 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-9,^1-10,^1-11,^1-12
+note   11 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→8, ^1-4: 1→6, ^1-5: 1→3, ^1-6: 1→21, ^1-9: 1→9, ^1-11: 1→9, ^1-14: 1→8, ^1-16: 1→2, ^2-1: 1→13, ^3-3: 1→2 …
+
+===== 2026-12-20T01:48:08 --headings
+source     : 1-SOURCES/Text/Na_3CAh_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.5s  The Pith Instruction for Taking Wealth from the Prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAh_-en.md  (5 heading(s) translated this run)

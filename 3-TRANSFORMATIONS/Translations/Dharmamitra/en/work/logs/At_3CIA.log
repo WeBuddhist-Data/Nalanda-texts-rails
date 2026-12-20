@@ -1,0 +1,27 @@
+
+===== 2026-12-19T22:31:13 blocks
+source     : 1-SOURCES/Text/At_3CIA.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 6 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 50 src, 1078 payload) … 4.0s  Homage to the Noble Vajravidāraṇa!
+[2/6] ^1-1,^1-2  (2 blk, 1030 src, 2521 payload) … 17.7s  A practitioner endowed with the commitments (*samaya
+[3/6] ^1-3,^1-4  (2 blk, 541 src, 3132 payload) … 5.3s  In brief, for those afflicted by diseases of heat, c
+[4/6] ^1-5  (1 blk, 789 src, 3468 payload) … 24.7s  At this point, in order to subdue the malevolent one
+[5/6] ^1-6,^1-7  (2 blk, 720 src, 4157 payload) … 20.6s  To act in this way is the ritual application for pro
+[6/6] ^a-1  (1 blk, 53 src, 3429 payload) … 3.6s  This concludes the work composed by the great master
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CIA-en.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CIA-en.jsonl
+calls  6 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-19T22:32:29 --headings
+source     : 1-SOURCES/Text/At_3CIA.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.0s  The Ritual for Liberation from Naga Demonic Influenc
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CIA-en.md  (5 heading(s) translated this run)

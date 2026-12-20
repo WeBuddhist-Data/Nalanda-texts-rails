@@ -1,0 +1,32 @@
+
+===== 2026-12-20T00:44:41 blocks
+source     : 1-SOURCES/Text/Na_3CAR.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 10 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 134 src, 1278 payload) … 3.5s  In the language of India: *Nāgeśvararājasādhanam*
+[2/10] ^1-1  (1 blk, 270 src, 1791 payload) … 7.9s  First, having thoroughly cleansed the face and surro
+[3/10] ^1-2  (1 blk, 1239 src, 3448 payload) … 14.2s  Then, preceded by love, compassion, joy, and equanim
+[4/10] ^1-3  (1 blk, 217 src, 1283 payload) … 2.2s  Then, one should perform the confession of misdeeds,
+[5/10] ^1-4  (1 blk, 1602 src, 3247 payload) … long block, 2 parts … 22.0s  Then, in order to generate the accumulation of wisdo
+[6/10] ^1-5,^1-6  (2 blk, 1123 src, 2383 payload) … 11.6s  Then, invite the Jñānasattva into the space in front
+[7/10] ^1-7,^1-8,^1-9,^1-10  (4 blk, 589 src, 3536 payload) … 9.8s  Regarding the two vases: place the *nāga* vase below
+[8/10] ^2-1,^2-2,^2-3  (3 blk, 264 src, 2492 payload) … 4.2s  Next, the completion stage (niṣpannakrama) should be
+[9/10] ^a-1  (1 blk, 59 src, 1908 payload) … 1.9s  This concludes the work composed by the great master
+[10/10] ^a-2  (1 blk, 111 src, 1937 payload) … 2.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAR-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAR-en.jsonl
+calls  10 planned for 17 blocks; 17 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→6, ^1-2: 1→13, ^1-3: 1→7, ^1-4: 1→19, ^1-5: 1→5
+
+===== 2026-12-20T00:46:01 --headings
+source     : 1-SOURCES/Text/Na_3CAR.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 8.4s  The Sadhana of Nāgeśvararāja
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAR-en.md  (7 heading(s) translated this run)

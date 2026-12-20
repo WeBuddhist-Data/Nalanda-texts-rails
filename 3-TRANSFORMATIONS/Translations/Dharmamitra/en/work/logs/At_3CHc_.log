@@ -1,0 +1,28 @@
+
+===== 2026-12-19T18:42:43 blocks
+source     : 1-SOURCES/Text/At_3CHc_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 26 total, 0 already in ledger, 26 to do
+batching   : 6 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1015 payload) … 2.4s  Homage to the glorious Vajravidāraṇa!
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1189 src, 2620 payload) … 19.3s  A practitioner endowed with the samaya who wishes to
+[3/6] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 974 src, 2991 payload) … 20.6s  Presenting the Offerings:
+[4/6] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1119 src, 3662 payload) … 14.0s  Then, the praise and torma offering to the planetary
+[5/6] ^2-7,^2-8,^2-9,^2-10,^2-11  (5 blk, 697 src, 3757 payload) … 14.3s  The great planet of the northwest, Rāhu (the Sun),
+[6/6] ^a-1  (1 blk, 39 src, 2060 payload) … 1.3s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHc_-en.md  (26/26 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHc_-en.jsonl
+calls  6 planned for 26 blocks; 26 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-7: 4→5, ^2-10: 1→2
+
+===== 2026-12-19T18:43:55 --headings
+source     : 1-SOURCES/Text/At_3CHc_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 8.9s  The Ritual for Averting Malevolent Planets, entitled
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHc_-en.md  (6 heading(s) translated this run)

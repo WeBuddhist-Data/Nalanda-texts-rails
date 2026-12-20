@@ -1,0 +1,28 @@
+
+===== 2026-12-19T21:53:11 blocks
+source     : 1-SOURCES/Text/At_3CGl_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 6 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 245 src, 1417 payload) … 13.1s  The Sādhana of the Extremely Swift Great Deity, King
+[2/6] ^1-1,^1-2  (2 blk, 700 src, 2631 payload) … 22.8s  In a delightful location, within a pleasing dwelling
+[3/6] ^2-1  (1 blk, 85 src, 3290 payload) … 11.3s  Oṃ ghaḥ ghaḥ siddhi siddha |
+[4/6] ^3-1  (1 blk, 38 src, 3364 payload) … 4.0s  The mantra for the approach stage is:
+[5/6] ^4-1,^4-2,^4-3  (3 blk, 479 src, 3648 payload) … 20.6s  The Number of Recitations:
+[6/6] ^a-1  (1 blk, 41 src, 2554 payload) … 6.4s  The composition by the master Dīpaṃkara is complete.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGl_-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGl_-en.jsonl
+calls  6 planned for 10 blocks; 10 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^2-1: 1→4, ^3-1: 1→2, ^4-1: 1→4, ^4-2: 1→6
+
+===== 2026-12-19T21:54:29 --headings
+source     : 1-SOURCES/Text/At_3CGl_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 13.2s  The Sadhana of the Extremely Swift Great Deity, King
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGl_-en.md  (8 heading(s) translated this run)

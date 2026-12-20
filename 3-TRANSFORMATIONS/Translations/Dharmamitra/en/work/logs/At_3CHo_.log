@@ -1,0 +1,26 @@
+
+===== 2026-12-19T18:51:36 blocks
+source     : 1-SOURCES/Text/At_3CHo_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 146 src, 1285 payload) … 4.7s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1050 src, 2728 payload) … 12.2s  I bow to the Lord Vajrasattva, the mantra-master,
+[3/4] ^1-6,^1-7,^1-8,^1-9  (4 blk, 476 src, 3908 payload) … 18.5s  Oṃ kālarūpa hūṃ |
+[4/4] ^a-1  (1 blk, 120 src, 2099 payload) … 8.5s  This concludes the work composed by the great learne
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHo_-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHo_-en.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 1→11
+
+===== 2026-12-19T18:52:20 --headings
+source     : 1-SOURCES/Text/At_3CHo_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.4s  The Sādhana of Kṛṣṇayamāri
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHo_-en.md  (5 heading(s) translated this run)

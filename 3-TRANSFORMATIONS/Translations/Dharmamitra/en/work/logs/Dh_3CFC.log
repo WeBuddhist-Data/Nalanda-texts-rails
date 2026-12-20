@@ -1,0 +1,134 @@
+
+===== 2026-12-19T19:47:30 blocks
+source     : 1-SOURCES/Text/Dh_3CFC.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 144 total, 0 already in ledger, 144 to do
+batching   : 109 calls for 144 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/109] ^I-1,^I-2  (2 blk, 150 src, 1303 payload) … 4.9s  In the language of India:
+[2/109] ^1-1,^1-2  (2 blk, 290 src, 2013 payload) … 5.1s  This work was composed for the purpose of refuting t
+[3/109] ^1-3,^1-4,^1-5  (3 blk, 602 src, 2918 payload) … 21.0s  *Pratipatti* (proof/establishment) is the establishm
+[4/109] ^1-6  (1 blk, 708 src, 3610 payload) … 16.1s  In this regard, there is no fixed certainty regardin
+[5/109] ^1-7,^1-8  (2 blk, 1139 src, 4251 payload) … 10.1s  If a subverting valid cognition (*bādhakapramāṇa*) i
+[6/109] ^1-9,^1-10  (2 blk, 1027 src, 2999 payload) … 10.0s  It is not so.
+[7/109] ^1-11  (1 blk, 951 src, 2772 payload) … 13.1s  Regarding the establishment of the effect-reason (*k
+[8/109] ^1-12,^1-13  (2 blk, 936 src, 4627 payload) … 9.4s  If one does not establish [the reason] in that manne
+[9/109] ^1-14,^1-15  (2 blk, 747 src, 3607 payload) … 12.1s  The reason why there is no other mode [of existence]
+[10/109] ^1-16  (1 blk, 528 src, 3541 payload) … 19.1s  If it is argued that the presence of cognition, verb
+[11/109] ^1-17  (1 blk, 679 src, 4036 payload) … 13.5s  In any case, although things such as the past and th
+[12/109] ^1-18  (1 blk, 561 src, 3242 payload) … 12.9s  If it is argued that although [the Self] is associat
+[13/109] ^1-19,^1-20  (2 blk, 1179 src, 3958 payload) … 23.6s  Regarding this term "vase" (*ghaṭa*), it is simply t
+[14/109] ^1-21,^1-22  (2 blk, 957 src, 3653 payload) … 8.4s  If it is argued that forms and so forth possess the 
+[15/109] ^1-23  (1 blk, 928 src, 4435 payload) … 11.2s  If some here were to assert that the forms and so fo
+[16/109] ^1-24  (1 blk, 453 src, 4003 payload) … 14.7s  If they wish to establish that, it is not the case t
+[17/109] ^1-25  (1 blk, 1135 src, 3455 payload) … 10.7s  From performing a function, the conventional designa
+[18/109] ^1-26  (1 blk, 850 src, 1925 payload) … 8.9s  Regarding that, it is true that when the statement a
+[19/109] ^1-27  (1 blk, 1045 src, 4548 payload) … 12.9s  If it is argued that even if something is not percei
+[20/109] ^1-28  (1 blk, 629 src, 1704 payload) … 11.2s  If it is argued that wherever all valid cognitions (
+[21/109] ^1-29  (1 blk, 762 src, 3608 payload) … 9.1s  An object that has become a perceptible referent is 
+[22/109] ^1-30,^1-31  (2 blk, 553 src, 3917 payload) … 6.9s  If that distinction, being of the same nature as tha
+[23/109] ^1-32  (1 blk, 1122 src, 3656 payload) … 28.3s  Regarding potentiality:
+[24/109] ^1-33  (1 blk, 255 src, 1330 payload) … 9.6s  If you argue that there is no fault because there is
+[25/109] ^1-34  (1 blk, 1153 src, 2959 payload) … 17.4s  Regarding exclusion (*vyāvṛtti*) and origination (*p
+[26/109] ^1-35  (1 blk, 651 src, 1726 payload) … 10.1s  If you argue: “Even if that is true, because some un
+[27/109] ^1-36  (1 blk, 640 src, 3305 payload) … 5.4s  If it is argued that whatever undergoes conceptualiz
+[28/109] ^1-37  (1 blk, 917 src, 3632 payload) … 15.9s  Alternatively, if the property (*dharma*) were a sep
+[29/109] ^1-38  (1 blk, 633 src, 4276 payload) … 5.8s  If it is argued that the arrangement of substances i
+[30/109] ^1-39,^1-40  (2 blk, 870 src, 3752 payload) … 22.0s  Was it not stated that [the state of] being non-dist
+[31/109] ^1-41,^1-42  (2 blk, 973 src, 4435 payload) … 8.8s  Even if a distinction exists, that distinction would
+[32/109] ^1-43  (1 blk, 1027 src, 4599 payload) … 11.2s  Furthermore, if a pot were present within a lump of 
+[33/109] ^1-44  (1 blk, 374 src, 1449 payload) … 19.5s  Regarding the non-apprehension of the cause:
+[34/109] ^1-45,^1-46  (2 blk, 1117 src, 3440 payload) … 17.7s  ! marker split failed; retrying 2 blocks singly
+    ^1-45 … 13.6s  Alternatively, this is what constitutes a proof (*sā
+    ^1-46 … 11.5s  One might ask: "Even if the statement of the thesis 
+[35/109] ^1-47  (1 blk, 633 src, 2462 payload) … 13.0s  If it is the case that realization does not arise be
+[36/109] ^1-48  (1 blk, 658 src, 4079 payload) … 15.7s  Therefore, since even the words of the thesis (*prat
+[37/109] ^1-49  (1 blk, 1009 src, 3779 payload) … 11.4s  Alternatively, that which is not a constituent part 
+[38/109] ^1-50  (1 blk, 853 src, 1928 payload) … 10.6s  There is no fault in the desire to understand. Howev
+[39/109] ^1-51  (1 blk, 1486 src, 4767 payload) … 21.1s  Furthermore, since the respondent is unable to repea
+[40/109] ^1-52  (1 blk, 1087 src, 2162 payload) … 17.9s  If it is argued that when one speaks of an actor and
+[41/109] ^1-53,^1-54  (2 blk, 913 src, 2182 payload) … 14.9s  Failure of the opponent to state a fault is a ground
+[42/109] ^1-55  (1 blk, 520 src, 3795 payload) … 16.7s  If that is the case, why is it not a defeat (*parāja
+[43/109] ^1-56  (1 blk, 785 src, 3225 payload) … 24.9s  If it is argued that even if these are deceptive con
+[44/109] ^1-57,^1-58,^1-59  (3 blk, 1176 src, 4304 payload) … 14.4s  When noble beings who engage in caring for others en
+[45/109] ^1-60  (1 blk, 794 src, 3650 payload) … 9.9s  Alternatively, even that which is stated as a non-fa
+[46/109] ^1-61  (1 blk, 883 src, 4475 payload) … 13.1s  To demonstrate that the proponent has merely stated 
+[47/109] ^1-62  (1 blk, 517 src, 3570 payload) … 9.1s  Others are not accepted because they are illogical.
+[48/109] ^1-63  (1 blk, 975 src, 3407 payload) … 8.5s  In that regard, it is both the "seen" (*dṛṣṭa*) and,
+[49/109] ^1-64  (1 blk, 1172 src, 4766 payload) … 17.2s  Furthermore, regarding the demonstration that the un
+[50/109] ^1-65  (1 blk, 900 src, 1975 payload) … 11.7s  Regarding the refutation of the meaning of the thesi
+[51/109] ^1-66  (1 blk, 1105 src, 4498 payload) … 17.5s  Here too, by stating it in that way, it is not a sep
+[52/109] ^1-67  (1 blk, 1211 src, 2286 payload) … 13.8s  Regarding the claim that one who has previously stat
+[53/109] ^1-68  (1 blk, 529 src, 1604 payload) … 4.6s  If the opponent were able to establish through valid
+[54/109] ^1-69  (1 blk, 665 src, 3225 payload) … 10.5s  Regarding the contradiction between the thesis (*pra
+[55/109] ^1-70  (1 blk, 772 src, 3717 payload) … 26.0s  It is a contradiction (*viruddha*) because it demons
+[56/109] ^1-71  (1 blk, 1261 src, 4427 payload) … 18.8s  If it were the case that [the meaning] is understood
+[57/109] ^1-72  (1 blk, 801 src, 1876 payload) … 25.9s  There is no contradiction, because [the thesis] is i
+[58/109] ^1-73  (1 blk, 805 src, 3881 payload) … 14.8s  There is no contradiction even in the statement "the
+[59/109] ^1-74  (1 blk, 972 src, 4165 payload) … 17.1s  Furthermore, it also serves as an illustration (*dṛṣ
+[60/109] ^1-75,^1-76  (2 blk, 844 src, 2113 payload) … 10.3s  If this is not distinct from the previous contradict
+[61/109] ^1-77,^1-78,^1-79  (3 blk, 1163 src, 4771 payload) … 25.6s  Furthermore, if in every case there were a contradic
+[62/109] ^1-80  (1 blk, 940 src, 4071 payload) … 14.4s  Therefore, one should state that there is no fault i
+[63/109] ^1-81,^1-82  (2 blk, 1040 src, 2309 payload) … 12.8s  By means of what has been explained above, one shoul
+[64/109] ^1-83,^1-84  (2 blk, 833 src, 3840 payload) … 14.7s  If it is argued that there is a fault in either case
+[65/109] ^1-85  (1 blk, 1151 src, 4485 payload) … 27.2s  Furthermore, regarding the opponent’s response conce
+[66/109] ^1-86  (1 blk, 866 src, 1941 payload) … 22.6s  If that [example] is not established, then because i
+[67/109] ^1-87  (1 blk, 431 src, 3762 payload) … 10.8s  Furthermore, there is not the slightest logical just
+[68/109] ^1-88  (1 blk, 938 src, 3252 payload) … 17.2s  Regarding the refutation of a position, the "elimina
+[69/109] ^1-89  (1 blk, 1211 src, 4747 payload) … 32.1s  Having demonstrated the refutation of the absence of
+[70/109] ^1-90,^1-91  (2 blk, 1129 src, 2398 payload) … 16.3s  It is a separate point that is irrelevant to the act
+[71/109] ^1-92,^1-93  (2 blk, 1184 src, 3128 payload) … 10.4s  This lack of relevance (*asambandha*) is not the sam
+[72/109] ^1-94,^1-95  (2 blk, 996 src, 3496 payload) … 12.2s  The presentation of the sequence of syllables is not
+[73/109] ^1-96  (1 blk, 430 src, 4002 payload) … 17.0s  If it is argued that one should be defeated for spea
+[74/109] ^1-97  (1 blk, 768 src, 2938 payload) … 18.3s  Because there is no connection between what precedes
+[75/109] ^1-98  (1 blk, 864 src, 4078 payload) … 17.9s  If one expresses the members [of a syllogism] in rev
+[76/109] ^1-99  (1 blk, 865 src, 4184 payload) … 16.6s  If it is argued: "From the word *goṇī*, when the obj
+[77/109] ^1-100,^1-101  (2 blk, 958 src, 4542 payload) … 12.0s  If corrupt speech (*apabhraṃśa*) were to produce an 
+[78/109] ^1-102,^1-103  (2 blk, 1161 src, 4968 payload) … 31.2s  Regarding those exhortations toward erroneous engage
+[79/109] ^1-104  (1 blk, 453 src, 3274 payload) … 8.5s  Even if there are specific distinctions in qualities
+[80/109] ^1-105  (1 blk, 762 src, 3045 payload) … 22.0s  Regarding the reversal of the [linguistic] members (
+[81/109] ^1-106  (1 blk, 728 src, 3743 payload) … 16.9s  As long as the seeds of the words are fully complete
+[82/109] ^1-107,^1-108  (2 blk, 951 src, 4092 payload) … 22.5s  If any of the members [of a syllogism] is missing, i
+[83/109] ^1-109,^1-110,^1-111  (3 blk, 908 src, 3266 payload) … 29.7s  Other than restating [the thesis],
+[84/109] ^1-112  (1 blk, 782 src, 4313 payload) … 15.1s  Here, too, what is to be described are the faults of
+[85/109] ^1-113,^1-114  (2 blk, 1170 src, 4472 payload) … 11.4s  Regarding the application of fixed phrases in a proo
+[86/109] ^1-115  (1 blk, 1057 src, 3428 payload) … 27.6s  Not repeating [the opponent's argument] refers to th
+[87/109] ^1-116  (1 blk, 831 src, 1906 payload) … 10.1s  If, while the proponent is explaining the basis of t
+[88/109] ^1-117  (1 blk, 976 src, 4379 payload) … 8.5s  Furthermore, one should not present other incidental
+[89/109] ^1-118  (1 blk, 588 src, 4010 payload) … 5.5s  Even when repeating everything simultaneously, the o
+[90/109] ^1-119  (1 blk, 1053 src, 3541 payload) … 22.3s  Regarding this, an opponent raises an objection conc
+[91/109] ^1-120,^1-121  (2 blk, 957 src, 2226 payload) … 14.7s  Who established this convention that there is no req
+[92/109] ^1-122  (1 blk, 1143 src, 4648 payload) … 13.3s  Not understanding the meaning is also a form of igno
+[93/109] ^1-123  (1 blk, 1084 src, 2159 payload) … 29.9s  Not knowing the answer is not the same as ignorance 
+[94/109] ^1-124  (1 blk, 414 src, 1489 payload) … 8.9s  Therefore, those who are ignorant and unable to prov
+[95/109] ^1-125  (1 blk, 792 src, 3069 payload) … 17.8s  Lack of response is the absence of eloquence (*aprat
+[96/109] ^1-126  (1 blk, 827 src, 3894 payload) … 24.2s  If this [distraction] also occurs when the proponent
+[97/109] ^1-127  (1 blk, 1090 src, 4249 payload) … 13.0s  If it is argued that not all disputes necessarily in
+[98/109] ^1-128  (1 blk, 594 src, 1669 payload) … 7.8s  If, having accepted the debate, one remains silent o
+[99/109] ^1-129  (1 blk, 1307 src, 3816 payload) … 23.9s  To admit the faults of one’s own position and, in do
+[100/109] ^1-130  (1 blk, 626 src, 1701 payload) … 7.2s  Not to apply a defeat when a defeat has been incurre
+[101/109] ^1-131,^1-132  (2 blk, 1183 src, 4004 payload) … 16.6s  Because [the opponent] has not demonstrated a fallac
+[102/109] ^1-133,^1-134  (2 blk, 1110 src, 3860 payload) … 9.6s  Applying a ground for defeat (*nigrahasthāna*) to wh
+[103/109] ^1-135  (1 blk, 876 src, 3049 payload) … 13.6s  Because there is no certainty once a philosophical t
+[104/109] ^1-136  (1 blk, 858 src, 4202 payload) … 13.0s  This is because the meaning of its nature is applied
+[105/109] ^1-137  (1 blk, 887 src, 4027 payload) … 15.8s  Because pleasure and so forth are without arising an
+[106/109] ^1-138,^1-139  (2 blk, 1118 src, 4657 payload) … 20.7s  If it is argued that this very mode constitutes the 
+[107/109] ^1-140  (1 blk, 259 src, 2852 payload) … 6.2s  This *Vādanyāya* was spoken by those noble ones who 
+[108/109] ^a-1  (1 blk, 104 src, 3379 payload) … 4.8s  This completes the treatise titled *Vādanyāya* (The 
+[109/109] ^a-2  (1 blk, 326 src, 3887 payload) … 7.8s  By the command of the glorious divine monk Zhiwa Ö a
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CFC-en.md  (144/144 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CFC-en.jsonl
+calls  109 planned for 144 blocks; 144 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-45,^1-46
+note   99 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 4→1, ^1-5: 1→2, ^1-6: 1→5, ^1-7: 1→5, ^1-9: 1→8, ^1-11: 1→5, ^1-16: 1→3, ^1-17: 1→5, ^1-18: 1→7 …
+
+===== 2026-12-19T20:15:00 --headings
+source     : 1-SOURCES/Text/Dh_3CFC.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 15.0s  The Treatise Known as *Vādanyāya* (The Logic of Deba
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CFC-en.md  (8 heading(s) translated this run)

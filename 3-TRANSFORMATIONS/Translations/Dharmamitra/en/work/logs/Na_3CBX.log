@@ -1,0 +1,30 @@
+
+===== 2026-12-20T02:12:06 blocks
+source     : 1-SOURCES/Text/Na_3CBX.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 34 total, 0 already in ledger, 34 to do
+batching   : 8 calls for 34 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 113 src, 1248 payload) … 1.8s  In the language of India: *Maṅgala-gāthā*
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1126 src, 2778 payload) … 7.8s  It destroys all evil dreams, fears, and misdeeds;
+[3/8] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1113 src, 3652 payload) … 8.9s  Akṣobhya, seated upon the Vajra Throne,
+[4/8] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (6 blk, 1130 src, 3771 payload) … 8.3s  Amoghasiddhi and Mahāsahasrapramardanī,
+[5/8] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (6 blk, 1079 src, 3761 payload) … 10.7s  Hārītī, whose various earrings sway and move,
+[6/8] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (6 blk, 1105 src, 3676 payload) … 8.3s  The lotus of Lokeśvara, swarming with bees;
+[7/8] ^1-31  (1 blk, 108 src, 2655 payload) … 5.9s  The verses of auspiciousness composed by the master 
+[8/8] ^a-1  (1 blk, 69 src, 2443 payload) … 2.9s  Translated, edited, and finalized by the great edito
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBX-en.md  (34/34 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBX-en.jsonl
+calls  8 planned for 34 blocks; 34 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-8: 3→4, ^1-31: 1→2
+
+===== 2026-12-20T02:13:01 --headings
+source     : 1-SOURCES/Text/Na_3CBX.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 1.7s  The Verses of Auspiciousness
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBX-en.md  (5 heading(s) translated this run)

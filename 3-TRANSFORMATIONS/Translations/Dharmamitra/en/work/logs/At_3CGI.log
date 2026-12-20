@@ -1,0 +1,25 @@
+
+===== 2026-12-19T17:58:08 blocks
+source     : 1-SOURCES/Text/At_3CGI.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 4 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 82 src, 1226 payload) … 2.6s  Homage to the Noble Mañjuśrī.
+[2/4] ^1-1,^1-2  (2 blk, 623 src, 2166 payload) … 9.0s  First, construct a square maṇḍala using fresh cow du
+[3/4] ^1-3,^1-4  (2 blk, 750 src, 3821 payload) … 19.2s  Then, present the prepared offerings to the represen
+[4/4] ^a-1  (1 blk, 95 src, 3089 payload) … 10.8s  The ritual procedure for the *Vimaloṣṇīṣa-dhāraṇī*, 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGI-en.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGI-en.jsonl
+calls  4 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-19T17:58:49 --headings
+source     : 1-SOURCES/Text/At_3CGI.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.3s  The Ritual for the Vimaloṣṇīṣa Dhāraṇī
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGI-en.md  (5 heading(s) translated this run)

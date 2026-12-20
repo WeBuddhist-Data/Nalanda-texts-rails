@@ -1,0 +1,60 @@
+
+===== 2026-12-19T21:42:53 blocks
+source     : 1-SOURCES/Text/At_3CGN.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 83 total, 0 already in ledger, 83 to do
+batching   : 33 calls for 83 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/33] ^I-1,^I-2  (2 blk, 144 src, 1271 payload) … 4.0s  In the language of India:
+[2/33] ^1-1,^1-2,^1-3,^1-4  (4 blk, 928 src, 2651 payload) … 20.6s  Oṃ Āḥ Hūṃ
+[3/33] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (7 blk, 1133 src, 4803 payload) … 26.4s  Furthermore, the great master Indrabhūti stated that
+[4/33] ^1-12,^1-13,^1-14  (3 blk, 834 src, 3649 payload) … 10.0s  Thus it was said. My own guru, the venerable Damtsig
+[5/33] ^2-1  (1 blk, 35 src, 3233 payload) … 2.6s  In that regard, the cause is the mind of enlightenme
+[6/33] ^3-1  (1 blk, 21 src, 2894 payload) … 9.6s  The root is compassion.
+[7/33] ^4-1  (1 blk, 92 src, 1884 payload) … 2.5s  Its essence is a continuum of cognition associated w
+[8/33] ^5-1  (1 blk, 90 src, 1708 payload) … 3.1s  As for the etymological definition: it is so called 
+[9/33] ^6-1  (1 blk, 357 src, 2125 payload) … 17.6s  Regarding its classifications, there are: classifica
+[10/33] ^7-1  (1 blk, 113 src, 2741 payload) … 7.5s  Regarding its synonyms, these include *samaya*, *saṃ
+[11/33] ^8-1  (1 blk, 470 src, 3124 payload) … 18.3s  Regarding the enumeration of these: there are the fo
+[12/33] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (10 blk, 1038 src, 4719 payload) … 13.5s  Regarding the symbols of the samaya, it is said:
+[13/33] ^9-11  (1 blk, 385 src, 2290 payload) … 14.3s  Thus it was said.
+[14/33] ^10-1  (1 blk, 167 src, 2833 payload) … 5.3s  In that regard, the māras of the samaya are: the mār
+[15/33] ^11-1  (1 blk, 185 src, 3053 payload) … 3.3s  Regarding those, the enemies of the samaya are: the 
+[16/33] ^12-1,^12-2  (2 blk, 615 src, 4057 payload) … 8.3s  Regarding that, the measure of the impairment of sam
+[17/33] ^12-3,^12-4  (2 blk, 999 src, 4664 payload) … 16.6s  Regarding that, among the seventy root downfalls, th
+[18/33] ^12-5,^12-6,^12-7  (3 blk, 951 src, 3257 payload) … 11.7s  In that regard, to completely abandon the *bodhicitt
+[19/33] ^13-1  (1 blk, 103 src, 3005 payload) … 4.9s  Regarding that, the signs of not having impaired the
+[20/33] ^14-1  (1 blk, 718 src, 4000 payload) … 7.0s  Regarding that, the fulfillment of commitments (*sam
+[21/33] ^14-2,^14-3  (2 blk, 956 src, 4615 payload) … 9.1s  Regarding that, the common fulfillment consists of c
+[22/33] ^15-1  (1 blk, 219 src, 2136 payload) … 5.0s  Regarding the review and enumeration of the samayas,
+[23/33] ^16-1  (1 blk, 70 src, 2697 payload) … 4.4s  In this regard, one should understand the signs of h
+[24/33] ^17-1,^17-2,^17-3,^17-4,^17-5,^17-6,^17-7,^17-8  (8 blk, 1066 src, 4189 payload) … 15.3s  Regarding the faults of violating the *samaya*, as i
+[25/33] ^17-9,^17-10,^17-11  (3 blk, 1164 src, 3473 payload) … 13.8s  ! marker split failed; retrying 3 blocks singly
+    ^17-9 … 5.4s  Thus it was said. Furthermore, if the root samayas a
+    ^17-10 … 12.4s  Furthermore, if one is negligent in this regard, or 
+    ^17-11 … 3.4s  Furthermore, the degeneration of samaya brings about
+[26/33] ^18-1,^18-2  (2 blk, 640 src, 4085 payload) … 10.8s  Regarding the benefits of not violating the *samaya*
+[27/33] ^19-1  (1 blk, 208 src, 3586 payload) … 5.3s  In that regard, if all samayas are condensed, there 
+[28/33] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7  (7 blk, 1168 src, 4809 payload) … 27.4s  Furthermore, all commitments (*samaya*) are subsumed
+[29/33] ^20-8,^20-9,^20-10,^20-11,^20-12,^20-13  (6 blk, 1080 src, 3673 payload) … 22.9s  Furthermore, regarding the first vow, if a defeat (*
+[30/33] ^21-1,^21-2,^21-3,^21-4  (4 blk, 1157 src, 3622 payload) … 33.8s  The fruit of the first vow is the two types of *nirv
+[31/33] ^21-5  (1 blk, 117 src, 2328 payload) … 7.1s  The bhikṣu born in Bengal,
+[32/33] ^a-1  (1 blk, 87 src, 2643 payload) … 2.4s  The *Compendium of All Samayas*, composed by the gre
+[33/33] ^a-2  (1 blk, 114 src, 2295 payload) … 3.3s  It was translated, edited, and finalized by the tran
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGN-en.md  (83/83 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGN-en.jsonl
+calls  33 planned for 83 blocks; 83 blocks translated
+note   1 batch(es) fell back to one-block calls: ^17-9,^17-10,^17-11
+note   14 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-5: 1→3, ^8-1: 1→3, ^9-11: 1→8, ^12-1: 1→2, ^12-2: 1→3, ^12-3: 1→5, ^12-4: 1→6, ^14-1: 1→7, ^14-2: 1→7 …
+
+===== 2026-12-19T21:49:22 --headings
+source     : 1-SOURCES/Text/At_3CGN.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 26 total, 0 already in ledger, 26 to do
+batching   : 2 call(s) for 26 heading(s)
+[1/2] 20 heading(s) ^0… 10.8s  A Compendium of All Samayas
+[2/2] 6 heading(s) ^19-0… 10.6s  In that regard, if all samayas are condensed, there 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGN-en.md  (26 heading(s) translated this run)

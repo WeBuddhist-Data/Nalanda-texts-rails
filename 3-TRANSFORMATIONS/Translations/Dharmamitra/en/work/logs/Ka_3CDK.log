@@ -1,0 +1,486 @@
+
+===== 2026-12-19T23:34:59 blocks
+source     : 1-SOURCES/Text/Ka_3CDK.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 807 total, 0 already in ledger, 807 to do
+batching   : 400 calls for 807 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/400] ^I-1,^I-2  (2 blk, 122 src, 1254 payload) … 2.4s  In the language of India:
+[2/400] ^1-1,^1-2  (2 blk, 1066 src, 2725 payload) … 8.2s  In this world, those who are unwise, whose views hav
+[3/400] ^1-3,^1-4  (2 blk, 1093 src, 3858 payload) … 20.1s  In some sūtras, it is stated that “all phenomena are
+[4/400] ^1-5,^1-6  (2 blk, 1045 src, 3321 payload) … 9.4s  Nor is it so by way of reasoning. For, to begin with
+[5/400] ^1-7,^1-8  (2 blk, 680 src, 3241 payload) … 9.8s  Furthermore, the claim that “this is to be correctly
+[6/400] ^1-9  (1 blk, 907 src, 3748 payload) … 8.8s  Furthermore, that is not logical, because the princi
+[7/400] ^1-10,^1-11  (2 blk, 958 src, 4442 payload) … 8.8s  Furthermore, for the time being, neither the reason 
+[8/400] ^1-12,^1-13  (2 blk, 922 src, 3845 payload) … 8.5s  The perception of what is contradictory to that, and
+[9/400] ^1-14,^1-15  (2 blk, 1011 src, 4069 payload) … 8.7s  Although this [conceptual determination] is indeed e
+[10/400] ^1-16,^1-17  (2 blk, 1158 src, 3145 payload) … 9.4s  If the non-perception of a cause is applied in order
+[11/400] ^1-18  (1 blk, 638 src, 3132 payload) … 4.5s  Furthermore, if one accepts direct perception (*prat
+[12/400] ^1-19,^1-20  (2 blk, 1151 src, 4171 payload) … 14.9s  Furthermore, if a property that exists (*sad-dharma*
+[13/400] ^1-21,^1-22,^1-23  (3 blk, 1179 src, 3281 payload) … 16.0s  Entities do not arise from others either, because "o
+[14/400] ^1-24  (1 blk, 760 src, 3313 payload) … 14.7s  It is not the case that even the mere entity that ha
+[15/400] ^1-25  (1 blk, 761 src, 3746 payload) … 13.4s  Even if the effect arises without an interval, it do
+[16/400] ^1-26,^1-27  (2 blk, 1177 src, 4406 payload) … 9.7s  Furthermore, it is said: "An existent effect does no
+[17/400] ^1-28,^1-29  (2 blk, 939 src, 2452 payload) … 17.3s  If that is so, then this is not a valid reason, beca
+[18/400] ^1-30  (1 blk, 477 src, 3935 payload) … 10.5s  Why is it that the arising of many from one and the 
+[19/400] ^1-31,^1-32  (2 blk, 1060 src, 3597 payload) … 6.4s  Furthermore, the claim that “whatever is dependently
+[20/400] ^1-33  (1 blk, 206 src, 3837 payload) … 4.1s  For that very reason, even if one were to establish 
+[21/400] ^1-34  (1 blk, 1561 src, 3976 payload) … long block, 2 parts … 15.2s  Furthermore, regarding this, would the probandum (*s
+[22/400] ^1-35,^1-36,^1-37,^1-38  (4 blk, 1137 src, 2385 payload) … 9.4s  Furthermore, just as this very reason—that things ar
+[23/400] ^1-39  (1 blk, 397 src, 3590 payload) … 10.0s  Even those entities such as fire that are asserted t
+[24/400] ^1-40  (1 blk, 973 src, 3859 payload) … 9.9s  Even those things that are utterly beyond perception
+[25/400] ^1-41,^1-42  (2 blk, 827 src, 4466 payload) … 9.0s  Furthermore, even the presentation found in the sūtr
+[26/400] ^1-43  (1 blk, 1131 src, 4256 payload) … 14.1s  Furthermore, this would also contradict the Blessed 
+[27/400] ^1-44  (1 blk, 552 src, 1606 payload) … 4.2s  For one who asserts that all phenomena are unarisen,
+[28/400] ^1-45,^1-46,^1-47  (3 blk, 1083 src, 3741 payload) … 8.8s  If you think, “Since we accept valid cognition (*pra
+[29/400] ^1-48,^1-49,^1-50,^1-51,^1-52  (5 blk, 1114 src, 3464 payload) … 21.3s  If you ask, "What then?"
+[30/400] ^1-53,^1-54,^1-55,^1-56,^1-57  (5 blk, 949 src, 4005 payload) … 9.9s  If it is argued that the conventional is whatever is
+[31/400] ^1-58,^1-59,^1-60,^1-61  (4 blk, 1147 src, 3884 payload) … 8.1s  At that time, how could there be no distinction what
+[32/400] ^1-62,^1-63,^1-64  (3 blk, 679 src, 3933 payload) … 7.4s  If that were the case, it would be a proof of what i
+[33/400] ^1-65,^1-66  (2 blk, 1175 src, 4136 payload) … 10.3s  Furthermore, is the conventional a valid cognition (
+[34/400] ^1-67,^1-68,^1-69  (3 blk, 688 src, 3190 payload) … 7.9s  Furthermore, if one asserts that the conventional an
+[35/400] ^1-70,^1-71,^1-72  (3 blk, 1165 src, 4254 payload) … 12.0s  Furthermore, according to your position, it would be
+[36/400] ^1-73,^1-74,^1-75,^1-76,^1-77,^1-78  (6 blk, 789 src, 3318 payload) … 11.3s  In that case, you are merely proving what is already
+[37/400] ^1-79,^1-80,^1-81,^1-82,^1-83,^1-84  (6 blk, 1021 src, 3371 payload) … 9.6s  Even so, this is merely proving what is already esta
+[38/400] ^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94  (10 blk, 1019 src, 3169 payload) … 21.6s  Even so, this does not establish an undesirable cons
+[39/400] ^1-95,^1-96,^1-97,^1-98,^1-99  (5 blk, 900 src, 3219 payload) … 16.4s  Even so, there is no fault, because all things are d
+[40/400] ^1-100  (1 blk, 948 src, 4105 payload) … 9.4s  "Noble son, in this way, for a bodhisattva who analy
+[41/400] ^1-101,^1-102,^1-103,^1-104,^1-105,^1-106,^1-107,^1-108  (8 blk, 1127 src, 4677 payload) … 19.3s  Regarding this, it is taught that the view which dep
+[42/400] ^1-109,^1-110,^1-111,^1-112,^1-113,^1-114,^1-115,^1-116,^1-117  (9 blk, 1064 src, 2992 payload) … 10.2s  Furthermore, the *Mahāśūnyatā-sūtra* states:
+[43/400] ^1-118,^1-119,^1-120  (3 blk, 1072 src, 3153 payload) … 15.8s  Also, from the *Āryadaśabhūmika-sūtra*:
+[44/400] ^1-121,^1-122  (2 blk, 725 src, 4510 payload) … 11.5s  From that very *Ārya-ratnakūṭa*: “Those who deprecat
+[45/400] ^1-123  (1 blk, 475 src, 3729 payload) … 3.3s  That which is to be personally realized by the noble
+[46/400] ^1-124,^1-125  (2 blk, 1180 src, 4657 payload) … 15.1s  As for your assertion that, in the ultimate sense, t
+[47/400] ^1-126  (1 blk, 852 src, 2694 payload) … 7.8s  Furthermore, since the specific varieties of faith a
+[48/400] ^1-127  (1 blk, 413 src, 3627 payload) … 6.7s  In the *Āryasaddharmapuṇḍarīka* and other such scrip
+[49/400] ^1-128  (1 blk, 1080 src, 3264 payload) … 10.2s  Alternatively, because the defining characteristic o
+[50/400] ^1-129  (1 blk, 982 src, 2036 payload) … 11.0s  Furthermore, while Bodhisattvas who complete the acc
+[51/400] ^1-130,^1-131,^1-132  (3 blk, 710 src, 4396 payload) … 9.6s  Furthermore, regarding the passage from the *Ārya-Sa
+[52/400] ^1-133  (1 blk, 841 src, 3775 payload) … 9.1s  Is it the case that because no one accepts [the scri
+[53/400] ^1-134  (1 blk, 904 src, 4107 payload) … 13.7s  However, if your position is that—just as fine gold 
+[54/400] ^1-135,^1-136  (2 blk, 1046 src, 4500 payload) … 8.9s  If this [treatise] were to teach erroneously, the Bl
+[55/400] ^1-137,^1-138,^1-139  (3 blk, 836 src, 3949 payload) … 7.9s  We do not state that the word of the Blessed One is 
+[56/400] ^1-140  (1 blk, 1097 src, 4413 payload) … 8.2s  Also, from the *Āryasatyadvayopadeśa* (*The Noble Te
+[57/400] ^1-141,^1-142  (2 blk, 1006 src, 2254 payload) … 9.6s  As it is stated in the *Āryākṣayamatinirdeśa*:
+[58/400] ^1-143,^1-144  (2 blk, 749 src, 2806 payload) … 11.6s  It is also unreasonable to claim that the teachings 
+[59/400] ^1-145  (1 blk, 713 src, 3757 payload) … 4.5s  This is without fault. For those who deprecate even 
+[60/400] ^1-146,^1-147,^1-148,^1-149,^1-150,^1-151,^1-152  (7 blk, 1098 src, 4564 payload) … 11.4s  It is not the case that the Madhyamikas do not accep
+[61/400] ^1-153,^1-154,^1-155,^1-156,^1-157  (5 blk, 887 src, 2705 payload) … 16.9s  Whatever is born from conditions is unborn;
+[62/400] ^1-158,^1-159  (2 blk, 923 src, 3820 payload) … 7.6s  That which is untenable in all three times is withou
+[63/400] ^1-160,^1-161,^1-162  (3 blk, 897 src, 4425 payload) … 14.6s  The very fact that the dependent nature (*paratantra
+[64/400] ^1-163,^1-164  (2 blk, 1178 src, 4782 payload) … 17.3s  Furthermore, regarding the statement, “Therefore, wi
+[65/400] ^1-165,^1-166,^1-167  (3 blk, 1026 src, 4006 payload) … 29.3s  Because that was taught with the ultimate truth (*pa
+[66/400] ^1-168  (1 blk, 835 src, 3132 payload) … 10.8s  Furthermore, regarding this, because the aforementio
+[67/400] ^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175  (7 blk, 1182 src, 4777 payload) … 19.8s  ! marker split failed; retrying 7 blocks singly
+    ^1-169 … 8.6s  Therefore, those who do not understand the intended 
+    ^1-170 … 3.0s  Not dependent on other conditions, it is peace;
+    ^1-171 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.3s  Thus it is said. Furthermore:
+    ^1-172 … 3.1s  Those who grasp at signs such as the non-existence o
+    ^1-173 … 6.5s  Those who perceive intrinsic nature and extrinsic na
+    ^1-174 … 3.3s  This is what was explained. The sūtras state that th
+    ^1-175 … 5.8s  Non-existence is induced by its counterpart, existen
+[68/400] ^1-176,^1-177,^1-178,^1-179,^1-180,^1-181,^1-182  (7 blk, 1100 src, 3345 payload) … 15.4s  "Therefore, one should not say 'it does not exist,'
+[69/400] ^1-183,^1-184,^1-185,^1-186,^1-187,^1-188  (6 blk, 1084 src, 3958 payload) … 13.2s  Those who do not understand the meaning of complete 
+[70/400] ^1-189,^1-190  (2 blk, 1072 src, 4200 payload) … 13.2s  This also refutes the statement:
+[71/400] ^1-191,^1-192,^1-193  (3 blk, 579 src, 2777 payload) … 4.8s  When analyzed by the intellect,
+[72/400] ^1-194  (1 blk, 760 src, 3364 payload) … 12.3s  Also, from the *Āryaprajñāpāramitā*:
+[73/400] ^1-195  (1 blk, 838 src, 4408 payload) … 8.5s  From another sutra:
+[74/400] ^1-196,^1-197,^1-198  (3 blk, 647 src, 3799 payload) … 6.6s  As it is said in the *Āryaratnamegha-sūtra*:
+[75/400] ^1-199,^1-200,^1-201  (3 blk, 720 src, 3703 payload) … 7.7s  ! marker split failed; retrying 3 blocks singly
+    ^1-199 … 5.1s  Thus it was said.
+    ^1-200 … 3.7s  Furthermore, from the Noble Laṅkāvatāra Sūtra as wel
+    ^1-201 … 6.2s  The arising of things occurs conventionally;
+[76/400] ^1-202,^1-203,^1-204,^1-205  (4 blk, 1147 src, 4404 payload) … 15.0s  ! marker split failed; retrying 4 blocks singly
+    ^1-202 … 12.8s  Thus it was said. Furthermore, from the *Āryaprajñāp
+    ^1-203 … 5.9s  From the Noble King of Samādhis Sūtra:
+    ^1-204 … 7.0s  All phenomena are always empty by their very essence
+    ^1-205 … 2.2s  This which was spoken in verse will also be properly
+[77/400] ^1-206,^1-207  (2 blk, 857 src, 2960 payload) … 15.7s  The three realms of existence are mere imputations;
+[78/400] ^1-208,^1-209,^1-210,^1-211  (4 blk, 1112 src, 4757 payload) … 19.9s  Also, from the *Āryasatyadvayopadeśa*:
+[79/400] ^1-212,^1-213,^1-214  (3 blk, 991 src, 3185 payload) … 14.7s  This [scripture] is not suitable as a source [for yo
+[80/400] ^1-215,^1-216,^1-217  (3 blk, 1043 src, 3237 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.4s  What are the ten? They are as follows:
+[81/400] ^1-218,^1-219,^1-220,^1-221  (4 blk, 520 src, 3829 payload) … 6.2s  Here, too, there is no contradiction, just as before
+[82/400] ^1-222,^1-223,^1-224,^1-225  (4 blk, 960 src, 3149 payload) … 13.6s  This has also already been explained previously. For
+[83/400] ^1-226,^1-227  (2 blk, 398 src, 2478 payload) … 8.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-226 … 7.4s  Thus it was said. Furthermore, from another source:
+    ^1-227 … 1.5s  If it is argued that, for that reason, the fact that
+[84/400] ^1-228,^1-229  (2 blk, 1110 src, 3819 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.6s  Furthermore, that [position] is untenable as a sourc
+[85/400] ^1-230,^1-231,^1-232,^1-233,^1-234,^1-235,^1-236  (7 blk, 978 src, 2640 payload) … 9.5s  By relying upon mind-only,
+[86/400] ^1-237  (1 blk, 874 src, 3491 payload) … 9.1s  Also, from the *Ārya-ratnakūṭa*:
+[87/400] ^1-238,^1-239  (2 blk, 1108 src, 4908 payload) … 7.3s  ! marker split failed; retrying 2 blocks singly
+    ^1-238 … 3.7s  Therefore, from that same source:
+    ^1-239 … 3.6s  Furthermore, because that *dharmadhātu* cannot be co
+[88/400] ^1-240,^1-241,^1-242,^1-243  (4 blk, 1133 src, 3597 payload) … 10.0s  If, in the Middle Way (*madhyamaka*), there were som
+[89/400] ^1-244  (1 blk, 593 src, 3619 payload) … 6.6s  The meaning of the sūtra is as follows: if there wer
+[90/400] ^1-245,^1-246,^1-247  (3 blk, 1138 src, 4406 payload) … 8.6s  Others say: “Conventionally, external objects exist 
+[91/400] ^1-248,^1-249,^1-250,^1-251,^1-252,^1-253  (6 blk, 1187 src, 3808 payload) … 10.2s  Furthermore, regarding the statements:
+[92/400] ^1-254,^1-255,^1-256  (3 blk, 1003 src, 3335 payload) … 6.3s  ! marker split failed; retrying 3 blocks singly
+    ^1-254 … 5.2s  Thus it is said. If that is the case, does external 
+    ^1-255 … 2.8s  From the *Āryaratnamegha*: “Noble son, if the ultima
+    ^1-256 … 5.2s  That is not logical. For who would reject the ultima
+[93/400] ^1-257,^1-258  (2 blk, 1079 src, 4277 payload) … 9.0s  If that is so, how is this not in contradiction with
+[94/400] ^1-259  (1 blk, 322 src, 3524 payload) … 2.6s  Mahāmati, how is it that the world abides in existen
+[95/400] ^1-260,^1-261,^1-262  (3 blk, 1169 src, 3233 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.2s  Mahāmati, how is it that one abides in non-existence
+[96/400] ^1-263,^1-264,^1-265,^1-266,^1-267  (5 blk, 1060 src, 2733 payload) … 15.8s  Whatever arises from what has not arisen,
+[97/400] ^1-268,^1-269  (2 blk, 1086 src, 4442 payload) … 10.2s  At that time, one should not explain consciousness i
+[98/400] ^1-270  (1 blk, 708 src, 3272 payload) … 6.6s  Because it is thoroughly established as being non-er
+[99/400] ^1-271  (1 blk, 1375 src, 4329 payload) … 12.0s  Therefore, in reality, both are empty; yet, because 
+[100/400] ^1-272  (1 blk, 386 src, 1440 payload) … 4.8s  Also, from the *Āryasatyadvayopadeśa*:
+[101/400] ^1-273  (1 blk, 862 src, 2917 payload) … 6.3s  Also, from the *Ārya-sarvabuddhaviṣayāvatārajñānālok
+[102/400] ^1-274,^1-275  (2 blk, 1117 src, 4457 payload) … 10.0s  If, moreover, there were some phenomena that existed
+[103/400] ^1-276,^1-277  (2 blk, 937 src, 3545 payload) … 15.4s  This is also not contradictory. For here, it is inte
+[104/400] ^1-278,^1-279,^1-280  (3 blk, 1188 src, 4736 payload) … 11.2s  Mahāmati, for example, a potter, from a single mass 
+[105/400] ^1-281,^1-282,^1-283  (3 blk, 945 src, 4058 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.3s  ! marker split failed; retrying 3 blocks singly
+    ^1-281 … 7.5s  Thus it was said. Therefore, it is as follows: this 
+    ^1-282 … 5.4s  Alternatively, with reference to the specific charac
+    ^1-283 … 6.1s  As it is said in the sūtra:
+[106/400] ^1-284  (1 blk, 574 src, 4141 payload) … 9.5s  For the Śrāvakas and others who meditate on the mere
+[107/400] ^1-285  (1 blk, 1328 src, 4794 payload) … 24.5s  If that were not the case, how could even the Buddha
+[108/400] ^1-286  (1 blk, 374 src, 1428 payload) … 11.3s  Therefore, whatever is taught as the specific charac
+[109/400] ^1-287  (1 blk, 832 src, 2920 payload) … 5.3s  Thus, from that very sūtra:
+[110/400] ^1-288,^1-289  (2 blk, 853 src, 4242 payload) … 6.5s  Furthermore, if an entity existed ultimately, it wou
+[111/400] ^1-290,^1-291  (2 blk, 1182 src, 4342 payload) … 11.5s  In the same way, they teach that feeling, perception
+[112/400] ^1-292,^1-293  (2 blk, 961 src, 4715 payload) … 11.8s  Within that which is the perfection of wisdom (*praj
+[113/400] ^1-294,^1-295  (2 blk, 1045 src, 4568 payload) … 11.0s  Therefore, because all proponents of functional enti
+[114/400] ^1-296  (1 blk, 793 src, 3290 payload) … 10.7s  Therefore, those endowed with intelligence and faith
+[115/400] ^1-297  (1 blk, 638 src, 3668 payload) … 6.9s  Furthermore, any differentiation such as arising and
+[116/400] ^1-298,^1-299  (2 blk, 850 src, 3742 payload) … 10.9s  Nor is it established through inference. This is bec
+[117/400] ^1-300  (1 blk, 668 src, 3856 payload) … 11.9s  If one thinks: "There indeed exists a valid cognitio
+[118/400] ^1-301,^1-302  (2 blk, 1004 src, 4595 payload) … 20.2s  Nor does it follow that everything is non-existent. 
+[119/400] ^1-303  (1 blk, 497 src, 4056 payload) … 5.1s  If you think that if the very absence of duality in 
+[120/400] ^1-304  (1 blk, 937 src, 4286 payload) … 11.0s  Just as heat and so forth—which are devoid of tactil
+[121/400] ^1-305  (1 blk, 579 src, 3937 payload) … 9.8s  Therefore, the reason is simply unestablished (*asid
+[122/400] ^1-306  (1 blk, 925 src, 3423 payload) … 8.5s  In this regard, you assert that consciousness is, in
+[123/400] ^1-307,^1-308  (2 blk, 1066 src, 4481 payload) … 19.3s  Regarding that nature of consciousness which is true
+[124/400] ^1-309  (1 blk, 870 src, 4515 payload) … 6.7s  Furthermore, it is not possible even by way of reaso
+[125/400] ^1-310,^1-311  (2 blk, 1073 src, 4530 payload) … 10.1s  Furthermore, the opponent’s observation is also unce
+[126/400] ^1-312,^1-313  (2 blk, 1052 src, 3172 payload) … 11.3s  The primordial wisdom (*jñāna*) of the Buddhas, Bodh
+[127/400] ^1-314  (1 blk, 495 src, 4006 payload) … 6.1s  Nevertheless, for great yogis who meditate exactly u
+[128/400] ^1-315  (1 blk, 760 src, 3694 payload) … 5.8s  Regarding the statement, "If even that direct percep
+[129/400] ^1-316,^1-317  (2 blk, 1148 src, 4281 payload) … 7.0s  Although these things, such as illusions and the lik
+[130/400] ^1-318,^1-319,^1-320  (3 blk, 901 src, 2328 payload) … 6.6s  For example, just as a certain magician
+[131/400] ^1-321  (1 blk, 527 src, 3980 payload) … 4.3s  Furthermore, the claim that one might first apprehen
+[132/400] ^1-322  (1 blk, 1093 src, 3568 payload) … 9.3s  Thus, although all things are not without distinctio
+[133/400] ^1-323  (1 blk, 936 src, 1990 payload) … 8.3s  Furthermore, the statement that “this is to be reali
+[134/400] ^1-324,^1-325  (2 blk, 995 src, 4589 payload) … 13.2s  Regarding the application [of this reasoning]: some 
+[135/400] ^1-326  (1 blk, 508 src, 3216 payload) … 3.7s  In that case, if the yogis’ realization that all phe
+[136/400] ^1-327  (1 blk, 1197 src, 3477 payload) … 15.5s  Furthermore, it is not possible to prove that all th
+[137/400] ^1-328,^1-329,^1-330  (3 blk, 678 src, 1926 payload) … 6.7s  However, if you attempt to establish a consequential
+[138/400] ^1-331,^1-332,^1-333,^1-334,^1-335,^1-336,^1-337  (7 blk, 1106 src, 4323 payload) … 18.9s  However, if one were to raise the objection: "In eve
+[139/400] ^1-338  (1 blk, 515 src, 2354 payload) … 5.0s  Furthermore, it is also explained that this is the d
+[140/400] ^1-339  (1 blk, 807 src, 3618 payload) … 10.3s  Furthermore, regarding the engagement of inference a
+[141/400] ^1-340  (1 blk, 856 src, 4031 payload) … 15.0s  For one who does not intend to establish a phenomeno
+[142/400] ^1-341  (1 blk, 974 src, 4165 payload) … 12.9s  For that very reason, in order to realize the subjec
+[143/400] ^1-342,^1-343,^1-344,^1-345,^1-346,^1-347,^1-348  (7 blk, 1170 src, 4885 payload) … 15.0s  Therefore, in order to eliminate misconceptions, [th
+[144/400] ^1-349,^1-350,^1-351  (3 blk, 1178 src, 3243 payload) … 13.7s  One must certainly understand it in this way. Otherw
+[145/400] ^1-352  (1 blk, 1411 src, 4587 payload) … 20.5s  However, if you maintain that in order to establish 
+[146/400] ^1-353  (1 blk, 721 src, 1775 payload) … 5.2s  Although the proof has already been established that
+[147/400] ^1-354  (1 blk, 1180 src, 4242 payload) … 17.7s  That which is thoroughly established by conceptual c
+[148/400] ^1-355  (1 blk, 1638 src, 2692 payload) … long block, 2 parts … 15.6s  Even in cases where external subjects such as sound 
+[149/400] ^1-356  (1 blk, 660 src, 1714 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+97.2s  If that were not the case, all beings would perceive
+[150/400] ^1-357  (1 blk, 1359 src, 3974 payload) … 10.1s  Therefore, at the time when *tattva* (reality) is be
+[151/400] ^1-358,^1-359  (2 blk, 1153 src, 2401 payload) … 10.9s  For instance, the Buddhists and others do not assert
+[152/400] ^1-360  (1 blk, 926 src, 3163 payload) … 9.2s  Furthermore, the claim that “all phenomena are seclu
+[153/400] ^1-361  (1 blk, 866 src, 4331 payload) … 12.4s  Furthermore, the claim that the results-reason (*kār
+[154/400] ^1-362  (1 blk, 862 src, 4190 payload) … 7.9s  In that regard, although all phenomena are ultimatel
+[155/400] ^1-363,^1-364  (2 blk, 1189 src, 4605 payload) … 18.7s  It is not logical for the aspect of one thing to be 
+[156/400] ^1-365  (1 blk, 1346 src, 3001 payload) … 10.0s  Furthermore, your statement that "perceiving contrad
+[157/400] ^1-366  (1 blk, 1054 src, 2108 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.7s  When the thorough determination of one thing is impo
+[158/400] ^1-367  (1 blk, 336 src, 1390 payload) … 6.5s  Furthermore, any contradiction characterized by the 
+[159/400] ^1-368  (1 blk, 1066 src, 3028 payload) … 11.6s  If you think, "However, since destruction is not a f
+[160/400] ^1-369  (1 blk, 809 src, 1863 payload) … 8.8s  The relationship between the pervaded (*vyāpya*) and
+[161/400] ^1-370  (1 blk, 584 src, 3533 payload) … 3.5s  Likewise, the very entities of cause and effect are 
+[162/400] ^1-371  (1 blk, 987 src, 3466 payload) … 6.6s  Nevertheless, if the causal and resultant relationsh
+[163/400] ^1-372,^1-373  (2 blk, 1187 src, 4968 payload) … 12.4s  Furthermore, since this is precisely what the Bhagav
+[164/400] ^1-374  (1 blk, 1313 src, 4510 payload) … 14.1s  In that regard, whatever constitutes the direct perc
+[165/400] ^1-375  (1 blk, 877 src, 1931 payload) … 6.7s  In this regard, although the objects within the doma
+[166/400] ^1-376,^1-377  (2 blk, 793 src, 4234 payload) … 6.7s  ! marker split failed; retrying 2 blocks singly
+    ^1-376 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.0s  Therefore, how could those proponents of substantial
+    ^1-377 … 1.5s  All phenomena of migratory beings
+[167/400] ^1-378,^1-379  (2 blk, 1080 src, 4434 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.0s  ! marker split failed; retrying 2 blocks singly
+    ^1-378 … 4.3s  It is as has been explained. Therefore, when the pri
+    ^1-379 … 8.1s  Furthermore, regarding the objection: “If, in order 
+[168/400] ^1-380  (1 blk, 1658 src, 4358 payload) … long block, 2 parts … 22.7s  If that were the case, why would all of these same o
+[169/400] ^1-381,^1-382  (2 blk, 669 src, 1917 payload) … 5.9s  Therefore, in this regard, all conventional presenta
+[170/400] ^1-383  (1 blk, 1498 src, 4380 payload) … 23.8s  In this way, if things possessed a single ultimate i
+[171/400] ^1-384  (1 blk, 1197 src, 2251 payload) … 12.7s  It is also illogical to claim that consciousness cog
+[172/400] ^1-385  (1 blk, 588 src, 1642 payload) … 13.7s  Furthermore, if that which is other were established
+[173/400] ^1-386  (1 blk, 1336 src, 4050 payload) … 14.7s  Furthermore, for the time being, even according to t
+[174/400] ^1-387  (1 blk, 429 src, 1483 payload) … 14.8s  For those who assert that objects such as blue and s
+[175/400] ^1-388  (1 blk, 1158 src, 3385 payload) … 22.2s  If the coarse delusion—which consists of the apprehe
+[176/400] ^1-389,^1-390  (2 blk, 1103 src, 2351 payload) … 19.0s  Furthermore, if one asserts that the aspects (*ākāra
+[177/400] ^1-391,^1-392  (2 blk, 1018 src, 3515 payload) … 21.1s  Furthermore, if the similarity of cognition pertaine
+[178/400] ^1-393,^1-394,^1-395  (3 blk, 1104 src, 3305 payload) … 18.5s  If you think that the very experience of a cognition
+[179/400] ^1-396,^1-397,^1-398  (3 blk, 840 src, 4188 payload) … 18.6s  If you imagine that at that time consciousness appre
+[180/400] ^1-399,^1-400,^1-401  (3 blk, 685 src, 4233 payload) … 28.7s  Furthermore, that is not logical. This is because at
+[181/400] ^1-402  (1 blk, 627 src, 3641 payload) … 14.9s  In that case, it is not logical for a consciousness 
+[182/400] ^1-403,^1-404,^1-405  (3 blk, 1031 src, 4740 payload) … 14.5s  If you think: “Even if there is no valid cognition t
+[183/400] ^1-406,^1-407  (2 blk, 495 src, 2921 payload) … 14.1s  What is this error?
+[184/400] ^1-408  (1 blk, 719 src, 3311 payload) … 12.7s  In that case, direct perception would not have speci
+[185/400] ^1-409,^1-410  (2 blk, 994 src, 4542 payload) … 16.6s  Even if cognition is indeed a direct perception (*pr
+[186/400] ^1-411,^1-412  (2 blk, 861 src, 3456 payload) … 24.5s  Ultimately, it is also illogical for the knowledge t
+[187/400] ^1-413,^1-414,^1-415  (3 blk, 1174 src, 4756 payload) … 17.8s  Thus, for the time being, it is not reasonable for t
+[188/400] ^1-416,^1-417,^1-418  (3 blk, 1113 src, 4467 payload) … 25.0s  Now, if it is argued that it is only with respect to
+[189/400] ^1-419,^1-420  (2 blk, 726 src, 4416 payload) … 21.3s  A property common to both [the similar and dissimila
+[190/400] ^1-421,^1-422  (2 blk, 1098 src, 4409 payload) … 22.0s  Furthermore, regarding the statement that the causal
+[191/400] ^1-423,^1-424,^1-425  (3 blk, 1103 src, 3686 payload) … 19.1s  Now, if you think that there will be no doubt becaus
+[192/400] ^1-426,^1-427,^1-428,^1-429  (4 blk, 1006 src, 2905 payload) … 14.1s  If it is argued that in that case, the auxiliary con
+[193/400] ^1-430,^1-431  (2 blk, 1145 src, 4741 payload) … 25.3s  Thus, for the time being, there is not the slightest
+[194/400] ^1-432,^1-433,^1-434  (3 blk, 998 src, 4591 payload) … 20.8s  That [self] is not established even by means of infe
+[195/400] ^1-435,^1-436  (2 blk, 1142 src, 4320 payload) … 15.4s  Non-apprehension, too, is incapable of establishing 
+[196/400] ^1-437,^1-438  (2 blk, 905 src, 3936 payload) … 21.0s  The relationship between the pervaded (*vyāpya*) and
+[197/400] ^1-439,^1-440  (2 blk, 873 src, 4582 payload) … 13.3s  That is not logical. For although the convention of 
+[198/400] ^1-441,^1-442  (2 blk, 1168 src, 4765 payload) … 19.6s  That is untenable, for it has already been demonstra
+[199/400] ^1-443,^1-444  (2 blk, 989 src, 3234 payload) … 21.8s  Nevertheless, because embodied beings are liberated 
+[200/400] ^1-445  (1 blk, 1270 src, 4810 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.8s  This reason is not unestablished (*asiddha*). For in
+[201/400] ^1-446,^1-447  (2 blk, 1046 src, 2294 payload) … 10.5s  For that very reason, the wise maintain that it is i
+[202/400] ^1-448,^1-449  (2 blk, 609 src, 2293 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+108.9s  However, if one asserts that even though the nature 
+[203/400] ^1-450  (1 blk, 782 src, 3813 payload) … 20.0s  However, if you argue that the state of manifestatio
+[204/400] ^1-451  (1 blk, 643 src, 4254 payload) … 8.4s  Furthermore, if the entity intended to be its cause 
+[205/400] ^1-452  (1 blk, 1009 src, 3636 payload) … 15.9s  Furthermore, because manifestation is characterized 
+[206/400] ^1-453,^1-454,^1-455  (3 blk, 654 src, 1902 payload) … 6.1s  Therefore, regarding any particular state of an enti
+[207/400] ^1-456,^1-457  (2 blk, 1034 src, 4003 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.3s  Even if milk and so forth are analyzed into their hu
+[208/400] ^1-458  (1 blk, 782 src, 4408 payload) … 11.7s  Thus, for the time being, even conventionally, arisi
+[209/400] ^1-459  (1 blk, 839 src, 3816 payload) … 14.3s  An effect that arises in dependence upon a permanent
+[210/400] ^1-460,^1-461  (2 blk, 1085 src, 4422 payload) … 16.0s  If you think: "The effect does not conform to all th
+[211/400] ^1-462,^1-463  (2 blk, 895 src, 4730 payload) … 15.2s  Thus, for the time being, it is illogical for a perm
+[212/400] ^1-464  (1 blk, 599 src, 3891 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+87.6s  Therefore, this [entity] would likewise be incapable
+[213/400] ^1-465,^1-466  (2 blk, 1074 src, 3762 payload) … 13.6s  Thus, for the time being, it is not logical for [an 
+[214/400] ^1-467,^1-468,^1-469  (3 blk, 1008 src, 2566 payload) … 21.4s  In that case, it is also illogical for an effect to 
+[215/400] ^1-470  (1 blk, 387 src, 2787 payload) … 5.9s  That is not logical, because it would lead to an inf
+[216/400] ^1-471  (1 blk, 877 src, 4268 payload) … 14.9s  Regarding the nature of both [the entity and] the ac
+[217/400] ^1-472  (1 blk, 517 src, 3913 payload) … 7.8s  However, if it were a separate entity, then it would
+[218/400] ^1-473  (1 blk, 726 src, 3109 payload) … 9.3s  If the essence of both the agent and the entity is i
+[219/400] ^1-474,^1-475  (2 blk, 897 src, 3880 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.6s  Nor does it arise from the future. This is because, 
+[220/400] ^1-476,^1-477,^1-478  (3 blk, 1015 src, 4565 payload) … 8.5s  Nor is the position that [the effect arises] from a 
+[221/400] ^1-479  (1 blk, 549 src, 2744 payload) … 4.7s  If one thinks: "Although the effect arises without a
+[222/400] ^1-480  (1 blk, 898 src, 4486 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.5s  In that regard, that which exists at a prior time do
+[223/400] ^1-481,^1-482  (2 blk, 1169 src, 4705 payload) … 8.6s  If you think that otherwise the result would occur i
+[224/400] ^1-483,^1-484,^1-485  (3 blk, 931 src, 2858 payload) … 19.7s  If, however, you conceive that [the cause and effect
+[225/400] ^1-486  (1 blk, 524 src, 4085 payload) … 12.5s  Furthermore, that is not logical, because arising is
+[226/400] ^1-487  (1 blk, 733 src, 3736 payload) … 10.3s  Furthermore, if it were to follow that an effect ari
+[227/400] ^1-488  (1 blk, 829 src, 3667 payload) … 10.6s  When the cause has not ceased, the effect does not e
+[228/400] ^1-489  (1 blk, 619 src, 3699 payload) … 10.1s  For us, all these—entities, non-entities, and so for
+[229/400] ^1-490,^1-491  (2 blk, 1080 src, 3968 payload) … 17.3s  From the *Ārya-śālistamba-sūtra*:
+[230/400] ^1-492,^1-493  (2 blk, 916 src, 2823 payload) … 14.6s  Regarding the statement that the Blessed One, by say
+[231/400] ^1-494,^1-495,^1-496  (3 blk, 1088 src, 4561 payload) … 9.7s  However, if this is a position established by reason
+[232/400] ^1-497,^1-498  (2 blk, 821 src, 3958 payload) … 10.5s  From a seed that has either ceased or not ceased,
+[233/400] ^1-499  (1 blk, 1116 src, 4391 payload) … 12.5s  Therefore, whatever some may state regarding this—na
+[234/400] ^1-500  (1 blk, 727 src, 1781 payload) … 8.0s  When the Sāṃkhyas, who assert a *pradhāna* (primordi
+[235/400] ^1-501  (1 blk, 806 src, 3556 payload) … 7.0s  Others, using examples such as the sharpness of thor
+[236/400] ^1-502  (1 blk, 686 src, 3717 payload) … 8.3s  If things were indeed causeless, then because there 
+[237/400] ^1-503,^1-504  (2 blk, 1162 src, 4219 payload) … 10.8s  Since logical reasons and so forth abide like illusi
+[238/400] ^1-505,^1-506  (2 blk, 966 src, 3302 payload) … 12.3s  Furthermore, some might think: "Entities do not aris
+[239/400] ^1-507  (1 blk, 493 src, 4071 payload) … 8.4s  Nor is it of the nature of the complete exhaustion o
+[240/400] ^1-508  (1 blk, 1249 src, 3603 payload) … 18.9s  It is also illogical for something to obscure an obj
+[241/400] ^1-509,^1-510  (2 blk, 876 src, 2124 payload) … 8.1s  Nor is the position that the sense faculty performs 
+[242/400] ^1-511  (1 blk, 498 src, 3935 payload) … 5.5s  For that very reason, that object also does not poss
+[243/400] ^1-512  (1 blk, 794 src, 4437 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.4s  Furthermore, according to your system, since all typ
+[244/400] ^1-513  (1 blk, 558 src, 3689 payload) … 13.5s  Therefore, since [the property] is possible among th
+[245/400] ^1-514  (1 blk, 736 src, 3269 payload) … 8.8s  In this regard, if something such as analytical cess
+[246/400] ^1-515,^1-516  (2 blk, 1124 src, 4226 payload) … 18.5s  Furthermore, if one considers that even the mind of 
+[247/400] ^1-517,^1-518,^1-519  (3 blk, 1158 src, 3050 payload) … 21.9s  Furthermore, the claim made by others—that the perso
+[248/400] ^1-520,^1-521  (2 blk, 1093 src, 3338 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.8s  Furthermore, likewise, if one says that form is perm
+[249/400] ^1-522  (1 blk, 733 src, 3723 payload) … 13.9s  Because that which is to be proven is merely an excl
+[250/400] ^1-523  (1 blk, 486 src, 3485 payload) … 6.7s  If it is argued that since being capable of being qu
+[251/400] ^1-524  (1 blk, 1104 src, 3432 payload) … 15.7s  Since that which is correctly proclaimed as "arising
+[252/400] ^1-525,^1-526  (2 blk, 1163 src, 2411 payload) … 17.3s  In that regard, if this entity did not exist prior t
+[253/400] ^1-527  (1 blk, 428 src, 1728 payload) … 10.0s  That is not logical, because it would follow that ev
+[254/400] ^1-528  (1 blk, 1103 src, 3596 payload) … 12.2s  If it were not the case that [the *pradhāna*] transf
+[255/400] ^1-529,^1-530,^1-531,^1-532,^1-533,^1-534,^1-535,^1-536  (8 blk, 1151 src, 2399 payload) … 22.4s  Furthermore, we also do not reject such a view, beca
+[256/400] ^1-537,^1-538,^1-539  (3 blk, 1080 src, 2948 payload) … 22.0s  Whatever arises from what has not arisen,
+[257/400] ^1-540  (1 blk, 392 src, 3901 payload) … 9.0s  Therefore, it is untenable for entities that exist t
+[258/400] ^1-541  (1 blk, 830 src, 4219 payload) … 8.0s  Furthermore, regarding the statement that the Bhagav
+[259/400] ^1-542,^1-543,^1-544  (3 blk, 922 src, 4198 payload) … 15.8s  For this very reason, whatever is dependently origin
+[260/400] ^1-545,^1-546,^1-547  (3 blk, 1050 src, 4805 payload) … 13.4s  ! marker split failed; retrying 3 blocks singly
+    ^1-545 … 24.0s  Thus it is said. For that very reason, the *Sūtra* t
+    ^1-546 … 3.3s  If one asserts that things truly exist,
+    ^1-547 … 8.0s  Thus it is explained, and so forth. Therefore, becau
+[261/400] ^1-548,^1-549  (2 blk, 873 src, 3564 payload) … 7.0s  Apart from the knower and the known, there is no oth
+[262/400] ^1-550,^1-551,^1-552,^1-553,^1-554,^1-555,^1-556  (7 blk, 1051 src, 4552 payload) … 8.5s  However, if you maintain that illusions and the like
+[263/400] ^1-557,^1-558,^1-559,^1-560,^1-561  (5 blk, 1129 src, 3250 payload) … 8.3s  ! marker split failed; retrying 5 blocks singly
+    ^1-557 … 3.7s  Furthermore, the argument that "if conceptual constr
+    ^1-558 … 2.0s  That is precisely what we ourselves assert. For that
+    ^1-559 … 2.9s  If it is argued that what is renowned as "harm" is a
+    ^1-560 … 9.5s  Furthermore, that is not logical. It is not the case
+    ^1-561 … 1.0s  If it is asked, "In what way is harm contradictory?"
+[264/400] ^1-562  (1 blk, 286 src, 3444 payload) … 3.4s  That, too, is illogical. If there were no contradict
+[265/400] ^1-563  (1 blk, 907 src, 2936 payload) … 11.6s  Furthermore, according to those who propound that th
+[266/400] ^1-564,^1-565  (2 blk, 965 src, 4436 payload) … 7.0s  If you think: “Although it is indeed contradictory f
+[267/400] ^1-566  (1 blk, 952 src, 4442 payload) … 9.6s  Even if one were to establish that [causality] is fa
+[268/400] ^1-567,^1-568  (2 blk, 1092 src, 4752 payload) … 9.4s  Whatever is imputed as the ultimate intrinsic nature
+[269/400] ^1-569,^1-570,^1-571,^1-572,^1-573  (5 blk, 885 src, 3220 payload) … 10.2s  Because, in reality, for phenomena that are like ill
+[270/400] ^1-574  (1 blk, 500 src, 2372 payload) … 9.7s  However, if one thinks: "If one accepts the capacity
+[271/400] ^1-575  (1 blk, 1254 src, 4111 payload) … 18.9s  If you were to apply the designation "conventionally
+[272/400] ^1-576  (1 blk, 647 src, 1701 payload) … 5.7s  If it is asserted that the essence of cognition is l
+[273/400] ^1-577  (1 blk, 720 src, 3465 payload) … 5.4s  If it is argued that even those things renowned as "
+[274/400] ^1-578,^1-579  (2 blk, 1041 src, 4162 payload) … 9.1s  Nevertheless, since things do not assume an essentia
+[275/400] ^1-580,^1-581  (2 blk, 890 src, 4570 payload) … 16.2s  If, even though things lack intrinsic nature (*svabh
+[276/400] ^1-582  (1 blk, 477 src, 3701 payload) … 8.9s  Otherwise, how could there be a specific determinati
+[277/400] ^1-583  (1 blk, 1435 src, 3794 payload) … 14.0s  Therefore, since consciousness is also inseparable f
+[278/400] ^1-584,^1-585  (2 blk, 732 src, 1980 payload) … 10.3s  Although the wise have clearly established the absen
+[279/400] ^1-586  (1 blk, 877 src, 3803 payload) … 8.3s  That is not logical. If someone were to say, "Becaus
+[280/400] ^1-587  (1 blk, 583 src, 4135 payload) … 6.4s  Furthermore, even regarding what others assert to be
+[281/400] ^1-588  (1 blk, 1039 src, 3546 payload) … 11.6s  Furthermore, if others conceive of that [Īśvara] as 
+[282/400] ^1-589,^1-590  (2 blk, 988 src, 4575 payload) … 8.1s  Alternatively, if you postulate that its cause is so
+[283/400] ^1-591,^1-592,^1-593  (3 blk, 1050 src, 4795 payload) … 8.6s  Suppose it is argued: "The collection alone produces
+[284/400] ^1-594,^1-595,^1-596  (3 blk, 1169 src, 4573 payload) … 21.1s  That is not logical. For if that were the case, beca
+[285/400] ^1-597,^1-598  (2 blk, 367 src, 3990 payload) … 3.9s  What is the meaning of the consequential argument (p
+[286/400] ^1-599,^1-600  (2 blk, 1153 src, 3486 payload) … 15.5s  That is not established. To claim that causes produc
+[287/400] ^1-601  (1 blk, 360 src, 1751 payload) … 5.9s  At that time, in the same way, why would those [caus
+[288/400] ^1-602  (1 blk, 1151 src, 3460 payload) … 17.7s  Even if those [causes] are indeed mutually exclusive
+[289/400] ^1-603,^1-604,^1-605  (3 blk, 797 src, 2045 payload) … 9.2s  Furthermore, if things possessed two authentic natur
+[290/400] ^1-606  (1 blk, 984 src, 4046 payload) … 6.2s  If that were not the case, then even though Īśvara a
+[291/400] ^1-607  (1 blk, 1367 src, 4890 payload) … 15.7s  In that regard, if an effect that arises in dependen
+[292/400] ^1-608,^1-609  (2 blk, 971 src, 2219 payload) … 9.1s  Not in the ultimate sense.
+[293/400] ^1-610,^1-611,^1-612  (3 blk, 1048 src, 2494 payload) … 12.1s  At that time, consciousness would become causeless, 
+[294/400] ^1-613,^1-614  (2 blk, 938 src, 4767 payload) … 10.4s  This is not tenable. We do not maintain that we do n
+[295/400] ^1-615  (1 blk, 976 src, 4381 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+103.6s  However, if each [cause] were to contribute toward a
+[296/400] ^1-616,^1-617  (2 blk, 1154 src, 4930 payload) … 12.8s  The response to those who claim that the reason “bec
+[297/400] ^1-618,^1-619  (2 blk, 860 src, 3664 payload) … 8.6s  If, however, it were a producer, then because its na
+[298/400] ^1-620,^1-621  (2 blk, 934 src, 4451 payload) … 17.9s  Some [non-Buddhists] conceptually construct such thi
+[299/400] ^1-622,^1-623  (2 blk, 1178 src, 4682 payload) … 12.5s  Furthermore, regarding the imputation of the imperma
+[300/400] ^1-624  (1 blk, 329 src, 3372 payload) … 8.2s  Thus, when it is established that the substance of c
+[301/400] ^1-625  (1 blk, 1020 src, 2953 payload) … 6.3s  Although cognition is indeed conceptually imputed to
+[302/400] ^1-626,^1-627  (2 blk, 1073 src, 4863 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.1s  Even if it does not abide in that way, the multiplic
+[303/400] ^1-628,^1-629  (2 blk, 851 src, 4208 payload) … 8.9s  Those who propound that the nature of transmigrating
+[304/400] ^1-630  (1 blk, 457 src, 3793 payload) … 8.0s  Therefore, for those who abide by their own or other
+[305/400] ^1-631  (1 blk, 940 src, 4357 payload) … 6.3s  In this regard, for the time being, those things suc
+[306/400] ^1-632,^1-633  (2 blk, 717 src, 1965 payload) … 8.3s  Those subjects (*dharmin*) such as form (*rūpa*) and
+[307/400] ^1-634  (1 blk, 1074 src, 4190 payload) … 15.0s  If one thinks: "Whatever is the nature of an imputed
+[308/400] ^1-635  (1 blk, 806 src, 1860 payload) … 7.9s  Furthermore, the claim that “because it is not the s
+[309/400] ^1-636  (1 blk, 898 src, 3952 payload) … 7.5s  In this way, when ordinary people conceptually deter
+[310/400] ^1-637,^1-638  (2 blk, 740 src, 4090 payload) … 17.2s  Therefore, some may argue that because the relations
+[311/400] ^1-639  (1 blk, 1376 src, 4487 payload) … 10.8s  Specifically, the establishment of the relationship 
+[312/400] ^1-640  (1 blk, 305 src, 1359 payload) … 3.7s  However, if the position is that it is an "entity of
+[313/400] ^1-641  (1 blk, 1005 src, 2889 payload) … 13.2s  In this regard, Īśvara and the like must necessarily
+[314/400] ^1-642,^1-643  (2 blk, 1154 src, 4879 payload) … 12.0s  Because it would follow that all things would be def
+[315/400] ^1-644,^1-645,^1-646  (3 blk, 983 src, 3371 payload) … 15.1s  If they were joined, both would become one; that is 
+[316/400] ^1-647,^1-648,^1-649,^1-650  (4 blk, 862 src, 3908 payload) … 11.4s  Thus it has also been said. Furthermore, the relatio
+[317/400] ^1-651,^1-652  (2 blk, 1072 src, 3670 payload) … 10.8s  Regarding the reason “because there is no difference
+[318/400] ^1-653  (1 blk, 660 src, 2767 payload) … 7.0s  Furthermore, if these two were established as distin
+[319/400] ^1-654  (1 blk, 1195 src, 3988 payload) … 16.3s  Furthermore, the faults alleged against the position
+[320/400] ^1-655  (1 blk, 653 src, 1707 payload) … 11.3s  Thus, regarding the argument that the reason charact
+[321/400] ^1-656,^1-657,^1-658  (3 blk, 1103 src, 3984 payload) … 8.9s  Therefore, since it is asserted that in the aforemen
+[322/400] ^1-659  (1 blk, 672 src, 2437 payload) … 5.2s  Furthermore, if consciousness were also devoid of in
+[323/400] ^1-660,^1-661  (2 blk, 1133 src, 4706 payload) … 11.6s  However, if it is asserted that [illusory appearance
+[324/400] ^1-662,^1-663,^1-664  (3 blk, 954 src, 2362 payload) … 12.2s  For example, just as some magicians
+[325/400] ^1-665  (1 blk, 381 src, 4003 payload) … 12.1s  In this way, although all things are ultimately devo
+[326/400] ^1-666  (1 blk, 1177 src, 3282 payload) … 14.6s  Therefore, just as illusions and the like arise thro
+[327/400] ^1-667  (1 blk, 1269 src, 2323 payload) … 10.5s  Through the primordial wisdom (*jñāna*) accompanied 
+[328/400] ^1-668,^1-669,^1-670  (3 blk, 1054 src, 2302 payload) … 11.4s  Furthermore, because forms and so forth appear with 
+[329/400] ^1-671,^1-672,^1-673  (3 blk, 776 src, 3651 payload) … 14.9s  In this way, these sense faculties are not valid aut
+[330/400] ^1-674  (1 blk, 543 src, 3619 payload) … 7.5s  In the world, whatever certainty there is regarding 
+[331/400] ^1-675,^1-676  (2 blk, 787 src, 4006 payload) … 7.9s  Furthermore, the statement beginning with, "Whatever
+[332/400] ^1-677  (1 blk, 1588 src, 4736 payload) … long block, 2 parts … 13.4s  Thus it was said. Therefore, because the Bhagavān ex
+[333/400] ^1-678  (1 blk, 621 src, 1675 payload) … 4.5s  Furthermore, it is said that in the worldly conventi
+[334/400] ^1-679  (1 blk, 927 src, 3485 payload) … 7.0s  Furthermore, there is no fault of deprecating the fo
+[335/400] ^1-680,^1-681  (2 blk, 1155 src, 4525 payload) … 18.1s  Furthermore, as for the claim: “The nature of the en
+[336/400] ^1-682  (1 blk, 1329 src, 3923 payload) … 17.4s  Furthermore, regarding that which the Blessed One sa
+[337/400] ^1-683  (1 blk, 355 src, 1409 payload) … 6.9s  Therefore, with reference to the conventional eyes a
+[338/400] ^1-684,^1-685,^1-686  (3 blk, 1161 src, 3417 payload) … 20.1s  ! marker split failed; retrying 3 blocks singly
+    ^1-684 … 12.9s  As for the statement, "Whatever has the nature of ar
+    ^1-685 … 2.5s  This has already been explained.
+    ^1-686 … 1.6s  Just as an illusion or a dream,
+[339/400] ^1-687,^1-688,^1-689,^1-690,^1-691  (5 blk, 1153 src, 2863 payload) … 8.2s  ! marker split failed; retrying 5 blocks singly
+    ^1-687 … 2.2s  Thus it is said. Also, from the *Āryasāgaranāgarājap
+    ^1-688 … 8.0s  The prior limit is empty, and the later limit is als
+    ^1-689 … 1.2s  This is neither an existent entity nor a non-existen
+    ^1-690 … 10.7s  Thus it was said.
+    ^1-691 … 11.5s  This demonstrates that the momentary is indeed of an
+[340/400] ^1-692,^1-693,^1-694,^1-695,^1-696,^1-697  (6 blk, 882 src, 4646 payload) … 14.5s  Just as a moment has an end,
+[341/400] ^1-698,^1-699,^1-700  (3 blk, 1099 src, 3396 payload) … 6.7s  Thus it is said. Furthermore:
+[342/400] ^1-701,^1-702,^1-703,^1-704,^1-705  (5 blk, 917 src, 4131 payload) … 8.7s  Since those who abide by our own and others’ systems
+[343/400] ^1-706  (1 blk, 565 src, 3254 payload) … 9.4s  Thus it was said. Because they arise from that, all 
+[344/400] ^1-707  (1 blk, 783 src, 3620 payload) … 6.1s  The conventional [reality] as previously explained i
+[345/400] ^1-708  (1 blk, 1411 src, 4553 payload) … 9.7s  Furthermore, contradictions such as capability and i
+[346/400] ^1-709,^1-710  (2 blk, 1173 src, 2421 payload) … 9.5s  In this regard, just as the distinction between the 
+[347/400] ^1-711  (1 blk, 1432 src, 3710 payload) … 16.1s  Therefore, it is not the case that the statements re
+[348/400] ^1-712  (1 blk, 932 src, 1986 payload) … 8.9s  Furthermore, as for the statement, "If, however, the
+[349/400] ^1-713  (1 blk, 981 src, 4324 payload) … 11.2s  Furthermore, as for the statement, "If the meaning o
+[350/400] ^1-714,^1-715,^1-716  (3 blk, 605 src, 4341 payload) … 6.2s  As for the statement, "If the conventional were mere
+[351/400] ^1-717  (1 blk, 1350 src, 3980 payload) … 16.1s  In this context, perception (*saṃjñā*) is explained 
+[352/400] ^1-718  (1 blk, 1019 src, 2073 payload) … 15.3s  Otherwise, how could it be tenable to teach that the
+[353/400] ^1-719  (1 blk, 678 src, 4252 payload) … 5.1s  Furthermore, the argument that begins with “If [it i
+[354/400] ^1-720  (1 blk, 528 src, 3512 payload) … 5.4s  Furthermore, the claim that things such as pleasure 
+[355/400] ^1-721  (1 blk, 716 src, 3186 payload) … 11.9s  As for the claim that even regarding the ultimate, t
+[356/400] ^1-722,^1-723,^1-724,^1-725  (4 blk, 1060 src, 4257 payload) … 16.2s  If, even regarding such things as illusions—which ar
+[357/400] ^1-726  (1 blk, 475 src, 3185 payload) … 8.0s  Therefore, because mobility itself demonstrates that
+[358/400] ^1-727,^1-728  (2 blk, 1009 src, 4184 payload) … 11.1s  Furthermore, as for the statement beginning with "If
+[359/400] ^1-729  (1 blk, 714 src, 4309 payload) … 5.3s  Furthermore, is this [conventional cognition] a vali
+[360/400] ^1-730,^1-731  (2 blk, 971 src, 4660 payload) … 6.3s  Furthermore, the claim that one must inevitably acce
+[361/400] ^1-732  (1 blk, 585 src, 2355 payload) … 7.7s  Regarding the statement, “If one asserts the intrins
+[362/400] ^1-733  (1 blk, 1483 src, 4865 payload) … 10.8s  Furthermore, the statement beginning with, “If the u
+[363/400] ^1-734  (1 blk, 530 src, 1584 payload) … 8.8s  Furthermore, if the ultimate were something trivial,
+[364/400] ^1-735  (1 blk, 2141 src, 4526 payload) … long block, 2 parts … 22.9s  Furthermore, regarding the statement, "If one assert
+[365/400] ^1-736,^1-737  (2 blk, 915 src, 2163 payload) … 7.0s  The ultimate truth that is the nature of primordial 
+[366/400] ^1-738  (1 blk, 1097 src, 4453 payload) … 8.6s  In this regard, only those acts of generosity and so
+[367/400] ^1-739  (1 blk, 1249 src, 2303 payload) … 11.7s  It is not the case that the objects to be given and 
+[368/400] ^1-740  (1 blk, 574 src, 1628 payload) … 5.6s  For that very reason, in the *Āryaprajñāpāramitā* an
+[369/400] ^1-741  (1 blk, 1138 src, 3597 payload) … 12.1s  Also, from the *Ārya-ratnākara-sūtra*:
+[370/400] ^1-742,^1-743  (2 blk, 1174 src, 2422 payload) … 11.3s  Regarding the statement that "all phenomena are with
+[371/400] ^1-744,^1-745,^1-746  (3 blk, 1175 src, 3806 payload) … 9.8s  Therefore, because these [phenomena] do not exist by
+[372/400] ^1-747,^1-748,^1-749  (3 blk, 1192 src, 4444 payload) … 12.2s  Alternatively, even if we grant that the Bhagavān ta
+[373/400] ^1-750  (1 blk, 481 src, 3648 payload) … 4.0s  Furthermore, regarding the statement that the distin
+[374/400] ^1-751  (1 blk, 975 src, 3609 payload) … 10.0s  Regarding sentient beings, there is no definitive ap
+[375/400] ^1-752,^1-753  (2 blk, 919 src, 4570 payload) … 11.2s  Therefore, from the appearance of practice being ind
+[376/400] ^1-754  (1 blk, 494 src, 3876 payload) … 11.0s  Furthermore, the teaching of the three vehicles foun
+[377/400] ^1-755  (1 blk, 1056 src, 4689 payload) … 9.9s  Immeasurable sentient beings were established in the
+[378/400] ^1-756,^1-757,^1-758,^1-759,^1-760,^1-761,^1-762  (7 blk, 1127 src, 2375 payload) … 20.6s  It is explained that the Bhagavan also taught the cl
+[379/400] ^1-763,^1-764,^1-765,^1-766,^1-767,^1-768,^1-769  (7 blk, 1045 src, 3865 payload) … 15.2s  Those who are unwise and take delight in the inferio
+[380/400] ^1-770  (1 blk, 489 src, 2922 payload) … 7.8s  Thus it is said.
+[381/400] ^1-771,^1-772  (2 blk, 1153 src, 4472 payload) … 16.0s  For me, there is no formal establishment of the vehi
+[382/400] ^1-773,^1-774,^1-775  (3 blk, 1044 src, 3444 payload) … 17.2s  Also, from the *Ārya-Śrīmālādevī-siṃhanāda-sūtra*:
+[383/400] ^1-776  (1 blk, 855 src, 3172 payload) … 5.8s  As for the claim that because the *anuśaya* (latent 
+[384/400] ^1-777  (1 blk, 815 src, 4162 payload) … 5.4s  Furthermore, regarding the statements such as "their
+[385/400] ^1-778  (1 blk, 636 src, 3676 payload) … 10.3s  "Blessed One, 'death and transference' refers here t
+[386/400] ^1-779,^1-780,^1-781,^1-782,^1-783,^1-784  (6 blk, 1096 src, 3923 payload) … 7.1s  Also, from the *Āryalaṅkāvatāra-sūtra*:
+[387/400] ^1-785,^1-786  (2 blk, 1006 src, 3056 payload) … 6.8s  In this regard, the analogies of the tree and the oc
+[388/400] ^1-787  (1 blk, 356 src, 2308 payload) … 3.0s  Also, from the *Avaivartikacakra-sūtra*:
+[389/400] ^1-788  (1 blk, 871 src, 3763 payload) … 11.0s  If Arhats, by the very exhaustion of their outflows 
+[390/400] ^1-789  (1 blk, 532 src, 3701 payload) … 4.6s  One should understand that the statement that arhats
+[391/400] ^1-790,^1-791  (2 blk, 1113 src, 3560 payload) … 9.3s  Furthermore, because an *arhat* has exhausted the af
+[392/400] ^1-792  (1 blk, 979 src, 4627 payload) … 7.6s  Also, from the *Āryadaśadharmaka-sūtra*:
+[393/400] ^1-793  (1 blk, 548 src, 3842 payload) … 4.3s  Regarding the statement, "All these wandering beings
+[394/400] ^1-794,^1-795  (2 blk, 1136 src, 3723 payload) … 10.5s  Therefore, those who have heard, are hearing, or wil
+[395/400] ^1-796,^1-797,^1-798  (3 blk, 1104 src, 3557 payload) … 8.0s  The primordial wisdom (*jñāna*) of the Buddhas and B
+[396/400] ^1-799  (1 blk, 698 src, 3129 payload) … 9.2s  “Non-duality is the absence of entities.”
+[397/400] ^1-800  (1 blk, 771 src, 3734 payload) … 18.3s  Also, from the *Āryasatyadvayāvatāra*:
+[398/400] ^1-801,^1-802  (2 blk, 1170 src, 4290 payload) … 17.2s  Divine son, whoever thoroughly understands that all 
+[399/400] ^1-803,^1-804  (2 blk, 750 src, 3281 payload) … 5.5s  The divine son asked:
+[400/400] ^a-1  (1 blk, 105 src, 3139 payload) … 3.6s  The treatise entitled *Madhyamakāloka* (Illumination
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDK-en.md  (807/807 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDK-en.jsonl
+calls  400 planned for 807 blocks; 807 blocks translated
+note   13 batch(es) fell back to one-block calls: ^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175; ^1-199,^1-200,^1-201; ^1-202,^1-203,^1-204,^1-205; ^1-226,^1-227; ^1-238,^1-239 …
+note   321 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→3, ^1-2: 1→3, ^1-3: 1→3, ^1-9: 1→9, ^1-13: 1→7, ^1-14: 1→3, ^1-18: 1→3, ^1-19: 1→9, ^1-24: 1→5 …
+
+===== 2026-12-20T01:25:09 --headings
+source     : 1-SOURCES/Text/Ka_3CDK.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.0s  The Illumination of the Middle Way (*Madhyamakāloka*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDK-en.md  (5 heading(s) translated this run)

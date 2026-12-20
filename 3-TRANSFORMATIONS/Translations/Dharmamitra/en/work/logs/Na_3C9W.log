@@ -1,0 +1,26 @@
+
+===== 2026-12-20T00:07:03 blocks
+source     : 1-SOURCES/Text/Na_3C9W.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 158 src, 1321 payload) … 3.5s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 987 src, 2723 payload) … 11.2s  Oṃ! May it be accomplished!
+[3/4] ^1-4,^1-5,^1-6  (3 blk, 965 src, 4694 payload) … 10.2s  You who, at all times, inspire great terror with the
+[4/4] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1076 src, 4727 payload) … 13.6s  *Yaṃ yaṃ yaṃ*: Moving like the manifold Lord of Deat
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9W-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9W-en.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-9: 4→3
+
+===== 2026-12-20T00:07:42 --headings
+source     : 1-SOURCES/Text/Na_3C9W.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 1.6s  The Eight-Line Praise to Śrī Mahākāla
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9W-en.md  (3 heading(s) translated this run)

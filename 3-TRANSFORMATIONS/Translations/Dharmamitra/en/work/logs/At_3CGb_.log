@@ -1,0 +1,31 @@
+
+===== 2026-12-19T21:47:44 blocks
+source     : 1-SOURCES/Text/At_3CGb_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 9 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 178 src, 1310 payload) … 6.5s  In particular, the fire offering (*homa*) is taught 
+[2/9] ^1-1  (1 blk, 506 src, 2130 payload) … 13.9s  First, the mantra practitioner performing the *homa*
+[3/9] ^2-1  (1 blk, 99 src, 3197 payload) … 7.2s  Second, regarding the fuel wood: for milky trees suc
+[4/9] ^3-1  (1 blk, 93 src, 3087 payload) … 2.5s  Third, regarding the instruction to kindle the fire:
+[5/9] ^4-1  (1 blk, 157 src, 3343 payload) … 5.1s  Fourth, regarding the generation of the commitment f
+[6/9] ^5-1  (1 blk, 300 src, 2462 payload) … 8.0s  Fifth: Generating the Wisdom Fire Deity (Jñānāgni).
+[7/9] ^6-1,^6-2  (2 blk, 578 src, 3472 payload) … 10.4s  Sixth, regarding the offering of the burnt substance
+[8/9] ^7-1  (1 blk, 681 src, 4254 payload) … 13.0s  Seventh, regarding the presentation of the offering 
+[9/9] ^7-2,^7-3  (2 blk, 811 src, 4477 payload) … 18.5s  Having performed the manner of burning and filling [
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGb_-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGb_-en.jsonl
+calls  9 planned for 12 blocks; 12 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→3, ^5-1: 1→3, ^6-2: 1→4, ^7-1: 1→9, ^7-2: 1→3, ^7-3: 1→3
+
+===== 2026-12-19T21:49:09 --headings
+source     : 1-SOURCES/Text/At_3CGb_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 8.1s  The Ritual of Fire Offering (Homa)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGb_-en.md  (9 heading(s) translated this run)

@@ -1,0 +1,54 @@
+
+===== 2026-12-20T01:52:52 blocks
+source     : 1-SOURCES/Text/Sh_3CD1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 58 total, 0 already in ledger, 58 to do
+batching   : 30 calls for 58 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1  (1 blk, 107 src, 1165 payload) … 4.9s  The Noble Dhāraṇī of the Stainless Uṣṇīṣa, Entering 
+[2/30] ^1-1  (1 blk, 1294 src, 2786 payload) … 9.1s  The Ritual for Constructing Five Stūpas, Compiled fr
+[3/30] ^1-2  (1 blk, 1159 src, 2333 payload) … 11.6s  Then, the stūpas are completed.
+[4/30] ^1-3  (1 blk, 1769 src, 2943 payload) … long block, 2 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.4s  First, having arranged the offerings, the assembled 
+[5/30] ^1-4  (1 blk, 3405 src, 4579 payload) … long block, 3 parts … 58.4s  Thus, after generating a mind of compassion and lovi
+[6/30] ^1-5  (1 blk, 2703 src, 3877 payload) … long block, 3 parts … 44.3s  Throughout the interior and exterior, let it be fill
+[7/30] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1183 src, 2551 payload) … 11.2s  Following that, one should offer prayers for the nob
+[8/30] ^2-8,^2-9,^2-10,^2-11,^2-12  (5 blk, 1055 src, 3650 payload) … 17.4s  I respectfully prostrate to all the Tathāgatas, Arha
+[9/30] ^2-13,^2-14,^2-15,^2-16  (4 blk, 1019 src, 4203 payload) … 14.9s  I respectfully prostrate to and take refuge in all t
+[10/30] ^2-17  (1 blk, 817 src, 4232 payload) … 12.4s  To the yakṣa general Vajrapāṇi;
+[11/30] ^2-18  (1 blk, 3238 src, 6592 payload) … long block, 3 parts … 25.7s  To the entire assembly of Noble Ones, I present thes
+[12/30] ^2-19,^2-20,^2-21,^2-22,^2-23  (5 blk, 716 src, 2084 payload) … 12.8s  For example, just as fire burns up grass,
+[13/30] ^2-24  (1 blk, 1047 src, 3462 payload) … 11.0s  Write down this dhāraṇī mantra and insert it into ei
+[14/30] ^2-25  (1 blk, 718 src, 1892 payload) … 7.8s  One should perform the cleansing with five peacock f
+[15/30] ^2-26,^2-27  (2 blk, 801 src, 3868 payload) … 8.2s  If one recites [the mantra] twenty-one times over sa
+[16/30] ^2-28  (1 blk, 1895 src, 5145 payload) … long block, 2 parts … 12.9s  If even those merely touched by its shadow will be c
+[17/30] ^3-1  (1 blk, 1844 src, 3018 payload) … long block, 2 parts … 23.6s  Following that, just as requested, the Noble Ones pe
+[18/30] ^3-2  (1 blk, 1573 src, 2747 payload) … long block, 2 parts … 35.6s  Furthermore, as those light rays converge into one, 
+[19/30] ^4-1  (1 blk, 1197 src, 2371 payload) … 21.8s  Then, the patient, having made offerings from the fo
+[20/30] ^4-2  (1 blk, 954 src, 2128 payload) … 14.0s  To all those assemblies of noble ones, I offer these
+[21/30] ^4-3,^4-4  (2 blk, 968 src, 4614 payload) … 16.3s  Just as the Buddha Bhagavāns have realized the unsur
+[22/30] ^4-5,^4-6,^4-7  (3 blk, 581 src, 4146 payload) … 18.5s  I, who am called by the name [insert name],
+[23/30] ^4-8  (1 blk, 702 src, 3410 payload) … 10.3s  Just as those former Tathāgatas, Arhats, perfectly c
+[24/30] ^4-9  (1 blk, 1163 src, 4799 payload) … 16.9s  Just as the former Buddhas, Bhagavāns, and Bodhisatt
+[25/30] ^4-10,^4-11,^4-12,^4-13  (4 blk, 989 src, 2357 payload) … 18.5s  I shall generate the supreme mind of awakening.
+[26/30] ^4-14,^4-15,^4-16,^4-17,^4-18  (5 blk, 946 src, 4388 payload) … 19.1s  Therefore, whatever I do—whether bestowing gifts, ma
+[27/30] ^4-19  (1 blk, 2433 src, 4674 payload) … long block, 3 parts … 56.1s  Thus, by the power of the merit of prostrating to th
+[28/30] ^4-20  (1 blk, 3456 src, 4630 payload) … long block, 3 parts … 53.4s  Thus, by offering all vast roots of virtue without e
+[29/30] ^4-21  (1 blk, 1238 src, 2412 payload) … 22.7s  Following that, offer the consecrated water of the *
+[30/30] ^a-1  (1 blk, 76 src, 1250 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+72.0s  The ritual for the construction of one hundred and e
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD1-en.md  (58/58 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD1-en.jsonl
+calls  30 planned for 58 blocks; 58 blocks translated
+note   35 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→11, ^1-2: 1→12, ^1-3: 1→5, ^1-4: 1→31, ^1-5: 1→11, ^2-1: 1→3, ^2-2: 1→2, ^2-3: 1→2, ^2-4: 1→2, ^2-5: 1→2 …
+
+===== 2026-12-20T02:05:45 --headings
+source     : 1-SOURCES/Text/Sh_3CD1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.1s  The Ritual for Reciting the *Ārya-sarvato-mukha-prav
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD1-en.md  (8 heading(s) translated this run)

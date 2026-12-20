@@ -1,0 +1,23 @@
+
+===== 2026-12-20T00:36:48 blocks
+source     : 1-SOURCES/Text/Na_3C9s_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 2 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 353 src, 1476 payload) … 12.4s  As long as even the slightest self-arisen conceptual
+[2/2] ^a-1  (1 blk, 64 src, 1892 payload) … 4.3s  Translated by the great paṇḍita Vanaratna and Kumāra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9s_-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9s_-en.jsonl
+calls  2 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-20T00:37:04 --headings
+source     : 1-SOURCES/Text/Na_3C9s_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 6.2s  ༄༅།
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9s_-en.md  (4 heading(s) translated this run)

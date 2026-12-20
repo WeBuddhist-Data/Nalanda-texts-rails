@@ -1,0 +1,27 @@
+
+===== 2026-12-19T17:52:51 blocks
+source     : 1-SOURCES/Text/At_3CG8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 5 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 114 src, 1237 payload) … 2.7s  In the language of India: *Homavidhiḥ*
+[2/5] ^1-1,^1-2  (2 blk, 307 src, 1945 payload) … 8.5s  The sequence for the great fire offering (*mahāhoma*
+[3/5] ^2-1,^2-2,^2-3,^2-4  (4 blk, 860 src, 3210 payload) … 21.4s  Igniting the Fire and Generating the Fire Deity (Agn
+[4/5] ^3-1,^3-2,^3-3,^3-4  (4 blk, 512 src, 3178 payload) … 11.2s  Regarding the specific activity to be performed:
+[5/5] ^a-1  (1 blk, 59 src, 2359 payload) … 4.3s  The ritual for the fire offering composed by Dīpaṃka
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG8-en.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG8-en.jsonl
+calls  5 planned for 13 blocks; 13 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^2-1: 10→14, ^2-3: 6→10
+
+===== 2026-12-19T17:53:40 --headings
+source     : 1-SOURCES/Text/At_3CG8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 8.6s  The Ritual of Homa (Fire Offering)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG8-en.md  (7 heading(s) translated this run)

@@ -1,0 +1,152 @@
+
+===== 2026-12-19T22:32:04 blocks
+source     : 1-SOURCES/Text/Bh_3CCI.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 952 total, 0 already in ledger, 952 to do
+batching   : 122 calls for 952 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/122] ^I-1,^I-2  (2 blk, 142 src, 1284 payload) … 11.2s  In the language of India:
+[2/122] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 977 src, 2655 payload) … 21.0s  That which cannot be thoroughly analyzed,
+[3/122] ^1-6,^1-7,^1-8  (3 blk, 960 src, 3570 payload) … 24.1s  Those who, with the sharp weapon of wisdom,
+[4/122] ^1-9,^1-10,^1-11,^1-12,^1-13  (5 blk, 1103 src, 3998 payload) … 12.2s  Through the joy arising from acting for the benefit 
+[5/122] ^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (8 blk, 1059 src, 4397 payload) … 11.9s  A jackal does not think to split
+[6/122] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1011 src, 3239 payload) … 11.9s  Thus, for the sake of benefiting wandering beings,
+[7/122] ^2-7,^2-8,^2-9,^2-10  (4 blk, 588 src, 3389 payload) … 6.1s  In the Great Vehicle of Great Joy,
+[8/122] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1113 src, 3391 payload) … 17.6s  Whoever possesses the eye of knowledge,
+[9/122] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17  (9 blk, 1166 src, 3894 payload) … 12.3s  The entire web of conceptual construction,
+[10/122] ^3-18,^3-19,^3-20,^3-21,^3-22,^3-23,^3-24  (7 blk, 1170 src, 3521 payload) … 9.4s  Secluded, unwavering, and peaceful,
+[11/122] ^3-25,^3-26,^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33  (9 blk, 1077 src, 3820 payload) … 10.0s  Likewise, water, fire, and wind
+[12/122] ^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41  (8 blk, 1040 src, 3406 payload) … 29.1s  Form is not apprehended by the eye,
+[13/122] ^3-42,^3-43,^3-44,^3-45,^3-46,^3-47,^3-48,^3-49,^3-50  (9 blk, 1171 src, 3622 payload) … 25.9s  If the seer were the hearer,
+[14/122] ^3-51,^3-52,^3-53,^3-54,^3-55,^3-56,^3-57,^3-58  (8 blk, 1087 src, 3474 payload) … 20.3s  The eye does not meet its object,
+[15/122] ^3-59,^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66,^3-67  (9 blk, 1105 src, 3745 payload) … 17.8s  If consciousness were the ultimate reality,
+[16/122] ^3-68,^3-69,^3-70,^3-71,^3-72,^3-73,^3-74,^3-75,^3-76  (9 blk, 1087 src, 3489 payload) … 25.0s  Going is not predicated of the traversed, the untrav
+[17/122] ^3-77,^3-78,^3-79,^3-80,^3-81,^3-82,^3-83,^3-84,^3-85  (9 blk, 1090 src, 3498 payload) … 22.4s  Name and form, in the ultimate sense,
+[18/122] ^3-86,^3-87,^3-88,^3-89,^3-90,^3-91,^3-92,^3-93,^3-94  (9 blk, 1085 src, 3500 payload) … 28.9s  If you argue that the word "self" is used figurative
+[19/122] ^3-95,^3-96,^3-97,^3-98,^3-99,^3-100,^3-101,^3-102,^3-103  (9 blk, 1088 src, 3436 payload) … 30.2s  It is illogical for desire to be other than the desi
+[20/122] ^3-104,^3-105,^3-106,^3-107,^3-108,^3-109,^3-110,^3-111,^3-112  (9 blk, 1085 src, 3488 payload) … 22.4s  Because the emptiness of intrinsic nature is realize
+[21/122] ^3-113,^3-114,^3-115,^3-116,^3-117,^3-118,^3-119,^3-120,^3-121  (9 blk, 1090 src, 3412 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+118.6s  Although sound and so forth are distinct particulars
+[22/122] ^3-122,^3-123,^3-124,^3-125,^3-126,^3-127,^3-128,^3-129,^3-130  (9 blk, 1098 src, 3575 payload) … 14.6s  One should understand that an unarisen thing
+[23/122] ^3-131,^3-132,^3-133,^3-134,^3-135,^3-136,^3-137,^3-138,^3-139  (9 blk, 1080 src, 3422 payload) … 31.4s  If the effect exists as the self within the cause,
+[24/122] ^3-140,^3-141,^3-142,^3-143,^3-144,^3-145,^3-146,^3-147  (8 blk, 1103 src, 3433 payload) … 17.1s  If that which has already arisen were inexpressible,
+[25/122] ^3-148,^3-149,^3-150,^3-151,^3-152,^3-153,^3-154,^3-155,^3-156  (9 blk, 1107 src, 3436 payload) … 21.8s  It is illogical for conditions to exist [if the effe
+[26/122] ^3-157,^3-158,^3-159,^3-160,^3-161,^3-162,^3-163,^3-164,^3-165  (9 blk, 1086 src, 3479 payload) … 26.3s  Furthermore, would it be simultaneous,
+[27/122] ^3-166,^3-167,^3-168,^3-169,^3-170,^3-171,^3-172,^3-173,^3-174  (9 blk, 1096 src, 3482 payload) … 23.5s  For a cognition that observes a form,
+[28/122] ^3-175,^3-176,^3-177,^3-178,^3-179,^3-180,^3-181,^3-182,^3-183  (9 blk, 1106 src, 3440 payload) … 35.1s  That which is unmanifest does not make [anything] ma
+[29/122] ^3-184,^3-185,^3-186,^3-187,^3-188,^3-189,^3-190,^3-191  (8 blk, 1103 src, 3512 payload) … 34.9s  If you argue that a lump of clay, having ceased in a
+[30/122] ^3-192,^3-193,^3-194,^3-195,^3-196,^3-197,^3-198,^3-199  (8 blk, 1097 src, 3837 payload) … 25.6s  If the body and the sensory faculties
+[31/122] ^3-200,^3-201,^3-202,^3-203,^3-204,^3-205,^3-206,^3-207,^3-208  (9 blk, 1136 src, 3452 payload) … 14.8s  Just as a magnet moves a stone,
+[32/122] ^3-209,^3-210,^3-211,^3-212,^3-213,^3-214,^3-215,^3-216,^3-217  (9 blk, 1066 src, 3494 payload) … 14.5s  Therefore, one should understand the refutation
+[33/122] ^3-218,^3-219,^3-220,^3-221,^3-222,^3-223,^3-224,^3-225,^3-226  (9 blk, 1157 src, 3531 payload) … 16.1s  It is illogical for that [suffering] to be self-made
+[34/122] ^3-227,^3-228,^3-229,^3-230,^3-231,^3-232,^3-233,^3-234  (8 blk, 1176 src, 3566 payload) … 20.3s  Neither from self nor from another, nor without a ca
+[35/122] ^3-235,^3-236,^3-237,^3-238,^3-239,^3-240  (6 blk, 1082 src, 3668 payload) … 10.4s  Just as to an eye cleared of cataracts,
+[36/122] ^3-241,^3-242,^3-243,^3-244,^3-245,^3-246,^3-247,^3-248  (8 blk, 1011 src, 3406 payload) … 16.2s  Alternatively, by means of an unreal cognition,
+[37/122] ^3-249,^3-250,^3-251,^3-252  (4 blk, 1001 src, 3448 payload) … 9.3s  Through the ultimate thorough knowledge and so forth
+[38/122] ^3-253,^3-254,^3-255,^3-256,^3-257,^3-258  (6 blk, 1086 src, 4280 payload) … 25.5s  Because peace is empty of intrinsic nature,
+[39/122] ^3-259,^3-260,^3-261,^3-262,^3-263,^3-264,^3-265,^3-266  (8 blk, 1068 src, 3475 payload) … 12.9s  It is not seen by the fleshly eye,
+[40/122] ^3-267,^3-268,^3-269  (3 blk, 1045 src, 3681 payload) … 14.0s  They have not emerged from saṃsāra,
+[41/122] ^3-270,^3-271,^3-272,^3-273,^3-274,^3-275,^3-276,^3-277,^3-278  (9 blk, 1187 src, 4539 payload) … 9.6s  Just as at other times and according to their power,
+[42/122] ^3-279,^3-280,^3-281,^3-282,^3-283,^3-284,^3-285,^3-286  (8 blk, 1081 src, 3380 payload) … 17.7s  With the eye of primordial wisdom (*jñāna*),
+[43/122] ^3-287,^3-288,^3-289,^3-290,^3-291,^3-292  (6 blk, 1085 src, 3570 payload) … 16.3s  So that none may know [of his deeds],
+[44/122] ^3-293,^3-294,^3-295,^3-296,^3-297,^3-298,^3-299  (7 blk, 1139 src, 4040 payload) … 21.9s  Those who are inferior, along with their latent tend
+[45/122] ^3-300,^3-301,^3-302,^3-303,^3-304,^3-305  (6 blk, 1150 src, 3957 payload) … 27.4s  With those hands, they hold various flowers
+[46/122] ^3-306,^3-307,^3-308,^3-309,^3-310,^3-311,^3-312,^3-313  (8 blk, 997 src, 3381 payload) … 14.3s  From the ocean of the whirlpool of birth and death,
+[47/122] ^3-314,^3-315,^3-316,^3-317,^3-318  (5 blk, 702 src, 3035 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.3s  Like the bow of the Great Lord (Indra),
+[48/122] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8  (8 blk, 1101 src, 3349 payload) … 18.8s  Regarding this system that is difficult to realize,
+[49/122] ^4-9,^4-10,^4-11,^4-12,^4-13,^4-14  (6 blk, 1129 src, 3761 payload) … 10.4s  If you argue that the various states of existence (*
+[50/122] ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21,^4-22  (8 blk, 1094 src, 4098 payload) … 12.2s  That is the teaching on peace and so forth;
+[51/122] ^4-23,^4-24,^4-25,^4-26,^4-27,^4-28  (6 blk, 1124 src, 3366 payload) … 20.5s  Because that is neither false nor nonexistent,
+[52/122] ^4-29,^4-30,^4-31,^4-32,^4-33,^4-34,^4-35,^4-36,^4-37  (9 blk, 1188 src, 3841 payload) … 30.7s  If you assert that suffering is true,
+[53/122] ^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44,^4-45,^4-46  (9 blk, 1115 src, 3429 payload) … 9.6s  The path does not bring about liberation from the mi
+[54/122] ^4-47,^4-48,^4-49,^4-50,^4-51,^4-52,^4-53,^4-54,^4-55  (9 blk, 1086 src, 3351 payload) … 18.1s  Whatever is well-taught in the Vedānta,
+[55/122] ^4-56,^4-57,^4-58,^4-59,^4-60,^4-61,^4-62,^4-63,^4-64  (9 blk, 1124 src, 3433 payload) … 14.6s  Just as the destination, the act of going, and the g
+[56/122] ^4-65,^4-66  (2 blk, 195 src, 2731 payload) … 5.5s  That which cannot be expressed by anyone’s words,
+[57/122] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1096 src, 3413 payload) … 29.6s  Out of pride in their own system,
+[58/122] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1084 src, 3462 payload) … 32.6s  An entity that is non-dual
+[59/122] ^5-19,^5-20,^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27  (9 blk, 1140 src, 3478 payload) … 37.1s  Because consciousness in dreams and so forth
+[60/122] ^5-28,^5-29,^5-30,^5-31,^5-32,^5-33,^5-34,^5-35,^5-36  (9 blk, 1123 src, 3600 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+120.8s  If you establish consciousness by seeing an imagined
+[61/122] ^5-37,^5-38,^5-39,^5-40,^5-41,^5-42,^5-43,^5-44  (8 blk, 1180 src, 3574 payload) … 28.7s  By inferring that which is without an object of obse
+[62/122] ^5-45,^5-46,^5-47,^5-48,^5-49,^5-50,^5-51,^5-52  (8 blk, 1129 src, 3544 payload) … 25.8s  It does not arise through an antidote;
+[63/122] ^5-53,^5-54,^5-55,^5-56,^5-57,^5-58,^5-59,^5-60,^5-61  (9 blk, 1130 src, 3849 payload) … 27.7s  Form is empty of the essence of form.
+[64/122] ^5-62,^5-63,^5-64,^5-65,^5-66,^5-67,^5-68  (7 blk, 1090 src, 3548 payload) … 10.9s  Because one apprehends that [object] without having 
+[65/122] ^5-69,^5-70,^5-71,^5-72,^5-73,^5-74,^5-75  (7 blk, 1086 src, 3403 payload) … 15.2s  If you assert that the dependent nature (*paratantra
+[66/122] ^5-76,^5-77,^5-78,^5-79,^5-80,^5-81,^5-82,^5-83,^5-84  (9 blk, 1176 src, 4083 payload) … 11.7s  It is illogical for a non-conceptual entity
+[67/122] ^5-85,^5-86,^5-87,^5-88,^5-89,^5-90,^5-91,^5-92,^5-93  (9 blk, 1111 src, 3587 payload) … 19.7s  If the very essence of existence and non-existence
+[68/122] ^5-94,^5-95,^5-96,^5-97,^5-98,^5-99,^5-100  (7 blk, 1112 src, 3448 payload) … 9.7s  If that very reality is not the domain of logic,
+[69/122] ^5-101,^5-102,^5-103,^5-104  (4 blk, 455 src, 2832 payload) … 14.2s  Thus, that very reality which was previously explain
+[70/122] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9  (9 blk, 1137 src, 3444 payload) … 15.2s  That nature which is without cognition,
+[71/122] ^6-10,^6-11,^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18  (9 blk, 1146 src, 3637 payload) … 13.6s  If [the self] were something constructed through con
+[72/122] ^6-19,^6-20,^6-21,^6-22,^6-23,^6-24,^6-25,^6-26,^6-27,^6-28  (10 blk, 1127 src, 3560 payload) … 13.6s  Its reversal is also illogical,
+[73/122] ^6-29,^6-30,^6-31,^6-32,^6-33,^6-34,^6-35,^6-36  (8 blk, 1132 src, 3573 payload) … 11.0s  If you claim that the universal (*sāmānya*) has alre
+[74/122] ^6-37,^6-38,^6-39,^6-40,^6-41,^6-42,^6-43,^6-44,^6-45,^6-46  (10 blk, 1106 src, 3751 payload) … 11.8s  Because the essence of sandalwood is not manifest,
+[75/122] ^6-47,^6-48,^6-49,^6-50,^6-51,^6-52,^6-53,^6-54,^6-55  (9 blk, 1102 src, 3279 payload) … 11.5s  Since it is not apprehended without apprehending tha
+[76/122] ^6-56,^6-57,^6-58,^6-59,^6-60,^6-61,^6-62  (7 blk, 889 src, 3230 payload) … 9.2s  Realizing that there is no "I" or "mine,"
+[77/122] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1134 src, 3606 payload) … 9.8s  Having severed the qualities of the self, such as th
+[78/122] ^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17,^7-18,^7-19  (10 blk, 1151 src, 3481 payload) … 13.8s  If you claim that the intellect is subject to arisin
+[79/122] ^7-20,^7-21,^7-22,^7-23,^7-24,^7-25,^7-26,^7-27,^7-28  (9 blk, 1134 src, 3350 payload) … 9.5s  Since signs arise as unreal,
+[80/122] ^7-29  (1 blk, 74 src, 2251 payload) … 9.0s  This is the seventh chapter of the *Madhyamakahṛdaya
+[81/122] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8  (8 blk, 1019 src, 3276 payload) … 15.5s  As the Vedāntins declare:
+[82/122] ^8-9,^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17  (9 blk, 1152 src, 3684 payload) … 10.0s  The foolish, the wise, the outcastes,
+[83/122] ^8-18,^8-19,^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26  (9 blk, 1088 src, 3420 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.2s  When the existence of a self is refuted,
+[84/122] ^8-27,^8-28,^8-29,^8-30,^8-31,^8-32,^8-33,^8-34,^8-35  (9 blk, 1091 src, 3434 payload) … 21.4s  By this, other bodily activities—
+[85/122] ^8-36,^8-37,^8-38,^8-39,^8-40,^8-41,^8-42,^8-43,^8-44  (9 blk, 1083 src, 3487 payload) … 14.3s  Because awareness has arisen, ignorance and the rest
+[86/122] ^8-45,^8-46,^8-47,^8-48,^8-49,^8-50,^8-51,^8-52,^8-53,^8-54  (10 blk, 1189 src, 3503 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+122.7s  It is not established like a potter,
+[87/122] ^8-55,^8-56,^8-57,^8-58,^8-59,^8-60,^8-61,^8-62,^8-63  (9 blk, 1094 src, 3444 payload) … 12.5s  A singular entity cannot be without parts,
+[88/122] ^8-64,^8-65,^8-66,^8-67,^8-68,^8-69,^8-70,^8-71,^8-72  (9 blk, 1122 src, 3473 payload) … 10.4s  That which is empty of the essence of substance
+[89/122] ^8-73,^8-74,^8-75,^8-76,^8-77,^8-78,^8-79,^8-80,^8-81  (9 blk, 1086 src, 3413 payload) … 10.3s  If it is argued that the ultimate exists
+[90/122] ^8-82,^8-83,^8-84,^8-85,^8-86,^8-87,^8-88,^8-89,^8-90,^8-91  (10 blk, 1104 src, 3391 payload) … 11.8s  Because it is unborn, it is non-arising itself.
+[91/122] ^8-92,^8-93,^8-94,^8-95,^8-96,^8-97  (6 blk, 687 src, 3004 payload) … 8.7s  Non-existence itself is selflessness.
+[92/122] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9  (9 blk, 1108 src, 3439 payload) … 27.2s  Some who lack a sense of shame
+[93/122] ^9-10,^9-11,^9-12,^9-13,^9-14,^9-15,^9-16,^9-17,^9-18  (9 blk, 1113 src, 3550 payload) … 13.8s  The noble Ṛṣideva accepts this:
+[94/122] ^9-19,^9-20,^9-21,^9-22,^9-23,^9-24,^9-25,^9-26,^9-27  (9 blk, 1113 src, 3479 payload) … 12.4s  Whatever words withstand analysis by reasoning
+[95/122] ^9-28,^9-29,^9-30,^9-31,^9-32,^9-33,^9-34,^9-35,^9-36  (9 blk, 1140 src, 3516 payload) … 13.7s  Because they accord with realization,
+[96/122] ^9-37,^9-38,^9-39,^9-40,^9-41,^9-42,^9-43,^9-44  (8 blk, 1176 src, 3582 payload) … 12.9s  Whatever slight merit one performs
+[97/122] ^9-45,^9-46,^9-47,^9-48,^9-49,^9-50,^9-51,^9-52,^9-53  (9 blk, 1155 src, 3788 payload) … 10.8s  Even if one kills at the supreme site of sacrifice,
+[98/122] ^9-54,^9-55,^9-56,^9-57,^9-58,^9-59,^9-60,^9-61,^9-62  (9 blk, 1078 src, 3493 payload) … 24.7s  The permanence of sound itself is not established.
+[99/122] ^9-63,^9-64,^9-65,^9-66,^9-67,^9-68,^9-69,^9-70,^9-71,^9-72  (10 blk, 1103 src, 3524 payload) … 11.2s  The results of actions such as drinking the *soma* j
+[100/122] ^9-73,^9-74,^9-75,^9-76,^9-77,^9-78,^9-79,^9-80,^9-81  (9 blk, 1190 src, 3531 payload) … 7.7s  Regarding the teaching on the birth of the Ṛṣis from
+[101/122] ^9-82,^9-83,^9-84,^9-85,^9-86,^9-87,^9-88,^9-89,^9-90,^9-91  (10 blk, 1077 src, 3444 payload) … 10.0s  If he is Viṣṇu, then how is it that he
+[102/122] ^9-92,^9-93,^9-94,^9-95,^9-96,^9-97,^9-98,^9-99,^9-100  (9 blk, 1096 src, 3387 payload) … 9.8s  He is the agent of his own movement.
+[103/122] ^9-101,^9-102,^9-103,^9-104,^9-105,^9-106,^9-107,^9-108,^9-109,^9-110  (10 blk, 1174 src, 3424 payload) … 11.2s  Deluded by deceit and guile,
+[104/122] ^9-111,^9-112,^9-113,^9-114,^9-115,^9-116,^9-117,^9-118,^9-119  (9 blk, 1143 src, 3523 payload) … 9.6s  If one [aspect] is of a peaceful nature,
+[105/122] ^9-120,^9-121,^9-122,^9-123,^9-124,^9-125,^9-126,^9-127,^9-128  (9 blk, 1126 src, 3524 payload) … 23.2s  The letter named *mā*, the agent,
+[106/122] ^9-129,^9-130,^9-131,^9-132,^9-133,^9-134,^9-135,^9-136,^9-137  (9 blk, 1086 src, 3389 payload) … 13.3s  If it is argued that there is no fault because [the 
+[107/122] ^9-138,^9-139,^9-140,^9-141,^9-142,^9-143,^9-144,^9-145  (8 blk, 1048 src, 3398 payload) … 15.9s  The bodies of the beings of the first eon
+[108/122] ^9-146,^9-147,^9-148,^9-149,^9-150,^9-151,^9-152  (7 blk, 1154 src, 3496 payload) … 19.2s  To the one who is truly worthy of the name "Fierce" 
+[109/122] ^9-153,^9-154,^9-155,^9-156,^9-157,^9-158,^9-159,^9-160,^9-161  (9 blk, 1105 src, 3916 payload) … 12.7s  Even seeing the "Bringer of Happiness" (Śaṃkara), wh
+[110/122] ^9-162,^9-163,^9-164,^9-165,^9-166,^9-167,^9-168,^9-169,^9-170  (9 blk, 1093 src, 3433 payload) … 13.3s  Renowned in the world,
+[111/122] ^9-171,^9-172,^9-173,^9-174,^9-175,^9-176,^9-177,^9-178,^9-179  (9 blk, 1112 src, 3566 payload) … 12.4s  Since actions are not exhausted,
+[112/122] ^9-180,^9-181,^9-182,^9-183,^9-184,^9-185,^9-186,^9-187  (8 blk, 1126 src, 3553 payload) … 11.9s  Furthermore, the consumption of meat
+[113/122] ^9-188,^9-189,^9-190,^9-191,^9-192,^9-193,^9-194,^9-195,^9-196  (9 blk, 1090 src, 3701 payload) … 13.1s  Through seeing, hearing, smelling,
+[114/122] ^9-197,^9-198,^9-199,^9-200,^9-201,^9-202,^9-203,^9-204,^9-205  (9 blk, 1112 src, 3439 payload) … 9.3s  Trees are not possessed of mind,
+[115/122] ^9-206,^9-207,^9-208,^9-209,^9-210,^9-211,^9-212,^9-213,^9-214  (9 blk, 1116 src, 3536 payload) … 7.5s  The arguments known as the "Brahmin’s Speech"
+[116/122] ^9-215,^9-216,^9-217,^9-218,^9-219,^9-220,^9-221,^9-222  (8 blk, 1066 src, 3381 payload) … 13.5s  Just as those born blind, having no support,
+[117/122] ^9-223,^9-224  (2 blk, 217 src, 2596 payload) … 2.4s  ! marker split failed; retrying 2 blocks singly
+    ^9-223 … 4.8s  Since these three are alike in being refutations,
+    ^9-224 … 5.4s  This is the ninth chapter of the *Madhyamakahṛdaya*,
+[118/122] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8  (8 blk, 1088 src, 3401 payload) … 18.5s  Because he wanders naked, the Muni is not omniscient
+[119/122] ^10-9,^10-10,^10-11,^10-12,^10-13,^10-14  (6 blk, 696 src, 3012 payload) … 15.0s  A stone supported by five men,
+[120/122] ^11-1,^11-2,^11-3  (3 blk, 445 src, 2686 payload) … 10.7s  To those who are deluded even regarding conventions,
+[121/122] ^a-1  (1 blk, 75 src, 2353 payload) … 11.7s  The *Madhyamakahṛdayakārikā* composed by the great m
+[122/122] ^a-2  (1 blk, 161 src, 2048 payload) … 8.5s  At the site of the Rasa Trulnang temple, it was tran
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCI-en.md  (952/952 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Bh_3CCI-en.jsonl
+calls  122 planned for 952 blocks; 952 blocks translated
+note   1 batch(es) fell back to one-block calls: ^9-223,^9-224
+note   58 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^I-2: 1→2, ^1-2: 4→5, ^1-13: 16→17, ^2-3: 4→5, ^3-11: 4→5, ^3-16: 4→5, ^3-22: 6→7, ^3-36: 6→4, ^3-56: 4→5 …
+
+===== 2026-12-19T23:13:47 --headings
+source     : 1-SOURCES/Text/Bh_3CCI.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 8.7s  The Verses on the Essence of the Middle Way (Madhyam
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCI-en.md  (16 heading(s) translated this run)

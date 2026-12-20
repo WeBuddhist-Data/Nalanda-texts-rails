@@ -1,0 +1,793 @@
+
+===== 2026-12-19T16:32:06 blocks
+source     : 1-SOURCES/Text/As_3CDn_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1074 total, 0 already in ledger, 1074 to do
+batching   : 699 calls for 1074 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/699] ^I-1  (1 blk, 51 src, 1008 payload) … 2.4s  The Bodhisattva Stage from the Yogācārabhūmi
+[2/699] ^1-1,^1-2,^1-3,^1-4  (4 blk, 845 src, 2276 payload) … 23.3s  ! marker split failed; retrying 4 blocks singly
+    ^1-1 … 4.4s  Fascicle One.
+    ^1-2 … 6.5s  These ten dharmas summarize the Mahāyāna path of the
+    ^1-3 … 6.2s  The basis, the signs, and the directions;
+    ^1-4 … 10.7s  In that regard, what is the basis?
+[3/699] ^1-5  (1 blk, 697 src, 3743 payload) … 8.7s  In that regard, a bodhisattva, relying upon and abid
+[4/699] ^1-6,^1-7,^1-8  (3 blk, 1182 src, 4208 payload) … 15.1s  As for those individuals who do not abide in the lin
+[5/699] ^1-9,^1-10  (2 blk, 841 src, 3943 payload) … 10.4s  That *gotra* is also called the "seed" (*bīja*);
+[6/699] ^1-11  (1 blk, 1205 src, 4337 payload) … 23.5s  Furthermore, a bodhisattva should be understood as b
+[7/699] ^1-12,^1-13  (2 blk, 952 src, 2219 payload) … 15.6s  There are these six signs of the lineage of the *pār
+[8/699] ^1-14  (1 blk, 474 src, 3841 payload) … 11.7s  To the gurus, the elders, the objects of offerings, 
+[9/699] ^1-15  (1 blk, 1038 src, 4570 payload) … 15.6s  Even if another person entrusts their wealth into hi
+[10/699] ^1-16,^1-17  (2 blk, 1188 src, 4781 payload) … 13.0s  Even when obtaining vast resources, one does not gen
+[11/699] ^1-18  (1 blk, 1318 src, 4677 payload) … 14.5s  They acquire wealth through righteous means rather t
+[12/699] ^1-19,^1-20  (2 blk, 836 src, 2103 payload) … 11.9s  They bring others under their influence and make the
+[13/699] ^1-21  (1 blk, 408 src, 3505 payload) … 10.4s  In this regard, the signs of the lineage of a bodhis
+[14/699] ^1-22  (1 blk, 1066 src, 3822 payload) … 14.1s  In that regard, these are the signs of the lineage o
+[15/699] ^1-23  (1 blk, 673 src, 4241 payload) … 12.2s  In that regard, these are the signs of the lineage o
+[16/699] ^1-24,^1-25,^1-26  (3 blk, 1146 src, 4074 payload) … 13.4s  If one swiftly and repeatedly applies a mind of lovi
+[17/699] ^1-27  (1 blk, 685 src, 3253 payload) … 6.7s  They possess the power of analytical discernment (*p
+[18/699] ^1-28  (1 blk, 1124 src, 4552 payload) … 17.4s  As long as a bodhisattva has not become afflicted by
+[19/699] ^1-29  (1 blk, 521 src, 1594 payload) … 14.5s  In that regard, what are those four secondary afflic
+[20/699] ^1-30  (1 blk, 1193 src, 3606 payload) … 17.7s  Even those endowed with the *gotra* (spiritual linea
+[21/699] ^1-31,^1-32  (2 blk, 804 src, 2071 payload) … 12.4s  From the *Yogācārabhūmi*, the Foundation of the Bodh
+[22/699] ^1-33  (1 blk, 843 src, 3796 payload) … 10.4s  Furthermore, that generation of the mind of awakenin
+[23/699] ^1-34  (1 blk, 1000 src, 4036 payload) … 10.0s  As soon as a bodhisattva generates that mind, they e
+[24/699] ^1-35,^1-36  (2 blk, 1133 src, 4777 payload) … 30.2s  In brief, that initial generation of the mind of a b
+[25/699] ^1-37,^1-38  (2 blk, 965 src, 3713 payload) … 24.1s  Even if they have neither seen nor heard of such pow
+[26/699] ^1-39  (1 blk, 1014 src, 4501 payload) … 24.9s  Even if they do not see that the sublime Dharma (*sa
+[27/699] ^1-40  (1 blk, 459 src, 1532 payload) … 14.5s  In that regard, what are the four causes?
+[28/699] ^1-41  (1 blk, 1413 src, 3636 payload) … 22.0s  In that regard, the excellence of a bodhisattva’s li
+[29/699] ^1-42  (1 blk, 779 src, 1852 payload) … 19.2s  Bodhisattvas possess an abundance of compassion for 
+[30/699] ^1-43  (1 blk, 568 src, 3362 payload) … 7.6s  A bodhisattva, having correctly preceded their actio
+[31/699] ^1-44,^1-45  (2 blk, 1190 src, 3812 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.1s  What are the four powers?
+[32/699] ^1-46,^1-47  (2 blk, 840 src, 2977 payload) … 14.6s  There are four causes for a bodhisattva’s turning ba
+[33/699] ^1-48,^1-49  (2 blk, 914 src, 4289 payload) … 11.4s  These two cause a noble *adhyāśaya* (resolute intent
+[34/699] ^1-50,^1-51  (2 blk, 1063 src, 4667 payload) … 12.8s  These two are the gateways for the gathering of the 
+[35/699] ^1-52  (1 blk, 947 src, 4590 payload) … 12.3s  These two are the benefits of generating the firm re
+[36/699] ^1-53  (1 blk, 943 src, 4318 payload) … 18.5s  Those who abide in the *gotra* (spiritual lineage) o
+[37/699] ^1-54,^1-55,^1-56  (3 blk, 900 src, 4512 payload) … 13.0s  Even if a bodhisattva who has first generated the mi
+[38/699] ^1-57,^1-58,^1-59  (3 blk, 878 src, 4394 payload) … 15.2s  ! marker split failed; retrying 3 blocks singly
+    ^1-57 … 4.2s  In what do bodhisattvas train?
+    ^1-58 … 3.0s  The welfare of oneself and others, the ultimate real
+    ^1-59 … 7.4s  What are the aims of oneself and others?
+[39/699] ^1-60  (1 blk, 1808 src, 5163 payload) … long block, 2 parts … 24.7s  In that regard, having fully understood what is to b
+[40/699] ^1-61  (1 blk, 1140 src, 2213 payload) … 18.3s  In that regard, since the bodhisattva’s activity is 
+[41/699] ^1-62  (1 blk, 809 src, 1882 payload) … 32.1s  What are the causes for the benefit of the bodhisatt
+[42/699] ^1-63,^1-64  (2 blk, 1071 src, 4425 payload) … 29.8s  Regarding the benefit of oneself and others for a bo
+[43/699] ^1-65  (1 blk, 569 src, 2373 payload) … 18.3s  What are the causes of happiness for the benefit of 
+[44/699] ^1-66,^1-67  (2 blk, 1088 src, 4573 payload) … 37.6s  Independent of the complete pacification of sufferin
+[45/699] ^1-68  (1 blk, 711 src, 2733 payload) … 15.6s  In brief, harm-free happiness should be understood a
+[46/699] ^1-69  (1 blk, 930 src, 3861 payload) … 15.5s  In that regard, causal happiness is called "happines
+[47/699] ^1-70  (1 blk, 1240 src, 4774 payload) … 11.3s  In this regard, a bodhisattva accomplishes for senti
+[48/699] ^1-71  (1 blk, 954 src, 2027 payload) … 20.7s  In this regard, whatever karma belonging to the cate
+[49/699] ^1-72,^1-73  (2 blk, 581 src, 4162 payload) … 10.7s  In that regard, what is the bodhisattva’s benefit fo
+[50/699] ^1-74  (1 blk, 1159 src, 3564 payload) … 13.3s  In that regard, the excellence of lifespan at the ti
+[51/699] ^1-75  (1 blk, 1401 src, 2474 payload) … 23.1s  What is the ripening cause?
+[52/699] ^1-76  (1 blk, 1117 src, 2190 payload) … 17.0s  To summarize those causes, they expand in order to b
+[53/699] ^1-77  (1 blk, 917 src, 1990 payload) … 14.3s  In that regard, what is the ripened result (*vipākap
+[54/699] ^1-78  (1 blk, 1438 src, 4723 payload) … 14.8s  When a bodhisattva has attained the perfection of so
+[55/699] ^1-79  (1 blk, 1637 src, 2710 payload) … long block, 2 parts … 15.0s  Thus, these are the eight types of results of the ei
+[56/699] ^1-80  (1 blk, 284 src, 1357 payload) … 5.0s  In that regard, what is merit (*puṇya*)? What is pri
+[57/699] ^1-81  (1 blk, 1439 src, 3294 payload) … 23.6s  The perfection of diligence and the perfection of me
+[58/699] ^1-82,^1-83,^1-84  (3 blk, 1166 src, 2433 payload) … 14.8s  Regarding merit (*puṇya*) and primordial wisdom (*jñ
+[59/699] ^1-85,^1-86  (2 blk, 1178 src, 4968 payload) … 16.1s  What are the fruits of merit (*puṇya*) and primordia
+[60/699] ^1-87  (1 blk, 1668 src, 4157 payload) … long block, 2 parts … 24.5s  In that regard, what are the bodhisattva’s aims for 
+[61/699] ^1-88,^1-89  (2 blk, 1169 src, 2436 payload) … 21.0s  What is the permanent benefit for oneself and others
+[62/699] ^1-90,^1-91,^1-92  (3 blk, 782 src, 3763 payload) … 16.0s  Whatever training in the welfare of oneself and othe
+[63/699] ^1-93  (1 blk, 999 src, 4277 payload) … 18.3s  Regarding that, through a cognition that engages by 
+[64/699] ^1-94  (1 blk, 448 src, 3667 payload) … 12.6s  What is the reality renowned through reasoning?
+[65/699] ^1-95  (1 blk, 1048 src, 3361 payload) … 21.0s  What is the reality that is the objective domain of 
+[66/699] ^1-96,^1-97  (2 blk, 852 src, 4680 payload) … 17.4s  What is the reality (*tattva*) that is the objective
+[67/699] ^1-98  (1 blk, 1433 src, 4759 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+    ! attempt 2/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 4s
+    ! attempt 3/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 8s
+    ! attempt 4/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 16s
+    ! attempt 5/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 32s
+
+STOPPED at ^1-98: cat-translate failed after 6 attempts: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDn_-en.md  (98/1074 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDn_-en.jsonl
+calls  699 planned for 1074 blocks; 98 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-1,^1-2,^1-3,^1-4; ^1-57,^1-58,^1-59
+note   75 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-2: 1→3, ^1-4: 1→5, ^1-5: 1→5, ^1-6: 1→3, ^1-8: 1→5, ^1-9: 1→4, ^1-10: 1→12, ^1-11: 1→9, ^1-12: 1→7 …
+note   run stopped early at ^1-98; re-run to resume
+
+===== 2026-12-19T16:54:02 --headings
+source     : 1-SOURCES/Text/As_3CDn_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 11.1s  The Bodhisattvabhūmi from the Yogācārabhūmi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDn_-en.md  (15 heading(s) translated this run)
+
+===== 2026-12-19T18:00:58 blocks
+source     : 1-SOURCES/Text/As_3CDn_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1074 total, 98 already in ledger, 976 to do
+batching   : 633 calls for 976 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/633] ^1-98  (1 blk, 1433 src, 4759 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^1-98: minimal context …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 4s
+refused; 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+258.5s  In that regard, an entity (*vastu*) is that which is
+[2/633] ^1-99,^1-100  (2 blk, 844 src, 2111 payload) … 25.0s  Whatever was the previous entity and this non-entity
+[3/633] ^1-101  (1 blk, 767 src, 4026 payload) … 20.8s  If one does not thoroughly understand saṃsāra exactl
+[4/633] ^1-102  (1 blk, 640 src, 3436 payload) … 18.8s  Fascicle Three
+[5/633] ^1-103  (1 blk, 1183 src, 3750 payload) … 17.3s  In that regard, one should understand that it is a l
+[6/633] ^1-104  (1 blk, 576 src, 1649 payload) … 9.5s  That bodhisattva, having entered deeply into the pri
+[7/633] ^1-105  (1 blk, 1312 src, 3762 payload) … 43.4s  Relying upon that, when a bodhisattva applies themse
+[8/633] ^1-106  (1 blk, 396 src, 1469 payload) … 15.6s  Therefore, all those who have attained awakening, th
+[9/633] ^1-107  (1 blk, 1032 src, 3175 payload) … 46.6s  In this way, they have entered correctly: they are w
+[10/633] ^1-108  (1 blk, 1087 src, 4676 payload) … 27.5s  A bodhisattva who practices correct application in t
+[11/633] ^1-109  (1 blk, 902 src, 4541 payload) … 42.0s  In that regard, by what reasoning should one underst
+[12/633] ^1-110  (1 blk, 752 src, 4041 payload) … 21.1s  If phenomena and entities were to exist as the very 
+[13/633] ^1-111,^1-112  (2 blk, 1114 src, 4051 payload) … 16.5s  Furthermore, if phenomena such as form (*rūpa*) and 
+[14/633] ^1-113  (1 blk, 1350 src, 3857 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.4s  Regarding phenomena such as form and so forth, there
+[15/633] ^1-114  (1 blk, 909 src, 1982 payload) … 27.8s  Therefore, when some individuals hear the profound M
+[16/633] ^1-115  (1 blk, 849 src, 4111 payload) … 7.8s  With this in mind, the Blessed One declared: “In thi
+[17/633] ^1-116,^1-117  (2 blk, 978 src, 4292 payload) … 13.5s  How is it that emptiness is wrongly grasped?
+[18/633] ^1-118,^1-119,^1-120  (3 blk, 992 src, 4605 payload) … 11.2s  What is the remainder of that entity referred to as 
+[19/633] ^1-121,^1-122  (2 blk, 788 src, 4529 payload) … 17.5s  ! marker split failed; retrying 2 blocks singly
+    ^1-121 … 7.8s  Thus it was said. If one asks how the meaning is sho
+    ^1-122 … 10.8s  Whatever conventionalities exist within the worlds,
+[20/633] ^1-123  (1 blk, 820 src, 4115 payload) … 18.7s  Thus it was said. If one asks how the meaning of thi
+[21/633] ^1-124,^1-125,^1-126  (3 blk, 1168 src, 4933 payload) … 18.5s  Furthermore, the Blessed One, concerning Sandhāna Kā
+[22/633] ^1-127,^1-128  (2 blk, 948 src, 3944 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+108.3s  ! marker split failed; retrying 2 blocks singly
+    ^1-127 … 9.0s  Thus, they prostrate from afar. If one asks how this
+    ^1-128 … 10.4s  If all phenomena are thus inexpressible by nature, w
+[23/633] ^1-129  (1 blk, 459 src, 3866 payload) … 13.4s  Because suchness is not thoroughly understood in tha
+[24/633] ^1-130  (1 blk, 1168 src, 4243 payload) … 31.8s  If one asks which three entities produce those eight
+[25/633] ^1-131,^1-132,^1-133  (3 blk, 1013 src, 2280 payload) … 11.6s  In that regard, the view of a transitory collection 
+[26/633] ^1-134,^1-135  (2 blk, 760 src, 4568 payload) … 19.5s  What is the conceptualization that apprehends a whol
+[27/633] ^1-136,^1-137  (2 blk, 919 src, 4411 payload) … 26.9s  What is the conceptualization of the attractive (*śu
+[28/633] ^1-138  (1 blk, 857 src, 4333 payload) … 15.7s  When that arises, the conceptualizations based upon 
+[29/633] ^1-139  (1 blk, 950 src, 4413 payload) … 8.1s  What are those four thorough cognitions of reality e
+[30/633] ^1-140  (1 blk, 932 src, 4461 payload) … 17.8s  What is the thorough knowledge, exactly as it is, re
+[31/633] ^1-141  (1 blk, 954 src, 4370 payload) … 19.6s  What is the thorough knowledge, exactly as it is, th
+[32/633] ^1-142,^1-143  (2 blk, 1023 src, 4627 payload) … 29.2s  In that regard, the eight types of false conceptuali
+[33/633] ^1-144  (1 blk, 446 src, 3985 payload) … 4.9s  In this very life, through the purification of that 
+[34/633] ^1-145  (1 blk, 1400 src, 5041 payload) … 39.4s  In this way, one should understand that for a bodhis
+[35/633] ^1-146,^1-147,^1-148  (3 blk, 591 src, 1858 payload) … 15.9s  Thus, whatever bodhisattva activities there may be f
+[36/633] ^1-149,^1-150  (2 blk, 1153 src, 4013 payload) … 15.3s  ! marker split failed; retrying 2 blocks singly
+    ^1-149 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+74.8s  Fascicle Four
+    ^1-150 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.3s  In that regard, the six superknowledges (*abhijñā*)—
+[37/633] ^1-151,^1-152  (2 blk, 705 src, 3216 payload) … 13.0s  In that regard, what is miraculous power (*ṛddhi*)?
+[38/633] ^1-153,^1-154  (2 blk, 976 src, 3932 payload) … 16.4s  Regarding that, as for causing movement: here, a *ta
+[39/633] ^1-155,^1-156  (2 blk, 1072 src, 4750 payload) … 19.5s  Regarding that, "pervading" is as follows:
+[40/633] ^1-157  (1 blk, 1439 src, 4897 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+121.9s  Regarding the transformation into something else: if
+[41/633] ^1-158,^1-159,^1-160  (3 blk, 850 src, 2117 payload) … 33.8s  Regarding that, as for going and coming: one passes 
+[42/633] ^1-161  (1 blk, 1095 src, 4357 payload) … 15.8s  Regarding that, as for approaching those of equal fo
+[43/633] ^1-162,^1-163,^1-164  (3 blk, 1116 src, 2383 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+95.8s  In that regard, neither manifesting nor non-manifest
+[44/633] ^1-165,^1-166,^1-167  (3 blk, 509 src, 4344 payload) … 13.5s  In that regard, the granting of eloquence (*pratibhā
+[45/633] ^1-168,^1-169  (2 blk, 1061 src, 3817 payload) … 12.0s  Regarding the emission of light rays: whether it be 
+[46/633] ^1-170,^1-171  (2 blk, 776 src, 4414 payload) … 8.6s  In that regard, what is the miraculous power of eman
+[47/633] ^1-172  (1 blk, 763 src, 3987 payload) … 18.0s  There are also many various and manifold types of th
+[48/633] ^1-173  (1 blk, 730 src, 4141 payload) … 13.1s  In that regard, what is the manifold emanation of th
+[49/633] ^1-174  (1 blk, 1257 src, 4120 payload) … 30.6s  Emanations of speech include those possessing a melo
+[50/633] ^1-175,^1-176  (2 blk, 1109 src, 2376 payload) … 22.1s  Regarding that, verbal emanations connected with one
+[51/633] ^1-177  (1 blk, 786 src, 3114 payload) … 13.7s  In that regard, what is the knowledge of the former 
+[52/633] ^1-178,^1-179  (2 blk, 1122 src, 4189 payload) … 25.3s  He perfectly recollects even the most subtle details
+[53/633] ^1-180  (1 blk, 632 src, 2926 payload) … 8.8s  What is the knowledge of the divine ear of the Buddh
+[54/633] ^1-181  (1 blk, 924 src, 3476 payload) … 18.3s  In that regard, the "noble sounds" are those of the 
+[55/633] ^1-182  (1 blk, 872 src, 4063 payload) … 11.5s  In that regard, "loud sounds" refers to the voices o
+[56/633] ^1-183  (1 blk, 1007 src, 4042 payload) … 25.8s  What is the knowledge of the death, transition, and 
+[57/633] ^1-184  (1 blk, 387 src, 3851 payload) … 8.5s  In that regard, the Tathāgatas or Bodhisattvas, havi
+[58/633] ^1-185  (1 blk, 988 src, 3072 payload) … 27.9s  In that regard, what is the knowledge of the varieti
+[59/633] ^1-186,^1-187  (2 blk, 1195 src, 4907 payload) … 14.9s  By a single knowledge of others’ minds, [the Buddha]
+[60/633] ^1-188,^1-189  (2 blk, 862 src, 3492 payload) … 16.7s  Although Bodhisattvas know all these things, they do
+[61/633] ^1-190  (1 blk, 758 src, 3941 payload) … 12.3s  When a bodhisattva practices generosity, they also a
+[62/633] ^1-191  (1 blk, 926 src, 3855 payload) … 11.9s  When a bodhisattva correctly undertakes the ethical 
+[63/633] ^1-192  (1 blk, 701 src, 4045 payload) … 20.9s  A bodhisattva endowed with patience also abandons in
+[64/633] ^1-193  (1 blk, 728 src, 3511 payload) … 16.1s  When a bodhisattva applies diligence and abides in i
+[65/633] ^1-194  (1 blk, 722 src, 3530 payload) … 10.3s  When a bodhisattva enters into meditative absorption
+[66/633] ^1-195  (1 blk, 779 src, 3675 payload) … 12.4s  A bodhisattva endowed with wisdom also abandons igno
+[67/633] ^1-196  (1 blk, 2453 src, 5349 payload) … long block, 3 parts … 29.2s  What is the innate power (*sahaja-prabhāva*) of the 
+[68/633] ^1-197  (1 blk, 879 src, 1952 payload) … 9.3s  By being constantly endowed with mindfulness, they r
+[69/633] ^1-198  (1 blk, 910 src, 3918 payload) … 14.9s  In that regard, the innate power subsumed within the
+[70/633] ^1-199,^1-200  (2 blk, 963 src, 4295 payload) … 10.3s  At the time of their parinirvāṇa, the great earth sh
+[71/633] ^1-201,^1-202,^1-203  (3 blk, 1028 src, 4564 payload) … 20.0s  The range of the *abhijñā* (superknowledges) of the 
+[72/633] ^1-204  (1 blk, 291 src, 2933 payload) … 16.6s  Fascicle Five
+[73/633] ^1-205  (1 blk, 1074 src, 4536 payload) … 19.2s  In that regard, the essential nature of full maturat
+[74/633] ^1-206,^1-207  (2 blk, 1144 src, 2411 payload) … 20.2s  In that regard, the individuals to be brought to ful
+[75/633] ^1-208  (1 blk, 813 src, 3382 payload) … 16.3s  What is the full maturation of the roots of virtue?
+[76/633] ^1-209,^1-210  (2 blk, 1013 src, 4214 payload) … 23.5s  What is minor maturation?
+[77/633] ^1-211,^1-212  (2 blk, 1033 src, 3916 payload) … 21.6s  In that regard, what is the nourishment of the *dhāt
+[78/633] ^1-213,^1-214  (2 blk, 721 src, 3109 payload) … 21.1s  In that regard, what is initial engagement? It is th
+[79/633] ^1-215,^1-216  (2 blk, 740 src, 3779 payload) … 20.4s  In that regard, what is application (*prayoga*)?
+[80/633] ^1-217,^1-218  (2 blk, 1079 src, 4275 payload) … 8.4s  In that regard, what is the "provisioning of the Dha
+[81/633] ^1-219,^1-220  (2 blk, 802 src, 3007 payload) … 11.7s  In that regard, what is slight application (*prayoga
+[82/633] ^1-221  (1 blk, 1063 src, 4159 payload) … 14.9s  In that regard, what is gathering?
+[83/633] ^1-222  (1 blk, 1232 src, 2305 payload) … 10.8s  How does one bring oneself to full maturity?
+[84/633] ^1-223,^1-224,^1-225  (3 blk, 1159 src, 2426 payload) … 10.3s  In that regard, who are the individuals who bring ab
+[85/633] ^1-226  (1 blk, 1087 src, 3641 payload) … 8.9s  As for the *śrāvaka*, when—due to previous habituati
+[86/633] ^1-227  (1 blk, 1243 src, 2316 payload) … 12.0s  It should be understood that a bodhisattva abiding o
+[87/633] ^1-228  (1 blk, 1094 src, 2167 payload) … 10.4s  Regarding that, there is the maturation resulting fr
+[88/633] ^1-229,^1-230  (2 blk, 819 src, 2086 payload) … 10.4s  Through the aforementioned methods, apart from reque
+[89/633] ^1-231,^1-232  (2 blk, 756 src, 4146 payload) … 7.5s  In that regard, what is awakening (*bodhi*)?
+[90/633] ^1-233,^1-234  (2 blk, 973 src, 4561 payload) … 16.7s  That which functions without obstruction in knowing 
+[91/633] ^1-235,^1-236  (2 blk, 900 src, 4595 payload) … 15.8s  Furthermore, another enumeration is as follows: the 
+[92/633] ^1-237  (1 blk, 1231 src, 3137 payload) … 21.1s  That the Tathāgata possesses a body well-adorned wit
+[93/633] ^1-238,^1-239  (2 blk, 1187 src, 2454 payload) … 16.2s  In that regard, abiding in emptiness, signlessness, 
+[94/633] ^1-240  (1 blk, 863 src, 3113 payload) … 16.5s  The qualities of those Tathāgatas are expressed and 
+[95/633] ^1-241  (1 blk, 1024 src, 4170 payload) … 20.2s  Because he knows all aspects of the realm of sentien
+[96/633] ^1-242  (1 blk, 1706 src, 2779 payload) … long block, 2 parts …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+106.4s  In that regard, it should be understood that while n
+[97/633] ^1-243  (1 blk, 573 src, 1646 payload) … 11.5s  Why is that? It is because for a long time, the bodh
+[98/633] ^1-244,^1-245  (2 blk, 941 src, 3494 payload) … 23.1s  Furthermore, when a single Tathāgata appears in the 
+[99/633] ^1-246,^1-247  (2 blk, 1119 src, 4612 payload) … 16.1s  Even women do not manifest complete awakening into u
+[100/633] ^1-248,^1-249,^1-250,^1-251,^1-252  (5 blk, 705 src, 3443 payload) … 11.4s  This concludes the seventh chapter, the Chapter on E
+[101/633] ^1-253,^1-254  (2 blk, 1005 src, 3735 payload) … 16.4s  How is it that a bodhisattva is one of vast resolve?
+[102/633] ^1-255  (1 blk, 1010 src, 4495 payload) … 20.8s  In that regard, when a bodhisattva seeks the Dharma,
+[103/633] ^1-256  (1 blk, 995 src, 4425 payload) … 26.0s  In that regard, the scriptures of the Buddha are cal
+[104/633] ^1-257  (1 blk, 567 src, 1640 payload) … 9.0s  How does the Buddha’s scripture teach the unerring n
+[105/633] ^1-258  (1 blk, 1289 src, 3907 payload) … 17.4s  In that regard, the names of all phenomena, the perc
+[106/633] ^1-259  (1 blk, 1148 src, 2221 payload) … 19.9s  A cause that obstructs arising is a discordant cause
+[107/633] ^1-260,^1-261  (2 blk, 822 src, 2089 payload) … 14.3s  Furthermore, all these causes are subsumed within tw
+[108/633] ^1-262  (1 blk, 1914 src, 5208 payload) … long block, 2 parts … 28.9s  In that regard, by means of these ten causes, how do
+[109/633] ^1-263  (1 blk, 1296 src, 2369 payload) … 34.1s  In this regard, the names, perceptions, and verbal e
+[110/633] ^1-264  (1 blk, 547 src, 1620 payload) … 20.1s  All those causes, beginning with the dependent cause
+[111/633] ^1-265  (1 blk, 2419 src, 4787 payload) … long block, 3 parts … 48.4s  In that regard, all the phenomena belonging to the s
+[112/633] ^1-266  (1 blk, 1406 src, 2479 payload) … 25.7s  In that regard, what are the results?
+[113/633] ^1-267  (1 blk, 700 src, 1773 payload) … 12.0s  The faculties among these twenty-two faculties are a
+[114/633] ^1-268  (1 blk, 1408 src, 4351 payload) … 15.0s  In that regard, how does a bodhisattva seek what has
+[115/633] ^1-269  (1 blk, 1217 src, 2290 payload) … 16.4s  How does one listen without the afflictions of *saṃk
+[116/633] ^1-270  (1 blk, 1569 src, 2642 payload) … long block, 2 parts … 25.3s  In that regard, why does a bodhisattva seek out lear
+[117/633] ^1-271  (1 blk, 235 src, 1308 payload) … 8.6s  In that regard, what does a bodhisattva teach to oth
+[118/633] ^1-272  (1 blk, 1491 src, 3226 payload) … 31.4s  In that regard, what is meant by "speaking appropria
+[119/633] ^1-273  (1 blk, 1065 src, 2138 payload) … 16.6s  Furthermore, a bodhisattva establishes a mind of lov
+[120/633] ^1-274  (1 blk, 552 src, 4110 payload) … 7.4s  In that regard, what is the bodhisattva’s practice o
+[121/633] ^1-275  (1 blk, 728 src, 3158 payload) … 22.4s  In that regard, what is the bodhisattva’s thorough r
+[122/633] ^1-276  (1 blk, 1189 src, 4080 payload) … 19.3s  When a bodhisattva abandons what is not to be contem
+[123/633] ^1-277  (1 blk, 1254 src, 2327 payload) … 10.2s  What is cultivation? In brief, it should be understo
+[124/633] ^1-278  (1 blk, 714 src, 1787 payload) … 8.3s  In this regard, to the extent that a bodhisattva fam
+[125/633] ^1-279  (1 blk, 989 src, 3892 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+104.1s  What are the instructions?
+[126/633] ^1-280  (1 blk, 904 src, 1977 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+53.0s  These eight types of instructions should be understo
+[127/633] ^1-281,^1-282,^1-283  (3 blk, 1130 src, 4835 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (Remote end closed connection without response); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+250.5s  In that way, a bodhisattva—whether hearing instructi
+[128/633] ^1-284,^1-285  (2 blk, 563 src, 3504 payload) … 20.0s  In that regard, what are the actions of body, speech
+[129/633] ^1-286  (1 blk, 1060 src, 4131 payload) … 16.9s  In this regard, generosity is the bodhisattva’s meth
+[130/633] ^1-287,^1-288,^1-289,^1-290,^1-291  (5 blk, 928 src, 2195 payload) … 37.4s  Thus, whichever of the four methods of a bodhisattva
+[131/633] ^1-292,^1-293  (2 blk, 859 src, 3607 payload) … 13.4s  In that regard, what is the bodhisattva’s perfection
+[132/633] ^1-294  (1 blk, 568 src, 3733 payload) … 7.8s  In that regard, what is the giving of everything?
+[133/633] ^1-295,^1-296  (2 blk, 1092 src, 4793 payload) … 24.2s  In that regard, a bodhisattva gives away his own bod
+[134/633] ^1-297,^1-298  (2 blk, 1076 src, 4912 payload) … 24.5s  Now, regarding the two types of things—internal and 
+[135/633] ^1-299,^1-300  (2 blk, 944 src, 4743 payload) … 24.1s  Even if a bodhisattva, with respect to generosity, p
+[136/633] ^1-301,^1-302  (2 blk, 956 src, 4457 payload) … 51.2s  A bodhisattva does not cut and give away his own bod
+[137/633] ^1-303,^1-304  (2 blk, 983 src, 4482 payload) … 25.6s  A bodhisattva does not give to others even items tha
+[138/633] ^1-305  (1 blk, 1048 src, 4390 payload) … 23.8s  Bodhisattvas delight in those who beg, yet they do n
+[139/633] ^1-306,^1-307  (2 blk, 894 src, 4546 payload) … 14.8s  Elephants,
+[140/633] ^1-308  (1 blk, 834 src, 3901 payload) … 16.7s  Fascicle Seven
+[141/633] ^1-309,^1-310,^1-311  (3 blk, 1011 src, 4295 payload) … 15.5s  A bodhisattva does not give away their own children,
+[142/633] ^1-312,^1-313  (2 blk, 965 src, 4704 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.5s  A bodhisattva, having acquired resources in accordan
+[143/633] ^1-314,^1-315,^1-316  (3 blk, 1171 src, 4727 payload) … 16.9s  A bodhisattva does not give gifts while being unhapp
+[144/633] ^1-317,^1-318,^1-319  (3 blk, 651 src, 3016 payload) … 25.9s  They do not practice generosity while looking toward
+[145/633] ^1-320,^1-321  (2 blk, 841 src, 3817 payload) … 23.5s  A bodhisattva also does not give gifts that are inco
+[146/633] ^1-322,^1-323  (2 blk, 1062 src, 4491 payload) … 28.8s  A bodhisattva does not practice generosity for the s
+[147/633] ^1-324,^1-325,^1-326,^1-327,^1-328  (5 blk, 1145 src, 3697 payload) … 18.7s  A bodhisattva is wise, free from laziness, and coura
+[148/633] ^1-329,^1-330,^1-331,^1-332,^1-333  (5 blk, 1040 src, 3737 payload) … 19.4s  Whether the material object to be given is small or 
+[149/633] ^1-334  (1 blk, 919 src, 3341 payload) … 9.7s  What is the generosity of a wise Bodhisattva? In thi
+[150/633] ^1-335  (1 blk, 520 src, 4012 payload) … 7.2s  In that way, having formed a mental intention (*abhi
+[151/633] ^1-336  (1 blk, 1230 src, 3642 payload) … 22.1s  Furthermore, there are households where Bodhisattvas
+[152/633] ^1-337  (1 blk, 747 src, 1820 payload) … 22.3s  Furthermore, if the preceptors, teachers, co-residen
+[153/633] ^1-338  (1 blk, 832 src, 3574 payload) … 11.2s  Furthermore, when a bodhisattva possesses things to 
+[154/633] ^1-339  (1 blk, 1444 src, 4473 payload) … 31.2s  Furthermore, a bodhisattva may have no material thin
+[155/633] ^1-340  (1 blk, 1148 src, 2221 payload) … 25.7s  Furthermore, a bodhisattva shall neither explain the
+[156/633] ^1-341,^1-342  (2 blk, 1052 src, 2319 payload) … 11.5s  If, while reflecting in that way, one knows, “I do n
+[157/633] ^1-343  (1 blk, 689 src, 4315 payload) … 8.3s  In this regard, skillful means (*upāyakauśalya*) is 
+[158/633] ^1-344,^1-345  (2 blk, 1127 src, 4502 payload) … 14.0s  If a beggar is seen and it is observed that there is
+[159/633] ^1-346,^1-347,^1-348  (3 blk, 713 src, 2632 payload) … 16.9s  Furthermore, a bodhisattva practices generosity towa
+[160/633] ^1-349  (1 blk, 659 src, 3598 payload) … 18.3s  For what reason? When a Bodhisattva possesses things
+[161/633] ^1-350  (1 blk, 841 src, 4424 payload) … 7.1s  Furthermore, if a supplicant arrives and a bodhisatt
+[162/633] ^1-351  (1 blk, 435 src, 3348 payload) … 12.4s  Furthermore, when a supplicant has arrived properly,
+[163/633] ^1-352,^1-353  (2 blk, 1149 src, 3473 payload) … 24.0s  Furthermore, if a bodhisattva, after having given a 
+[164/633] ^1-354,^1-355  (2 blk, 1050 src, 2994 payload) … 15.9s  Furthermore, a bodhisattva, having gone to a seclude
+[165/633] ^1-356,^1-357  (2 blk, 1085 src, 4901 payload) … 16.4s  In that regard, what is the bodhisattva’s difficult 
+[166/633] ^1-358,^1-359  (2 blk, 775 src, 4535 payload) … 22.4s  In that regard, what is the noble generosity of the 
+[167/633] ^1-360,^1-361,^1-362  (3 blk, 1108 src, 4163 payload) … 19.5s  In that regard, what is the bodhisattva’s giving to 
+[168/633] ^1-363,^1-364,^1-365,^1-366,^1-367  (5 blk, 1122 src, 3810 payload) … 25.0s  The gift of fearlessness should be understood as pro
+[169/633] ^1-368  (1 blk, 274 src, 3170 payload) … 9.3s  What is generosity without grasping at it as supreme
+[170/633] ^1-369  (1 blk, 1119 src, 4201 payload) … 20.3s  What is the generosity of non-accumulation?
+[171/633] ^1-370,^1-371,^1-372,^1-373  (4 blk, 1022 src, 2289 payload) … 23.7s  What is generosity without arrogance?
+[172/633] ^1-374,^1-375,^1-376,^1-377,^1-378,^1-379  (6 blk, 1165 src, 4188 payload) … 28.5s  What is the generosity that does not turn its back?
+[173/633] ^1-380,^1-381,^1-382  (3 blk, 927 src, 3294 payload) … 16.4s  Essential nature, and all-encompassing,
+[174/633] ^1-383,^1-384  (2 blk, 1155 src, 4839 payload) … 22.2s  In that regard, by correctly receiving the ethical d
+[175/633] ^1-385,^1-386  (2 blk, 1019 src, 3445 payload) … 45.1s  One should understand that the nature of the ethical
+[176/633] ^1-387  (1 blk, 271 src, 2427 payload) … 9.7s  In that regard, the ethical discipline of the bodhis
+[177/633] ^1-388  (1 blk, 952 src, 3876 payload) … 22.6s  Regarding the ethical discipline of gathering virtuo
+[178/633] ^1-389,^1-390  (2 blk, 1116 src, 4757 payload) … 15.7s  Likewise, they examine all the wrongdoings committed
+[179/633] ^1-391  (1 blk, 1654 src, 4371 payload) … long block, 2 parts … 36.3s  In that regard, what is the bodhisattva’s ethical di
+[180/633] ^1-392  (1 blk, 514 src, 1587 payload) … 15.2s  How does a bodhisattva come to abide in the ethical 
+[181/633] ^1-393  (1 blk, 1129 src, 3575 payload) … 11.7s  Just as a bodhisattva, relying upon a completely pur
+[182/633] ^1-394,^1-395  (2 blk, 1127 src, 2394 payload) … 9.3s  Even while dwelling amidst the bustle of society, th
+[183/633] ^1-396,^1-397  (2 blk, 1076 src, 3614 payload) … 20.2s  A bodhisattva who abides in the vow of ethical disci
+[184/633] ^1-398  (1 blk, 727 src, 4348 payload) … 10.3s  To rectify in accordance with the Dharma any faults 
+[185/633] ^1-399  (1 blk, 765 src, 3508 payload) … 17.8s  A bodhisattva who abides in the ethical discipline o
+[186/633] ^1-400  (1 blk, 523 src, 3463 payload) … 16.3s  Furthermore, when a bodhisattva abides in the ethica
+[187/633] ^1-401,^1-402  (2 blk, 1010 src, 3624 payload) … 8.5s  He understands the five points exactly as they are: 
+[188/633] ^1-403  (1 blk, 441 src, 3924 payload) … 6.7s  Furthermore, when Bodhisattvas abide in the ethical 
+[189/633] ^1-404  (1 blk, 1124 src, 4028 payload) … 30.5s  Furthermore, a bodhisattva acts as a companion to th
+[190/633] ^1-405  (1 blk, 762 src, 1835 payload) … 11.8s  Furthermore, a bodhisattva teaches sentient beings t
+[191/633] ^1-406,^1-407  (2 blk, 1181 src, 4210 payload) … 33.6s  Furthermore, when a bodhisattva demonstrates gratitu
+[192/633] ^1-408,^1-409  (2 blk, 919 src, 3231 payload) … 27.4s  Furthermore, a bodhisattva dispels the grief of sent
+[193/633] ^1-410,^1-411  (2 blk, 993 src, 4475 payload) … 25.3s  Furthermore, a bodhisattva procures the necessary ar
+[194/633] ^1-412,^1-413  (2 blk, 579 src, 4212 payload) … 8.9s  From time to time, they also bestow the eight kinds 
+[195/633] ^1-414  (1 blk, 1247 src, 3803 payload) … 40.3s  If a bodhisattva wishes to act in accordance with th
+[196/633] ^1-415,^1-416  (2 blk, 882 src, 2149 payload) … 25.8s  A bodhisattva correctly perceives that through certa
+[197/633] ^1-417  (1 blk, 1064 src, 4284 payload) … 21.5s  Furthermore, regarding how a bodhisattva acts in acc
+[198/633] ^1-418  (1 blk, 629 src, 1702 payload) … 11.0s  Furthermore, when a bodhisattva brings sentient bein
+[199/633] ^1-419  (1 blk, 954 src, 3570 payload) … 18.1s  Furthermore, a bodhisattva disciplines sentient bein
+[200/633] ^1-420  (1 blk, 604 src, 3930 payload) … 15.0s  Furthermore, when a bodhisattva wishes to terrify se
+[201/633] ^1-421  (1 blk, 1177 src, 3604 payload) … 9.3s  When certain sentient beings, wishing to disparage a
+[202/633] ^1-422,^1-423  (2 blk, 952 src, 2219 payload) … 23.8s  Thus, a bodhisattva is endowed with the morality of 
+[203/633] ^1-424  (1 blk, 605 src, 3937 payload) … 5.3s  Then, that capable bodhisattva, having extensively d
+[204/633] ^1-425  (1 blk, 934 src, 3514 payload) … 17.9s  Then, having made that request properly, he should d
+[205/633] ^1-426  (1 blk, 295 src, 3604 payload) … 14.9s  When a wise bodhisattva encounters a bodhisattva who
+[206/633] ^1-427  (1 blk, 1032 src, 2833 payload) … 8.3s  Following that, one should also address them as foll
+[207/633] ^1-428  (1 blk, 925 src, 4384 payload) … 9.6s  In that manner, the wise Bodhisattva should confer t
+[208/633] ^1-429  (1 blk, 1153 src, 4299 payload) … 11.2s  Fascicle Nine
+[209/633] ^1-430,^1-431  (2 blk, 824 src, 2091 payload) … 5.2s  Once that ritual for correctly undertaking the bodhi
+[210/633] ^1-432  (1 blk, 572 src, 3550 payload) … 12.3s  A bodhisattva who abides in the correct undertaking 
+[211/633] ^1-433,^1-434  (2 blk, 1017 src, 3648 payload) … 9.5s  Even if one is learned, a bodhisattva should not rec
+[212/633] ^1-435,^1-436  (2 blk, 1151 src, 4985 payload) … 9.4s  Even if a bodhisattva has memorized and mastered thi
+[213/633] ^1-437  (1 blk, 1524 src, 3833 payload) … long block, 2 parts … 27.4s  Thus, for a bodhisattva who abides in the vows of et
+[214/633] ^1-438,^1-439  (2 blk, 982 src, 2249 payload) … 9.3s  Through these four factors resembling defeats (*pārā
+[215/633] ^1-440  (1 blk, 675 src, 4124 payload) … 13.8s  In brief, there are only two causes by which the cor
+[216/633] ^1-441  (1 blk, 1387 src, 4158 payload) … 20.1s  In this way, one should understand the faults and no
+[217/633] ^1-442  (1 blk, 385 src, 1458 payload) … 23.3s  If a bodhisattva accepts the arising of great desire
+[218/633] ^1-443  (1 blk, 810 src, 2882 payload) … 4.8s  When a bodhisattva sees a fellow practitioner who is
+[219/633] ^1-444,^1-445  (2 blk, 1122 src, 4200 payload) … 26.6s  There is no fault in embracing the perception of hav
+[220/633] ^1-446,^1-447  (2 blk, 1178 src, 3504 payload) … 12.2s  There is no fault if the destination is far away, or
+[221/633] ^1-448,^1-449  (2 blk, 819 src, 3256 payload) … 7.7s  If, upon receiving it, one sees that the mind will b
+[222/633] ^1-450  (1 blk, 551 src, 3592 payload) … 9.8s  There is no fault if one does not give to a non-Budd
+[223/633] ^1-451,^1-452  (2 blk, 910 src, 4525 payload) … 9.7s  If a bodhisattva, out of a mind of malice or a mind 
+[224/633] ^1-453  (1 blk, 735 src, 3985 payload) … 14.8s  The Bodhisattva trains in the same manner as the Śrā
+[225/633] ^1-454  (1 blk, 844 src, 4265 payload) … 19.1s  Why is that? Because Śrāvakas are intent upon their 
+[226/633] ^1-455  (1 blk, 583 src, 3787 payload) … 19.0s  Regarding a bodhisattva who abides in the vow of bod
+[227/633] ^1-456  (1 blk, 840 src, 3348 payload) … 20.3s  There are certain naturally unwholesome acts (*prakṛ
+[228/633] ^1-457  (1 blk, 1164 src, 4347 payload) … 33.5s  In this regard, if a bodhisattva is capable, they ma
+[229/633] ^1-458  (1 blk, 615 src, 1688 payload) … 16.5s  In this regard, if a lay bodhisattva, seeing a woman
+[230/633] ^1-459,^1-460  (2 blk, 1102 src, 3867 payload) … 24.0s  In this regard, when a bodhisattva seeks to save the
+[231/633] ^1-461,^1-462  (2 blk, 882 src, 3285 payload) … 13.4s  In this regard, when sentient beings have entered up
+[232/633] ^1-463,^1-464  (2 blk, 877 src, 4320 payload) … 12.5s  If a bodhisattva accepts and does not refrain from o
+[233/633] ^1-465  (1 blk, 433 src, 3563 payload) … 21.4s  There is no fault if, by that means, one wishes to d
+[234/633] ^1-466  (1 blk, 1140 src, 4393 payload) … 31.1s  A bodhisattva should not dwell in a state of longing
+[235/633] ^1-467,^1-468,^1-469,^1-470,^1-471  (5 blk, 1158 src, 2425 payload) … 29.0s  If a bodhisattva, when their own words are becoming 
+[236/633] ^1-472,^1-473  (2 blk, 983 src, 4347 payload) … 21.8s  Whether a bodhisattva has actually committed a wrong
+[237/633] ^1-474,^1-475,^1-476  (3 blk, 1078 src, 4744 payload) … 16.6s  When a bodhisattva is engaged in a dispute and other
+[238/633] ^1-477,^1-478  (2 blk, 769 src, 3345 payload) … 17.5s  If a bodhisattva gives rise to indolence and lazines
+[239/633] ^1-479,^1-480,^1-481  (3 blk, 1139 src, 4407 payload) … 29.7s  Regarding the Bodhisattva’s application of the mind 
+[240/633] ^1-482,^1-483  (2 blk, 818 src, 3624 payload) … 20.3s  If a bodhisattva thinks: “A bodhisattva should not l
+[241/633] ^1-484,^1-485  (2 blk, 828 src, 4594 payload) … 24.3s  If a bodhisattva, while the Buddha’s scriptures are 
+[242/633] ^1-486  (1 blk, 995 src, 4171 payload) … 16.3s  When a bodhisattva, having heard from the *Bodhisatt
+[243/633] ^1-487  (1 blk, 452 src, 3852 payload) … 4.8s  If a bodhisattva, with a mind characterized by mater
+[244/633] ^1-488,^1-489  (2 blk, 1076 src, 3478 payload) … 18.8s  When a Bodhisattva proclaims the Dharma and is engag
+[245/633] ^1-490,^1-491  (2 blk, 1022 src, 2900 payload) … 12.3s  When a bodhisattva abiding in the vows encounters th
+[246/633] ^1-492  (1 blk, 930 src, 3445 payload) … 8.9s  When a bodhisattva encounters a sick person afflicte
+[247/633] ^1-493,^1-494  (2 blk, 1186 src, 4830 payload) … 32.8s  If a bodhisattva, upon seeing those who have engaged
+[248/633] ^1-495,^1-496,^1-497  (3 blk, 1011 src, 3428 payload) … 10.9s  If a bodhisattva, possessing a mind of malice, does 
+[249/633] ^1-498  (1 blk, 977 src, 4443 payload) … 23.8s  If a bodhisattva, having gathered a circle of follow
+[250/633] ^1-499  (1 blk, 628 src, 4134 payload) … 7.2s  If a bodhisattva, possessing a mind of malice, does 
+[251/633] ^1-500  (1 blk, 911 src, 3505 payload) … 11.0s  If a bodhisattva, possessing a mind of malice, does 
+[252/633] ^1-501,^1-502  (2 blk, 857 src, 4367 payload) … 13.8s  If a bodhisattva, with an afflicted mind, does not c
+[253/633] ^1-503,^1-504  (2 blk, 611 src, 4109 payload) … 15.3s  A bodhisattva possesses various types of miraculous 
+[254/633] ^1-505  (1 blk, 635 src, 4058 payload) … 14.0s  These bases of training for bodhisattvas are exclusi
+[255/633] ^1-506  (1 blk, 1035 src, 4214 payload) … 12.6s  All these faults of a bodhisattva should be understo
+[256/633] ^1-507  (1 blk, 970 src, 4557 payload) … 15.7s  Furthermore, regarding the formal adoption of the bo
+[257/633] ^1-508,^1-509,^1-510  (3 blk, 959 src, 4462 payload) … 27.5s  Regarding the path of a bodhisattva’s transgressions
+[258/633] ^1-511,^1-512  (2 blk, 790 src, 4423 payload) … 13.2s  What is the excellence of application (*prayoga-saṃp
+[259/633] ^1-513,^1-514  (2 blk, 779 src, 4467 payload) … 19.6s  What is the excellence of former causes? It is as fo
+[260/633] ^1-515  (1 blk, 810 src, 3892 payload) … 13.7s  In that regard, what is the bodhisattva’s difficult 
+[261/633] ^1-516  (1 blk, 1026 src, 4097 payload) … 23.0s  In that regard, what is the ethical discipline of al
+[262/633] ^1-517  (1 blk, 321 src, 3907 payload) … 4.3s  In that regard, what is the ethical discipline of a 
+[263/633] ^1-518  (1 blk, 1135 src, 3063 payload) … 12.4s  In that regard, what is the bodhisattva’s ethical di
+[264/633] ^1-519  (1 blk, 1159 src, 2232 payload) … 14.5s  In that regard, what is the bodhisattva’s ethical di
+[265/633] ^1-520  (1 blk, 750 src, 4338 payload) … 19.7s  In that regard, what is the ethical discipline (*śīl
+[266/633] ^1-521  (1 blk, 1356 src, 4353 payload) … 20.7s  In that regard, what is the pure ethical discipline 
+[267/633] ^1-522  (1 blk, 889 src, 1962 payload) … 5.7s  In that way, this great aggregate of a bodhisattva’s
+[268/633] ^1-523,^1-524,^1-525  (3 blk, 1146 src, 4556 payload) … 23.7s  All the nine aspects of ethical discipline (*śīla*),
+[269/633] ^1-526,^1-527,^1-528  (3 blk, 850 src, 3748 payload) … 7.6s  This is the tenth chapter, on Ethical Discipline, fr
+[270/633] ^1-529  (1 blk, 1414 src, 4735 payload) … 15.7s  In that regard, how does a bodhisattva practice pati
+[271/633] ^1-530,^1-531  (2 blk, 754 src, 2021 payload) … 19.9s  What are the five perceptions?
+[272/633] ^1-532  (1 blk, 707 src, 3501 payload) … 19.1s  How does a bodhisattva cultivate the perception that
+[273/633] ^1-533  (1 blk, 705 src, 3408 payload) … 12.8s  How does a bodhisattva cultivate the perception of i
+[274/633] ^1-534  (1 blk, 721 src, 3517 payload) … 16.9s  How does a bodhisattva cultivate the perception of s
+[275/633] ^1-535,^1-536  (2 blk, 822 src, 3864 payload) … 10.8s  How does a bodhisattva cultivate the perception of e
+[276/633] ^1-537,^1-538  (2 blk, 1146 src, 4452 payload) … 9.3s  In that regard, what is the bodhisattva’s patience o
+[277/633] ^1-539,^1-540  (2 blk, 929 src, 3130 payload) … 20.0s  The "basis" (sthāna) refers to the foundation. It is
+[278/633] ^1-541,^1-542  (2 blk, 836 src, 4448 payload) … 27.3s  There are four modes of conduct:
+[279/633] ^1-543  (1 blk, 1020 src, 4097 payload) … 8.3s  One should understand that living by means of alms-g
+[280/633] ^1-544,^1-545,^1-546,^1-547  (4 blk, 951 src, 4624 payload) … 20.2s  When a bodhisattva is intensely diligent in the dire
+[281/633] ^1-548,^1-549  (2 blk, 1082 src, 4288 payload) … 15.0s  In that regard, what is the bodhisattva’s patience o
+[282/633] ^1-550,^1-551  (2 blk, 848 src, 3079 payload) … 27.6s  In that regard, what is the bodhisattva’s patience t
+[283/633] ^1-552  (1 blk, 1421 src, 4512 payload) … 12.9s  In that regard, what is the bodhisattva’s patience i
+[284/633] ^1-553  (1 blk, 916 src, 1989 payload) … 19.6s  In that regard, what is the bodhisattva’s patience r
+[285/633] ^1-554  (1 blk, 809 src, 4068 payload) … 15.9s  In that regard, what is the patience of a bodhisattv
+[286/633] ^1-555  (1 blk, 968 src, 3992 payload) … 18.8s  In that regard, what is the pure patience of a bodhi
+[287/633] ^1-556,^1-557,^1-558,^1-559  (4 blk, 1006 src, 4619 payload) … 13.3s  Relying upon these vast and immeasurable forms of pa
+[288/633] ^1-560  (1 blk, 1322 src, 4541 payload) … 22.3s  In this regard, the armor-like diligence of a bodhis
+[289/633] ^1-561  (1 blk, 1474 src, 2547 payload) … 17.3s  In that regard, what is the diligence of bodhisattva
+[290/633] ^1-562,^1-563  (2 blk, 1139 src, 2406 payload) … 15.2s  The diligence of bodhisattvas in acting for the bene
+[291/633] ^1-564  (1 blk, 1072 src, 4164 payload) … 14.5s  In that regard, what is the diligence of bodhisattva
+[292/633] ^1-565  (1 blk, 560 src, 4097 payload) … 31.4s  In that regard, what is the diligence of a bodhisatt
+[293/633] ^1-566  (1 blk, 2073 src, 4575 payload) … long block, 2 parts … 17.0s  In that regard, what is the diligence of bodhisattva
+[294/633] ^1-567,^1-568  (2 blk, 1054 src, 2321 payload) … 17.3s  The diligence of Bodhisattvas that strives to remedy
+[295/633] ^1-569  (1 blk, 1242 src, 4853 payload) … 13.6s  For instance, in order to settle the mind upon the i
+[296/633] ^1-570  (1 blk, 947 src, 2020 payload) … 18.3s  Furthermore, when bodhisattvas hear the teachings on
+[297/633] ^1-571,^1-572,^1-573  (3 blk, 1107 src, 4633 payload) … 27.7s  Furthermore, when a bodhisattva applies diligence an
+[298/633] ^1-574  (1 blk, 323 src, 2760 payload) … 4.5s  In that regard, what are all the meditative concentr
+[299/633] ^1-575  (1 blk, 1625 src, 4951 payload) … long block, 2 parts … 25.7s  In that regard, the meditative concentration (*dhyān
+[300/633] ^1-576,^1-577  (2 blk, 1118 src, 2385 payload) … 18.6s  In that regard, what is the difficult meditative con
+[301/633] ^1-578,^1-579  (2 blk, 876 src, 2758 payload) … 21.5s  In that regard, what is the meditative concentration
+[302/633] ^1-580  (1 blk, 797 src, 4311 payload) … 8.3s  In that regard, what is the bodhisattva’s meditative
+[303/633] ^1-581  (1 blk, 960 src, 4140 payload) … 9.4s  In that regard, what is the meditative concentration
+[304/633] ^1-582,^1-583,^1-584  (3 blk, 1130 src, 2397 payload) … 19.3s  In that regard, what is the bodhisattva’s pure medit
+[305/633] ^1-585,^1-586  (2 blk, 758 src, 3211 payload) … 12.2s  ! marker split failed; retrying 2 blocks singly
+    ^1-585 … 12.9s  Fascicle Twelve.
+    ^1-586 … 3.6s  In that regard, what is the entirety of the wisdom o
+[306/633] ^1-587  (1 blk, 1119 src, 4567 payload) … 15.9s  The wisdom of bodhisattvas, which begins from the in
+[307/633] ^1-588,^1-589  (2 blk, 640 src, 1907 payload) … 9.8s  In that regard, what is the bodhisattva’s wisdom of 
+[308/633] ^1-590  (1 blk, 807 src, 3600 payload) … 7.9s  In that regard, what is the noble wisdom of the nobl
+[309/633] ^1-591  (1 blk, 494 src, 3754 payload) … 10.6s  In that regard, what is the bodhisattva’s wisdom of 
+[310/633] ^1-592  (1 blk, 701 src, 3140 payload) … 17.4s  In that regard, what is the bodhisattva’s wisdom tha
+[311/633] ^1-593  (1 blk, 632 src, 3460 payload) … 5.7s  In that regard, what is the bodhisattva’s wisdom tha
+[312/633] ^1-594  (1 blk, 1013 src, 3629 payload) … 33.0s  In that regard, what is the pure wisdom of the bodhi
+[313/633] ^1-595  (1 blk, 1096 src, 4693 payload) … 16.7s  It should be understood that this is a condensed pre
+[314/633] ^1-596,^1-597,^1-598  (3 blk, 827 src, 4618 payload) … 24.5s  Bodhisattvas who, by means of these six perfections,
+[315/633] ^1-599  (1 blk, 1165 src, 4247 payload) … 21.3s  In that regard, what constitutes all the pleasant sp
+[316/633] ^1-600  (1 blk, 422 src, 1495 payload) … 7.9s  In that regard, all the pleasant speech of bodhisatt
+[317/633] ^1-601  (1 blk, 981 src, 3087 payload) … 9.0s  In that regard, what is the bodhisattva’s difficult 
+[318/633] ^1-602  (1 blk, 512 src, 3829 payload) … 7.8s  In that regard, what is the bodhisattva’s agreeable 
+[319/633] ^1-603  (1 blk, 939 src, 3290 payload) … 16.5s  In that regard, what is the eloquent speech of the s
+[320/633] ^1-604  (1 blk, 1127 src, 4572 payload) … 19.8s  In that regard, what is the bodhisattvas’ pleasant s
+[321/633] ^1-605,^1-606  (2 blk, 1196 src, 2463 payload) … 18.7s  In that regard, what is the agreeable speech of bodh
+[322/633] ^1-607,^1-608,^1-609  (3 blk, 868 src, 3566 payload) … 8.9s  In that regard, what is the bodhisattva’s pure pleas
+[323/633] ^1-610  (1 blk, 1321 src, 4759 payload) … 45.7s  In that regard, what is the entirety of the purposef
+[324/633] ^1-611,^1-612  (2 blk, 1128 src, 2395 payload) … 18.5s  In that regard, what is the bodhisattvas’ practice o
+[325/633] ^1-613  (1 blk, 338 src, 2493 payload) … 9.1s  In that regard, what is the bodhisattva’s practice f
+[326/633] ^1-614  (1 blk, 1051 src, 4057 payload) … 13.5s  In that regard, what is the bodhisattvas’ conduct fo
+[327/633] ^1-615  (1 blk, 568 src, 4106 payload) … 18.4s  In that regard, what is the bodhisattvas’ conduct of
+[328/633] ^1-616,^1-617  (2 blk, 1060 src, 3756 payload) … 17.5s  In that regard, what is the bodhisattva’s purposeful
+[329/633] ^1-618  (1 blk, 719 src, 2233 payload) … 9.3s  Regarding that, based upon external purity: what are
+[330/633] ^1-619  (1 blk, 1071 src, 4206 payload) … 7.8s  Furthermore, in order to gradually and perfectly acc
+[331/633] ^1-620  (1 blk, 1098 src, 4727 payload) … 18.2s  In that regard, what are the five types of internal 
+[332/633] ^1-621  (1 blk, 1119 src, 2192 payload) … 27.4s  In that regard, what is the bodhisattva’s consistenc
+[333/633] ^1-622  (1 blk, 1018 src, 4544 payload) … 11.4s  A bodhisattva is exclusively one who acts in accorda
+[334/633] ^1-623,^1-624  (2 blk, 914 src, 2181 payload) … 13.2s  Regarding that, whatever has been taught extensively
+[335/633] ^1-625  (1 blk, 598 src, 4084 payload) … 6.9s  Regarding that, non-differentiation with respect to 
+[336/633] ^1-626  (1 blk, 1165 src, 3707 payload) … 13.9s  In that regard, the non-afflicted should be understo
+[337/633] ^1-627  (1 blk, 1116 src, 2189 payload) … 10.6s  Purity should be understood as being cultivated, unw
+[338/633] ^1-628  (1 blk, 2573 src, 6166 payload) … long block, 3 parts … 35.7s  In that regard, by thoroughly relying upon and makin
+[339/633] ^1-629,^1-630,^1-631,^1-632,^1-633  (5 blk, 1019 src, 2286 payload) … 11.8s  Furthermore, during the time of cyclic existence, on
+[340/633] ^1-634,^1-635  (2 blk, 1169 src, 4474 payload) … 11.7s  In that regard, when a bodhisattva makes offerings d
+[341/633] ^1-636  (1 blk, 871 src, 4075 payload) … 6.6s  When a bodhisattva, in the absence of the Tathāgata 
+[342/633] ^1-637,^1-638  (2 blk, 747 src, 4051 payload) … 13.9s  In that regard, the merit resulting from a bodhisatt
+[343/633] ^1-639  (1 blk, 930 src, 3753 payload) … 15.0s  In that regard, when a bodhisattva wishes to make of
+[344/633] ^1-640,^1-641  (2 blk, 748 src, 3945 payload) … 12.5s  When a bodhisattva possesses only a small amount of 
+[345/633] ^1-642  (1 blk, 1065 src, 3929 payload) … 25.8s  In that regard, when a bodhisattva makes offerings t
+[346/633] ^1-643,^1-644  (2 blk, 1140 src, 4692 payload) … 16.3s  In that regard, when a bodhisattva makes offerings f
+[347/633] ^1-645  (1 blk, 1284 src, 3883 payload) … 13.9s  There is also the vast offering of gain and honor, w
+[348/633] ^1-646  (1 blk, 731 src, 1804 payload) … 7.2s  A bodhisattva possesses no wealth acquired through t
+[349/633] ^1-647  (1 blk, 1384 src, 4249 payload) … 18.1s  In that regard, a bodhisattva cultivates a mind of l
+[350/633] ^1-648,^1-649  (2 blk, 927 src, 2194 payload) … 32.2s  Just as one makes offerings to the Tathāgata, one sh
+[351/633] ^1-650  (1 blk, 484 src, 3939 payload) … 8.8s  In how many aspects is a spiritual friend (*kalyāṇam
+[352/633] ^1-651  (1 blk, 910 src, 3228 payload) … 16.1s  In this regard, if one possesses eight qualities, on
+[353/633] ^1-652  (1 blk, 505 src, 4001 payload) … 22.1s  In that regard, a bodhisattva who possesses all such
+[354/633] ^1-653  (1 blk, 1035 src, 3458 payload) … 12.2s  In that regard, a spiritual friend (*kalyāṇamitra*) 
+[355/633] ^1-654,^1-655  (2 blk, 1040 src, 2307 payload) … 13.1s  In that regard, one who has become a spiritual frien
+[356/633] ^1-656  (1 blk, 735 src, 3367 payload) … 17.2s  In that regard, a bodhisattva who wishes to listen t
+[357/633] ^1-657  (1 blk, 1139 src, 4180 payload) … 10.5s  In that regard, when a bodhisattva listens to the Dh
+[358/633] ^1-658,^1-659  (2 blk, 436 src, 1703 payload) … 14.0s  In that regard, any bodhisattva of dull wisdom who f
+[359/633] ^1-660  (1 blk, 800 src, 3090 payload) … 19.8s  A bodhisattva establishes all sentient beings within
+[360/633] ^1-661,^1-662  (2 blk, 1046 src, 4393 payload) … 19.8s  In that regard, when a bodhisattva, beginning with s
+[361/633] ^1-663,^1-664  (2 blk, 534 src, 2841 payload) … 24.7s  In that regard, it should be understood that the thr
+[362/633] ^1-665  (1 blk, 2747 src, 6347 payload) … long block, 3 parts … 46.3s  One type of suffering is that which pertains to suff
+[363/633] ^1-666  (1 blk, 615 src, 1688 payload) … 17.8s  Furthermore, suffering should be understood in nine 
+[364/633] ^1-667  (1 blk, 2249 src, 4901 payload) … long block, 2 parts … 47.2s  Regarding that, the suffering of engaging in error c
+[365/633] ^1-668  (1 blk, 1446 src, 2519 payload) … 30.0s  In that regard, suffering arising from association r
+[366/633] ^1-669  (1 blk, 783 src, 1856 payload) … 23.2s  From focusing upon nineteen types of suffering withi
+[367/633] ^1-670  (1 blk, 716 src, 3684 payload) … 10.9s  In this regard, compassion is called "great compassi
+[368/633] ^1-671  (1 blk, 788 src, 3570 payload) … 13.1s  Those bodhisattvas who cultivate compassion for sent
+[369/633] ^1-672,^1-673  (2 blk, 1147 src, 4239 payload) … 19.2s  When a bodhisattva’s mind is thus thoroughly permeat
+[370/633] ^1-674,^1-675,^1-676,^1-677  (4 blk, 908 src, 3783 payload) … 14.7s  From the *Yogācārabhūmi*, the section on the Foundat
+[371/633] ^1-678,^1-679  (2 blk, 938 src, 4470 payload) … 23.5s  In brief, there are four bases. 
+[372/633] ^1-680,^1-681  (2 blk, 1141 src, 4695 payload) … 17.9s  In brief, one should understand that there are five 
+[373/633] ^1-682,^1-683  (2 blk, 1136 src, 4030 payload) … 41.1s  In that regard, what is a bodhisattva’s knowledge of
+[374/633] ^1-684  (1 blk, 1629 src, 3668 payload) … long block, 2 parts … 39.4s  Furthermore, it is as follows:
+[375/633] ^1-685  (1 blk, 151 src, 1224 payload) … 3.3s  Furthermore, the bodhisattva thoroughly understands,
+[376/633] ^1-686  (1 blk, 1193 src, 2691 payload) … 11.2s  Furthermore, a bodhisattva correctly understands, ju
+[377/633] ^1-687  (1 blk, 840 src, 1913 payload) … 19.8s  Furthermore, when a bodhisattva sees someone who is 
+[378/633] ^1-688,^1-689  (2 blk, 1105 src, 4351 payload) … 17.8s  Likewise, toward all sentient beings—whether inferio
+[379/633] ^1-690  (1 blk, 779 src, 3114 payload) … 15.4s  Even if others treat them with contempt through body
+[380/633] ^1-691  (1 blk, 1165 src, 4190 payload) … 13.1s  They do not act deceitfully toward the property of o
+[381/633] ^1-692,^1-693  (2 blk, 730 src, 1997 payload) … 9.8s  In that regard, how does a bodhisattva apply themsel
+[382/633] ^1-694,^1-695  (2 blk, 956 src, 4051 payload) … 19.8s  Furthermore, a bodhisattva is characterized by an in
+[383/633] ^1-696  (1 blk, 289 src, 3819 payload) … 4.3s  Regarding those four teachers, to summarize: they de
+[384/633] ^1-697  (1 blk, 1280 src, 4211 payload) … 15.4s  In that regard, what are the four types of *pratisaṃ
+[385/633] ^1-698,^1-699  (2 blk, 1004 src, 2271 payload) … 15.7s  In that regard, what is the bodhisattva’s accumulati
+[386/633] ^1-700  (1 blk, 767 src, 4383 payload) … 9.4s  How does a bodhisattva, by way of the Mahāyāna metho
+[387/633] ^1-701,^1-702  (2 blk, 806 src, 3899 payload) … 20.0s  Regarding the phenomena of the body and so forth, on
+[388/633] ^1-703,^1-704  (2 blk, 1131 src, 4507 payload) … 20.4s  In that regard, a bodhisattva’s *śamatha* (calm abid
+[389/633] ^1-705  (1 blk, 904 src, 3455 payload) … 16.8s  In that regard, what is the bodhisattva’s skill in m
+[390/633] ^1-706  (1 blk, 1041 src, 4236 payload) … 14.9s  In that regard, concerning the maturation of externa
+[391/633] ^1-707  (1 blk, 1019 src, 4450 payload) … 19.9s  How does a bodhisattva, with little effort, generate
+[392/633] ^1-708  (1 blk, 1619 src, 5231 payload) … long block, 2 parts … 25.3s  Furthermore, when others hear the profound teachings
+[393/633] ^1-709,^1-710  (2 blk, 941 src, 2208 payload) … 15.4s  Furthermore, a bodhisattva endowed with miraculous p
+[394/633] ^1-711  (1 blk, 1241 src, 4523 payload) … 11.1s  In this regard, the bodhisattva’s concordant method 
+[395/633] ^1-712  (1 blk, 1196 src, 2269 payload) … 15.4s  There are certain sentient beings who, regarding the
+[396/633] ^1-713  (1 blk, 1888 src, 2961 payload) … long block, 2 parts … 28.7s  For example, although various forms and many diverse
+[397/633] ^1-714  (1 blk, 2745 src, 3818 payload) … long block, 3 parts … 45.2s  In that regard, what is the method by which a bodhis
+[398/633] ^1-715  (1 blk, 434 src, 1507 payload) … 9.8s  For the sake of benefiting sentient beings who dwell
+[399/633] ^1-716  (1 blk, 964 src, 3257 payload) … 17.6s  There are some sentient beings who do not beg from t
+[400/633] ^1-717  (1 blk, 810 src, 4302 payload) … 35.6s  In that regard, what is the method arising from the 
+[401/633] ^1-718  (1 blk, 792 src, 4023 payload) … 12.6s  Fascicle Fifteen
+[402/633] ^1-719  (1 blk, 1159 src, 4243 payload) … 8.5s  In that regard, what is the bodhisattva’s method of 
+[403/633] ^1-720  (1 blk, 859 src, 1932 payload) … 8.2s  Furthermore, having attained manifest and complete a
+[404/633] ^1-721,^1-722,^1-723  (3 blk, 1044 src, 4457 payload) … 17.6s  Thus, by teaching these six types of skillful means 
+[405/633] ^1-724  (1 blk, 362 src, 3213 payload) … 10.1s  In that regard, what is the *dhāraṇī* of secret mant
+[406/633] ^1-725  (1 blk, 1873 src, 5040 payload) … long block, 2 parts … 23.2s  In that regard, what is the dhāraṇī that causes bodh
+[407/633] ^1-726,^1-727  (2 blk, 877 src, 2144 payload) … 9.1s  Regarding that, the *dhāraṇī* of the Dharma and the 
+[408/633] ^1-728  (1 blk, 775 src, 4132 payload) … 16.6s  In that regard, what is the bodhisattva’s bodhisattv
+[409/633] ^1-729  (1 blk, 995 src, 4141 payload) … 11.8s  The great aspirations of a bodhisattva should be und
+[410/633] ^1-730  (1 blk, 863 src, 4126 payload) … 16.7s  In that regard, what is the bodhisattva’s meditative
+[411/633] ^1-731,^1-732  (2 blk, 969 src, 4303 payload) … 12.7s  Why are these three samādhis established? Why is the
+[412/633] ^1-733  (1 blk, 721 src, 4246 payload) … 20.2s  These are the four summaries of the Dharma (*dharmod
+[413/633] ^1-734,^1-735,^1-736  (3 blk, 1106 src, 4926 payload) … 17.0s  How does a bodhisattva correctly perceive all condit
+[414/633] ^1-737  (1 blk, 1038 src, 3408 payload) … 13.5s  Thus, seeing that the continuum of conditioned pheno
+[415/633] ^1-738,^1-739  (2 blk, 1152 src, 4963 payload) … 27.0s  If those four characteristics of the conditioned (*s
+[416/633] ^1-740  (1 blk, 527 src, 3359 payload) … 9.2s  If that were the case, there would be two types of a
+[417/633] ^1-741,^1-742  (2 blk, 1094 src, 3725 payload) … 17.7s  If a phenomenon called "destruction" were to exist a
+[418/633] ^1-743  (1 blk, 504 src, 2383 payload) … 25.7s  Furthermore, the bodhisattva thoroughly understands,
+[419/633] ^1-744  (1 blk, 1099 src, 4293 payload) … 22.9s  Furthermore, when those very conditioned phenomena (
+[420/633] ^1-745  (1 blk, 1986 src, 5610 payload) … long block, 2 parts … 14.8s  Then, after some time, that king or householder, see
+[421/633] ^1-746  (1 blk, 1294 src, 2367 payload) … 9.1s  For example, suppose a certain person afflicted by d
+[422/633] ^1-747,^1-748,^1-749,^1-750,^1-751  (5 blk, 1172 src, 2439 payload) … 21.9s  In that regard, when a bodhisattva or a faithful śrā
+[423/633] ^1-752  (1 blk, 1611 src, 4478 payload) … long block, 2 parts … 38.0s  These five are not the wonders of a bodhisattva; rat
+[424/633] ^1-753  (1 blk, 909 src, 1982 payload) … 23.3s  A bodhisattva should be understood to maintain an ev
+[425/633] ^1-754,^1-755  (2 blk, 872 src, 4381 payload) … 25.3s  It should be understood that all the beneficial acti
+[426/633] ^1-756,^1-757,^1-758,^1-759,^1-760  (5 blk, 1168 src, 4599 payload) … 31.0s  There are five things that a bodhisattva should alwa
+[427/633] ^1-761,^1-762  (2 blk, 1148 src, 3549 payload) … 10.5s  In that regard, a bodhisattva protects their mental 
+[428/633] ^1-763,^1-764,^1-765  (3 blk, 1056 src, 3743 payload) … 14.7s  These five should be known as the qualities concorda
+[429/633] ^1-766,^1-767,^1-768,^1-769  (4 blk, 983 src, 4779 payload) … 22.7s  These five should be known as the authentic qualitie
+[430/633] ^1-770  (1 blk, 446 src, 3204 payload) … 15.9s  In brief, the Tathāgatas grant the prophecy of unsur
+[431/633] ^1-771,^1-772  (2 blk, 881 src, 3828 payload) … 22.8s  There are three types of bodhisattvas who have enter
+[432/633] ^1-773,^1-774  (2 blk, 717 src, 4198 payload) … 12.8s  There are these five things that a bodhisattva must 
+[433/633] ^1-775,^1-776,^1-777  (3 blk, 1089 src, 4495 payload) … 24.4s  These ten qualities are held to be the foremost amon
+[434/633] ^1-778  (1 blk, 598 src, 2376 payload) … 14.5s  The formal presentation of the designations of the b
+[435/633] ^1-779  (1 blk, 1962 src, 5426 payload) … long block, 2 parts … 37.5s  The presentation of the designation of truth exists 
+[436/633] ^1-780,^1-781  (2 blk, 974 src, 2241 payload) … 19.5s  Regarding the four vidyās:
+[437/633] ^1-782,^1-783,^1-784  (3 blk, 1109 src, 4754 payload) … 19.5s  In the past, the future, and the present, all bodhis
+[438/633] ^1-785,^1-786  (2 blk, 702 src, 4207 payload) … 9.6s  These five immeasurables enable bodhisattvas to beco
+[439/633] ^1-787  (1 blk, 1480 src, 4311 payload) … 37.0s  Because all sentient beings are to be tamed, the Vin
+[440/633] ^1-788,^1-789,^1-790  (3 blk, 1016 src, 2283 payload) … 21.7s  In that regard, if one asks what the distinction is 
+[441/633] ^1-791  (1 blk, 838 src, 3725 payload) … 13.6s  One should understand that these five are the vast b
+[442/633] ^1-792  (1 blk, 1379 src, 4468 payload) … 23.7s  When endowed with these seven greatnesses, the vehic
+[443/633] ^1-793,^1-794  (2 blk, 1138 src, 2405 payload) … 26.6s  These eight factors comprise the entirety of the Mah
+[444/633] ^1-795,^1-796  (2 blk, 1155 src, 3491 payload) … 19.8s  In that regard, when a bodhisattva abiding in the li
+[445/633] ^1-797,^1-798,^1-799,^1-800,^1-801  (5 blk, 1071 src, 3226 payload) … 19.4s  Furthermore, it should be understood that the indivi
+[446/633] ^2-1  (1 blk, 453 src, 3244 payload) … 15.1s  The summary is:
+[447/633] ^2-2  (1 blk, 1022 src, 4385 payload) … 19.3s  In that regard, the essence of compassion (*anukampā
+[448/633] ^2-3  (1 blk, 193 src, 3736 payload) … 9.6s  In that regard, there are five objects of compassion
+[449/633] ^2-4  (1 blk, 1377 src, 3006 payload) … 18.2s  In that regard, any sentient beings whatsoever, up t
+[450/633] ^2-5,^2-6,^2-7  (3 blk, 987 src, 2254 payload) … 9.6s  These are the bases for the compassion of bodhisattv
+[451/633] ^2-8,^2-9  (2 blk, 1189 src, 4813 payload) … 19.4s  These five are the points of extending the hand for 
+[452/633] ^2-10,^2-11  (2 blk, 1031 src, 4197 payload) … 15.9s  A bodhisattva’s compassion consists, from the very o
+[453/633] ^2-12,^2-13  (2 blk, 729 src, 4393 payload) … 16.5s  A steadfast bodhisattva, even in this very life, bec
+[454/633] ^2-14  (1 blk, 728 src, 3652 payload) … 15.9s  What is their sequence?
+[455/633] ^2-15,^2-16  (2 blk, 897 src, 4616 payload) … 15.0s  These five marks of a bodhisattva are the six perfec
+[456/633] ^3-1  (1 blk, 446 src, 3825 payload) … 14.7s  The summary verse:
+[457/633] ^3-2  (1 blk, 1686 src, 4149 payload) … long block, 2 parts … 17.0s  In that regard, what is the bodhisattva’s excellence
+[458/633] ^3-3  (1 blk, 641 src, 1714 payload) … 6.9s  In that regard, what is the bodhisattva’s expertise?
+[459/633] ^3-4  (1 blk, 916 src, 3591 payload) … 14.4s  These ten forms of bodhisattva expertise perform fiv
+[460/633] ^3-5,^3-6  (2 blk, 875 src, 4345 payload) … 14.3s  In that regard, what is the bodhisattva’s benefiting
+[461/633] ^3-7  (1 blk, 866 src, 3981 payload) … 23.8s  Whatever teachings on the trainings for lay and orda
+[462/633] ^3-8  (1 blk, 1287 src, 4253 payload) … 25.5s  Thus, although both lay and ordained bodhisattvas ma
+[463/633] ^3-9  (1 blk, 98 src, 1171 payload) … 8.4s  This is the second chapter, on the Directions, from 
+[464/633] ^4-1,^4-2,^4-3  (3 blk, 471 src, 2049 payload) … 10.4s  ! marker split failed; retrying 3 blocks singly
+    ^4-1 … 7.7s  Fascicle Seventeen.
+    ^4-2 … 14.6s  The wise person’s affection for sentient beings
+    ^4-3 … 21.2s  Bodhisattvas manifest seven forms of affection towar
+[465/633] ^4-4  (1 blk, 1442 src, 3737 payload) … 31.3s  A bodhisattva does not show affection to anyone out 
+[466/633] ^4-5  (1 blk, 629 src, 1702 payload) … 21.4s  In that regard, that which consists of interest in t
+[467/633] ^4-6,^4-7  (2 blk, 1144 src, 4323 payload) … 14.2s  In that regard, whatever is the bodhisattva’s *adhyā
+[468/633] ^4-8  (1 blk, 597 src, 2947 payload) … 18.8s  The *adhyāśaya* (resolute intention) of Bodhisattvas
+[469/633] ^4-9  (1 blk, 910 src, 3394 payload) … 15.5s  In brief, through these fifteen types of pure superi
+[470/633] ^4-10  (1 blk, 732 src, 4114 payload) … 15.2s  Through the intention to benefit, the intention for 
+[471/633] ^4-11,^4-12  (2 blk, 879 src, 3994 payload) … 17.1s  In this regard, it should be understood that whateve
+[472/633] ^5-1,^5-2  (2 blk, 189 src, 3494 payload) … 12.3s  The Summary Verse:
+[473/633] ^5-3  (1 blk, 1848 src, 3811 payload) … long block, 2 parts … 27.1s  The supreme dwelling of the *tathāgata* begins with 
+[474/633] ^5-4  (1 blk, 1103 src, 2176 payload) … 14.8s  The twelve abodes of a bodhisattva shall be explaine
+[475/633] ^5-5  (1 blk, 775 src, 4367 payload) … 10.3s  In that regard, what is the bodhisattva’s dwelling i
+[476/633] ^5-6,^5-7,^5-8  (3 blk, 1056 src, 4314 payload) … 22.7s  When the stage of conduct through aspiration (*adhim
+[477/633] ^5-9,^5-10  (2 blk, 1130 src, 3696 payload) … 15.4s  In that regard, what is the bodhisattva’s dwelling i
+[478/633] ^5-11,^5-12,^5-13  (3 blk, 970 src, 3052 payload) … 18.2s  In that regard, what is the bodhisattvas’ dwelling i
+[479/633] ^5-14  (1 blk, 662 src, 4278 payload) … 10.5s  In that regard, for one dwelling in the stage of eng
+[480/633] ^5-15  (1 blk, 551 src, 3198 payload) … 25.2s  In that regard, it should be understood that for tho
+[481/633] ^5-16  (1 blk, 765 src, 3385 payload) … 18.2s  What are the characteristics of a bodhisattva who dw
+[482/633] ^5-17  (1 blk, 676 src, 3658 payload) … 18.0s  Regarding the welfare of sentient beings, he applies
+[483/633] ^5-18  (1 blk, 855 src, 3575 payload) … 29.0s  That itself is also described by him as follows:
+[484/633] ^5-19  (1 blk, 942 src, 4063 payload) … 20.5s  They do not correctly know the methods for disciplin
+[485/633] ^5-20  (1 blk, 1036 src, 4470 payload) … 12.6s  At times, they will be guided by this *vinaya* of th
+[486/633] ^5-21,^5-22  (2 blk, 1190 src, 4889 payload) … 26.1s  It should be understood that for a bodhisattva abidi
+[487/633] ^5-23  (1 blk, 1294 src, 3448 payload) … 21.3s  In that regard, what are the aspects of a bodhisattv
+[488/633] ^5-24  (1 blk, 2005 src, 3078 payload) … long block, 2 parts … 55.8s  In brief, the generation of the bodhicitta of a bodh
+[489/633] ^5-25  (1 blk, 358 src, 1431 payload) … 11.9s  I possess a vast manifestation of virtue that is fre
+[490/633] ^5-26  (1 blk, 860 src, 2812 payload) … 18.5s  In this way, a bodhisattva who has generated a mind 
+[491/633] ^5-27  (1 blk, 661 src, 3781 payload) … 16.9s  Thus, being free from all fears;
+[492/633] ^5-28  (1 blk, 1347 src, 3974 payload) … 24.7s  Fascicle Eighteen
+[493/633] ^5-29  (1 blk, 1507 src, 2580 payload) … long block, 2 parts … 42.5s  Thus, they will possess aspirational prayers for the
+[494/633] ^5-30  (1 blk, 589 src, 1662 payload) … 11.4s  Furthermore, one should thoroughly seek from the Bud
+[495/633] ^5-31  (1 blk, 768 src, 3375 payload) … 11.7s  By two causes for abiding in that state, many Buddha
+[496/633] ^5-32  (1 blk, 819 src, 3582 payload) … 9.5s  From those Tathāgatas, they also hear the Dharma, re
+[497/633] ^5-33  (1 blk, 423 src, 3358 payload) … 19.1s  One who abides in that state will, for the most part
+[498/633] ^5-34  (1 blk, 1278 src, 3478 payload) … 23.2s  If they so desire, they renounce their homes, wives,
+[499/633] ^5-35  (1 blk, 805 src, 1878 payload) … 21.6s  Thus, this dwelling of bodhisattvas in the stage of 
+[500/633] ^5-36  (1 blk, 1144 src, 4237 payload) … 36.6s  In that regard, what are the aspects of the bodhisat
+[501/633] ^5-37  (1 blk, 1025 src, 2098 payload) … 22.4s  By abiding in that higher ethical discipline, one is
+[502/633] ^5-38  (1 blk, 1089 src, 4592 payload) … 40.8s  One should understand that for those who abide in th
+[503/633] ^5-39  (1 blk, 340 src, 1413 payload) … 6.7s  The detailed explanation is as follows:
+[504/633] ^5-40  (1 blk, 1440 src, 3448 payload) … 30.9s  In that regard, what are the modes of the bodhisattv
+[505/633] ^5-41  (1 blk, 1076 src, 2149 payload) … 17.7s  A bodhisattva who dwells in the higher training of t
+[506/633] ^5-42  (1 blk, 1594 src, 2667 payload) … long block, 2 parts … 46.3s  Having seen [this], they apply great diligence and s
+[507/633] ^5-43,^5-44  (2 blk, 978 src, 2245 payload) … 27.5s  Having understood it thus, and relying upon that ver
+[508/633] ^5-45  (1 blk, 1040 src, 4594 payload) … 25.2s  From the vision of the Buddha up to the extensive pu
+[509/633] ^5-46  (1 blk, 398 src, 1471 payload) … 12.0s  The detailed explanation is as follows:
+[510/633] ^5-47  (1 blk, 1070 src, 3242 payload) … 31.9s  In that regard, what is the bodhisattvas’ dwelling i
+[511/633] ^5-48,^5-49  (2 blk, 1129 src, 2396 payload) … 22.0s  With respect to all aspects of the Bodhisattva’s vie
+[512/633] ^5-50  (1 blk, 1870 src, 4087 payload) … long block, 2 parts … 52.2s  From the vision of the Buddha onwards, the complete 
+[513/633] ^5-51  (1 blk, 581 src, 1654 payload) … 18.6s  In that regard, what is the second dwelling of bodhi
+[514/633] ^5-52  (1 blk, 1214 src, 3802 payload) … 20.7s  Abiding in that state, and desiring further distingu
+[515/633] ^5-53  (1 blk, 975 src, 2048 payload) … 20.2s  One should understand that the worldly scripts, trea
+[516/633] ^5-54  (1 blk, 325 src, 3633 payload) … 18.2s  All else is as before. In this regard, however, ther
+[517/633] ^5-55  (1 blk, 1245 src, 3097 payload) … 23.9s  For example, the light of the moon, the sun, and the
+[518/633] ^5-56  (1 blk, 1106 src, 2179 payload) … 36.8s  In that regard, what is the bodhisattvas’ dwelling i
+[519/633] ^5-57  (1 blk, 967 src, 2040 payload) … 19.9s  Fascicle Nineteen
+[520/633] ^5-58  (1 blk, 1077 src, 4501 payload) … 15.4s  Thus, one endowed with primordial wisdom (*jñāna*) a
+[521/633] ^5-59  (1 blk, 1487 src, 2560 payload) … 23.3s  The remainder is as before.
+[522/633] ^5-60  (1 blk, 1063 src, 2136 payload) … 17.9s  In that regard, what is the bodhisattvas’ dwelling i
+[523/633] ^5-61  (1 blk, 1723 src, 2796 payload) … long block, 2 parts … 23.2s  By being endowed with these, one will come to compre
+[524/633] ^5-62  (1 blk, 844 src, 1917 payload) … 15.4s  Having become thus, his higher resolve (*adhyāśaya*)
+[525/633] ^5-63  (1 blk, 1395 src, 4525 payload) … 36.5s  In that way, he realizes the seclusion of all action
+[526/633] ^5-64  (1 blk, 1925 src, 2998 payload) … long block, 2 parts … 54.4s  The remainder is as before. However, there is this s
+[527/633] ^5-65  (1 blk, 2301 src, 3374 payload) … long block, 2 parts … 41.0s  In that regard, what is the spontaneous abiding in t
+[528/633] ^5-66  (1 blk, 1266 src, 2339 payload) … 19.1s  The Tathāgata exhorts those who take great delight i
+[529/633] ^5-67  (1 blk, 1100 src, 2173 payload) … 20.3s  Having even abandoned the coarse perception of seein
+[530/633] ^5-68  (1 blk, 2041 src, 3114 payload) … long block, 2 parts … 61.1s  In that regard, what is the bodhisattvas’ abiding in
+[531/633] ^5-69  (1 blk, 957 src, 2030 payload) … 19.8s  In that regard, what is the supreme dwelling of the 
+[532/633] ^5-70,^5-71  (2 blk, 1022 src, 4759 payload) … 33.1s  The detailed exposition is as follows:
+[533/633] ^5-72  (1 blk, 775 src, 4412 payload) … 32.4s  Each of those stages is attained and accomplished th
+[534/633] ^5-73  (1 blk, 679 src, 3646 payload) … 22.9s  In this regard, an *asaṃkhyeya-kalpa* (incalculable 
+[535/633] ^5-74  (1 blk, 844 src, 3543 payload) … 29.9s  Through these twelve bodhisattva abidings, one aband
+[536/633] ^5-75  (1 blk, 522 src, 3881 payload) … 14.5s  The dysfunctional tendencies (*dausthulya*) concorda
+[537/633] ^5-76  (1 blk, 764 src, 3259 payload) … 21.5s  Regarding those thirteen abidings, their purificatio
+[538/633] ^5-77  (1 blk, 567 src, 3606 payload) … 17.4s  These thirteen stages should be understood as being 
+[539/633] ^5-78  (1 blk, 1177 src, 3691 payload) … 30.4s  These twelve abidings of a bodhisattva should be und
+[540/633] ^5-79,^5-80  (2 blk, 142 src, 1409 payload) … 3.8s  From the *Bodhisattvabhūmi*, the section on the Yoga
+[541/633] ^6-1  (1 blk, 297 src, 1823 payload) … 8.3s  Regarding all states of existence, the births of all
+[542/633] ^6-2  (1 blk, 1360 src, 3601 payload) … 22.9s  In that regard, what is the birth that perfectly pac
+[543/633] ^6-3  (1 blk, 887 src, 1960 payload) … 20.6s  What is birth that enters into harmony with an equal
+[544/633] ^6-4,^6-5,^6-6  (3 blk, 1120 src, 4663 payload) … 33.2s  In that regard, what is birth in greatness? Here, wh
+[545/633] ^6-7,^6-8  (2 blk, 663 src, 3802 payload) … 13.5s  Regarding the bodhisattvas of the past, future, and 
+[546/633] ^7-1,^7-2  (2 blk, 658 src, 4402 payload) … 26.1s  ! marker split failed; retrying 2 blocks singly
+    ^7-1 … 6.0s  Fascicle Twenty.
+    ^7-2 … 15.6s  In that regard, at the very moment a bodhisattva fir
+[547/633] ^7-3,^7-4  (2 blk, 1007 src, 4236 payload) … 23.3s  When he has become a master, he regards his parents,
+[548/633] ^7-5,^7-6  (2 blk, 1160 src, 4779 payload) … 16.3s  When a bodhisattva becomes a king, he governs the re
+[549/633] ^7-7  (1 blk, 515 src, 2971 payload) … 11.8s  When the time is right, one performs services and ho
+[550/633] ^7-8,^7-9  (2 blk, 1062 src, 3575 payload) … 34.5s  Even if they are afflicted by illness or dejection, 
+[551/633] ^7-10,^7-11,^7-12  (3 blk, 985 src, 4765 payload) … 20.8s  In that regard, those sentient beings who abide in a
+[552/633] ^7-13  (1 blk, 1566 src, 4937 payload) … long block, 2 parts … 40.4s  When sentient beings live in opposition to one anoth
+[553/633] ^7-14,^7-15  (2 blk, 645 src, 1912 payload) … 8.3s  In some cases, one should examine the individual (*p
+[554/633] ^8-1,^8-2  (2 blk, 994 src, 4006 payload) … 19.5s  One should understand that there are seven grounds (
+[555/633] ^8-3  (1 blk, 1307 src, 4044 payload) … 38.6s  Regarding this, when a bodhisattva passes from the s
+[556/633] ^8-4  (1 blk, 384 src, 1457 payload) … 6.2s  One should understand that the ten dharmas taught in
+[557/633] ^8-5  (1 blk, 1424 src, 3461 payload) … 36.0s  What are the ten?
+[558/633] ^8-6  (1 blk, 208 src, 1281 payload) … 7.4s  What is the sūtra that summarizes their meaning?
+[559/633] ^8-7,^8-8  (2 blk, 1125 src, 2978 payload) … 25.3s  A bodhisattva who has clear faith in awakening feels
+[560/633] ^9-1,^9-2  (2 blk, 1017 src, 2541 payload) … 29.0s  In brief, throughout all the bodhisattva grounds fro
+[561/633] ^9-3,^9-4  (2 blk, 1013 src, 4849 payload) … 19.8s  Furthermore, the perfection of skillful means (*upāy
+[562/633] ^9-5,^9-6,^9-7  (3 blk, 965 src, 4780 payload) … 18.4s  In this regard, these ten dharmas, beginning with ge
+[563/633] ^9-8  (1 blk, 595 src, 4013 payload) … 17.4s  What is the sequence of their arising?
+[564/633] ^9-9  (1 blk, 1078 src, 4653 payload) … 16.3s  What is the ripened fruit (*vipākaphala*) like?
+[565/633] ^9-10,^9-11,^9-12  (3 blk, 1044 src, 2311 payload) … 25.9s  In this regard, it should be understood that the bod
+[566/633] ^10-1  (1 blk, 492 src, 2913 payload) … 20.5s  In that regard, beginning with the abiding of the Ta
+[567/633] ^10-2  (1 blk, 1539 src, 4260 payload) … long block, 2 parts … 32.1s  What are the thirty-two marks of a great being (*mah
+[568/633] ^10-3  (1 blk, 1424 src, 2497 payload) … 21.4s  What are the eighty minor marks (*anuvyañjana*)?
+[569/633] ^10-4,^10-5  (2 blk, 758 src, 2025 payload) … 20.9s  Bodhisattvas attain [the marks] through karmic matur
+[570/633] ^10-6  (1 blk, 578 src, 3754 payload) … 7.6s  These major and minor marks are the results of the f
+[571/633] ^10-7  (1 blk, 1668 src, 4006 payload) … long block, 2 parts … 35.1s  It is just as it is taught in the *Nāmasaṃgīti-sūtra
+[572/633] ^10-8  (1 blk, 1495 src, 2568 payload) … 39.5s  By restraining one’s own body, speech, and mind;
+[573/633] ^10-9  (1 blk, 1173 src, 2246 payload) … 16.0s  By abandoning divisive speech that separates friends
+[574/633] ^10-10,^10-11  (2 blk, 592 src, 1859 payload) … 32.1s  It should be understood that all thirty-two marks of
+[575/633] ^10-12  (1 blk, 1599 src, 4235 payload) … long block, 2 parts … 40.3s  Through definitive penetration (*nirvedha*), the mar
+[576/633] ^10-13,^10-14  (2 blk, 787 src, 2054 payload) … 11.8s  In that regard, on the *gotrabhūmi* (the level of th
+[577/633] ^10-15  (1 blk, 1225 src, 4397 payload) … 31.2s  To summarize: a mass of merit equal to the merit of 
+[578/633] ^10-16,^10-17,^10-18,^10-19,^10-20  (5 blk, 1184 src, 2451 payload) … 41.4s  In brief, those virtuous qualities that bring about 
+[579/633] ^10-21,^10-22,^10-23  (3 blk, 955 src, 3935 payload) … 12.9s  In that regard, what is the complete purity of the m
+[580/633] ^10-24  (1 blk, 667 src, 3832 payload) … 12.4s  In that regard, whatever he has demonstrated, expres
+[581/633] ^10-25,^10-26  (2 blk, 1030 src, 3916 payload) … 24.8s  First, regarding the enumeration in sequential order
+[582/633] ^10-27,^10-28  (2 blk, 1108 src, 4856 payload) … 20.2s  Because he proclaims himself as being included among
+[583/633] ^10-29  (1 blk, 1277 src, 3177 payload) … 20.8s  Those actions that have been performed, accumulated,
+[584/633] ^10-30  (1 blk, 2016 src, 3089 payload) … long block, 2 parts … 60.3s  The four meditative concentrations (*dhyāna*), the e
+[585/633] ^10-31  (1 blk, 1086 src, 2159 payload) … 18.3s  Regarding the manner in which full maturation is per
+[586/633] ^10-32  (1 blk, 1003 src, 2076 payload) … 31.1s  Regarding the various classes of sentient beings, su
+[587/633] ^10-33  (1 blk, 835 src, 4399 payload) … 20.6s  "I am a commoner," or "This person is a commoner";
+[588/633] ^10-34,^10-35  (2 blk, 1153 src, 4378 payload) … 22.2s  In that regard, the "abodes of the gods" are called 
+[589/633] ^10-36  (1 blk, 1745 src, 4495 payload) … long block, 2 parts … 48.4s  The impairment of ethical discipline, together with 
+[590/633] ^10-37,^10-38,^10-39,^10-40  (4 blk, 1065 src, 2332 payload) … 36.8s  All aspects of the virtuous side should be understoo
+[591/633] ^10-41,^10-42  (2 blk, 636 src, 4252 payload) … 21.1s  One should understand the nature of these ten powers
+[592/633] ^10-43,^10-44,^10-45  (3 blk, 1100 src, 4344 payload) … 29.0s  Regarding that, what is their classification?
+[593/633] ^10-46  (1 blk, 1781 src, 3994 payload) … long block, 2 parts … 14.6s  If one asks which of these ten powers the Tathāgata 
+[594/633] ^10-47  (1 blk, 378 src, 1451 payload) … 7.3s  When the Tathāgatas see a beginner bodhisattva, one 
+[595/633] ^10-48  (1 blk, 1145 src, 3198 payload) … 19.9s  “Come here, son of noble family! Sit alone, without 
+[596/633] ^10-49  (1 blk, 521 src, 1594 payload) … 4.7s  Why is that? Because no one would ever apply the cog
+[597/633] ^10-50  (1 blk, 1052 src, 3452 payload) … 14.3s  In that way, when you apply correct mental attention
+[598/633] ^10-51,^10-52  (2 blk, 1026 src, 4678 payload) … 20.7s  “If you attend to the meditation on repulsiveness, d
+[599/633] ^10-53  (1 blk, 992 src, 3078 payload) … 20.1s  By the power of knowing the paths leading everywhere
+[600/633] ^10-54  (1 blk, 2174 src, 5630 payload) … long block, 2 parts … 34.0s  Regarding that, what is the sequence of these ten po
+[601/633] ^10-55  (1 blk, 34 src, 1107 payload) … 4.6s  This is the twenty-second and final fascicle.
+[602/633] ^10-56  (1 blk, 1381 src, 2606 payload) … 17.8s  Furthermore, in another enumeration: after the Tathā
+[603/633] ^10-57  (1 blk, 878 src, 1951 payload) … 16.2s  Furthermore, there is another sequence: immediately 
+[604/633] ^10-58  (1 blk, 932 src, 4189 payload) … 21.3s  Regarding that, if one asks what the distinction is 
+[605/633] ^10-59  (1 blk, 363 src, 3790 payload) … 11.1s  The differentiation of those very faculties into the
+[606/633] ^10-60  (1 blk, 863 src, 2834 payload) … 10.7s  Furthermore, that intention should be understood, in
+[607/633] ^10-61,^10-62  (2 blk, 831 src, 4259 payload) … 5.8s  The thorough comprehension of that very seed in its 
+[608/633] ^10-63  (1 blk, 1009 src, 4153 payload) … 11.3s  Recalling the past limit and knowing, exactly as it 
+[609/633] ^10-64  (1 blk, 618 src, 3968 payload) … 9.5s  The textual basis for the four fearlessnesses (*vaiś
+[610/633] ^10-65  (1 blk, 843 src, 3462 payload) … 12.6s  Regarding these four points, the Tathāgata makes a p
+[611/633] ^10-66  (1 blk, 752 src, 3767 payload) … 7.2s  In that regard, the Tathāgata’s attainment of perfec
+[612/633] ^10-67  (1 blk, 712 src, 3547 payload) … 9.9s  The textual basis for the three applications of mind
+[613/633] ^10-68,^10-69  (2 blk, 1037 src, 4159 payload) … 10.3s  The textual basis for the three ways in which the Ta
+[614/633] ^10-70,^10-71,^10-72  (3 blk, 977 src, 4630 payload) … 6.6s  In this regard, the Tathāgata’s diligent application
+[615/633] ^10-73  (1 blk, 503 src, 4040 payload) … 8.5s  In that regard, the Tathāgata’s knowledge of all phe
+[616/633] ^10-74  (1 blk, 835 src, 4467 payload) … 9.3s  In that regard, the major and minor marks are attain
+[617/633] ^10-75,^10-76  (2 blk, 1071 src, 4364 payload) … 9.9s  Having thus fully realized his intention, and having
+[618/633] ^10-77  (1 blk, 494 src, 3163 payload) … 6.4s  For example, just as a person with sight perceives f
+[619/633] ^10-78,^10-79  (2 blk, 933 src, 3464 payload) … 19.5s  A bodhisattva dwelling on the stage of ultimate prog
+[620/633] ^10-80,^10-81,^10-82,^10-83  (4 blk, 1195 src, 4687 payload) … 12.9s  In that regard, what are the deeds of a Buddha?
+[621/633] ^10-84,^10-85,^10-86,^10-87,^10-88,^10-89  (6 blk, 1023 src, 4512 payload) … 11.8s  To refute all the arguments of others and to establi
+[622/633] ^10-90,^10-91,^10-92  (3 blk, 1162 src, 3764 payload) … 9.9s  Having completely abandoned those teachings that are
+[623/633] ^10-93,^10-94,^10-95  (3 blk, 969 src, 3724 payload) … 8.2s  There are also those qualities of all Buddhas in eve
+[624/633] ^10-96  (1 blk, 1119 src, 4738 payload) … 14.6s  Within the world of gods and humans, whoever among g
+[625/633] ^10-97,^10-98  (2 blk, 168 src, 3951 payload) … 4.3s  From the final yogic station of the *Bodhisattvabhūm
+[626/633] ^11-1,^11-2  (2 blk, 1065 src, 2847 payload) … 16.7s  In this regard, the sequence of the bodhisattva stag
+[627/633] ^11-3,^11-4  (2 blk, 784 src, 2969 payload) … 16.8s  Having accumulated merit and primordial wisdom (*puṇ
+[628/633] ^11-5  (1 blk, 723 src, 3903 payload) … 8.9s  When the accumulations are fully perfected, one will
+[629/633] ^11-6,^11-7  (2 blk, 711 src, 3779 payload) … 10.6s  Thus, by means of the distinction of the qualities o
+[630/633] ^11-8  (1 blk, 706 src, 3738 payload) … 13.9s  Regarding the specific qualities of the benefits the
+[631/633] ^11-9,^11-10  (2 blk, 903 src, 4105 payload) … 10.5s  When one becomes a genuine bodhisattva, one knows al
+[632/633] ^11-11,^11-12,^11-13  (3 blk, 1115 src, 4598 payload) … 22.6s  Such names refer to the marks of a bodhisattva. By m
+[633/633] ^a-1  (1 blk, 145 src, 2943 payload) … 2.4s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDn_-en.md  (1074/1074 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDn_-en.jsonl
+calls  633 planned for 976 blocks; 976 blocks translated
+note   6 batch(es) fell back to one-block calls: ^1-121,^1-122; ^1-127,^1-128; ^1-149,^1-150; ^1-585,^1-586; ^4-1,^4-2,^4-3 …
+note   584 block(s) where the translation's line count differs from the source's (id: source→output): ^1-98: 1→34, ^1-101: 1→3, ^1-102: 1→5, ^1-103: 1→15, ^1-104: 1→3, ^1-105: 1→7, ^1-106: 1→3, ^1-109: 1→7, ^1-113: 1→7, ^1-114: 1→5 …
+
+===== 2026-12-19T21:42:53 --headings
+source     : 1-SOURCES/Text/As_3CDn_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 15 total, 15 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDn_-en.md  (0 heading(s) translated this run)

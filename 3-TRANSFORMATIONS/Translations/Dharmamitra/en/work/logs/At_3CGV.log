@@ -1,0 +1,37 @@
+
+===== 2026-12-19T21:44:48 blocks
+source     : 1-SOURCES/Text/At_3CGV.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 15 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2,^1-1  (3 blk, 927 src, 2114 payload) … 20.7s  In the language of India:
+[2/15] ^2-1  (1 blk, 527 src, 4001 payload) … 14.4s  Generate the bodhicitta for the sake of all sentient
+[3/15] ^2-2  (1 blk, 1304 src, 3931 payload) … 16.6s  The Yogin:
+[4/15] ^2-3  (1 blk, 1766 src, 2875 payload) … long block, 2 parts … 27.2s  Perform the stages of merit.
+[5/15] ^2-4  (1 blk, 669 src, 1778 payload) … 9.0s  Then, meditate on the stūpa as empty.
+[6/15] ^2-5,^2-6  (2 blk, 1191 src, 4307 payload) … 13.3s  Next, the sequence of recitation:
+[7/15] ^2-7  (1 blk, 1133 src, 3341 payload) … 17.0s  Having completed the preliminary retreat (*sevā*), t
+[8/15] ^2-8,^2-9,^2-10,^2-11,^2-12  (5 blk, 1111 src, 2414 payload) … 21.5s  Then, remaining in the western direction, direct you
+[9/15] ^2-13,^2-14,^2-15  (3 blk, 720 src, 4013 payload) … 7.6s  Through masses of light rays, the Vajradhara generat
+[10/15] ^2-16  (1 blk, 1347 src, 4501 payload) … 29.8s  Next is the sequence of the ritual activities:
+[11/15] ^2-17,^2-18  (2 blk, 1052 src, 2355 payload) … 27.4s  Then, during the sessions of the second [stage], hav
+[12/15] ^2-19,^2-20,^2-21  (3 blk, 1192 src, 4220 payload) … 27.6s  Then, having become weary of that visualization, one
+[13/15] ^3-1  (1 blk, 326 src, 3528 payload) … 8.0s  Regarding the concluding meaning: Based upon what wa
+[14/15] ^a-1  (1 blk, 62 src, 3612 payload) … 2.2s  This concludes the work composed by the great master
+[15/15] ^a-2  (1 blk, 368 src, 2501 payload) … 11.5s  Translated by the Indian preceptor Dīpaṃkaraśrījñāna
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGV-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGV-en.jsonl
+calls  15 planned for 27 blocks; 27 blocks translated
+note   17 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→9, ^1-1: 1→6, ^2-1: 1→5, ^2-2: 1→11, ^2-3: 1→32, ^2-4: 1→13, ^2-5: 1→12, ^2-6: 1→8, ^2-7: 1→11, ^2-9: 5→1 …
+
+===== 2026-12-19T21:49:02 --headings
+source     : 1-SOURCES/Text/At_3CGV.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 8.2s  The Sadhana of the Great Yakṣa General Vajrapāṇi Nīl
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGV-en.md  (8 heading(s) translated this run)

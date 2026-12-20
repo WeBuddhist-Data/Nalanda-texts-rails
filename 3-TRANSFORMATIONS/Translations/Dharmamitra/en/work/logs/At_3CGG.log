@@ -1,0 +1,25 @@
+
+===== 2026-12-19T21:41:51 blocks
+source     : 1-SOURCES/Text/At_3CGG.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 3 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1113 src, 2240 payload) … 18.0s  Then, having bathed and donned clean garments,
+[2/3] ^1-11  (1 blk, 151 src, 2309 payload) … 4.2s  Confessing misdeeds, rejoicing in merit,
+[3/3] ^a-1  (1 blk, 600 src, 2922 payload) … 25.2s  Composed by Dīpaṃkaraśrījñāna, this is complete.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGG-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGG-en.jsonl
+calls  3 planned for 12 blocks; 12 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 5→4, ^a-1: 1→3
+
+===== 2026-12-19T21:42:38 --headings
+source     : 1-SOURCES/Text/At_3CGG.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 2.2s  The Ritual for Casting Five *tsatsa*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGG-en.md  (4 heading(s) translated this run)

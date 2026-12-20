@@ -1,0 +1,25 @@
+
+===== 2026-12-20T00:41:30 blocks
+source     : 1-SOURCES/Text/Na_3CAB.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 4 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 34 src, 973 payload) … 1.1s  Homage to the Vajra Holder!
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 601 src, 1980 payload) … 3.7s  Through the terrifying sound of clapping hands,
+[3/4] ^2-1,^2-2  (2 blk, 230 src, 3225 payload) … 5.2s  Regarding the wrathful activity of forceful sorcery 
+[4/4] ^a-1  (1 blk, 43 src, 2550 payload) … 1.0s  This concludes the work composed by the venerable Nā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAB-en.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAB-en.jsonl
+calls  4 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-20T00:41:42 --headings
+source     : 1-SOURCES/Text/Na_3CAB.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.9s  The Ritual Collection for Vajra Purification
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAB-en.md  (6 heading(s) translated this run)

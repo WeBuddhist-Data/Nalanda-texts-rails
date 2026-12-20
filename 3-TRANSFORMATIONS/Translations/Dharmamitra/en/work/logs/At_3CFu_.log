@@ -1,0 +1,32 @@
+
+===== 2026-12-19T17:41:38 blocks
+source     : 1-SOURCES/Text/At_3CFu_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 28 total, 0 already in ledger, 28 to do
+batching   : 9 calls for 28 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 158 src, 1317 payload) … 11.4s  In the language of India:
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 980 src, 2733 payload) … 18.3s  To him whose mind is governed by compassion,
+[3/9] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1083 src, 4008 payload) … 19.6s  Through the complete transformation of that, one ari
+[4/9] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (8 blk, 1146 src, 3852 payload) … 37.1s  Then, if one wishes to engage in the radiation [of l
+[5/9] ^1-19  (1 blk, 120 src, 2816 payload) … 14.2s  Then, imagine that they are satisfied and attain the
+[6/9] ^2-1,^2-2,^2-3  (3 blk, 226 src, 2933 payload) … 9.8s  When partaking of food, purify the meal just as befo
+[7/9] ^3-1  (1 blk, 146 src, 2022 payload) … 10.4s  At the time of sleep, within the seed-syllable at on
+[8/9] ^4-1,^4-2  (2 blk, 218 src, 2425 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.2s  Having risen in the morning, as before,
+[9/9] ^a-1  (1 blk, 92 src, 2239 payload) … 2.1s  The Sādhana of Lokanātha, composed by the great mast
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFu_-en.md  (28/28 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFu_-en.jsonl
+calls  9 planned for 28 blocks; 28 blocks translated
+note   11 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→3, ^1-3: 1→4, ^1-4: 1→3, ^1-5: 1→4, ^1-9: 1→4, ^1-11: 1→3, ^1-15: 1→3, ^1-18: 1→9, ^1-19: 1→2 …
+
+===== 2026-12-19T17:45:19 --headings
+source     : 1-SOURCES/Text/At_3CFu_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 2.7s  The Noble Sādhana of Avalokiteśvara, Lord of the Wor
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFu_-en.md  (8 heading(s) translated this run)

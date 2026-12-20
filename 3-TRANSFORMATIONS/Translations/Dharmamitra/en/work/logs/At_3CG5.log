@@ -1,0 +1,40 @@
+
+===== 2026-12-19T17:46:22 blocks
+source     : 1-SOURCES/Text/At_3CG5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 89 total, 0 already in ledger, 89 to do
+batching   : 18 calls for 89 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 208 src, 1345 payload) … 11.6s  In the language of India:
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1100 src, 2898 payload) … 43.3s  To the Guru, the support of body, speech, and mind,
+[3/18] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1035 src, 3696 payload) … 28.4s  As for those planets and constellations,
+[4/18] ^1-13,^1-14,^1-15  (3 blk, 530 src, 3563 payload) … 12.3s  Regarding whether consecration is necessary or unnec
+[5/18] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 997 src, 3872 payload) … 22.7s  Regarding the divisions, etymologies, faults, and vi
+[6/18] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (7 blk, 1161 src, 4215 payload) … 29.4s  Regarding the qualities, the *Root Tantra* states:
+[7/18] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (6 blk, 1069 src, 3704 payload) … 15.2s  To a qualified Guru,
+[8/18] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25  (6 blk, 1179 src, 4292 payload) … 32.4s  Then, the preparatory rite for the consecration (*pr
+[9/18] ^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (7 blk, 1114 src, 4219 payload) … 33.9s  With cleansing agents such as *sugpa* and *nyeshingp
+[10/18] ^2-33,^2-34,^2-35,^2-36  (4 blk, 1158 src, 4020 payload) … 32.0s  These are the general consecrations.
+[11/18] ^2-37,^2-38,^2-39,^2-40,^2-41  (5 blk, 963 src, 3866 payload) … 24.6s  Regarding the robes for the *nirmāṇakāya*:
+[12/18] ^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48  (7 blk, 1056 src, 3964 payload) … 30.3s  Following this, for the purpose of the formal enthro
+[13/18] ^2-49,^2-50,^2-51,^2-52,^2-53,^2-54,^2-55  (7 blk, 1168 src, 4062 payload) … 18.0s  Regarding the artisans, assistants, and so forth who
+[14/18] ^2-56,^2-57,^2-58,^2-59,^2-60  (5 blk, 1125 src, 3666 payload) … 35.4s  Having prepared an expansive hearth in the southern 
+[15/18] ^2-61,^2-62,^2-63,^2-64,^2-65  (5 blk, 1106 src, 4341 payload) … 19.9s  By the light from the seed-syllable at the heart,
+[16/18] ^2-66,^2-67,^2-68,^2-69,^2-70  (5 blk, 710 src, 4296 payload) … 19.4s  If the patron sees the maṇḍala, [they are] the deity
+[17/18] ^a-1  (1 blk, 86 src, 2447 payload) … 19.0s  The *Consecration of Body, Speech, and Mind*, compos
+[18/18] ^a-2  (1 blk, 108 src, 2179 payload) … 2.9s  The Indian preceptor Dīpaṃkara and the translator Gy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG5-en.md  (89/89 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CG5-en.jsonl
+calls  18 planned for 89 blocks; 89 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 8→9, ^1-10: 10→9, ^2-7: 8→9, ^2-16: 9→10, ^2-24: 11→9, ^2-25: 3→4, ^2-51: 7→6, ^2-53: 7→6
+
+===== 2026-12-19T17:53:33 --headings
+source     : 1-SOURCES/Text/At_3CG5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 2.6s  The Consecration of Body, Speech, and Mind
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CG5-en.md  (7 heading(s) translated this run)

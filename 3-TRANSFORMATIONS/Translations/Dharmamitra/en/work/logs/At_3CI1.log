@@ -1,0 +1,27 @@
+
+===== 2026-12-19T19:00:31 blocks
+source     : 1-SOURCES/Text/At_3CI1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1034 payload) … 3.2s  Homage to the glorious Vajravidāraṇa!
+[2/5] ^1-1  (1 blk, 894 src, 2150 payload) … 12.3s  A practitioner endowed with the samaya who wishes to
+[3/5] ^1-2,^1-3  (2 blk, 886 src, 4655 payload) … 19.0s  Then, having performed the ritual rinsing (*upaspṛśa
+[4/5] ^1-4,^1-5,^1-6  (3 blk, 465 src, 4090 payload) … 12.2s  Then, four practitioners endowed with the samaya sho
+[5/5] ^a-1  (1 blk, 102 src, 2696 payload) … 3.1s  The *Empowerment in the Mandala of the Father and Mo
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI1-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CI1-en.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→6, ^1-2: 1→5, ^1-3: 1→5
+
+===== 2026-12-19T19:01:21 --headings
+source     : 1-SOURCES/Text/At_3CI1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 11.5s  The Empowerment in the Mandala of the Father and Mot
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI1-en.md  (5 heading(s) translated this run)

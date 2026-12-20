@@ -1,0 +1,25 @@
+
+===== 2026-12-19T21:31:41 blocks
+source     : 1-SOURCES/Text/At_3CFw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 3 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 152 src, 1291 payload) … 5.5s  In the language of India:
+[2/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1115 src, 2854 payload) … 22.9s  Homage to the Great Seal (*Mahāmudrā*), the purity o
+[3/3] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 933 src, 4195 payload) … 24.5s  From the radiation of the seed-syllable at the heart
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFw_-en.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFw_-en.jsonl
+calls  3 planned for 15 blocks; 15 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T21:32:34 --headings
+source     : 1-SOURCES/Text/At_3CFw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 8.1s  The Sādhana of Karmavajrī Gaurī
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFw_-en.md  (3 heading(s) translated this run)

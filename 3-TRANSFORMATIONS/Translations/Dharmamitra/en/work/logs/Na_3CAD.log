@@ -1,0 +1,55 @@
+
+===== 2026-12-20T01:34:38 blocks
+source     : 1-SOURCES/Text/Na_3CAD.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 90 total, 0 already in ledger, 90 to do
+batching   : 18 calls for 90 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 134 src, 1278 payload) … 13.1s  In the language of India:
+[2/18] ^1-1,^1-2,^1-3  (3 blk, 425 src, 2098 payload) … 5.3s  Having prostrated with devotion to the glorious Vajr
+[3/18] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1060 src, 3552 payload) … 18.8s  Once the approach retreat (*sevā*) is thus completed
+[4/18] ^2-5,^2-6,^2-7  (3 blk, 881 src, 3697 payload) … 10.1s  Following that, regarding the seizing of the site (*
+[5/18] ^2-8  (1 blk, 325 src, 3893 payload) … 10.1s  Then, having generated oneself as the deity, one sho
+[6/18] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1164 src, 4997 payload) … 11.5s  The Ritual for Supplicating the Deity
+[7/18] ^3-11,^3-12,^3-13,^3-14,^3-15  (5 blk, 1028 src, 3511 payload) … 9.7s  From the center of an expanse of blazing masses of k
+[8/18] ^3-16,^3-17,^3-18  (3 blk, 935 src, 4145 payload) … 10.6s  "Having heard the command of Vajrapāṇi, depart immed
+[9/18] ^4-1,^4-2,^4-3  (3 blk, 605 src, 4364 payload) … 7.0s  Then, smear [the site] with the fivefold [substances
+[10/18] ^5-1,^5-2  (2 blk, 626 src, 3619 payload) … 5.8s  Then, having thoroughly washed the two vases, tie th
+[11/18] ^6-1,^6-2,^6-3,^6-4  (4 blk, 1026 src, 4147 payload) … 11.7s  Then, having offered the *torma* according to the ri
+[12/18] ^6-5,^6-6,^6-7,^6-8,^6-9  (5 blk, 867 src, 4188 payload) … 13.8s  ! marker split failed; retrying 5 blocks singly
+    ^6-5 … 2.3s  Then, having generated [the disciple] as the deity, 
+    ^6-6 … 1.8s  Only once in a great while,
+    ^6-7 … 2.7s  For many tens of millions of eons,
+    ^6-8 … 8.9s  Furthermore, this supreme path of the Mahāyāna
+    ^6-9 … 3.0s  Having thus performed the preparatory consecration (
+[13/18] ^7-1,^7-2,^7-3  (3 blk, 911 src, 3619 payload) … 9.0s  Next, the colors are to be applied. Having consecrat
+[14/18] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (9 blk, 1107 src, 4013 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.8s  Then, having performed the fire offering (*homavidhi
+[15/18] ^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17,^8-18  (9 blk, 1127 src, 3029 payload) … 15.0s  I am Vajrapāṇi.
+[16/18] ^8-19,^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28  (10 blk, 1095 src, 3333 payload) … 18.2s  The great vajra empowerment,
+[17/18] ^8-29,^8-30,^8-31,^8-32,^8-33,^8-34,^8-35  (7 blk, 1048 src, 3309 payload) … 20.2s  ! marker split failed; retrying 7 blocks singly
+    ^8-29 … 5.2s  Having placed the disciple upon that,
+    ^8-30 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.7s  Then, confer the empowerment with the vase water:
+    ^8-31 … 1.5s  Bestowing the vajra samaya:
+    ^8-32 … 3.4s  Vajrasattva, the Great Joy,
+    ^8-33 … 6.7s  Great Being, Bhagavān!
+    ^8-34 … 3.9s  The seal of the non-duality of method and wisdom,
+    ^8-35 … 5.7s  Oṃ kāyamudrā abhiṣiñcami.
+[18/18] ^8-36,^8-37,^8-38,^8-39,^8-40,^8-41,^8-42  (7 blk, 1130 src, 3752 payload) … 19.4s  In this regard, the permission of the deity is grant
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAD-en.md  (90/90 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAD-en.jsonl
+calls  18 planned for 90 blocks; 90 blocks translated
+note   2 batch(es) fell back to one-block calls: ^6-5,^6-6,^6-7,^6-8,^6-9; ^8-29,^8-30,^8-31,^8-32,^8-33,^8-34,^8-35
+note   25 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-1: 1→3, ^2-8: 1→3, ^3-13: 4→3, ^3-17: 1→8, ^4-1: 1→3, ^5-1: 1→3, ^6-1: 1→3, ^6-3: 9→8, ^6-5: 1→4 …
+
+===== 2026-12-20T01:42:19 --headings
+source     : 1-SOURCES/Text/Na_3CAD.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 12.0s  The Ritual Manual for the Maṇḍala of Vajrapāṇi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAD-en.md  (10 heading(s) translated this run)

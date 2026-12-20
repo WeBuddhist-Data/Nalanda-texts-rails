@@ -1,0 +1,27 @@
+
+===== 2026-12-19T16:55:57 blocks
+source     : 1-SOURCES/Text/Ar_3CC9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 4 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 136 src, 1294 payload) … 3.2s  In the language of India: *Mahākālasādhana*
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1136 src, 2819 payload) … 24.3s  I shall here explain the ritual
+[3/4] ^1-8,^1-9,^1-10  (3 blk, 267 src, 3135 payload) … 9.2s  At the times when engaging in the activity,
+[4/4] ^a-1  (1 blk, 92 src, 1985 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.8s  This concludes the Secret Sadhana of the Glorious Kā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC9-en.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CC9-en.jsonl
+calls  4 planned for 13 blocks; 13 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-6: 5→12, ^1-10: 2→3
+
+===== 2026-12-19T16:58:13 --headings
+source     : 1-SOURCES/Text/Ar_3CC9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 12.9s  The Secret Sadhana of Glorious Kākāsyā, entitled “Th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC9-en.md  (5 heading(s) translated this run)

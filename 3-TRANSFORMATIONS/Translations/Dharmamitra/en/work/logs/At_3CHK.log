@@ -1,0 +1,748 @@
+
+===== 2026-12-19T22:06:05 blocks
+source     : 1-SOURCES/Text/At_3CHK.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1575 total, 0 already in ledger, 1575 to do
+batching   : 657 calls for 1575 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/657] ^I-1,^I-2  (2 blk, 131 src, 1261 payload) … 6.4s  In the language of India:
+[2/657] ^1-1,^1-2,^1-3  (3 blk, 1192 src, 2858 payload) … 17.2s  Homage to all Buddhas and Bodhisattvas.
+[3/657] ^1-4  (1 blk, 642 src, 3309 payload) … 30.3s  The Tathāgata has no secrets when teaching the Dharm
+[4/657] ^1-5,^1-6  (2 blk, 737 src, 3511 payload) … 25.9s  The setting was in Śrāvastī. At that time, the monks
+[5/657] ^1-7,^1-8,^1-9  (3 blk, 1071 src, 3999 payload) … 31.0s  After descending [from their seats], they asked, "Wh
+[6/657] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (7 blk, 1138 src, 3823 payload) … 31.0s  Regarding the teaching on the gift of one who has go
+[7/657] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (7 blk, 1161 src, 3780 payload) … 29.6s  The person who does not apply themselves speaks much
+[8/657] ^1-24,^1-25,^1-26,^1-27  (4 blk, 1010 src, 3772 payload) … 27.1s  With a pure intention and striving for awakening,
+[9/657] ^1-28,^1-29,^1-30  (3 blk, 996 src, 4559 payload) … 23.9s  The Blessed One said: “One should give gifts of fait
+[10/657] ^1-31,^1-32  (2 blk, 467 src, 4130 payload) … 8.2s  Also, from the *Ratnamegha-sūtra*:
+[11/657] ^1-33,^1-34  (2 blk, 1162 src, 4218 payload) … 19.0s  Also, from the *Satyalakṣaṇasūtra*:
+[12/657] ^1-35,^1-36  (2 blk, 649 src, 2699 payload) … 14.2s  “Śāriputra, the Tathāgata has not permitted the givi
+[13/657] ^1-37  (1 blk, 982 src, 4426 payload) … 17.6s  Also, from the *Sūryagarbha-sūtra*:
+[14/657] ^1-38  (1 blk, 492 src, 3783 payload) … 15.6s  None of my śrāvakas shall give to householders any f
+[15/657] ^1-39  (1 blk, 733 src, 3067 payload) … 17.2s  Also, from the *Ugraparipṛcchā-sūtra*:
+[16/657] ^1-40  (1 blk, 1285 src, 4042 payload) … 19.3s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[17/657] ^1-41,^1-42  (2 blk, 1061 src, 2307 payload) … 15.4s  Maitreya, suppose someone were to fill this great tr
+[18/657] ^1-43  (1 blk, 987 src, 2934 payload) … 21.0s  Śāriputra, to what extent is there application (*pra
+[19/657] ^1-44,^1-45  (2 blk, 848 src, 4297 payload) … 16.8s  Those who are liberated from the three lower realms—
+[20/657] ^1-46,^1-47  (2 blk, 686 src, 4002 payload) … 12.0s  Also, from the *Sūtra Requested by Upāli*:
+[21/657] ^1-48,^1-49  (2 blk, 949 src, 4628 payload) … 14.5s  “Śāriputra, a bodhisattva mahāsattva who has attaine
+[22/657] ^2-1  (1 blk, 941 src, 4378 payload) … 15.0s  Regarding the teaching on the intention behind being
+[23/657] ^2-2  (1 blk, 871 src, 4155 payload) … 18.2s  “Śāriputra, it is like this: Suppose a hungry dog, h
+[24/657] ^2-3  (1 blk, 1027 src, 4052 payload) … 19.9s  The Buddha said:
+[25/657] ^2-4,^2-5,^2-6,^2-7  (4 blk, 1144 src, 4815 payload) … 27.1s  If those householders have promised him alms-bowls,
+[26/657] ^2-8,^2-9,^2-10,^2-11  (4 blk, 627 src, 3569 payload) … 8.6s  Also, from the *Prajñāpāramitā-sūtra*:
+[27/657] ^2-12  (1 blk, 935 src, 2746 payload) … 8.8s  In the *Sūtra of Exhorting the Superior Intention* (
+[28/657] ^2-13,^2-14  (2 blk, 816 src, 4413 payload) … 30.6s  Due to that obscuration of non-virtuous karma, you w
+[29/657] ^2-15,^2-16  (2 blk, 1074 src, 4300 payload) … 37.8s  "Because of that, after you pass away from here, dur
+[30/657] ^2-17  (1 blk, 442 src, 2634 payload) … 7.7s  Maitreya, in the future, during the final five-hundr
+[31/657] ^2-18  (1 blk, 769 src, 3988 payload) … 35.4s  Maitreya, likewise, in the future, during the final 
+[32/657] ^2-19  (1 blk, 697 src, 3483 payload) … 6.5s  "If you wish to rely upon me, do not rely upon such-
+[33/657] ^2-20  (1 blk, 886 src, 3565 payload) … 9.6s  Maitreya, behold how far these things will become un
+[34/657] ^2-21,^2-22,^2-23,^2-24,^2-25,^2-26  (6 blk, 1049 src, 4361 payload) … 18.3s  Also, from the *Sāgaramati-paripṛcchā-sūtra*:
+[35/657] ^2-27,^2-28,^2-29,^2-30,^2-31,^2-32,^2-33  (7 blk, 1075 src, 3558 payload) … 12.7s  When that Dharma-preacher, Smṛtimat, arrived,
+[36/657] ^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40  (7 blk, 1134 src, 3595 payload) … 20.6s  Throughout their successive lives, those sentient be
+[37/657] ^2-41,^2-42,^2-43,^2-44,^2-45,^2-46  (6 blk, 953 src, 3662 payload) … 14.3s  Whoever does not wish to train themselves,
+[38/657] ^3-1  (1 blk, 103 src, 2590 payload) … 10.5s  Regarding the teaching on the intention behind criti
+[39/657] ^3-2  (1 blk, 1094 src, 3502 payload) … 9.3s  Regarding the hypocrite who dwells in the forest:
+[40/657] ^3-3,^3-4,^3-5  (3 blk, 993 src, 2239 payload) … 13.8s  Also, from the *Sāgaramatiparipṛcchā-sūtra*:
+[41/657] ^3-6  (1 blk, 811 src, 4078 payload) … 6.1s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[42/657] ^3-7  (1 blk, 1293 src, 4693 payload) … 13.5s  “Kāśyapa, suppose there were a man who was fierce,
+[43/657] ^3-8,^3-9  (2 blk, 488 src, 1734 payload) … 7.8s  Then the Elder Mahākāśyapa addressed the Blessed One
+[44/657] ^3-10  (1 blk, 1328 src, 3582 payload) … 15.7s  “Kāśyapa, suppose there were a man who was extremely
+[45/657] ^3-11  (1 blk, 1020 src, 2072 payload) … 16.7s  Kāśyapa, let alone all the material resources and en
+[46/657] ^3-12  (1 blk, 475 src, 3656 payload) … 4.1s  The Blessed One said:
+[47/657] ^3-13  (1 blk, 2205 src, 4322 payload) … long block, 2 parts … 23.3s  Kāśyapa, let alone all the enjoyments and resources 
+[48/657] ^3-14,^3-15,^3-16  (3 blk, 931 src, 2177 payload) … 10.3s  Kāśyapa, these four are the sinful desires of those 
+[49/657] ^3-17  (1 blk, 1035 src, 4319 payload) … 16.7s  Kāśyapa, for the sake of those śramaṇas and brahmins
+[50/657] ^3-18,^3-19,^3-20,^3-21,^3-22,^3-23  (6 blk, 1141 src, 4796 payload) … 13.8s  Kāśyapa, it is said that if a foolish person, driven
+[51/657] ^3-24,^3-25,^3-26,^3-27,^3-28  (5 blk, 657 src, 2905 payload) … 12.4s  Through the ripening of that karma,
+[52/657] ^3-29,^3-30  (2 blk, 935 src, 3307 payload) … 14.0s  In that regard, what is physical hypocrisy (*kāya-ku
+[53/657] ^3-31,^3-32,^3-33  (3 blk, 1033 src, 4658 payload) … 14.2s  "I am endowed with ethical discipline and possess vi
+[54/657] ^3-34,^3-35,^3-36  (3 blk, 621 src, 4248 payload) … 10.0s  ! marker split failed; retrying 3 blocks singly
+    ^3-34 … 15.1s  Thinking in their minds, "May I become possessed of 
+    ^3-35 … 4.6s  Even the gods, nāgas, and those possessed of asuras,
+    ^3-36 … 11.7s  Kāśyapa, it is said: "In that way, by means of such 
+[55/657] ^3-37  (1 blk, 1067 src, 3676 payload) … 21.1s  Also, from the *Sūtra Requested by the Nāga King Sāg
+[56/657] ^3-38  (1 blk, 416 src, 3902 payload) … 8.7s  “Friends, I shall teach the Dharma for the purpose o
+[57/657] ^4-1,^4-2  (2 blk, 1069 src, 3342 payload) … 27.9s  Regarding the teaching on the intent behind attribut
+[58/657] ^4-3,^4-4  (2 blk, 1025 src, 4704 payload) … 24.1s  They also obtained robes, almsfood, bedding, medicin
+[59/657] ^4-5,^4-6  (2 blk, 1180 src, 4880 payload) … 29.2s  Furthermore, Kāśyapa, because that bhikṣu Suprāpta s
+[60/657] ^4-7,^4-8,^4-9,^4-10  (4 blk, 1085 src, 3351 payload) … 20.7s  Kāśyapa, if you should think that the monk Vighuṣṭar
+[61/657] ^4-11  (1 blk, 447 src, 3363 payload) … 14.6s  Also, from the *Sūtra Teaching the Non-Arising of Al
+[62/657] ^4-12  (1 blk, 1065 src, 4368 payload) … 14.2s  Noble son, in the past, beyond incalculable, utterly
+[63/657] ^4-13  (1 blk, 999 src, 4410 payload) … 20.6s  The second assembly consisted of seven hundred thous
+[64/657] ^4-14,^4-15  (2 blk, 811 src, 4463 payload) … 8.2s  In that world-system called *Suvarṇavarṇaprabhāsvara
+[65/657] ^4-16,^4-17  (2 blk, 1197 src, 4399 payload) … 10.7s  At that time, there was a monk named Cāritramati. He
+[66/657] ^4-18,^4-19,^4-20  (3 blk, 1135 src, 3040 payload) … 10.3s  Noble son, then the Dharma-preacher Viśuddhacāritra,
+[67/657] ^4-21  (1 blk, 710 src, 3467 payload) … 23.5s  "Noble son, then Viśuddhacāritra’s retinue did not h
+[68/657] ^4-22  (1 blk, 652 src, 3267 payload) … 12.9s  "Noble son, then, after those three months had passe
+[69/657] ^4-23,^4-24  (2 blk, 991 src, 3645 payload) … 15.8s  "Noble son, then at another time, the bhikṣu Cāritra
+[70/657] ^4-25,^4-26,^4-27  (3 blk, 1185 src, 4698 payload) … 23.9s  Noble son, if you think that at that time, on that o
+[71/657] ^4-28,^4-29  (2 blk, 651 src, 3601 payload) … 14.6s  Noble son, if some bodhisattva were to establish eve
+[72/657] ^4-30  (1 blk, 772 src, 4258 payload) … 7.5s  Also, from the *Sūtra on Abandoning the Buddha*:
+[73/657] ^4-31,^4-32  (2 blk, 830 src, 4271 payload) … 27.4s  Noble son, at that time, a Dharma teacher named Prat
+[74/657] ^4-33,^4-34  (2 blk, 1085 src, 4411 payload) … 28.7s  Then, those sons of householders reproached that bhi
+[75/657] ^4-35,^4-36  (2 blk, 1018 src, 3763 payload) … 23.9s  Why is that? Because whoever slanders a teacher of t
+[76/657] ^4-37,^4-38  (2 blk, 1069 src, 4775 payload) … 19.1s  Noble son, it is like this: For example, since all *
+[77/657] ^4-39  (1 blk, 909 src, 4506 payload) … 10.9s  Also, from the *Sarvavaidalyasaṃgraha-sūtra*:
+[78/657] ^4-40,^4-41  (2 blk, 819 src, 4130 payload) … 19.4s  In eighty thousand cities, he gladdened sentient bei
+[79/657] ^4-42  (1 blk, 987 src, 3934 payload) … 13.6s  Then, that monk Dharma taught the Dharma in a single
+[80/657] ^4-43,^4-44  (2 blk, 793 src, 4244 payload) … 18.2s  Then, the monk Dharmika met his death. Having died, 
+[81/657] ^4-45,^4-46,^4-47  (3 blk, 1170 src, 4308 payload) … 19.4s  Ajita, if you think that the one who was the monk na
+[82/657] ^4-48,^4-49  (2 blk, 829 src, 3823 payload) … 18.0s  Then the Blessed One, knowing [their thoughts] even 
+[83/657] ^4-50  (1 blk, 719 src, 3765 payload) … 12.5s  "Noble sons, therefore, when bodhisattvas see a bodh
+[84/657] ^4-51  (1 blk, 748 src, 3363 payload) … 10.0s  "Noble sons, in the future, in the final five-hundre
+[85/657] ^4-52,^4-53  (2 blk, 1115 src, 4053 payload) … 23.8s  Maitreya, when I was practicing for the sake of awak
+[86/657] ^4-54,^4-55  (2 blk, 849 src, 3626 payload) … 11.4s  Why is that? Those who disparage a teacher of the Dh
+[87/657] ^4-56  (1 blk, 612 src, 3661 payload) … 15.9s  Ajita, for those who abide in the perception of sent
+[88/657] ^4-57  (1 blk, 961 src, 3425 payload) … 6.5s  Also, from the *Sūtra Teaching the Non-Arising of Al
+[89/657] ^4-58,^4-59,^4-60,^4-61  (4 blk, 1170 src, 4581 payload) … 25.0s  Beyond hundreds of thousands of millions of world sy
+[90/657] ^4-62,^4-63,^4-64,^4-65  (4 blk, 961 src, 3525 payload) … 19.1s  Whoever destroys all the stūpas
+[91/657] ^4-66,^4-67,^4-68  (3 blk, 967 src, 4236 payload) … 20.1s  If one says, "The Dharma teacher possesses eloquence
+[92/657] ^4-69,^4-70  (2 blk, 1022 src, 4357 payload) … 17.4s  If one has faith in some points of the meaning but l
+[93/657] ^4-71,^4-72,^4-73  (3 blk, 955 src, 4717 payload) … 10.5s  “Bhagavān, if someone, under the influence of a spir
+[94/657] ^4-74  (1 blk, 958 src, 4370 payload) … 12.8s  Śāradvatīputra, for that reason, you should understa
+[95/657] ^4-75,^4-76  (2 blk, 909 src, 4220 payload) … 8.3s  Furthermore, those four monks together with their re
+[96/657] ^4-77,^4-78  (2 blk, 1129 src, 4565 payload) … 9.1s  Śāradvatīputra, in that regard, the monk named Ādāna
+[97/657] ^4-79  (1 blk, 1010 src, 2741 payload) … 10.3s  Śāradvatīputra, in that way, those who are household
+[98/657] ^4-80  (1 blk, 883 src, 4272 payload) … 6.7s  Śāradvatīputra, by this enumeration, those household
+[99/657] ^4-81,^4-82  (2 blk, 1152 src, 4314 payload) … 11.7s  Śāradvatīputra, by this enumeration, those sixty-fou
+[100/657] ^4-83  (1 blk, 1875 src, 4685 payload) … long block, 2 parts … 37.5s  They will go from one great hell to another great he
+[101/657] ^4-84  (1 blk, 1132 src, 2184 payload) … 25.8s  To the south,
+[102/657] ^4-85  (1 blk, 919 src, 1971 payload) … 19.0s  [Subhūti] asked:
+[103/657] ^4-86  (1 blk, 667 src, 3628 payload) … 5.5s  Also, from the *Lalitavistara Sūtra*:
+[104/657] ^4-87,^4-88  (2 blk, 1113 src, 3803 payload) … 10.0s  ! marker split failed; retrying 2 blocks singly
+    ^4-87 … 24.0s  He asked:
+    ^4-88 … 18.0s  The Blessed One said:
+[105/657] ^4-89,^4-90  (2 blk, 1001 src, 4606 payload) … 31.2s  Also, from the *Buddha-piṭaka-sūtra*:
+[106/657] ^4-91  (1 blk, 211 src, 3643 payload) … 3.6s  “Śāradvatīputra, you should have faith; you must com
+[107/657] ^4-92  (1 blk, 1034 src, 3613 payload) … 26.1s  Also, from the *Bodhisattvapiṭaka*:
+[108/657] ^4-93  (1 blk, 1132 src, 4468 payload) … 17.2s  Having gone into their homes, they first of all spok
+[109/657] ^4-94,^4-95,^4-96,^4-97,^4-98,^4-99,^4-100  (7 blk, 1042 src, 2288 payload) … 24.3s  Śāriputra, then the disciples of the Blessed One, th
+[110/657] ^4-101,^4-102,^4-103,^4-104,^4-105  (5 blk, 1102 src, 3332 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+117.9s  In that regard, Śāradvatīputra, among those men, wom
+[111/657] ^4-106,^4-107,^4-108  (3 blk, 972 src, 3249 payload) … 11.8s  By relying upon sinful companions,
+[112/657] ^5-1  (1 blk, 796 src, 4123 payload) … 22.7s  Avoiding Wounding Bodhisattvas and Teaching the Inte
+[113/657] ^5-2  (1 blk, 631 src, 3851 payload) … 17.3s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[114/657] ^5-3  (1 blk, 779 src, 3301 payload) … 7.2s  "Maitreya, suppose a bodhisattva were to revile, or 
+[115/657] ^5-4  (1 blk, 1494 src, 4270 payload) … 30.2s  When he had spoken thus, the Bhagavān addressed the 
+[116/657] ^5-5,^5-6,^5-7  (3 blk, 963 src, 2209 payload) … 18.1s  This is not approaching omniscience (*sarvākārajñatā
+[117/657] ^5-8,^5-9  (2 blk, 1050 src, 4445 payload) … 26.2s  Furthermore, Ānanda, if a bodhisattva who has not re
+[118/657] ^5-10,^5-11,^5-12  (3 blk, 1162 src, 4905 payload) … 20.5s  Ānanda, if a bodhisattva mahāsattva should engage in
+[119/657] ^5-13,^5-14  (2 blk, 823 src, 3856 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.4s  Why is that? Because it would be improper for me to 
+[120/657] ^5-15  (1 blk, 745 src, 4182 payload) … 15.8s  Also, from the *Sūtra on Developing the Power of Fai
+[121/657] ^5-16,^5-17  (2 blk, 1117 src, 4173 payload) … 8.3s  All those patrons of those Pratyekabuddhas had also 
+[122/657] ^5-18  (1 blk, 507 src, 2711 payload) … 4.7s  “Mañjuśrī, suppose all sentient beings were to becom
+[123/657] ^5-19  (1 blk, 736 src, 4164 payload) … 7.8s  "Mañjuśrī, suppose someone with faith in the Mahāyān
+[124/657] ^5-20  (1 blk, 1036 src, 3833 payload) … 9.6s  Also, from the *Gaganagañja-sūtra*:
+[125/657] ^5-21  (1 blk, 405 src, 3874 payload) … 4.6s  There may be a time when some sentient being has pre
+[126/657] ^5-22  (1 blk, 1150 src, 3182 payload) … 18.8s  May all the Buddhas, the Blessed Ones, residing thro
+[127/657] ^5-23  (1 blk, 1268 src, 2320 payload) … 13.1s  In that way, a beginner bodhisattva mahāsattva thoro
+[128/657] ^5-24  (1 blk, 1044 src, 2096 payload) … 7.1s  From the passage beginning with “father or mother” u
+[129/657] ^5-25,^5-26  (2 blk, 1190 src, 4726 payload) … 8.1s  In that regard, it is said: “A beginner bodhisattva 
+[130/657] ^5-27,^5-28,^5-29,^5-30  (4 blk, 675 src, 3259 payload) … 18.3s  Therefore, Śāriputra, it is said: “A bodhisattva sho
+[131/657] ^5-31  (1 blk, 891 src, 3293 payload) … 31.6s  Thus it was said.
+[132/657] ^5-32,^5-33  (2 blk, 1140 src, 4952 payload) … 14.1s  Mañjuśrī, suppose that some son or daughter of noble
+[133/657] ^5-34  (1 blk, 630 src, 3124 payload) … 6.9s  Mañjuśrī, if some son or daughter of noble family, o
+[134/657] ^5-35,^5-36  (2 blk, 1175 src, 3900 payload) … 9.5s  Mañjuśrī, if we take this into account and apply it 
+[135/657] ^5-37  (1 blk, 2187 src, 4221 payload) … long block, 2 parts … 36.1s  Also, from the *Sūtra on Entering the Development of
+[136/657] ^5-38  (1 blk, 1979 src, 3031 payload) … long block, 2 parts … 28.4s  Mañjuśrī, if some son or daughter of noble family we
+[137/657] ^5-39  (1 blk, 2601 src, 3653 payload) … long block, 3 parts … 25.2s  Mañjuśrī, if some son or daughter of noble family we
+[138/657] ^5-40  (1 blk, 1020 src, 2072 payload) … 10.6s  Mañjuśrī, if some son or daughter of noble family we
+[139/657] ^5-41  (1 blk, 1264 src, 4634 payload) … 11.0s  Traveling like a cattle-cart,
+[140/657] ^5-42  (1 blk, 1228 src, 2280 payload) … 11.4s  On each of those heads, there will be five hundred m
+[141/657] ^5-43,^5-44  (2 blk, 847 src, 2093 payload) … 6.0s  Why is that? Because the Tathāgatas emerge from Bodh
+[142/657] ^6-1  (1 blk, 501 src, 3608 payload) … 4.3s  The Teaching on the Intention Regarding Serving:
+[143/657] ^6-2  (1 blk, 1068 src, 4660 payload) … 11.4s  Also, from the *Kāśyapaparivarta-sūtra*:
+[144/657] ^6-3  (1 blk, 444 src, 4072 payload) … 4.7s  Kāśyapa, in that regard, the monk who serves as the 
+[145/657] ^6-4  (1 blk, 890 src, 3059 payload) … 8.1s  Alternatively, he should appoint another monk and ha
+[146/657] ^6-5,^6-6  (2 blk, 1100 src, 4492 payload) … 10.7s  Kāśyapa, the monk who serves as the steward (*vaiyāv
+[147/657] ^6-7,^6-8,^6-9  (3 blk, 1114 src, 4922 payload) … 19.7s  Kāśyapa, that monk who serves as the steward (*vaiyā
+[148/657] ^6-10  (1 blk, 424 src, 3723 payload) … 13.2s  Whether it be the property of the local *saṃgha*, th
+[149/657] ^6-11  (1 blk, 1123 src, 3359 payload) … 11.1s  If the Saṅgha of the four directions should fall int
+[150/657] ^6-12,^6-13,^6-14  (3 blk, 1100 src, 2346 payload) … 10.2s  Why is that? Because when many who possess faith and
+[151/657] ^6-15,^6-16  (2 blk, 1149 src, 3880 payload) … 21.3s  Furthermore, Kāśyapa, if a supervising monk (*vaiyāv
+[152/657] ^6-17,^6-18  (2 blk, 1103 src, 3148 payload) … 12.1s  Once born there, he takes food from other *preta*s. 
+[153/657] ^6-19,^6-20  (2 blk, 787 src, 3645 payload) … 15.9s  Then the venerable Mahākāśyapa addressed the Blessed
+[154/657] ^6-21  (1 blk, 619 src, 3467 payload) … 17.4s  Furthermore, Maitreya, you should have faith; you sh
+[155/657] ^6-22  (1 blk, 601 src, 3131 payload) … 9.8s  "Maitreya, if a bodhisattva, through diligent servic
+[156/657] ^6-23,^6-24  (2 blk, 1052 src, 3644 payload) … 11.7s  Maitreya, if a bodhisattva, while striving in the pe
+[157/657] ^7-1  (1 blk, 1938 src, 5398 payload) … long block, 2 parts … 31.2s  The Teaching on the Intention Regarding Possession
+[158/657] ^7-2  (1 blk, 898 src, 1950 payload) … 21.3s  Maudgalyāyana addressed the Buddha:
+[159/657] ^7-3,^7-4  (2 blk, 961 src, 4414 payload) … 19.6s  ! marker split failed; retrying 2 blocks singly
+    ^7-3 … 19.0s  Also, from the *Sūryagarbha-sūtra*:
+    ^7-4 … 4.2s  By which five? They are as follows: kings, thieves, 
+[160/657] ^7-5  (1 blk, 1127 src, 4376 payload) … 19.7s  Four undesirable results for the next world will swi
+[161/657] ^7-6,^7-7  (2 blk, 1081 src, 2327 payload) … 16.2s  Why is that? Because its result is undesirable. If y
+[162/657] ^7-8  (1 blk, 1106 src, 4535 payload) … 16.6s  "It is just as you have said: it would be better to 
+[163/657] ^7-9  (1 blk, 1720 src, 5195 payload) … long block, 2 parts … 42.2s  Furthermore, from that same sutra:
+[164/657] ^7-10,^7-11  (2 blk, 838 src, 2084 payload) … 13.5s  Any bhikṣu who seizes the resources, articles of use
+[165/657] ^7-12  (1 blk, 1779 src, 4736 payload) … long block, 2 parts … 34.5s  “Venerable Blessed One, by what signs of the charact
+[166/657] ^7-13  (1 blk, 1180 src, 2232 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.1s  Great King, it is better to dwell where an outcaste 
+[167/657] ^7-14  (1 blk, 1162 src, 4794 payload) … 8.9s  If that sinful monk is domineering and has utterly a
+[168/657] ^7-15  (1 blk, 832 src, 4412 payload) … 16.6s  Then King Bimbisāra shed tears and spoke these words
+[169/657] ^7-16  (1 blk, 913 src, 3842 payload) … 13.2s  The Blessed One said:
+[170/657] ^7-17  (1 blk, 1380 src, 4481 payload) … 15.2s  "Great King, it is like this: Suppose one of your so
+[171/657] ^7-18  (1 blk, 329 src, 1381 payload) … 5.2s  Therefore, Great King, if you wish to correctly rega
+[172/657] ^7-19  (1 blk, 1046 src, 2864 payload) … 8.4s  "Great King, any member of the *kṣatriya* caste, or 
+[173/657] ^7-20  (1 blk, 1291 src, 4739 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+118.0s  “By what karma was I born into the class of *nāgas*,
+[174/657] ^7-21,^7-22  (2 blk, 1150 src, 2396 payload) … 10.1s  Those bhikṣu-disciples of the Blessed One also depar
+[175/657] ^7-23,^7-24  (2 blk, 1075 src, 3809 payload) … 9.9s  That son of the *nāgas*, being exceedingly distresse
+[176/657] ^7-25,^7-26,^7-27,^7-28,^7-29,^7-30,^7-31  (7 blk, 1165 src, 4865 payload) … 13.2s  For thirty-one eons, he was never born in the lower 
+[177/657] ^7-32,^7-33,^7-34,^7-35  (4 blk, 486 src, 2714 payload) … 4.1s  It would be better for my body to be completely hack
+[178/657] ^7-36  (1 blk, 801 src, 2966 payload) … 5.5s  Thus it was said.
+[179/657] ^7-37  (1 blk, 787 src, 4386 payload) … 14.8s  Then, from all those lords of the gods down to the l
+[180/657] ^7-38  (1 blk, 1190 src, 4134 payload) … 14.2s  As long as they apply themselves with diligence to p
+[181/657] ^7-39  (1 blk, 2179 src, 3231 payload) … long block, 2 parts … 31.2s  For as long as the Blessed One’s disciples do not gr
+[182/657] ^7-40,^7-41  (2 blk, 1159 src, 2405 payload) … 14.7s  Why is that? Because in the present and in the futur
+[183/657] ^7-42  (1 blk, 784 src, 3002 payload) … 8.3s  Furthermore, those kṣatriyas who, in the present and
+[184/657] ^7-43  (1 blk, 1094 src, 3841 payload) … 7.4s  The Blessed One said:
+[185/657] ^7-44  (1 blk, 811 src, 4417 payload) … 6.1s  If, by some rare chance, after a very long time inde
+[186/657] ^7-45,^7-46,^7-47,^7-48,^7-49  (5 blk, 1110 src, 4277 payload) … 10.6s  King Bimbisāra addressed the Blessed One in this way
+[187/657] ^7-50,^7-51,^7-52  (3 blk, 1097 src, 3489 payload) … 6.6s  Many monks have been settled here,
+[188/657] ^7-53,^7-54  (2 blk, 700 src, 4364 payload) … 6.1s  Also, from the *Mahāparinirvāṇa-sūtra*:
+[189/657] ^7-55  (1 blk, 884 src, 3636 payload) … 6.9s  The Blessed One said:
+[190/657] ^7-56  (1 blk, 790 src, 3914 payload) … 7.8s  The Blessed One said:
+[191/657] ^7-57  (1 blk, 491 src, 3382 payload) … 8.6s  In that way, a bodhisattva mahāsattva should cultiva
+[192/657] ^7-58  (1 blk, 1137 src, 3404 payload) … 7.8s  The one of the same clan as Mahākāśyapa addressed th
+[193/657] ^7-59  (1 blk, 217 src, 1269 payload) … 3.8s  The Tathāgata, Arhat, Samyaksaṃbuddha is supremely l
+[194/657] ^7-60  (1 blk, 1000 src, 2539 payload) … 8.4s  Mahākāśyapa, who is of the same clan, asked:
+[195/657] ^7-61,^7-62  (2 blk, 896 src, 4427 payload) … 6.4s  ! marker split failed; retrying 2 blocks singly
+    ^7-61 … 3.5s  He replied:
+    ^7-62 … 4.6s  The Blessed One said:
+[196/657] ^7-63  (1 blk, 1202 src, 4436 payload) … 9.9s  A monk endowed with ethical discipline, possessing v
+[197/657] ^7-64  (1 blk, 991 src, 2043 payload) … 16.3s  Noble son, in the past, in a time long ago, incalcul
+[198/657] ^7-65,^7-66  (2 blk, 1089 src, 4729 payload) … 20.5s  At that time, I myself had become a king named Viśva
+[199/657] ^7-67,^7-68  (2 blk, 942 src, 4612 payload) … 8.5s  Thus, when the sublime Dharma is on the verge of dis
+[200/657] ^7-69,^7-70  (2 blk, 1093 src, 4562 payload) … 7.3s  ! marker split failed; retrying 2 blocks singly
+    ^7-69 … 11.3s  He asked:
+    ^7-70 … 3.2s  For the sake of protecting monks who possess ethical
+[201/657] ^7-71  (1 blk, 666 src, 4286 payload) … 9.7s  An *ācārya* is one who teaches the instructions of t
+[202/657] ^7-72  (1 blk, 1069 src, 4459 payload) … 13.0s  In that regard, the Saṅgha is also of three types:
+[203/657] ^7-73,^7-74,^7-75,^7-76,^7-77  (5 blk, 846 src, 2092 payload) … 6.1s  Those who turn back the two kinds of Saṅgha who have
+[204/657] ^7-78,^7-79  (2 blk, 1015 src, 3565 payload) … 16.2s  In that regard, what is called "complete accumulatio
+[205/657] ^7-80  (1 blk, 651 src, 4241 payload) … 13.6s  Again, he declared:
+[206/657] ^7-81,^7-82  (2 blk, 1145 src, 4975 payload) … 14.0s  If you wish to pay homage to them, ask: “Do you acce
+[207/657] ^7-83,^7-84,^7-85,^7-86,^7-87  (5 blk, 865 src, 2532 payload) … 12.0s  Perceiving wealth and grain as the essence,
+[208/657] ^7-88  (1 blk, 701 src, 3451 payload) … 9.9s  Through the ripening of false speech, one’s breath w
+[209/657] ^7-89  (1 blk, 1060 src, 4668 payload) … 10.5s  Also, from a sūtra of the Buddha’s speech:
+[210/657] ^7-90  (1 blk, 611 src, 1663 payload) … 24.3s  The Teaching on Intending a Miserable Livelihood
+[211/657] ^7-91  (1 blk, 892 src, 3555 payload) … 5.6s  Also, from the *Sūtra Requested by Kāśyapa*:
+[212/657] ^7-92,^7-93  (2 blk, 1196 src, 4435 payload) … 18.8s  Kāśyapa, in the same way, a *śramaṇa* who is like a 
+[213/657] ^7-94,^7-95  (2 blk, 1063 src, 3578 payload) … 14.7s  Kāśyapa, it is like this: for example, the mind of a
+[214/657] ^7-96,^7-97  (2 blk, 1142 src, 4832 payload) … 13.6s  Ānanda, furthermore, in that royal palace of Bandhum
+[215/657] ^7-98  (1 blk, 1207 src, 4144 payload) … 15.7s  Also, from the *Kāśyapaparivarta-sūtra*:
+[216/657] ^7-99,^7-100  (2 blk, 986 src, 2232 payload) … 18.5s  “The thief goes,”
+[217/657] ^7-101  (1 blk, 839 src, 4184 payload) … 12.5s  The Teaching on the Intention Concerning a Completel
+[218/657] ^7-102,^7-103  (2 blk, 1114 src, 4335 payload) … 10.4s  Also, from the *Ratnamegha-sūtra*:
+[219/657] ^7-104,^7-105  (2 blk, 994 src, 3661 payload) … 8.7s  How is it that one does not practice verbal hypocris
+[220/657] ^7-106,^7-107  (2 blk, 975 src, 4649 payload) … 15.3s  How is it that a bodhisattva is free from gains obta
+[221/657] ^7-108,^7-109  (2 blk, 982 src, 4613 payload) … 15.5s  How is it that a bodhisattva is free from unrighteou
+[222/657] ^7-110,^7-111,^7-112  (3 blk, 1008 src, 4617 payload) … 18.8s  Even if they do not obtain acquisitions,
+[223/657] ^7-113  (1 blk, 378 src, 3959 payload) … 4.5s  Also, from the *Yogācārabhūmi-śrāvaka-bhūmi*:
+[224/657] ^8-1  (1 blk, 1203 src, 4649 payload) … 22.5s  This explains how the teaching will decline due to t
+[225/657] ^8-2,^8-3  (2 blk, 312 src, 1558 payload) … 2.4s  Also, from the *Tejasvin-sūtra*:
+[226/657] ^8-4  (1 blk, 2542 src, 4394 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+121.2s  “Bhagavān, how should a bodhisattva perceive the fau
+[227/657] ^8-5,^8-6  (2 blk, 1085 src, 2331 payload) … 16.7s  Having investigated, one should maintain few desires
+[228/657] ^8-7,^8-8,^8-9,^8-10,^8-11,^8-12,^8-13  (7 blk, 1045 src, 2434 payload) … 20.3s  Those who are unrestrained, flighty, and arrogant,
+[229/657] ^8-14,^8-15,^8-16,^8-17,^8-18,^8-19,^8-20,^8-21,^8-22  (9 blk, 1179 src, 3718 payload) … 27.6s  Their merit declines and they lust after the wives o
+[230/657] ^8-23,^8-24,^8-25,^8-26,^8-27,^8-28,^8-29,^8-30,^8-31  (9 blk, 1052 src, 3337 payload) … 22.8s  They will not abide even in the true Dharma,
+[231/657] ^8-32,^8-33  (2 blk, 1059 src, 3277 payload) … 14.3s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[232/657] ^8-34,^8-35,^8-36,^8-37  (4 blk, 1084 src, 4891 payload) … 13.6s  Attached to gain, they lack mindfulness and wisdom;
+[233/657] ^8-38,^8-39,^8-40,^8-41,^8-42,^8-43,^8-44,^8-45,^8-46  (9 blk, 1141 src, 4689 payload) … 16.6s  Relying upon the side of householders,
+[234/657] ^8-47,^8-48  (2 blk, 1019 src, 3177 payload) … 22.8s  ! marker split failed; retrying 2 blocks singly
+    ^8-47 … 14.7s  Thus it was said. Also, from the Bodhisattvapiṭaka S
+    ^8-48 … 15.7s  What are these ten?
+[235/657] ^8-49,^8-50  (2 blk, 1035 src, 4863 payload) … 14.8s  Also, from the *Dharmabhāṇaka-parivarta-sūtra*:
+[236/657] ^8-51,^8-52  (2 blk, 1168 src, 4720 payload) … 32.0s  The Blessed One spoke thus to Ānanda:
+[237/657] ^8-53,^8-54  (2 blk, 955 src, 3917 payload) … 18.2s  The Intention Revealed in the Words of Māra
+[238/657] ^8-55,^8-56,^8-57,^8-58,^8-59,^8-60  (6 blk, 1038 src, 4499 payload) … 14.9s  Why is that? Blessed One, we are equal to them, and 
+[239/657] ^8-61,^8-62  (2 blk, 712 src, 3178 payload) … 10.4s  Then the Blessed One spoke thus to the venerable Āna
+[240/657] ^8-63  (1 blk, 528 src, 3779 payload) … 2.8s  Those sentient beings who have performed services fo
+[241/657] ^8-64  (1 blk, 1642 src, 4848 payload) … long block, 2 parts … 26.8s  Also, from the *Mahāparinirvāṇa-sūtra*:
+[242/657] ^8-65  (1 blk, 665 src, 1717 payload) … 6.1s  Regarding the claim that after the Tathāgata appeare
+[243/657] ^8-66  (1 blk, 844 src, 3428 payload) … 11.9s  When the Tathāgata enters and arrives at a temple, h
+[244/657] ^8-67  (1 blk, 618 src, 3648 payload) … 12.5s  One should recognize that any [teachings] stating, "
+[245/657] ^8-68  (1 blk, 2902 src, 5360 payload) … long block, 3 parts … 35.8s  One should recognize that any sūtra or vinaya spoken
+[246/657] ^8-69  (1 blk, 125 src, 1177 payload) … 7.2s  It is said: "Those who take as authoritative the sūt
+[247/657] ^8-70  (1 blk, 1084 src, 2457 payload) … 16.9s  Also, from the *Saddharmasmṛtyupasthāna-sūtra*:
+[248/657] ^8-71  (1 blk, 2309 src, 3361 payload) … long block, 2 parts … 21.9s  Also, from the *Sūtra on the Haughty Bearing of Māra
+[249/657] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8  (8 blk, 1107 src, 2353 payload) … 15.1s  The Teaching Concerning Trade
+[250/657] ^9-9,^9-10,^9-11,^9-12  (4 blk, 766 src, 3087 payload) … 6.4s  They will constantly devote themselves to food and d
+[251/657] ^10-1,^10-2  (2 blk, 811 src, 3816 payload) … 24.5s  Teaching the Intention Regarding the Signs of Degene
+[252/657] ^10-3  (1 blk, 781 src, 3759 payload) … 14.9s  “Kāśyapa, who is the śramaṇa who observes rituals bu
+[253/657] ^10-4  (1 blk, 718 src, 3656 payload) … 7.9s  Kāśyapa, what is a śramaṇa who is a mere sound of wo
+[254/657] ^10-5  (1 blk, 1288 src, 4058 payload) … 13.5s  Kāśyapa, who is the śramaṇa who practices authentica
+[255/657] ^10-6  (1 blk, 148 src, 1200 payload) … 2.2s  “Kāśyapa, one should strive to become a śramaṇa who 
+[256/657] ^10-7  (1 blk, 2506 src, 3958 payload) … long block, 3 parts … 32.4s  Also, from the *Sūtra on Subduing Immoral Conduct*:
+[257/657] ^10-8  (1 blk, 854 src, 1906 payload) … 7.6s  Those who possess impure physical actions,
+[258/657] ^10-9,^10-10  (2 blk, 825 src, 3905 payload) … 10.8s  ! marker split failed; retrying 2 blocks singly
+    ^10-9 … 10.1s  Why is that? It is because they think, "It appears o
+    ^10-10 … 2.9s  This should be understood. Compared to those people 
+[259/657] ^10-11  (1 blk, 983 src, 3988 payload) … 15.3s  It is said: "If a monk whose ethical discipline is t
+[260/657] ^10-12,^10-13  (2 blk, 905 src, 4466 payload) … 7.4s  Furthermore, Śāriputra, a monk of corrupt discipline
+[261/657] ^10-14,^10-15,^10-16  (3 blk, 892 src, 4230 payload) … 9.6s  Śāriputra, such a person desires the power and autho
+[262/657] ^10-17  (1 blk, 789 src, 4079 payload) … 18.0s  They are hostile toward ethical discipline (*śīla*).
+[263/657] ^10-18  (1 blk, 937 src, 3806 payload) … 17.4s  They disparage those who possess ethical discipline 
+[264/657] ^10-19,^10-20  (2 blk, 647 src, 4034 payload) … 13.4s  Why is that? Śāriputra, it is because those monks wh
+[265/657] ^10-21  (1 blk, 665 src, 3282 payload) … 15.1s  “Śāriputra, upon hearing a sūtra such as this, three
+[266/657] ^10-22  (1 blk, 833 src, 4463 payload) … 7.1s  Śāriputra, this sūtra will be fully embraced by thos
+[267/657] ^10-23  (1 blk, 635 src, 3761 payload) … 13.6s  Also, from the *Dharmaskandha-sūtra*:
+[268/657] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8  (8 blk, 1131 src, 3963 payload) … 12.5s  The Teaching Intended Concerning the Contempt for Th
+[269/657] ^11-9,^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16  (8 blk, 1083 src, 3548 payload) … 16.5s  Those who delight in relying upon such conduct—
+[270/657] ^11-17,^11-18,^11-19  (3 blk, 563 src, 2872 payload) … 12.0s  This conditioned world is like an illusion,
+[271/657] ^11-20  (1 blk, 704 src, 3250 payload) … 5.6s  “Kāśyapa, when I took your coarse silk garment from 
+[272/657] ^11-21,^11-22  (2 blk, 942 src, 4755 payload) … 14.5s  Kāśyapa, householders will come to distinguish those
+[273/657] ^11-23,^11-24  (2 blk, 1102 src, 4630 payload) … 6.5s  Those monks who are endowed with ethical discipline 
+[274/657] ^11-25,^11-26  (2 blk, 843 src, 2808 payload) … 11.9s  Kāśyapa, I shall explain the characteristics of all 
+[275/657] ^11-27  (1 blk, 836 src, 3904 payload) … 10.4s  Also, from the *Pravibhāga-sūtra*:
+[276/657] ^11-28  (1 blk, 487 src, 4110 payload) … 6.1s  “Furthermore, Śāriputra, those monks will take no pl
+[277/657] ^11-29  (1 blk, 913 src, 3173 payload) … 19.7s  Śāriputra, look at how at that time the Tathāgata wi
+[278/657] ^11-30  (1 blk, 284 src, 3431 payload) … 6.7s  Śāriputra, while the causes for such direct realizat
+[279/657] ^11-31  (1 blk, 1444 src, 3232 payload) … 16.5s  “Śāriputra, it is like this: Suppose a man were to p
+[280/657] ^11-32,^11-33,^11-34,^11-35,^11-36,^11-37,^11-38,^11-39,^11-40,^11-41  (10 blk, 1126 src, 2374 payload) … 15.9s  Also, from the *Mahākaruṇāvatārasūtra*:
+[281/657] ^11-42,^11-43,^11-44,^11-45,^11-46,^11-47  (6 blk, 799 src, 2774 payload) … 16.8s  Malevolent spirits will enter the realm,
+[282/657] ^11-48  (1 blk, 2003 src, 4122 payload) … long block, 2 parts … 31.2s  Noble son, in the future, in a later time, in this b
+[283/657] ^11-49  (1 blk, 333 src, 1385 payload) … 7.3s  If some individuals, having gone forth in my teachin
+[284/657] ^11-50  (1 blk, 1085 src, 2973 payload) … 13.4s  "Noble son, it is like this: suppose a certain perso
+[285/657] ^12-1  (1 blk, 516 src, 4150 payload) … 4.4s  The Teaching on the Intention Behind Praising Ordina
+[286/657] ^12-2  (1 blk, 1596 src, 3811 payload) … long block, 2 parts … 17.1s  Great King, these twenty are the great attainments o
+[287/657] ^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9,^12-10,^12-11  (9 blk, 1142 src, 2388 payload) … 20.4s  "Therefore, Great King, you should go forth into the
+[288/657] ^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18,^12-19  (8 blk, 1104 src, 3381 payload) … 16.6s  Even one’s father and mother
+[289/657] ^12-20,^12-21,^12-22,^12-23,^12-24,^12-25,^12-26  (7 blk, 841 src, 3325 payload) … 31.5s  Those who rely upon base things
+[290/657] ^12-27,^12-28,^12-29,^12-30  (4 blk, 1157 src, 3480 payload) … 13.0s  ! marker split failed; retrying 4 blocks singly
+    ^12-27 … 4.6s  Thus it was said.
+    ^12-28 … 1.9s  Going forth is praised by the Buddhas and their śrāv
+    ^12-29 … 2.5s  Living as a householder is stained by the defilement
+    ^12-30 … 5.9s  Living as a householder is sinking into the mire of 
+[291/657] ^12-31,^12-32,^12-33,^12-34,^12-35,^12-36  (6 blk, 1138 src, 4364 payload) … 9.5s  Living as a householder is to have many rivals.
+[292/657] ^12-37,^12-38,^12-39,^12-40,^12-41  (5 blk, 1150 src, 4206 payload) … 21.8s  Living as a householder is of little significance;
+[293/657] ^12-42,^12-43,^12-44,^12-45  (4 blk, 721 src, 4139 payload) … 10.8s  Living as a householder leads to the limits of cycli
+[294/657] ^12-46  (1 blk, 4319 src, 6733 payload) … long block, 4 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+133.6s  Living as a householder is characterized by much men
+[295/657] ^12-47,^12-48,^12-49,^12-50,^12-51,^12-52  (6 blk, 1066 src, 2312 payload) … 10.7s  The world is oppressed by aging
+[296/657] ^12-53,^12-54,^12-55  (3 blk, 838 src, 3736 payload) … 20.3s  Thus it is said. Also, from the *Bodhisattvamārgasūt
+[297/657] ^12-56,^12-57,^12-58,^12-59  (4 blk, 1052 src, 4702 payload) … 9.8s  What is the practice of a *piṇḍapātika* (one who liv
+[298/657] ^12-60,^12-61,^12-62,^12-63,^12-64,^12-65  (6 blk, 1080 src, 4129 payload) … 16.2s  How is one a wearer of felt (*nāmatika*)?
+[299/657] ^12-66,^12-67,^12-68  (3 blk, 1133 src, 3550 payload) … 12.2s  What is meant by being a *niṣadyika* (one who sits c
+[300/657] ^12-69,^12-70,^12-71,^12-72  (4 blk, 1142 src, 4691 payload) … 12.8s  In that regard, attachment to almsfood constitutes t
+[301/657] ^12-73,^12-74  (2 blk, 1041 src, 4027 payload) … 7.9s  Also, from the *Pravibhāga-sūtra*:
+[302/657] ^12-75,^12-76,^12-77  (3 blk, 1017 src, 4682 payload) … 19.1s  Furthermore, Bhadrapāla, a bodhisattva shall practic
+[303/657] ^12-78,^12-79  (2 blk, 743 src, 4403 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.7s  Even when obtaining Dharma robes, they are without a
+[304/657] ^12-80,^12-81  (2 blk, 1079 src, 4282 payload) … 13.0s  Furthermore, householder, an ordained bodhisattva is
+[305/657] ^12-82  (1 blk, 567 src, 3112 payload) … 7.8s  They delight in abandonment;
+[306/657] ^12-83,^12-84,^12-85,^12-86,^12-87  (5 blk, 1158 src, 3946 payload) … 14.9s  ! marker split failed; retrying 5 blocks singly
+    ^12-83 … 9.2s  Also, from the *Sūtra on Entering into Great Compass
+    ^12-84 … 1.7s  Abiding in loving-kindness is also blissful.
+    ^12-85 … 2.1s  Nor does he abandon the practice of receiving alms.
+    ^12-86 … 2.5s  One’s commitment to the ascetic practices will also 
+    ^12-87 … 4.5s  These are the benefits of having abundant faith:
+[307/657] ^12-88,^12-89,^12-90,^12-91  (4 blk, 923 src, 2960 payload) … 12.1s  Abiding in that which is correctly taught,
+[308/657] ^12-92,^12-93,^12-94,^12-95  (4 blk, 684 src, 3881 payload) … 9.6s  What is the state of being a *mahāraṇyaka* (great fo
+[309/657] ^12-96  (1 blk, 835 src, 2877 payload) … 9.8s  There are those who live on the outskirts of a villa
+[310/657] ^12-97,^12-98,^12-99,^12-100  (4 blk, 1007 src, 4714 payload) … 9.9s  While dwelling in the wilderness, if one must enter 
+[311/657] ^12-101,^12-102,^12-103,^12-104,^12-105  (5 blk, 975 src, 3821 payload) … 8.8s  What is the great practitioner of alms-gathering (*p
+[312/657] ^12-106,^12-107,^12-108,^12-109,^12-110,^12-111,^12-112,^12-113  (8 blk, 1186 src, 3913 payload) … 17.5s  What is the prohibition from which the ascetic pract
+[313/657] ^12-114,^12-115,^12-116,^12-117,^12-118  (5 blk, 1055 src, 3658 payload) … 18.1s  What is it that, by being prohibited, constitutes th
+[314/657] ^12-119,^12-120,^12-121,^12-122,^12-123,^12-124,^12-125  (7 blk, 1187 src, 4329 payload) … 18.9s  What is the minor practitioner of sequential alms-se
+[315/657] ^12-126,^12-127,^12-128  (3 blk, 1103 src, 3482 payload) … 9.8s  While he was dwelling in a charnel ground on the isl
+[316/657] ^12-129,^12-130,^12-131,^12-132,^12-133,^12-134,^12-135,^12-136  (8 blk, 1118 src, 4175 payload) … 19.7s  What is it that, when prohibited, constitutes the fo
+[317/657] ^12-137,^12-138,^12-139,^12-140,^12-141,^12-142,^12-143,^12-144  (8 blk, 1109 src, 3533 payload) … 27.1s  What is it that, when prohibited, leads to the forma
+[318/657] ^12-145,^12-146,^12-147,^12-148,^12-149,^12-150  (6 blk, 996 src, 3286 payload) … 14.9s  What is the undertaking of the ascetic practice (*dh
+[319/657] ^12-151  (1 blk, 1200 src, 3732 payload) … 30.0s  Regarding that, the practice of wearing refuse-rag r
+[320/657] ^12-152,^12-153,^12-154,^12-155  (4 blk, 1085 src, 2331 payload) … 8.9s  There are ten virtues of the practice of wearing rob
+[321/657] ^12-156,^12-157,^12-158  (3 blk, 1065 src, 4311 payload) … 8.7s  There are ten virtues in being a wearer of the three
+[322/657] ^12-159,^12-160,^12-161  (3 blk, 1070 src, 3984 payload) … 17.9s  There are ten qualities of the tree-root dweller (*v
+[323/657] ^12-162,^12-163  (2 blk, 645 src, 3594 payload) … 10.2s  There are ten qualities of being a forest-dweller (*
+[324/657] ^12-164  (1 blk, 628 src, 4186 payload) … 6.5s  By abiding in these teachings, one should ensure tha
+[325/657] ^13-1,^13-2,^13-3  (3 blk, 815 src, 4552 payload) … 18.4s  The teaching on the intention regarding those who ar
+[326/657] ^13-4  (1 blk, 615 src, 3809 payload) … 5.6s  Also, from the *Sūtra of the Wanderer Bodhi*:
+[327/657] ^13-5,^13-6,^13-7  (3 blk, 1164 src, 4631 payload) … 7.7s  Also, from the *Ratnamegha-sūtra*:
+[328/657] ^13-8,^13-9,^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16  (9 blk, 1080 src, 3003 payload) … 15.2s  One should never, under any circumstances,
+[329/657] ^13-17,^13-18,^13-19,^13-20,^13-21,^13-22  (6 blk, 756 src, 3045 payload) … 17.0s  One should not associate with the chief of prostitut
+[330/657] ^13-23,^13-24  (2 blk, 885 src, 3311 payload) … 12.1s  ! marker split failed; retrying 2 blocks singly
+    ^13-23 … 8.3s  Thus it was said. Also, from the *Saddharmasmṛtyupas
+    ^13-24 … 9.3s  Also, from the *Sāgaramati-paripṛcchā-sūtra*:
+[331/657] ^13-25  (1 blk, 779 src, 4012 payload) … 13.8s  Also, from the *Saddharmasmṛtyupasthāna Sūtra*:
+[332/657] ^13-26  (1 blk, 711 src, 3883 payload) … 8.8s  The Teaching on the Intention Behind Abandoning Nega
+[333/657] ^13-27,^13-28  (2 blk, 1134 src, 3946 payload) … 20.5s  Also, from the *Ratnamegha-sūtra*:
+[334/657] ^13-29  (1 blk, 584 src, 2429 payload) … 6.2s  Also, from the *Sūtra on Subduing Immoral Conduct*:
+[335/657] ^13-30  (1 blk, 697 src, 4012 payload) … 5.1s  “Śāriputra, likewise, there are some beings here who
+[336/657] ^13-31,^13-32  (2 blk, 856 src, 3645 payload) … 9.6s  If they rely upon such bhikṣus and offer them honor 
+[337/657] ^13-33,^13-34  (2 blk, 642 src, 3903 payload) … 5.4s  “Śāradvatīputra, there is a species of creature call
+[338/657] ^13-35  (1 blk, 1188 src, 4235 payload) … 14.6s  If, after passing away from the hells, they are rebo
+[339/657] ^13-36,^13-37  (2 blk, 1108 src, 2354 payload) … 15.8s  Also, from the *Tejasvin-sūtra*:
+[340/657] ^13-38,^13-39  (2 blk, 1036 src, 3370 payload) … 12.2s  "Alas! How marvelous is this Buddha, who speaks with
+[341/657] ^13-40  (1 blk, 943 src, 4357 payload) … 19.6s  Upon seeing forest-dwelling monks (*āraṇyaka-bhikṣu*
+[342/657] ^13-41  (1 blk, 578 src, 3847 payload) … 7.6s  For example, when the sun has not yet risen, an owl 
+[343/657] ^13-42  (1 blk, 1128 src, 3476 payload) … 11.5s  Whenever and wherever a gathering of monks performs 
+[344/657] ^13-43,^13-44,^13-45,^13-46,^13-47,^13-48  (6 blk, 1070 src, 4905 payload) … 19.6s  It is like being delivered for execution. Why is tha
+[345/657] ^13-49,^13-50  (2 blk, 746 src, 2943 payload) … 16.8s  Also, from the *Tejasvin-sūtra*:
+[346/657] ^13-51,^13-52  (2 blk, 1053 src, 4279 payload) … 11.3s  Also, from the *Saddharmasmṛtyupasthāna-sūtra*:
+[347/657] ^13-53  (1 blk, 601 src, 4036 payload) … 8.0s  Also, from the *Yogācārabhūmi-bodhisattvabhūmi*:
+[348/657] ^13-54  (1 blk, 907 src, 3436 payload) … 9.7s  In that regard, if one possesses eight qualities, on
+[349/657] ^13-55  (1 blk, 509 src, 3828 payload) … 8.3s  In that regard, a bodhisattva’s spiritual friend (*k
+[350/657] ^13-56  (1 blk, 1031 src, 3447 payload) … 12.1s  In that regard, a spiritual friend (*kalyāṇamitra*) 
+[351/657] ^13-57,^13-58  (2 blk, 1048 src, 4865 payload) … 18.7s  In that regard, a bodhisattva who has become a spiri
+[352/657] ^13-59,^13-60  (2 blk, 1194 src, 4034 payload) … 12.2s  In that regard, a bodhisattva who wishes to hear the
+[353/657] ^13-61  (1 blk, 878 src, 3136 payload) … 6.4s  One should not pay attention even to an ugly appeara
+[354/657] ^13-62  (1 blk, 1581 src, 4692 payload) … long block, 2 parts … 13.7s  Also, from the *Gaṇḍavyūha Sūtra*:
+[355/657] ^13-63  (1 blk, 754 src, 1806 payload) … 13.7s  In this way, noble son, a spiritual friend is like a
+[356/657] ^13-64  (1 blk, 1347 src, 4184 payload) … 13.4s  "Noble son, therefore, with such uninterrupted menta
+[357/657] ^13-65,^13-66,^13-67,^13-68,^13-69  (5 blk, 1038 src, 2284 payload) … 8.4s  Son of noble family, you should conceive of yourself
+[358/657] ^13-70,^13-71,^13-72,^13-73  (4 blk, 836 src, 3623 payload) … 12.6s  "Noble son, you should conceive of yourself as a dis
+[359/657] ^13-74,^13-75  (2 blk, 1052 src, 3780 payload) … 14.5s  "Noble son, you should conceive of yourself as a you
+[360/657] ^13-76,^13-77  (2 blk, 1064 src, 4766 payload) … 13.4s  Furthermore, Great King, one should know that a frie
+[361/657] ^13-78,^13-79,^13-80  (3 blk, 683 src, 2089 payload) … 9.2s  Those who possess a spiritual friend and have attain
+[362/657] ^14-1,^14-2,^14-3,^14-4,^14-5  (5 blk, 1176 src, 4142 payload) … 9.2s  The Teaching on the Intention Behind Making Offering
+[363/657] ^14-6,^14-7,^14-8,^14-9,^14-10,^14-11,^14-12,^14-13,^14-14  (9 blk, 902 src, 3189 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.6s  They are devoid of a sense of shame;
+[364/657] ^14-15,^14-16  (2 blk, 938 src, 3236 payload) … 15.0s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[365/657] ^14-17  (1 blk, 1170 src, 4375 payload) … 8.7s  “Kāśyapa, I have taught the practice of making offer
+[366/657] ^14-18  (1 blk, 1650 src, 5261 payload) … long block, 2 parts … 19.1s  “Kāśyapa, if a bodhisattva were to fill this great t
+[367/657] ^14-19  (1 blk, 1242 src, 2294 payload) … 17.9s  Why is that? Sons of noble family, suppose a bodhisa
+[368/657] ^14-20,^14-21  (2 blk, 903 src, 2149 payload) … 10.4s  "Friends, therefore, you too should not construct a 
+[369/657] ^14-22  (1 blk, 1764 src, 4939 payload) … long block, 2 parts … 25.4s  Those who wish to make offerings to the *dhātus* (re
+[370/657] ^14-23  (1 blk, 878 src, 1930 payload) … 7.0s  “Friends, since the body of the Tathāgata is charact
+[371/657] ^14-24  (1 blk, 830 src, 3838 payload) … 5.5s  “Kāśyapa, furthermore, in the future there will aris
+[372/657] ^14-25  (1 blk, 422 src, 3481 payload) … 7.2s  “Bhagavān, did the Bhagavān not tell King Prasenajit
+[373/657] ^14-26  (1 blk, 1146 src, 3113 payload) … 10.4s  “Kāśyapa, those foolish people think they will susta
+[374/657] ^14-27  (1 blk, 824 src, 1876 payload) … 8.3s  Furthermore, it is said that whoever abides in the a
+[375/657] ^14-28  (1 blk, 874 src, 3807 payload) … 12.4s  Kāśyapa, at that time, those who have had images of 
+[376/657] ^14-29,^14-30  (2 blk, 1162 src, 4475 payload) … 10.0s  Also, from the *Sarvadharmābhyudayārāja-sūtra*:
+[377/657] ^14-31,^14-32,^14-33,^14-34,^14-35,^14-36,^14-37  (7 blk, 708 src, 2545 payload) … 8.5s  Then, at that time, the Blessed One spoke these vers
+[378/657] ^15-1  (1 blk, 1067 src, 2999 payload) … 14.0s  The Teaching on the Intention Behind Fully Upholding
+[379/657] ^15-2  (1 blk, 834 src, 4464 payload) … 8.5s  Also, from the *Sūtra Requested by Sāgaramati*:
+[380/657] ^15-3  (1 blk, 861 src, 3661 payload) … 13.6s  Furthermore, noble son, those who uphold, teach, and
+[381/657] ^15-4  (1 blk, 877 src, 4067 payload) … 11.1s  Furthermore, noble son, to possess a mental continuu
+[382/657] ^15-5,^15-6,^15-7  (3 blk, 1041 src, 4494 payload) … 10.2s  Also, from the *Sūtra of the Seal of Entering the De
+[383/657] ^15-8,^15-9,^15-10,^15-11,^15-12,^15-13,^15-14  (7 blk, 1181 src, 3037 payload) … 12.9s  Delighting in remote hermitages and solitude,
+[384/657] ^15-15  (1 blk, 666 src, 3117 payload) … 4.4s  Why is that?
+[385/657] ^15-16  (1 blk, 744 src, 4094 payload) … 5.0s  Śāriputra, how is it that a bodhisattva generates a 
+[386/657] ^15-17  (1 blk, 609 src, 3439 payload) … 4.0s  “Śāriputra, what do you think? Would a person who va
+[387/657] ^15-18  (1 blk, 769 src, 3199 payload) … 6.4s  Śāriputra, how does a bodhisattva give the gift of t
+[388/657] ^15-19,^15-20  (2 blk, 1196 src, 4096 payload) … 10.4s  Śāriputra, if someone were to say to a bodhisattva:
+[389/657] ^15-21  (1 blk, 652 src, 3119 payload) … 7.0s  Also, from the *Sūtra on Developing the Power of Fai
+[390/657] ^15-22,^15-23  (2 blk, 1099 src, 3857 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.1s  Mañjuśrī, because this bodhisattva mahāsattva posses
+[391/657] ^15-24,^15-25,^15-26,^15-27  (4 blk, 976 src, 2504 payload) … 6.8s  As long as one remains under the sway of the percept
+[392/657] ^15-28,^15-29  (2 blk, 839 src, 4110 payload) … 14.4s  Also, from the *Sūtra Requested by Brahmā* (*Brahmap
+[393/657] ^15-30  (1 blk, 683 src, 3836 payload) … 13.0s  Regarding the causes by which the teaching will decl
+[394/657] ^15-31  (1 blk, 767 src, 3444 payload) … 4.3s  Kāśyapa, likewise, when the sublime Dharma is on the
+[395/657] ^15-32  (1 blk, 1132 src, 3967 payload) … 12.8s  Also, from the *Sūtra of the Pitaka of the Buddha*:
+[396/657] ^15-33,^15-34  (2 blk, 1192 src, 2438 payload) … 10.4s  Śāriputra, the wicked Māra, having perceived the int
+[397/657] ^15-35  (1 blk, 1178 src, 2995 payload) … 8.8s  “Śāriputra, the foolish man Devadatta, to whom the e
+[398/657] ^15-36,^15-37  (2 blk, 589 src, 1835 payload) … 5.5s  “Śāriputra, at that time, Jambudvīpa will be complet
+[399/657] ^15-38,^15-39  (2 blk, 1099 src, 3853 payload) … 13.8s  Kāśyapa, when these four signs of destruction appear
+[400/657] ^15-40  (1 blk, 824 src, 4470 payload) … 8.9s  That which is currently an unobstructed gateway to t
+[401/657] ^15-41,^15-42  (2 blk, 1068 src, 4383 payload) … 17.3s  In that regard, how will the Dharma be destroyed? Wh
+[402/657] ^15-43  (1 blk, 1045 src, 4427 payload) … 16.3s  Kāśyapa, if even laypeople dressed in white robes do
+[403/657] ^15-44  (1 blk, 439 src, 1491 payload) … 10.7s  In that regard, how do sentient beings come to destr
+[404/657] ^15-45  (1 blk, 892 src, 2998 payload) … 5.6s  Through those acts of division and strife, the king 
+[405/657] ^15-46  (1 blk, 1230 src, 4333 payload) … 8.9s  There, the king, having donned the armor of the four
+[406/657] ^15-47  (1 blk, 562 src, 1614 payload) … 7.4s  In that regard, how will the kingdom be destroyed?
+[407/657] ^15-48  (1 blk, 927 src, 3272 payload) … 8.0s  Kāśyapa, at that time, in this world of Jambudvīpa, 
+[408/657] ^15-49,^15-50  (2 blk, 632 src, 4028 payload) … 4.9s  At that time, the great hells will expand. Why is th
+[409/657] ^15-51  (1 blk, 868 src, 3330 payload) … 6.3s  In that regard, the "abode of a bhikṣu" is whichever
+[410/657] ^15-52  (1 blk, 1266 src, 4350 payload) … 28.8s  Rāṣṭrapāla, why is one called a "pseudo-monk"?
+[411/657] ^15-53  (1 blk, 1113 src, 2165 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.9s  If one asks, "By what causes should they be known to
+[412/657] ^15-54,^15-55,^15-56,^15-57,^15-58  (5 blk, 1109 src, 2355 payload) … 16.0s  Also, from the *Sūtra on Completely Overcoming Doubt
+[413/657] ^15-59,^15-60,^15-61,^15-62,^15-63,^15-64,^15-65,^15-66  (8 blk, 1136 src, 4254 payload) … 15.3s  Just as doubt has arisen in my mind,
+[414/657] ^15-67,^15-68,^15-69,^15-70,^15-71,^15-72,^15-73,^15-74  (8 blk, 1144 src, 3405 payload) … 8.8s  Whatever Dharma I have personally realized and maste
+[415/657] ^15-75,^15-76,^15-77,^15-78,^15-79,^15-80,^15-81  (7 blk, 1115 src, 3434 payload) … 11.9s  During the day, they are intent on idle chatter;
+[416/657] ^15-82,^15-83,^15-84,^15-85,^15-86,^15-87,^15-88,^15-89  (8 blk, 1086 src, 3740 payload) … 17.7s  Likewise, the brahmins and the vaiśyas
+[417/657] ^15-90,^15-91,^15-92,^15-93,^15-94,^15-95,^15-96  (7 blk, 1133 src, 3539 payload) … 8.9s  Medicines will be consumed by asuras.
+[418/657] ^15-97,^15-98,^15-99,^15-100,^15-101,^15-102,^15-103  (7 blk, 1145 src, 3569 payload) … 21.2s  They will fall into the Avīci hell,
+[419/657] ^15-104,^15-105,^15-106,^15-107,^15-108,^15-109  (6 blk, 1087 src, 3406 payload) … 16.7s  Then the kingdom will be destroyed,
+[420/657] ^15-110,^15-111,^15-112,^15-113,^15-114,^15-115,^15-116  (7 blk, 1120 src, 3808 payload) … 8.6s  In this very same way, you all
+[421/657] ^15-117,^15-118,^15-119,^15-120,^15-121,^15-122,^15-123,^15-124,^15-125  (9 blk, 1060 src, 3686 payload) … 5.5s  Just like the waxing moon,
+[422/657] ^15-126,^15-127,^15-128,^15-129,^15-130  (5 blk, 1033 src, 3208 payload) … 14.8s  Holding onto appearances and becoming glorious,
+[423/657] ^15-131,^15-132,^15-133,^15-134,^15-135,^15-136,^15-137  (7 blk, 1056 src, 4297 payload) … 12.5s  Both householders and renunciants,
+[424/657] ^15-138,^15-139,^15-140,^15-141,^15-142  (5 blk, 1193 src, 3694 payload) … 11.5s  At another time, in the southern direction, there wi
+[425/657] ^15-143,^15-144,^15-145,^15-146,^15-147,^15-148,^15-149  (7 blk, 1142 src, 4242 payload) … 9.4s  Those who are junior monks,
+[426/657] ^15-150,^15-151,^15-152,^15-153,^15-154,^15-155  (6 blk, 1147 src, 3573 payload) … 9.8s  "I shall make offerings here,"
+[427/657] ^15-156,^15-157,^15-158,^15-159,^15-160,^15-161  (6 blk, 1083 src, 3700 payload) … 15.0s  The gods spoke to the king:
+[428/657] ^15-162,^15-163,^15-164,^15-165,^15-166,^15-167,^15-168,^15-169  (8 blk, 1126 src, 3680 payload) … 18.6s  Regarding the Vinaya and the *Prātimokṣa*,
+[429/657] ^15-170,^15-171,^15-172,^15-173,^15-174,^15-175,^15-176,^15-177  (8 blk, 1062 src, 3124 payload) … 9.1s  A monk named Ketara,
+[430/657] ^15-178,^15-179,^15-180,^15-181,^15-182  (5 blk, 946 src, 3330 payload) … 9.9s  The pillar of the Dharma will fall,
+[431/657] ^15-183,^15-184,^15-185,^15-186,^15-187,^15-188  (6 blk, 1167 src, 3775 payload) … 11.3s  Having regained consciousness with great difficulty,
+[432/657] ^15-189,^15-190,^15-191,^15-192,^15-193,^15-194,^15-195  (7 blk, 1079 src, 3599 payload) … 12.0s  ! marker split failed; retrying 7 blocks singly
+    ^15-189 … 2.4s  Water, mountains, and likewise the earth—
+    ^15-190 … 2.9s  Throughout the entire desire realm,
+    ^15-191 … 7.5s  All virtuous activities, including liberation and th
+    ^15-192 … 1.7s  On the earth, there are wildernesses, hermitages, an
+    ^15-193 … 1.2s  Precipices shall also come into being;
+    ^15-194 … 2.8s  The sources of wealth will dry up.
+    ^15-195 … 2.9s  Through the practice of the ten non-virtuous actions
+[433/657] ^15-196,^15-197,^15-198,^15-199,^15-200,^15-201  (6 blk, 1122 src, 3994 payload) … 10.2s  When these members of the royal caste commit sinful 
+[434/657] ^15-202,^15-203,^15-204,^15-205,^15-206,^15-207,^15-208,^15-209  (8 blk, 1114 src, 3800 payload) … 10.9s  Whoever makes offerings to them,
+[435/657] ^15-210,^15-211,^15-212,^15-213,^15-214,^15-215,^15-216,^15-217,^15-218  (9 blk, 1144 src, 3430 payload) … 7.6s  Through my ascetic observances and ethical disciplin
+[436/657] ^15-219,^15-220,^15-221,^15-222,^15-223,^15-224  (6 blk, 768 src, 3203 payload) … 6.7s  Having ferried other non-Buddhists
+[437/657] ^15-225,^15-226,^15-227  (3 blk, 1103 src, 3444 payload) … 14.9s  Tadyathā:
+[438/657] ^15-228,^15-229,^15-230,^15-231,^15-232  (5 blk, 1181 src, 4964 payload) … 17.5s  At that time, ninety-two *koṭi* of sentient beings a
+[439/657] ^15-233,^15-234,^15-235,^15-236,^15-237  (5 blk, 612 src, 2908 payload) … 6.0s  They will become speakers of distracted speech,
+[440/657] ^15-238,^15-239  (2 blk, 1125 src, 3425 payload) … 13.6s  Also, from the *Sūtra on the Decline of the Sublime 
+[441/657] ^16-1,^16-2  (2 blk, 809 src, 3402 payload) … 8.5s  The Intention behind Teaching the Qualities of Heari
+[442/657] ^16-3,^16-4  (2 blk, 903 src, 4118 payload) … 6.5s  Ānanda, in that way, monks who are learned (*bahuśru
+[443/657] ^16-5,^16-6  (2 blk, 1123 src, 4575 payload) … 12.6s  A monk who seeks great learning will fully embrace f
+[444/657] ^16-7  (1 blk, 435 src, 3364 payload) … 12.0s  Ānanda, therefore, a wise bhikṣu should apply himsel
+[445/657] ^16-8  (1 blk, 1370 src, 3544 payload) … 15.5s  In this regard, these are the powers of the extensiv
+[446/657] ^16-9  (1 blk, 544 src, 1596 payload) … 5.8s  Through that wisdom, even a small amount of generosi
+[447/657] ^16-10  (1 blk, 1184 src, 3552 payload) … 18.9s  When he had spoken those words, the venerable Ānanda
+[448/657] ^16-11  (1 blk, 920 src, 1972 payload) … 7.7s  The Buddha said:
+[449/657] ^16-12,^16-13  (2 blk, 797 src, 4299 payload) … 11.0s  Also, from the *Sūtra of the Miraculous Manifestatio
+[450/657] ^16-14  (1 blk, 479 src, 3531 payload) … 3.0s  I have grasped the seed for the thorough turning of 
+[451/657] ^16-15  (1 blk, 1128 src, 4488 payload) … 5.3s  Then, when King Vimalatejas heard this lion’s roar f
+[452/657] ^16-16  (1 blk, 766 src, 4192 payload) … 6.1s  “Great King, do not speak in that way. Why is that?
+[453/657] ^16-17  (1 blk, 1016 src, 3815 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.3s  The Buddha said:
+[454/657] ^16-18  (1 blk, 993 src, 4476 payload) … 16.7s  Also, from the *Satyalakṣaṇa-sūtra*:
+[455/657] ^16-19  (1 blk, 846 src, 4210 payload) … 11.6s  Therefore, Śāriputra, those who wish to fully unders
+[456/657] ^16-20,^16-21  (2 blk, 1136 src, 4320 payload) … 8.8s  “Śāriputra, out of a thousand counted, not even one 
+[457/657] ^16-22,^16-23,^16-24,^16-25  (4 blk, 887 src, 2532 payload) … 11.0s  I beheld tens of millions of billions [of Buddhas] a
+[458/657] ^16-26,^16-27  (2 blk, 868 src, 4103 payload) … 14.2s  Also, from the *Sāgaramatiparipṛcchā-sūtra*:
+[459/657] ^16-28  (1 blk, 376 src, 3499 payload) … 3.6s  Also, from the *Sūtra of the Compendium of All Merit
+[460/657] ^16-29  (1 blk, 907 src, 3645 payload) … 10.4s  “Blessed One, among these three accumulations—the ac
+[461/657] ^16-30,^16-31,^16-32,^16-33  (4 blk, 1095 src, 4600 payload) … 11.6s  "Noble son, the accumulation of generosity performs 
+[462/657] ^16-34  (1 blk, 2739 src, 5624 payload) … long block, 3 parts … 30.7s  The aspects of the learning of bodhisattvas are eigh
+[463/657] ^16-35,^16-36  (2 blk, 1189 src, 2435 payload) … 7.6s  Also, from the *Saddharmasmṛtyupasthāna*:
+[464/657] ^16-37  (1 blk, 638 src, 2270 payload) … 4.9s  Why is that? Because those whose minds have become a
+[465/657] ^17-1,^17-2,^17-3,^17-4,^17-5  (5 blk, 988 src, 4389 payload) … 6.8s  ! marker split failed; retrying 5 blocks singly
+    ^17-1 … 8.2s  The teaching on the intention regarding the complete
+    ^17-2 … 2.2s  Just as it is extremely difficult to see one who has
+    ^17-3 … 6.4s  Just as standing before a blind man,
+    ^17-4 … 3.6s  Just as a eunuch with a young wife,
+    ^17-5 … 1.5s  A monkey wearing a crown and a leather-worker—
+[466/657] ^17-6,^17-7,^17-8,^17-9  (4 blk, 849 src, 3702 payload) … 5.7s  I do not dwell in this house of yours,
+[467/657] ^17-10,^17-11,^17-12  (3 blk, 1049 src, 3677 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+71.1s  Also, from the *Tejasvin-sūtra*:
+[468/657] ^17-13,^17-14,^17-15,^17-16  (4 blk, 430 src, 3243 payload) … 5.5s  Those who are wise, realized, and possessed of intel
+[469/657] ^18-1,^18-2  (2 blk, 1022 src, 3130 payload) … 8.8s  Showing the Intention Regarding the Fault of Not Ask
+[470/657] ^18-3  (1 blk, 1380 src, 4958 payload) … 11.4s  Furthermore, they will become those of very little l
+[471/657] ^18-4,^18-5,^18-6,^18-7  (4 blk, 1090 src, 2336 payload) … 10.5s  It is as follows:
+[472/657] ^18-8  (1 blk, 534 src, 4027 payload) … 5.2s  Furthermore, what is another way of transgressing th
+[473/657] ^18-9,^18-10,^18-11,^18-12,^18-13  (5 blk, 1169 src, 4404 payload) … 7.2s  There is yet another great fault in not asking quest
+[474/657] ^18-14,^18-15,^18-16  (3 blk, 709 src, 2992 payload) … 5.3s  Arrogant and possessing a malevolent mind,
+[475/657] ^18-17  (1 blk, 964 src, 3903 payload) … 5.2s  Also, from the *Sūtra Requested by Sāgaramati*:
+[476/657] ^18-18,^18-19  (2 blk, 1033 src, 4573 payload) … 9.9s  "Bhagavān, it is just as if, for example, a certain 
+[477/657] ^18-20  (1 blk, 371 src, 3937 payload) … 6.4s  "Bhagavān, therefore, if a bodhisattva becomes infla
+[478/657] ^19-1  (1 blk, 443 src, 3269 payload) … 3.2s  The Teaching on the Intention Regarding Stealing the
+[479/657] ^19-2  (1 blk, 1028 src, 4066 payload) … 7.6s  Suppose all sentient beings were to become pratyekab
+[480/657] ^19-3  (1 blk, 485 src, 3850 payload) … 8.6s  Subsequently, regarding the sūtras they have merely 
+[481/657] ^20-1,^20-2  (2 blk, 736 src, 3214 payload) … 5.4s  The Intention Behind Praising Oneself and Disparagin
+[482/657] ^20-3  (1 blk, 1152 src, 4041 payload) … 12.7s  I am one of few desires.
+[483/657] ^20-4,^20-5,^20-6,^20-7  (4 blk, 949 src, 2195 payload) … 6.6s  Furthermore, noble son, if one thinks, “I shall full
+[484/657] ^20-8,^20-9  (2 blk, 786 src, 3391 payload) … 15.2s  Why is that?
+[485/657] ^20-10,^20-11  (2 blk, 1156 src, 4471 payload) … 6.9s  Also, from the *Tathāgatajñānamudrā-sūtra*:
+[486/657] ^20-12,^20-13,^20-14,^20-15  (4 blk, 1093 src, 4923 payload) … 15.0s  “Bhagavān, in what way is generosity an obscuration?
+[487/657] ^20-16,^20-17,^20-18  (3 blk, 1004 src, 3978 payload) … 6.4s  When he exerts diligence, he thinks: “These monks dw
+[488/657] ^20-19,^20-20  (2 blk, 881 src, 4520 payload) … 13.2s  If he is one who abides in the Mahāyāna, he will thi
+[489/657] ^20-21  (1 blk, 373 src, 3454 payload) … 3.3s  Also, from the *Sūtra of the Seal for Entering into 
+[490/657] ^21-1  (1 blk, 518 src, 3655 payload) … 12.0s  The Intention behind Expressing the Qualities of Bod
+[491/657] ^21-2  (1 blk, 704 src, 3958 payload) … 8.1s  Also, from the *Dharmasaṃgīti-sūtra*:
+[492/657] ^21-3,^21-4  (2 blk, 1050 src, 3971 payload) … 22.6s  Also, from the *Gaṇḍavyūha Sūtra*:
+[493/657] ^21-5  (1 blk, 757 src, 3232 payload) … 16.7s  Thus it was said, up to that point.
+[494/657] ^21-6  (1 blk, 1208 src, 4155 payload) … 16.9s  In the same way, for those Bodhisattvas who possess 
+[495/657] ^21-7,^21-8  (2 blk, 1031 src, 2277 payload) … 8.9s  That single *śra* of mercury cannot be exhausted by 
+[496/657] ^21-9  (1 blk, 1287 src, 4894 payload) … 37.7s  Also, from the *Maitreyaprasthāna-sūtra*:
+[497/657] ^21-10  (1 blk, 552 src, 1604 payload) … 5.4s  "Noble son, therefore, any bodhisattva who does not 
+[498/657] ^21-11,^21-12,^21-13  (3 blk, 1143 src, 3753 payload) … 13.6s  To think, "I shall give to this one, but I shall not
+[499/657] ^21-14,^21-15,^21-16,^21-17,^21-18,^21-19,^21-20,^21-21,^21-22  (9 blk, 1147 src, 3356 payload) … 21.8s  Even if one were to serve all sentient beings
+[500/657] ^21-23,^21-24,^21-25,^21-26,^21-27,^21-28,^21-29,^21-30,^21-31  (9 blk, 1088 src, 2958 payload) … 15.4s  If a sentient being who desires
+[501/657] ^21-32,^21-33,^21-34,^21-35,^21-36,^21-37,^21-38,^21-39  (8 blk, 1122 src, 3403 payload) … 24.6s  Having abandoned desire and craving,
+[502/657] ^21-40,^21-41,^21-42,^21-43,^21-44,^21-45,^21-46  (7 blk, 1102 src, 3650 payload) … 17.4s  Even if someone were to establish every sentient bei
+[503/657] ^21-47,^21-48,^21-49,^21-50  (4 blk, 1062 src, 3633 payload) … 19.0s  ! marker split failed; retrying 4 blocks singly
+    ^21-47 … 5.5s  Thus it was said. Furthermore, from the *Sāgaramati-
+    ^21-48 … 12.1s  Śāradvatīputra, it is just as, for example, even hun
+    ^21-49 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+76.0s  Śāradvatīputra, it is just as, for example, even a s
+    ^21-50 … 3.5s  Śāradvatīputra, it is just as, for example, a stream
+[504/657] ^21-51,^21-52,^21-53  (3 blk, 929 src, 4104 payload) … 10.6s  “Śāradvatīputra, it is just as, for example, whereve
+[505/657] ^21-54,^21-55,^21-56  (3 blk, 973 src, 4409 payload) … 15.2s  Why is that? Ānanda, suppose this great trichiliocos
+[506/657] ^21-57,^21-58  (2 blk, 1046 src, 4519 payload) … 17.9s  Ānanda, even if the two elders, Śāriputra and Maudga
+[507/657] ^21-59  (1 blk, 578 src, 3993 payload) … 13.1s  Also, from the *Prajñāpāramitā Sūtra*:
+[508/657] ^21-60  (1 blk, 856 src, 4099 payload) … 12.0s  Also, from the *Ratnakūṭa Sūtra*:
+[509/657] ^21-61,^21-62  (2 blk, 935 src, 4140 payload) … 23.8s  Also, from the *Sarvadharmābhyudgama-sūtra*:
+[510/657] ^21-63,^21-64,^21-65  (3 blk, 1119 src, 4454 payload) … 22.2s  Also, from the *Maitreya-siṃhanāda-sūtra*:
+[511/657] ^21-66,^21-67,^21-68,^21-69  (4 blk, 922 src, 3442 payload) … 30.1s  Those who generate the intention
+[512/657] ^21-70  (1 blk, 1306 src, 4687 payload) … 16.9s  Also, from the *Gaṇḍavyūha Sūtra*:
+[513/657] ^22-1,^22-2,^22-3  (3 blk, 1154 src, 2400 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.0s  The Teaching on the Intention Behind Turning Back As
+[514/657] ^22-4,^22-5  (2 blk, 680 src, 2598 payload) … 12.7s  ! marker split failed; retrying 2 blocks singly
+    ^22-4 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+68.1s  Thus it was said. Furthermore, the *Ratnamegha-sūtra
+    ^22-5 … 7.7s  Also, from the *Ratnarāśi-sūtra*:
+[515/657] ^22-6,^22-7  (2 blk, 1146 src, 4420 payload) … 17.5s  Regarding the patience of those *pratyekabuddhas* an
+[516/657] ^22-8,^22-9  (2 blk, 1105 src, 3342 payload) … 14.0s  Also, from the *Sūtra Requested by the Girl Guṇālaṃk
+[517/657] ^22-10,^22-11  (2 blk, 824 src, 3062 payload) … 10.2s  One should not teach such sūtras as these to those w
+[518/657] ^22-12,^22-13  (2 blk, 1060 src, 4355 payload) … 10.4s  “Daughter, it is better for a bodhisattva to perform
+[519/657] ^22-14,^22-15  (2 blk, 1130 src, 4852 payload) … 8.9s  Also, from the *Prajñāpāramitā-sūtra*:
+[520/657] ^23-1,^23-2  (2 blk, 934 src, 4554 payload) … 9.1s  The Teaching on the Intention of Not Forgetting the 
+[521/657] ^23-3,^23-4  (2 blk, 705 src, 4159 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.5s  Furthermore, Nārāyaṇa, if a bodhisattva possesses fo
+[522/657] ^23-5  (1 blk, 1236 src, 3985 payload) … 13.1s  Also, from the *Sūtra Requested by Brahmadatta*:
+[523/657] ^23-6  (1 blk, 323 src, 1375 payload) … 3.2s  Therefore, those foolish people who, desiring what i
+[524/657] ^23-7  (1 blk, 1184 src, 3089 payload) … 14.2s  “Great King, if a person possesses twenty-five quali
+[525/657] ^23-8,^23-9,^23-10  (3 blk, 830 src, 2076 payload) … 9.3s  Also, from the *Sūryagarbha-sūtra*:
+[526/657] ^23-11  (1 blk, 963 src, 4051 payload) … 6.5s  Within the teachings of the Tathāgata Kāśyapa, some 
+[527/657] ^23-12,^23-13,^23-14  (3 blk, 812 src, 4223 payload) … 11.6s  Also, from the *Ratnakūṭa Sūtra*:
+[528/657] ^23-15  (1 blk, 1702 src, 4772 payload) … long block, 2 parts … 32.1s  The appearance of a Buddha occurs for those who are 
+[529/657] ^24-1,^24-2  (2 blk, 1001 src, 2247 payload) … 16.0s  The Teaching Intended to Prohibit Medical Treatment 
+[530/657] ^24-3,^24-4,^24-5,^24-6  (4 blk, 970 src, 4499 payload) … 17.0s  “Śāriputra, at that time, monks of degenerate morali
+[531/657] ^24-7,^24-8  (2 blk, 995 src, 3677 payload) … 13.6s  When a monk practices medical treatment, he will no 
+[532/657] ^24-9,^24-10  (2 blk, 992 src, 4596 payload) … 18.0s  Furthermore, there is this other fault in a base ren
+[533/657] ^24-11  (1 blk, 982 src, 4450 payload) … 12.4s  Furthermore, there is this other fault in practicing
+[534/657] ^24-12,^24-13  (2 blk, 1043 src, 4652 payload) … 16.7s  Furthermore, another fault of practicing medicine is
+[535/657] ^24-14  (1 blk, 1172 src, 2813 payload) … 11.5s  Childish ordinary beings of poor intelligence, lacki
+[536/657] ^24-15,^24-16,^24-17,^24-18,^24-19,^24-20,^24-21,^24-22,^24-23  (9 blk, 976 src, 2222 payload) … 9.5s  If one must practice medicine, one should perform th
+[537/657] ^24-24,^24-25  (2 blk, 1078 src, 3269 payload) … 14.7s  Engaging in medical treatment involves entering into
+[538/657] ^25-1,^25-2  (2 blk, 684 src, 2588 payload) … 12.4s  The Teaching Intended to Prohibit Śramaṇas from Exam
+[539/657] ^25-3,^25-4  (2 blk, 1147 src, 4807 payload) … 13.6s  In this regard, the constellations (*nakṣatra*) do n
+[540/657] ^25-5,^25-6,^25-7  (3 blk, 1088 src, 3472 payload) … 13.0s  Furthermore, the contemplation of the *nakṣatras* (c
+[541/657] ^25-8,^25-9  (2 blk, 996 src, 4837 payload) … 10.8s  A base ascetic who merely claims to be an ascetic, l
+[542/657] ^25-10,^25-11  (2 blk, 1022 src, 4705 payload) … 20.4s  Furthermore, those base renunciants who claim to be 
+[543/657] ^25-12,^25-13,^25-14  (3 blk, 1196 src, 4939 payload) … 9.4s  "A certain unwholesome, afflicted, and unvirtuous st
+[544/657] ^25-15  (1 blk, 741 src, 3982 payload) … 7.8s  Regarding saṃsāra and nirvāṇa: just as other phenome
+[545/657] ^25-16  (1 blk, 776 src, 3663 payload) … 15.1s  A base ascetic who merely claims to be an ascetic do
+[546/657] ^25-17  (1 blk, 821 src, 3791 payload) … 9.5s  When hundreds of thousands of practitioners of yoga 
+[547/657] ^25-18,^25-19,^25-20,^25-21,^25-22,^25-23  (6 blk, 1164 src, 4432 payload) … 6.7s  Also, from the *Ākāśanetra-sūtra*:
+[548/657] ^25-24,^25-25  (2 blk, 137 src, 2194 payload) … 6.8s  Because white and black [actions],
+[549/657] ^26-1,^26-2  (2 blk, 765 src, 2796 payload) … 9.5s  The Teaching on the Intention Behind the Censure of 
+[550/657] ^26-3  (1 blk, 1012 src, 4031 payload) … 10.2s  To rely upon those is to associate with them.
+[551/657] ^26-4,^26-5,^26-6,^26-7,^26-8,^26-9  (6 blk, 1008 src, 2254 payload) … 7.0s  Why is that? Many people think that if one relies up
+[552/657] ^26-10,^26-11,^26-12,^26-13  (4 blk, 985 src, 3280 payload) … 10.6s  If a bhikṣu is to act, he should rely upon the King 
+[553/657] ^26-14,^26-15,^26-16  (3 blk, 1187 src, 3666 payload) … 10.5s  In that case, a *bhikṣu* should rely upon the King o
+[554/657] ^26-17,^26-18,^26-19,^26-20  (4 blk, 1149 src, 4164 payload) … 6.3s  Furthermore, monks, when any precious object whatsoe
+[555/657] ^26-21,^26-22,^26-23,^26-24  (4 blk, 1175 src, 4536 payload) … 9.6s  Furthermore, monks, when a high-ranking king is demo
+[556/657] ^27-1,^27-2  (2 blk, 710 src, 4012 payload) … 10.8s  The Teaching on the Intention Regarding the Generosi
+[557/657] ^27-3  (1 blk, 520 src, 4045 payload) … 6.8s  “Śāriputra, a bodhisattva mahāsattva who has attaine
+[558/657] ^27-4,^27-5,^27-6  (3 blk, 1115 src, 4493 payload) … 11.5s  Also, from the *Satyalakṣaṇa-sūtra* (The Sūtra on th
+[559/657] ^27-7,^27-8  (2 blk, 1020 src, 3285 payload) … 10.4s  Venerable Śāradvatīputra, the activity of giving by 
+[560/657] ^27-9  (1 blk, 474 src, 2863 payload) … 6.6s  To those who are destitute of a home, one gives a ho
+[561/657] ^27-10  (1 blk, 726 src, 4334 payload) … 8.8s  To those who are distressed by the conditions of ill
+[562/657] ^27-11  (1 blk, 853 src, 3645 payload) … 5.8s  In order to bring the branches and accumulations of 
+[563/657] ^27-12,^27-13  (2 blk, 1132 src, 4244 payload) … 14.5s  In order for bodhisattvas to attain the invisible *u
+[564/657] ^27-14  (1 blk, 575 src, 2517 payload) … 5.0s  That generosity is cultivated through the signless (
+[565/657] ^27-15  (1 blk, 706 src, 4070 payload) … 5.3s  That generosity is characterized by the attainment o
+[566/657] ^27-16,^27-17  (2 blk, 850 src, 3761 payload) … 7.4s  That generosity is immeasurable; therefore, it is in
+[567/657] ^27-18  (1 blk, 500 src, 3512 payload) … 10.6s  What are the ten? They are as follows:
+[568/657] ^27-19  (1 blk, 724 src, 3433 payload) … 6.2s  "Noble son, in what way is a bodhisattva’s gift of t
+[569/657] ^27-20  (1 blk, 797 src, 3568 payload) … 8.3s  How is it that a bodhisattva is perfected in the gif
+[570/657] ^27-21  (1 blk, 675 src, 3427 payload) … 8.5s  How is it that a bodhisattva possesses the perfectio
+[571/657] ^27-22  (1 blk, 572 src, 3264 payload) … 6.8s  How is it that a bodhisattva’s perfection of generos
+[572/657] ^27-23  (1 blk, 905 src, 3376 payload) … 8.8s  How is it that a bodhisattva’s gift of compassion is
+[573/657] ^27-24,^27-25  (2 blk, 1079 src, 4418 payload) … 7.7s  How is it that a bodhisattva’s perfection of giving 
+[574/657] ^27-26,^27-27,^27-28  (3 blk, 918 src, 4673 payload) … 11.7s  How is it that a bodhisattva’s perfection of the gif
+[575/657] ^27-29,^27-30,^27-31,^27-32  (4 blk, 1173 src, 4669 payload) … 9.9s  How is it that a bodhisattva’s perfection of non-abi
+[576/657] ^27-33,^27-34  (2 blk, 1132 src, 4448 payload) … 11.5s  In this regard, after a bodhisattva has gradually br
+[577/657] ^27-35  (1 blk, 575 src, 2858 payload) … 3.5s  In that regard, what is the giving of everything?
+[578/657] ^27-36,^27-37  (2 blk, 1074 src, 4865 payload) … 17.0s  In that regard, a bodhisattva gives away his own bod
+[579/657] ^27-38,^27-39  (2 blk, 1083 src, 3169 payload) … 11.0s  Now, regarding the two types of things—internal and 
+[580/657] ^27-40,^27-41  (2 blk, 925 src, 4608 payload) … 9.0s  Even if a bodhisattva’s intention regarding generosi
+[581/657] ^27-42,^27-43,^27-44  (3 blk, 964 src, 4434 payload) … 11.1s  A bodhisattva does not cut and give away his own bod
+[582/657] ^27-45,^27-46  (2 blk, 977 src, 4593 payload) … 16.1s  A bodhisattva does not give to others even items tha
+[583/657] ^27-47  (1 blk, 1043 src, 4396 payload) … 22.9s  Bodhisattvas delight in those who beg, yet they do n
+[584/657] ^27-48,^27-49  (2 blk, 889 src, 4398 payload) … 12.3s  Elephants, horses, chariots, and palanquins;
+[585/657] ^27-50  (1 blk, 832 src, 3969 payload) … 13.5s  A bodhisattva does not give everything to beggars in
+[586/657] ^27-51,^27-52,^27-53  (3 blk, 1021 src, 4335 payload) … 14.8s  A bodhisattva does not give away his own children, w
+[587/657] ^27-54,^27-55,^27-56  (3 blk, 960 src, 4546 payload) … 16.9s  A bodhisattva, having acquired resources in accordan
+[588/657] ^27-57,^27-58,^27-59  (3 blk, 1163 src, 4721 payload) … 14.6s  A bodhisattva does not give gifts with a displeased 
+[589/657] ^27-60,^27-61,^27-62  (3 blk, 660 src, 4032 payload) … 8.5s  They do not practice generosity while looking toward
+[590/657] ^27-63,^27-64  (2 blk, 800 src, 3760 payload) … 10.9s  A bodhisattva also does not give gifts that are inco
+[591/657] ^27-65,^27-66  (2 blk, 1054 src, 4884 payload) … 6.3s  A bodhisattva does not practice generosity by relyin
+[592/657] ^27-67,^27-68  (2 blk, 850 src, 3377 payload) … 5.0s  A bodhisattva is wise, free from laziness, and endow
+[593/657] ^27-69,^27-70,^27-71  (3 blk, 1042 src, 4306 payload) … 21.1s  A bodhisattva is joyful even before giving; while gi
+[594/657] ^27-72  (1 blk, 162 src, 3568 payload) … 2.5s  A bodhisattva, without being asked, creates the oppo
+[595/657] ^27-73  (1 blk, 1048 src, 3722 payload) … 19.7s  A bodhisattva does not practice generosity with corr
+[596/657] ^27-74  (1 blk, 419 src, 3910 payload) … 6.3s  Even if one is unable to completely fulfill the wish
+[597/657] ^27-75  (1 blk, 785 src, 2838 payload) … 9.1s  Furthermore, when a bodhisattva possesses things to 
+[598/657] ^27-76  (1 blk, 441 src, 3201 payload) … 12.2s  Having heard this from him, they too will not misapp
+[599/657] ^27-77  (1 blk, 753 src, 2927 payload) … 8.2s  Furthermore, if the preceptors, teachers, co-residen
+[600/657] ^27-78  (1 blk, 837 src, 3559 payload) … 9.4s  Furthermore, when a bodhisattva possesses the object
+[601/657] ^27-79  (1 blk, 1428 src, 4447 payload) … 17.7s  Furthermore, even if a bodhisattva lacks and does no
+[602/657] ^27-80,^27-81  (2 blk, 1155 src, 2401 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+87.9s  ! marker split failed; retrying 2 blocks singly
+    ^27-80 … 10.5s  Furthermore, a bodhisattva shall neither explain the
+    ^27-81 … 17.9s  If, upon such examination, that bodhisattva perceive
+[603/657] ^27-82  (1 blk, 871 src, 2961 payload) … 13.9s  If, while reflecting in such a manner, one perceives
+[604/657] ^27-83  (1 blk, 628 src, 3808 payload) … 9.6s  If you ask how it is that [the Bodhisattva] does not
+[605/657] ^27-84  (1 blk, 1034 src, 3715 payload) … 13.6s  Furthermore, by repeatedly bringing that merit to mi
+[606/657] ^27-85,^27-86,^27-87  (3 blk, 986 src, 4583 payload) … 17.2s  Furthermore, a bodhisattva gives after having unders
+[607/657] ^27-88  (1 blk, 660 src, 4157 payload) … 13.6s  For when a Bodhisattva possesses the things to be gi
+[608/657] ^27-89  (1 blk, 830 src, 4269 payload) … 10.4s  Furthermore, if a supplicant has approached properly
+[609/657] ^27-90,^27-91  (2 blk, 838 src, 4014 payload) … 8.2s  Furthermore, when a petitioner has arrived properly,
+[610/657] ^27-92  (1 blk, 744 src, 3846 payload) … 17.9s  Thinking that results once enjoyed are of a nature t
+[611/657] ^27-93,^27-94  (2 blk, 1082 src, 4166 payload) … 19.3s  Furthermore, a bodhisattva, having gone to a seclude
+[612/657] ^27-95,^27-96  (2 blk, 1073 src, 4864 payload) … 21.2s  In that regard, what is the bodhisattva’s difficult 
+[613/657] ^27-97,^27-98  (2 blk, 783 src, 4486 payload) … 17.0s  In that regard, what is the noble generosity of the 
+[614/657] ^27-99  (1 blk, 620 src, 3521 payload) … 16.5s  In that regard, what is the bodhisattva’s gift to th
+[615/657] ^27-100,^27-101  (2 blk, 1068 src, 3733 payload) … 16.1s  In that regard, what is the generosity of a bodhisat
+[616/657] ^27-102,^27-103,^27-104  (3 blk, 843 src, 3107 payload) … 13.2s  In that regard, what is the pure generosity of a bod
+[617/657] ^27-105  (1 blk, 1123 src, 4245 payload) … 16.4s  What is the generosity that is without accumulation?
+[618/657] ^27-106,^27-107,^27-108,^27-109,^27-110  (5 blk, 1024 src, 2270 payload) … 13.7s  What is generosity without arrogance?
+[619/657] ^27-111,^27-112,^27-113,^27-114  (4 blk, 1059 src, 4074 payload) … 9.9s  What is the generosity of not turning one’s back?
+[620/657] ^27-115,^27-116,^27-117  (3 blk, 1064 src, 4490 payload) … 10.3s  ! marker split failed; retrying 3 blocks singly
+    ^27-115 … 3.5s  Also, from the *Sūtra Requested by the Sage Vyāsa*:
+    ^27-116 … 3.4s  "Great Seer, whatever is given with faith, however s
+    ^27-117 … 7.6s  Furthermore, Great Sage, one should fully perfect fi
+[621/657] ^27-118,^27-119  (2 blk, 607 src, 3569 payload) … 6.5s  The great sage Vyāsa asked:
+[622/657] ^27-120  (1 blk, 881 src, 4195 payload) … 8.8s  Furthermore, regarding what constitutes a great gift
+[623/657] ^27-121,^27-122,^27-123,^27-124,^27-125,^27-126  (6 blk, 1171 src, 4483 payload) … 12.1s  Desiring these purities of generosity, one should th
+[624/657] ^27-127,^27-128,^27-129,^27-130,^27-131,^27-132  (6 blk, 1129 src, 3946 payload) … 8.3s  Having given a gift, one does not dwell upon the thi
+[625/657] ^27-133  (1 blk, 3762 src, 5993 payload) … long block, 4 parts … 35.7s  Also, from the *Sūtra Definitely Teaching Generosity
+[626/657] ^28-1  (1 blk, 1221 src, 2273 payload) … 12.4s  Teaching the Intention Regarding the Discordant Fact
+[627/657] ^28-2,^28-3,^28-4  (3 blk, 1004 src, 2250 payload) … 8.7s  “Śāriputra, how should a bodhisattva who has gone fo
+[628/657] ^28-5,^28-6,^28-7  (3 blk, 1021 src, 4837 payload) … 12.0s  There is no giving that discriminates between worthy
+[629/657] ^28-8,^28-9  (2 blk, 960 src, 3694 payload) … 18.6s  There is no giving that is inferior.
+[630/657] ^28-10,^28-11  (2 blk, 834 src, 4586 payload) … 12.3s  Also, from the *Sūtra Requested by the Sage Vyāsa*:
+[631/657] ^28-12  (1 blk, 611 src, 3631 payload) … 6.7s  Great Sage, one should regard generosity as being en
+[632/657] ^28-13  (1 blk, 1078 src, 4632 payload) … 8.5s  If one gives gifts to robbers and the like out of fe
+[633/657] ^28-14  (1 blk, 1007 src, 4557 payload) … 10.6s  Furthermore, if after giving a gift, one is tormente
+[634/657] ^28-15  (1 blk, 767 src, 4151 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.6s  Furthermore, if one gives out of affection for a wom
+[635/657] ^28-16,^28-17  (2 blk, 737 src, 3807 payload) … 12.2s  Great Sages, these thirty-two types [of generosity] 
+[636/657] ^28-18  (1 blk, 593 src, 3512 payload) … 3.7s  Also, from the *Sūtra on the Complete Purification o
+[637/657] ^28-19  (1 blk, 1110 src, 4087 payload) … 16.3s  In that regard, how is it that a bodhisattva, when p
+[638/657] ^28-20,^28-21,^28-22  (3 blk, 1150 src, 2396 payload) … 7.6s  In that regard, how is it that one does not differen
+[639/657] ^28-23,^28-24,^28-25  (3 blk, 1163 src, 4445 payload) … 16.7s  Equanimity of intention toward others;
+[640/657] ^28-26,^28-27,^28-28,^28-29,^28-30  (5 blk, 986 src, 3895 payload) … 9.5s  Having completely abandoned the four perceptions, he
+[641/657] ^28-31,^28-32,^28-33  (3 blk, 889 src, 3738 payload) … 6.1s  He will practice generosity while never being parted
+[642/657] ^28-34,^28-35,^28-36  (3 blk, 1072 src, 4755 payload) … 9.2s  Through the complete purity of four types of knowled
+[643/657] ^28-37,^28-38  (2 blk, 957 src, 4745 payload) … 9.8s  Also, from the *Gaganagañjaparipṛcchā-sūtra*:
+[644/657] ^28-39,^28-40  (2 blk, 794 src, 4389 payload) … 10.2s  Also, from the *Sūtrālaṃkāra*:
+[645/657] ^29-1,^29-2,^29-3,^29-4,^29-5  (5 blk, 1184 src, 4408 payload) … 15.8s  The Intentional Teaching on the Benefits of Generosi
+[646/657] ^29-6,^29-7,^29-8,^29-9,^29-10  (5 blk, 975 src, 3337 payload) … 15.5s  Also, from the *Ratnaguṇasaṃcayagāthā* (Verses Summa
+[647/657] ^29-11  (1 blk, 475 src, 3341 payload) … 4.2s  Also, from the *Bodhisattvapiṭaka-sūtra*:
+[648/657] ^29-12,^29-13  (2 blk, 837 src, 4012 payload) … 10.3s  By giving incense and garlands, one fully attains th
+[649/657] ^29-14  (1 blk, 601 src, 3756 payload) … 3.1s  What are the ten? They are as follows:
+[650/657] ^29-15  (1 blk, 756 src, 3382 payload) … 5.4s  By giving pleasure groves and forests of asceticism,
+[651/657] ^29-16  (1 blk, 695 src, 3606 payload) … 7.0s  Śāriputra, when a bodhisattva who desires awakening 
+[652/657] ^29-17,^29-18  (2 blk, 1143 src, 4242 payload) … 14.4s  By giving his limbs and extremities, he thoroughly a
+[653/657] ^29-19,^29-20,^29-21  (3 blk, 1126 src, 3275 payload) … 7.9s  It is like this:
+[654/657] ^29-22  (1 blk, 1666 src, 4468 payload) … long block, 2 parts … 18.5s  What are these twelve? They are as follows:
+[655/657] ^29-23,^29-24  (2 blk, 946 src, 2192 payload) … 11.7s  Also, from the *Sūtra on the Array of Mañjuśrī’s Bud
+[656/657] ^29-25,^29-26,^29-27  (3 blk, 1179 src, 4646 payload) … 11.9s  Generosity pertaining to those who have gone forth;
+[657/657] ^29-28,^29-29,^29-30,^29-31  (4 blk, 799 src, 2585 payload) … 12.5s  Whatever merit there is herein, may it be dedicated 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHK-en.md  (1575/1575 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHK-en.jsonl
+calls  657 planned for 1575 blocks; 1575 blocks translated
+note   16 batch(es) fell back to one-block calls: ^3-34,^3-35,^3-36; ^4-87,^4-88; ^7-3,^7-4; ^7-61,^7-62; ^7-69,^7-70 …
+note   680 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 1→5, ^1-5: 1→3, ^1-7: 1→5, ^1-8: 1→2, ^1-9: 1→2, ^1-10: 1→5, ^1-11: 1→2, ^1-12: 1→5, ^1-26: 1→2 …
+
+===== 2026-12-20T01:05:11 --headings
+source     : 1-SOURCES/Text/At_3CHK.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 31 total, 0 already in ledger, 31 to do
+batching   : 2 call(s) for 31 heading(s)
+[1/2] 20 heading(s) ^0… 17.8s  ! marker split failed; retrying 20 singly
+[2/2] 11 heading(s) ^19-0… 3.2s  The teaching on the underlying intention regarding t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHK-en.md  (31 heading(s) translated this run)

@@ -1,0 +1,29 @@
+
+===== 2026-12-19T22:30:20 blocks
+source     : 1-SOURCES/Text/At_3CI4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 7 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 47 src, 1020 payload) … 1.8s  Homage to the glorious Vajravidāraṇa!
+[2/7] ^1-1,^1-2  (2 blk, 1171 src, 2607 payload) … 24.4s  A practitioner endowed with the samaya who wishes to
+[3/7] ^1-3  (1 blk, 353 src, 2932 payload) … 6.4s  Furthermore, one should invite [the deities] with th
+[4/7] ^1-4  (1 blk, 1295 src, 4811 payload) … 25.6s  Thus, within each respective vase, upon a lotus and 
+[5/7] ^1-5,^1-6  (2 blk, 954 src, 2237 payload) … 23.3s  Having generated [the deity] in that way, invite the
+[6/7] ^1-7,^1-8  (2 blk, 674 src, 4410 payload) … 16.0s  Then, having again presented the drinking water (*ar
+[7/7] ^a-1  (1 blk, 89 src, 3171 payload) … 3.4s  The ritual for conferring empowerment into the maṇḍa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI4-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CI4-en.jsonl
+calls  7 planned for 10 blocks; 10 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→12, ^1-4: 1→21, ^1-5: 1→18
+
+===== 2026-12-19T22:32:01 --headings
+source     : 1-SOURCES/Text/At_3CI4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  The Ritual for Bestowing Empowerment in the Maṇḍala 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CI4-en.md  (5 heading(s) translated this run)

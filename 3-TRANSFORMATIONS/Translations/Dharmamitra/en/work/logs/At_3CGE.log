@@ -1,0 +1,40 @@
+
+===== 2026-12-19T17:53:48 blocks
+source     : 1-SOURCES/Text/At_3CGE.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 15 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2  (2 blk, 154 src, 1304 payload) … 2.7s  In the language of India:
+[2/15] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1102 src, 2811 payload) … 29.1s  Embodiment of compassion, the stable form of the Wra
+[3/15] ^1-5,^1-6  (2 blk, 200 src, 3630 payload) … 3.7s  The five families of the center and the four directi
+[4/15] ^1-7  (1 blk, 117 src, 2301 payload) … 4.7s  Vajravīrya is dark blue in color;
+[5/15] ^1-8  (1 blk, 154 src, 2249 payload) … 2.9s  The emanated wrathful king, Vajra Mahārāga,
+[6/15] ^1-9  (1 blk, 158 src, 2216 payload) … 10.7s  The emanated wrathful deity, Vajratīkṣṇa,
+[7/15] ^1-10  (1 blk, 146 src, 2498 payload) … 6.4s  To the emanated wrathful deity, Blazing Vajra,
+[8/15] ^1-11  (1 blk, 150 src, 2554 payload) … 3.5s  Vajrakrodha is yellow in color;
+[9/15] ^1-12  (1 blk, 159 src, 2529 payload) … 11.1s  Vajra Caṇḍamahāroṣaṇa is dark green in color;
+[10/15] ^1-13  (1 blk, 151 src, 2517 payload) … 5.1s  I, the emanated wrathful deity, the Lord of Vajra Me
+[11/15] ^1-14  (1 blk, 156 src, 2531 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+66.8s  To the emanated wrathful deity, Great Vajra Caṇḍa:
+[12/15] ^1-15  (1 blk, 159 src, 2573 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+67.6s  The power of the Vajra Cause is dark red;
+[13/15] ^1-16,^1-17,^1-18,^1-19  (4 blk, 442 src, 3016 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+76.4s  Through the diverse activities of the Supreme Vajra,
+[14/15] ^a-1  (1 blk, 62 src, 1942 payload) … 13.5s  This concludes the work composed by the great master
+[15/15] ^a-2  (1 blk, 98 src, 1769 payload) … 2.6s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGE-en.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGE-en.jsonl
+calls  15 planned for 23 blocks; 23 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 8→7
+
+===== 2026-12-19T17:58:55 --headings
+source     : 1-SOURCES/Text/At_3CGE.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 19.5s  Praise to the Noble King of Wrathful Deities, Acala
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGE-en.md  (16 heading(s) translated this run)

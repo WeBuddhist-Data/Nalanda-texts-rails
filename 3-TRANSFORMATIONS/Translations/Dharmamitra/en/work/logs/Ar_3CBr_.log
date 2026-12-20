@@ -1,0 +1,27 @@
+
+===== 2026-12-19T16:23:29 blocks
+source     : 1-SOURCES/Text/Ar_3CBr_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 5 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 183 src, 1323 payload) … 5.6s  Praise to the Fifteen Goddesses of Nairātmyā
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1101 src, 2878 payload) … 33.1s  In order to tame those of various inclinations who a
+[3/5] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1096 src, 3643 payload) … 22.2s  Śavarī, the unconditioned state of the three times,
+[4/5] ^1-15,^1-16,^1-17,^1-18  (4 blk, 872 src, 3486 payload) … 23.8s  Moving through space like an illusion or a mirage,
+[5/5] ^a-1  (1 blk, 90 src, 3231 payload) … 15.8s  This concludes the praise to the fifteen deities of 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBr_-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBr_-en.jsonl
+calls  5 planned for 21 blocks; 21 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-18: 3→4
+
+===== 2026-12-19T16:25:10 --headings
+source     : 1-SOURCES/Text/Ar_3CBr_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.6s  The Praise to the Fifteen Deities of Nairātmyā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBr_-en.md  (5 heading(s) translated this run)

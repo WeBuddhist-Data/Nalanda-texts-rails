@@ -1,0 +1,34 @@
+
+===== 2026-12-19T21:59:42 blocks
+source     : 1-SOURCES/Text/At_3CGy_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 66 total, 0 already in ledger, 66 to do
+batching   : 12 calls for 66 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 142 src, 1270 payload) … 2.9s  In the language of India:
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 668 src, 2342 payload) … 12.8s  Having prostrated with great devotion to all the Vic
+[3/12] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1072 src, 3355 payload) … 19.5s  To those noble beings who desire supreme enlightenme
+[4/12] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (8 blk, 1153 src, 3901 payload) … 10.3s  From the *Sūtra Requested by Śūra-datta*,
+[5/12] ^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (9 blk, 1130 src, 3379 payload) … 26.9s  One who is skilled in the ritual of the vows,
+[6/12] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (9 blk, 1159 src, 3425 payload) … 21.0s  The cause for the complete purity of one’s own body,
+[7/12] ^2-33,^2-34,^2-35  (3 blk, 373 src, 2696 payload) … 21.0s  If a yogi achieves calm abiding (*śamatha*),
+[8/12] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1094 src, 3497 payload) … 30.0s  In order to eliminate doubts concerning
+[9/12] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (8 blk, 973 src, 3581 payload) … 12.3s  Therefore, because the nature of all phenomena witho
+[10/12] ^3-17,^3-18,^3-19,^3-20,^3-21,^3-22  (6 blk, 1137 src, 3542 payload) … 16.9s  Through the power of mantra itself,
+[11/12] ^a-1  (1 blk, 85 src, 2630 payload) … 3.0s  The Lamp for the Path to Enlightenment, composed by 
+[12/12] ^a-2  (1 blk, 143 src, 2283 payload) … 4.3s  Translated and finalized by the great Indian precept
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGy_-en.md  (66/66 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGy_-en.jsonl
+calls  12 planned for 66 blocks; 66 blocks translated
+note   13 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→3, ^2-1: 4→3, ^2-3: 8→7, ^2-4: 10→9, ^2-6: 4→5, ^2-9: 8→7, ^2-17: 6→5, ^2-26: 4→3, ^2-35: 4→3 …
+
+===== 2026-12-19T22:02:43 --headings
+source     : 1-SOURCES/Text/At_3CGy_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 2.0s  The Lamp for the Path to Enlightenment
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGy_-en.md  (8 heading(s) translated this run)

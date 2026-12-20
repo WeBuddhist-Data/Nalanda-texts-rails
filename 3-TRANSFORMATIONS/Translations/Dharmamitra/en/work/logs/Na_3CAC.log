@@ -1,0 +1,28 @@
+
+===== 2026-12-20T00:41:32 blocks
+source     : 1-SOURCES/Text/Na_3CAC.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 6 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 52 src, 992 payload) … 1.3s  Homage to the Blessed One, the glorious Vajrapāṇi.
+[2/6] ^1-1,^1-2  (2 blk, 337 src, 1758 payload) … 7.2s  A vidyādhara who wishes to perform the full approach
+[3/6] ^2-1  (1 blk, 51 src, 2287 payload) … 1.1s  The protection of wisdom is the meditation on emptin
+[4/6] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 981 src, 3433 payload) … 10.1s  Regarding the protection of non-duality, the pith in
+[5/6] ^3-8  (1 blk, 262 src, 2534 payload) … 4.5s  Having meditated on taking refuge, generating bodhic
+[6/6] ^a-1  (1 blk, 76 src, 2737 payload) … 5.5s  May there be liberation from malignant diseases! Thi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAC-en.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAC-en.jsonl
+calls  6 planned for 13 blocks; 13 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 2→1, ^3-7: 5→4
+
+===== 2026-12-20T00:42:02 --headings
+source     : 1-SOURCES/Text/Na_3CAC.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 1.8s  The Seven-Limb Sadhana
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAC-en.md  (7 heading(s) translated this run)

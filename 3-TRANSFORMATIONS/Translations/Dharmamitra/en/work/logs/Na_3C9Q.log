@@ -1,0 +1,33 @@
+
+===== 2026-12-20T00:03:28 blocks
+source     : 1-SOURCES/Text/Na_3C9Q.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 26 total, 0 already in ledger, 26 to do
+batching   : 11 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 173 src, 1320 payload) … 4.6s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3  (3 blk, 1133 src, 2884 payload) … 12.8s  He stands in the even-stride posture upon fallen cor
+[3/11] ^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (6 blk, 1117 src, 4465 payload) … 10.5s  The Bhagavatī:
+[4/11] ^1-10,^1-11  (2 blk, 1119 src, 3585 payload) … 14.3s  Then, having offered incense made of poison, great b
+[5/11] ^1-12,^1-13,^1-14  (3 blk, 1118 src, 4933 payload) … 16.0s  One should perform the recitation until the signs ar
+[6/11] ^1-15,^1-16  (2 blk, 619 src, 4321 payload) … 8.9s  Having thus performed the preliminaries, from that p
+[7/11] ^2-1  (1 blk, 719 src, 3426 payload) … 22.3s  The application of the ritual activity (*karmayoga*)
+[8/11] ^2-2  (1 blk, 1231 src, 4339 payload) … 13.0s  OṂ MAHĀKĀLĪYE |
+[9/11] ^2-3,^2-4  (2 blk, 1140 src, 2403 payload) … 17.0s  Upon being exhorted by the Pervasive Lord (*Vibhu*),
+[10/11] ^2-5,^2-6,^2-7  (3 blk, 660 src, 3150 payload) … 11.4s  Alternatively, having placed the *liṅga* previously 
+[11/11] ^a-1  (1 blk, 104 src, 2977 payload) … 3.7s  Translated from the presence of the Paṇḍita Śrī Vana
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9Q-en.md  (26/26 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9Q-en.jsonl
+calls  11 planned for 26 blocks; 26 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→10, ^1-4: 1→5, ^1-5: 1→4, ^1-6: 1→7, ^1-9: 1→3, ^1-10: 1→25, ^1-11: 1→36, ^2-1: 1→11, ^2-2: 1→14 …
+
+===== 2026-12-20T00:05:43 --headings
+source     : 1-SOURCES/Text/Na_3C9Q.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.5s  The Sādhana of Glorious Mahākāla with Consort
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9Q-en.md  (6 heading(s) translated this run)

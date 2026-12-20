@@ -1,0 +1,91 @@
+
+===== 2026-12-19T23:21:20 blocks
+source     : 1-SOURCES/Text/Dh_3CF8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 148 total, 0 already in ledger, 148 to do
+batching   : 65 calls for 148 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/65] ^I-1,^I-2  (2 blk, 151 src, 1308 payload) … 6.2s  In the language of India:
+[2/65] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 679 src, 2403 payload) … 7.9s  Since the basis for establishing an object that is h
+[3/65] ^1-7,^1-8,^1-9  (3 blk, 828 src, 3239 payload) … 11.5s  Because the property-bearer (*dharmin*) of the examp
+[4/65] ^1-10  (1 blk, 395 src, 3983 payload) … 8.1s  Its part is its property (*dharma*). 
+[5/65] ^1-11  (1 blk, 882 src, 3953 payload) … 13.7s  Regarding that, the property of the subject (*pakṣad
+[6/65] ^1-12  (1 blk, 674 src, 4032 payload) … 7.9s  All those who possess the realization of seeking to 
+[7/65] ^1-13,^1-14,^1-15  (3 blk, 1011 src, 4223 payload) … 7.9s  Because a conceptual construction that arises throug
+[8/65] ^1-16,^1-17  (2 blk, 883 src, 3592 payload) … 7.8s  Regarding the ascertainment of positive concomitance
+[9/65] ^1-18  (1 blk, 745 src, 4292 payload) … 5.6s  The certainty of the positive concomitance (*anvaya*
+[10/65] ^1-19  (1 blk, 461 src, 3789 payload) … 15.3s  That which possesses such characteristics is of thre
+[11/65] ^1-20,^1-21,^1-22  (3 blk, 1133 src, 3706 payload) … 8.5s  In this regard, that which possesses the mere essenc
+[12/65] ^1-23,^1-24  (2 blk, 633 src, 3402 payload) … 9.4s  Who is there to point out the object of comprehensio
+[13/65] ^1-25  (1 blk, 949 src, 4021 payload) … 17.1s  For the time being, what is the use of presenting th
+[14/65] ^1-26,^1-27  (2 blk, 1181 src, 4900 payload) … 15.0s  For a start, completely cast aside attachment to wor
+[15/65] ^1-28,^1-29  (2 blk, 1057 src, 4489 payload) … 17.3s  How is it to be understood that whatever possesses p
+[16/65] ^1-30,^1-31,^1-32  (3 blk, 1036 src, 4690 payload) … 12.2s  Whatever is the intrinsic nature (*svabhāva*) of som
+[17/65] ^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (8 blk, 1165 src, 5005 payload) … 15.0s  Therefore, that which is the final particular state 
+[18/65] ^1-41,^1-42  (2 blk, 1036 src, 3344 payload) … 16.6s  No, for it is by means of the specific distinctions 
+[19/65] ^1-43  (1 blk, 820 src, 2323 payload) … 12.6s  Furthermore, if the clay were something distinct in 
+[20/65] ^1-44  (1 blk, 1100 src, 4691 payload) … 9.4s  Therefore, even though the result is actually of a s
+[21/65] ^1-45,^1-46,^1-47,^1-48,^1-49  (5 blk, 1132 src, 2405 payload) … 18.3s  If the conditions for those [causes] which are momen
+[22/65] ^1-50,^1-51  (2 blk, 1112 src, 3151 payload) … 12.6s  Because the continuum of conditioned phenomena (*saṃ
+[23/65] ^1-52  (1 blk, 705 src, 1985 payload) … 14.0s  Can a cause produce an effect by itself alone?
+[24/65] ^1-53,^1-54  (2 blk, 1012 src, 4359 payload) … 15.1s  Furthermore, if that [cause] is endowed with all its
+[25/65] ^1-55,^1-56,^1-57  (3 blk, 1146 src, 4930 payload) … 23.9s  Is it then both a mother and a barren woman? What is
+[26/65] ^1-58  (1 blk, 48 src, 3474 payload) … 2.6s  If it is argued that [the cause] does not produce [t
+[27/65] ^1-59  (1 blk, 1143 src, 4769 payload) … 21.1s  Now, how is it that [the cause] possesses an essenti
+[28/65] ^1-60  (1 blk, 865 src, 1944 payload) … 24.9s  If, in the case of large-grained rice and so forth, 
+[29/65] ^1-61,^1-62  (2 blk, 846 src, 4508 payload) … 9.2s  Regarding the production of an effect from a cause t
+[30/65] ^1-63,^1-64  (2 blk, 515 src, 4190 payload) … 15.3s  I am not at all weary of speaking again and again. E
+[31/65] ^1-65,^1-66  (2 blk, 1002 src, 3972 payload) … 11.0s  In each moment, how is it that particularities arise
+[32/65] ^1-67  (1 blk, 459 src, 4031 payload) … 4.7s  It depends upon production. If its very nature were 
+[33/65] ^1-68  (1 blk, 825 src, 3512 payload) … 9.4s  Regarding those things that abide as a collection of
+[34/65] ^1-69,^1-70,^1-71,^1-72,^1-73  (5 blk, 1128 src, 4464 payload) … 17.0s  That which becomes something other than its previous
+[35/65] ^1-74,^1-75,^1-76,^1-77  (4 blk, 1138 src, 3632 payload) … 15.2s  It remains eternally so even later, because its esse
+[36/65] ^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (6 blk, 957 src, 3681 payload) … 14.4s  When another object is to be known, the effect is th
+[37/65] ^1-84,^1-85  (2 blk, 1157 src, 3845 payload) … 13.0s  ! marker split failed; retrying 2 blocks singly
+    ^1-84 … 9.9s  It is not so. That which does not arise from it [the
+    ^1-85 … 2.8s  Therefore, the cause is never mistaken for its effec
+[38/65] ^1-86  (1 blk, 117 src, 1551 payload) … 8.2s  One also observes that things can arise even from he
+[39/65] ^1-87  (1 blk, 1414 src, 3202 payload) … 21.3s  It does not arise from a dissimilar class (*vijātīya
+[40/65] ^1-88,^1-89  (2 blk, 1104 src, 2377 payload) … 11.8s  The non-perception of that which has become an objec
+[41/65] ^1-90,^1-91,^1-92,^1-93  (4 blk, 1011 src, 3823 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.3s  How is it that the existence of another constitutes 
+[42/65] ^1-94,^1-95  (2 blk, 630 src, 3621 payload) … 5.1s  By the very establishment of the existence of the "o
+[43/65] ^1-96,^1-97  (2 blk, 1001 src, 4616 payload) … 13.1s  If words and objects were to indicate that [absence]
+[44/65] ^1-98,^1-99,^1-100,^1-101  (4 blk, 914 src, 3285 payload) … 10.9s  The very place where something is said to be absent 
+[45/65] ^1-102,^1-103,^1-104  (3 blk, 1162 src, 3544 payload) … 10.2s  What is in contradiction with what?
+[46/65] ^1-105,^1-106,^1-107,^1-108,^1-109  (5 blk, 938 src, 4590 payload) … 9.7s  If it is argued that one realizes the absence of wat
+[47/65] ^1-110  (1 blk, 692 src, 2804 payload) … 8.3s  If, in that way, the exclusion of the other were est
+[48/65] ^1-111  (1 blk, 756 src, 4233 payload) … 6.1s  If the nature of other things is excluded, then that
+[49/65] ^1-112,^1-113  (2 blk, 818 src, 3972 payload) … 5.2s  In this regard, the engagement of a valid cognition 
+[50/65] ^1-114,^1-115  (2 blk, 1122 src, 4582 payload) … 9.8s  Furthermore, the observation of the presence of anot
+[51/65] ^1-116,^1-117  (2 blk, 564 src, 3604 payload) … 10.1s  That non-apprehension is of three types:
+[52/65] ^1-118  (1 blk, 687 src, 3440 payload) … 6.8s  If the non-perception of the essence of a cause or a
+[53/65] ^1-119,^1-120  (2 blk, 802 src, 4043 payload) … 14.6s  Others claim that the definition of a logical reason
+[54/65] ^1-121,^1-122,^1-123  (3 blk, 830 src, 4395 payload) … 10.4s  Why then does this affliction seek out suffering by 
+[55/65] ^1-124,^1-125  (2 blk, 923 src, 4357 payload) … 8.9s  [The reason] is the non-observation of a sublation (
+[56/65] ^1-126  (1 blk, 675 src, 1930 payload) … 10.4s  If that were the case, it might follow that even if 
+[57/65] ^1-127,^1-128  (2 blk, 921 src, 4234 payload) … 15.6s  Therefore, invalidation (*bādhā*) and the state of b
+[58/65] ^1-129,^1-130  (2 blk, 968 src, 4694 payload) … 9.7s  Furthermore, is the impossibility of a counter-reaso
+[59/65] ^1-131,^1-132  (2 blk, 722 src, 2551 payload) … 6.2s  Does one not also fail to demonstrate the nature of 
+[60/65] ^1-133  (1 blk, 1159 src, 4734 payload) … 14.8s  This is neither fit to be proclaimed, nor is it fit 
+[61/65] ^1-134,^1-135,^1-136,^1-137  (4 blk, 1083 src, 2356 payload) … 21.0s  If cognition itself is not a property of the logical
+[62/65] ^1-138,^1-139  (2 blk, 1020 src, 4569 payload) … 20.2s  Existence and non-existence are to be understood thr
+[63/65] ^1-140,^1-141,^1-142,^1-143,^1-144  (5 blk, 1117 src, 3887 payload) … 21.1s  Because the mere mention of existence and non-existe
+[64/65] ^a-1  (1 blk, 65 src, 2752 payload) … 1.8s  The *Hetubindu* (Drop of Reasoning), composed by the
+[65/65] ^a-2  (1 blk, 112 src, 2784 payload) … 2.1s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF8-en.md  (148/148 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF8-en.jsonl
+calls  65 planned for 148 blocks; 148 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-84,^1-85
+note   49 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→2, ^1-7: 1→5, ^1-10: 1→5, ^1-11: 1→5, ^1-12: 1→5, ^1-18: 1→5, ^1-23: 1→3, ^1-25: 1→3, ^1-27: 1→5 …
+
+===== 2026-12-19T23:35:54 --headings
+source     : 1-SOURCES/Text/Dh_3CF8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 2.7s  The Treatise Known as *The Drop of Reasoning* (*Hetu
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF8-en.md  (9 heading(s) translated this run)

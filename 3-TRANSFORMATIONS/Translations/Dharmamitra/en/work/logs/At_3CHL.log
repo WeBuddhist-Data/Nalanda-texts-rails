@@ -1,0 +1,81 @@
+
+===== 2026-12-19T22:08:49 blocks
+source     : 1-SOURCES/Text/At_3CHL.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 420 total, 0 already in ledger, 420 to do
+batching   : 59 calls for 420 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/59] ^I-1,^I-2  (2 blk, 176 src, 1348 payload) … 8.8s  In the language of India:
+[2/59] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1117 src, 2904 payload) … 30.1s  Completely liberated from the obscurations of the kn
+[3/59] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1155 src, 3704 payload) … 14.3s  Abiding in the presence of all the Buddhas
+[4/59] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (9 blk, 1157 src, 3653 payload) … 27.4s  Bodhicitta and Buddhahood itself
+[5/59] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (9 blk, 1126 src, 3560 payload) … 17.2s  The glorious one, whose nature is wisdom and method,
+[6/59] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41  (6 blk, 1040 src, 3429 payload) … 19.3s  The Perfectly Awakened Ones, eternal and so forth,
+[7/59] ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49  (8 blk, 1126 src, 4138 payload) … 18.8s  You are the Vajra of Desire, of great benefit throug
+[8/59] ^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57  (8 blk, 1169 src, 3662 payload) … 33.1s  The generation of the person is the enjoyment of the
+[9/59] ^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65  (8 blk, 1133 src, 3724 payload) … 18.9s  Holder of the body of the glorious Buddha,
+[10/59] ^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74  (9 blk, 1139 src, 3740 payload) … 27.3s  The sword of the heart-moon, the light of the essenc
+[11/59] ^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (9 blk, 1103 src, 3534 payload) … 26.6s  Moharatī is in the southeast;
+[12/59] ^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91  (8 blk, 1183 src, 3619 payload) … 22.5s  Vighnāntakṛt subdues obstructors.
+[13/59] ^1-92,^1-93,^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100  (9 blk, 1119 src, 4009 payload) … 23.4s  I praise the wheel of all phenomena.
+[14/59] ^1-101,^1-102,^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109  (9 blk, 1112 src, 3572 payload) … 25.8s  Abiding within the center of the symbolic mark at th
+[15/59] ^1-110,^1-111,^1-112,^1-113,^1-114,^1-115,^1-116,^1-117,^1-118  (9 blk, 1115 src, 3552 payload) … 9.4s  Embraced by the grace of awareness,
+[16/59] ^1-119,^1-120,^1-121,^1-122,^1-123,^1-124,^1-125,^1-126,^1-127  (9 blk, 1093 src, 3480 payload) … 9.3s  By completely abandoning one’s own misconceptions,
+[17/59] ^1-128,^1-129,^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136  (9 blk, 1110 src, 3605 payload) … 17.6s  Regarding the restoration from breaches of the commi
+[18/59] ^1-137,^1-138,^1-139,^1-140,^1-141,^1-142,^1-143,^1-144,^1-145  (9 blk, 1109 src, 3639 payload) … 12.5s  Recite one hundred thousand of the Cakravartin mantr
+[19/59] ^1-146,^1-147,^1-148,^1-149,^1-150,^1-151,^1-152  (7 blk, 1192 src, 3700 payload) … 11.7s  By means of the mantra *oṃ bhū khaṃ*,
+[20/59] ^1-153,^1-154,^1-155,^1-156,^1-157,^1-158,^1-159,^1-160  (8 blk, 1178 src, 3559 payload) … 9.3s  Then, beholding the realms of beings shrouded in dar
+[21/59] ^1-161,^1-162,^1-163,^1-164  (4 blk, 459 src, 2999 payload) … 3.4s  O Goddess, you have become the witness
+[22/59] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1024 src, 3370 payload) … 10.6s  One should perform the preliminary consecration of t
+[23/59] ^2-7,^2-8,^2-9  (3 blk, 826 src, 3641 payload) … 17.2s  Grant your blessing so that the Buddha may act for t
+[24/59] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1176 src, 4732 payload) … 19.6s  Even those of inferior capacity should be consecrate
+[25/59] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15  (8 blk, 1143 src, 3811 payload) … 15.8s  All the Perfect Buddhas who have passed away,
+[26/59] ^3-16,^3-17,^3-18,^3-19,^3-20,^3-21,^3-22  (7 blk, 1095 src, 3471 payload) … 14.2s  Give the ritual rinsing water and the water for sipp
+[27/59] ^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29  (7 blk, 1144 src, 4031 payload) … 17.7s  This supreme path, from which the Great Vehicle aris
+[28/59] ^3-30,^3-31,^3-32,^3-33,^3-34,^3-35,^3-36,^3-37  (8 blk, 1157 src, 4127 payload) … 10.4s  The wisdom-mind of Vairocana and the others,
+[29/59] ^3-38,^3-39,^3-40,^3-41,^3-42  (5 blk, 1012 src, 3706 payload) … 19.5s  From the northeast, the iron wall
+[30/59] ^3-43,^3-44,^3-45,^3-46,^3-47  (5 blk, 1051 src, 4500 payload) … 23.4s  The lines for the pillars of the wheels and so forth
+[31/59] ^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (6 blk, 1102 src, 3773 payload) … 26.4s  One should draw the lines evenly,
+[32/59] ^3-54,^3-55,^3-56,^3-57,^3-58  (5 blk, 1075 src, 3790 payload) … 17.0s  Having thus drawn the entire maṇḍala,
+[33/59] ^3-59,^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66  (8 blk, 1117 src, 4074 payload) … 14.4s  Having performed the blessing of the eyes, the body,
+[34/59] ^3-67,^3-68,^3-69,^3-70,^3-71,^3-72,^3-73,^3-74,^3-75,^3-76  (10 blk, 966 src, 3739 payload) … 22.7s  Reciting the three *tattvas* as before,
+[35/59] ^3-77,^3-78,^3-79,^3-80,^3-81  (5 blk, 543 src, 2348 payload) … 9.9s  Oṃ apratihata-vajrāya svāhā.
+[36/59] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8  (8 blk, 1141 src, 3593 payload) … 12.3s  Through the ritual for the entrance of the disciples
+[37/59] ^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15  (7 blk, 1051 src, 3450 payload) … 13.7s  All phenomena are like reflections:
+[38/59] ^4-16,^4-17,^4-18,^4-19,^4-20,^4-21,^4-22,^4-23  (8 blk, 1178 src, 3901 payload) … 23.8s  Today you have entered the family of all the Tathāga
+[39/59] ^4-24,^4-25,^4-26,^4-27,^4-28,^4-29,^4-30  (7 blk, 858 src, 3359 payload) … 25.1s  From BAṂ arises water, white in color,
+[40/59] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 1138 src, 3519 payload) … 26.5s  Next, the wheel should be shown.
+[41/59] ^5-9,^5-10,^5-11,^5-12,^5-13,^5-14,^5-15  (7 blk, 1116 src, 3823 payload) … 26.5s  This is the [vajra] of all the Buddhas,
+[42/59] ^5-16,^5-17,^5-18,^5-19,^5-20,^5-21,^5-22,^5-23  (8 blk, 1083 src, 3570 payload) … 29.8s  Therefore, the supreme Buddhas and Bodhisattvas,
+[43/59] ^5-24,^5-25,^5-26,^5-27,^5-28,^5-29,^5-30,^5-31,^5-32  (9 blk, 1140 src, 3598 payload) … 29.2s  The Empowerment of the Great Vajra,
+[44/59] ^5-33,^5-34,^5-35,^5-36,^5-37,^5-38,^5-39  (7 blk, 949 src, 3472 payload) … 29.0s  The mirror-like wisdom is the northern limb;
+[45/59] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (8 blk, 1015 src, 3482 payload) … 33.5s  The reality of the deity shall be explained:
+[46/59] ^6-9,^6-10,^6-11  (3 blk, 538 src, 2995 payload) … 19.6s  Having opened the vajra-lotus,
+[47/59] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1130 src, 4115 payload) … 21.9s  First, regarding this ritual of consecration (*prati
+[48/59] ^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17  (8 blk, 1075 src, 3526 payload) … 25.0s  The reality of the deities of the maṇḍala,
+[49/59] ^7-18,^7-19,^7-20,^7-21,^7-22,^7-23  (6 blk, 645 src, 3161 payload) … 6.5s  In four sessions every day,
+[50/59] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (9 blk, 1153 src, 3271 payload) … 7.5s  Then, from the *Śrīparamādya*, the granting of reass
+[51/59] ^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17,^8-18  (9 blk, 1163 src, 3428 payload) … 17.2s  Whoever disparages the master,
+[52/59] ^8-19,^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28  (10 blk, 1184 src, 3640 payload) … 20.6s  Thus, make the mind exceedingly pure and become the 
+[53/59] ^8-29  (1 blk, 84 src, 2287 payload) … 15.1s  Thus, the mandala ritual for beginners
+[54/59] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9  (9 blk, 1111 src, 3422 payload) … 24.3s  The descent of the *sattva* itself shall now be expl
+[55/59] ^9-10,^9-11,^9-12,^9-13,^9-14,^9-15,^9-16,^9-17,^9-18,^9-19  (10 blk, 1182 src, 3649 payload) … 21.5s  One does not attain buddhahood through mere engageme
+[56/59] ^9-20,^9-21,^9-22,^9-23,^9-24,^9-25,^9-26,^9-27  (8 blk, 1152 src, 3797 payload) … 29.8s  Lord of the wheel of perfect enlightenment for all b
+[57/59] ^9-28,^9-29,^9-30  (3 blk, 335 src, 2721 payload) … 13.6s  Thus, having examined it with my own mind,
+[58/59] ^a-1  (1 blk, 57 src, 2129 payload) … 5.3s  This concludes the work composed by the venerable ma
+[59/59] ^a-2  (1 blk, 113 src, 1933 payload) … 2.7s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHL-en.md  (420/420 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHL-en.jsonl
+calls  59 planned for 420 blocks; 420 blocks translated
+note   31 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-4: 8→9, ^1-158: 1→2, ^2-8: 8→7, ^3-19: 4→5, ^3-22: 8→7, ^3-53: 2→12, ^3-72: 1→2, ^3-73: 1→2, ^3-74: 1→2 …
+
+===== 2026-12-19T22:27:16 --headings
+source     : 1-SOURCES/Text/At_3CHL.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 12.8s  The Ritual of the Maṇḍala of the Glorious Guhyasamāj
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHL-en.md  (14 heading(s) translated this run)

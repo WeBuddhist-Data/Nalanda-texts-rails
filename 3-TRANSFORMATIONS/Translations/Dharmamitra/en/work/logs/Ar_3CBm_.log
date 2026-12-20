@@ -1,0 +1,62 @@
+
+===== 2026-12-19T16:34:49 blocks
+source     : 1-SOURCES/Text/Ar_3CBm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 76 total, 0 already in ledger, 76 to do
+batching   : 12 calls for 76 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 75 src, 1028 payload) … 2.9s  Homage to the Blessed One, Mañjuśrī Jñānasattva, the
+[2/12] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1172 src, 2652 payload) … 16.1s  Up to the letters Ya, Ra, La, and Ha,
+[3/12] ^1-5  (1 blk, 45 src, 2030 payload) … 1.7s  Thus it was said. For the time being, that is the li
+[4/12] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1103 src, 3479 payload) … 12.2s  Now, the explanation of the general meaning:
+[5/12] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 819 src, 2748 payload) … 9.7s  ! marker split failed; retrying 9 blocks singly
+    ^2-11 … 2.5s  Thus it is said.
+    ^2-12 … 2.9s  By practicing even slightly and gradually,
+    ^2-13 … 4.1s  Thus it is said.
+    ^2-14 … 2.0s  *Dhāra* means that the bodhicitta itself is held as 
+    ^2-15 … 1.1s  Furthermore,
+    ^2-16 … 5.7s  In the midst of joy and the departure from joy,
+    ^2-17 … 2.7s  Thus it is said.
+    ^2-18 … 3.6s  Through the samādhi of non-conceptuality,
+    ^2-19 … 0.8s  Thus it is said.
+[6/12] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1075 src, 3075 payload) … 10.3s  Furthermore, regarding the explanation in terms of t
+[7/12] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (10 blk, 1011 src, 3029 payload) … 33.4s  ! marker split failed; retrying 10 blocks singly
+    ^3-11 … 7.5s  Thus it is said.
+    ^3-12 … 3.7s  The yogi, possessing a mental body,
+    ^3-13 … 8.0s  Thus it is said.
+    ^3-14 … 3.2s  Furthermore:
+    ^3-15 … 10.8s  Relying upon the illusory body,
+    ^3-16 … 5.0s  Thus it is said.
+    ^3-17 … 8.4s  Through unimpeded primordial wisdom,
+    ^3-18 … 4.2s  Thus it is said.
+    ^3-19 … 7.6s  Having cleared away the web of conceptualization
+    ^3-20 … 3.0s  Thus it is said.
+[8/12] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (10 blk, 857 src, 3040 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.1s  Furthermore:
+[9/12] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1162 src, 2963 payload) … 19.3s  Furthermore, it shall be explained according to the 
+[10/12] ^4-5,^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14  (10 blk, 1061 src, 3870 payload) … 23.4s  *Ka-su-ka*: One will attain the great bliss of non-a
+[11/12] ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20  (6 blk, 927 src, 2740 payload) … 18.6s  ! marker split failed; retrying 6 blocks singly
+    ^4-15 … 4.6s  Thus it is said.
+    ^4-16 … 3.5s  By whatever means and through whomsoever they are to
+    ^4-17 … 3.5s  Thus it is said.
+    ^4-18 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+69.1s  Furthermore:
+    ^4-19 … 3.4s  Like a wish-fulfilling jewel, by the mere thought of
+    ^4-20 … 2.1s  Thus it is said. This concludes the explanation acco
+[12/12] ^a-1  (1 blk, 78 src, 2355 payload) … 2.0s  This concludes the *Perfection of the Completion Sta
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBm_-en.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBm_-en.jsonl
+calls  12 planned for 76 blocks; 76 blocks translated
+note   3 batch(es) fell back to one-block calls: ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19; ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20; ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20
+note   20 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 1→13, ^2-1: 1→8, ^2-11: 1→3, ^2-13: 1→8, ^2-17: 1→3, ^3-1: 1→2, ^3-3: 1→2, ^3-6: 1→2, ^3-8: 1→2, ^3-11: 1→2 …
+
+===== 2026-12-19T16:42:03 --headings
+source     : 1-SOURCES/Text/Ar_3CBm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 9.3s  The Perfection of the Completion Stage of the Glorio
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBm_-en.md  (8 heading(s) translated this run)

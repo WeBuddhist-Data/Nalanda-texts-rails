@@ -1,0 +1,27 @@
+
+===== 2026-12-19T18:34:21 blocks
+source     : 1-SOURCES/Text/At_3CHF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 4 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 101 src, 1030 payload) … 3.9s  The Ritual for Casting Tsa-tsas According to the Pār
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 777 src, 2296 payload) … 13.9s  Namo bhagavate vairocanaprabharājāya tathāgatāyārhat
+[3/4] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 578 src, 3608 payload) … 21.6s  Then, the consecration of the *bi-bi* (molded clay):
+[4/4] ^a-1  (1 blk, 178 src, 1999 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.0s  This concludes the work composed by the presence of 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHF-en.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHF-en.jsonl
+calls  4 planned for 11 blocks; 11 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^2-1: 1→2, ^2-6: 1→2, ^a-1: 1→4
+
+===== 2026-12-19T18:36:43 --headings
+source     : 1-SOURCES/Text/At_3CHF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.0s  The Ritual for Casting Tsa-tsas
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHF-en.md  (6 heading(s) translated this run)

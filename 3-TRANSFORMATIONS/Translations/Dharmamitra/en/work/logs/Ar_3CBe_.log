@@ -1,0 +1,30 @@
+
+===== 2026-12-19T16:23:30 blocks
+source     : 1-SOURCES/Text/Ar_3CBe_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 36 total, 0 already in ledger, 36 to do
+batching   : 8 calls for 36 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 147 src, 1298 payload) … 4.8s  In the language of India:
+[2/8] ^II-1  (1 blk, 129 src, 1666 payload) … 2.4s  To abandon the two obscurations and accomplish the t
+[3/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 758 src, 2903 payload) … 20.3s  In a secluded place that is pleasing to the mind,
+[4/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 1153 src, 3416 payload) … 32.2s  First, the common [practice] shall be explained:
+[5/8] ^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (6 blk, 631 src, 3246 payload) … 10.0s  Regarding the application for summoning Vajrasattva:
+[6/8] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1080 src, 3301 payload) … 17.8s  Regarding the application of the activities of the S
+[7/8] ^3-11  (1 blk, 63 src, 2079 payload) … 11.9s  Through the merit of having composed this,
+[8/8] ^a-1  (1 blk, 75 src, 1907 payload) … 1.9s  The sequence of offerings through the method of the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBe_-en.md  (36/36 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBe_-en.jsonl
+calls  8 planned for 36 blocks; 36 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T16:25:12 --headings
+source     : 1-SOURCES/Text/Ar_3CBe_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 4.8s  The Sequential Stages of the Method for Offering the
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBe_-en.md  (8 heading(s) translated this run)

@@ -1,0 +1,24 @@
+
+===== 2026-12-20T01:01:34 blocks
+source     : 1-SOURCES/Text/Na_3CAc_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 2 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1142 src, 2313 payload) … 9.0s  Oṃ! O Goddess, you who are the accomplishment of all
+[2/2] ^1-10,^1-11,^1-12  (3 blk, 420 src, 2931 payload) … 4.2s  O you who hold a bow, arrow, hook, and *utpala* flow
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAc_-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAc_-en.jsonl
+calls  2 planned for 12 blocks; 12 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-6: 1→3, ^1-7: 1→2
+
+===== 2026-12-20T01:01:48 --headings
+source     : 1-SOURCES/Text/Na_3CAc_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.0s  The Praise to the Goddess Sarvasiddhivardhanī compos
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAc_-en.md  (2 heading(s) translated this run)

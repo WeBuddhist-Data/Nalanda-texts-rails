@@ -1,0 +1,31 @@
+
+===== 2026-12-19T22:20:53 blocks
+source     : 1-SOURCES/Text/At_3CHk_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 9 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1  (1 blk, 60 src, 1012 payload) … 2.5s  Homage to the Blessed One, the Glorious Vajravidāraṇ
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1129 src, 2574 payload) … 27.8s  Regarding the phrase, “The profound sphere of the Bu
+[3/9] ^1-5,^1-6,^1-7,^1-8  (4 blk, 660 src, 4363 payload) … 21.2s  By resting in the ground and remaining therein, obje
+[4/9] ^2-1,^2-2  (2 blk, 1053 src, 4319 payload) … 18.4s  There are five [types of] sound associated with meet
+[5/9] ^2-3,^2-4,^2-5  (3 blk, 1067 src, 4482 payload) … 19.1s  Regarding the meditative concentration (*dhyāna*) th
+[6/9] ^2-6,^2-7,^2-8  (3 blk, 1142 src, 4186 payload) … 29.3s  Regarding the meditative concentration (*dhyāna*) th
+[7/9] ^2-9,^2-10  (2 blk, 1068 src, 4387 payload) … 21.7s  Regarding the sequence of practice for a beginner:
+[8/9] ^2-11  (1 blk, 504 src, 3641 payload) … 6.4s  Furthermore, as for how to focus on the object of me
+[9/9] ^a-1  (1 blk, 56 src, 2591 payload) … 3.4s  This concludes the work composed by the great master
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHk_-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHk_-en.jsonl
+calls  9 planned for 21 blocks; 21 blocks translated
+note   13 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-2: 1→3, ^1-6: 1→4, ^1-7: 1→4, ^1-8: 1→6, ^2-1: 1→5, ^2-2: 1→5, ^2-3: 1→6, ^2-5: 1→4, ^2-8: 1→7 …
+
+===== 2026-12-19T22:23:23 --headings
+source     : 1-SOURCES/Text/At_3CHk_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.3s  The Meditative Concentration Abiding in Sound
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHk_-en.md  (6 heading(s) translated this run)

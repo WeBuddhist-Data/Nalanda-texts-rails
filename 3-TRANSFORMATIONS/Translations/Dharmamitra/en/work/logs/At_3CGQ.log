@@ -1,0 +1,39 @@
+
+===== 2026-12-19T18:01:14 blocks
+source     : 1-SOURCES/Text/At_3CGQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 12 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 37 src, 964 payload) … 2.7s  Homage to the Great Compassionate One.
+[2/12] ^1-1  (1 blk, 440 src, 1627 payload) … 13.3s  Having prepared the ritual implements for the water 
+[3/12] ^2-1  (1 blk, 437 src, 2777 payload) … 13.2s  As for the contents, within each vessel, visualize t
+[4/12] ^3-1  (1 blk, 292 src, 3802 payload) … 2.9s  Light rays radiate from those syllables, invoking th
+[5/12] ^4-1  (1 blk, 170 src, 3195 payload) … 5.7s  Then, from the practitioner’s own heart, light rays 
+[6/12] ^5-1  (1 blk, 459 src, 3952 payload) … 16.7s  One should perform the offering by forming the vajra
+[7/12] ^6-1  (1 blk, 87 src, 3681 payload) … 16.7s  Then, as for the gift of Dharma, one should perform 
+[8/12] ^7-1  (1 blk, 23 src, 3143 payload) … 16.4s  Then, one should make aspiration prayers.
+[9/12] ^8-1  (1 blk, 281 src, 3068 payload) … 5.2s  Then, the invocation of truth is as follows:
+[10/12] ^9-1,^9-2,^9-3  (3 blk, 483 src, 2960 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+82.3s  ! marker split failed; retrying 3 blocks singly
+    ^9-1 … 2.2s  Then, the aspiration prayer:
+    ^9-2 … 3.1s  "May all wandering beings, who are tormented by the 
+    ^9-3 … 11.8s  Then, visualize that the obscurations of the body, s
+[11/12] ^a-1  (1 blk, 154 src, 2651 payload) … 12.0s  This completes the text of the Stainless Water Offer
+[12/12] ^a-2  (1 blk, 177 src, 2811 payload) … 4.0s  The petitioner, Kantön Lekpai Sherab, requested this
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGQ-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGQ-en.jsonl
+calls  12 planned for 14 blocks; 14 blocks translated
+note   1 batch(es) fell back to one-block calls: ^9-1,^9-2,^9-3
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^2-1: 1→3, ^5-1: 1→9, ^8-1: 1→10, ^9-1: 3→4
+
+===== 2026-12-19T18:04:43 --headings
+source     : 1-SOURCES/Text/At_3CGQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 6.7s  The Ritual for Water Torma (Togdrol)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGQ-en.md  (14 heading(s) translated this run)

@@ -1,0 +1,418 @@
+---
+title: The Method for Accomplishing the Wrathful Deity Sparsakṣa (Touch-Burner)
+track: DharmaMitra zero-shot (english)
+title_original: ཁྲོ་བོ་རེག་ཚིག་གི་བསྒྲུབ་པའི་ཐབས་ཞེས་བྱ་བ།
+language: English
+lang_tag: en
+file_type: translation
+track_type: machine-baseline
+root_text: 1-SOURCES/Text/Ar_3CBs_.md
+translation_of_text_id: iK3Ql7zzTdLrYfaxI1IMP
+translation_of_edition_id: YFixKUwzpw2AtUqa7g0Qw
+translation_of: iK3Ql7zzTdLrYfaxI1IMP
+text_id:
+edition_id:
+toc_id:
+category_id: REBGnT4qFooPfPEkR5pe5
+license: public
+translator: dharmamitra cat-translate v1
+source: https://dharmamitra.org
+edition_type: critical
+source_language: tibetan
+target_language: english
+generator: dharmamitra cat-translate v1
+endpoint: https://dharmamitra.org/api-search/cat-translate/v1/translate
+focus: tibetan
+context_blocks: 3
+batching: <=10 blocks/call, <=1200 src chars, <=6000 payload chars
+style_instruction: Translate this passage of a classical Indian Buddhist treatise or commentary, preserved in Tibetan, faithfully into clear and precise English. If the passage is verse (several short lines), render each Tibetan line as one English line, in the same order, keeping the same number of lines. If it is prose, translate it as continuous prose in one paragraph, without inserting line breaks. Use standard English Buddhist terminology. Give Indian names and titles in Sanskrit with IAST diacritics (Nāgārjuna, Madhyamaka), and keep mantra syllables in transliteration. Do not add commentary, notes, headings or explanation, and do not leave anything out.
+heading_style_instruction: "This is a section heading of a Tibetan Buddhist text. Translate it into the target language as a short heading: one line only, no sentence, no commentary, no explanation, no quotation marks. Keep any leading numeral such as '1.' exactly as it is. Keep proper names and mantra syllables in transliteration rather than translating them."
+rails_used: none
+generated: 2026-12-19
+blocks_translated: 31
+blocks_total: 31
+headings_translated: 9
+title_translated: True
+note: Machine baseline — not a rails-governed translation. Every line below is raw DharmaMitra `cat-translate` output, produced in small batches of adjacent blocks with no termbase, no verse-context rails, and no human review. It is a comparison baseline and a drafting aid only. See `about.md` in this folder.
+status: draft
+---
+
+# The Method for Accomplishing the Wrathful Deity Sparsakṣa (Touch-Burner) ^0
+
+## The Introductory Meaning ^I-0
+
+![[Ar_3CBs_#^I-1]]
+
+The Sādhanas of the Wrathful Deity Sparśavajra are contained herein.
+In the language of India: Bhayanakroṭasacana-nama.
+In the language of Tibet: *Khro bo reg tshig gi sgrub pa’i thabs* (The Method for Accomplishing the Wrathful One Sparśavajra). ^I-1
+
+![[Ar_3CBs_#^I-2]]
+
+Homage to the hand-letter of the King of Wrathful Deities, Sparśavajra. ^I-2
+
+## Homage ^II-0
+
+![[Ar_3CBs_#^II-1]]
+
+To the object of prostration, the Great Fierce One, intensely blazing and subduing the malevolent—
+Who destroys the applications of the evil mantras of the non-Buddhists—to your body, speech, and mind, I prostrate.
+With blazing weapons that sever the adversaries,
+I write this specifically in order to dismantle the applications of those enemies. ^II-1
+
+## Protection, Aversion, and Killing ^1-0
+
+### Protection ^1-1-0
+
+![[Ar_3CBs_#^1-1]]
+
+Regarding the profound pith instructions on the essential points for protecting oneself from enemies or from being killed:
+One should understand the three concise methods of protection, aversion, and slaying.
+First, for all sentient beings in general—who, having directed sorcery and curses toward me, accumulate negativity and engage in the causes of suffering—one should meditate on compassion.
+Specifically, for those who harbor malice toward me, employ malevolent mantras, dispatch messengers, and perform rites of cursing:
+Generate compassion specifically for those who carry out such rites, so that you may gain the three assurances from the mouth of the Guru.
+For the sake of the happiness of both myself and others,
+Meditate on the deity Bharava, the supreme method, and make aspirations.
+The bodies of people who possess compassion
+Cannot be harmed, being like diamonds.
+Then, destroy all things of the outer and inner worlds.
+*Oṃ dharmāḥ suviśuddhāḥ svabhāvaśuddhāḥ sarvadharmāḥ svabhāvaśuddho ’haṃ.*
+Recite this three times while merely observing appearances. Then, within this world,
+Visualize that through the power of mantra and samādhi, all things without exception—the empty provocations of myself and the enemy, the ritual substances, the suppressive rites, and the applications of their verbal mantras—are purified into emptiness.
+Within the emptiness of all things, which is like space, ^1-1
+
+![[Ar_3CBs_#^1-2]]
+
+Since both are emptiness, it is contradictory for one to inflict harm upon the other.
+Like clouds arising in the sky, from the nature of emptiness itself,
+A blazing wheel arises from the mind generated by the syllable *Bhrūṃ*.
+It is a wheel of fire with eight spokes that cuts through the eight classes of elemental spirits. ^1-2
+
+![[Ar_3CBs_#^1-3]]
+
+One should visualize the proportions of the nine petals as authentic.
+Slightly above the wheel, without touching it,
+Generate a fire palace blazing from a red *raṃ*.
+In the center of the fire maṇḍala, upon a lotus and sun disk, from the syllable *HŪṂ*,
+Recite the root mantra and simultaneously generate the nine deities and their retinue.
+The nine wrathful deities are dark in color, like the depths of darkness,
+With masses of fire radiating from every pore.
+Their beards, eyebrows, and hair blaze upward.
+Their three wide-open eyes, like the sun, signify knowledge of the three times.
+Baring their fangs and curling their tongues, they let out a roar.
+Their noses are slightly hooked and prominent, terrifying the unfortunate.
+Their two arms are in a striking posture, with thick limbs and deep-set muscles.
+Masses of fire radiate from every pore.
+Their bellies hang without shrinking, and they stand with the left leg extended and the right drawn in.
+They wear fresh tiger-skin lower garments and are adorned with snakes on their limbs.
+Their two hands hold a vajra in the right and a trident (*triśūla*) in the left.
+An eight-spoked wheel and a four-spoked wheel are mounted [upon them].
+As they revolve, they utterly sever all misleading influences.
+Having thus generated the circle of the nine deities,
+The eight deities of the cardinal and intermediate directions look outward;
+Imagine that everyone recites this mantra:
+*Oṃ bhayana sani drasani sarvamāra prakantaṃ hira bhinasani yicta sarvaduṣṭan duṣṭanasatika sarvana pratantikirani phaṭ du phaṭ svāhā.*
+At the time of averting, visualize all the wheels arising from the fire and the wrathful deities revolving clockwise.
+If there are enemies or obstructors targeting oneself,
+Emit the fire and wheels and strike their bodies.
+If one perseveres in meditation and recitation during the six periods—three times by day and three times by night—
+Their sorcery will be turned back and their evil mantras destroyed; the power of their substances will be neutralized.
+This is the protection of the Guru, who watches over and guards one. ^1-3
+
+![[Ar_3CBs_#^1-4]]
+
+Meditate on the gracious guru above.
+The eight wrathful deities surround the guru at the perimeter.
+Visualize a wheel of fire spinning above like a malevolent force.
+Below, visualize the disciples, the retinue, and the ritual requisites.
+Just as with the outer perimeter of oneself, the eight wrathful deities surround [the disciples],
+while below they form a protective circle.
+Visualize a wheel of fire spinning above, like the seat of the syllable YA. ^1-4
+
+### Averting [Harm] Back Upon the Opponent ^1-2-0
+
+![[Ar_3CBs_#^1-5]]
+
+Then, desiring to repel that [obstacle] itself,
+One should understand the nine vital points of the wheel as pith instructions.
+Sever the grasping that clings to appearances and conceptual thoughts.
+Repel, kill, or strike the intellect of both the "fish" and the "two" before they die.
+Protect one’s own body, suppress the speech of the obstacle-maker, and examine dreams.
+Visualize a wheel the size of a wind-net.
+Below that, contemplate the stable wheel of severance.
+By severing and revolving material entities below,
+The measure of how the abiding vessel-world is formed from the four elements,
+And the supported minds of the eight classes of elemental spirits—
+Contemplate all these, along with the wheel of severance and the burning, as emptiness. ^1-5
+
+![[Ar_3CBs_#^1-6]]
+
+All those various consciousnesses
+Are gathered back into oneself in the manner of an emanation.
+Within the expanse of empty space,
+The wheel is measured, and all the deities— ^1-6
+
+![[Ar_3CBs_#^1-7]]
+
+Like Brahmā, free from fear and attachment, contemplate yourself as the deity.
+Perform all activities while maintaining the divine pride (*devatāhaṃkāra*) and reciting the mantra.
+Then, until weariness arises from meditation,
+Visualize a wheel (*cakra*) one finger-width in size at your heart.
+In its hub is a blue syllable *HŪṂ*, the essence of the wrathful primordial wisdom (*jñāna*),
+Marked by the syllable *HŪṂ*, the nature of which is the wisdom of the wrathful ones.
+Imagine the root mantra encircling the perimeter of the *HŪṂ*.
+As it revolves in a counterclockwise direction,
+Focus the mind one-pointedly and do not allow other discursive thoughts to arise.
+The yogin who abides in one-pointedness with stable meditative absorption (*samādhi*)
+Will find body and mind to be serviceable (*karmanya*).
+They will become endowed with all power and strength.
+When you wish to arise from that state,
+The flesh and blood body, produced from the negative karma of karmic maturation and attachment,
+Is pulverized and incinerated by the fire of primordial wisdom.
+Contemplate yourself as devoid of substantiality, selfless, and like space.
+If you wish to repel [an adversary], rotate the wheel to the right.
+If you wish to slay, rotate it to the left.
+If you wish to strike the intellect, rotate it after changing [the visualization].
+For the support of faith, use the relics of the Victorious Ones as the cause.
+Take gold dust and earth from a charnel ground where flesh-eaters dwell.
+Knead these with clay that has been fired and tempered.
+Construct a stūpa measuring one cubit by your own little finger.
+It should have five tiers and be complete with the Great Enlightenment [spire].
+On the first tier, draw a circle of *HŪṂ*s with their heads facing inward. ^1-7
+
+![[Ar_3CBs_#^1-8]]
+
+OṂ, HA, SA, and HA—
+Draw these sequentially on the four tiers.
+Regarding the twenty-one dharani-mantras:
+"Of my enemy, so-and-so..." ^1-8
+
+![[Ar_3CBs_#^1-9]]
+
+"Disintegrate! Disintegrate! Destroy! Destroy! Suppress! Suppress!"
+Write this and place it inside a stūpa. Insert the dhāraṇī of the Essence of Fearless Stability (*abhaya-sthira*). As for the writing surface, use a base of cemetery cloth. With a mixture of sword-blood and poisonous liquid, draw an eight-spoked wheel with a hub and two concentric rims. In the center of the hub, write the name of the enemy; surround it with the mantra and the victim's clan name. On the spokes, place a *raṃ* on the right and a *hūṃ* on the left; between the two *raṃ*s, append the mantra to the rim. On the outermost rim, draw a vajra, and outside of that, a trident.
+Place the ritual object inside the stūpa and seal the base. The effigy (*liṅga*) of the subject to be accomplished should be the size of a cubit. Draw the tongue extending out to the length of a plow-handle. Anoint the effigy with a mixture of pus, the residue of water-dregs, poison, and the juice of *dhattūra*. Write the name on the forehead and the clan name on the heart. On the four limbs, write *jaḥ* facing inward and *raṃ*. On the tongue, draw a golden crossed-vajra (*viśvavajra*).
+Then, in one's own practice chamber, lay the effigy upon a *maṇḍala*. Place the stūpa on top of it. On the eighth day of the waxing moon, expel obstructing spirits and contemplate [the scene] as emptiness through the *ābhava* root mantra. ^1-9
+
+![[Ar_3CBs_#^1-10]]
+
+Visualize the syllables of the *yaṅkha* (yantra) as the deities.
+From *Bhrūṃ*, generate a precious *stūpa*.
+Invite the invited deities to remain, offer purification with pure water, and perform offerings and praises.
+Strike while supplicating that the object of accomplishment be bound and suppressed.
+Then, visualizing oneself as a wrathful deity, emanate iron hooks and lassos from one’s heart.
+Pierce the enemy’s heart, bind their neck, and summon them.
+*Oṃ bhaya na [name of enemy] oṃ aghuṣa jaḥ.*
+Accompanied by the hook mudrā,
+Recite this twenty-one times.
+Having summoned them, dissolve them into the *liṅga*.
+*Oṃ bhaya na [name of enemy] praveśa stoma.*
+The four wheels and the method of drawing are the same as above.
+In the center is a single *Hūṃ*; on the right and left are two *Raṃ*s.
+Around the periphery of those *Hūṃ*s and *Raṃ*s, encircle the mantra.
+At the level of the head, place an *Oṃ* above the *Hūṃ*.
+On the spokes, write two *Hūṃ*s and *Raṃ*s facing outward.
+The root mantra, including the *rakṣa*,
+Should be written on the inner rim.
+On the middle and outer rims, write the *vajra* syllables without gaps.
+Outside of that, draw a mountain of fire.
+Recite the root mantra against obstacles, strike with ritual substances (*thun*), and expel them; then contemplate the wheel as empty. ^1-10
+
+![[Ar_3CBs_#^1-11]]
+
+From *Bhrūṃ*, generate the wheel just as before.
+Upon the syllables of the samaya wrathful deities,
+Summon and dissolve the nine touching words of the wisdom wrathful deities.
+Scatter flowers while reciting the *pratītyasamutpāda-hṛdaya*.
+Wash with the water from the vase and dissolve the non-dual state attained through the approach practice.
+Present the fivefold offerings, offer praise, and request protection.
+Grasp the wheel and perform the approach practice for seven days.
+Then, wrap it in silk and tie it securely.
+Fasten it to your own left upper arm.
+It will provide protection at all times.
+Then, at your own heart,
+Visualize a blue four-petaled lotus.
+In the center, visualize the syllables of the root mantra of the lotus.
+On the petals: *A* in front, *Nu* behind, *Ta* on the right, and *Ra* on the left.
+Imagine that light rays radiate from these syllables.
+Recite: *Oṃ bhaya na anu tara / a sale ton*
+One hundred and eight times.
+Put on new clothes and place the wheel at the head of your pillow.
+Lie down facing south, resting on your right side.
+Examine the dream omens.
+Donkeys, mules, women,
+Black birds, black sheep, and merchants—
+These are the magical apparitions of those who practice divination for taking life. ^1-11
+
+![[Ar_3CBs_#^1-12]]
+
+Monpas, cattle, and crows—
+These are the magical apparitions of māras and gongpo spirits.
+Rākṣasas, butchers, and wild game meat—
+These are the magical apparitions of Yama and pretas.
+Beasts of prey, *dha* spirits, and bandits—
+These are the magical apparitions of yakṣas. ^1-12
+
+![[Ar_3CBs_#^1-13]]
+
+If your body or house is ablaze, or if you are scorched by the sun,
+These are dream omens of performing a fire offering (*homa*).
+Dreaming of hail, dice, or mountains collapsing—
+These should be understood as signs that a ritual weapon (*zor*) has been launched. ^1-13
+
+![[Ar_3CBs_#^1-14]]
+
+Falling into a pit or sinking in mud,
+Being bound by a heavy load or pressed down by a mountain,
+Or seeing creatures dancing upon one’s head—
+These are dream omens of being suppressed.
+One must vigorously apply the practices of protection and averting.
+Donning armor, wielding weapons, and entering a fortress. ^1-14
+
+![[Ar_3CBs_#^1-15]]
+
+If one dreams of being served by rākṣasas because they are the executioners,
+It can be averted and one will be liberated and empowered.
+Then, regarding one’s own belly,
+Visualize this precious body as a blessed vase.
+Having generated the nine deities at the heart upon a wheel,
+Focus on the deities and perform the recitation;
+Visualize the deities melting into nectar.
+Rising early at dawn,
+Face the direction of the enemy and visualize them as the deity.
+Into a handful of the clear essence of urine,
+Recite *Oṃ bhayana amṛta hūṃ phaṭ*
+Twenty-one times, visualizing it as nectar.
+This is known from one’s own pith instructions.
+Drink it down.
+After that, into a handful of urine in the right hand,
+Recite *Oṃ bhaya mama rakṣa rakṣa hūṃ phaṭ*. ^1-15
+
+![[Ar_3CBs_#^1-16]]
+
+Having recited this, with the ring finger of the left hand,
+Touch the crown of the head, the space between the eyebrows, the throat,
+The heart, the navel, the secret place,
+The junction of the sixteen [vertebrae], and the back. ^1-16
+
+![[Ar_3CBs_#^1-17]]
+
+Visualize at the nape of the neck a *tilaka* marked with a wheel (*cakra*) and a vajra. If possible, smear it over the entire head and body. With the remaining urine, recite:
+*Oṃ bhayana [name] māraya! Srog thun samaya zlog! Thum bhyo!*
+Recite this twenty-one times, three times each, while visualizing the *cakra* along with fire, and then cast it away. Following the *zor* weapon, drive the enemy away and visualize them going to the realm of Yama. Furthermore, if one performs this reversal for the White Lady (*Dkar mo*), no other ritual applications are required for humans. ^1-17
+
+### The Application of Killing ^1-3-0
+
+![[Ar_3CBs_#^1-18]]
+
+Then, regarding the application for killing:
+One should understand the three methods of hurling, burning, and suppressing.
+Having first completed five hundred thousand recitations of the *sevā* (approach) and three hundred thousand of the *upasevā* (near-approach),
+Take the blood from the hearts of any of the three black animals—a goat, a dog, or a pig—along with other blood.
+Add white mustard, *khye-tshe* (wild mustard), salt,
+Poison, and the tips of thorns.
+Place [the mixture] inside a triangular amulet box (*ga'u*) made of iron or copper, with a capacity of three *bre*.
+Tie a cord made of twisted human sinew to the amulet box.
+Recalling the meaning of the *svabhāva* mantra, purify [the field] into emptiness.
+From *HRIH*, generate a dark-red triangular *dharmodaya* (source of phenomena).
+From *RA*, visualize a dark-maroon ocean of *rakta* (blood).
+Within that, generate the nine deities.
+Summon the wisdom wrathful ones and dissolve them [into the visualization].
+Focusing the visualization on the deities within the amulet box, recite the mantra.
+Imagine that from the mid-brows of the wrathful deities,
+A stream of wisdom flows and dissolves into the blood-colored [mixture].
+Pleasing [the deities] six times a day with offerings, praises, and *torma*,
+Perform the practice in six sessions for twenty-one days.
+Once signs such as the falling of blood occur, begin the ritual application (*las sbyor*).
+Pour [the contents] into the right horn of a black yak whose tips are unimpaired.
+Carry it to a place of open ground,
+Facing toward the direction of the enemy.
+Place the blood *zor* (weapon-torma) before your face.
+To the right of that *zor* is the *sevā* *torma*;
+Offer the golden libation (*ser skyems*) to the local deities.
+Before the directional deities, establish yourself as a witness to your innocence.
+With the pride of clearly visualizing the wisdom deities,
+Visualize and invoke the fierce, miraculously born messengers before you.
+O Great Deity, Son of the Father, the Eternal Brahmā,
+Great Lord of Gods (*Maheśvara*), in the form of one enraged at the violators of samaya,
+Rākṣasa Ragaśa, Emanation of Great Power! ^1-18
+
+![[Ar_3CBs_#^1-19]]
+
+Riding a human being with great miraculous power,
+His body is dark maroon and naked,
+With iron locks of hair streaming and bristling.
+Upon his forehead are nine bloodshot eyes,
+From which tears of blood flow and glisten.
+In his two right hands, he brandishes a human corpse-staff and an iron club;
+Strike with the staff and beat with the club! ^1-19
+
+![[Ar_3CBs_#^1-20]]
+
+In his two left hands, he holds an iron hook and a fresh entrails-noose;
+Hook him by the heart with the hook and bind him with the noose! ^1-20
+
+![[Ar_3CBs_#^1-21]]
+
+Sever the heart and head of those who have violated their samaya!
+To the right and left of Raksha Bharba,
+Are two black Monpa of iron,
+Naked and ash-colored,
+With iron locks of hair bristling and coiled upward.
+In their hands, they hold iron dry hammers;
+Seize them with the tongs and strike with the hammer!
+Act as the executioners of the enemies who have broken their samaya!
+JALA RAKSHA MARA PRA KANG! ^1-21
+
+![[Ar_3CBs_#^1-22]]
+
+HIRABHINASANI YIGI CITTA,
+SAMAYA [Name] MĀRAYA BHYO!
+Visualize an eight-spoked wheel above and a four-spoked wheel below,
+Meditating upon the goat [effigy] above and below.
+Cast [the weapon] while visualizing it striking the body of the enemy;
+If it strikes facing the enemy’s head, it is successful;
+If it faces oneself, it is reversed;
+If it faces elsewhere, the result will be delayed.
+If twenty-one such ritual weapons (zor) are cast:
+If directed at an enemy, they will be struck by disease;
+If directed at obstructing spirits (bgegs), they will certainly be repelled.
+When performing the rite of suppression (mnan pa):
+The practice is the same as above,
+But during the ritual application of the Earth-Lord Pig, place [the effigy] inside a skull-cup. ^1-22
+
+![[Ar_3CBs_#^1-23]]
+
+Roll it into a pouch of black coarse wool,
+Bind it with thread of five colors,
+And together with the ashes of the fire-offering,
+Bury it in a fearsome charnel ground. ^1-23
+
+![[Ar_3CBs_#^1-24]]
+
+Place it in a triangular pit one cubit deep. ^1-24
+
+![[Ar_3CBs_#^1-25]]
+
+From above, press down with *gya raṃ bhar ba*.
+Perform the fire offering (*homa*) three times above.
+Most of the three types of wrathful activities
+Are to be understood from the root texts of the fire offering ritual. ^1-25
+
+![[Ar_3CBs_#^1-26]]
+
+By the spontaneously born master Āryadeva. ^1-26
+
+## Colophon ^a-0
+
+### Author’s Colophon ^a-1-0
+
+![[Ar_3CBs_#^a-1]]
+
+The composition for the purpose of dismantling the applications of the non-Buddhists is complete. ^a-1
+
+### Translator’s Colophon ^a-2-0
+
+![[Ar_3CBs_#^a-2]]
+
+Translated by the Indian preceptor Vajrāsana and the Tibetan translator Bariwa. ^a-2

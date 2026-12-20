@@ -1,0 +1,27 @@
+
+===== 2026-12-19T16:23:29 blocks
+source     : 1-SOURCES/Text/Ar_3CBn_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 5 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 125 src, 1264 payload) … 5.5s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1132 src, 2786 payload) … 33.1s  By whatever conceptualizations,
+[3/5] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 800 src, 3300 payload) … 21.1s  Just like the son of a barren woman,
+[4/5] ^a-1  (1 blk, 89 src, 2194 payload) … 5.9s  The *Treatise on Non-Conceptuality*, composed by the
+[5/5] ^a-2  (1 blk, 80 src, 2113 payload) … 1.6s  Translated by the great paṇḍita Mahākāruṇa and the T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBn_-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBn_-en.jsonl
+calls  5 planned for 18 blocks; 18 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 6→4, ^1-5: 4→3
+
+===== 2026-12-19T16:24:36 --headings
+source     : 1-SOURCES/Text/Ar_3CBn_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.2s  The Treatise on Non-conceptuality
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBn_-en.md  (6 heading(s) translated this run)

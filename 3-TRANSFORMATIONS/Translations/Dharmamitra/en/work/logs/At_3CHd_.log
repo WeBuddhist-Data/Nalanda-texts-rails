@@ -1,0 +1,25 @@
+
+===== 2026-12-19T22:19:31 blocks
+source     : 1-SOURCES/Text/At_3CHd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 4 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 47 src, 1024 payload) … 6.9s  Homage to the glorious Vajravidāraṇa!
+[2/4] ^1-1,^1-2  (2 blk, 1185 src, 2625 payload) … 11.8s  A practitioner endowed with the commitments who wish
+[3/4] ^1-3,^1-4,^1-5,^1-6  (4 blk, 732 src, 3766 payload) … 11.9s  Then, having recited either the extensive or concise
+[4/4] ^a-1  (1 blk, 39 src, 2661 payload) … 4.1s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHd_-en.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHd_-en.jsonl
+calls  4 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-19T22:20:06 --headings
+source     : 1-SOURCES/Text/At_3CHd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.3s  The Precious Ritual for Liberation from the Demonic 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHd_-en.md  (5 heading(s) translated this run)

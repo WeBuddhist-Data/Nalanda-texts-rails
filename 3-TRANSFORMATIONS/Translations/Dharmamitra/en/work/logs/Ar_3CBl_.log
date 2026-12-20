@@ -1,0 +1,34 @@
+
+===== 2026-12-19T16:31:20 blocks
+source     : 1-SOURCES/Text/Ar_3CBl_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 50 total, 0 already in ledger, 50 to do
+batching   : 11 calls for 50 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 111 src, 1235 payload) … 11.4s  In the language of India:
+[2/11] ^II-1,^II-2  (2 blk, 253 src, 1871 payload) … 3.7s  All-emptiness, the clear light,
+[3/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1091 src, 3231 payload) … 24.3s  In a region of a great wilderness,
+[4/11] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (10 blk, 1092 src, 3370 payload) … 19.7s  Having invited the wisdom maṇḍala,
+[5/11] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (10 blk, 453 src, 2193 payload) … 12.6s  OṂ ĀḤ VAJRA-GANDHE HŪṂ SVĀHĀ.
+[6/11] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34  (6 blk, 448 src, 2193 payload) … 10.3s  OṂ BODHI-BHR̥KṢĀYE SVĀHĀ.
+[7/11] ^2-1  (1 blk, 177 src, 2231 payload) … 6.1s  This is called the twofold enlightened activity.
+[8/11] ^2-2  (1 blk, 157 src, 2587 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+95.8s  Having incinerated the entities of conceptual though
+[9/11] ^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (8 blk, 978 src, 3708 payload) … 17.4s  Regarding the stages for bringing [the deities] to s
+[10/11] ^a-1  (1 blk, 62 src, 2243 payload) … 2.9s  The ritual for the cremation of the corpse according
+[11/11] ^a-2  (1 blk, 110 src, 2004 payload) … 8.5s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBl_-en.md  (50/50 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBl_-en.jsonl
+calls  11 planned for 50 blocks; 50 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^II-1: 4→5, ^II-2: 4→6, ^1-10: 6→5, ^2-1: 6→7
+
+===== 2026-12-19T16:34:53 --headings
+source     : 1-SOURCES/Text/Ar_3CBl_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 9.6s  The Ritual for Cremating Corpses
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBl_-en.md  (10 heading(s) translated this run)

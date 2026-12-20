@@ -1,0 +1,29 @@
+
+===== 2026-12-19T18:18:26 blocks
+source     : 1-SOURCES/Text/At_3CH1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 7 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 124 src, 1251 payload) … 6.4s  In the language of India:
+[2/7] ^1-1,^1-2  (2 blk, 251 src, 1894 payload) … 6.1s  Having bowed with devotion to the Three Jewels,
+[3/7] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 943 src, 3060 payload) … 23.2s  Enlightenment is the defining characteristic of libe
+[4/7] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 1017 src, 3577 payload) … 17.0s  Taking as my object all wandering beings who, since 
+[5/7] ^2-13,^2-14,^2-15,^2-16,^2-17  (5 blk, 859 src, 3196 payload) … 33.4s  Regarding the characteristics of accomplishing the t
+[6/7] ^a-1  (1 blk, 106 src, 2624 payload) … 15.6s  This concludes the work composed in the presence of 
+[7/7] ^a-2  (1 blk, 119 src, 2040 payload) … 2.6s  It was translated, edited, and finalized by the grea
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH1-en.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CH1-en.jsonl
+calls  7 planned for 23 blocks; 23 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-7: 10→8
+
+===== 2026-12-19T18:20:11 --headings
+source     : 1-SOURCES/Text/At_3CH1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.6s  The Definitive Compendium of the Essence
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH1-en.md  (7 heading(s) translated this run)

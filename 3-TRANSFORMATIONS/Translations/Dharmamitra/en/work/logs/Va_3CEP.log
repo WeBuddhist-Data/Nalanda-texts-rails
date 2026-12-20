@@ -1,0 +1,45 @@
+
+===== 2026-12-20T02:36:49 blocks
+source     : 1-SOURCES/Text/Va_3CEP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 156 total, 0 already in ledger, 156 to do
+batching   : 22 calls for 156 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1,^I-2  (2 blk, 123 src, 1271 payload) … 5.6s  In the language of India:
+[2/22] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 840 src, 2504 payload) … 16.9s  The five aggregates (*skandha*) are: the aggregate o
+[3/22] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 1081 src, 3423 payload) … 15.5s  What is the nose faculty (*ghrāṇendriya*)?
+[4/22] ^1-21,^1-22,^1-23,^1-24,^1-25  (5 blk, 1139 src, 3957 payload) … 16.6s  What is perception (*saṃjñā*)?
+[5/22] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (10 blk, 837 src, 4429 payload) … 14.0s  Five are determined by their respective objects.
+[6/22] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (10 blk, 988 src, 3177 payload) … 19.6s  What is a sense of shame (*hrī*)?
+[7/22] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (10 blk, 1055 src, 3630 payload) … 9.7s  What is attachment (*rāga*)? It is the intense fixat
+[8/22] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63  (8 blk, 1165 src, 3422 payload) … 11.5s  What is ignorance (*avidyā*)?
+[9/22] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73  (10 blk, 684 src, 3233 payload) … 8.8s  What is doubt (*vicikitsā*)?
+[10/22] ^1-74,^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (10 blk, 797 src, 2757 payload) … 9.1s  What is haughtiness (*mada*)?
+[11/22] ^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92  (9 blk, 1086 src, 3299 payload) … 12.8s  What is distraction (*vikṣepa*)?
+[12/22] ^1-93,^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102  (10 blk, 1184 src, 4211 payload) … 14.6s  What is the meditative attainment of non-perception 
+[13/22] ^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109  (7 blk, 1146 src, 3100 payload) … 12.2s  What is the collection of phrases (*pada-kāya*)?
+[14/22] ^1-110,^1-111  (2 blk, 444 src, 3939 payload) … 6.7s  In its actual nature, the *manas* takes the *ālayavi
+[15/22] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1164 src, 3644 payload) … 15.1s  The twelve sense bases (*āyatana*) are: the eye sens
+[16/22] ^2-11  (1 blk, 71 src, 2197 payload) … 10.2s  If one asks why they are called "sources" (*āyatana*
+[17/22] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1129 src, 3309 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+54.7s  The eighteen *dhātus* (elements) are: the eye elemen
+[18/22] ^3-5,^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (10 blk, 741 src, 4022 payload) … 14.0s  If one asks, “For what reason are the aggregates (*s
+[19/22] ^3-15,^3-16,^3-17,^3-18,^3-19,^3-20,^3-21,^3-22,^3-23,^3-24  (10 blk, 835 src, 2867 payload) … 12.2s  How many are associated with the form realm (*rūpadh
+[20/22] ^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (6 blk, 516 src, 2600 payload) … 4.4s  How many are associated with conceptualization (*sav
+[21/22] ^a-1  (1 blk, 70 src, 2011 payload) … 5.0s  The *Pañcaskandhaprakaraṇa* (Treatise on the Five Ag
+[22/22] ^a-2  (1 blk, 152 src, 2167 payload) … 2.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEP-en.md  (156/156 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEP-en.jsonl
+calls  22 planned for 156 blocks; 156 blocks translated
+note   114 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-11: 1→2, ^1-12: 1→2, ^1-13: 1→2, ^1-14: 1→2, ^1-15: 1→2, ^1-16: 1→2, ^1-17: 1→2, ^1-18: 1→2, ^1-19: 1→2 …
+
+===== 2026-12-20T02:41:40 --headings
+source     : 1-SOURCES/Text/Va_3CEP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 11.8s  The Treatise on the Five Aggregates (Pañcaskandhapra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEP-en.md  (8 heading(s) translated this run)

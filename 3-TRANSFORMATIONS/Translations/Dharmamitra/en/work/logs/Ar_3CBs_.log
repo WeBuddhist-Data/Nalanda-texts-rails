@@ -1,0 +1,39 @@
+
+===== 2026-12-19T16:24:36 blocks
+source     : 1-SOURCES/Text/Ar_3CBs_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 17 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1,^I-2  (2 blk, 223 src, 1372 payload) … 4.1s  The Sādhanas of the Wrathful Deity Sparśavajra are c
+[2/17] ^II-1  (1 blk, 185 src, 1930 payload) … 2.6s  To the object of prostration, the Great Fierce One, 
+[3/17] ^1-1,^1-2  (2 blk, 1049 src, 3592 payload) … 14.9s  Regarding the profound pith instructions on the esse
+[4/17] ^1-3  (1 blk, 1367 src, 3046 payload) … 22.8s  One should visualize the proportions of the nine pet
+[5/17] ^1-4  (1 blk, 255 src, 1326 payload) … 7.6s  Meditate on the gracious guru above.
+[6/17] ^1-5,^1-6  (2 blk, 603 src, 2646 payload) … 9.1s  Then, desiring to repel that [obstacle] itself,
+[7/17] ^1-7,^1-8  (2 blk, 1134 src, 4841 payload) … 20.1s  Like Brahmā, free from fear and attachment, contempl
+[8/17] ^1-9  (1 blk, 917 src, 2296 payload) … 14.3s  "Disintegrate! Disintegrate! Destroy! Destroy! Suppr
+[9/17] ^1-10  (1 blk, 829 src, 4275 payload) … 15.2s  Visualize the syllables of the *yaṅkha* (yantra) as 
+[10/17] ^1-11,^1-12,^1-13  (3 blk, 1112 src, 4585 payload) … 12.1s  From *Bhrūṃ*, generate the wheel just as before.
+[11/17] ^1-14,^1-15,^1-16  (3 blk, 852 src, 3108 payload) … 16.0s  Falling into a pit or sinking in mud,
+[12/17] ^1-17  (1 blk, 351 src, 3761 payload) … 11.0s  Visualize at the nape of the neck a *tilaka* marked 
+[13/17] ^1-18  (1 blk, 1234 src, 3732 payload) … 21.2s  Then, regarding the application for killing:
+[14/17] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (6 blk, 1163 src, 2428 payload) … 27.8s  Riding a human being with great miraculous power,
+[15/17] ^1-25,^1-26  (2 blk, 169 src, 3200 payload) … 6.6s  From above, press down with *gya raṃ bhar ba*.
+[16/17] ^a-1  (1 blk, 59 src, 1841 payload) … 3.0s  The composition for the purpose of dismantling the a
+[17/17] ^a-2  (1 blk, 75 src, 1938 payload) … 2.9s  Translated by the Indian preceptor Vajrāsana and the
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBs_-en.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBs_-en.jsonl
+calls  17 planned for 31 blocks; 31 blocks translated
+note   15 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^II-1: 1→4, ^1-1: 1→16, ^1-3: 1→28, ^1-4: 1→7, ^1-5: 1→11, ^1-7: 1→25, ^1-9: 1→7, ^1-10: 1→21, ^1-11: 1→23 …
+
+===== 2026-12-19T16:28:07 --headings
+source     : 1-SOURCES/Text/Ar_3CBs_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 3.5s  The Method for Accomplishing the Wrathful Deity Spar
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBs_-en.md  (10 heading(s) translated this run)

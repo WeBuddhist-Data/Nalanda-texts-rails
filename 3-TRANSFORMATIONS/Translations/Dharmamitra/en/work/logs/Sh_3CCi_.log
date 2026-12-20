@@ -1,0 +1,22 @@
+
+===== 2026-12-20T02:13:08 blocks
+source     : 1-SOURCES/Text/Sh_3CCi_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 1 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 211 src, 1473 payload) … 5.4s  From the mouth of Bhusuku:
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCi_-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCi_-en.jsonl
+calls  1 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-20T02:13:14 --headings
+source     : 1-SOURCES/Text/Sh_3CCi_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 1.8s  The Golden Garland of Vital Essences: An Instruction
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCi_-en.md  (2 heading(s) translated this run)

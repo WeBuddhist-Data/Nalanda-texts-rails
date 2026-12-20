@@ -1,0 +1,27 @@
+
+===== 2026-12-19T21:40:53 blocks
+source     : 1-SOURCES/Text/At_3CGD.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 5 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 155 src, 1301 payload) … 10.9s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4  (4 blk, 994 src, 2699 payload) … 22.4s  The wrathful deity known as Acala
+[3/5] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (6 blk, 914 src, 4244 payload) … 19.0s  Taming the unruly and perfecting the welfare of bein
+[4/5] ^a-1  (1 blk, 49 src, 1897 payload) … 4.3s  This concludes the work composed by the Paṇḍita Dīpa
+[5/5] ^a-2  (1 blk, 84 src, 1829 payload) … 10.0s  It was translated, edited, and finalized by that ver
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGD-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGD-en.jsonl
+calls  5 planned for 14 blocks; 14 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-4: 8→9
+
+===== 2026-12-19T21:42:00 --headings
+source     : 1-SOURCES/Text/At_3CGD.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 12.5s  The Praise to the Noble Wrathful King Acala
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGD-en.md  (6 heading(s) translated this run)

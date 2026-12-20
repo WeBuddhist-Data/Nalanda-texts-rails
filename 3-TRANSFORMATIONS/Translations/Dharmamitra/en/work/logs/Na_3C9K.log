@@ -1,0 +1,26 @@
+
+===== 2026-12-20T00:02:40 blocks
+source     : 1-SOURCES/Text/Na_3C9K.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 4 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 119 src, 1254 payload) … 3.3s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1152 src, 2796 payload) … 19.0s  In the great ocean of saṃsāra,
+[3/4] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 740 src, 3095 payload) … 17.6s  In this world, there is no happiness;
+[4/4] ^a-1  (1 blk, 71 src, 2138 payload) … 2.3s  The work entitled "Extrication from Hell," composed 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9K-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9K-en.jsonl
+calls  4 planned for 18 blocks; 18 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T00:03:22 --headings
+source     : 1-SOURCES/Text/Na_3C9K.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.2s  The Title: *Dmyal ba nas 'don pa* (Extrication from 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9K-en.md  (5 heading(s) translated this run)

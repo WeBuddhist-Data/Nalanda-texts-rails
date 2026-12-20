@@ -1,0 +1,72 @@
+
+===== 2026-12-20T01:36:50 blocks
+source     : 1-SOURCES/Text/Na_3CAF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 96 total, 0 already in ledger, 96 to do
+batching   : 33 calls for 96 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/33] ^I-1,^I-2  (2 blk, 117 src, 1243 payload) … 2.4s  In the language of India:
+[2/33] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1097 src, 2749 payload) … 17.5s  To the Supreme Buddha, who turns back the path to th
+[3/33] ^1-8  (1 blk, 189 src, 2738 payload) … 2.7s  "All mantras" is to be connected with the phrase "sh
+[4/33] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1142 src, 3958 payload) … 11.2s  By the phrase “beginning and end,” and so forth, the
+[5/33] ^2-6,^2-7  (2 blk, 481 src, 3636 payload) … 14.0s  By training in the inner emptiness, the *tsi* (glory
+[6/33] ^2-8,^2-9  (2 blk, 997 src, 4202 payload) … 17.9s  The application here is as follows:
+[7/33] ^2-10,^2-11  (2 blk, 1067 src, 4721 payload) … 16.7s  Regarding the teaching of "Oṃ chinda chinda," and th
+[8/33] ^2-12,^2-13,^2-14  (3 blk, 1121 src, 3201 payload) … 15.1s  NANDANĀVARA DE KINI KINI
+[9/33] ^2-15,^2-16,^2-17,^2-18  (4 blk, 1110 src, 2990 payload) … 14.2s  As for the reason it should be drawn at night: becau
+[10/33] ^2-19,^2-20,^2-21  (3 blk, 705 src, 4058 payload) … 10.0s  ! marker split failed; retrying 3 blocks singly
+    ^2-19 … 4.7s  Regarding the phrase "one should not speak":
+    ^2-20 … 3.6s  For how long? For half a month, until the fifteenth 
+    ^2-21 … 6.6s  If one practices her as a wife, it is upon the bhaga
+[11/33] ^2-22  (1 blk, 615 src, 3739 payload) … 9.3s  “Having fashioned an image of Gaṇapati the size of a
+[12/33] ^2-23,^2-24,^2-25,^2-26  (4 blk, 1182 src, 4506 payload) … 25.6s  *Amarani jīvantīye.*
+[13/33] ^2-27  (1 blk, 927 src, 3436 payload) … 22.5s  Regarding this:
+[14/33] ^2-28,^2-29,^2-30  (3 blk, 1072 src, 4658 payload) … 16.7s  "One hundred" refers to one hundred and eight. One s
+[15/33] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1064 src, 4305 payload) … 16.7s  Regarding the second application: On birch bark, dra
+[16/33] ^3-5,^3-6  (2 blk, 1190 src, 4175 payload) … 13.4s  ! marker split failed; retrying 2 blocks singly
+    ^3-5 … 8.4s  Regarding this, the mantra is:
+    ^3-6 … 14.8s  Oṃ cunde cule cale.
+[17/33] ^3-7,^3-8  (2 blk, 1060 src, 4023 payload) … 17.3s  Then, in the center of the maṇḍala, place a flask wh
+[18/33] ^3-9  (1 blk, 457 src, 4023 payload) … 10.3s  "Oṃ varadaka svāhā"—recite this six times. When acco
+[19/33] ^3-10  (1 blk, 746 src, 2984 payload) … 22.8s  *Bhrama keśe bhrama mate |*
+[20/33] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1059 src, 4255 payload) … 25.4s  This is the application for inducing sleep.
+[21/33] ^4-5  (1 blk, 1040 src, 3526 payload) … 13.7s  Oṃ kurukulle svāhā.
+[22/33] ^4-6,^4-7,^4-8,^4-9  (4 blk, 1189 src, 2431 payload) … 32.1s  Regarding the first letter of the maiden who has not
+[23/33] ^4-10,^4-11,^4-12  (3 blk, 850 src, 3926 payload) … 20.6s  The mantra is: *oṃ vicimahe svāhā*.
+[24/33] ^4-13,^4-14,^4-15  (3 blk, 1073 src, 4636 payload) … 22.2s  ! marker split failed; retrying 3 blocks singly
+    ^4-13 … 10.0s  Regarding this:
+    ^4-14 … 5.3s  First, the mantra accompanied by prostration:
+    ^4-15 … 7.1s  In this context, whether it be the Noble Acala or an
+[25/33] ^4-16,^4-17,^4-18,^4-19  (4 blk, 1091 src, 3531 payload) … 13.5s  Oṃ vatravi dara vidari svāhā.
+[26/33] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25,^4-26  (7 blk, 1142 src, 3741 payload) … 18.7s  By burning *durggē* and *vidurggē* milky wood, and b
+[27/33] ^4-27,^4-28  (2 blk, 1054 src, 3430 payload) … 14.4s  By reciting “*kaṃtyaye svāhā*,”
+[28/33] ^4-29,^4-30,^4-31,^4-32  (4 blk, 1123 src, 2854 payload) … 21.9s  *Kama sarasvāhā*.
+[29/33] ^4-33,^4-34,^4-35  (3 blk, 1015 src, 4639 payload) … 19.6s  Two men’s heads, two threads,
+[30/33] ^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43  (8 blk, 1169 src, 4944 payload) … 13.7s  ! marker split failed; retrying 8 blocks singly
+    ^4-36 … 14.2s  Regarding this:
+    ^4-37 … 2.5s  The mantra is: Oṃ bhakke bhukke svāhā, as previously
+    ^4-38 … 2.8s  In forested groves, by riverbanks, and in mountain v
+    ^4-39 … 6.3s  Regarding this:
+    ^4-40 … 1.4s  Recite the syllables of Umā’s essence: *oṃ ruti ni s
+    ^4-41 … 5.2s  The hopes of the mind will be fulfilled.
+    ^4-42 … 9.8s  Gaṇajaya, the heart of Gaṇapati!
+    ^4-43 … 2.6s  Regarding this:
+[31/33] ^4-44  (1 blk, 36 src, 2220 payload) … 7.0s  An Explanation of the Wish-Fulfilling Cow of Virtue.
+[32/33] ^a-1  (1 blk, 51 src, 2254 payload) … 1.3s  This concludes the work composed by the great master
+[33/33] ^a-2  (1 blk, 107 src, 2118 payload) … 7.5s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAF-en.md  (96/96 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAF-en.jsonl
+calls  33 planned for 96 blocks; 96 blocks translated
+note   4 batch(es) fell back to one-block calls: ^2-19,^2-20,^2-21; ^3-5,^3-6; ^4-13,^4-14,^4-15; ^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43
+note   53 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 1→4, ^1-4: 1→3, ^1-5: 1→3, ^1-6: 1→6, ^1-8: 1→3, ^2-7: 1→9, ^2-8: 1→4, ^2-10: 1→9, ^2-11: 1→2 …
+
+===== 2026-12-20T01:47:04 --headings
+source     : 1-SOURCES/Text/Na_3CAF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 3.7s  The Wish-Fulfilling Cow of Virtue
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAF-en.md  (9 heading(s) translated this run)

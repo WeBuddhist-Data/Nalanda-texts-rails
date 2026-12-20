@@ -1,0 +1,31 @@
+
+===== 2026-12-20T01:33:20 blocks
+source     : 1-SOURCES/Text/Na_3CA9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 9 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 160 src, 1303 payload) … 6.5s  In the language of India:
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 665 src, 2394 payload) … 11.4s  To the Guru and Vajradhara,
+[3/9] ^2-1,^2-2,^2-3  (3 blk, 278 src, 3098 payload) … 13.9s  Inside the vase, upon Chinese paper,
+[4/9] ^3-1  (1 blk, 30 src, 2031 payload) … 1.3s  Perform the various empowerments according to the ri
+[5/9] ^4-1,^4-2  (2 blk, 214 src, 2295 payload) … 14.0s  Constantly present outer and inner offerings.
+[6/9] ^5-1  (1 blk, 310 src, 2193 payload) … 3.5s  Recite and circumambulate as many as a hundred or a 
+[7/9] ^6-1,^6-2  (2 blk, 469 src, 3347 payload) … 11.1s  It burns away beginningless obscurations and brings 
+[8/9] ^a-1  (1 blk, 91 src, 3586 payload) … 3.5s  The pith instructions on the stūpa for swiftly attai
+[9/9] ^a-2  (1 blk, 120 src, 2923 payload) … 2.4s  Translated, edited, and finalized by the Indian paṇḍ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA9-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CA9-en.jsonl
+calls  9 planned for 17 blocks; 17 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^2-3: 2→3
+
+===== 2026-12-20T01:34:28 --headings
+source     : 1-SOURCES/Text/Na_3CA9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 10.4s  The Proximity of Siddhi for the Blue-Robed One
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA9-en.md  (11 heading(s) translated this run)

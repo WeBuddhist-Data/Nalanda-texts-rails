@@ -1,0 +1,55 @@
+
+===== 2026-12-19T22:33:16 blocks
+source     : 1-SOURCES/Text/Bh_3CCK.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 53 total, 0 already in ledger, 53 to do
+batching   : 32 calls for 53 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 139 src, 1285 payload) … 7.1s  In the language of India:
+[2/32] ^1-1,^1-2  (2 blk, 708 src, 2403 payload) … 13.0s  What are the eighteen schools? How did their specifi
+[3/32] ^1-3  (1 blk, 655 src, 3442 payload) … 6.4s  When the Sthaviras also gradually split, they became
+[4/32] ^1-4  (1 blk, 667 src, 3255 payload) … 16.1s  Some maintain the convention that the Buddha Bhagavā
+[5/32] ^1-5  (1 blk, 566 src, 3415 payload) … 11.2s  Those who demonstrate that they belong to the lineag
+[6/32] ^1-6  (1 blk, 1004 src, 3507 payload) … 11.8s  Some among those very groups are called the *Mūruṇṭa
+[7/32] ^1-7,^1-8  (2 blk, 635 src, 4363 payload) … 9.5s  Among those, the eight previously mentioned schools—
+[8/32] ^2-1  (1 blk, 878 src, 3606 payload) … 22.8s  There are three primary divisions:
+[9/32] ^2-2  (1 blk, 859 src, 4077 payload) … 21.7s  Furthermore, others speak as follows:
+[10/32] ^3-1,^3-2  (2 blk, 932 src, 4216 payload) … 18.3s  Thereafter, the community split into two schools and
+[11/32] ^3-3  (1 blk, 902 src, 4097 payload) … 14.2s  Taking birth in the lower realms by one’s own voliti
+[12/32] ^3-4,^3-5  (2 blk, 985 src, 4397 payload) … 27.5s  Furthermore, the divisions of the Gokulika are known
+[13/32] ^3-6,^3-7,^3-8  (3 blk, 1088 src, 4745 payload) … 31.8s  Furthermore, from a subdivision of the Gokulikas, th
+[14/32] ^3-9,^3-10,^3-11,^3-12  (4 blk, 693 src, 3795 payload) … 28.7s  Furthermore, the original Sthaviras also divided int
+[15/32] ^3-13,^3-14  (2 blk, 887 src, 3302 payload) … 15.4s  The four noble truths are realized progressively. On
+[16/32] ^3-15  (1 blk, 566 src, 3776 payload) … 19.2s  In that regard, the fundamental tenets of the Mahīśā
+[17/32] ^3-16,^3-17  (2 blk, 957 src, 4219 payload) … 22.3s  The Saṅgha brings about great results, whereas the B
+[18/32] ^3-18,^3-19  (2 blk, 707 src, 4289 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.1s  Regarding that, the tenets of the Kāśyapīyas are as 
+[19/32] ^3-20,^3-21  (2 blk, 1048 src, 4833 payload) … 49.4s  Furthermore, the tenets of the Vātsīputrīyas are as 
+[20/32] ^3-22,^3-23  (2 blk, 583 src, 2996 payload) … 15.1s  Furthermore, the Mahāgirīyas are also of two types: 
+[21/32] ^3-24,^3-25  (2 blk, 1151 src, 3855 payload) … 28.1s  The Sarvāstivādins also have four distinct systems o
+[22/32] ^3-26,^3-27,^3-28  (3 blk, 1025 src, 3212 payload) … 19.7s  The transformation of state belongs to the Venerable
+[23/32] ^3-29  (1 blk, 765 src, 3677 payload) … 28.0s  Likewise, in the state of mindless sleep, there is n
+[24/32] ^3-30,^3-31,^3-32  (3 blk, 1116 src, 4288 payload) … 20.4s  Some say that there are three types of "Great Fruit"
+[25/32] ^3-33,^3-34  (2 blk, 1183 src, 4161 payload) … 20.1s  By relying on the mental engagement with the imperma
+[26/32] ^3-35  (1 blk, 685 src, 3008 payload) … 26.4s  There is no thorough conceptualization of others.
+[27/32] ^3-36  (1 blk, 600 src, 3505 payload) … 9.3s  Having accomplished the sixty-seven meditative attai
+[28/32] ^3-37  (1 blk, 752 src, 3416 payload) … 11.6s  The realm of form consists of four colors. Likewise,
+[29/32] ^3-38  (1 blk, 839 src, 3756 payload) … 14.2s  Even while in the place of birth, one will come to p
+[30/32] ^3-39  (1 blk, 707 src, 3927 payload) … 10.2s  All Arhats die through separation, but they do not d
+[31/32] ^a-1  (1 blk, 69 src, 2769 payload) … 2.1s  The Differentiation and Explanation of the Various S
+[32/32] ^a-2  (1 blk, 247 src, 3190 payload) … 11.9s  At the Rasa Trulnang temple, the monk Lekpai Sherab 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCK-en.md  (53/53 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Bh_3CCK-en.jsonl
+calls  32 planned for 53 blocks; 53 blocks translated
+note   16 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 1→3, ^1-4: 1→11, ^1-5: 1→5, ^1-6: 1→15, ^1-7: 1→3, ^2-1: 1→31, ^2-2: 1→5, ^3-3: 1→17, ^3-16: 1→12 …
+
+===== 2026-12-19T22:44:29 --headings
+source     : 1-SOURCES/Text/Bh_3CCK.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.7s  The Differentiation and Explanation of the Various S
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCK-en.md  (8 heading(s) translated this run)

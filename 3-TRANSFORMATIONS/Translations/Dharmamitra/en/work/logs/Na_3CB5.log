@@ -1,0 +1,32 @@
+
+===== 2026-12-20T01:19:34 blocks
+source     : 1-SOURCES/Text/Na_3CB5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 10 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 151 src, 1291 payload) … 1.5s  In the language of India: *Bodhicittotpādavidhi*
+[2/10] ^1-1,^1-2,^1-3  (3 blk, 720 src, 2467 payload) … 11.2s  I prostrate to all the Tathāgatas, Arhats, and perfe
+[3/10] ^2-1,^2-2  (2 blk, 375 src, 3417 payload) … 4.9s  All Buddhas and Bodhisattvas, please turn your atten
+[4/10] ^4-1,^4-2,^4-3  (3 blk, 1108 src, 3439 payload) … 13.3s  All Buddhas and Bodhisattvas, please turn your atten
+[5/10] ^5-1  (1 blk, 1437 src, 3440 payload) … 11.1s  All Buddhas and Bodhisattvas, please turn your atten
+[6/10] ^5-2,^5-3,^5-4  (3 blk, 716 src, 1972 payload) … 9.9s  Just as those former Tathāgatas, Arhats, perfectly c
+[7/10] ^6-1,^6-2  (2 blk, 791 src, 3881 payload) … 16.7s  By this root of virtue from my generation of the min
+[8/10] ^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (6 blk, 1029 src, 4515 payload) … 9.8s  Then, whatever I may do—whether practicing generosit
+[9/10] ^a-1  (1 blk, 68 src, 1837 payload) … 2.2s  This concludes the work composed by the presence of 
+[10/10] ^a-2  (1 blk, 108 src, 1739 payload) … 1.8s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB5-en.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB5-en.jsonl
+calls  10 planned for 24 blocks; 24 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^5-1: 1→7, ^5-2: 1→3, ^6-1: 1→5
+
+===== 2026-12-20T01:20:56 --headings
+source     : 1-SOURCES/Text/Na_3CB5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 2.8s  The Ritual for Generating the Mind of Enlightenment 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB5-en.md  (11 heading(s) translated this run)

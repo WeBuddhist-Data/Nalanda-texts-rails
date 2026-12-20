@@ -1,0 +1,45 @@
+
+===== 2026-12-19T16:40:12 blocks
+source     : 1-SOURCES/Text/Ar_3CBp_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 46 total, 0 already in ledger, 46 to do
+batching   : 17 calls for 46 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1  (1 blk, 40 src, 1003 payload) … 0.9s  Homage to the glorious Cakrasaṃvara!
+[2/17] ^II-1,^II-2,^II-3  (3 blk, 355 src, 1773 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.4s  The foolish follow after the foolish;
+[3/17] ^1-1,^1-2  (2 blk, 1196 src, 3513 payload) … 20.7s  ! marker split failed; retrying 2 blocks singly
+    ^1-1 … 16.9s  The wise should personally apply the meaning of what
+    ^1-2 … 8.5s  The faculties are supple; likewise, they are gentle,
+[4/17] ^1-3,^1-4  (2 blk, 899 src, 3703 payload) … 22.5s  Their faculties are neither pliant nor gentle; they 
+[5/17] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1108 src, 3749 payload) … 13.1s  A person possessed of pride (*māna*) is one who, eve
+[6/17] ^1-9  (1 blk, 269 src, 1805 payload) … 3.8s  Thus it was said: asserting that universal liberatio
+[7/17] ^2-1  (1 blk, 241 src, 2270 payload) … 5.2s  That which is to be adopted is the supreme, secret, 
+[8/17] ^2-2  (1 blk, 45 src, 2523 payload) … 1.7s  The inconceivable secret is the instruction of the G
+[9/17] ^2-3,^2-4,^2-5  (3 blk, 853 src, 3542 payload) … 14.5s  Inconceivable patience is the practice of taking the
+[10/17] ^2-6,^2-7  (2 blk, 1052 src, 4704 payload) … 24.5s  As previously mentioned, one should apply the princi
+[11/17] ^2-8  (1 blk, 440 src, 2924 payload) … 3.7s  Why is that? Because if a beginner does not select o
+[12/17] ^2-9,^2-10  (2 blk, 274 src, 2754 payload) … 4.6s  All things are inconceivable.
+[13/17] ^2-11,^2-12  (2 blk, 385 src, 3679 payload) … 7.2s  ! marker split failed; retrying 2 blocks singly
+    ^2-11 … 20.5s  Sleep is not a state of heedlessness;
+    ^2-12 … 4.5s  Just as breath gathers within the center of a mirror
+[14/17] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (10 blk, 1034 src, 4171 payload) … 26.1s  From the *Guhyasamāja*:
+[15/17] ^2-23,^2-24  (2 blk, 202 src, 2192 payload) … 15.1s  If one asks: "In that case, even if one lacks the st
+[16/17] ^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (8 blk, 1044 src, 3471 payload) … 20.1s  The inconceivable fruition consists of the *kāyas* a
+[17/17] ^a-1  (1 blk, 97 src, 1583 payload) … 18.3s  The *Inconceivable Supreme Secret Path of the Five H
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBp_-en.md  (46/46 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBp_-en.jsonl
+calls  17 planned for 46 blocks; 46 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-1,^1-2; ^2-11,^2-12
+note   8 block(s) where the translation's line count differs from the source's (id: source→output): ^II-1: 1→6, ^1-1: 1→7, ^1-2: 1→3, ^1-3: 1→3, ^1-5: 1→5, ^2-4: 1→2, ^2-6: 1→5, ^2-7: 1→5
+
+===== 2026-12-19T16:46:03 --headings
+source     : 1-SOURCES/Text/Ar_3CBp_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 11.3s  The Supreme Secret Inconceivable Path of the Five Hi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBp_-en.md  (13 heading(s) translated this run)

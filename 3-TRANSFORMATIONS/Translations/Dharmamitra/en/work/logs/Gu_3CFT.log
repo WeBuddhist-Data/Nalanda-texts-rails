@@ -1,0 +1,551 @@
+
+===== 2026-12-19T20:05:52 blocks
+source     : 1-SOURCES/Text/Gu_3CFT.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 867 total, 0 already in ledger, 867 to do
+batching   : 512 calls for 867 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/512] ^I-1,^I-2  (2 blk, 125 src, 1253 payload) … 7.2s  In the language of India:
+[2/512] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 997 src, 2641 payload) … 12.7s  Homage to the Bhagavān, the Omniscient One, who disp
+[3/512] ^1-7,^1-8  (2 blk, 718 src, 4179 payload) … 15.8s  He should speak as follows:
+[4/512] ^1-9  (1 blk, 656 src, 3431 payload) … 11.3s  This is the motion (*jñapti*).
+[5/512] ^1-10  (1 blk, 1491 src, 4967 payload) … 23.2s  If someone comes before a monk wishing to go forth, 
+[6/512] ^1-11,^1-12  (2 blk, 810 src, 2054 payload) … 15.5s  Having taken hold [of the candidate], one should gra
+[7/512] ^1-13  (1 blk, 444 src, 3485 payload) … 15.0s  Following that, the training should be undertaken by
+[8/512] ^1-14,^1-15  (2 blk, 1014 src, 4847 payload) … 25.6s  Furthermore, just as those noble *arhats*, for as lo
+[9/512] ^1-16  (1 blk, 1000 src, 4584 payload) … 24.6s  Following that, the monk who acts as the petitioner 
+[10/512] ^1-17,^1-18  (2 blk, 836 src, 4570 payload) … 10.7s  Following that, one should make the request to the p
+[11/512] ^1-19,^1-20  (2 blk, 523 src, 3858 payload) … 9.3s  After that, he should be made to bathe. If it is a c
+[12/512] ^1-21,^1-22  (2 blk, 1050 src, 4493 payload) … 22.3s  The procedure should be carried out as follows:
+[13/512] ^1-23,^1-24  (2 blk, 875 src, 2775 payload) … 19.3s  The procedure should be carried out as follows:
+[14/512] ^1-25  (1 blk, 455 src, 3585 payload) … 12.7s  Following that, one should accomplish the recitation
+[15/512] ^1-26  (1 blk, 1060 src, 3580 payload) … 32.5s  Furthermore, just as those noble *Arhats* have, for 
+[16/512] ^1-27,^1-28  (2 blk, 965 src, 4636 payload) … 18.2s  Following that, if he has reached the age of twenty,
+[17/512] ^1-29  (1 blk, 705 src, 2941 payload) … 17.6s  Following that, one should make the request to the p
+[18/512] ^1-30,^1-31  (2 blk, 757 src, 3976 payload) … 16.7s  Thereafter, the preceptor himself should perform the
+[19/512] ^1-32  (1 blk, 610 src, 3546 payload) … 12.9s  In the same way, repeat this a second and a third ti
+[20/512] ^1-33  (1 blk, 750 src, 3799 payload) … 12.0s  If, for the time being, there are no dharma robes th
+[21/512] ^1-34,^1-35,^1-36  (3 blk, 1187 src, 4335 payload) … 19.5s  Thereafter, taking hold of the material for the *utt
+[22/512] ^1-37,^1-38  (2 blk, 992 src, 3805 payload) … 33.3s  This should be demonstrated as follows:
+[23/512] ^1-39,^1-40  (2 blk, 1143 src, 4820 payload) … 34.4s  Thereafter, the candidate for full ordination (*upas
+[24/512] ^1-41  (1 blk, 418 src, 2841 payload) … 4.5s  Following that, the monk acting as the secret instru
+[25/512] ^1-42  (1 blk, 1056 src, 4436 payload) … 23.0s  "Are you a man?"
+[26/512] ^1-43,^1-44  (2 blk, 892 src, 2136 payload) … 7.1s  "Do you owe anyone any debt, whether large or small,
+[27/512] ^1-45,^1-46  (2 blk, 1132 src, 4580 payload) … 20.5s  Venerable one, listen! These kinds of physical disea
+[28/512] ^1-47,^1-48  (2 blk, 711 src, 4391 payload) … 15.1s  Thereafter, the monk acting as the private instructo
+[29/512] ^1-49  (1 blk, 837 src, 4425 payload) … 15.8s  Following that, have him prostrate toward the side o
+[30/512] ^1-50,^1-51  (2 blk, 1082 src, 4275 payload) … 20.7s  Thereafter, the officiating monk (*karmakāraka-bhikṣ
+[31/512] ^1-52  (1 blk, 1020 src, 3225 payload) … 34.2s  "Are you a man?"
+[32/512] ^1-53  (1 blk, 929 src, 1979 payload) … 15.7s  He should reply, “No.”
+[33/512] ^1-54,^1-55  (2 blk, 973 src, 4401 payload) … 7.4s  Venerable one, listen! In the bodies of human beings
+[34/512] ^1-56  (1 blk, 639 src, 3830 payload) … 4.2s  Venerable Saṅgha, please listen.
+[35/512] ^1-57  (1 blk, 1033 src, 3937 payload) … 12.7s  The ritual action should be performed as follows:
+[36/512] ^1-58,^1-59,^1-60,^1-61  (4 blk, 1155 src, 4802 payload) … 12.3s  Following that, any monk other than the officiating 
+[37/512] ^1-62,^1-63  (2 blk, 1136 src, 4725 payload) … 21.9s  Thereafter, the officiating bhikṣu shall proclaim th
+[38/512] ^1-64,^1-65  (2 blk, 948 src, 3937 payload) … 9.0s  Listen, [Name]! Among types of food, almsfood is app
+[39/512] ^1-66  (1 blk, 493 src, 3872 payload) … 3.4s  If you obtain something additional, such as a house,
+[40/512] ^1-67  (1 blk, 733 src, 3864 payload) … 6.1s  Listen, [Name]! Among medicines, those that are cast
+[41/512] ^1-68,^1-69  (2 blk, 994 src, 4102 payload) … 14.3s  Following that, the dharmas that constitute downfall
+[42/512] ^1-70  (1 blk, 1183 src, 4624 payload) … 21.9s  “Venerable one, from this day forward, you must not 
+[43/512] ^1-71,^1-72  (2 blk, 1099 src, 2343 payload) … 20.9s  Listen, Venerable One! Taking what is not given has 
+[44/512] ^1-73,^1-74  (2 blk, 492 src, 3982 payload) … 18.6s  It is, for example, just as when the crown of a *tāl
+[45/512] ^1-75  (1 blk, 1359 src, 3715 payload) … 25.2s  “Venerable one, from this day forward, you must not 
+[46/512] ^1-76,^1-77,^1-78  (3 blk, 1021 src, 2265 payload) … 9.3s  Venerable one, listen! The Blessed One has in many w
+[47/512] ^1-79,^1-80  (2 blk, 1144 src, 4821 payload) … 22.1s  If one asks, “What does one see?”
+[48/512] ^1-81  (1 blk, 693 src, 3926 payload) … 19.7s  I go to see the gods.
+[49/512] ^1-82  (1 blk, 808 src, 4346 payload) … 13.4s  He converses with the *nāgas*,
+[50/512] ^1-83  (1 blk, 631 src, 3325 payload) … 9.7s  Without having attained them, I [claim to] have atta
+[51/512] ^1-84  (1 blk, 902 src, 3492 payload) … 9.4s  Without having actually attained them, [one claims]:
+[52/512] ^1-85,^1-86  (2 blk, 975 src, 4259 payload) … 22.2s  It is, for example, just as when the crown of a *tāl
+[53/512] ^1-87,^1-88  (2 blk, 1041 src, 4741 payload) … 27.7s  Following that, the perfection of that which is most
+[54/512] ^1-89,^1-90,^1-91  (3 blk, 1097 src, 3735 payload) … 13.7s  Following that, one should strictly apply oneself to
+[55/512] ^1-92,^1-93,^1-94,^1-95,^1-96,^1-97  (6 blk, 1113 src, 4282 payload) … 9.9s  Following that, one should also explain how the unsp
+[56/512] ^1-98,^1-99  (2 blk, 1160 src, 3624 payload) … 22.7s  If a non-Buddhist (*tīrthika*) who is not yet satisf
+[57/512] ^1-100  (1 blk, 481 src, 3286 payload) … 8.3s  It should be done in this way:
+[58/512] ^1-101  (1 blk, 907 src, 3101 payload) … 21.5s  The ritual action should be performed as follows:
+[59/512] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 958 src, 4419 payload) … 12.3s  ! marker split failed; retrying 5 blocks singly
+    ^2-1 … 10.0s  Now, the rituals and formal procedures (karmavācanā)
+    ^2-2 … 9.7s  The heavy [offenses], the training of a lay follower
+    ^2-3 … 2.5s  First, the preliminary rites and the preceptoress,
+    ^2-4 … 5.2s  First, the preliminary acts and the preceptor;
+    ^2-5 … 11.5s  Mahāprajāpatī Gautamī and five hundred Śākya women, 
+[60/512] ^2-6  (1 blk, 1576 src, 4722 payload) … long block, 2 parts … 26.5s  When a woman wishing to go forth comes into the pres
+[61/512] ^2-7  (1 blk, 801 src, 1851 payload) … 19.7s  Having accepted [the candidate], one should grant th
+[62/512] ^2-8  (1 blk, 449 src, 3500 payload) … 14.5s  Following that, one should undertake the recitation 
+[63/512] ^2-9,^2-10  (2 blk, 1018 src, 3335 payload) … 5.7s  Furthermore, just as those noble *arhats* for as lon
+[64/512] ^2-11  (1 blk, 1015 src, 2653 payload) … 15.7s  Following that, the nun acting as the petitioner (*j
+[65/512] ^2-12,^2-13,^2-14  (3 blk, 924 src, 4715 payload) … 13.1s  Following that, one should request the preceptress (
+[66/512] ^2-15  (1 blk, 340 src, 3778 payload) … 19.2s  If it is the hot season, she should be made to bathe
+[67/512] ^2-16,^2-17  (2 blk, 1134 src, 4386 payload) … 20.1s  Following that, the formal undertaking of going fort
+[68/512] ^2-18,^2-19,^2-20  (3 blk, 929 src, 2812 payload) … 8.4s  The procedure should be carried out as follows:
+[69/512] ^2-21  (1 blk, 392 src, 3774 payload) … 9.8s  It should be performed as follows:
+[70/512] ^2-22  (1 blk, 1050 src, 3659 payload) … 17.4s  Furthermore, just as those noble *arhats* for as lon
+[71/512] ^2-23,^2-24  (2 blk, 1136 src, 4758 payload) … 18.8s  ! marker split failed; retrying 2 blocks singly
+    ^2-23 … 5.9s  Fascicle Two.
+    ^2-24 … 9.8s  Therefore, after she has been formally established i
+[72/512] ^2-25,^2-26  (2 blk, 1156 src, 3866 payload) … 14.9s  Following that, the entire community of bhikṣuṇīs sh
+[73/512] ^2-27,^2-28  (2 blk, 931 src, 4017 payload) … 20.9s  Thereafter, the officiating bhikṣuṇī should cause he
+[74/512] ^2-29  (1 blk, 774 src, 4185 payload) … 17.2s  Following that, the officiating *bhikṣuṇī* shall con
+[75/512] ^2-30,^2-31,^2-32  (3 blk, 1132 src, 4305 payload) … 11.8s  The ritual action (*karman*) should be performed as 
+[76/512] ^2-33,^2-34,^2-35,^2-36,^2-37  (5 blk, 993 src, 2850 payload) … 16.9s  Thereafter, the officiating bhikṣuṇī shall extensive
+[77/512] ^2-38,^2-39,^2-40  (3 blk, 1164 src, 4006 payload) … 13.7s  What are the six secondary rules (*anuloma-dharma*)?
+[78/512] ^2-41,^2-42  (2 blk, 1126 src, 4604 payload) … 25.9s  Following that, the entire community of bhikṣuṇīs sh
+[79/512] ^2-43,^2-44,^2-45  (3 blk, 1175 src, 4165 payload) … 15.9s  Thereafter, the preceptress herself should perform t
+[80/512] ^2-46,^2-47,^2-48  (3 blk, 845 src, 3554 payload) … 22.1s  Thereafter, holding the *śiṅ-dpung-bcad* (shoulder-c
+[81/512] ^2-49  (1 blk, 741 src, 3870 payload) … 29.6s  If, for the time being, there are no dharma robes th
+[82/512] ^2-50,^2-51  (2 blk, 1078 src, 4705 payload) … 27.3s  Thereafter, taking up the material for the *uttarāsa
+[83/512] ^2-52,^2-53,^2-54  (3 blk, 1022 src, 4760 payload) … 35.0s  Thereafter, taking up the material for the *śīrṣaka*
+[84/512] ^2-55,^2-56,^2-57  (3 blk, 1029 src, 4830 payload) … 15.7s  After that, the alms bowl (*pātra*) should be presen
+[85/512] ^2-58,^2-59  (2 blk, 1183 src, 4926 payload) … 29.7s  Thereafter, the candidate for full ordination (*upas
+[86/512] ^2-60  (1 blk, 823 src, 3325 payload) … 9.2s  Following that, the nun acting as the secret instruc
+[87/512] ^2-61  (1 blk, 875 src, 3822 payload) … 15.0s  If they say, "I am dead,"
+[88/512] ^2-62,^2-63  (2 blk, 849 src, 4453 payload) … 10.8s  "Do you owe anyone any debt, whether large or small,
+[89/512] ^2-64,^2-65  (2 blk, 1156 src, 4431 payload) … 10.6s  Listen, you named [so-and-so]. In the bodies of wome
+[90/512] ^2-66  (1 blk, 521 src, 4022 payload) … 16.0s  Following that, the bhikṣuṇī acting as the secret in
+[91/512] ^2-67  (1 blk, 1009 src, 4131 payload) … 15.0s  Following that, the candidate for full ordination (*
+[92/512] ^2-68,^2-69  (2 blk, 683 src, 4415 payload) … 18.7s  Thereafter, the officiating bhikṣuṇī shall perform a
+[93/512] ^2-70,^2-71  (2 blk, 1010 src, 4136 payload) … 10.2s  Thereafter, the officiating bhikṣuṇī shall inquire r
+[94/512] ^2-72,^2-73  (2 blk, 1024 src, 4721 payload) … 16.2s  If he says, "I am dead,"
+[95/512] ^2-74,^2-75  (2 blk, 695 src, 2347 payload) … 32.4s  If she says, “I am unable,” one should say, “In that
+[96/512] ^2-76  (1 blk, 941 src, 4086 payload) … 27.1s  Listen, you who are named [so-and-so]. These kinds o
+[97/512] ^2-77  (1 blk, 645 src, 3680 payload) … 27.9s  Following that, the officiating bhikṣuṇī shall confe
+[98/512] ^2-78  (1 blk, 854 src, 3617 payload) … 26.7s  The ritual action should be performed as follows:
+[99/512] ^2-79  (1 blk, 1380 src, 4638 payload) … 23.8s  Following that, in the central regions, the candidat
+[100/512] ^2-80,^2-81  (2 blk, 695 src, 1939 payload) … 12.1s  Thereafter, the officiating bhikṣu shall perform a f
+[101/512] ^2-82,^2-83  (2 blk, 981 src, 4204 payload) … 32.8s  Thereafter, the officiating bhikṣu shall inquire reg
+[102/512] ^2-84  (1 blk, 845 src, 4339 payload) … 19.2s  If they say, "I am dead,"
+[103/512] ^2-85,^2-86  (2 blk, 865 src, 4334 payload) … 17.7s  ! marker split failed; retrying 2 blocks singly
+    ^2-85 … 13.2s  He should reply, "No."
+    ^2-86 … 9.5s  "Have you requested from the community of bhikṣuṇīs 
+[104/512] ^2-87  (1 blk, 910 src, 4081 payload) … 19.5s  Listen, you who are named [so-and-so]. These kinds o
+[105/512] ^2-88  (1 blk, 1303 src, 4272 payload) … 16.4s  Following that, the officiating monk shall perform t
+[106/512] ^2-89  (1 blk, 1522 src, 2572 payload) … long block, 2 parts … 28.4s  The ritual action should be performed as follows:
+[107/512] ^2-90,^2-91,^2-92  (3 blk, 835 src, 2079 payload) … 17.1s  This is the ritual and formal procedure (*karmavācan
+[108/512] ^2-93  (1 blk, 380 src, 3668 payload) … 9.2s  Following that, the periods of time shall be explain
+[109/512] ^2-94  (1 blk, 1123 src, 4410 payload) … 22.9s  Following that, the officiating bhikṣu shall proclai
+[110/512] ^2-95,^2-96  (2 blk, 843 src, 2087 payload) … 13.6s  Listen, [Name]! Among types of food, alms-food is ap
+[111/512] ^2-97  (1 blk, 505 src, 3628 payload) … 7.9s  “[Name], are you willing to sustain yourself for as 
+[112/512] ^2-98  (1 blk, 701 src, 3591 payload) … 8.2s  Following that, the factors that constitute an offen
+[113/512] ^2-99  (1 blk, 1158 src, 3916 payload) … 17.4s  Desire, attachment to desire, craving for desire, an
+[114/512] ^2-100  (1 blk, 330 src, 1380 payload) … 8.1s  For example, just as a *tāla* tree whose head has be
+[115/512] ^2-101  (1 blk, 1448 src, 3360 payload) … 22.8s  Listen, [Name]! The Blessed One has disparaged takin
+[116/512] ^2-102  (1 blk, 160 src, 1210 payload) … 2.5s  Listen, you who are named [so-and-so]! The Blessed O
+[117/512] ^2-103  (1 blk, 1361 src, 2844 payload) … 19.2s  “[Name], from this day forward, you must not intenti
+[118/512] ^2-104  (1 blk, 985 src, 2035 payload) … 16.2s  Listen, you who are called by this name: The Blessed
+[119/512] ^2-105  (1 blk, 2653 src, 5982 payload) … long block, 3 parts … 32.0s  [One knows] the origin, cessation, and the path.
+[120/512] ^2-106  (1 blk, 1861 src, 2911 payload) … long block, 2 parts … 56.6s  Without having attained them, I claim to have attain
+[121/512] ^2-107,^2-108  (2 blk, 960 src, 2204 payload) … 33.9s  Listen, [Name]. The Blessed One, the Tathāgata, the 
+[122/512] ^2-109  (1 blk, 1131 src, 4439 payload) … 32.3s  Listen, you who are called [Name]. The Blessed One, 
+[123/512] ^2-110,^2-111  (2 blk, 1093 src, 2337 payload) … 20.7s  Listen, [Name]! The Blessed One, the Tathāgata, the 
+[124/512] ^2-112  (1 blk, 1813 src, 3722 payload) … long block, 2 parts … 33.9s  "Listen, you who are called [Name]. The Blessed One,
+[125/512] ^2-113  (1 blk, 1042 src, 2092 payload) … 30.5s  When the bhikṣuṇīs have thus admonished that bhikṣuṇ
+[126/512] ^2-114,^2-115,^2-116,^2-117  (4 blk, 1156 src, 4974 payload) … 18.8s  Following that, the heavy rules (*gurudharma*) are t
+[127/512] ^2-118,^2-119,^2-120  (3 blk, 1139 src, 4299 payload) … 21.6s  The nun named [Name], having observed the rains retr
+[128/512] ^2-121,^2-122,^2-123  (3 blk, 755 src, 4108 payload) … 16.2s  Even a bhikṣuṇī who has been fully ordained for a hu
+[129/512] ^2-124,^2-125  (2 blk, 1082 src, 4178 payload) … 14.3s  Following that, the qualities that make one a *śrama
+[130/512] ^2-126,^2-127  (2 blk, 945 src, 3380 payload) … 31.1s  Following that, the definitive application to the pr
+[131/512] ^2-128,^2-129  (2 blk, 727 src, 4413 payload) … 13.9s  Following that, one should be strictly enjoined to a
+[132/512] ^2-130,^2-131,^2-132,^2-133,^2-134,^2-135,^2-136  (7 blk, 1140 src, 4274 payload) … 32.7s  Following that, one should also explain how the unsp
+[133/512] ^3-1,^3-2,^3-3,^3-4  (4 blk, 460 src, 2693 payload) … 20.5s  Now, the rituals and formal procedures (*karmas*) pe
+[134/512] ^3-5  (1 blk, 1734 src, 3886 payload) … long block, 2 parts … 38.2s  Regarding the section on the *saṅghāvaśeṣa* offense 
+[135/512] ^3-6,^3-7  (2 blk, 1139 src, 2383 payload) … 35.0s  Thereafter, those monks should not go there out of m
+[136/512] ^3-8  (1 blk, 1414 src, 4997 payload) … 29.3s  Following that, a monk shall make a formal motion (*
+[137/512] ^3-9  (1 blk, 290 src, 1340 payload) … 22.7s  Regarding the statement in the section on the *saṃgh
+[138/512] ^3-10  (1 blk, 1489 src, 3284 payload) … 24.7s  If there is a dwelling place of snakes, or a dwellin
+[139/512] ^3-11,^3-12  (2 blk, 1121 src, 2365 payload) … 25.0s  Thereafter, those monks should not go there out of m
+[140/512] ^3-13  (1 blk, 1473 src, 4996 payload) … 21.5s  Following that, a single monk shall make a formal mo
+[141/512] ^3-14  (1 blk, 847 src, 1897 payload) … 20.1s  From the section on the *saṃghāvaśeṣa* offense of ca
+[142/512] ^3-15  (1 blk, 1418 src, 4533 payload) … 23.1s  If the monks, having exhorted him with gentle persua
+[143/512] ^3-16  (1 blk, 1372 src, 2422 payload) … 23.1s  This is the motion (*jñapti*).
+[144/512] ^3-17  (1 blk, 1186 src, 2236 payload) … 16.3s  Regarding the *saṃghāvaśeṣa* offense of siding with 
+[145/512] ^3-18  (1 blk, 904 src, 1954 payload) … 12.0s  Why is that?
+[146/512] ^3-19,^3-20  (2 blk, 762 src, 4082 payload) … 15.4s  The Saṅgha is harmonious and undivided.
+[147/512] ^3-21  (1 blk, 2235 src, 5233 payload) … long block, 2 parts … 45.1s  Venerable Saṅgha, please listen.
+[148/512] ^3-22  (1 blk, 2363 src, 3413 payload) … long block, 2 parts … 41.3s  The formal procedure (*karma*) is to be performed as
+[149/512] ^3-23,^3-24  (2 blk, 1077 src, 2321 payload) … 25.1s  This is the first proclamation of the motion (*jñapt
+[150/512] ^3-25  (1 blk, 623 src, 3342 payload) … 10.0s  If those [monks] should say to the monks, “Venerable
+[151/512] ^3-26  (1 blk, 789 src, 3203 payload) … 12.9s  He should also say this to the monks: “Venerable one
+[152/512] ^3-27  (1 blk, 1502 src, 4280 payload) … long block, 2 parts … 35.4s  If the monks, despite having exhorted and instructed
+[153/512] ^3-28  (1 blk, 895 src, 1945 payload) … 14.9s  "Do not say: 'They act out of hatred,' 'they act out
+[154/512] ^3-29  (1 blk, 1364 src, 4420 payload) … 13.7s  The ritual action should be performed as follows:
+[155/512] ^3-30  (1 blk, 997 src, 2047 payload) … 17.4s  Why is that? Because those monks do not act out of d
+[156/512] ^3-31  (1 blk, 1090 src, 4539 payload) … 21.9s  Regarding the *saṃghāvaśeṣa* offense of being diffic
+[157/512] ^3-32,^3-33  (2 blk, 828 src, 4646 payload) … 26.3s  For example, by acting in such a way that they make 
+[158/512] ^3-34  (1 blk, 1628 src, 4741 payload) … long block, 2 parts … 41.9s  Venerable Saṅgha, please listen.
+[159/512] ^3-35  (1 blk, 1925 src, 2975 payload) … long block, 2 parts … 22.9s  The ritual action is to be performed as follows:
+[160/512] ^3-36  (1 blk, 66 src, 1116 payload) … 11.1s  This refers to the ritual of formal admonition and t
+[161/512] ^3-37  (1 blk, 1381 src, 2707 payload) … 36.5s  In the section concerning the forfeiture of separati
+[162/512] ^3-38  (1 blk, 674 src, 1724 payload) … 13.3s  Following that, a single monk shall make a formal mo
+[163/512] ^3-39  (1 blk, 1034 src, 3730 payload) … 26.4s  The ritual action should be performed as follows:
+[164/512] ^3-40  (1 blk, 607 src, 4152 payload) … 13.5s  Regarding the rule of forfeiture concerning the six-
+[165/512] ^3-41  (1 blk, 739 src, 3378 payload) … 22.7s  The request should be made as follows:
+[166/512] ^3-42,^3-43  (2 blk, 1091 src, 4116 payload) … 40.1s  Those monks should not go [to inspect the seat] base
+[167/512] ^3-44  (1 blk, 759 src, 4390 payload) … 12.6s  The ritual action should be performed as follows:
+[168/512] ^3-45,^3-46  (2 blk, 1074 src, 4176 payload) … 19.9s  Regarding the rule concerning the forfeiture of hand
+[169/512] ^3-47,^3-48  (2 blk, 637 src, 2954 payload) … 16.9s  Regarding the ritual for the third type of permissib
+[170/512] ^3-49,^3-50  (2 blk, 1195 src, 4079 payload) … 34.5s  Regarding the forfeiture [offense] of seeking an alm
+[171/512] ^3-51,^3-52  (2 blk, 736 src, 2729 payload) … 19.8s  The appointment should be made in this manner. First
+[172/512] ^3-53,^3-54  (2 blk, 1129 src, 4904 payload) … 43.5s  The formal procedure (*karma*) should be performed a
+[173/512] ^3-55  (1 blk, 880 src, 3118 payload) … 20.8s  The monks, for their part, should also bring forth a
+[174/512] ^3-56  (1 blk, 1042 src, 4085 payload) … 27.6s  If the Elder of the Saṅgha does not accept it, it sh
+[175/512] ^3-57,^3-58  (2 blk, 824 src, 4546 payload) … 10.8s  The rules of conduct for a monk who possesses an *as
+[176/512] ^3-59,^3-60  (2 blk, 901 src, 4053 payload) … 25.9s  If there are two side compartments in the bowl-stand
+[177/512] ^3-61,^3-62  (2 blk, 612 src, 3998 payload) … 18.5s  When traveling on a journey, one should carry two co
+[178/512] ^3-63  (1 blk, 714 src, 3398 payload) … 22.5s  Regarding the section on the forfeiture involving th
+[179/512] ^3-64,^3-65  (2 blk, 1100 src, 4704 payload) … 29.8s  In the context of the forfeiture regarding the redir
+[180/512] ^3-66,^3-67  (2 blk, 667 src, 2659 payload) … 18.6s  The formal act (*karman*) should be performed as fol
+[181/512] ^3-68,^3-69,^3-70  (3 blk, 1072 src, 4782 payload) … 33.3s  In the context of the *pāyattika* (offense requiring
+[182/512] ^3-71  (1 blk, 811 src, 3141 payload) … 17.9s  Following that, having prepared the seating and stru
+[183/512] ^3-72  (1 blk, 844 src, 4355 payload) … 16.2s  The formal procedure (*karma*) is to be performed as
+[184/512] ^3-73  (1 blk, 1480 src, 4416 payload) … 31.0s  The rules of conduct for a monk who is appointed to 
+[185/512] ^3-74  (1 blk, 433 src, 1483 payload) … 15.3s  At that time, if the monk who is to go and inform th
+[186/512] ^3-75,^3-76  (2 blk, 1136 src, 3517 payload) … 20.3s  Venerable Saṅgha, please listen.
+[187/512] ^3-77  (1 blk, 621 src, 2159 payload) … 21.3s  Fascicle Four
+[188/512] ^3-78  (1 blk, 582 src, 3787 payload) … 18.8s  Venerable members of the Saṅgha, please listen.
+[189/512] ^3-79  (1 blk, 928 src, 3593 payload) … 28.5s  In the context of the *pāyattika* (offense of censur
+[190/512] ^3-80,^3-81  (2 blk, 714 src, 4424 payload) … 15.2s  The formal procedure for placing [the monks] into th
+[191/512] ^3-82  (1 blk, 990 src, 3847 payload) … 24.8s  In the context of the *pāyattika* offense of disrega
+[192/512] ^3-83,^3-84  (2 blk, 1102 src, 2346 payload) … 29.6s  The formal act (*karma*) for placing one who ignores
+[193/512] ^3-85,^3-86  (2 blk, 1013 src, 3076 payload) … 15.3s  What are the five?
+[194/512] ^3-87,^3-88  (2 blk, 721 src, 4548 payload) … 30.3s  The appointment should be carried out in this manner
+[195/512] ^3-89,^3-90  (2 blk, 607 src, 3682 payload) … 15.6s  The formal procedure (*karman*) is to be performed a
+[196/512] ^3-91  (1 blk, 1119 src, 4750 payload) … 24.5s  Regarding the *pāyattika* (offense requiring expiati
+[197/512] ^3-92,^3-93  (2 blk, 1045 src, 2289 payload) … 22.0s  Regarding the *pāyantika* offense of not relinquishi
+[198/512] ^3-94  (1 blk, 429 src, 3910 payload) … 10.0s  If the monks, despite having exhorted him gently, pe
+[199/512] ^3-95  (1 blk, 1161 src, 4010 payload) … 14.9s  Venerable Saṃgha, please listen.
+[200/512] ^3-96  (1 blk, 826 src, 1876 payload) … 21.2s  The ritual action should be performed as follows:
+[201/512] ^3-97  (1 blk, 744 src, 3662 payload) … 13.6s  “The Blessed One does not speak in that way. The Ble
+[202/512] ^3-98  (1 blk, 1788 src, 4741 payload) … long block, 2 parts … 37.1s  Regarding the *pāyattika* offense of not relinquishi
+[203/512] ^3-99  (1 blk, 18 src, 1068 payload) … 2.0s  This is the formal motion.
+[204/512] ^3-100  (1 blk, 2104 src, 3269 payload) … long block, 2 parts … 32.6s  The formal procedure (karman) is to be performed as 
+[205/512] ^3-101,^3-102  (2 blk, 1081 src, 2325 payload) … 24.2s  Regarding the section on the *pātayantika* offense o
+[206/512] ^3-103  (1 blk, 526 src, 4052 payload) … 14.9s  If the monks, despite having exhorted him with gentl
+[207/512] ^3-104  (1 blk, 1256 src, 4386 payload) … 22.2s  Venerable Saṅgha, please listen. These two novices, 
+[208/512] ^3-105  (1 blk, 281 src, 1331 payload) … 24.0s  Following that, a single bhikṣu should address that 
+[209/512] ^3-106  (1 blk, 1369 src, 3233 payload) … 26.1s  The ritual action (*karman*) should be performed as 
+[210/512] ^3-107,^3-108  (2 blk, 645 src, 1889 payload) … 14.5s  Thereafter, a single monk should address that śrāmaṇ
+[211/512] ^3-109  (1 blk, 603 src, 3362 payload) … 15.5s  After the third proclamation of the formal act (*kar
+[212/512] ^3-110  (1 blk, 1521 src, 4967 payload) … long block, 2 parts … 37.4s  Regarding the *pātayantika* offense of "reinstating 
+[213/512] ^3-111,^3-112  (2 blk, 598 src, 1842 payload) … 12.3s  Do not follow after any fellow practitioner of the h
+[214/512] ^3-113  (1 blk, 1508 src, 4235 payload) … long block, 2 parts … 26.8s  The ritual action should be performed as follows:
+[215/512] ^3-114,^3-115  (2 blk, 651 src, 1895 payload) … 10.1s  Thereafter, a single monk should address that śrāmaṇ
+[216/512] ^3-116  (1 blk, 565 src, 3348 payload) … 9.2s  After the third formal proclamation has been made, a
+[217/512] ^3-117  (1 blk, 852 src, 4264 payload) … 22.2s  Regarding the section on the *pāyantika* offense of 
+[218/512] ^3-118  (1 blk, 430 src, 3605 payload) … 8.2s  A monk should enter the house of one to whom the Saṅ
+[219/512] ^3-119  (1 blk, 1056 src, 3199 payload) … 12.3s  Regarding the instruction that when the patron’s wea
+[220/512] ^3-120,^3-121,^3-122  (3 blk, 1039 src, 4760 payload) … 22.3s  Thereafter, having moved that patron out of the vici
+[221/512] ^3-123,^3-124  (2 blk, 1128 src, 3065 payload) … 31.0s  The ritual and mantra for making known to the Saṅgha
+[222/512] ^3-125,^3-126,^3-127  (3 blk, 972 src, 3228 payload) … 19.8s  A forest-ranger endowed with five qualities should b
+[223/512] ^3-128,^3-129,^3-130  (3 blk, 1051 src, 4773 payload) … 14.2s  The formal procedure (*karma*) is to be performed as
+[224/512] ^4-1,^4-2  (2 blk, 401 src, 4242 payload) … 20.7s  Now, the rituals and formal procedures (*karmas*) pe
+[225/512] ^4-3  (1 blk, 1331 src, 3850 payload) … 38.1s  Regarding the section on the defeat (*pārājika*) inv
+[226/512] ^4-4,^4-5  (2 blk, 473 src, 1717 payload) … 16.1s  If the bhikṣuṇīs, despite being exhorted and instruc
+[227/512] ^4-6  (1 blk, 1272 src, 3674 payload) … 23.7s  Noble ladies of the Saṅgha, please listen to me.
+[228/512] ^4-7  (1 blk, 2806 src, 3856 payload) … long block, 3 parts … 60.4s  The ritual action should be performed as follows:
+[229/512] ^4-8  (1 blk, 812 src, 1862 payload) … 14.8s  “Noble one, I shall serve you with alms bowls,
+[230/512] ^4-9  (1 blk, 1079 src, 4146 payload) … 19.1s  Regarding the instruction that, starting from the oc
+[231/512] ^4-10  (1 blk, 529 src, 3985 payload) … 20.0s  Following that, a single bhikṣuṇī shall make a forma
+[232/512] ^4-11  (1 blk, 919 src, 3330 payload) … 24.8s  The ritual action should be performed as follows:
+[233/512] ^4-12,^4-13  (2 blk, 1180 src, 4492 payload) … 19.5s  Regarding the section on the *saṃghāvaśeṣa* offense 
+[234/512] ^4-14  (1 blk, 875 src, 3067 payload) … 29.1s  It should be done as follows:
+[235/512] ^4-15  (1 blk, 1619 src, 4803 payload) … long block, 2 parts … 42.3s  The ritual action should be performed as follows:
+[236/512] ^4-16,^4-17  (2 blk, 876 src, 2120 payload) … 31.2s  This is the formal procedure and the ritual of admon
+[237/512] ^4-18  (1 blk, 470 src, 3702 payload) … 11.7s  If the bhikṣuṇīs, despite having exhorted her gently
+[238/512] ^4-19  (1 blk, 1070 src, 3386 payload) … 41.0s  Noble ladies of the Saṅgha, please listen to me.
+[239/512] ^4-20  (1 blk, 2101 src, 5673 payload) … long block, 2 parts … 50.7s  The ritual action should be performed as follows:
+[240/512] ^4-21,^4-22,^4-23  (3 blk, 1190 src, 2434 payload) … 35.5s  This is the ritual of admonition and the formal act 
+[241/512] ^4-24  (1 blk, 621 src, 2878 payload) … 31.5s  Noble ladies of the Saṅgha, please listen to me.
+[242/512] ^4-25,^4-26  (2 blk, 1178 src, 4009 payload) … 15.6s  The formal act (*karman*) is to be performed as foll
+[243/512] ^4-27  (1 blk, 967 src, 2293 payload) … 26.3s  From the section on the *saṃghāvaśeṣa* offense of ca
+[244/512] ^4-28,^4-29  (2 blk, 840 src, 4527 payload) … 26.1s  When the bhikṣuṇīs have admonished her gently, yet e
+[245/512] ^4-30  (1 blk, 604 src, 3785 payload) … 12.0s  "You two should live in harmony. If you two live in 
+[246/512] ^4-31  (1 blk, 1747 src, 5031 payload) … long block, 2 parts … 41.5s  The formal act (*karma*) is to be performed as follo
+[247/512] ^4-32,^4-33  (2 blk, 956 src, 2200 payload) … 22.0s  This is the ritual of admonition and the formal act 
+[248/512] ^4-34  (1 blk, 460 src, 3797 payload) … 12.3s  If the bhikṣuṇīs, despite having exhorted and instru
+[249/512] ^4-35  (1 blk, 1028 src, 3338 payload) … 16.1s  Noble ladies of the Saṅgha, please listen to me.
+[250/512] ^4-36  (1 blk, 1411 src, 4865 payload) … 40.7s  The ritual action (*karman*) is to be performed as f
+[251/512] ^4-37  (1 blk, 764 src, 1814 payload) … 30.5s  Regarding the instruction given in the section on th
+[252/512] ^4-38  (1 blk, 1564 src, 4496 payload) … long block, 2 parts … 33.3s  You should address them as follows:
+[253/512] ^4-39  (1 blk, 424 src, 1474 payload) … 7.4s  If the bhikṣuṇīs, despite having exhorted and instru
+[254/512] ^4-40  (1 blk, 2239 src, 4506 payload) … long block, 2 parts … 23.7s  It should be done in this way:
+[255/512] ^4-41  (1 blk, 2483 src, 3533 payload) … long block, 3 parts … 34.5s  The formal procedure is to be performed as follows:
+[256/512] ^4-42  (1 blk, 92 src, 1142 payload) … 1.8s  This refers to the ritual of formal admonition and t
+[257/512] ^4-43  (1 blk, 2079 src, 3469 payload) … long block, 2 parts … 17.6s  Regarding the *saṃghāvaśeṣa* [offense] of corrupting
+[258/512] ^4-44  (1 blk, 476 src, 1526 payload) … 5.3s  If the bhikṣuṇīs, despite having exhorted and instru
+[259/512] ^4-45  (1 blk, 2014 src, 4351 payload) … long block, 2 parts … 25.2s  Noble ladies of the Saṅgha, please listen to me.
+[260/512] ^4-46  (1 blk, 1338 src, 2388 payload) … 14.3s  The ritual action should be performed as follows:
+[261/512] ^4-47,^4-48,^4-49  (3 blk, 1089 src, 2333 payload) … 13.8s  Why is that?
+[262/512] ^4-50  (1 blk, 654 src, 2682 payload) … 16.3s  Regarding the *saṃghāvaśeṣa* offense of being diffic
+[263/512] ^4-51  (1 blk, 788 src, 3775 payload) … 19.8s  One should address her as follows:
+[264/512] ^4-52  (1 blk, 470 src, 3337 payload) … 10.7s  In that regard, if the bhikṣuṇīs, having been exhort
+[265/512] ^4-53  (1 blk, 1648 src, 4041 payload) … long block, 2 parts … 12.3s  Noble Sisters of the Saṅgha, please listen to me.
+[266/512] ^4-54  (1 blk, 404 src, 1454 payload) … 5.3s  The ritual action is to be performed as follows:
+[267/512] ^4-55  (1 blk, 1545 src, 3667 payload) … long block, 2 parts … 17.4s  "Noble ladies, let me off the hook! What is the use 
+[268/512] ^4-56,^4-57  (2 blk, 834 src, 2078 payload) … 12.4s  This is the ritual of admonition and the formal act 
+[269/512] ^4-58,^4-59,^4-60  (3 blk, 1159 src, 4608 payload) … 12.5s  Venerable Noble Sisters of the Saṅgha, please listen
+[270/512] ^4-61,^4-62  (2 blk, 903 src, 3836 payload) … 16.3s  The formal act (*karman*) should be performed as fol
+[271/512] ^4-63,^4-64,^4-65,^4-66  (4 blk, 1081 src, 4486 payload) … 9.3s  Regarding the prohibition against handling gold and 
+[272/512] ^4-67,^4-68  (2 blk, 636 src, 3864 payload) … 8.8s  Regarding the ritual for the third type of permissib
+[273/512] ^4-69  (1 blk, 907 src, 4232 payload) … 10.2s  Regarding the section on seeking an alms bowl:
+[274/512] ^4-70,^4-71,^4-72  (3 blk, 750 src, 4259 payload) … 16.9s  A bhikṣuṇī endowed with five qualities who distribut
+[275/512] ^4-73,^4-74  (2 blk, 1168 src, 4402 payload) … 17.9s  Noble ladies of the Saṅgha, please listen to me.
+[276/512] ^4-75  (1 blk, 653 src, 3282 payload) … 6.5s  The rules of conduct for the nun who distributes the
+[277/512] ^4-76  (1 blk, 829 src, 3403 payload) … 6.3s  Then, the nun who distributes the *apratibandha* (un
+[278/512] ^4-77,^4-78,^4-79  (3 blk, 1057 src, 4098 payload) … 12.5s  If the Elder of the Saṅgha does not accept it, it sh
+[279/512] ^4-80,^4-81  (2 blk, 816 src, 3727 payload) … 18.0s  The rules of conduct for a bhikṣuṇī who possesses an
+[280/512] ^4-82,^4-83  (2 blk, 898 src, 4690 payload) … 17.4s  If there are two side compartments in the bowl-stand
+[281/512] ^4-84,^4-85,^4-86  (3 blk, 1191 src, 4481 payload) … 15.5s  When traveling on a road, one should carry two conta
+[282/512] ^4-87,^4-88,^4-89  (3 blk, 760 src, 3965 payload) … 24.8s  A nun endowed with five qualities who informs househ
+[283/512] ^4-90  (1 blk, 624 src, 3628 payload) … 8.6s  Noble ladies of the Saṅgha, please listen to me.
+[284/512] ^4-91  (1 blk, 870 src, 4052 payload) … 18.8s  The formal procedure (*karma*) is to be performed as
+[285/512] ^4-92  (1 blk, 1413 src, 4373 payload) … 35.4s  The rules of conduct for a bhikṣuṇī who is to inform
+[286/512] ^4-93,^4-94  (2 blk, 431 src, 1675 payload) … 16.3s  This is the ritual and formal procedure for appointi
+[287/512] ^4-95  (1 blk, 1035 src, 3262 payload) … 8.1s  It should be done in this way:
+[288/512] ^4-96,^4-97  (2 blk, 857 src, 4443 payload) … 11.0s  The Saṅgha should also inform those families who are
+[289/512] ^4-98,^4-99,^4-100  (3 blk, 1171 src, 4647 payload) … 24.2s  Noble ladies of the Saṅgha, please listen to me. Thi
+[290/512] ^4-101,^4-102,^4-103,^4-104  (4 blk, 1138 src, 4007 payload) … 19.6s  Noble ladies of the Saṃgha, please listen to me.
+[291/512] ^4-105,^4-106,^4-107,^4-108  (4 blk, 1129 src, 4412 payload) … 17.5s  This is the ritual and formal act for placing [a nun
+[292/512] ^4-109,^4-110,^4-111  (3 blk, 862 src, 3604 payload) … 10.9s  The formal procedure for placing [a nun] in the cate
+[293/512] ^4-112,^4-113,^4-114  (3 blk, 940 src, 4555 payload) … 16.6s  Regarding the rule concerning the *pāyattika* (offen
+[294/512] ^4-115,^4-116,^4-117  (3 blk, 1114 src, 4881 payload) … 11.9s  Noble ladies of the Saṅgha, please listen to me.
+[295/512] ^4-118,^4-119,^4-120  (3 blk, 1087 src, 4115 payload) … 14.3s  Regarding the *pāyattika* offense of maintaining a r
+[296/512] ^4-121  (1 blk, 523 src, 3041 payload) … 7.8s  Noble ladies of the Saṅgha, please listen to me.
+[297/512] ^4-122,^4-123  (2 blk, 913 src, 3813 payload) … 9.3s  The formal procedure (*karman*) is to be performed a
+[298/512] ^4-124,^4-125,^4-126  (3 blk, 1131 src, 4647 payload) … 11.6s  Regarding the *pāyattika* offense of maintaining a l
+[299/512] ^4-127  (1 blk, 546 src, 3151 payload) … 4.2s  Noble ladies of the Saṅgha, please listen to me.
+[300/512] ^4-128,^4-129  (2 blk, 955 src, 3882 payload) … 10.2s  The formal procedure (*karman*) is to be performed a
+[301/512] ^4-130,^4-131  (2 blk, 924 src, 4456 payload) … 21.8s  Regarding the section on the *pāyantika* offense of 
+[302/512] ^4-132,^4-133  (2 blk, 811 src, 4412 payload) … 11.0s  A bhikṣuṇī should enter the house of one to whom the
+[303/512] ^4-134,^4-135  (2 blk, 870 src, 4137 payload) … 26.4s  Noble ladies of the Saṅgha, please listen to me.
+[304/512] ^4-136,^4-137  (2 blk, 904 src, 4388 payload) … 8.2s  Noble ladies of the Saṅgha, please listen to me.
+[305/512] ^4-138,^4-139,^4-140  (3 blk, 845 src, 4341 payload) … 17.5s  The ritual and mantra for making known to the Saṅgha
+[306/512] ^5-1,^5-2,^5-3,^5-4,^5-5  (5 blk, 1082 src, 4612 payload) … 33.5s  Now, the rituals and formal procedures (*karma*) per
+[307/512] ^5-6,^5-7,^5-8  (3 blk, 776 src, 4431 payload) … 20.4s  The appointment should be made in this manner. First
+[308/512] ^5-9  (1 blk, 759 src, 3871 payload) … 12.8s  The ritual action is to be performed as follows:
+[309/512] ^5-10  (1 blk, 836 src, 3667 payload) … 12.6s  The rules of conduct for a monk serving as the overs
+[310/512] ^5-11,^5-12  (2 blk, 943 src, 4287 payload) … 29.4s  Regarding the section on the *Poṣadha* (Sustenance/P
+[311/512] ^5-13,^5-14  (2 blk, 1053 src, 3358 payload) … 34.1s  The formal procedure (*karma*) should be performed a
+[312/512] ^5-15  (1 blk, 773 src, 2554 payload) … 11.3s  From the section on the site for the concordant *poṣ
+[313/512] ^5-16  (1 blk, 765 src, 4403 payload) … 15.6s  Venerable Saṅgha, please listen.
+[314/512] ^5-17  (1 blk, 1349 src, 4188 payload) … 31.0s  The ritual action should be performed as follows:
+[315/512] ^5-18,^5-19,^5-20,^5-21  (4 blk, 1133 src, 2377 payload) … 26.4s  Wherever the Great Boundary (*mahāsīmā*) of the Saṃg
+[316/512] ^5-22,^5-23,^5-24  (3 blk, 1049 src, 4520 payload) … 14.8s  The formal act (*karman*) should be performed as fol
+[317/512] ^5-25,^5-26  (2 blk, 773 src, 2754 payload) … 27.0s  From the section on the site for the concordant *poṣ
+[318/512] ^5-27,^5-28  (2 blk, 573 src, 4116 payload) … 17.7s  The formal procedure (*karma*) should be performed a
+[319/512] ^5-29  (1 blk, 641 src, 3939 payload) … 16.7s  Following that, the procedure for delimiting a small
+[320/512] ^5-30  (1 blk, 564 src, 3431 payload) … 16.4s  Venerable Saṅgha, please listen.
+[321/512] ^5-31  (1 blk, 1004 src, 3429 payload) … 20.1s  The ritual action should be performed as follows:
+[322/512] ^5-32  (1 blk, 437 src, 3894 payload) … 12.6s  Within the interior of the saṃgha, having demarcated
+[323/512] ^5-33  (1 blk, 864 src, 3163 payload) … 15.8s  From the *Poṣadha-vastu*, regarding the section on t
+[324/512] ^5-34  (1 blk, 765 src, 3945 payload) … 18.6s  Venerable Saṅgha, please listen.
+[325/512] ^5-35  (1 blk, 1348 src, 4389 payload) … 30.5s  The ritual action should be performed as follows:
+[326/512] ^5-36,^5-37  (2 blk, 1044 src, 2288 payload) … 57.8s  In whatever place the Great Boundary (*mahāsīmā*) of
+[327/512] ^5-38,^5-39  (2 blk, 1195 src, 3920 payload) … 21.2s  Venerable Saṃgha, please listen.
+[328/512] ^5-40,^5-41  (2 blk, 1035 src, 4200 payload) … 15.4s  In whatever place the Saṃgha has granted permission 
+[329/512] ^5-42,^5-43,^5-44  (3 blk, 1137 src, 3882 payload) … 27.2s  Venerable Saṃgha, please listen.
+[330/512] ^5-45  (1 blk, 924 src, 3910 payload) … 19.5s  The procedure for a single officiating monk to simul
+[331/512] ^5-46  (1 blk, 1011 src, 4413 payload) … 15.2s  Venerable Saṅgha, please listen.
+[332/512] ^5-47  (1 blk, 1709 src, 5310 payload) … long block, 2 parts … 39.1s  The ritual action should be performed as follows:
+[333/512] ^5-48,^5-49  (2 blk, 819 src, 2063 payload) … 17.0s  In a place where the great boundary (*mahāsīmā*) and
+[334/512] ^5-50,^5-51  (2 blk, 1193 src, 4803 payload) … 33.4s  Venerable Saṅgha, please listen.
+[335/512] ^5-52,^5-53  (2 blk, 824 src, 3908 payload) … 27.0s  In a place where the Saṃgha has granted permission s
+[336/512] ^5-54  (1 blk, 1097 src, 4417 payload) … 16.9s  Fascicle Seven.
+[337/512] ^5-55  (1 blk, 1036 src, 2086 payload) … 11.1s  The rules of conduct for a monk offering his purity 
+[338/512] ^5-56  (1 blk, 755 src, 4311 payload) … 14.3s  The rules of conduct for receiving the *pārisuddhi* 
+[339/512] ^5-57,^5-58  (2 blk, 1108 src, 4107 payload) … 32.8s  If offering it to an individual monk, one should sit
+[340/512] ^5-59,^5-60  (2 blk, 449 src, 2737 payload) … 5.8s  If a monk, having received the declaration of purity
+[341/512] ^5-61  (1 blk, 1091 src, 4452 payload) … 32.1s  From the section on the assembly for the concordant 
+[342/512] ^5-62  (1 blk, 955 src, 2005 payload) … 14.1s  The procedure for a monk offering his consent (*chan
+[343/512] ^5-63  (1 blk, 707 src, 4111 payload) … 11.5s  The rules of conduct for a monk who is receiving con
+[344/512] ^5-64,^5-65  (2 blk, 1024 src, 4010 payload) … 29.8s  If one is offering consent (*chanda*) to a monk, one
+[345/512] ^5-66,^5-67  (2 blk, 419 src, 4092 payload) … 5.4s  If a monk who has been authorized to receive consent
+[346/512] ^5-68  (1 blk, 1225 src, 4405 payload) … 14.6s  From the *Poṣadhavastu*, regarding the occasion of t
+[347/512] ^5-69  (1 blk, 1130 src, 2180 payload) … 9.2s  The procedure for a monk who is completely pure and 
+[348/512] ^5-70  (1 blk, 806 src, 1856 payload) … 15.0s  The rules of conduct for a monk who has received a d
+[349/512] ^5-71  (1 blk, 708 src, 3665 payload) … 10.8s  If offering it to a bhikṣu, one should sit before th
+[350/512] ^5-72,^5-73,^5-74  (3 blk, 1036 src, 3974 payload) … 9.7s  Venerable Saṅgha, please attend to me.
+[351/512] ^5-75  (1 blk, 380 src, 4024 payload) … 18.0s  Regarding the section on the *Poṣadha-vastu* concern
+[352/512] ^5-76  (1 blk, 964 src, 4462 payload) … 10.7s  Venerable Saṅgha, please listen. This bhikṣu, Śaikṣa
+[353/512] ^5-77  (1 blk, 1251 src, 4667 payload) … 13.2s  The ritual action should be performed as follows:
+[354/512] ^5-78  (1 blk, 547 src, 1597 payload) … 14.0s  On that very fifteenth *poṣadha* day, if some reside
+[355/512] ^5-79  (1 blk, 1052 src, 3503 payload) … 22.4s  From the section on the ritual for the concordant *p
+[356/512] ^5-80  (1 blk, 1149 src, 2199 payload) … 28.8s  In this context, one should observe the *poṣadha* of
+[357/512] ^5-81,^5-82  (2 blk, 1176 src, 2420 payload) … 30.2s  In this regard, prior to the assembly of all the *bh
+[358/512] ^5-83,^5-84,^5-85  (3 blk, 1058 src, 4527 payload) … 29.8s  At that time, if a bhikṣu has doubts or harbors unce
+[359/512] ^5-86,^5-87  (2 blk, 702 src, 4076 payload) … 22.8s  Regarding the ritual procedure for the concordant *p
+[360/512] ^5-88  (1 blk, 525 src, 3436 payload) … 19.3s  The formal motion for the reciter to recite the *Prā
+[361/512] ^5-89  (1 blk, 971 src, 3429 payload) … 44.7s  Having made the request in that manner, one should r
+[362/512] ^5-90,^5-91,^5-92  (3 blk, 907 src, 2151 payload) … 25.5s  If one travels along a dangerous road and the fellow
+[363/512] ^5-93,^5-94  (2 blk, 1107 src, 4802 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.3s  Regarding the procedure for the harmonious *poṣadha*
+[364/512] ^5-95  (1 blk, 591 src, 2431 payload) … 18.5s  Venerable one, please attend to me.
+[365/512] ^5-96  (1 blk, 705 src, 4042 payload) … 18.3s  In that same context, it is taught that if an offici
+[366/512] ^5-97,^5-98  (2 blk, 1148 src, 4044 payload) … 22.7s  In that same context, regarding the fifteenth-day *p
+[367/512] ^5-99  (1 blk, 1164 src, 2994 payload) … 34.3s  "If it can be accomplished, that is excellent; howev
+[368/512] ^5-100  (1 blk, 948 src, 1998 payload) … 20.0s  In that same context, if on that very fifteenth-day 
+[369/512] ^5-101  (1 blk, 804 src, 4202 payload) … 15.5s  Venerable Saṅgha, please listen.
+[370/512] ^5-102  (1 blk, 1253 src, 4333 payload) … 21.0s  In that same context, it is taught that if, on the v
+[371/512] ^5-103  (1 blk, 503 src, 1553 payload) … 9.3s  Regarding that same occasion, it is taught that if, 
+[372/512] ^5-104  (1 blk, 774 src, 3128 payload) … 25.4s  If it can be resolved, that is excellent. However, i
+[373/512] ^5-105  (1 blk, 1457 src, 4495 payload) … 24.0s  Regarding the *Poṣadha* of concord:
+[374/512] ^5-106,^5-107,^5-108  (3 blk, 1070 src, 2314 payload) … 27.5s  Venerable sir, or Venerable one, please attend to me
+[375/512] ^6-1,^6-2,^6-3,^6-4  (4 blk, 1072 src, 3728 payload) … 24.1s  Summary of the Foundations of the Rainy Season Retre
+[376/512] ^6-5,^6-6,^6-7,^6-8,^6-9,^6-10  (6 blk, 1161 src, 4849 payload) … 19.2s  Venerable Saṅgha, please listen.
+[377/512] ^6-11  (1 blk, 111 src, 2347 payload) … 2.6s  "Venerable one, having been granted a forty-day auth
+[378/512] ^6-12  (1 blk, 1118 src, 3394 payload) … 8.9s  Venerable Saṅgha, please listen.
+[379/512] ^6-13,^6-14  (2 blk, 874 src, 2118 payload) … 7.4s  Venerable Saṅgha, please listen.
+[380/512] ^6-15,^6-16  (2 blk, 803 src, 4124 payload) … 11.5s  Venerable ones, please attend to me.
+[381/512] ^6-17,^6-18,^6-19  (3 blk, 1152 src, 4579 payload) … 12.3s  Recite three times:
+[382/512] ^6-20,^6-21  (2 blk, 824 src, 3843 payload) … 7.7s  ! marker split failed; retrying 2 blocks singly
+    ^6-20 … 3.1s  Recite three times:
+    ^6-21 … 4.1s  Venerable ones, please attend to me.
+[383/512] ^6-22,^6-23,^6-24  (3 blk, 1059 src, 4369 payload) … 38.8s  Recite three times:
+[384/512] ^6-25,^6-26,^6-27  (3 blk, 1183 src, 3950 payload) … 19.0s  Venerable Saṅgha, please listen.
+[385/512] ^6-28  (1 blk, 514 src, 3462 payload) … 11.3s  Venerable Saṅgha, please listen.
+[386/512] ^6-29,^6-30  (2 blk, 1134 src, 4236 payload) … 9.9s  Venerable Saṅgha, please listen.
+[387/512] ^6-31,^6-32  (2 blk, 1042 src, 3407 payload) … 18.4s  Venerable Saṅgha, please listen.
+[388/512] ^6-33,^6-34,^6-35,^6-36  (4 blk, 705 src, 4525 payload) … 8.2s  Venerable Saṅgha, please listen.
+[389/512] ^7-1,^7-2  (2 blk, 607 src, 3425 payload) … 16.7s  ! marker split failed; retrying 2 blocks singly
+    ^7-1 … 6.8s  Fascicle Eight
+    ^7-2 … 7.2s  Venerable Saṅgha, please listen.
+[390/512] ^7-3,^7-4,^7-5  (3 blk, 1188 src, 4217 payload) … 22.5s  Venerable Saṅgha, please listen.
+[391/512] ^7-6  (1 blk, 668 src, 2986 payload) … 6.1s  Venerable Saṅgha, please listen.
+[392/512] ^7-7  (1 blk, 700 src, 3347 payload) … 19.8s  Venerable Saṅgha, please listen.
+[393/512] ^7-8  (1 blk, 1132 src, 3903 payload) … 14.6s  Venerable Saṅgha, please listen.
+[394/512] ^7-9,^7-10,^7-11  (3 blk, 1047 src, 4834 payload) … 8.3s  Venerable Saṃgha, please listen. In this way, the ka
+[395/512] ^7-12,^7-13  (2 blk, 645 src, 3852 payload) … 8.2s  Venerable Saṅgha, please listen.
+[396/512] ^8-1,^8-2,^8-3,^8-4  (4 blk, 857 src, 4436 payload) … 12.5s  Summary of the Chapter on Robes and the Chapter on S
+[397/512] ^8-5,^8-6,^8-7  (3 blk, 1182 src, 3701 payload) … 12.2s  Venerable Saṅgha, please listen.
+[398/512] ^8-8,^8-9,^8-10,^8-11  (4 blk, 671 src, 3848 payload) … 11.3s  In the same way, one should speak regarding the uppe
+[399/512] ^9-1,^9-2,^9-3,^9-4,^9-5  (5 blk, 1170 src, 3677 payload) … 9.9s  Summary of the Bhaiṣajyavastu and the Karmavastu:
+[400/512] ^9-6,^9-7,^9-8,^9-9  (4 blk, 1191 src, 4708 payload) … 30.9s  Venerable Saṃgha, please listen. This entire site—wh
+[401/512] ^10-1,^10-2,^10-3  (3 blk, 639 src, 3223 payload) … 6.5s  The Summary of the Basis for Rehabilitation:
+[402/512] ^10-4,^10-5  (2 blk, 1182 src, 4060 payload) … 23.6s  Venerable Saṃgha, please listen. This monk named [Na
+[403/512] ^10-6  (1 blk, 843 src, 3180 payload) … 12.9s  Venerable Saṅgha, please listen.
+[404/512] ^10-7  (1 blk, 1237 src, 4292 payload) … 35.3s  Venerable Saṅgha, please listen.
+[405/512] ^10-8  (1 blk, 993 src, 2043 payload) … 10.5s  Venerable Saṅgha, please listen. This monk named [Na
+[406/512] ^10-9  (1 blk, 524 src, 3945 payload) … 15.2s  Venerable Saṅgha, please listen.
+[407/512] ^10-10  (1 blk, 816 src, 3170 payload) … 17.8s  Venerable Saṅgha, please listen.
+[408/512] ^10-11  (1 blk, 1411 src, 4431 payload) … 23.7s  Venerable Saṅgha, please listen.
+[409/512] ^10-12  (1 blk, 897 src, 1947 payload) … 22.2s  Venerable Saṅgha, please listen.
+[410/512] ^10-13,^10-14  (2 blk, 1155 src, 4610 payload) … 30.1s  Venerable Saṃgha, please listen. These two monks, Aś
+[411/512] ^10-15  (1 blk, 1400 src, 4227 payload) … 19.5s  Venerable Saṅgha, please listen. We, the monks Aśvak
+[412/512] ^10-16,^10-17  (2 blk, 1123 src, 2367 payload) … 15.3s  Venerable Saṅgha, please listen. These two monks, Aś
+[413/512] ^10-18  (1 blk, 565 src, 2308 payload) … 4.5s  Venerable Saṅgha, please listen.
+[414/512] ^10-19  (1 blk, 1063 src, 4262 payload) … 14.1s  Venerable Saṅgha, please listen.
+[415/512] ^10-20,^10-21  (2 blk, 1091 src, 2335 payload) … 21.5s  Venerable Saṅgha, please listen.
+[416/512] ^10-22  (1 blk, 607 src, 2492 payload) … 14.1s  Venerable Saṃgha, please listen.
+[417/512] ^10-23,^10-24  (2 blk, 1163 src, 4736 payload) … 16.2s  Venerable Saṃgha, please listen.
+[418/512] ^10-25  (1 blk, 917 src, 2095 payload) … 11.6s  Venerable Saṅgha, please listen.
+[419/512] ^10-26,^10-27  (2 blk, 890 src, 4496 payload) … 8.8s  Venerable Saṃgha, please listen.
+[420/512] ^10-28  (1 blk, 1236 src, 4588 payload) … 37.5s  Venerable Saṅgha, please listen.
+[421/512] ^10-29  (1 blk, 926 src, 1976 payload) … 15.6s  Venerable Saṅgha, please listen.
+[422/512] ^10-30  (1 blk, 1181 src, 4491 payload) … 24.0s  Venerable Saṅgha, please listen.
+[423/512] ^10-31  (1 blk, 2018 src, 3068 payload) … long block, 2 parts … 50.2s  Venerable Saṃgha, please listen.
+[424/512] ^10-32  (1 blk, 1730 src, 2780 payload) … long block, 2 parts … 35.6s  Venerable Saṅgha, please listen.
+[425/512] ^10-33  (1 blk, 1291 src, 2341 payload) … 18.4s  Venerable Saṃgha, please listen.
+[426/512] ^10-34  (1 blk, 415 src, 1465 payload) … 8.0s  Venerable one, please attend to me.
+[427/512] ^10-35  (1 blk, 976 src, 3093 payload) … 20.9s  Venerable Saṅgha, please listen.
+[428/512] ^10-36  (1 blk, 905 src, 4291 payload) … 17.7s  Venerable Saṃgha, please listen.
+[429/512] ^10-37  (1 blk, 888 src, 4069 payload) … 19.3s  Venerable Saṅgha, please listen.
+[430/512] ^10-38  (1 blk, 836 src, 3923 payload) … 18.3s  Venerable Saṅgha, please listen.
+[431/512] ^10-39  (1 blk, 1741 src, 4719 payload) … long block, 2 parts … 43.9s  Venerable Saṃgha, please listen.
+[432/512] ^10-40  (1 blk, 1007 src, 2057 payload) … 33.5s  Venerable Saṅgha, please listen.
+[433/512] ^10-41  (1 blk, 272 src, 3702 payload) … 12.5s  This is the first proclamation.
+[434/512] ^10-42  (1 blk, 1657 src, 3414 payload) … long block, 2 parts … 34.8s  Venerable Saṃgha, please listen.
+[435/512] ^10-43  (1 blk, 1251 src, 2301 payload) … 32.3s  Venerable Saṅgha, please listen.
+[436/512] ^10-44  (1 blk, 2595 src, 3645 payload) … long block, 3 parts … 48.0s  Venerable Saṃgha, please listen.
+[437/512] ^10-45  (1 blk, 1772 src, 2822 payload) … long block, 2 parts … 29.1s  Venerable Saṃgha, please listen. This monk Udāyin ha
+[438/512] ^10-46  (1 blk, 2494 src, 3544 payload) … long block, 3 parts … 47.9s  Venerable Saṃgha, please listen.
+[439/512] ^10-47  (1 blk, 1702 src, 2752 payload) … long block, 2 parts … 46.8s  Venerable Saṃgha, please listen. This monk Udāyin ha
+[440/512] ^10-48  (1 blk, 1503 src, 2553 payload) … long block, 2 parts … 31.0s  Venerable Saṃgha, please listen.
+[441/512] ^10-49,^10-50,^10-51  (3 blk, 1182 src, 2426 payload) … 29.0s  Udayin, listen! You have acted improperly. You have 
+[442/512] ^10-52,^10-53  (2 blk, 579 src, 3554 payload) … 29.5s  There are two [who] do not uproot the root of evil:
+[443/512] ^10-54,^10-55  (2 blk, 1171 src, 4826 payload) … 35.5s  Udayin, if you do not confess and individually ackno
+[444/512] ^10-56  (1 blk, 309 src, 2550 payload) … 10.3s  "Udayin, if you do not confess this downfall and do 
+[445/512] ^10-57  (1 blk, 1140 src, 4204 payload) … 25.4s  Venerable Saṃgha, please listen.
+[446/512] ^10-58,^10-59,^10-60,^10-61  (4 blk, 855 src, 4697 payload) … 16.7s  Udayin, listen! Udayin, you have acted well. You hav
+[447/512] ^10-62  (1 blk, 1171 src, 4319 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+118.7s  Udayin, by confessing and individually acknowledging
+[448/512] ^10-63,^10-64,^10-65,^10-66,^10-67  (5 blk, 520 src, 1764 payload) … 12.7s  Udayin, having confessed and individually acknowledg
+[449/512] ^11-1,^11-2,^11-3  (3 blk, 1069 src, 2798 payload) … 16.5s  The summary of the basis for restoration and the rel
+[450/512] ^11-4  (1 blk, 563 src, 3973 payload) … 10.6s  Noble ladies of the Saṅgha, please listen to me.
+[451/512] ^11-5,^11-6  (2 blk, 1040 src, 3764 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.7s  Venerable Noble Sisters, please listen.
+[452/512] ^11-7  (1 blk, 779 src, 2529 payload) … 16.5s  Venerable Saṅgha, please listen.
+[453/512] ^11-8  (1 blk, 779 src, 4367 payload) … 24.4s  Venerable Saṅgha, please listen.
+[454/512] ^11-9,^11-10  (2 blk, 714 src, 3873 payload) … 16.6s  Venerable Saṃgha, please listen. This bhikṣu Nandaka
+[455/512] ^12-1,^12-2  (2 blk, 551 src, 3558 payload) … 8.8s  The summary of the basis for the conduct and the ful
+[456/512] ^12-3  (1 blk, 912 src, 3613 payload) … 14.8s  Venerable Saṃgha, please listen.
+[457/512] ^12-4  (1 blk, 891 src, 4061 payload) … 13.4s  Venerable Saṅgha, please listen.
+[458/512] ^12-5  (1 blk, 726 src, 4161 payload) … 12.1s  Venerable Saṅgha, please listen.
+[459/512] ^12-6  (1 blk, 845 src, 3845 payload) … 15.3s  Venerable Saṅgha, please listen.
+[460/512] ^12-7,^12-8  (2 blk, 1057 src, 4253 payload) … 20.4s  “Venerable Saṅgha, please listen. I, the monk named 
+[461/512] ^12-9,^12-10  (2 blk, 1179 src, 4972 payload) … 11.1s  Venerable Saṃgha, please listen.
+[462/512] ^12-11  (1 blk, 448 src, 2482 payload) … 3.9s  I shall perform the *parivāsa* (probation) for the d
+[463/512] ^12-12,^12-13  (2 blk, 930 src, 4322 payload) … 17.8s  Venerable Saṅgha, please listen.
+[464/512] ^12-14,^12-15  (2 blk, 1033 src, 4504 payload) … 28.0s  Venerable Saṃgha, please listen. This monk named [Na
+[465/512] ^12-16,^12-17,^12-18  (3 blk, 1059 src, 4835 payload) … 9.9s  Venerable Saṃgha, please listen.
+[466/512] ^13-1  (1 blk, 105 src, 2794 payload) … 4.1s  The division of activities, and the summary of the b
+[467/512] ^13-2  (1 blk, 1670 src, 4712 payload) … long block, 2 parts … 17.4s  Venerable Saṃgha, please listen.
+[468/512] ^13-3  (1 blk, 608 src, 1658 payload) … 9.1s  Venerable Saṅgha, please listen.
+[469/512] ^13-4  (1 blk, 925 src, 3514 payload) … 8.0s  Venerable Saṅgha, please listen.
+[470/512] ^13-5  (1 blk, 804 src, 4155 payload) … 8.3s  Venerable Saṅgha, please listen. The Saṅgha has perf
+[471/512] ^13-6  (1 blk, 1245 src, 4352 payload) … 14.6s  Venerable Saṅgha, please listen.
+[472/512] ^13-7,^13-8,^13-9  (3 blk, 1136 src, 2380 payload) … 10.7s  Venerable Saṃgha, please listen. This monk of Kauśām
+[473/512] ^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16  (7 blk, 1090 src, 2837 payload) … 10.9s  The ascetic Gautama drinks milk; we shall not drink 
+[474/512] ^13-17,^13-18,^13-19,^13-20,^13-21  (5 blk, 629 src, 3175 payload) … 23.5s  The ascetic Gautama eats salt; we shall not eat it. 
+[475/512] ^14-1,^14-2,^14-3,^14-4  (4 blk, 738 src, 2980 payload) … 6.2s  The Summary of the Basis of Disputes (*adhikaraṇa-śa
+[476/512] ^14-5,^14-6,^14-7  (3 blk, 976 src, 4051 payload) … 10.3s  Venerable Saṃgha, please listen. This mediator named
+[477/512] ^14-8,^14-9,^14-10  (3 blk, 1008 src, 4494 payload) … 12.9s  Venerable Saṃgha, please listen. This proclaimer, na
+[478/512] ^14-11,^14-12,^14-13  (3 blk, 954 src, 4492 payload) … 9.1s  Venerable Saṃgha, please listen. This one named [Nam
+[479/512] ^14-14  (1 blk, 449 src, 3767 payload) … 8.4s  Venerable Saṅgha, please listen. This bhikṣu named [
+[480/512] ^14-15  (1 blk, 1660 src, 4775 payload) … long block, 2 parts … 15.2s  Venerable Saṃgha, please listen.
+[481/512] ^14-16  (1 blk, 1235 src, 2285 payload) … 13.3s  I, the monk named [Name], who am a concealer of disp
+[482/512] ^14-17,^14-18  (2 blk, 1052 src, 2296 payload) … 9.8s  I, the quarrel-concealer named [Name], having entrus
+[483/512] ^14-19  (1 blk, 482 src, 3968 payload) … 11.3s  Venerable Saṅgha, please listen.
+[484/512] ^14-20  (1 blk, 728 src, 3755 payload) … 11.3s  Venerable Saṅgha, please listen.
+[485/512] ^14-21  (1 blk, 633 src, 3394 payload) … 14.2s  Venerable Saṅgha, please listen.
+[486/512] ^14-22  (1 blk, 1303 src, 3896 payload) … 21.9s  Venerable Saṅgha, please listen.
+[487/512] ^14-23  (1 blk, 924 src, 1974 payload) … 19.9s  Venerable Saṅgha, please listen.
+[488/512] ^14-24,^14-25,^14-26,^14-27  (4 blk, 1143 src, 4562 payload) … 22.5s  Venerable sirs, since we have gone forth into the we
+[489/512] ^15-1,^15-2,^15-3  (3 blk, 335 src, 3385 payload) … 10.0s  The Summary of the Chapter on Lodgings and Related M
+[490/512] ^15-4  (1 blk, 913 src, 2987 payload) … 11.2s  "Is the one named so-and-so willing to assign lodgin
+[491/512] ^15-5  (1 blk, 889 src, 4166 payload) … 15.7s  "Is the one named so-and-so willing to be appointed 
+[492/512] ^15-6  (1 blk, 928 src, 4078 payload) … 6.2s  "Is the one named [so-and-so] willing to distribute 
+[493/512] ^15-7  (1 blk, 936 src, 4042 payload) … 6.8s  "Is the one named so-and-so willing to distribute th
+[494/512] ^15-8  (1 blk, 952 src, 4123 payload) … 7.5s  "Is the one named so-and-so willing to distribute mi
+[495/512] ^15-9  (1 blk, 939 src, 4066 payload) … 13.9s  "Is [you, whose name is] so-and-so, willing to mend 
+[496/512] ^15-10,^15-11  (2 blk, 1020 src, 4339 payload) … 16.0s  "Is [you, whose name is] so-and-so, willing to guard
+[497/512] ^15-12  (1 blk, 1008 src, 3435 payload) … 21.5s  "Is the one named so-and-so willing to distribute th
+[498/512] ^15-13  (1 blk, 1009 src, 4613 payload) … 22.9s  "Is [Name], are you willing to serve as the guardian
+[499/512] ^15-14  (1 blk, 1008 src, 4309 payload) … 25.1s  "Is [Name], are you willing to distribute the *varṣā
+[500/512] ^15-15  (1 blk, 878 src, 4117 payload) … 10.9s  "Is this person named [Name] willing to serve as the
+[501/512] ^15-16,^15-17,^15-18  (3 blk, 1113 src, 4340 payload) … 19.3s  "Is the one named [so-and-so] willing to serve as th
+[502/512] ^15-19,^15-20,^15-21  (3 blk, 836 src, 3812 payload) … 17.6s  "Is the one named [so-and-so] willing to serve as th
+[503/512] ^15-22  (1 blk, 1373 src, 4643 payload) … 18.5s  Venerable Saṅgha, please listen.
+[504/512] ^15-23  (1 blk, 1355 src, 2405 payload) … 13.4s  "Venerable Saṅgha, please listen! I, the monk named 
+[505/512] ^15-24,^15-25  (2 blk, 117 src, 1361 payload) … 12.3s  The granting of permission for both the staff and th
+[506/512] ^16-1,^16-2  (2 blk, 572 src, 2281 payload) … 11.8s  If one asks from what source it is known that the nu
+[507/512] ^16-3  (1 blk, 2403 src, 5561 payload) … long block, 3 parts … 46.8s  What are the twenty-four formal acts consisting of a
+[508/512] ^16-4  (1 blk, 4255 src, 5305 payload) … long block, 4 parts … 78.9s  What are the forty-seven formal acts consisting of a
+[509/512] ^16-5  (1 blk, 2393 src, 3443 payload) … long block, 3 parts … 44.9s  What are the thirty formal procedures consisting of 
+[510/512] ^16-6,^16-7,^16-8,^16-9,^16-10  (5 blk, 1112 src, 2356 payload) … 13.4s  These are the summary verses of the formal procedure
+[511/512] ^16-11,^16-12  (2 blk, 658 src, 4311 payload) … 7.4s  Full ordination (*upasampadā*),
+[512/512] ^a-1  (1 blk, 289 src, 3211 payload) … 3.6s  By the command of the glorious divine Emperor, the s
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFT-en.md  (867/867 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFT-en.jsonl
+calls  512 planned for 867 blocks; 867 blocks translated
+note   5 batch(es) fell back to one-block calls: ^2-1,^2-2,^2-3,^2-4,^2-5; ^2-23,^2-24; ^2-85,^2-86; ^6-20,^6-21; ^7-1,^7-2
+note   601 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-2: 1→2, ^1-7: 1→4, ^1-8: 1→3, ^1-9: 1→10, ^1-10: 1→46, ^1-11: 1→2, ^1-12: 1→5, ^1-13: 1→3, ^1-14: 1→8 …
+
+===== 2026-12-19T22:58:48 --headings
+source     : 1-SOURCES/Text/Gu_3CFT.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 19.3s  ! marker split failed; retrying 20 singly
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFT-en.md  (20 heading(s) translated this run)

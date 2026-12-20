@@ -1,0 +1,29 @@
+
+===== 2026-12-19T22:10:17 blocks
+source     : 1-SOURCES/Text/At_3CHM.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 7 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 130 src, 1276 payload) … 9.8s  In the language of India: Rakṣāsādhanopika. In the l
+[2/7] ^1-1  (1 blk, 105 src, 1623 payload) … 3.2s  To Mañjuśrī Yamāri, the Protector of Enemies,
+[3/7] ^2-1,^2-2,^2-3  (3 blk, 608 src, 2646 payload) … 16.7s  Since the ritual of the approach (*sevā*) has been c
+[4/7] ^3-1,^3-2,^3-3,^3-4  (4 blk, 692 src, 3711 payload) … 18.8s  As for the sequence for drawing those [mandalas]:
+[5/7] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1048 src, 3907 payload) … 17.3s  Regarding the wheel thus drawn:
+[6/7] ^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13  (8 blk, 1139 src, 4167 payload) … 17.1s  By knowing the mudrā of the face,
+[7/7] ^a-1  (1 blk, 39 src, 2371 payload) … 13.1s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHM-en.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHM-en.jsonl
+calls  7 planned for 24 blocks; 24 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^3-3: 5→6, ^3-4: 5→7, ^4-6: 1→6
+
+===== 2026-12-19T22:11:53 --headings
+source     : 1-SOURCES/Text/At_3CHM.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.4s  The Method for Accomplishing the Protective Wheel
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHM-en.md  (8 heading(s) translated this run)

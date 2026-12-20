@@ -1,0 +1,35 @@
+
+===== 2026-12-19T17:53:35 blocks
+source     : 1-SOURCES/Text/At_3CGB.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 12 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 72 src, 1022 payload) … 4.1s  Those who wish to practice the Noble Hayagrīva shoul
+[2/12] ^1-1,^1-2,^1-3  (3 blk, 1075 src, 2555 payload) … 19.0s  Recite *oṃ svabhāvaśuddhāḥ sarvadharmāḥ svabhāvaśudd
+[3/12] ^1-4,^1-5  (2 blk, 289 src, 4100 payload) … 8.3s  Whatever negative actions I have ever committed at a
+[4/12] ^1-6  (1 blk, 1084 src, 4603 payload) … 16.6s  Then, gradually meditate upon the divine abodes (*br
+[5/12] ^1-7  (1 blk, 1572 src, 2638 payload) … long block, 2 parts … 30.2s  The practitioner should meditate on their own mind a
+[6/12] ^1-8  (1 blk, 1055 src, 2121 payload) … 30.1s  The left hand brandishes the threatening gesture (*t
+[7/12] ^1-9,^1-10,^1-11  (3 blk, 1006 src, 4756 payload) … 14.0s  From the crossed vajra (*viśvavajra*) at the heart, 
+[8/12] ^1-12,^1-13  (2 blk, 712 src, 3132 payload) … 19.0s  Wisdom Hayagrīva, glorious Supreme Steed,
+[9/12] ^1-14,^1-15,^1-16  (3 blk, 1119 src, 4961 payload) … 34.3s  If you wish to subdue the *devaputra-māra*, make off
+[10/12] ^1-17,^1-18  (2 blk, 302 src, 2822 payload) … 11.5s  For all types of abscesses, throat infections, and c
+[11/12] ^2-1,^2-2,^2-3  (3 blk, 1012 src, 4026 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+73.8s  One who wishes to offer the *torma* should meditate 
+[12/12] ^a-1  (1 blk, 53 src, 2156 payload) … 4.5s  This concludes the work composed by the master, the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGB-en.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGB-en.jsonl
+calls  12 planned for 23 blocks; 23 blocks translated
+note   11 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→9, ^1-4: 4→3, ^1-6: 1→9, ^1-7: 1→12, ^1-8: 1→20, ^1-9: 1→3, ^1-11: 1→7, ^1-12: 1→7, ^1-13: 1→8, ^1-14: 1→7 …
+
+===== 2026-12-19T17:58:01 --headings
+source     : 1-SOURCES/Text/At_3CGB.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.5s  The Noble Sadhana of Hayagrīva
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGB-en.md  (6 heading(s) translated this run)

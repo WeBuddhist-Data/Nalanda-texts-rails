@@ -1,0 +1,80 @@
+
+===== 2026-12-19T19:31:47 blocks
+source     : 1-SOURCES/Text/Ch_3CCd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 328 total, 0 already in ledger, 328 to do
+batching   : 58 calls for 328 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/58] ^I-1,^I-2  (2 blk, 130 src, 1261 payload) … 8.0s  In the language of India: *Madhyamakāvatāra-nāma*
+[2/58] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1093 src, 2780 payload) … 18.6s  Śrāvakas and the middling Buddhas are born from the 
+[3/58] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1192 src, 3855 payload) … 14.3s  Pressing from ground to ground, they proceed ever hi
+[4/58] ^1-14,^1-15,^1-16,^1-17,^1-18  (5 blk, 701 src, 3327 payload) … 31.7s  Just as the joy that arises in the Sons of the Conqu
+[5/58] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1091 src, 3449 payload) … 13.1s  Because they possess the qualities of perfect discip
+[6/58] ^2-8,^2-9,^2-10,^2-11  (4 blk, 528 src, 3152 payload) … 14.0s  Just as the ocean does not remain together with a co
+[7/58] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1139 src, 3497 payload) … 16.0s  Because the light of the fire that incinerates the e
+[8/58] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (7 blk, 1033 src, 3686 payload) … 12.1s  Through patience, one becomes beautiful and dear to 
+[9/58] ^4-1,^4-2,^4-3  (3 blk, 362 src, 2778 payload) … 11.7s  All qualities without exception follow after diligen
+[10/58] ^5-1,^5-2  (2 blk, 202 src, 2504 payload) … 4.4s  Even by all the māras, those great beings
+[11/58] ^6-1,^6-2,^6-3,^6-4,^6-5  (5 blk, 1063 src, 3163 payload) … 20.2s  Abiding in meditative equipoise, facing toward the g
+[12/58] ^6-6,^6-7,^6-8,^6-9,^6-10,^6-11,^6-12  (7 blk, 1167 src, 4290 payload) … 28.0s  Those individuals who are skilled in the profound an
+[13/58] ^6-13,^6-14,^6-15,^6-16,^6-17  (5 blk, 1038 src, 3931 payload) … 19.2s  If one asserts arising from self, then the produced 
+[14/58] ^6-18,^6-19,^6-20,^6-21,^6-22,^6-23  (6 blk, 1192 src, 4145 payload) … 17.4s  Just as the two ends of a balance scale are seen to 
+[15/58] ^6-24,^6-25,^6-26,^6-27,^6-28,^6-29,^6-30  (7 blk, 1090 src, 3997 payload) … 17.2s  False perceptions are also asserted to be of two kin
+[16/58] ^6-31,^6-32,^6-33,^6-34,^6-35,^6-36,^6-37  (7 blk, 1086 src, 3716 payload) … 22.8s  Since the world is not a valid authority in any resp
+[17/58] ^6-38,^6-39,^6-40,^6-41,^6-42,^6-43,^6-44  (7 blk, 1061 src, 3615 payload) … 16.0s  Likewise, although all things are empty,
+[18/58] ^6-45,^6-46,^6-47,^6-48,^6-49,^6-50,^6-51  (7 blk, 1048 src, 3688 payload) … 25.6s  Not perceiving an apprehender in the absence of an a
+[19/58] ^6-52,^6-53,^6-54,^6-55,^6-56,^6-57,^6-58  (7 blk, 1042 src, 3591 payload) … 16.9s  The remaining three, such as the ear and so forth, a
+[20/58] ^6-59,^6-60,^6-61,^6-62,^6-63,^6-64,^6-65  (7 blk, 1052 src, 3739 payload) … 14.5s  If [an effect] were to arise from the ripening of a 
+[21/58] ^6-66,^6-67,^6-68,^6-69,^6-70,^6-71,^6-72  (7 blk, 1062 src, 3725 payload) … 11.0s  If, according to you, the potential of the sixth [co
+[22/58] ^6-73,^6-74,^6-75,^6-76,^6-77,^6-78,^6-79,^6-80  (8 blk, 1191 src, 3809 payload) … 16.0s  That very [consciousness] is not established as expe
+[23/58] ^6-81,^6-82,^6-83,^6-84,^6-85,^6-86,^6-87  (7 blk, 1118 src, 3681 payload) … 20.7s  Just as you assert the dependent nature (*paratantra
+[24/58] ^6-88,^6-89,^6-90,^6-91,^6-92,^6-93,^6-94  (7 blk, 1077 src, 3714 payload) … 12.8s  If, having realized that these are *cittamātra* (min
+[25/58] ^6-95,^6-96,^6-97,^6-98,^6-99,^6-100  (6 blk, 1078 src, 3730 payload) … 10.3s  The Teacher himself taught this as being of provisio
+[26/58] ^6-101,^6-102,^6-103,^6-104,^6-105  (5 blk, 1051 src, 3869 payload) … 8.0s  If those elements do not possess that very nature by
+[27/58] ^6-106,^6-107,^6-108,^6-109,^6-110,^6-111,^6-112  (7 blk, 1119 src, 3967 payload) … 35.7s  If karma arises in dependence upon ignorance, and wi
+[28/58] ^6-113,^6-114,^6-115,^6-116,^6-117,^6-118,^6-119  (7 blk, 1081 src, 3616 payload) … 16.8s  Just as these things, such as vases, do not exist in
+[29/58] ^6-120,^6-121,^6-122,^6-123,^6-124,^6-125,^6-126  (7 blk, 1087 src, 3651 payload) … 11.1s  Seeing with their intelligence that all afflictions 
+[30/58] ^6-127,^6-128,^6-129,^6-130,^6-131,^6-132,^6-133  (7 blk, 1100 src, 3773 payload) … 20.3s  If the aggregates (*skandha*) were the self, then be
+[31/58] ^6-134,^6-135,^6-136,^6-137,^6-138,^6-139  (6 blk, 1074 src, 3787 payload) … 10.1s  When it is said that the aggregates (*skandha*) are 
+[32/58] ^6-140,^6-141,^6-142,^6-143,^6-144,^6-145,^6-146  (7 blk, 1098 src, 4129 payload) … 13.6s  While seeing a snake dwelling in a hole in the wall 
+[33/58] ^6-147,^6-148,^6-149,^6-150,^6-151,^6-152,^6-153  (7 blk, 1069 src, 3757 payload) … 17.8s  Because for you, a vase is not established as a real
+[34/58] ^6-154,^6-155,^6-156,^6-157,^6-158,^6-159,^6-160  (7 blk, 1073 src, 3620 payload) … 26.1s  Since your "collection" is nothing at all,
+[35/58] ^6-161,^6-162,^6-163,^6-164,^6-165,^6-166  (6 blk, 1100 src, 3764 payload) … 27.5s  Likewise, according to worldly renown, in dependence
+[36/58] ^6-167,^6-168,^6-169,^6-170,^6-171  (5 blk, 1173 src, 4066 payload) … 11.8s  If a cause produces that which is to be produced, th
+[37/58] ^6-172,^6-173,^6-174,^6-175  (4 blk, 1069 src, 4061 payload) … 19.4s  Does the refuter refute the object of refutation wit
+[38/58] ^6-176,^6-177,^6-178,^6-179,^6-180,^6-181,^6-182,^6-183  (8 blk, 1122 src, 4644 payload) … 26.1s  Having understood the remaining refutations taught a
+[39/58] ^6-184,^6-185,^6-186,^6-187,^6-188,^6-189,^6-190,^6-191  (8 blk, 984 src, 3286 payload) … 16.3s  What is the emptiness of that which is called “empti
+[40/58] ^6-192,^6-193,^6-194,^6-195,^6-196,^6-197  (6 blk, 1074 src, 3383 payload) … 24.5s  Since it lacks a beginning, a first, and an end,
+[41/58] ^6-198,^6-199,^6-200,^6-201,^6-202,^6-203,^6-204,^6-205,^6-206  (9 blk, 1128 src, 4194 payload) … 12.1s  The individual cognition of objects
+[42/58] ^6-207,^6-208,^6-209,^6-210,^6-211,^6-212,^6-213,^6-214,^6-215  (9 blk, 1097 src, 3564 payload) … 10.7s  That which thoroughly protects those who suffer
+[43/58] ^6-216,^6-217,^6-218,^6-219,^6-220,^6-221  (6 blk, 976 src, 3398 payload) … 11.3s  The lack of intrinsic nature (*svabhāva-niḥsvabhāvat
+[44/58] ^7-1  (1 blk, 164 src, 2959 payload) … 2.5s  On this stage, Dūraṃgamā, one enters into cessation 
+[45/58] ^8-1,^8-2,^8-3  (3 blk, 596 src, 3518 payload) … 5.7s  In order to repeatedly attain virtues superior to th
+[46/58] ^9-1  (1 blk, 165 src, 2838 payload) … 3.1s  On the ninth [ground], all of its powers indeed beco
+[47/58] ^10-1,^10-2,^10-3,^10-4  (4 blk, 908 src, 3814 payload) … 11.8s  On the tenth ground, he receives the sublime empower
+[48/58] ^10-5,^10-6,^10-7,^10-8,^10-9  (5 blk, 1053 src, 3891 payload) … 22.2s  The wise, having attained those qualities while dwel
+[49/58] ^10-10,^10-11,^10-12,^10-13,^10-14  (5 blk, 1066 src, 3569 payload) … 13.1s  Because the moonlight shines clearly in a stainless 
+[50/58] ^10-15,^10-16,^10-17,^10-18,^10-19  (5 blk, 1091 src, 4072 payload) … 21.7s  Just as a potter possessed of great strength here,
+[51/58] ^10-20,^10-21,^10-22,^10-23,^10-24  (5 blk, 973 src, 4036 payload) … 12.5s  Likewise, when practicing ethical discipline, patien
+[52/58] ^10-25,^10-26,^10-27,^10-28,^10-29  (5 blk, 1144 src, 3856 payload) … 21.1s  The power of knowing what is possible and what is im
+[53/58] ^10-30,^10-31,^10-32,^10-33,^10-34,^10-35  (6 blk, 1118 src, 4027 payload) … 24.3s  The extreme sharpness of conceptualization and so fo
+[54/58] ^10-36,^10-37,^10-38,^10-39,^10-40  (5 blk, 965 src, 3945 payload) … 9.2s  It is not because the sky has ceased to exist that b
+[55/58] ^10-41,^10-42,^10-43,^10-44  (4 blk, 1122 src, 4105 payload) … 20.6s  Because these degenerate times exist, which produce 
+[56/58] ^10-45,^10-46,^10-47,^10-48,^10-49  (5 blk, 1023 src, 4082 payload) … 11.5s  Because those who are unwise possess minds that clin
+[57/58] ^10-50,^10-51  (2 blk, 504 src, 3397 payload) … 13.6s  Through the merit I have gained from explaining the 
+[58/58] ^a-1  (1 blk, 533 src, 3721 payload) … 9.9s  In the Ratnagupta Monastery, in the city of Anupama 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCd_-en.md  (328/328 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCd_-en.jsonl
+calls  58 planned for 328 blocks; 328 blocks translated
+note   52 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-14: 4→5, ^1-15: 4→6, ^1-16: 4→5, ^1-18: 1→2, ^2-11: 1→2, ^3-14: 1→2, ^4-2: 4→5, ^4-3: 1→2, ^5-2: 1→2 …
+
+===== 2026-12-19T19:47:22 --headings
+source     : 1-SOURCES/Text/Ch_3CCd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 7.7s  Herein lies *Madhyamakāvatāra*, “Entering the Middle
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCd_-en.md  (14 heading(s) translated this run)

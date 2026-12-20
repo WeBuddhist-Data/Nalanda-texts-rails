@@ -1,0 +1,74 @@
+
+===== 2026-12-20T00:57:11 blocks
+source     : 1-SOURCES/Text/Ka_3CDQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 83 total, 0 already in ledger, 83 to do
+batching   : 49 calls for 83 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/49] ^I-1,^I-2  (2 blk, 110 src, 1235 payload) … 2.7s  In the language of India: *Bhāvanākrama*
+[2/49] ^1-1,^1-2,^1-3  (3 blk, 1026 src, 2656 payload) … 9.0s  For the sake of those who have entered the way of th
+[3/49] ^1-4,^1-5  (2 blk, 336 src, 3261 payload) … 2.7s  In that regard, through *śamatha*, one takes as an o
+[4/49] ^1-6  (1 blk, 441 src, 3838 payload) … 4.6s  When a yogi, in order to realize the meaning of such
+[5/49] ^1-7  (1 blk, 146 src, 3372 payload) … 2.9s  When one realizes the suchness characterized by the 
+[6/49] ^1-8,^1-9  (2 blk, 1058 src, 4428 payload) … 6.4s  Therefore, just as one consumes a medicinal elixir, 
+[7/49] ^1-10  (1 blk, 1199 src, 3257 payload) … 7.4s  In that regard, when the yogi is about to meditate, 
+[8/49] ^1-11  (1 blk, 1296 src, 2343 payload) … 13.2s  In this regard, the yogi should first achieve *śamat
+[9/49] ^1-12,^1-13  (2 blk, 1184 src, 2425 payload) … 14.0s  In brief, all phenomena are subsumed under the disti
+[10/49] ^1-14,^1-15,^1-16,^1-17  (4 blk, 1193 src, 3756 payload) … 10.6s  Therefore, it is like this: having ascertained that 
+[11/49] ^1-18,^1-19  (2 blk, 1125 src, 3902 payload) … 9.7s  Ultimately, even the mind is unarisen, just like an 
+[12/49] ^1-20,^1-21  (2 blk, 1147 src, 3509 payload) … 18.7s  Thus it is also taught in the *Āryaratnamegha-sūtra*
+[13/49] ^1-22,^1-23  (2 blk, 878 src, 3780 payload) … 12.6s  When that occurs, one has entered into the non-conce
+[14/49] ^1-24,^1-25  (2 blk, 1043 src, 4605 payload) … 12.6s  If, because the mind’s movement is unclear due to be
+[15/49] ^1-26,^1-27  (2 blk, 850 src, 3260 payload) … 11.0s  Furthermore, when wisdom becomes excessively predomi
+[16/49] ^1-28,^1-29,^1-30  (3 blk, 977 src, 4311 payload) … 16.8s  Of these, the first four are the antidotes to lazine
+[17/49] ^1-31  (1 blk, 560 src, 3183 payload) … 6.7s  Therefore, having eliminated mental despondency and 
+[18/49] ^1-32  (1 blk, 673 src, 4221 payload) … 5.5s  Having thus realized that migratory beings are like 
+[19/49] ^1-33  (1 blk, 820 src, 3523 payload) … 11.9s  Then, if one wishes to arise from meditative absorpt
+[20/49] ^1-34,^1-35  (2 blk, 1109 src, 4509 payload) … 9.0s  Those who, having realized that migratory beings lac
+[21/49] ^1-36,^1-37,^1-38  (3 blk, 1155 src, 3057 payload) … 10.3s  It is also taught in the *Āryatathāgatotpattisambhav
+[22/49] ^1-39,^1-40  (2 blk, 809 src, 3909 payload) … 15.8s  Those who do not think of anything and do nothing at
+[23/49] ^1-41,^1-42  (2 blk, 1065 src, 4248 payload) … 11.0s  This was also spoken in the *Ārya-gayāśīrṣa*: “To su
+[24/49] ^1-43,^1-44  (2 blk, 751 src, 3039 payload) … 10.9s  That, too, is not logical. For without correct analy
+[25/49] ^1-45  (1 blk, 488 src, 3514 payload) … 4.3s  Without authentic analytical discernment (*samyak-pr
+[26/49] ^1-46  (1 blk, 796 src, 3093 payload) … 14.3s  Furthermore, if that yogi, due to a lapse in mindful
+[27/49] ^1-47  (1 blk, 400 src, 3431 payload) … 3.8s  Furthermore, if a yogin who has entered into meditat
+[28/49] ^1-48  (1 blk, 976 src, 3083 payload) … 19.9s  Therefore, regarding the emergence of non-recollecti
+[29/49] ^1-49,^1-50,^1-51  (3 blk, 1152 src, 4924 payload) … 14.2s  It is also taught in the *Āryamañjuśrīvikrīḍitasūtra
+[30/49] ^1-52  (1 blk, 365 src, 3370 payload) … 6.7s  If one does not engage in authentic analytical disce
+[31/49] ^1-53  (1 blk, 1025 src, 4449 payload) … 9.9s  It is also taught in the *Questions of Brahmā*:
+[32/49] ^1-54,^1-55  (2 blk, 1022 src, 4622 payload) … 8.4s  Thus, whenever one hears expressions such as “inconc
+[33/49] ^1-56,^1-57  (2 blk, 774 src, 4616 payload) … 13.2s  Furthermore, to claim that one should not perform an
+[34/49] ^1-58  (1 blk, 1101 src, 4283 payload) … 14.8s  While it is reasonable to say that one should not co
+[35/49] ^1-59,^1-60  (2 blk, 1054 src, 2295 payload) … 11.3s  By negating the practice of virtue, the *prātimokṣa*
+[36/49] ^1-61,^1-62  (2 blk, 1138 src, 3073 payload) … 15.5s  Also, from the *Āryagaganagañjasūtra*:
+[37/49] ^1-63  (1 blk, 695 src, 3859 payload) … 5.9s  The *Triskandhaka-pariṇāmanā* also states:
+[38/49] ^1-64  (1 blk, 939 src, 3671 payload) … 10.5s  Also, from the *Brahmaparipṛcchā-sūtra*:
+[39/49] ^1-65,^1-66  (2 blk, 701 src, 4224 payload) … 6.6s  Regarding the eighth bhūmi, the Buddhas, as stated i
+[40/49] ^1-67  (1 blk, 1310 src, 4134 payload) … 9.9s  It is improper to say that [this practice] should be
+[41/49] ^1-68  (1 blk, 851 src, 1898 payload) … 7.0s  If the six perfections (*ṣaṭpāramitā*) were entirely
+[42/49] ^1-69  (1 blk, 1226 src, 4390 payload) … 9.7s  Thus it is also taught in the *Ārya-sarvadharmavaipu
+[43/49] ^1-70,^1-71  (2 blk, 1127 src, 2368 payload) … 9.5s  ! marker split failed; retrying 2 blocks singly
+    ^1-70 … 11.7s  Therefore, one should rely upon wisdom conjoined wit
+    ^1-71 … 6.7s  Also, from the *Āryaratnacūḍa-sūtra*:
+[44/49] ^1-72  (1 blk, 921 src, 3477 payload) … 7.6s  To demonstrate this, it was said: “Noble son, it is 
+[45/49] ^1-73,^1-74  (2 blk, 1180 src, 4859 payload) … 9.1s  "Noble son, it is like this: for example, within the
+[46/49] ^1-75,^1-76,^1-77  (3 blk, 1168 src, 4362 payload) … 13.2s  For example, just as a magician
+[47/49] ^1-78,^1-79  (2 blk, 291 src, 3870 payload) … 14.7s  The noble ones have distanced themselves from the st
+[48/49] ^a-1  (1 blk, 70 src, 2251 payload) … 1.4s  The *Bhāvanākrama* (Stages of Meditation) composed l
+[49/49] ^a-2  (1 blk, 111 src, 2231 payload) … 1.4s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDQ-en.md  (83/83 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDQ-en.jsonl
+calls  49 planned for 83 blocks; 83 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-70,^1-71
+note   42 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→3, ^1-3: 1→3, ^1-6: 1→3, ^1-8: 1→3, ^1-10: 1→7, ^1-11: 1→9, ^1-14: 1→5, ^1-20: 1→2, ^1-22: 1→3 …
+
+===== 2026-12-20T01:05:29 --headings
+source     : 1-SOURCES/Text/Ka_3CDQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 9.3s  The Final Stages of Meditation (Bhāvanākrama III)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDQ-en.md  (10 heading(s) translated this run)

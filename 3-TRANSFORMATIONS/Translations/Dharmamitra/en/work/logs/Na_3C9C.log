@@ -1,0 +1,27 @@
+
+===== 2026-12-20T00:00:59 blocks
+source     : 1-SOURCES/Text/Na_3C9C.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 5 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 121 src, 1256 payload) … 6.2s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1132 src, 2754 payload) … 14.4s  Although the Tathāgata, who has traversed the unsurp
+[3/5] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (8 blk, 1091 src, 3324 payload) … 11.7s  You do not assert emptiness or non-emptiness;
+[4/5] ^1-18  (1 blk, 120 src, 2239 payload) … 1.7s  Thus, by whatever merit I have gained
+[5/5] ^a-1  (1 blk, 92 src, 2176 payload) … 4.8s  The *Praise Beyond Praise*, composed by the great ma
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9C-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9C-en.jsonl
+calls  5 planned for 21 blocks; 21 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-6: 4→5, ^1-15: 4→5, ^1-18: 4→3
+
+===== 2026-12-20T00:01:38 --headings
+source     : 1-SOURCES/Text/Na_3C9C.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 17.7s  The Praise Beyond Praise (*Lokātītastava*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9C-en.md  (5 heading(s) translated this run)

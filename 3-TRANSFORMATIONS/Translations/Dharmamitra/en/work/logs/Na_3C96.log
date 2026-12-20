@@ -1,0 +1,27 @@
+
+===== 2026-12-20T01:07:30 blocks
+source     : 1-SOURCES/Text/Na_3C96.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 114 src, 1241 payload) … 4.0s  In the language of India:
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1076 src, 2715 payload) … 21.0s  Without arising and without abiding,
+[3/5] ^1-10,^1-11,^1-12  (3 blk, 276 src, 2561 payload) … 2.8s  Completely free from arising and ceasing,
+[4/5] ^a-1  (1 blk, 51 src, 1907 payload) … 13.8s  This concludes the work composed by the master Ārya 
+[5/5] ^a-2  (1 blk, 106 src, 1808 payload) … 1.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C96-en.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C96-en.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T01:08:14 --headings
+source     : 1-SOURCES/Text/Na_3C96.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.5s  The Ultimate Praise
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C96-en.md  (6 heading(s) translated this run)

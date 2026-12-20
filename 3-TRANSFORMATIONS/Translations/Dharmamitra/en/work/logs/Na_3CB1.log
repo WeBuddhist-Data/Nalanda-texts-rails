@@ -1,0 +1,29 @@
+
+===== 2026-12-20T01:52:39 blocks
+source     : 1-SOURCES/Text/Na_3CB1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 7 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 109 src, 1231 payload) … 2.0s  In the language of India:
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 709 src, 2324 payload) … 11.2s  Because there is no entity, there is no arising.
+[3/7] ^2-1,^2-2,^2-3  (3 blk, 336 src, 2360 payload) … 7.1s  The world arises from conceptual thought;
+[4/7] ^3-1,^3-2,^3-3  (3 blk, 275 src, 2563 payload) … 2.6s  Because the mind does not exist, phenomena (*dharma*
+[5/7] ^4-1,^4-2  (2 blk, 167 src, 2345 payload) … 1.8s  Through the constant practice of the deeds of
+[6/7] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 991 src, 2964 payload) … 14.8s  Abiding in method and wisdom,
+[7/7] ^a-1  (1 blk, 71 src, 2104 payload) … 1.6s  The Middle Way Entitled "The Transference of Existen
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB1-en.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB1-en.jsonl
+calls  7 planned for 25 blocks; 25 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-20T01:53:20 --headings
+source     : 1-SOURCES/Text/Na_3CB1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 6.5s  The Transference of Existence (*Bhavasamkrānti*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB1-en.md  (9 heading(s) translated this run)

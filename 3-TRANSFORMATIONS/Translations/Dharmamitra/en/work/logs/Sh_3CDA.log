@@ -1,0 +1,36 @@
+
+===== 2026-12-20T02:34:19 blocks
+source     : 1-SOURCES/Text/Sh_3CDA.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 100 total, 0 already in ledger, 100 to do
+batching   : 14 calls for 100 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1,^I-2  (2 blk, 141 src, 1284 payload) … 5.4s  In the language of India:
+[2/14] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1085 src, 2770 payload) … 21.9s  These entities asserted by ourselves and others,
+[3/14] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1177 src, 3482 payload) … 29.3s  Because they are connected to distinct spatial direc
+[4/14] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (10 blk, 1085 src, 3407 payload) … 13.4s  In the position that consciousness possesses aspects
+[5/14] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38  (10 blk, 1190 src, 3524 payload) … 19.7s  In this way, the linking of successive moments
+[6/14] ^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (10 blk, 1160 src, 3516 payload) … 14.0s  Regarding the threefold nature of things,
+[7/14] ^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (10 blk, 1163 src, 3540 payload) … 13.2s  If one asserts that consciousnesses are as numerous 
+[8/14] ^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (10 blk, 1153 src, 3585 payload) … 25.9s  If that [object] does not exist, then that cognition
+[9/14] ^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75,^1-76  (8 blk, 1111 src, 3381 payload) … 13.5s  Therefore, in reality,
+[10/14] ^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84,^1-85  (9 blk, 1100 src, 3825 payload) … 15.0s  I do not negate entities that are of the nature of a
+[11/14] ^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93  (8 blk, 1081 src, 3414 payload) … 15.9s  Likewise, from that which is not pure,
+[12/14] ^1-94,^1-95,^1-96  (3 blk, 277 src, 2932 payload) … 12.7s  Therefore, toward those of intellect who cling
+[13/14] ^a-1  (1 blk, 169 src, 2115 payload) … 2.8s  This concludes the work composed by the master Śānta
+[14/14] ^a-2  (1 blk, 111 src, 2188 payload) … 1.9s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CDA-en.md  (100/100 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CDA-en.jsonl
+calls  14 planned for 100 blocks; 100 blocks translated
+note   15 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-3: 4→5, ^1-18: 4→5, ^1-38: 4→5, ^1-42: 4→5, ^1-49: 4→3, ^1-54: 4→5, ^1-56: 4→5, ^1-57: 4→5, ^1-65: 4→3 …
+
+===== 2026-12-20T02:37:43 --headings
+source     : 1-SOURCES/Text/Sh_3CDA.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.8s  The Verses on the Ornament of the Middle Way (*Madhy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CDA-en.md  (6 heading(s) translated this run)

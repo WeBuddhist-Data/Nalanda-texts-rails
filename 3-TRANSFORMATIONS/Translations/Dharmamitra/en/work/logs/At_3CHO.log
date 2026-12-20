@@ -1,0 +1,29 @@
+
+===== 2026-12-19T22:11:58 blocks
+source     : 1-SOURCES/Text/At_3CHO.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 7 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 47 src, 1047 payload) … 5.5s  Homage to the glorious Vajravidāraṇa!
+[2/7] ^1-1,^1-2  (2 blk, 709 src, 2172 payload) … 11.8s  A practitioner who possesses the samaya and desires 
+[3/7] ^1-3,^1-4  (2 blk, 740 src, 4304 payload) … 17.4s  To four kīlas made from poisonous wood, attach crest
+[4/7] ^1-5,^1-6,^1-7  (3 blk, 1173 src, 4887 payload) … 22.3s  Then, the mantrin himself purifies the maṇḍala with 
+[5/7] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 1168 src, 3932 payload) … 30.8s  In the north, make the right hand gesture as if bran
+[6/7] ^1-14  (1 blk, 219 src, 2352 payload) … 6.3s  Then, dissolve the maṇḍala.
+[7/7] ^a-1  (1 blk, 118 src, 2371 payload) … 4.4s  This concludes the profound ritual for conferring em
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHO-en.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHO-en.jsonl
+calls  7 planned for 16 blocks; 16 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-3: 1→15, ^1-5: 1→5, ^1-6: 1→5, ^1-7: 1→5, ^1-10: 1→5, ^1-14: 1→6
+
+===== 2026-12-19T22:13:37 --headings
+source     : 1-SOURCES/Text/At_3CHO.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  The Profound Ritual for Bestowing Empowerment into t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHO-en.md  (5 heading(s) translated this run)

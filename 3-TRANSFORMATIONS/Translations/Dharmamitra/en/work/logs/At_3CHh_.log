@@ -1,0 +1,28 @@
+
+===== 2026-12-19T18:44:50 blocks
+source     : 1-SOURCES/Text/At_3CHh_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 6 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1034 payload) … 3.8s  Homage to the glorious Vajravidāraṇa!
+[2/6] ^1-1,^1-2,^1-3  (3 blk, 863 src, 2313 payload) … 6.9s  A practitioner endowed with the samaya who desires t
+[3/6] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1035 src, 4585 payload) … 31.6s  Then, the praise and the offering of the *torma*:
+[4/6] ^2-6,^2-7,^2-8,^2-9  (4 blk, 1026 src, 4396 payload) … 10.6s  In the southeast is the Nāga King Vasuki:
+[5/6] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16  (7 blk, 945 src, 4372 payload) … 19.3s  As for the body colors of their respective consorts:
+[6/6] ^a-1  (1 blk, 39 src, 1938 payload) … 4.4s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHh_-en.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHh_-en.jsonl
+calls  6 planned for 21 blocks; 21 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 2→1, ^1-3: 8→10
+
+===== 2026-12-19T18:46:07 --headings
+source     : 1-SOURCES/Text/At_3CHh_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 9.4s  The Offering to the Eight Great Nāgas for Liberation
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHh_-en.md  (6 heading(s) translated this run)

@@ -1,0 +1,32 @@
+
+===== 2026-12-19T18:23:51 blocks
+source     : 1-SOURCES/Text/At_3CH3.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 9 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 153 src, 1307 payload) … 3.1s  In the language of India:
+[2/9] ^1-1,^1-2  (2 blk, 879 src, 2613 payload) … 18.3s  To those who destroy the lower realms and cyclic exi
+[3/9] ^1-3  (1 blk, 341 src, 3840 payload) … 9.3s  Then, possessing the perception of being like a dog,
+[4/9] ^1-4  (1 blk, 995 src, 2943 payload) … 15.8s  Then, desiring that even the movement of the breath 
+[5/9] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1092 src, 4777 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+115.6s  One should supplicate those who, having turned the w
+[6/9] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1186 src, 4507 payload) … 27.0s  Then, opening the eyes and taking a breath, when see
+[7/9] ^1-15,^1-16,^1-17,^1-18,^1-19  (5 blk, 1116 src, 3676 payload) … 25.1s  Then, during the morning session as well, one should
+[8/9] ^a-1  (1 blk, 55 src, 2136 payload) … 9.1s  This concludes the work composed by the master, the 
+[9/9] ^a-2  (1 blk, 54 src, 1926 payload) … 11.6s  Translated by that very paṇḍita and the translator T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH3-en.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CH3-en.jsonl
+calls  9 planned for 23 blocks; 23 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-4: 1→5, ^1-6: 1→6
+
+===== 2026-12-19T18:27:46 --headings
+source     : 1-SOURCES/Text/At_3CH3.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.1s  The Teaching on Entering the Path for Beginner Bodhi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CH3-en.md  (6 heading(s) translated this run)

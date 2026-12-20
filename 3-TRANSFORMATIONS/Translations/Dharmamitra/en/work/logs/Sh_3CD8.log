@@ -1,0 +1,95 @@
+
+===== 2026-12-20T02:21:35 blocks
+source     : 1-SOURCES/Text/Sh_3CD8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 118 total, 0 already in ledger, 118 to do
+batching   : 43 calls for 118 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/43] ^I-1,^I-2  (2 blk, 156 src, 1311 payload) … 4.4s  In the language of India:
+[2/43] ^1-1  (1 blk, 119 src, 1673 payload) … 10.1s  To the Vajrayāna, the source from which great bliss 
+[3/43] ^1-2  (1 blk, 1083 src, 2987 payload) … 6.9s  In this regard, there are some who have not accumula
+[4/43] ^1-3  (1 blk, 1088 src, 2165 payload) … 17.5s  In this regard, those possessed of discernment must 
+[5/43] ^1-4  (1 blk, 1138 src, 4633 payload) … 8.4s  In this regard, the formal argument (*prayoga*) is a
+[6/43] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (7 blk, 1187 src, 2458 payload) … 18.9s  ! marker split failed; retrying 7 blocks singly
+    ^1-5 … 6.3s  From the *Guhyacandratilaka* and other such
+    ^1-6 … 5.0s  Thus it is said, and...
+    ^1-7 … 3.4s  Just as a snake is bound by the application of medic
+    ^1-8 … 3.4s  Thus it is said, and...
+    ^1-9 … 1.7s  Having examined well and analyzed thoroughly,
+    ^1-10 … 2.4s  Thus it has been said. Furthermore, it cannot be ass
+    ^1-11 … 2.4s  When there is a self, one perceives an "other";
+[7/43] ^1-12,^1-13,^1-14  (3 blk, 728 src, 3726 payload) … 14.6s  Therefore, in whomsoever there is the view of a self
+[8/43] ^1-15,^1-16  (2 blk, 962 src, 4162 payload) … 7.8s  These are also [examples of] specific superimpositio
+[9/43] ^1-17,^1-18  (2 blk, 742 src, 4417 payload) … 5.5s  ! marker split failed; retrying 2 blocks singly
+    ^1-17 … 5.6s  Thus it was said. Furthermore, the *Ratnakūṭa Sūtra*
+    ^1-18 … 5.3s  O Protector, you have abandoned the afflictions
+[10/43] ^1-19,^1-20,^1-21  (3 blk, 1082 src, 4728 payload) … 6.3s  ! marker split failed; retrying 3 blocks singly
+    ^1-19 … 4.7s  Thus it was said. Furthermore, in the *Sūtra Request
+    ^1-20 … 6.0s  For that very reason, the *Samayoga* states:
+    ^1-21 … 2.6s  Having completely relinquished the notion of a self,
+[11/43] ^1-22,^1-23,^1-24,^1-25,^1-26  (5 blk, 1156 src, 3814 payload) … 10.5s  ! marker split failed; retrying 5 blocks singly
+    ^1-22 … 3.1s  Thus it was said. Just as the Bhagavān taught that t
+    ^1-23 … 5.8s  If it is argued that this cannot be so because it co
+    ^1-24 … 6.5s  To one who is a monk in the truest sense,
+    ^1-25 … 7.5s  Thus it was said. The Bhagavān, having in mind those
+    ^1-26 … 8.3s  Wisdom devoid of skillful means,
+[12/43] ^1-27,^1-28,^1-29,^1-30  (4 blk, 1185 src, 3725 payload) … 20.5s  ! marker split failed; retrying 4 blocks singly
+    ^1-27 … 11.2s  Thus it was said:
+    ^1-28 … 3.5s  From the conceptualization of a bodhisattva,
+    ^1-29 … 6.2s  Thus it has been explained. Therefore, since a speci
+    ^1-30 … 5.6s  For that very reason, the Bhagavān stated that for o
+[13/43] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39  (9 blk, 1163 src, 4124 payload) … 16.7s  All things have the characteristic of space,
+[14/43] ^1-40,^1-41,^1-42,^1-43,^1-44  (5 blk, 1075 src, 2935 payload) … 22.6s  All things are of the nature of space;
+[15/43] ^1-45,^1-46,^1-47,^1-48  (4 blk, 1053 src, 4543 payload) … 25.6s  If it emanates from the mirror of wisdom,
+[16/43] ^1-49,^1-50,^1-51,^1-52,^1-53  (5 blk, 1064 src, 3980 payload) … 11.2s  Through unbearable austerities and vows,
+[17/43] ^1-54  (1 blk, 306 src, 3341 payload) … 3.3s  Thus it was said. Therefore, while the great jewel i
+[18/43] ^1-55  (1 blk, 1123 src, 4038 payload) … 31.4s  Furthermore, just as with wisdom, crafts, and the ar
+[19/43] ^1-56  (1 blk, 1297 src, 2374 payload) … 32.4s  One will not perceive two mutually incompatible thin
+[20/43] ^1-57,^1-58,^1-59  (3 blk, 934 src, 2205 payload) … 15.7s  Otherwise, it would be neither tenable nor logical t
+[21/43] ^1-60  (1 blk, 1282 src, 4725 payload) … 35.2s  Therefore, because all of these involve a sublime tr
+[22/43] ^1-61,^1-62,^1-63  (3 blk, 1159 src, 2430 payload) … 18.4s  Thus, it arises through the power of habitual tenden
+[23/43] ^1-64,^1-65,^1-66  (3 blk, 1112 src, 3192 payload) … 21.5s  Like a lamp, one passes into *nirvāṇa*.
+[24/43] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72  (6 blk, 1084 src, 4077 payload) … 19.9s  Whoever, having attained supreme enlightenment,
+[25/43] ^1-73,^1-74,^1-75  (3 blk, 1114 src, 4053 payload) … 20.6s  ! marker split failed; retrying 3 blocks singly
+    ^1-73 … 9.4s  Thus it has been explained. Furthermore, whatever ap
+    ^1-74 … 12.6s  Furthermore, whatever has been cultivated, through t
+    ^1-75 … 2.9s  For example, like wood or gold,
+[26/43] ^1-76,^1-77  (2 blk, 1144 src, 4670 payload) … 27.8s  ! marker split failed; retrying 2 blocks singly
+    ^1-76 … 5.9s  Thus it has been explained:
+    ^1-77 … 12.4s  In this regard, because one relies upon the causes f
+[27/43] ^1-78  (1 blk, 721 src, 4007 payload) … 15.8s  Some discerning individuals, having recognized that 
+[28/43] ^1-79,^1-80,^1-81  (3 blk, 978 src, 4023 payload) … 31.9s  Nor is the logical reason (*hetu*) unestablished (*a
+[29/43] ^1-82  (1 blk, 574 src, 2960 payload) … 15.7s  Thus it has been said.
+[30/43] ^1-83  (1 blk, 929 src, 3832 payload) … 16.5s  Therefore, if desire and the like were inherently un
+[31/43] ^1-84,^1-85  (2 blk, 881 src, 4334 payload) … 12.2s  The formulation of the logical reason (*hetu*) is as
+[32/43] ^1-86,^1-87,^1-88,^1-89  (4 blk, 826 src, 4271 payload) … 12.9s  Just as when a physician skilled in *rasāyana* (elix
+[33/43] ^1-90,^1-91  (2 blk, 1006 src, 3223 payload) … 14.7s  Furthermore, just as certain individuals who have ac
+[34/43] ^1-92  (1 blk, 1308 src, 4948 payload) … 11.2s  Furthermore, regarding the cultivation of omniscient
+[35/43] ^1-93,^1-94,^1-95,^1-96  (4 blk, 1108 src, 2379 payload) … 15.1s  To begin with, the probans of the effect (*kāryahetu
+[36/43] ^1-97,^1-98,^1-99,^1-100  (4 blk, 1157 src, 4261 payload) … 11.7s  Entities do not arise from themselves,
+[37/43] ^1-101,^1-102,^1-103  (3 blk, 1014 src, 4829 payload) … 9.1s  ! marker split failed; retrying 3 blocks singly
+    ^1-101 … 13.0s  Thus it was said.
+    ^1-102 … 8.6s  My vehicle is the Mahāyāna;
+    ^1-103 … 3.8s  Thus it was said. Therefore, it is explained that th
+[38/43] ^1-104  (1 blk, 1101 src, 3160 payload) … 10.9s  Nevertheless, due to the objects imputed by names, c
+[39/43] ^1-105  (1 blk, 954 src, 2031 payload) … 15.4s  Well then, if it is merely the perfect cognition of 
+[40/43] ^1-106,^1-107,^1-108,^1-109,^1-110,^1-111  (6 blk, 1085 src, 4822 payload) … 18.5s  Furthermore, in this way, whenever one meditates upo
+[41/43] ^1-112,^1-113,^1-114  (3 blk, 855 src, 3705 payload) … 12.9s  Whichever faculty becomes the path,
+[42/43] ^a-1  (1 blk, 97 src, 3523 payload) … 3.1s  The treatise entitled *Tattvasiddhi* (The Establishm
+[43/43] ^a-2  (1 blk, 211 src, 3581 payload) … 3.0s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD8-en.md  (118/118 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD8-en.jsonl
+calls  43 planned for 118 blocks; 118 blocks translated
+note   8 batch(es) fell back to one-block calls: ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10,^1-11; ^1-17,^1-18; ^1-19,^1-20,^1-21; ^1-22,^1-23,^1-24,^1-25,^1-26; ^1-27,^1-28,^1-29,^1-30 …
+note   38 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 4→3, ^1-2: 1→3, ^1-3: 1→5, ^1-4: 1→5, ^1-7: 10→9, ^1-15: 1→3, ^1-16: 7→8, ^1-17: 1→7, ^1-19: 1→3 …
+
+===== 2026-12-20T02:35:35 --headings
+source     : 1-SOURCES/Text/Sh_3CD8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.1s  The Treatise Entitled *Tattvasiddhi* (The Establishm
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD8-en.md  (6 heading(s) translated this run)

@@ -1,0 +1,40 @@
+
+===== 2026-12-19T18:46:38 blocks
+source     : 1-SOURCES/Text/At_3CHj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 8 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1  (1 blk, 47 src, 1015 payload) … 1.3s  Homage to the glorious Vajravidāraṇa!
+[2/8] ^1-1  (1 blk, 918 src, 2155 payload) … 18.5s  A practitioner endowed with the samaya who wishes to
+[3/8] ^1-2,^1-3,^1-4,^1-5  (4 blk, 1006 src, 4674 payload) … 10.9s  Then, in the cardinal and intermediate directions of
+[4/8] ^1-6,^1-7  (2 blk, 691 src, 3749 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+103.0s  ! marker split failed; retrying 2 blocks singly
+    ^1-6 … 14.4s  HŪṂ! In order to expel malignant diseases,
+    ^1-7 … 2.7s  Having said this, recite the essence mantra of the n
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1107 src, 4657 payload) … 41.5s  ! marker split failed; retrying 6 blocks singly
+    ^2-1 … 5.6s  Then, the ritual for healing the nāgas is as follows
+    ^2-2 … 20.4s  May the lung diseases of the *nāgas* be healed!
+    ^2-3 … 16.8s  May the impaired sinews of the nāgas be restored.
+    ^2-4 … 1.9s  By offering this white ash vajra medicine,
+    ^2-5 … 2.1s  By offering these three white nectars,
+    ^2-6 … 2.4s  By offering these three sweets as nectar,
+[6/8] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1101 src, 3069 payload) … 37.1s  Thus, having cleared the diseases of the body with m
+[7/8] ^3-8,^3-9  (2 blk, 305 src, 3260 payload) … 6.9s  Then, that mandala together with its physical form s
+[8/8] ^a-1  (1 blk, 39 src, 2396 payload) … 2.4s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHj_-en.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHj_-en.jsonl
+calls  8 planned for 24 blocks; 24 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-6,^1-7; ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→20, ^1-4: 1→3, ^2-1: 1→2, ^2-4: 1→2, ^2-5: 1→2, ^2-6: 1→2
+
+===== 2026-12-19T18:51:26 --headings
+source     : 1-SOURCES/Text/At_3CHj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 8.1s  The Purification Ritual for the Snake-Holder: A Meth
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHj_-en.md  (7 heading(s) translated this run)

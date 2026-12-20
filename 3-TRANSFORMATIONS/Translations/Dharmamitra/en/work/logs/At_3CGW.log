@@ -1,0 +1,29 @@
+
+===== 2026-12-19T21:44:48 blocks
+source     : 1-SOURCES/Text/At_3CGW.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 7 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^1-1,^1-2,^1-3  (3 blk, 1074 src, 2201 payload) … 20.7s  In the language of India: *Rājāśa*
+[2/7] ^1-4  (1 blk, 1007 src, 4518 payload) … 14.9s  Because realization arises from those [teachings], i
+[3/7] ^1-5,^1-6  (2 blk, 1023 src, 2266 payload) … 16.1s  In that regard, concerning the term *mantra* as it a
+[4/7] ^1-7  (1 blk, 577 src, 3141 payload) … 16.6s  Through this inference based on the body of reasonin
+[5/7] ^1-8  (1 blk, 727 src, 3509 payload) … 11.1s  Although its divisions are practiced by distinguishi
+[6/7] ^1-9  (1 blk, 706 src, 3820 payload) … 20.6s  Regarding how to take the object of practice onto th
+[7/7] ^1-10,^1-11,^1-12  (3 blk, 1126 src, 4419 payload) … 11.0s  If even the mind that grasps does not exist for thos
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGW-en.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGW-en.jsonl
+calls  7 planned for 12 blocks; 12 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4, ^1-2: 1→7, ^1-3: 1→3, ^1-4: 1→14, ^1-5: 1→5, ^1-6: 1→8, ^1-7: 1→9, ^1-8: 1→7, ^1-9: 1→16, ^1-10: 1→10 …
+
+===== 2026-12-19T21:46:39 --headings
+source     : 1-SOURCES/Text/At_3CGW.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 8.1s  The Entrance into the Meaning of Mantra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGW-en.md  (2 heading(s) translated this run)

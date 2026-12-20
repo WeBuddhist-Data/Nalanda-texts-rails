@@ -1,0 +1,37 @@
+
+===== 2026-12-20T02:53:03 blocks
+source     : 1-SOURCES/Text/Va_3CEL.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 7 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 126 src, 1263 payload) … 2.0s  In the language of India:
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1056 src, 2687 payload) … 6.0s  Whatever various designations of self and phenomena 
+[3/7] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1078 src, 4013 payload) … 16.9s  ! marker split failed; retrying 7 blocks singly
+    ^1-7 … 8.3s  The first are contact and so forth;
+    ^1-8 … 2.5s  Attachment, anger, and ignorance,
+    ^1-9 … 2.6s  Lack of shame, lethargy, and agitation;
+    ^1-10 … 3.6s  The five [sensory consciousnesses] arise from the ro
+    ^1-11 … 8.3s  The arising of the mental consciousness
+    ^1-12 … 2.3s  This which has become consciousness
+    ^1-13 … 2.4s  The consciousness containing all seeds,
+[4/7] ^1-14,^1-15,^1-16,^1-17  (4 blk, 467 src, 2800 payload) … 13.3s  Through the latencies of karma and the two types of 
+[5/7] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 930 src, 3277 payload) … 15.8s  With reference to the three kinds of nature,
+[6/7] ^a-1  (1 blk, 79 src, 2193 payload) … 9.2s  The *Trimśikākārikā* (Thirty Verses), composed by th
+[7/7] ^a-2  (1 blk, 127 src, 2148 payload) … 2.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEL-en.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEL-en.jsonl
+calls  7 planned for 29 blocks; 29 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 6→5, ^1-6: 7→8
+
+===== 2026-12-20T02:54:39 --headings
+source     : 1-SOURCES/Text/Va_3CEL.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.0s  The Thirty Verses (Triṃśikākārikā)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEL-en.md  (7 heading(s) translated this run)

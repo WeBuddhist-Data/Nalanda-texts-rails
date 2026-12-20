@@ -1,0 +1,25 @@
+
+===== 2026-12-19T22:17:48 blocks
+source     : 1-SOURCES/Text/At_3CHZ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 4 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 129 src, 1319 payload) … 2.8s  Homage to the glorious Vajravidāraṇa!
+[2/4] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1063 src, 2786 payload) … 14.8s  From a location where fierce *nāgas* reside, take ea
+[3/4] ^1-5,^1-6  (2 blk, 285 src, 4004 payload) … 5.0s  Furthermore, if [the rite] is entrusted to the kṣatr
+[4/4] ^a-1  (1 blk, 39 src, 2532 payload) … 9.4s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHZ-en.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHZ-en.jsonl
+calls  4 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-19T22:18:20 --headings
+source     : 1-SOURCES/Text/At_3CHZ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  The Ritual for Entrapping the Nāgas Who Are to Be Ac
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHZ-en.md  (5 heading(s) translated this run)

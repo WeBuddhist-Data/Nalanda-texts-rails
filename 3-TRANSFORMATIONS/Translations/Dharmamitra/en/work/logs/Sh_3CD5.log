@@ -1,0 +1,43 @@
+
+===== 2026-12-20T02:11:12 blocks
+source     : 1-SOURCES/Text/Sh_3CD5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 33 total, 0 already in ledger, 33 to do
+batching   : 19 calls for 33 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/19] ^I-1  (1 blk, 178 src, 1160 payload) … 2.1s  The Ritual for Reciting the Sūtra titled “The Detail
+[2/19] ^1-1,^1-2  (2 blk, 1129 src, 2928 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.3s  By the truth of the Three Jewels,
+[3/19] ^1-3  (1 blk, 1716 src, 3398 payload) … long block, 2 parts … 14.5s  Following the blessing of the assembly of offerings 
+[4/19] ^1-4  (1 blk, 2107 src, 3205 payload) … long block, 2 parts … 12.8s  The noble Bodhisattva Mahāsattva Mañjuśrīkumārabhūta
+[5/19] ^2-1,^2-2,^2-3  (3 blk, 453 src, 1745 payload) … 6.2s  At this juncture, the gods and nāgas are invited:
+[6/19] ^3-1  (1 blk, 1157 src, 3606 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+105.5s  Then, perform seven prostrations while standing:
+[7/19] ^3-2  (1 blk, 740 src, 1838 payload) … 5.6s  I prostrate and go for refuge to the Bhagavān, the T
+[8/19] ^3-3,^3-4  (2 blk, 1051 src, 3939 payload) … 7.9s  To all these assemblies of Noble Ones, I offer whate
+[9/19] ^3-5  (1 blk, 1712 src, 5346 payload) … long block, 2 parts … 14.7s  Bhagavāns, Great Assembly, please turn your attentio
+[10/19] ^4-1,^4-2,^4-3  (3 blk, 976 src, 2268 payload) … 10.6s  Thereafter, I shall present offerings to each of the
+[11/19] ^4-4,^4-5,^4-6,^4-7  (4 blk, 1162 src, 4791 payload) … 23.4s  At this point, offer whatever offerings you have acq
+[12/19] ^4-8  (1 blk, 68 src, 3167 payload) … 1.7s  At this point, offer whatever offerings you have ava
+[13/19] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1030 src, 3873 payload) … 13.6s  To the twelve yakṣa generals, namely:
+[14/19] ^5-7  (1 blk, 184 src, 2440 payload) … 7.2s  At this point, offer whatever offerings you have ava
+[15/19] ^5-8  (1 blk, 1747 src, 4119 payload) … long block, 2 parts … 20.1s  At this point, offer whatever offerings you have acq
+[16/19] ^5-9  (1 blk, 1164 src, 2262 payload) … 8.8s  Having invited the Tathāgata, Arhat, Samyaksaṃbuddha
+[17/19] ^5-10  (1 blk, 676 src, 4294 payload) … 5.3s  Finally, may [all beings] attain the state of the Bu
+[18/19] ^6-1  (1 blk, 1267 src, 4077 payload) … 13.0s  After all aspirations have been fully perfected, I r
+[19/19] ^6-2  (1 blk, 351 src, 1449 payload) … 2.6s  Noble Ones, from today until this very day, you have
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD5-en.md  (33/33 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD5-en.jsonl
+calls  19 planned for 33 blocks; 33 blocks translated
+note   27 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→9, ^1-2: 1→5, ^1-3: 1→15, ^1-4: 1→7, ^2-3: 1→4, ^3-1: 1→13, ^3-2: 1→9, ^3-5: 1→7, ^4-1: 1→5, ^4-2: 1→7 …
+
+===== 2026-12-20T02:17:27 --headings
+source     : 1-SOURCES/Text/Sh_3CD5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 6.3s  The Extensive Account of the Particular Former Aspir
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD5-en.md  (8 heading(s) translated this run)

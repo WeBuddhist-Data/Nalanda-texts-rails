@@ -1,0 +1,27 @@
+
+===== 2026-12-19T18:58:29 blocks
+source     : 1-SOURCES/Text/At_3CHw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 4 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 162 src, 1309 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.0s  In the language of India:
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1159 src, 2880 payload) … 35.1s  To the one possessing the luster of sapphire,
+[3/4] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 678 src, 3398 payload) … 18.3s  HŪṂ HŪṂ, Great Vajra Power,
+[4/4] ^a-1  (1 blk, 50 src, 2047 payload) … 9.5s  This concludes the work composed by the Indian prece
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHw_-en.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHw_-en.jsonl
+calls  4 planned for 17 blocks; 17 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-5: 6→7
+
+===== 2026-12-19T19:01:14 --headings
+source     : 1-SOURCES/Text/At_3CHw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.0s  The Sadhana of the Wrathful Yamāntaka Mallet-Bearer
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHw_-en.md  (5 heading(s) translated this run)

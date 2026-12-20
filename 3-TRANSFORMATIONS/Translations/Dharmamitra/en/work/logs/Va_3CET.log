@@ -1,0 +1,28 @@
+
+===== 2026-12-20T02:45:31 blocks
+source     : 1-SOURCES/Text/Va_3CET.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 6 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 154 src, 1309 payload) … 9.3s  In the Chinese language:
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1181 src, 2928 payload) … 13.1s  When the Blessed One stated that “all phenomena are 
+[3/6] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 962 src, 3466 payload) … 30.0s  What are the eleven virtuous factors?
+[4/6] ^1-12,^1-13  (2 blk, 808 src, 3523 payload) … 22.2s  If one summarizes the imputed *saṃskāra* phenomena t
+[5/6] ^2-1,^2-2,^2-3  (3 blk, 284 src, 4064 payload) … 7.2s  If these are summarized, their essential nature is a
+[6/6] ^a-1  (1 blk, 310 src, 2345 payload) … 16.3s  The glorious lord, the Chinese translator known as T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CET-en.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CET-en.jsonl
+calls  6 planned for 19 blocks; 19 blocks translated
+note   15 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→6, ^1-3: 1→9, ^1-4: 1→7, ^1-5: 1→6, ^1-6: 1→6, ^1-7: 1→12, ^1-8: 1→7, ^1-9: 1→21, ^1-10: 1→5 …
+
+===== 2026-12-20T02:47:09 --headings
+source     : 1-SOURCES/Text/Va_3CET.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.0s  The Treatise on the Gateway Clarifying One Hundred T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CET-en.md  (6 heading(s) translated this run)

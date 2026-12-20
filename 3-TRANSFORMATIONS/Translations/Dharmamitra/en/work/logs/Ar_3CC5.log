@@ -1,0 +1,34 @@
+
+===== 2026-12-19T16:27:15 blocks
+source     : 1-SOURCES/Text/Ar_3CC5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 20 total, 0 already in ledger, 20 to do
+batching   : 11 calls for 20 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 136 src, 1265 payload) … 5.8s  In the language of India: *Bhāvamadhamathanāma*
+[2/11] ^II-1,^II-2  (2 blk, 478 src, 2193 payload) … 6.5s  That which cannot be thoroughly analyzed,
+[3/11] ^1-1  (1 blk, 1045 src, 3628 payload) … 19.5s  The Blessed One stated in the Mahāyāna: “That which 
+[4/11] ^1-2  (1 blk, 569 src, 4190 payload) … 14.3s  By fully relying upon the medicinal eye-salve that p
+[5/11] ^1-3  (1 blk, 1272 src, 3699 payload) … 14.4s  Furthermore, for example, in a dream while asleep, a
+[6/11] ^1-4  (1 blk, 649 src, 1700 payload) … 10.7s  In the same way, when a yogi’s intellect is complete
+[7/11] ^1-5  (1 blk, 763 src, 3349 payload) … 8.5s  Furthermore, for example, suppose someone at night, 
+[8/11] ^1-6  (1 blk, 518 src, 3397 payload) … 14.8s  By means of that very [realization], the sun of auth
+[9/11] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 1037 src, 3675 payload) … 19.6s  Now, this is also demonstrated by scripture. The Mas
+[10/11] ^a-1  (1 blk, 47 src, 1872 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+93.4s  This concludes the work composed by the great master
+[11/11] ^a-2  (1 blk, 198 src, 1963 payload) … 5.7s  Translated and edited by the Indian preceptor Dīpaṃk
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC5-en.md  (20/20 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CC5-en.jsonl
+calls  11 planned for 20 blocks; 20 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→5, ^1-3: 1→11, ^1-5: 1→3, ^1-6: 1→3, ^2-5: 1→4
+
+===== 2026-12-19T16:30:49 --headings
+source     : 1-SOURCES/Text/Ar_3CC5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 6.6s  The Middle Way: Destroying Delusion
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC5-en.md  (8 heading(s) translated this run)

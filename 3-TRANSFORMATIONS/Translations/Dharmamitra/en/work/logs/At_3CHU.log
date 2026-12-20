@@ -1,0 +1,25 @@
+
+===== 2026-12-19T22:16:34 blocks
+source     : 1-SOURCES/Text/At_3CHU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 998 payload) … 9.5s  Homage to the glorious Vajravidāraṇa!
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1148 src, 2562 payload) … 25.1s  A practitioner endowed with the samaya who wishes to
+[3/3] ^a-1  (1 blk, 39 src, 2345 payload) … 2.6s  This concludes the work composed by the glorious Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHU-en.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHU-en.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^1-2: 1→5
+
+===== 2026-12-19T22:17:11 --headings
+source     : 1-SOURCES/Text/At_3CHU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.5s  The Ritual for Terrifying the Object of Accomplishme
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHU-en.md  (5 heading(s) translated this run)

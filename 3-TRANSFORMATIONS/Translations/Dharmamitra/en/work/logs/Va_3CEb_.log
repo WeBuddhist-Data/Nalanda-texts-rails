@@ -1,0 +1,27 @@
+
+===== 2026-12-20T02:50:22 blocks
+source     : 1-SOURCES/Text/Va_3CEb_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 5 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 105 src, 1230 payload) … 6.2s  In the language of India: Śīlaparikathā
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1102 src, 2729 payload) … 19.6s  Whatever the difference may be
+[3/5] ^1-9,^1-10,^1-11  (3 blk, 481 src, 3025 payload) … 9.1s  Ethical discipline is the supreme medicine for illne
+[4/5] ^a-1  (1 blk, 63 src, 2552 payload) … 5.3s  The discourse on ethical discipline composed by the 
+[5/5] ^a-2  (1 blk, 100 src, 2343 payload) … 1.1s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEb_-en.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEb_-en.jsonl
+calls  5 planned for 15 blocks; 15 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2
+
+===== 2026-12-20T02:51:04 --headings
+source     : 1-SOURCES/Text/Va_3CEb_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.6s  The Discourse on Ethical Discipline (Śīla-kathā)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEb_-en.md  (6 heading(s) translated this run)

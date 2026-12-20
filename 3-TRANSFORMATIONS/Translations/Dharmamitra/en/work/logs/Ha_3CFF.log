@@ -1,0 +1,700 @@
+
+===== 2026-12-19T23:54:56 blocks
+source     : 1-SOURCES/Text/Ha_3CFF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 833 total, 0 already in ledger, 833 to do
+batching   : 595 calls for 833 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/595] ^I-1,^I-2  (2 blk, 191 src, 1357 payload) … 9.0s  In the language of India:
+[2/595] ^1-1,^1-2,^1-3  (3 blk, 813 src, 2614 payload) … 7.6s  To her who, through the knowledge of all (*sarvajñat
+[3/595] ^1-4,^1-5  (2 blk, 757 src, 4395 payload) … 14.3s  Thus have I heard at one time:
+[4/595] ^1-6  (1 blk, 2471 src, 5496 payload) … long block, 3 parts … 29.2s  Together with an immeasurable hundred thousand milli
+[5/595] ^1-7,^1-8  (2 blk, 710 src, 1992 payload) … 11.5s  Then, at that time, the Blessed One himself prepared
+[6/595] ^1-9  (1 blk, 1230 src, 3923 payload) … 7.5s  From the two ankles of his feet,
+[7/595] ^1-10,^1-11  (2 blk, 1096 src, 2378 payload) … 6.7s  Then, once again, the Blessed One caused rays of lig
+[8/595] ^1-12,^1-13  (2 blk, 1149 src, 4935 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+74.8s  Then, at that time, the Blessed One extended his ton
+[9/595] ^1-14  (1 blk, 723 src, 3743 payload) … 6.5s  Then, while remaining seated upon that lion throne, 
+[10/595] ^1-15  (1 blk, 1770 src, 4561 payload) … long block, 2 parts … 13.6s  Then, at that time, in a single instant, a mere mome
+[11/595] ^1-16  (1 blk, 741 src, 1829 payload) … 5.3s  Then, at that time, all the sentient beings in this 
+[12/595] ^1-17  (1 blk, 833 src, 3612 payload) … 6.1s  All sentient beings also came to possess a mind of e
+[13/595] ^1-18  (1 blk, 1452 src, 4482 payload) … 9.6s  At that time, the Blessed One sat upon that very lio
+[14/595] ^1-19  (1 blk, 363 src, 1451 payload) … 4.6s  In the same way, the Blessed One dwells having outsh
+[15/595] ^1-20  (1 blk, 1366 src, 3241 payload) … 11.6s  Then, all the gods belonging to the classes of the P
+[16/595] ^1-21,^1-22  (2 blk, 1115 src, 2397 payload) … 12.3s  Flowers,
+[17/595] ^1-23  (1 blk, 672 src, 4278 payload) … 5.0s  When the people of Jambudvīpa beheld the body of the
+[18/595] ^1-24  (1 blk, 1766 src, 4395 payload) … long block, 2 parts … 12.4s  Then, while remaining seated upon that lion throne, 
+[19/595] ^1-25  (1 blk, 795 src, 1883 payload) … 5.2s  Then, to the east, beyond as many world systems as t
+[20/595] ^1-26  (1 blk, 662 src, 3442 payload) … 5.2s  “Blessed One, what is the cause and what is the cond
+[21/595] ^1-27  (1 blk, 642 src, 3126 payload) … 5.3s  Then the bodhisattva mahāsattva Samantaprabha addres
+[22/595] ^1-28  (1 blk, 1797 src, 4306 payload) … long block, 2 parts … 18.8s  Then the Tathāgata Ratnākara presented the bodhisatt
+[23/595] ^1-29,^1-30  (2 blk, 1079 src, 2361 payload) … 10.9s  ! marker split failed; retrying 2 blocks singly
+    ^1-29 … 5.1s  Having sat to one side, the bodhisattva mahāsattva S
+    ^1-30 … 3.2s  Then the Blessed One, the Tathāgata Śākyamuni, took 
+[24/595] ^1-31  (1 blk, 388 src, 3832 payload) … 4.9s  Bodhisattvas appearing in the forms of householders,
+[25/595] ^1-32  (1 blk, 822 src, 4025 payload) … 12.6s  Then, to the south, beyond as many world systems as 
+[26/595] ^1-33  (1 blk, 658 src, 3480 payload) … 6.6s  “Blessed One, what is the cause and what is the cond
+[27/595] ^1-34  (1 blk, 638 src, 3118 payload) … 9.8s  Then the bodhisattva mahāsattva Vigataśoka addressed
+[28/595] ^1-35  (1 blk, 1727 src, 4223 payload) … long block, 2 parts … 17.4s  Then the Tathāgata Aśokaśrī presented the bodhisattv
+[29/595] ^1-36,^1-37  (2 blk, 1009 src, 2291 payload) … 16.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-36 … 10.3s  Having sat to one side, the bodhisattva mahāsattva V
+    ^1-37 … 3.8s  Then the Blessed One, the Tathāgata Śākyamuni, accep
+[30/595] ^1-38,^1-39  (2 blk, 1178 src, 4726 payload) … 10.6s  The lay bodhisattvas, the ordained bodhisattvas, and
+[31/595] ^1-40  (1 blk, 639 src, 4193 payload) … 3.9s  “Blessed One, what is the cause and what is the cond
+[32/595] ^1-41  (1 blk, 625 src, 3079 payload) … 5.0s  Then the bodhisattva mahāsattva Cāritramati addresse
+[33/595] ^1-42  (1 blk, 818 src, 3283 payload) … 9.9s  Then the Tathāgata Ratnārcis presented the bodhisatt
+[34/595] ^1-43  (1 blk, 930 src, 3739 payload) … 8.5s  Then the bodhisattva mahāsattva Cāritramati took fro
+[35/595] ^1-44,^1-45  (2 blk, 1060 src, 4293 payload) … 19.4s  ! marker split failed; retrying 2 blocks singly
+    ^1-44 … 9.3s  Having sat to one side, the bodhisattva mahāsattva C
+    ^1-45 … 13.1s  Then the Blessed One, the Tathāgata Śākyamuni, took 
+[36/595] ^1-46,^1-47  (2 blk, 1124 src, 4767 payload) … 21.2s  The lay bodhisattvas, the ordained bodhisattvas, and
+[37/595] ^1-48  (1 blk, 652 src, 4146 payload) … 7.2s  “Blessed One, what is the cause and what is the cond
+[38/595] ^1-49  (1 blk, 632 src, 3102 payload) … 8.9s  Then the bodhisattva mahāsattva Jayadatta addressed 
+[39/595] ^1-50  (1 blk, 1738 src, 4244 payload) … long block, 2 parts … 18.7s  Then the Tathāgata Jinendra presented the bodhisattv
+[40/595] ^1-51,^1-52  (2 blk, 1018 src, 2300 payload) … 8.4s  Having sat to one side, the bodhisattva mahāsattva J
+[41/595] ^1-53  (1 blk, 376 src, 3771 payload) … 3.5s  The bodhisattvas dwelling in the form of householder
+[42/595] ^1-54  (1 blk, 831 src, 4022 payload) … 8.8s  Then, having passed beyond as many world systems as 
+[43/595] ^1-55  (1 blk, 689 src, 3576 payload) … 5.4s  “Blessed One, what is the cause and what is the cond
+[44/595] ^1-56  (1 blk, 675 src, 3216 payload) … 9.6s  Then the bodhisattva mahāsattva Vijayavikrāmin addre
+[45/595] ^1-57  (1 blk, 1854 src, 4400 payload) … long block, 2 parts … 24.3s  Fascicle Two
+[46/595] ^1-58,^1-59  (2 blk, 1114 src, 2396 payload) … 9.2s  ! marker split failed; retrying 2 blocks singly
+    ^1-58 … 4.9s  Having sat to one side, the bodhisattva mahāsattva V
+    ^1-59 … 9.2s  Then the Blessed One, the Tathāgata Śākyamuni, took 
+[47/595] ^1-60,^1-61,^1-62  (3 blk, 1174 src, 4902 payload) … 12.0s  Those bodhisattvas who appeared in the forms of hous
+[48/595] ^1-63  (1 blk, 668 src, 4275 payload) … 10.3s  “Blessed One, what is the cause and what is the cond
+[49/595] ^1-64  (1 blk, 628 src, 3962 payload) … 6.6s  Then the bodhisattva mahāsattva Padmapāṇi addressed 
+[50/595] ^1-65  (1 blk, 792 src, 3293 payload) … 11.3s  Then the Tathāgata Padmottarashrī presented the Bodh
+[51/595] ^1-66  (1 blk, 933 src, 3738 payload) … 5.7s  Then the bodhisattva mahāsattva Padmapāṇi, having ta
+[52/595] ^1-67,^1-68  (2 blk, 1121 src, 4341 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.9s  Having sat to one side, the bodhisattva mahāsattva P
+[53/595] ^1-69  (1 blk, 409 src, 3941 payload) … 3.6s  The bodhisattvas appearing in the forms of household
+[54/595] ^1-70  (1 blk, 822 src, 4242 payload) … 12.0s  Then, to the southwest, beyond as many world systems
+[55/595] ^1-71,^1-72  (2 blk, 743 src, 3754 payload) … 11.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-71 … 7.5s  “Bhagavān, what is the cause and what is the conditi
+    ^1-72 … 7.4s  He teaches the perfection of wisdom to the bodhisatt
+[56/595] ^1-73  (1 blk, 657 src, 3327 payload) … 11.5s  Then the bodhisattva mahāsattva Sūryavairocana addre
+[57/595] ^1-74  (1 blk, 1817 src, 4644 payload) … long block, 2 parts … 21.9s  Then, the Tathāgata, Arhat, Samyaksaṃbuddha Sūryamaṇ
+[58/595] ^1-75,^1-76,^1-77  (3 blk, 1177 src, 2459 payload) … 8.3s  Having sat to one side, the bodhisattva mahāsattva S
+[59/595] ^1-78,^1-79  (2 blk, 1176 src, 3917 payload) … 8.7s  The lay bodhisattvas, the ordained bodhisattvas, and
+[60/595] ^1-80  (1 blk, 658 src, 3411 payload) … 11.1s  “Blessed One, what is the cause and what is the cond
+[61/595] ^1-81  (1 blk, 659 src, 3144 payload) … 9.4s  Then the bodhisattva mahāsattva Ratnottama addressed
+[62/595] ^1-82  (1 blk, 835 src, 3380 payload) … 11.7s  Then the Tathāgata, Arhat, Samyaksaṃbuddha Varachatr
+[63/595] ^1-83  (1 blk, 932 src, 3821 payload) … 7.2s  Then the bodhisattva mahāsattva Ratnottama took from
+[64/595] ^1-84,^1-85  (2 blk, 1119 src, 4407 payload) … 8.8s  Having sat to one side, the bodhisattva mahāsattva R
+[65/595] ^1-86,^1-87  (2 blk, 1142 src, 4857 payload) … 8.9s  The lay bodhisattvas, those who had gone forth, and 
+[66/595] ^1-88  (1 blk, 692 src, 4251 payload) … 7.6s  “Bhagavān, what is the cause and what is the conditi
+[67/595] ^1-89  (1 blk, 617 src, 3160 payload) … 5.9s  Then the bodhisattva mahāsattva Padmottama addressed
+[68/595] ^1-90  (1 blk, 1767 src, 4252 payload) … long block, 2 parts … 27.0s  Then the Blessed One, the Tathāgata, Arhat, Samyaksa
+[69/595] ^1-91,^1-92,^1-93  (3 blk, 1112 src, 2394 payload) … 14.2s  Having sat to one side, the Bodhisattva Mahāsattva P
+[70/595] ^1-94,^1-95  (2 blk, 1144 src, 4916 payload) … 24.8s  The bodhisattvas who had come from that world-system
+[71/595] ^1-96  (1 blk, 692 src, 4287 payload) … 7.6s  “Blessed One, what is the cause and what is the cond
+[72/595] ^1-97  (1 blk, 546 src, 3095 payload) … 13.0s  Then the bodhisattva mahāsattva Nandadatta addressed
+[73/595] ^1-98  (1 blk, 1879 src, 4199 payload) … long block, 2 parts …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+90.0s  The Blessed One, the Tathāgata Nandaśrī, commanded:
+[74/595] ^1-99,^1-100  (2 blk, 1114 src, 2396 payload) … 5.6s  Having sat to one side, the bodhisattva mahāsattva N
+[75/595] ^1-101  (1 blk, 379 src, 3880 payload) … 2.7s  The bodhisattvas who appeared in the forms of househ
+[76/595] ^1-102  (1 blk, 1005 src, 4331 payload) … 6.1s  Then, in a single moment, an instant, a brief flash,
+[77/595] ^2-1  (1 blk, 307 src, 3535 payload) … 3.3s  Then the Blessed One addressed the Venerable Śāriput
+[78/595] ^3-1,^3-2  (2 blk, 1099 src, 3136 payload) … 7.7s  ! marker split failed; retrying 2 blocks singly
+    ^3-1 … 3.1s  When he had spoken those words, the Venerable Śāripu
+    ^3-2 … 9.9s  “Śāriputra, in this regard, a bodhisattva mahāsattva
+[79/595] ^4-1  (1 blk, 344 src, 3940 payload) … 5.4s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[80/595] ^5-1  (1 blk, 415 src, 2346 payload) … 5.1s  Likewise, a bodhisattva mahāsattva who wishes to est
+[81/595] ^6-1  (1 blk, 204 src, 3100 payload) … 3.0s  Furthermore, Śāriputra, when it is said, "In this re
+[82/595] ^7-1,^7-2  (2 blk, 967 src, 4624 payload) … 6.1s  In the same way, Śāriputra, here a bodhisattva mahās
+[83/595] ^7-3,^7-4,^7-5  (3 blk, 1122 src, 4627 payload) … 15.6s  Likewise, one should cultivate the four *dhyānas*, t
+[84/595] ^7-6,^7-7,^7-8,^7-9  (4 blk, 1077 src, 4284 payload) … 18.0s  One should cultivate the perception of disenchantmen
+[85/595] ^7-10  (1 blk, 651 src, 3511 payload) … 8.8s  One should cultivate the primordial wisdom (*jñāna*)
+[86/595] ^7-11  (1 blk, 1118 src, 4622 payload) … 20.4s  A bodhisattva mahāsattva who, having examined all-kn
+[87/595] ^7-12,^7-13,^7-14  (3 blk, 1023 src, 2305 payload) … 11.5s  “A bodhisattva mahāsattva who wishes to establish st
+[88/595] ^7-15,^7-16,^7-17  (3 blk, 919 src, 4558 payload) … 10.5s  “A bodhisattva mahāsattva who wishes to establish th
+[89/595] ^7-18  (1 blk, 613 src, 3897 payload) … 3.5s  A bodhisattva mahāsattva who, through skillful means
+[90/595] ^7-19  (1 blk, 910 src, 4260 payload) … 9.9s  Furthermore, Śāriputra, a bodhisattva mahāsattva pra
+[91/595] ^7-20  (1 blk, 371 src, 3451 payload) … 2.6s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[92/595] ^7-21  (1 blk, 962 src, 2876 payload) … 6.1s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[93/595] ^7-22  (1 blk, 460 src, 3731 payload) … 3.4s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[94/595] ^7-23  (1 blk, 872 src, 2955 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.3s  Fascicle Three
+[95/595] ^7-24  (1 blk, 1211 src, 4399 payload) … 14.0s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[96/595] ^7-25,^7-26  (2 blk, 1058 src, 2340 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.3s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[97/595] ^7-27,^7-28  (2 blk, 1096 src, 4708 payload) … 13.6s  By giving gifts in this manner, one is able to attai
+[98/595] ^7-29  (1 blk, 619 src, 3007 payload) … 4.7s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[99/595] ^7-30  (1 blk, 1322 src, 3844 payload) … 12.7s  When he had spoken these words, the Venerable Śāripu
+[100/595] ^7-31  (1 blk, 585 src, 1673 payload) … 3.6s  In the same way, when a bodhisattva mahāsattva pract
+[101/595] ^7-32  (1 blk, 2427 src, 4808 payload) … long block, 3 parts … 25.9s  “Furthermore, Śāriputra, a bodhisattva mahāsattva wh
+[102/595] ^7-33  (1 blk, 675 src, 1763 payload) … 8.3s  Furthermore, Śāriputra, if a bodhisattva mahāsattva 
+[103/595] ^7-34  (1 blk, 1350 src, 3843 payload) … 11.6s  “Furthermore, Śāriputra, a bodhisattva mahāsattva wh
+[104/595] ^7-35  (1 blk, 670 src, 1758 payload) … 11.3s  "Furthermore, Śāriputra, a bodhisattva mahāsattva wh
+[105/595] ^7-36  (1 blk, 1373 src, 3931 payload) … 11.5s  "Furthermore, Śāriputra, a bodhisattva mahāsattva wh
+[106/595] ^7-37  (1 blk, 306 src, 1394 payload) … 8.4s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[107/595] ^7-38  (1 blk, 1327 src, 3132 payload) … 15.0s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[108/595] ^7-39  (1 blk, 866 src, 1954 payload) … 12.9s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[109/595] ^7-40  (1 blk, 2671 src, 5748 payload) … long block, 3 parts … 38.9s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[110/595] ^7-41  (1 blk, 1367 src, 2455 payload) … 12.1s  In the southwestern direction, those who wish to gra
+[111/595] ^7-42  (1 blk, 930 src, 2018 payload) … 23.2s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[112/595] ^7-43  (1 blk, 1354 src, 4611 payload) … 20.0s  In the northeast, in as many world systems as there 
+[113/595] ^7-44  (1 blk, 1318 src, 2406 payload) … 22.8s  Furthermore, Śāriputra, if a bodhisattva mahāsattva 
+[114/595] ^7-45  (1 blk, 1962 src, 3050 payload) … long block, 2 parts … 45.2s  In as many world systems as there are grains of sand
+[115/595] ^7-46  (1 blk, 1393 src, 2481 payload) … 24.5s  Furthermore, Śāriputra, a bodhisattva mahāsattva sho
+[116/595] ^7-47  (1 blk, 215 src, 1303 payload) … 11.9s  If one thinks, “May all sentient beings in every bud
+[117/595] ^7-48  (1 blk, 1071 src, 2735 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.4s  Likewise, a bodhisattva mahāsattva should train in t
+[118/595] ^7-49  (1 blk, 1275 src, 4792 payload) … 25.9s  A bodhisattva mahāsattva should train in the perfect
+[119/595] ^7-50  (1 blk, 1328 src, 2416 payload) … 16.8s  A bodhisattva mahāsattva should train in the perfect
+[120/595] ^7-51  (1 blk, 1302 src, 2390 payload) … 20.5s  A bodhisattva mahāsattva should train in the perfect
+[121/595] ^7-52  (1 blk, 1291 src, 2379 payload) … 20.8s  A bodhisattva mahāsattva should train in the perfect
+[122/595] ^7-53  (1 blk, 1302 src, 2390 payload) … 20.0s  A bodhisattva mahāsattva should train in the perfect
+[123/595] ^7-54  (1 blk, 1302 src, 2390 payload) … 23.1s  A bodhisattva mahāsattva should train in the perfect
+[124/595] ^7-55  (1 blk, 1297 src, 2385 payload) … 16.2s  A bodhisattva mahāsattva should train in the perfect
+[125/595] ^7-56  (1 blk, 1321 src, 2409 payload) … 20.6s  Thinking, “May all those sentient beings in every Bu
+[126/595] ^7-57  (1 blk, 356 src, 1444 payload) … 14.6s  Furthermore, Śāriputra, a bodhisattva mahāsattva who
+[127/595] ^7-58  (1 blk, 1277 src, 3208 payload) … 23.4s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[128/595] ^7-59,^7-60  (2 blk, 1141 src, 2423 payload) … 30.1s  Furthermore, Śāriputra, if a bodhisattva mahāsattva 
+[129/595] ^7-61,^7-62  (2 blk, 1051 src, 4769 payload) … 16.9s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[130/595] ^7-63  (1 blk, 773 src, 4224 payload) … 18.7s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[131/595] ^7-64,^7-65  (2 blk, 1004 src, 4098 payload) … 13.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[132/595] ^7-66,^7-67  (2 blk, 1062 src, 4645 payload) … 10.7s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[133/595] ^7-68  (1 blk, 1145 src, 4613 payload) … 19.0s  Śāriputra, when a bodhisattva mahāsattva practices t
+[134/595] ^7-69  (1 blk, 415 src, 3807 payload) … 5.1s  Śāriputra, whenever a bodhisattva mahāsattva practic
+[135/595] ^7-70  (1 blk, 1066 src, 3021 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.3s  The Four Great Kings, the gods of the realm of the F
+[136/595] ^7-71  (1 blk, 635 src, 4259 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+35.0s  When he had spoken those words, the venerable Śāripu
+[137/595] ^7-72,^7-73  (2 blk, 1192 src, 3845 payload) … 17.5s  Some bodhisattva mahāsattvas, through skillful means
+[138/595] ^7-74,^7-75,^7-76  (3 blk, 507 src, 2536 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+109.0s  “Śāriputra, in that way, when a bodhisattva mahāsatt
+[139/595] ^7-77,^7-78  (2 blk, 984 src, 3551 payload) … 14.5s  Śāriputra, in this regard, when a bodhisattva mahāsa
+[140/595] ^7-79,^7-80  (2 blk, 972 src, 4413 payload) … 14.2s  Why is that? Because such is its nature: it is not t
+[141/595] ^7-81,^7-82,^7-83,^7-84  (4 blk, 1142 src, 4616 payload) … 19.9s  Why is that? It is as follows:
+[142/595] ^7-85,^7-86  (2 blk, 905 src, 4252 payload) … 18.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[143/595] ^7-87  (1 blk, 903 src, 4022 payload) … 13.7s  Śāriputra, suppose this Jambudvīpa were entirely fil
+[144/595] ^7-88  (1 blk, 626 src, 3851 payload) … 9.2s  Śāriputra, let alone this Jambudvīpa being entirely 
+[145/595] ^7-89  (1 blk, 691 src, 3217 payload) … 9.3s  Śāriputra, let alone a great trichiliocosm world sys
+[146/595] ^7-90,^7-91  (2 blk, 1082 src, 4008 payload) … 18.9s  Śāriputra, suppose as many world systems in the sout
+[147/595] ^7-92,^7-93  (2 blk, 1085 src, 3707 payload) … 9.8s  Śāriputra, suppose as many world systems in the nort
+[148/595] ^7-94,^7-95  (2 blk, 1090 src, 3705 payload) … 16.3s  Śāriputra, suppose as many world systems in the sout
+[149/595] ^7-96,^7-97  (2 blk, 1087 src, 3710 payload) … 13.9s  Śāriputra, suppose as many world systems in the nort
+[150/595] ^7-98  (1 blk, 539 src, 2975 payload) … 7.8s  Śāriputra, suppose that as many world systems in the
+[151/595] ^7-99  (1 blk, 808 src, 3237 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.3s  Then the Venerable Śāriputra addressed the Blessed O
+[152/595] ^7-100  (1 blk, 502 src, 3281 payload) … 6.4s  “Śāriputra, what do you think? Is the wisdom of a bo
+[153/595] ^7-101  (1 blk, 702 src, 2996 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.5s  The Blessed One said:
+[154/595] ^7-102  (1 blk, 1158 src, 3818 payload) … 17.1s  “Śāriputra, what do you think? Do all the śrāvakas a
+[155/595] ^7-103  (1 blk, 729 src, 4230 payload) … 7.1s  Śāriputra, it is like this: for example, a species o
+[156/595] ^7-104  (1 blk, 619 src, 3302 payload) … 5.1s  Fascicle Four
+[157/595] ^7-105  (1 blk, 693 src, 3183 payload) … 9.7s  When he had spoken those words, the venerable Śāripu
+[158/595] ^7-106  (1 blk, 569 src, 3198 payload) … 7.3s  When he had spoken those words, the Venerable Śāripu
+[159/595] ^7-107  (1 blk, 1069 src, 3430 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.7s  Why is that? Śāriputra, it is because it is by relyi
+[160/595] ^7-108  (1 blk, 1568 src, 2656 payload) … long block, 2 parts … 27.9s  Śāriputra, many such virtuous qualities as these wil
+[161/595] ^7-109,^7-110,^7-111  (3 blk, 640 src, 1922 payload) … 11.0s  Stream-enterers are born in the world.
+[162/595] ^7-112  (1 blk, 1210 src, 3680 payload) … 18.7s  Why is that? Because the gift of a bodhisattva mahās
+[163/595] ^7-113  (1 blk, 572 src, 1660 payload) … 6.7s  When he had spoken those words, the Venerable Śāripu
+[164/595] ^7-114  (1 blk, 664 src, 3199 payload) … 7.4s  Furthermore, Śāriputra, if a bodhisattva mahāsattva 
+[165/595] ^7-115  (1 blk, 1132 src, 4181 payload) … 13.4s  If one applies oneself to the emptiness of the eye c
+[166/595] ^7-116,^7-117  (2 blk, 1000 src, 2282 payload) … 8.3s  If one applies oneself to the emptiness of suffering
+[167/595] ^7-118,^7-119  (2 blk, 925 src, 4212 payload) … 10.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[168/595] ^7-120,^7-121  (2 blk, 871 src, 4652 payload) … 8.6s  One does not correctly perceive form as having the n
+[169/595] ^7-122,^7-123  (2 blk, 945 src, 4289 payload) … 10.1s  Furthermore, Śāriputra, a bodhisattva mahāsattva doe
+[170/595] ^7-124,^7-125  (2 blk, 1119 src, 4429 payload) … 14.9s  Why is that?
+[171/595] ^7-126,^7-127  (2 blk, 899 src, 4016 payload) … 11.6s  Why is that? Śāriputra, emptiness is neither produce
+[172/595] ^7-128,^7-129  (2 blk, 1107 src, 4596 payload) … 16.9s  Ignorance is without arising.
+[173/595] ^7-130,^7-131  (2 blk, 891 src, 3224 payload) … 6.3s  Śāriputra, when a bodhisattva mahāsattva practices t
+[174/595] ^7-132  (1 blk, 1244 src, 4384 payload) … 12.9s  One does not correctly perceive form as being "dilig
+[175/595] ^7-133  (1 blk, 1365 src, 2453 payload) … 24.0s  One does not correctly perceive [the Bodhisattva] as
+[176/595] ^7-134  (1 blk, 639 src, 1727 payload) … 8.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[177/595] ^7-135  (1 blk, 818 src, 3292 payload) … 10.8s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[178/595] ^7-136,^7-137  (2 blk, 939 src, 4158 payload) … 10.8s  One does not join feeling (*vedanā*) with the prior 
+[179/595] ^7-138,^7-139  (2 blk, 941 src, 4423 payload) … 20.0s  One does not associate *saṃskāras* with the prior li
+[180/595] ^7-140,^7-141  (2 blk, 1144 src, 4598 payload) … 18.2s  Up to and including omniscience (*sarvākārajñatā*), 
+[181/595] ^7-142  (1 blk, 775 src, 4415 payload) … 18.1s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[182/595] ^7-143  (1 blk, 671 src, 3458 payload) … 7.6s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[183/595] ^7-144  (1 blk, 1355 src, 3826 payload) … 18.1s  One does not apply the eye to omniscience (*sarvākār
+[184/595] ^7-145  (1 blk, 1006 src, 2094 payload) … 15.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[185/595] ^7-146,^7-147  (2 blk, 890 src, 4204 payload) … 25.6s  One does not apply the applications of mindfulness (
+[186/595] ^7-148  (1 blk, 830 src, 3933 payload) … 11.6s  One does not apply the knowledge of all aspects (*sa
+[187/595] ^7-149  (1 blk, 911 src, 3902 payload) … 9.2s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[188/595] ^8-1,^8-2  (2 blk, 840 src, 3993 payload) … 11.8s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[189/595] ^8-3,^8-4  (2 blk, 845 src, 4522 payload) … 17.3s  One does not associate perception (*saṃjñā*) with th
+[190/595] ^8-5,^8-6,^8-7,^8-8  (4 blk, 1182 src, 4938 payload) … 18.7s  One does not associate consciousness with the notion
+[191/595] ^8-9,^8-10,^8-11  (3 blk, 944 src, 4440 payload) … 14.3s  One does not associate *saṃskāras* with the notion t
+[192/595] ^8-12,^8-13  (2 blk, 1059 src, 4121 payload) … 12.4s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[193/595] ^8-14  (1 blk, 137 src, 2437 payload) … 2.0s  One does not practice the perfection of wisdom for t
+[194/595] ^8-15  (1 blk, 1233 src, 3908 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.4s  One does not practice the *prajñāpāramitā* for the s
+[195/595] ^8-16,^8-17,^8-18  (3 blk, 1179 src, 2461 payload) … 14.6s  One does not practice the perfection of wisdom for t
+[196/595] ^8-19,^8-20  (2 blk, 843 src, 4115 payload) … 10.7s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[197/595] ^8-21,^8-22  (2 blk, 796 src, 4019 payload) … 5.5s  Śāriputra, likewise, a bodhisattva mahāsattva does n
+[198/595] ^8-23,^8-24  (2 blk, 816 src, 3926 payload) … 8.2s  Śāriputra, in the same way, a bodhisattva mahāsattva
+[199/595] ^8-25,^8-26  (2 blk, 807 src, 3952 payload) … 7.8s  Śāriputra, likewise, a bodhisattva mahāsattva does n
+[200/595] ^8-27,^8-28  (2 blk, 808 src, 3917 payload) … 5.6s  Śāriputra, likewise, a bodhisattva mahāsattva does n
+[201/595] ^8-29  (1 blk, 424 src, 3347 payload) … 14.9s  “Śāriputra, it should be said that a bodhisattva mah
+[202/595] ^8-30  (1 blk, 960 src, 3949 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+73.0s  Śāriputra, in as many world systems in the eastern d
+[203/595] ^8-31  (1 blk, 951 src, 4202 payload) … 10.2s  Śāriputra, as many Buddhas, Blessed Ones, as there a
+[204/595] ^8-32  (1 blk, 960 src, 4244 payload) … 16.2s  Śāriputra, as many Buddhas, Blessed Ones, as there a
+[205/595] ^8-33  (1 blk, 966 src, 4275 payload) … 8.3s  Śāriputra, in as many world systems in the northern 
+[206/595] ^8-34  (1 blk, 602 src, 3869 payload) … 8.7s  Śāriputra, in as many world systems in the northeast
+[207/595] ^8-35  (1 blk, 604 src, 3009 payload) … 4.1s  Śāriputra, in as many world systems in the southeast
+[208/595] ^8-36  (1 blk, 597 src, 3004 payload) … 9.0s  Śāriputra, in as many world systems as there are gra
+[209/595] ^8-37,^8-38  (2 blk, 1196 src, 3758 payload) … 11.3s  Śāriputra, in as many world systems as there are gra
+[210/595] ^8-39,^8-40  (2 blk, 1141 src, 3720 payload) … 8.8s  Śāriputra, in as many world systems in the upward di
+[211/595] ^8-41,^8-42,^8-43  (3 blk, 932 src, 4677 payload) … 8.6s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[212/595] ^8-44  (1 blk, 604 src, 3811 payload) … 5.1s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[213/595] ^8-45  (1 blk, 2039 src, 5527 payload) … long block, 2 parts … 23.4s  Furthermore, Śāriputra, when a bodhisattva mahāsattv
+[214/595] ^8-46,^8-47,^8-48  (3 blk, 1056 src, 2338 payload) … 11.5s  Why is that? Śāriputra, this is the sublime yoga of 
+[215/595] ^8-49  (1 blk, 703 src, 4289 payload) … 7.6s  Śāriputra, a bodhisattva mahāsattva who exerts thems
+[216/595] ^8-50  (1 blk, 851 src, 3878 payload) … 6.7s  Why is that?
+[217/595] ^8-51  (1 blk, 354 src, 3296 payload) … 6.3s  Śāriputra, a bodhisattva mahāsattva who practices th
+[218/595] ^9-1  (1 blk, 633 src, 2607 payload) … 10.0s  When he had spoken those words, the Venerable Śāripu
+[219/595] ^10-1  (1 blk, 1022 src, 4494 payload) … 8.6s  “Śāriputra, in that regard, any bodhisattva mahāsatt
+[220/595] ^11-1  (1 blk, 815 src, 4101 payload) … 17.4s  Śāriputra, in that regard, any bodhisattva mahāsattv
+[221/595] ^12-1  (1 blk, 290 src, 3215 payload) … 2.5s  “Śāriputra, when a bodhisattva mahāsattva practices 
+[222/595] ^13-1  (1 blk, 782 src, 4430 payload) … 5.9s  Fascicle Five
+[223/595] ^14-1  (1 blk, 749 src, 4357 payload) … 8.6s  Śāriputra, there are bodhisattva mahāsattvas who gen
+[224/595] ^15-1  (1 blk, 968 src, 3782 payload) … 12.9s  Śāriputra, there are bodhisattva mahāsattvas hindere
+[225/595] ^16-1  (1 blk, 1489 src, 4754 payload) … 10.5s  Śāriputra, there are bodhisattva mahāsattvas who hav
+[226/595] ^17-1  (1 blk, 457 src, 1545 payload) … 7.0s  Śāriputra, there are bodhisattva mahāsattvas who, ha
+[227/595] ^18-1,^18-2  (2 blk, 1188 src, 3589 payload) … 10.6s  Śāriputra, there are bodhisattva mahāsattvas who ent
+[228/595] ^19-1  (1 blk, 370 src, 2726 payload) … 12.1s  Śāriputra, there are bodhisattva mahāsattvas who, fr
+[229/595] ^20-1  (1 blk, 665 src, 3895 payload) … 9.7s  Śāriputra, there are bodhisattva mahāsattvas who, fr
+[230/595] ^21-1,^21-2,^21-3  (3 blk, 1087 src, 4790 payload) … 14.9s  Śāriputra, there are bodhisattva mahāsattvas who, by
+[231/595] ^21-4  (1 blk, 777 src, 3402 payload) … 8.7s  “Śāriputra, there are bodhisattva mahāsattvas who, b
+[232/595] ^21-5,^21-6  (2 blk, 1098 src, 4164 payload) … 17.1s  Śāriputra, there are bodhisattva mahāsattvas who, pr
+[233/595] ^21-7,^21-8  (2 blk, 621 src, 4426 payload) … 9.5s  Śāriputra, there are bodhisattva mahāsattvas who, ha
+[234/595] ^21-9  (1 blk, 1420 src, 4989 payload) … 18.3s  Śāriputra, there are bodhisattva mahāsattvas who, ab
+[235/595] ^21-10,^21-11  (2 blk, 624 src, 1906 payload) … 9.5s  Śāriputra, those bodhisattva mahāsattvas who accompl
+[236/595] ^21-12,^21-13  (2 blk, 928 src, 3840 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.7s  Śāriputra, when those bodhisattva mahāsattvas practi
+[237/595] ^21-14  (1 blk, 1229 src, 4438 payload) … 18.8s  Śāriputra, there are bodhisattva mahāsattvas who, fr
+[238/595] ^21-15  (1 blk, 1166 src, 2254 payload) … 12.2s  Śāriputra, those bodhisattva mahāsattvas practicing 
+[239/595] ^21-16,^21-17,^21-18  (3 blk, 1086 src, 2368 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.3s  Śāriputra, in that way, those bodhisattva mahāsattva
+[240/595] ^21-19,^21-20  (2 blk, 1117 src, 4954 payload) … 15.0s  Śāriputra, those bodhisattva mahāsattvas who have at
+[241/595] ^21-21,^21-22,^21-23  (3 blk, 818 src, 2739 payload) … 6.8s  Śāriputra, you should know that those bodhisattva ma
+[242/595] ^21-24,^21-25  (2 blk, 961 src, 4132 payload) … 6.7s  ! marker split failed; retrying 2 blocks singly
+    ^21-24 … 7.5s  When he had spoken thus, the Venerable Śāriputra add
+    ^21-25 … 4.0s  Śāriputra, when a bodhisattva mahāsattva practices t
+[243/595] ^21-26,^21-27,^21-28  (3 blk, 1193 src, 4719 payload) … 10.7s  Śāriputra, when a bodhisattva mahāsattva practices t
+[244/595] ^21-29  (1 blk, 403 src, 3327 payload) … 7.4s  Śāriputra, there are bodhisattva mahāsattvas who, wh
+[245/595] ^21-30  (1 blk, 911 src, 3843 payload) … 6.7s  Śāriputra asked:
+[246/595] ^21-31  (1 blk, 2174 src, 5356 payload) … long block, 2 parts … 33.9s  He asked:
+[247/595] ^21-32  (1 blk, 416 src, 1504 payload) … 6.0s  “Śāriputra, there are bodhisattva mahāsattvas who, a
+[248/595] ^21-33  (1 blk, 941 src, 2967 payload) … 13.8s  Then the Venerable Śāriputra addressed the Blessed O
+[249/595] ^21-34,^21-35  (2 blk, 846 src, 4228 payload) … 8.0s  A bodhisattva mahāsattva endowed with such primordia
+[250/595] ^21-36,^21-37  (2 blk, 902 src, 4346 payload) … 11.3s  They cultivate the right abandonments (*samyakprahāṇ
+[251/595] ^21-38  (1 blk, 915 src, 4271 payload) … 6.4s  Śāriputra asked:
+[252/595] ^21-39  (1 blk, 1468 src, 4501 payload) … 10.8s  Śāriputra asked:
+[253/595] ^21-40  (1 blk, 745 src, 1833 payload) … 9.4s  The bodhisattva thoroughly understands the divine ey
+[254/595] ^21-41  (1 blk, 1048 src, 3877 payload) … 10.9s  Śāriputra, the divine eye of a bodhisattva mahāsattv
+[255/595] ^21-42  (1 blk, 1680 src, 5164 payload) … long block, 2 parts … 15.6s  With those very same utterly pure divine eyes, they 
+[256/595] ^21-43,^21-44  (2 blk, 963 src, 2245 payload) … 8.3s  Śāriputra asked:
+[257/595] ^21-45,^21-46  (2 blk, 1154 src, 4547 payload) … 12.4s  This person dwells in emptiness (*śūnyatā*). The fiv
+[258/595] ^21-47,^21-48  (2 blk, 625 src, 2695 payload) … 13.9s  This individual dwells in the wishless (*apraṇihita*
+[259/595] ^21-49  (1 blk, 1556 src, 5061 payload) … long block, 2 parts … 13.8s  Furthermore, Śāriputra, a bodhisattva mahāsattva und
+[260/595] ^21-50  (1 blk, 2723 src, 3811 payload) … long block, 3 parts … 19.8s  Furthermore, Śāriputra, a bodhisattva mahāsattva und
+[261/595] ^21-51,^21-52  (2 blk, 1162 src, 2444 payload) … 15.1s  Śāriputra addressed the Buddha:
+[262/595] ^21-53  (1 blk, 480 src, 2410 payload) … 10.4s  Śāriputra, those who say that all virtuous qualities
+[263/595] ^21-54  (1 blk, 1421 src, 4476 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.9s  Śāriputra, a bodhisattva mahāsattva who practices th
+[264/595] ^21-55  (1 blk, 570 src, 1658 payload) … 7.5s  With the divine ear element, which is completely pur
+[265/595] ^21-56  (1 blk, 2473 src, 5013 payload) … long block, 3 parts … 37.8s  Fascicle Six
+[266/595] ^21-57  (1 blk, 615 src, 1703 payload) … 13.4s  There is also no conceit arising from that knowledge
+[267/595] ^21-58  (1 blk, 1620 src, 4197 payload) … long block, 2 parts … 15.5s  Through the superknowledge of recollecting former ab
+[268/595] ^21-59  (1 blk, 1629 src, 2717 payload) … long block, 2 parts … 18.0s  With the divine eye, which is completely pure and tr
+[269/595] ^21-60  (1 blk, 982 src, 2070 payload) … 8.0s  They realize the primordial wisdom of the superknowl
+[270/595] ^21-61  (1 blk, 263 src, 3790 payload) … 2.6s  Śāriputra, when a bodhisattva mahāsattva practices t
+[271/595] ^21-62  (1 blk, 1756 src, 3525 payload) … long block, 2 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+116.4s  Śāriputra, when a bodhisattva mahāsattva practices t
+[272/595] ^21-63,^21-64  (2 blk, 1166 src, 2448 payload) … 11.0s  In that regard, generosity is designated in dependen
+[273/595] ^21-65,^21-66  (2 blk, 848 src, 3667 payload) … 9.6s  Śāriputra, in this regard, when a bodhisattva mahāsa
+[274/595] ^21-67  (1 blk, 479 src, 3513 payload) … 5.6s  In whatever birth they are born, in each and every o
+[275/595] ^21-68  (1 blk, 1355 src, 4786 payload) … 10.9s  When this *Prajñāpāramitā* was being taught, three h
+[276/595] ^21-69,^21-70  (2 blk, 751 src, 2033 payload) … 6.1s  Then, through the power of the Buddha, at that time 
+[277/595] ^21-71  (1 blk, 1098 src, 4056 payload) … 9.8s  Then, from within the circle of the Blessed One Śāky
+[278/595] ^21-72  (1 blk, 1135 src, 4613 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.6s  Then the Venerable Śāriputra, the Venerable Mahāmaud
+[279/595] ^21-73,^21-74  (2 blk, 982 src, 4477 payload) … 17.9s  Blessed One, the bodhisattva mahāsattvas who practic
+[280/595] ^21-75,^21-76,^21-77  (3 blk, 902 src, 4431 payload) … 10.6s  They have exerted an effort that is equal to the une
+[281/595] ^21-78,^21-79  (2 blk, 912 src, 4345 payload) … 10.4s  Blessed One, by practicing this very perfection of w
+[282/595] ^21-80  (1 blk, 1641 src, 4754 payload) … long block, 2 parts … 25.9s  When he had spoken thus, the Blessed One addressed a
+[283/595] ^21-81,^21-82  (2 blk, 1165 src, 2447 payload) … 11.2s  Stream-enterers, once-returners, non-returners, arha
+[284/595] ^21-83,^21-84  (2 blk, 841 src, 4618 payload) … 8.2s  By relying upon the bodhisattva, all sentient beings
+[285/595] ^21-85,^21-86  (2 blk, 1106 src, 4446 payload) … 14.5s  Then, from the eastern direction up to the zenith, t
+[286/595] ^21-87  (1 blk, 407 src, 3882 payload) … 3.2s  “Blessed One, I too shall go to that Sahā world-syst
+[287/595] ^21-88  (1 blk, 1227 src, 3450 payload) … 15.5s  Then those bodhisattva mahāsattvas, carrying flowers
+[288/595] ^21-89,^21-90  (2 blk, 1006 src, 4795 payload) … 8.9s  Then those bodhisattva mahāsattvas and those deities
+[289/595] ^21-91,^21-92  (2 blk, 1136 src, 4713 payload) … 19.3s  Then the Blessed One, having understood the intentio
+[290/595] ^21-93,^21-94  (2 blk, 821 src, 3790 payload) … 5.7s  Then, at that time, the Blessed One addressed the ve
+[291/595] ^21-95  (1 blk, 732 src, 3603 payload) … 6.3s  "Venerable Śāriputra, whatever the disciples of the 
+[292/595] ^21-96  (1 blk, 626 src, 3354 payload) … 4.0s  Then the Venerable Subhūti addressed the Blessed One
+[293/595] ^21-97  (1 blk, 1023 src, 3384 payload) … 13.6s  Subhūti, these are mere names. Namely: the so-called
+[294/595] ^21-98,^21-99  (2 blk, 1041 src, 4804 payload) … 10.5s  Subhūti, it is like this: for example, that which is
+[295/595] ^21-100  (1 blk, 1418 src, 4231 payload) … 13.1s  “Subhūti, what is called ‘the eye’ is a mere designa
+[296/595] ^21-101  (1 blk, 1414 src, 2502 payload) … 11.4s  “Subhūti, what is called ‘form’ is a mere designatio
+[297/595] ^21-102,^21-103  (2 blk, 274 src, 1556 payload) … 4.3s  Subhūti, what are called the eye constituent (*cakṣu
+[298/595] ^21-104  (1 blk, 1317 src, 3313 payload) … 9.7s  Subhūti, what are called the ear element, the sound 
+[299/595] ^21-105,^21-106,^21-107  (3 blk, 1110 src, 2392 payload) … 9.7s  Subhūti, in the same way, that which is called “the 
+[300/595] ^21-108,^21-109,^21-110  (3 blk, 1093 src, 4391 payload) … 6.3s  Subhūti, it is like this: for example, all those thi
+[301/595] ^21-111  (1 blk, 529 src, 3573 payload) … 8.1s  Subhūti, in the same way, all these things called “t
+[302/595] ^22-1  (1 blk, 2123 src, 5461 payload) … long block, 2 parts … 18.0s  Subhūti, when a bodhisattva mahāsattva practices the
+[303/595] ^22-2,^22-3  (2 blk, 1138 src, 2420 payload) … 17.1s  One does not correctly perceive feeling as permanent
+[304/595] ^22-4  (1 blk, 1091 src, 4606 payload) … 11.8s  One does not correctly perceive perception as perman
+[305/595] ^22-5,^22-6  (2 blk, 1120 src, 2402 payload) … 19.7s  One does not correctly perceive conditioned phenomen
+[306/595] ^22-7,^22-8  (2 blk, 1110 src, 4552 payload) … 9.6s  One does not correctly perceive consciousness as per
+[307/595] ^22-9  (1 blk, 4304 src, 7867 payload) … long block, 4 parts … 47.1s  Fascicle Seven
+[308/595] ^22-10  (1 blk, 579 src, 1667 payload) … 13.1s  One does not correctly perceive the eye element as b
+[309/595] ^22-11  (1 blk, 3065 src, 5375 payload) … long block, 3 parts …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+92.6s  Likewise, one does not correctly perceive the ear el
+[310/595] ^22-12  (1 blk, 1544 src, 2632 payload) … long block, 2 parts … 16.4s  The nose element,
+[311/595] ^22-13  (1 blk, 1100 src, 2188 payload) … 8.1s  One does not correctly perceive the tongue element, 
+[312/595] ^22-14  (1 blk, 1037 src, 4578 payload) … 8.2s  One does not correctly perceive the tongue element, 
+[313/595] ^22-15  (1 blk, 1303 src, 4712 payload) … 10.0s  One does not correctly perceive the body element (*k
+[314/595] ^22-16  (1 blk, 1127 src, 2215 payload) … 14.5s  One does not correctly perceive the body element, th
+[315/595] ^22-17  (1 blk, 2414 src, 6031 payload) … long block, 3 parts … 34.9s  One does not correctly perceive the mind element (*m
+[316/595] ^22-18  (1 blk, 218 src, 1306 payload) … 3.8s  The eye,
+[317/595] ^22-19  (1 blk, 1412 src, 3015 payload) … 21.7s  Likewise, they do not correctly perceive it as "plea
+[318/595] ^22-20  (1 blk, 1614 src, 2702 payload) … long block, 2 parts … 17.2s  One does not correctly perceive as permanent or impe
+[319/595] ^22-21  (1 blk, 556 src, 1644 payload) … 5.7s  The nose,
+[320/595] ^22-22  (1 blk, 1067 src, 3367 payload) … 15.9s  They do not correctly perceive it as being "with asp
+[321/595] ^22-23  (1 blk, 1623 src, 4957 payload) … long block, 2 parts … 16.5s  The tongue;
+[322/595] ^22-24  (1 blk, 1074 src, 2162 payload) … 14.3s  The body,
+[323/595] ^22-25  (1 blk, 567 src, 3862 payload) … 4.7s  They do not correctly perceive it as being "with out
+[324/595] ^22-26  (1 blk, 1677 src, 4075 payload) … long block, 2 parts … 14.6s  The mind,
+[325/595] ^23-1  (1 blk, 1406 src, 2494 payload) … 16.3s  Why is that? It is because when a bodhisattva mahāsa
+[326/595] ^24-1  (1 blk, 436 src, 1524 payload) … 6.6s  Why is that? Because a bodhisattva mahāsattva who pr
+[327/595] ^24-2  (1 blk, 2286 src, 4400 payload) … long block, 2 parts … 22.9s  By understanding that phenomena are designated throu
+[328/595] ^24-3  (1 blk, 820 src, 1908 payload) … 14.0s  They have no attachment to the perfection of generos
+[329/595] ^24-4  (1 blk, 923 src, 3936 payload) … 6.3s  The emptiness of the great,
+[330/595] ^24-5,^24-6  (2 blk, 689 src, 4241 payload) … 8.0s  Subhūti, in that way, when a bodhisattva mahāsattva 
+[331/595] ^24-7  (1 blk, 782 src, 3571 payload) … 8.5s  Subhūti, a bodhisattva mahāsattva who practices in t
+[332/595] ^24-8  (1 blk, 1328 src, 4761 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^24-8: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; 3 parts … 40.9s  Subhūti, regarding that which is called a "bodhisatt
+[333/595] ^24-9  (1 blk, 1221 src, 2309 payload) … 14.1s  The Blessed One said:
+[334/595] ^24-10  (1 blk, 1220 src, 2308 payload) … 16.0s  The Blessed One said:
+[335/595] ^24-11  (1 blk, 1041 src, 2129 payload) … 11.5s  The Blessed One said:
+[336/595] ^24-12  (1 blk, 568 src, 3996 payload) … 11.9s  “Subhūti, what do you think? Is the body, the tangib
+[337/595] ^24-13  (1 blk, 817 src, 3247 payload) … 13.9s  The Blessed One said:
+[338/595] ^24-14  (1 blk, 571 src, 3724 payload) … 4.4s  "Do you think that a bodhisattva is one who lacks th
+[339/595] ^24-15  (1 blk, 810 src, 3311 payload) … 12.5s  The Blessed One said:
+[340/595] ^24-16  (1 blk, 1586 src, 4631 payload) … long block, 2 parts … 20.3s  "Do you think that the bodhisattva exists within nam
+[341/595] ^24-17  (1 blk, 297 src, 1385 payload) … 9.3s  “Subhūti, what do you think? Is aging and death the 
+[342/595] ^24-18  (1 blk, 904 src, 2792 payload) … 7.4s  The Blessed One said:
+[343/595] ^24-19  (1 blk, 1135 src, 4272 payload) … 10.0s  “Subhūti, what do you think? Is that which is the su
+[344/595] ^24-20  (1 blk, 1161 src, 2249 payload) … 14.5s  The Blessed One said:
+[345/595] ^24-21  (1 blk, 1684 src, 2772 payload) … long block, 2 parts … 17.2s  The Blessed One said:
+[346/595] ^24-22,^24-23  (2 blk, 732 src, 2014 payload) … 18.5s  Do you think that the *bodhisattva* is something oth
+[347/595] ^24-24  (1 blk, 737 src, 3681 payload) … 17.0s  The Blessed One said:
+[348/595] ^24-25  (1 blk, 1043 src, 3845 payload) … 7.0s  The Blessed One said:
+[349/595] ^24-26  (1 blk, 465 src, 3887 payload) … 8.4s  The Blessed One said:
+[350/595] ^24-27  (1 blk, 939 src, 3146 payload) … 15.9s  The Blessed One said:
+[351/595] ^24-28  (1 blk, 546 src, 3922 payload) … 6.2s  The Blessed One said:
+[352/595] ^24-29  (1 blk, 2498 src, 4805 payload) … long block, 3 parts … 38.4s  The Blessed One said:
+[353/595] ^24-30  (1 blk, 3584 src, 4672 payload) … long block, 4 parts … 48.5s  Fascicle Eight
+[354/595] ^24-31,^24-32,^24-33  (3 blk, 498 src, 1780 payload) … 8.1s  The Blessed One said:
+[355/595] ^24-34  (1 blk, 2108 src, 4428 payload) … long block, 2 parts … 25.3s  The Blessed One said:
+[356/595] ^24-35  (1 blk, 3888 src, 4976 payload) … long block, 4 parts …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^24-35: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions\nIt is '); retrying in 2s
+refused; 7 parts …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+187.8s  The Blessed One said:
+[357/595] ^24-36  (1 blk, 775 src, 1863 payload) … 12.9s  Feeling, perception, and mental formations are also 
+[358/595] ^24-37  (1 blk, 2258 src, 5154 payload) … long block, 2 parts …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^24-37: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; 4 parts … 87.4s  Subhūti, in that way, when a bodhisattva mahāsattva 
+[359/595] ^24-38  (1 blk, 284 src, 1372 payload) … 7.6s  “Subhūti, as for your statement, ‘I do not truly per
+[360/595] ^24-39  (1 blk, 1623 src, 3368 payload) … long block, 2 parts … 21.8s  Subhūti, the realm of form does not correctly percei
+[361/595] ^24-40,^24-41,^24-42,^24-43,^24-44  (5 blk, 1047 src, 2329 payload) … 15.6s  Subhūti, the conditioned realm (*saṃskṛtadhātu*) doe
+[362/595] ^24-45,^24-46  (2 blk, 772 src, 4039 payload) … 11.5s  One does not truly perceive the ear.
+[363/595] ^24-47,^24-48  (2 blk, 1125 src, 4277 payload) … 13.4s  One does not truly perceive attachment.
+[364/595] ^24-49,^24-50,^24-51  (3 blk, 1149 src, 4894 payload) … 25.3s  Subhūti asked:
+[365/595] ^24-52,^24-53  (2 blk, 704 src, 3837 payload) … 14.7s  Then the venerable Subhūti addressed the Blessed One
+[366/595] ^24-54  (1 blk, 720 src, 3430 payload) … 4.6s  "Bhagavān, a bodhisattva mahāsattva who wishes to th
+[367/595] ^24-55  (1 blk, 602 src, 3180 payload) … 5.4s  "Bhagavān, a bodhisattva mahāsattva who wishes to th
+[368/595] ^24-56  (1 blk, 935 src, 3303 payload) … 8.1s  "Bhagavān, a bodhisattva mahāsattva who wishes to th
+[369/595] ^24-57,^24-58  (2 blk, 1112 src, 4339 payload) … 11.5s  Blessed One, a bodhisattva mahāsattva who wishes to 
+[370/595] ^24-59  (1 blk, 903 src, 4474 payload) … 5.4s  Blessed One, a bodhisattva mahāsattva who wishes to 
+[371/595] ^24-60  (1 blk, 655 src, 3642 payload) … 8.8s  A bodhisattva mahāsattva who wishes to bring to full
+[372/595] ^24-61  (1 blk, 1517 src, 4040 payload) … long block, 2 parts … 23.8s  The samādhi of the lion’s playful sport,
+[373/595] ^24-62,^24-63,^24-64,^24-65  (4 blk, 1155 src, 2437 payload) … 12.7s  Furthermore, Blessed One, a bodhisattva mahāsattva w
+[374/595] ^24-66,^24-67  (2 blk, 296 src, 3819 payload) … 9.3s  Śāriputra said:
+[375/595] ^24-68  (1 blk, 977 src, 3739 payload) … 17.4s  Śāriputra asked:
+[376/595] ^24-69  (1 blk, 734 src, 4211 payload) … 10.6s  "One should abandon form in this way"; "by this, for
+[377/595] ^24-70  (1 blk, 1230 src, 4131 payload) … 8.3s  "Cessation is to be realized in this way."
+[378/595] ^24-71  (1 blk, 254 src, 1342 payload) … 6.0s  Venerable Śāriputra, if, when a bodhisattva mahāsatt
+[379/595] ^24-72  (1 blk, 3359 src, 5065 payload) … long block, 3 parts … 39.4s  Śāriputra said:
+[380/595] ^24-73  (1 blk, 1034 src, 2122 payload) … 8.6s  Furthermore, Venerable Śāriputra, a bodhisattva mahā
+[381/595] ^24-74,^24-75  (2 blk, 711 src, 4471 payload) … 6.9s  ! marker split failed; retrying 2 blocks singly
+    ^24-74 … 5.4s  Fascicle Nine
+    ^24-75 … 1.5s  Why is that? It is because this mind is not a [subst
+[382/595] ^24-76,^24-77  (2 blk, 922 src, 3954 payload) … 7.7s  Śāriputra said:
+[383/595] ^24-78  (1 blk, 465 src, 3956 payload) … 4.4s  Subhūti said:
+[384/595] ^24-79  (1 blk, 1510 src, 4298 payload) … long block, 2 parts … 17.9s  Śāriputra said:
+[385/595] ^24-80,^24-81  (2 blk, 970 src, 2252 payload) … 8.5s  Subhūti said:
+[386/595] ^24-82  (1 blk, 338 src, 3655 payload) … 4.1s  Venerable Subhūti, in that manner, a bodhisattva mah
+[387/595] ^24-83  (1 blk, 1016 src, 4091 payload) … 9.0s  Venerable Subhūti, those who wish to train in the le
+[388/595] ^24-84,^24-85  (2 blk, 1039 src, 4545 payload) … 8.6s  Then the Venerable Subhūti addressed the Blessed One
+[389/595] ^24-86  (1 blk, 868 src, 4375 payload) … 11.6s  “Blessed One, I do not know, do not perceive, and do
+[390/595] ^24-87  (1 blk, 970 src, 4533 payload) … 13.7s  “Bhagavān, I do not perceive, nor do I correctly per
+[391/595] ^24-88  (1 blk, 637 src, 3980 payload) … 4.2s  “Blessed One, I do not perceive, nor do I correctly 
+[392/595] ^24-89,^24-90  (2 blk, 839 src, 3632 payload) … 7.1s  “Blessed One, I do not perceive, nor do I correctly 
+[393/595] ^24-91  (1 blk, 1409 src, 4419 payload) … 10.9s  “Blessed One, I do not perceive, nor do I correctly 
+[394/595] ^24-92,^24-93  (2 blk, 917 src, 2199 payload) … 9.3s  “Blessed One, I do not apprehend and do not correctl
+[395/595] ^24-94  (1 blk, 331 src, 3554 payload) … 7.0s  “Bhagavān, I do not apprehend and do not correctly p
+[396/595] ^24-95  (1 blk, 931 src, 4269 payload) … 11.3s  “Blessed One, I do not perceive, nor do I truly see,
+[397/595] ^24-96  (1 blk, 730 src, 4227 payload) … 13.6s  “Blessed One, I do not perceive, nor do I correctly 
+[398/595] ^24-97  (1 blk, 2510 src, 5306 payload) … long block, 3 parts … 35.1s  "Bhagavān, I do not perceive and do not correctly se
+[399/595] ^24-98,^24-99  (2 blk, 805 src, 2087 payload) … 6.2s  Why is that? Because that name does not exist. Thus,
+[400/595] ^24-100  (1 blk, 1347 src, 4304 payload) … 16.5s  “Bhagavān, this designation of a phenomenon endowed 
+[401/595] ^24-101,^24-102,^24-103  (3 blk, 937 src, 2219 payload) … 10.7s  “Blessed One, I have also perceived this significant
+[402/595] ^24-104,^24-105  (2 blk, 1172 src, 4756 payload) … 11.9s  Furthermore, Blessed One, a bodhisattva mahāsattva p
+[403/595] ^24-106  (1 blk, 426 src, 4055 payload) … 11.3s  One should not abide in the earth element.
+[404/595] ^24-107  (1 blk, 1220 src, 4550 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.3s  Why is that? Blessed One, it is because form is empt
+[405/595] ^24-108  (1 blk, 1080 src, 2168 payload) … 10.1s  "Blessed One, in this way, the eye is empty of the e
+[406/595] ^24-109,^24-110  (2 blk, 1095 src, 4924 payload) … 14.9s  Blessed One, in this way, form is empty of form. Tha
+[407/595] ^24-111  (1 blk, 917 src, 3231 payload) … 11.5s  "Bhagavan, in this way, eye-consciousness is empty o
+[408/595] ^24-112  (1 blk, 937 src, 3938 payload) … 17.3s  "Bhagavān, in this way, eye-contact is empty of eye-
+[409/595] ^24-113  (1 blk, 1393 src, 4273 payload) … 12.9s  "Bhagavān, in this way, feeling conditioned by eye-c
+[410/595] ^24-114,^24-115  (2 blk, 764 src, 2046 payload) … 14.3s  Blessed One, in this way, the earth element is empty
+[411/595] ^24-116  (1 blk, 783 src, 3761 payload) … 11.9s  "Bhagavān, in this way, ignorance is empty of ignora
+[412/595] ^24-117  (1 blk, 604 src, 4246 payload) … 5.8s  Furthermore, Blessed One, a bodhisattva mahāsattva p
+[413/595] ^24-118  (1 blk, 848 src, 3338 payload) … 9.2s  Likewise, one should not dwell upon the right abando
+[414/595] ^24-119  (1 blk, 1008 src, 3902 payload) … 11.9s  Furthermore, Blessed One, a bodhisattva mahāsattva p
+[415/595] ^24-120,^24-121  (2 blk, 1125 src, 4539 payload) … 17.2s  “Blessed One, for that reason, a bodhisattva mahāsat
+[416/595] ^24-122,^24-123  (2 blk, 1159 src, 4896 payload) … 16.3s  Furthermore, Blessed One, when a bodhisattva mahāsat
+[417/595] ^24-124,^24-125  (2 blk, 1130 src, 3723 payload) … 8.6s  One should not dwell on the notion that feeling, per
+[418/595] ^24-126,^24-127  (2 blk, 1136 src, 4912 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.7s  One should not dwell on the thought that feeling, pe
+[419/595] ^24-128,^24-129  (2 blk, 1176 src, 5011 payload) … 11.9s  One should not dwell on the notion that feeling, per
+[420/595] ^24-130,^24-131  (2 blk, 645 src, 3211 payload) … 9.8s  One should not dwell on the thought that feeling, pe
+[421/595] ^24-132,^24-133  (2 blk, 1130 src, 3923 payload) … 16.6s  Blessed One, a bodhisattva mahāsattva practicing the
+[422/595] ^24-134,^24-135,^24-136  (3 blk, 1153 src, 4942 payload) … 20.6s  One should not dwell on the thought that "form is si
+[423/595] ^24-137,^24-138  (2 blk, 1162 src, 3907 payload) … 19.1s  One should not dwell on the thought that "form is wi
+[424/595] ^24-139,^24-140  (2 blk, 1053 src, 4878 payload) … 12.3s  One should not dwell on the thought that “form is se
+[425/595] ^24-141,^24-142  (2 blk, 896 src, 4602 payload) … 17.3s  Furthermore, Blessed One, a bodhisattva mahāsattva p
+[426/595] ^24-143,^24-144  (2 blk, 960 src, 4314 payload) … 10.9s  Likewise, one should not abide in the *dharmadhātu*.
+[427/595] ^24-145,^24-146  (2 blk, 1183 src, 4675 payload) … 26.5s  Likewise, one should not abide in the *bhūtakoṭi* (t
+[428/595] ^24-147,^24-148,^24-149  (3 blk, 991 src, 3871 payload) … 18.7s  Why is that? Blessed One, it is because form is not 
+[429/595] ^24-150,^24-151  (2 blk, 555 src, 4122 payload) … 8.4s  Why is that? Because a bodhisattva mahāsattva who en
+[430/595] ^24-152  (1 blk, 1195 src, 4317 payload) … 20.8s  "Bhagavān, this is the *samādhi-maṇḍala* of the bodh
+[431/595] ^24-153,^24-154,^24-155,^24-156  (4 blk, 1098 src, 4923 payload) … 23.6s  Why is that? Blessed One, it is because omniscience 
+[432/595] ^24-157,^24-158  (2 blk, 1177 src, 4672 payload) … 16.7s  The earth element is a sign.
+[433/595] ^24-159,^24-160  (2 blk, 849 src, 4045 payload) … 18.1s  If the *prajñāpāramitā* were something to be grasped
+[434/595] ^24-161,^24-162  (2 blk, 524 src, 3991 payload) … 6.0s  Why is that? 
+[435/595] ^24-163  (1 blk, 976 src, 4300 payload) … 17.1s  In this way, he does not correctly perceive that cog
+[436/595] ^24-164,^24-165  (2 blk, 666 src, 4374 payload) … 18.4s  The wandering mendicant Mālakīrti gained conviction 
+[437/595] ^24-166  (1 blk, 1461 src, 4248 payload) … 22.7s  Blessed One, because all phenomena are entirely with
+[438/595] ^24-167  (1 blk, 680 src, 1768 payload) … 10.2s  Why is that? Because all phenomena are not phenomena
+[439/595] ^24-168  (1 blk, 529 src, 3105 payload) … 5.1s  Furthermore, Blessed One, when a bodhisattva mahāsat
+[440/595] ^24-169  (1 blk, 1005 src, 3276 payload) … 16.6s  Then the Venerable Śāriputra said to the Venerable S
+[441/595] ^24-170  (1 blk, 754 src, 4134 payload) … 11.7s  Venerable Śāriputra, because of inner emptiness,
+[442/595] ^24-171  (1 blk, 911 src, 3675 payload) … 20.4s  Venerable Śāriputra, inner emptiness (*adhyātma-śūny
+[443/595] ^24-172,^24-173  (2 blk, 926 src, 2208 payload) … 16.0s  Up to the thirty-seven factors of enlightenment, the
+[444/595] ^25-1,^25-2  (2 blk, 1143 src, 4784 payload) … 19.2s  Then the Venerable Śāriputra said this to the Venera
+[445/595] ^25-3,^25-4,^25-5  (3 blk, 1020 src, 3967 payload) … 16.4s  Venerable Śāriputra, even the *bhūtakoṭi* (the limit
+[446/595] ^25-6,^25-7,^25-8,^25-9  (4 blk, 1163 src, 4272 payload) … 8.9s  Venerable Śāriputra, by that enumeration, you should
+[447/595] ^25-10  (1 blk, 387 src, 3100 payload) … 4.2s  Śāriputra asked:
+[448/595] ^26-1,^26-2  (2 blk, 982 src, 4127 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.9s  Why is that? Venerable Śāriputra, it is because all 
+[449/595] ^26-3  (1 blk, 749 src, 4065 payload) … 6.8s  Venerable Śāriputra, when a bodhisattva mahāsattva p
+[450/595] ^26-4  (1 blk, 883 src, 3869 payload) … 7.8s  They do not give rise to a mind of attachment, nor a
+[451/595] ^26-5,^26-6  (2 blk, 895 src, 4166 payload) … 13.5s  Then the Venerable Subhūti addressed the Blessed One
+[452/595] ^26-7,^26-8  (2 blk, 858 src, 4559 payload) … 8.4s  If one engages with form as being either “pleasant” 
+[453/595] ^26-9,^26-10  (2 blk, 845 src, 4312 payload) … 13.9s  If one engages with the notion that form is “peacefu
+[454/595] ^26-11,^26-12  (2 blk, 1164 src, 4674 payload) … 9.8s  Blessed One, if a bodhisattva mahāsattva, while prac
+[455/595] ^26-13  (1 blk, 1191 src, 4810 payload) … 10.2s  Then the Venerable Śāriputra said this to the Venera
+[456/595] ^26-14  (1 blk, 2146 src, 3234 payload) … long block, 2 parts … 25.2s  If, when a bodhisattva mahāsattva practices the *pra
+[457/595] ^26-15  (1 blk, 352 src, 1440 payload) … 7.0s  Venerable Śāriputra, if that bodhisattva mahāsattva 
+[458/595] ^26-16  (1 blk, 1597 src, 3528 payload) … long block, 2 parts … 17.4s  He asked:
+[459/595] ^26-17  (1 blk, 1199 src, 2287 payload) … 10.1s  Why is that? Venerable Śāriputra, it is because that
+[460/595] ^26-18  (1 blk, 576 src, 1664 payload) … 4.6s  Fascicle Eleven
+[461/595] ^26-19  (1 blk, 978 src, 3359 payload) … 8.1s  Śāriputra said:
+[462/595] ^26-20,^26-21  (2 blk, 921 src, 4286 payload) … 17.0s  Why is that? It is because he has realized that all 
+[463/595] ^26-22  (1 blk, 1745 src, 4948 payload) … long block, 2 parts … 19.7s  Śāriputra asked:
+[464/595] ^26-23  (1 blk, 3764 src, 4852 payload) … long block, 4 parts … 35.7s  There is the samādhi called "Fully Grasping the Mudr
+[465/595] ^26-24  (1 blk, 1261 src, 2349 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.2s  There is a samādhi called Endowed with Melodious Sou
+[466/595] ^26-25  (1 blk, 1212 src, 2300 payload) … 14.3s  Venerable Śāriputra, these are the meditative absorp
+[467/595] ^26-26  (1 blk, 958 src, 2046 payload) … 12.2s  Then, through the power of the Buddha, the Venerable
+[468/595] ^26-27  (1 blk, 530 src, 3826 payload) … 3.7s  Śāriputra asked: “Venerable Subhūti, is there a prop
+[469/595] ^26-28  (1 blk, 777 src, 3002 payload) … 12.4s  [Śāriputra] said:
+[470/595] ^26-29,^26-30  (2 blk, 968 src, 4223 payload) … 11.2s  Venerable Śāriputra, by that enumeration, that son o
+[471/595] ^26-31,^26-32  (2 blk, 1117 src, 4880 payload) … 10.5s  Then the Venerable Śāriputra addressed the Blessed O
+[472/595] ^26-33,^26-34  (2 blk, 900 src, 4632 payload) … 7.8s  “Blessed One, when a bodhisattva mahāsattva trains i
+[473/595] ^26-35,^26-36  (2 blk, 858 src, 4333 payload) … 10.2s  Because of utter purity,
+[474/595] ^26-37  (1 blk, 363 src, 3724 payload) … 7.2s  He asked:
+[475/595] ^27-1  (1 blk, 597 src, 3337 payload) … 9.8s  He asked:
+[476/595] ^28-1  (1 blk, 691 src, 4011 payload) … 6.0s  He asked:
+[477/595] ^29-1  (1 blk, 474 src, 3205 payload) … 3.8s  In that regard, childish ordinary beings are intense
+[478/595] ^30-1  (1 blk, 563 src, 2829 payload) … 7.0s  Those who are attached to phenomena conceptualize th
+[479/595] ^31-1,^31-2  (2 blk, 756 src, 3419 payload) … 11.4s  Due to ignorance and the condition of craving, they 
+[480/595] ^32-1,^32-2,^32-3  (3 blk, 1012 src, 4221 payload) … 16.8s  They lack faith.
+[481/595] ^32-4  (1 blk, 1730 src, 5183 payload) … long block, 2 parts … 21.4s  He asked:
+[482/595] ^33-1,^33-2  (2 blk, 1162 src, 2444 payload) … 12.3s  ! marker split failed; retrying 2 blocks singly
+    ^33-1 … 10.1s  [He] asked:
+    ^33-2 … 3.7s  Śāriputra, when a bodhisattva mahāsattva practices t
+[483/595] ^34-1  (1 blk, 358 src, 2097 payload) … 4.1s  Śāriputra asked:
+[484/595] ^35-1  (1 blk, 205 src, 2875 payload) … 2.8s  “Śāriputra, purity is non-arising, non-occurrence, a
+[485/595] ^36-1  (1 blk, 200 src, 3433 payload) … 8.1s  Because of a lack of skill in means, one conceptuali
+[486/595] ^37-1  (1 blk, 229 src, 3414 payload) … 3.2s  One conceptualizes and becomes attached to the eye.
+[487/595] ^38-1  (1 blk, 238 src, 3173 payload) … 8.1s  One conceptualizes and becomes attached to the eye a
+[488/595] ^39-1  (1 blk, 175 src, 3186 payload) … 1.6s  It is to conceptualize and become fixated upon ignor
+[489/595] ^40-1  (1 blk, 217 src, 3145 payload) … 2.4s  To conceptualize and adhere to [the notions of] inne
+[490/595] ^41-1  (1 blk, 134 src, 2937 payload) … 6.6s  Regarding the statement "conceptualizing and being a
+[491/595] ^42-1  (1 blk, 145 src, 2717 payload) … 1.7s  Regarding the statement, “to conceptualize and becom
+[492/595] ^43-1  (1 blk, 202 src, 2716 payload) … 8.0s  To conceptualize and become attached to the meditati
+[493/595] ^44-1  (1 blk, 229 src, 2799 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.4s  To conceptualize and adhere to the ten powers of a *
+[494/595] ^45-1  (1 blk, 368 src, 3214 payload) … 8.4s  Śāriputra, a self is not observed.
+[495/595] ^46-1  (1 blk, 154 src, 3456 payload) … 3.1s  "Śāriputra, 'form is not apprehended,' and so on, up
+[496/595] ^47-1  (1 blk, 175 src, 3301 payload) … 4.1s  “Śāriputra, the eye is not apprehended. Likewise, up
+[497/595] ^48-1  (1 blk, 202 src, 3101 payload) … 10.7s  Śāriputra, the eye, forms, and eye-consciousness are
+[498/595] ^49-1  (1 blk, 186 src, 2732 payload) … 1.9s  Śāriputra, dependent origination is not apprehended.
+[499/595] ^50-1  (1 blk, 174 src, 2796 payload) … 12.3s  One does not perceive the first dhyāna. Up to and in
+[500/595] ^51-1  (1 blk, 118 src, 2791 payload) … 3.6s  The statement "the noble truths are not apprehended"
+[501/595] ^52-1  (1 blk, 158 src, 2635 payload) … 3.9s  "The eight liberations and the nine serial meditativ
+[502/595] ^53-1  (1 blk, 288 src, 2702 payload) … 2.5s  The ten powers are not apprehended.
+[503/595] ^54-1  (1 blk, 1106 src, 3819 payload) … 11.6s  Then the Venerable Subhūti addressed the Blessed One
+[504/595] ^54-2  (1 blk, 288 src, 3647 payload) … 6.4s  “Subhūti, what do you think? Do you think that form 
+[505/595] ^55-1  (1 blk, 438 src, 2188 payload) … 9.7s  The Blessed One said:
+[506/595] ^56-1  (1 blk, 770 src, 3608 payload) … 12.3s  The Blessed One said:
+[507/595] ^56-2  (1 blk, 432 src, 3133 payload) … 10.7s  The Blessed One said:
+[508/595] ^56-3  (1 blk, 936 src, 2983 payload) … 10.7s  The Blessed One said:
+[509/595] ^57-1  (1 blk, 1530 src, 4831 payload) … long block, 2 parts … 17.0s  The Blessed One said:
+[510/595] ^58-1  (1 blk, 251 src, 1339 payload) … 8.2s  The Blessed One said:
+[511/595] ^59-1  (1 blk, 340 src, 2014 payload) … 6.4s  The Blessed One said:
+[512/595] ^60-1  (1 blk, 275 src, 2771 payload) … 11.1s  The Blessed One said:
+[513/595] ^61-1  (1 blk, 253 src, 3460 payload) … 16.6s  The Blessed One said:
+[514/595] ^62-1,^62-2  (2 blk, 938 src, 4407 payload) … 15.6s  ! marker split failed; retrying 2 blocks singly
+    ^62-1 … 3.8s  The Blessed One said:
+    ^62-2 … 7.6s  "Bhagavān, form is not one thing and illusion anothe
+[515/595] ^62-3  (1 blk, 1390 src, 4868 payload) … 7.6s  "Bhagavān, the eye is not one thing, and illusion is
+[516/595] ^62-4  (1 blk, 278 src, 1366 payload) … 3.4s  The Blessed One said:
+[517/595] ^62-5  (1 blk, 1998 src, 3721 payload) … long block, 2 parts … 14.2s  The Blessed One said:
+[518/595] ^62-6,^62-7  (2 blk, 819 src, 2101 payload) … 5.6s  ! marker split failed; retrying 2 blocks singly
+    ^62-6 … 6.7s  He asked:
+    ^62-7 … 4.6s  The Blessed One said:
+[519/595] ^62-8,^62-9  (2 blk, 962 src, 4050 payload) … 8.5s  ! marker split failed; retrying 2 blocks singly
+    ^62-8 … 3.3s  The Blessed One said:
+    ^62-9 … 3.5s  Blessed One, in this way, form is like an illusion.
+[520/595] ^62-10,^62-11  (2 blk, 944 src, 4408 payload) … 6.3s  “Blessed One, if, when this is thus explained, a bod
+[521/595] ^62-12  (1 blk, 962 src, 4433 payload) … 10.1s  Subhūti asked:
+[522/595] ^62-13,^62-14  (2 blk, 1174 src, 4700 payload) … 10.9s  Furthermore, Subhūti, a bodhisattva mahāsattva, with
+[523/595] ^62-15  (1 blk, 1177 src, 3499 payload) … 10.7s  Furthermore, Subhūti, when a bodhisattva mahāsattva 
+[524/595] ^62-16  (1 blk, 747 src, 1835 payload) … 7.5s  Fascicle Twelve
+[525/595] ^62-17,^62-18  (2 blk, 1072 src, 4191 payload) … 9.1s  The eye is not empty because of the emptiness of the
+[526/595] ^62-19  (1 blk, 902 src, 3306 payload) … 8.5s  Eye-consciousness is not empty by virtue of the empt
+[527/595] ^62-20  (1 blk, 926 src, 4045 payload) … 14.7s  It is not that eye-contact is empty because of the e
+[528/595] ^62-21  (1 blk, 908 src, 3953 payload) … 13.8s  It is not that the feeling conditioned by eye-contac
+[529/595] ^62-22  (1 blk, 1203 src, 4342 payload) … 28.6s  It is not that the feeling conditioned by the contac
+[530/595] ^63-1  (1 blk, 859 src, 1947 payload) … 18.2s  Subhūti asked:
+[531/595] ^63-2  (1 blk, 962 src, 4160 payload) … 20.7s  Furthermore, Subhūti, the spiritual friends of a bod
+[532/595] ^63-3  (1 blk, 927 src, 4069 payload) … 15.5s  Furthermore, Subhūti, the spiritual friends of a bod
+[533/595] ^63-4  (1 blk, 957 src, 4195 payload) … 18.6s  Furthermore, Subhūti, the spiritual friends of a bod
+[534/595] ^63-5  (1 blk, 1478 src, 4772 payload) … 16.6s  Furthermore, Subhūti, the spiritual friends of a bod
+[535/595] ^63-6  (1 blk, 1895 src, 2983 payload) … long block, 2 parts … 27.4s  Furthermore, Subhūti, the spiritual friends of a bod
+[536/595] ^63-7  (1 blk, 1479 src, 2567 payload) … 15.0s  Subhūti asked:
+[537/595] ^63-8  (1 blk, 848 src, 1936 payload) … 13.6s  Furthermore, Subhūti, when a bodhisattva mahāsattva 
+[538/595] ^63-9  (1 blk, 2322 src, 5410 payload) … long block, 2 parts … 32.7s  They attend to the eye as "internally empty."
+[539/595] ^63-10  (1 blk, 2405 src, 3493 payload) … long block, 3 parts … 43.7s  They attend to [the phenomena] from mental contact u
+[540/595] ^63-11  (1 blk, 945 src, 2033 payload) … 15.4s  Furthermore, Subhūti, when a bodhisattva mahāsattva 
+[541/595] ^63-12  (1 blk, 978 src, 4239 payload) … 12.8s  Subhūti asked:
+[542/595] ^63-13  (1 blk, 734 src, 3983 payload) … 12.6s  Furthermore, Subhūti, a sinful friend of a bodhisatt
+[543/595] ^63-14,^63-15  (2 blk, 1015 src, 3949 payload) … 12.9s  Furthermore, Subhūti, the wicked Māras may assume th
+[544/595] ^63-16  (1 blk, 1741 src, 5232 payload) … long block, 2 parts … 34.0s  Furthermore, Subhūti, the wicked Māras may assume th
+[545/595] ^63-17,^63-18  (2 blk, 1126 src, 2408 payload) … 25.5s  Furthermore, Subhūti, the wicked Māras may assume th
+[546/595] ^63-19  (1 blk, 773 src, 4349 payload) … 22.1s  Furthermore, Subhūti, the wicked Māras may assume th
+[547/595] ^63-20  (1 blk, 664 src, 3643 payload) … 15.5s  Furthermore, Subhūti, the wicked Māras may assume th
+[548/595] ^63-21  (1 blk, 3434 src, 6101 payload) … long block, 3 parts …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^63-21: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions\nError '); retrying in 2s
+refused; 6 parts … 114.5s  Furthermore, Subhūti, the wicked Māras may assume th
+[549/595] ^63-22,^63-23,^63-24  (3 blk, 748 src, 2030 payload) … 12.3s  In that way, one should recognize the evil companion
+[550/595] ^63-25  (1 blk, 806 src, 3825 payload) … 13.2s  Subhūti, it is like this: for example, the tracks of
+[551/595] ^63-26  (1 blk, 582 src, 3685 payload) … 8.9s  Subhūti, it is like this: for example, the limit of 
+[552/595] ^63-27  (1 blk, 983 src, 3601 payload) … 17.6s  Subhūti, it is like this: for example, in the form o
+[553/595] ^63-28  (1 blk, 1777 src, 5212 payload) … long block, 2 parts … 41.0s  Subhūti, in the same way, for a bodhisattva mahāsatt
+[554/595] ^63-29  (1 blk, 1461 src, 2549 payload) … 21.3s  Fascicle Thirteen
+[555/595] ^63-30  (1 blk, 2340 src, 3428 payload) … long block, 2 parts … 25.5s  Subhūti, it is like this: for example, in the form o
+[556/595] ^63-31  (1 blk, 754 src, 1842 payload) … 13.6s  Subhūti, it is like this: for example, the referent 
+[557/595] ^63-32  (1 blk, 856 src, 3724 payload) … 7.4s  Why is that? Subhūti, the arising of form has no ref
+[558/595] ^63-33  (1 blk, 1197 src, 4257 payload) … 15.5s  Subhūti, regarding the arising of form, there is no 
+[559/595] ^63-34  (1 blk, 347 src, 1435 payload) … 4.1s  Subhūti, it is like this: for example, because of ut
+[560/595] ^63-35  (1 blk, 1088 src, 3042 payload) … 16.8s  Subhūti, it is like this: for example, because they 
+[561/595] ^63-36,^63-37  (2 blk, 930 src, 2212 payload) … 10.2s  Subhūti, it is like this: for example, because a sel
+[562/595] ^63-38  (1 blk, 302 src, 3551 payload) … 13.6s  Subhūti, it is like this: for example, when the fire
+[563/595] ^63-39  (1 blk, 1545 src, 4160 payload) … long block, 2 parts … 14.3s  Subhūti, it is like this: for example, in the ethica
+[564/595] ^63-40,^63-41,^63-42  (3 blk, 1124 src, 2406 payload) … 10.0s  Subhūti, it is like this: for example, the light of 
+[565/595] ^63-43  (1 blk, 865 src, 3993 payload) … 9.2s  Subhūti, it is like this: for example, in the light 
+[566/595] ^63-44  (1 blk, 781 src, 3865 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.0s  He asked:
+[567/595] ^63-45  (1 blk, 1288 src, 4049 payload) … 17.9s  [Subhūti] asked:
+[568/595] ^63-46,^63-47  (2 blk, 994 src, 2276 payload) … 12.3s  He asked:
+[569/595] ^63-48  (1 blk, 378 src, 3526 payload) … 4.7s  [Subhūti] asked:
+[570/595] ^63-49  (1 blk, 1457 src, 4548 payload) … 15.6s  He asked:
+[571/595] ^63-50  (1 blk, 346 src, 1434 payload) … 2.5s  By completely transcending the sphere of nothingness
+[572/595] ^63-51  (1 blk, 1698 src, 3616 payload) … long block, 2 parts … 22.1s  There are nine serial meditative attainments (*anupū
+[573/595] ^63-52,^63-53,^63-54  (3 blk, 982 src, 2264 payload) … 9.6s  Internal emptiness,
+[574/595] ^63-55,^63-56,^63-57  (3 blk, 1055 src, 4893 payload) … 17.9s  ! marker split failed; retrying 3 blocks singly
+    ^63-55 … 4.3s  He asked:
+    ^63-56 … 6.8s  He asked:
+    ^63-57 … 2.3s  He asked:
+[575/595] ^63-58,^63-59  (2 blk, 983 src, 4001 payload) … 16.6s  ! marker split failed; retrying 2 blocks singly
+    ^63-58 … 5.5s  He asked:
+    ^63-59 … 2.7s  Then the Venerable Subhūti addressed the Blessed One
+[576/595] ^63-60,^63-61  (2 blk, 811 src, 4361 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.2s  ! marker split failed; retrying 2 blocks singly
+    ^63-60 … 18.6s  He asked:
+    ^63-61 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (Remote end closed connection without response); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+167.7s  In that regard, a bodhisattva mahāsattva generates a
+[577/595] ^63-62  (1 blk, 1533 src, 4638 payload) … long block, 2 parts … 41.5s  He asked:
+[578/595] ^63-63  (1 blk, 1248 src, 2336 payload) … 17.4s  Furthermore, Subhūti, a bodhisattva mahāsattva shoul
+[579/595] ^63-64,^63-65  (2 blk, 946 src, 2228 payload) … 25.7s  Furthermore, Subhūti, a bodhisattva mahāsattva shoul
+[580/595] ^63-66  (1 blk, 494 src, 3941 payload) … 5.8s  Furthermore, Subhūti, a bodhisattva mahāsattva shoul
+[581/595] ^63-67,^63-68  (2 blk, 1057 src, 4415 payload) … 23.3s  Furthermore, Subhūti, a bodhisattva mahāsattva shoul
+[582/595] ^63-69,^63-70  (2 blk, 1063 src, 3154 payload) … 14.9s  Furthermore, Subhūti, when a bodhisattva mahāsattva 
+[583/595] ^63-71  (1 blk, 289 src, 2933 payload) … 12.4s  Then the Venerable Śāriputra addressed the Blessed O
+[584/595] ^63-72  (1 blk, 947 src, 4279 payload) … 15.6s  Śāriputra addressed the Buddha:
+[585/595] ^63-73  (1 blk, 1894 src, 5245 payload) … long block, 2 parts … 37.1s  Then the Venerable Subhūti said this to the Venerabl
+[586/595] ^63-74,^63-75  (2 blk, 642 src, 1924 payload) … 9.7s  Then the Venerable Subhūti addressed the Blessed One
+[587/595] ^63-76  (1 blk, 899 src, 3469 payload) … 15.0s  Then the Venerable Śāriputra said this to the Venera
+[588/595] ^63-77  (1 blk, 840 src, 3899 payload) … 7.1s  He asked:
+[589/595] ^63-78  (1 blk, 788 src, 3796 payload) … 6.2s  He asked:
+[590/595] ^63-79  (1 blk, 969 src, 3847 payload) … 6.8s  He asked:
+[591/595] ^63-80  (1 blk, 1308 src, 4743 payload) … 11.5s  He said:
+[592/595] ^63-81,^63-82,^63-83  (3 blk, 930 src, 2212 payload) … 10.8s  Venerable Śāriputra, when a bodhisattva mahāsattva p
+[593/595] ^63-84  (1 blk, 476 src, 3839 payload) … 4.7s  Then the Venerable Śāriputra said this to the Venera
+[594/595] ^63-85  (1 blk, 828 src, 4248 payload) … 8.5s  Likewise, when practicing for the sake of awakening,
+[595/595] ^63-86,^63-87  (2 blk, 932 src, 4010 payload) … 9.5s  He thinks to himself:
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFF-en.md  (833/833 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ha_3CFF-en.jsonl
+calls  595 planned for 833 blocks; 833 blocks translated
+note   15 batch(es) fell back to one-block calls: ^1-29,^1-30; ^1-36,^1-37; ^1-44,^1-45; ^1-58,^1-59; ^1-71,^1-72 …
+note   512 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-3: 4→3, ^1-4: 1→3, ^1-6: 1→50, ^1-9: 1→32, ^1-10: 1→3, ^1-15: 1→5, ^1-16: 1→12, ^1-18: 1→9, ^1-20: 1→3 …
+
+===== 2026-12-20T02:51:51 --headings
+source     : 1-SOURCES/Text/Ha_3CFF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 65 total, 0 already in ledger, 65 to do
+batching   : 4 call(s) for 65 heading(s)
+[1/4] 20 heading(s) ^0… 11.4s  The Perfection of Wisdom in Twenty-Five Thousand Lin
+[2/4] 20 heading(s) ^19-0… 25.9s  One who has only one interval remaining (*ekavīcika*
+[3/4] 18 heading(s) ^39-0… 9.3s  The fourth conceptualization of that very [state], t
+[4/4] 7 heading(s) ^57-0… 6.4s  The fourth conceptualization of that very [topic], t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFF-en.md  (65 heading(s) translated this run)

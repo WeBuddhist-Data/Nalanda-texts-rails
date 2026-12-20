@@ -1,0 +1,68 @@
+
+===== 2026-12-20T02:41:52 blocks
+source     : 1-SOURCES/Text/Va_3CES.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 98 total, 0 already in ledger, 98 to do
+batching   : 41 calls for 98 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/41] ^I-1,^I-2  (2 blk, 132 src, 1267 payload) … 13.1s  In the language of India:
+[2/41] ^1-1,^1-2  (2 blk, 829 src, 2501 payload) … 12.1s  In the Sūtra it is said:
+[3/41] ^1-3,^1-4,^1-5,^1-6  (4 blk, 839 src, 4394 payload) … 19.9s  If one asks: why is it necessary to specify “arisen 
+[4/41] ^1-7,^1-8  (2 blk, 894 src, 3437 payload) … 6.9s  ! marker split failed; retrying 2 blocks singly
+    ^1-7 … 5.4s  Is it asserted to be an atom (*paramāṇu*) just like 
+    ^1-8 … 6.1s  Furthermore, this would also propagate the Vaiśeṣika
+[5/41] ^1-9  (1 blk, 846 src, 4181 payload) … 7.0s  The cognition of "long" arises when many [atoms] app
+[6/41] ^1-10,^1-11,^1-12  (3 blk, 882 src, 4595 payload) … 8.0s  If that is so, how is it that from a great distance 
+[7/41] ^1-13,^1-14,^1-15  (3 blk, 1005 src, 4723 payload) … 15.3s  Fire, the sun, frost, grass, and so forth—when these
+[8/41] ^1-16  (1 blk, 902 src, 2956 payload) … 16.2s  If [destruction] did not exist, then even prior to m
+[9/41] ^1-17,^1-18,^1-19,^1-20  (4 blk, 907 src, 4585 payload) … 19.0s  If destruction were to possess a cause, then not eve
+[10/41] ^1-21,^1-22,^1-23  (3 blk, 1187 src, 3984 payload) … 18.8s  If one asks, "What then?"
+[11/41] ^1-24,^1-25,^1-26  (3 blk, 867 src, 4603 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+125.1s  If that is so, why is it not seen by the eye in that
+[12/41] ^1-27,^1-28,^1-29  (3 blk, 676 src, 4269 payload) … 21.2s  If it is argued that the very occurrence of the body
+[13/41] ^1-30,^1-31  (2 blk, 711 src, 3858 payload) … 10.5s  Even if it is not the case that color itself is visi
+[14/41] ^1-32,^1-33,^1-34  (3 blk, 1118 src, 4624 payload) … 18.2s  How could non-informative form (*avijñapti*) belongi
+[15/41] ^1-35,^1-36,^1-37,^1-38  (4 blk, 745 src, 3291 payload) … 15.3s  Even in as many as a hundred eons,
+[16/41] ^1-39,^1-40,^1-41  (3 blk, 996 src, 4044 payload) … 29.1s  What is meant by “not performing an action”?
+[17/41] ^1-42  (1 blk, 439 src, 2717 payload) … 10.9s  Well then, in the continuum of the aggregates of vir
+[18/41] ^1-43,^1-44  (2 blk, 1116 src, 4733 payload) … 12.8s  Now, when one becomes familiar with a text, even aft
+[19/41] ^1-45  (1 blk, 734 src, 2609 payload) … 14.6s  Well then, if the result arises in a future life fro
+[20/41] ^1-46,^1-47  (2 blk, 1004 src, 4221 payload) … 23.4s  Well then, is it not said that “mental consciousness
+[21/41] ^1-48,^1-49  (2 blk, 1089 src, 3264 payload) … 16.7s  Here, the scriptural source is also brought forward:
+[22/41] ^1-50,^1-51  (2 blk, 875 src, 4180 payload) … 21.3s  Others say: “A potent conjunction is a perfect conju
+[23/41] ^1-52,^1-53  (2 blk, 1121 src, 4678 payload) … 29.5s  If it were afflicted (*kliṣṭa*), how could it be aff
+[24/41] ^1-54  (1 blk, 805 src, 3457 payload) … 20.1s  What logic is there in the claim that those who ente
+[25/41] ^1-55,^1-56  (2 blk, 1107 src, 4440 payload) … 19.7s  Based on the meditative absorption of the Peak of Ex
+[26/41] ^1-57,^1-58,^1-59  (3 blk, 859 src, 2635 payload) … 17.4s  If one asks, "In what way, then, should it be assert
+[27/41] ^1-60,^1-61,^1-62  (3 blk, 1195 src, 4662 payload) … 11.9s  When the state of the seeds being impaired becomes w
+[28/41] ^1-63  (1 blk, 283 src, 2022 payload) … 6.8s  Thus it was said.
+[29/41] ^1-64,^1-65  (2 blk, 1166 src, 3893 payload) … 24.4s  If that too is not accepted, what else could it be t
+[30/41] ^1-66,^1-67,^1-68  (3 blk, 736 src, 2541 payload) … 4.7s  If one asks, “What then are its object (*ālambana*) 
+[31/41] ^1-69,^1-70  (2 blk, 933 src, 4308 payload) … 8.6s  What is the underlying intention (*abhiprāya*) here?
+[32/41] ^1-71,^1-72  (2 blk, 834 src, 4391 payload) … 6.7s  If that is the case, then within the continuum of co
+[33/41] ^1-73,^1-74  (2 blk, 1178 src, 4611 payload) … 11.6s  Now, why is it that the substantial self (*ātman*) i
+[34/41] ^1-75,^1-76,^1-77,^1-78,^1-79  (5 blk, 1163 src, 3327 payload) … 10.4s  In that case, the scriptural authority stating that 
+[35/41] ^1-80,^1-81,^1-82  (3 blk, 1104 src, 4087 payload) … 13.1s  This body is a specific aggregation of the cavities 
+[36/41] ^1-83,^1-84,^1-85,^1-86,^1-87  (5 blk, 1075 src, 4185 payload) … 12.4s  How is it that volition (*cetanā*) is a path of acti
+[37/41] ^2-1  (1 blk, 277 src, 3011 payload) … 10.6s  It is the speech of words;
+[38/41] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1039 src, 4055 payload) … 21.4s  Consciousness is the *manas* (mind). It is called *m
+[39/41] ^3-6  (1 blk, 181 src, 2786 payload) … 7.7s  Whatever the Blessed One has taught regarding the th
+[40/41] ^a-1  (1 blk, 70 src, 2871 payload) … 1.6s  The *Karmasiddhiprakaraṇa* composed by the master Va
+[41/41] ^a-2  (1 blk, 157 src, 2694 payload) … 3.1s  Translated by the Indian preceptor Viśuddhasimha and
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CES-en.md  (98/98 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CES-en.jsonl
+calls  41 planned for 98 blocks; 98 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-7,^1-8
+note   57 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→6, ^1-2: 1→8, ^1-3: 1→3, ^1-4: 1→2, ^1-6: 1→5, ^1-7: 1→7, ^1-9: 1→10, ^1-13: 1→7, ^1-16: 1→11 …
+
+===== 2026-12-20T02:53:41 --headings
+source     : 1-SOURCES/Text/Va_3CES.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.8s  The Treatise on the Establishment of Karma
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CES-en.md  (8 heading(s) translated this run)

@@ -1,0 +1,61 @@
+
+===== 2026-12-20T00:13:11 blocks
+source     : 1-SOURCES/Text/Na_3C9j_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 87 total, 0 already in ledger, 87 to do
+batching   : 20 calls for 87 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2  (2 blk, 131 src, 1273 payload) … 4.2s  In the language of India:
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1151 src, 2807 payload) … 8.4s  Since the five families and the single family of wra
+[3/20] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1085 src, 3490 payload) … 8.3s  Whatever virtue I have accumulated,
+[4/20] ^1-15,^1-16,^1-17,^1-18  (4 blk, 464 src, 4037 payload) … 7.4s  Then, without being separated from the three meditat
+[5/20] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 619 src, 3008 payload) … 7.9s  I shall now explain it correctly:
+[6/20] ^3-1  (1 blk, 44 src, 2655 payload) … 1.7s  Then, the medicinal offering:
+[7/20] ^4-1  (1 blk, 31 src, 2329 payload) … 1.1s  The rakta offering:
+[8/20] ^5-1  (1 blk, 35 src, 1639 payload) … 6.0s  As for the feast offering (gaṇapūjā):
+[9/20] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9  (9 blk, 1152 src, 2861 payload) … 9.4s  Then, regarding the dedication of the *ucchiṣṭa* (re
+[10/20] ^7-1,^7-2,^7-3  (3 blk, 389 src, 2834 payload) … 14.8s  ! marker split failed; retrying 3 blocks singly
+    ^7-1 … 9.3s  Then, as for the specific classifications of mantra:
+    ^7-2 … 3.4s  Oṃ vajracaṇḍamahāroṣaṇa hūṃ phaṭ!
+    ^7-3 … 5.1s  Up until the syllable RA JÑĀ PA YA, it is according 
+[11/20] ^8-1,^8-2,^8-3  (3 blk, 830 src, 3184 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+13.6s  ! backend refused the batch; retrying 3 blocks singly
+    ^8-1 … 3.1s  The fierce mantras for designating those [entities]
+    ^8-2 …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^8-2: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; 2 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+118.8s  OṂ HAYAKṢA SOD RDO-RJE NA RI THĀ RBAD |
+    ^8-3 … 4.4s  The three types of malevolent beings are to be slain
+[12/20] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1069 src, 4413 payload) … 11.6s  Furthermore, the application of mantra should be dem
+[13/20] ^9-8,^9-9  (2 blk, 569 src, 3405 payload) … 7.3s  Oṃ caṇḍamahāroṣaṇa hūṃ phaṭ.
+[14/20] ^10-1,^10-2,^10-3,^10-4,^10-5  (5 blk, 1176 src, 4319 payload) … 16.4s  Next, the consecration shall be explained.
+[15/20] ^10-6,^10-7  (2 blk, 363 src, 3844 payload) … 2.9s  ! marker split failed; retrying 2 blocks singly
+    ^10-6 … 5.3s  The volumes of scripture are blessed as Vajradharma 
+    ^10-7 … 4.5s  The Sacred Dharma of the Great Perfection, the Heart
+[16/20] ^11-1,^11-2,^11-3,^11-4  (4 blk, 667 src, 3805 payload) … 8.6s  ! marker split failed; retrying 4 blocks singly
+    ^11-1 … 3.6s  Then, if one wishes to perform the weekly funeral ri
+    ^11-2 … 2.2s  Attachment, aversion, and ignorance—these three are 
+    ^11-3 … 4.6s  Reciting "DU KA SHĀNTIṂ KURU YE SVĀHĀ," lead those f
+    ^11-4 … 6.3s  The Sacred Dharma of the Great Compassionate One, Av
+[17/20] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7  (7 blk, 852 src, 3302 payload) … 7.8s  Next, the fire offering (*homa*) shall be explained.
+[18/20] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9,^13-10  (10 blk, 1169 src, 3620 payload) … 7.8s  Next, the demons shall be explained.
+[19/20] ^13-11,^13-12,^13-13,^13-14,^13-15,^13-16  (6 blk, 727 src, 3014 payload) … 8.1s  Through root-purgatives, rough purgatives, nasal pur
+[20/20] ^a-1  (1 blk, 47 src, 2028 payload) … 4.0s  This concludes the work composed by the noble Nāgārj
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9j_-en.md  (87/87 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C9j_-en.jsonl
+calls  20 planned for 87 blocks; 87 blocks translated
+note   4 batch(es) fell back to one-block calls: ^7-1,^7-2,^7-3; ^8-1,^8-2,^8-3; ^10-6,^10-7; ^11-1,^11-2,^11-3,^11-4
+note   31 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-10: 1→2, ^1-11: 1→3, ^1-12: 1→16, ^1-15: 1→3, ^1-16: 1→6, ^2-5: 1→4, ^3-1: 1→2, ^4-1: 1→2, ^5-1: 1→2 …
+
+===== 2026-12-20T00:18:39 --headings
+source     : 1-SOURCES/Text/Na_3C9j_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 6.9s  The Eight-Limbed Path of Vajrapāṇi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9j_-en.md  (17 heading(s) translated this run)

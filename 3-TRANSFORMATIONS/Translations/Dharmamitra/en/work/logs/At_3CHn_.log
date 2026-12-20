@@ -1,0 +1,49 @@
+
+===== 2026-12-19T22:23:26 blocks
+source     : 1-SOURCES/Text/At_3CHn_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 65 total, 0 already in ledger, 65 to do
+batching   : 24 calls for 65 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 149 src, 1307 payload) … 2.6s  In the language of India:
+[2/24] ^1-1,^1-2,^1-3  (3 blk, 906 src, 2632 payload) … 13.6s  Having abandoned worldly activities that are pointle
+[3/24] ^1-4,^1-5,^1-6  (3 blk, 926 src, 4606 payload) … 22.7s  Likewise, in its center, a fine seat that is exceedi
+[4/24] ^1-7,^1-8,^1-9,^1-10  (4 blk, 874 src, 4655 payload) … 6.7s  Furthermore, regarding that, one should construct a 
+[5/24] ^2-1,^2-2,^2-3,^2-4  (4 blk, 920 src, 3779 payload) … 9.1s  In that place, for the purpose of making offerings, 
+[6/24] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1066 src, 4114 payload) … 12.6s  The wise one, sitting upon the seat previously descr
+[7/24] ^3-5,^3-6,^3-7  (3 blk, 613 src, 3798 payload) … 11.6s  Then, the mantra-attendant and the supreme, intellig
+[8/24] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1182 src, 4078 payload) … 12.5s  Then, while the mantrin remains seated upon a comfor
+[9/24] ^4-5,^4-6  (2 blk, 820 src, 3985 payload) … 13.0s  Once again, invite the wisdom goddesses arising from
+[10/24] ^4-7,^4-8  (2 blk, 1145 src, 4634 payload) … 11.8s  When the practitioner’s mind becomes weary from perf
+[11/24] ^4-9,^4-10,^4-11,^4-12  (4 blk, 1193 src, 3529 payload) … 35.7s  Having offered the *torma* and recited the hundred-s
+[12/24] ^4-13  (1 blk, 45 src, 2248 payload) … 2.7s  This is the classification of the methods of accompl
+[13/24] ^5-1,^5-2  (2 blk, 1172 src, 3747 payload) … 23.2s  Intense anger, great passion, and especially excessi
+[14/24] ^5-3  (1 blk, 64 src, 2178 payload) … 6.8s  This is the classification of the signs of obstructi
+[15/24] ^6-1,^6-2,^6-3  (3 blk, 559 src, 3110 payload) … 19.2s  A most exquisite fragrance wafts forth, and the mind
+[16/24] ^7-1,^7-2,^7-3,^7-4  (4 blk, 1051 src, 3943 payload) … 17.6s  Just as consuming the finest medicine improperly wil
+[17/24] ^7-5,^7-6,^7-7  (3 blk, 527 src, 4021 payload) … 8.3s  As long as he has not been granted both the *siddhi*
+[18/24] ^8-1  (1 blk, 1320 src, 3864 payload) … 24.6s  Those individuals who have not received empowerment 
+[19/24] ^8-2,^8-3  (2 blk, 166 src, 1440 payload) … 4.3s  ! marker split failed; retrying 2 blocks singly
+    ^8-2 … 3.1s  Even if such a person were to accomplish practices e
+    ^8-3 … 7.0s  This is the detailed classification of the faults of
+[20/24] ^9-1,^9-2,^9-3  (3 blk, 318 src, 2123 payload) … 4.2s  One who has abandoned the faults previously explaine
+[21/24] ^10-1,^10-2,^10-3,^10-4  (4 blk, 643 src, 2961 payload) … 9.7s  Whenever a practitioner of Tārā falls ill,
+[22/24] ^11-1,^11-2,^11-3,^11-4  (4 blk, 465 src, 3086 payload) … 14.3s  Then, through the ritual of *homa* (fire offering), 
+[23/24] ^a-1  (1 blk, 107 src, 2157 payload) … 6.4s  This concludes the extensive ritual for meditating o
+[24/24] ^a-2  (1 blk, 119 src, 2145 payload) … 7.1s  Translated, edited, and finalized by the great India
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHn_-en.md  (65/65 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHn_-en.jsonl
+calls  24 planned for 65 blocks; 65 blocks translated
+note   1 batch(es) fell back to one-block calls: ^8-2,^8-3
+note   8 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^3-5: 6→3, ^3-6: 4→1, ^4-1: 2→1, ^4-2: 8→1, ^4-3: 2→1, ^4-4: 10→1, ^8-2: 2→1
+
+===== 2026-12-19T22:28:36 --headings
+source     : 1-SOURCES/Text/At_3CHn_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 12.7s  The Extensive Ritual for Meditating on the Noble God
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHn_-en.md  (16 heading(s) translated this run)

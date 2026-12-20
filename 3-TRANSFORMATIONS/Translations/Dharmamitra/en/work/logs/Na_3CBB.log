@@ -1,0 +1,63 @@
+
+===== 2026-12-20T01:22:52 blocks
+source     : 1-SOURCES/Text/Na_3CBB.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 242 total, 0 already in ledger, 242 to do
+batching   : 41 calls for 242 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/41] ^I-1,^I-2  (2 blk, 176 src, 1348 payload) … 3.0s  In the language of India:
+[2/41] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1118 src, 2902 payload) … 8.7s  The ethical discipline of renunciation abandons suff
+[3/41] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (9 blk, 1161 src, 3866 payload) … 13.2s  If one kills in a dream, or if one kills without the
+[4/41] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (9 blk, 1185 src, 3830 payload) … 14.1s  If one has traveled, there are [requirements for] wa
+[5/41] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (8 blk, 1183 src, 3684 payload) … 15.0s  An Arya should not drink water from a vessel
+[6/41] ^1-33,^1-34,^1-35,^1-36,^1-37  (5 blk, 961 src, 3481 payload) … 10.2s  One should not appoint an attendant who is resentful
+[7/41] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1061 src, 4091 payload) … 11.6s  If a novice, with a thieving mind, perceives the pro
+[8/41] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (7 blk, 1043 src, 3700 payload) … 15.6s  Now, the classifications of theft shall be explained
+[9/41] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (6 blk, 1014 src, 3702 payload) … 18.7s  If one who is diligent in their vows assists a thief
+[10/41] ^2-20,^2-21,^2-22,^2-23  (4 blk, 1048 src, 3964 payload) … 26.2s  If one wins at gambling after having cast the dice, 
+[11/41] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30  (7 blk, 1173 src, 4530 payload) … 14.5s  If one steals gold or silver after having impaired t
+[12/41] ^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38  (8 blk, 1180 src, 3766 payload) … 23.4s  Even if one has pledged to reside in many monasterie
+[13/41] ^2-39,^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46  (8 blk, 1167 src, 3618 payload) … 11.8s  Regarding the exhortation to give through faith:
+[14/41] ^2-47,^2-48,^2-49,^2-50,^2-51,^2-52  (6 blk, 876 src, 3570 payload) … 14.3s  Regarding items such as clothing from those of lower
+[15/41] ^2-53,^2-54,^2-55,^2-56,^2-57  (5 blk, 1029 src, 3615 payload) … 9.6s  Thus, regarding the distinct ownership of things bel
+[16/41] ^2-58,^2-59  (2 blk, 530 src, 3233 payload) … 10.3s  Using another’s clothing without permission,
+[17/41] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 1048 src, 4336 payload) … 17.2s  For one who, out of fearlessness, lack of shame, and
+[18/41] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12  (6 blk, 968 src, 3672 payload) … 8.1s  To explain the nature of the category of unchaste co
+[19/41] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7  (7 blk, 1052 src, 3451 payload) … 10.9s  If someone, with the intention of claiming a superio
+[20/41] ^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16  (9 blk, 1185 src, 3904 payload) … 11.2s  “O Mother, alas! If you were like me,
+[21/41] ^4-17,^4-18,^4-19,^4-20,^4-21,^4-22,^4-23  (7 blk, 961 src, 3546 payload) … 12.3s  Having explained the classifications pertaining to l
+[22/41] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 981 src, 3339 payload) … 12.3s  Regarding the preparation of fermented juices such a
+[23/41] ^5-7,^5-8  (2 blk, 272 src, 3155 payload) … 6.8s  Outside the monastery, in a secluded place,
+[24/41] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7  (7 blk, 987 src, 3570 payload) … 6.8s  Whether it be the sounds of dance, song, or instrume
+[25/41] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1120 src, 3442 payload) … 12.5s  Whoever applies perfumes, wears flower garlands,
+[26/41] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 1049 src, 3455 payload) … 13.4s  Those who sleep upon high and large beds
+[27/41] ^8-8,^8-9,^8-10  (3 blk, 363 src, 2977 payload) … 5.3s  One afflicted with leprosy must relinquish the monas
+[28/41] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6  (6 blk, 941 src, 3381 payload) … 11.9s  From the first dawn of one’s own continent and so fo
+[29/41] ^9-7,^9-8,^9-9,^9-10,^9-11,^9-12,^9-13  (7 blk, 1100 src, 3929 payload) … 19.5s  Turmeric, fresh ginger, *musta*, and so forth are ro
+[30/41] ^9-14,^9-15,^9-16  (3 blk, 352 src, 2843 payload) … 15.7s  One should not say to the owner or the server,
+[31/41] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8  (8 blk, 966 src, 3320 payload) … 12.5s  If one accepts forms of silver and gold,
+[32/41] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7  (7 blk, 1046 src, 3507 payload) … 15.1s  Since it is taught that one must abandon the signs o
+[33/41] ^11-8,^11-9,^11-10  (3 blk, 376 src, 2965 payload) … 9.9s  When climbing a ladder or likewise sleeping during t
+[34/41] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6  (6 blk, 1084 src, 3626 payload) … 10.7s  Since the signs of one striving in restraint are dec
+[35/41] ^12-7,^12-8,^12-9  (3 blk, 452 src, 3507 payload) … 15.7s  One who observes the ascetic vows should perform the
+[36/41] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7  (7 blk, 1187 src, 3933 payload) … 11.0s  Having prayed to the guru, [one should act] in accor
+[37/41] ^13-8,^13-9,^13-10,^13-11,^13-12  (5 blk, 680 src, 3498 payload) … 7.4s  If one who is diligent in their vows establishes cer
+[38/41] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7  (7 blk, 1084 src, 3519 payload) … 11.3s  Next, factors concordant with the impairment of the 
+[39/41] ^14-8,^14-9,^14-10,^14-11,^14-12,^14-13,^14-14  (7 blk, 996 src, 3753 payload) … 12.5s  One should not show respect to those whose ethical d
+[40/41] ^15-1,^15-2,^15-3,^15-4,^15-5  (5 blk, 665 src, 3233 payload) … 8.9s  Whatever has neither been explicitly permitted nor l
+[41/41] ^a-1  (1 blk, 57 src, 2103 payload) … 8.1s  This concludes the work composed by the learned mast
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBB-en.md  (242/242 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CBB-en.jsonl
+calls  41 planned for 242 blocks; 242 blocks translated
+note   32 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 3→4, ^1-3: 3→4, ^1-7: 3→2, ^1-15: 4→5, ^2-1: 8→1, ^2-2: 4→1, ^2-3: 4→1, ^2-4: 4→1, ^2-5: 4→1 …
+
+===== 2026-12-20T01:31:20 --headings
+source     : 1-SOURCES/Text/Na_3CBB.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 19 total, 0 already in ledger, 19 to do
+batching   : 1 call(s) for 19 heading(s)
+[1/1] 19 heading(s) ^0… 8.1s  The Verses on the Novice Precepts of the Noble Mūlas
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CBB-en.md  (19 heading(s) translated this run)

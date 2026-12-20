@@ -1,0 +1,46 @@
+
+===== 2026-12-19T18:04:50 blocks
+source     : 1-SOURCES/Text/At_3CGS.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 34 total, 0 already in ledger, 34 to do
+batching   : 18 calls for 34 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1  (1 blk, 43 src, 988 payload) … 2.1s  Homage to the Bhagavān Cakrasaṃvara!
+[2/18] ^1-1  (1 blk, 317 src, 1526 payload) … 17.4s  Regarding the outer offerings:
+[3/18] ^1-2  (1 blk, 1137 src, 3171 payload) … 34.5s  Regarding that, first is the blessing of the alcohol
+[4/18] ^1-3  (1 blk, 254 src, 1315 payload) … 10.5s  Then, scatter [the substance] over the dwelling plac
+[5/18] ^1-4  (1 blk, 900 src, 2630 payload) … 15.4s  The Blessing of the Hands and the Hand Offering:
+[6/18] ^1-5  (1 blk, 802 src, 3878 payload) … 15.7s  The four great elements residing in the hands are to
+[7/18] ^1-6  (1 blk, 418 src, 3256 payload) … 4.9s  On the rear wheel, offer the seed syllable *HŪṂ* of 
+[8/18] ^1-7  (1 blk, 374 src, 2538 payload) … 9.8s  A.
+[9/18] ^1-8  (1 blk, 1317 src, 4526 payload) … 34.0s  Offer in the center three times with: *oṃ haṃ mahābh
+[10/18] ^1-9,^1-10  (2 blk, 1090 src, 2345 payload) … 21.8s  The benefits are immeasurable.
+[11/18] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 1179 src, 2434 payload) … 20.5s  Regarding general praise: this consists of praising 
+[12/18] ^1-16,^1-17  (2 blk, 342 src, 3004 payload) … 9.0s  I shall hold the awakening of the Buddhas in my mind
+[13/18] ^1-18  (1 blk, 963 src, 3295 payload) … 42.0s  [Look!]
+[14/18] ^1-19,^1-20,^1-21  (3 blk, 1101 src, 4807 payload) … 34.9s  Invoking the Guests:
+[15/18] ^1-22,^1-23,^1-24,^1-25,^1-26  (5 blk, 1102 src, 3903 payload) … 32.3s  ! marker split failed; retrying 5 blocks singly
+    ^1-22 … 23.7s  Then, one should invite the Mamos, the Field Protect
+    ^1-23 … 13.2s  Then, one should perform the praise:
+    ^1-24 … 6.3s  In particular, she dwells in empty houses,
+    ^1-25 … 5.0s  The Black One, the Wall-like One, and the Ugly One;
+    ^1-26 … 0.9s  Kha
+[16/18] ^1-27,^1-28,^1-29,^1-30,^1-31  (5 blk, 1139 src, 3225 payload) … 26.9s  Jayā, Vijayā,
+[17/18] ^a-1  (1 blk, 48 src, 2135 payload) … 4.4s  This concludes the work composed by the glorious Dīp
+[18/18] ^a-2  (1 blk, 46 src, 2055 payload) … 2.3s  Translated by the Tibetan translator Rinchen Zangpo.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGS-en.md  (34/34 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGS-en.jsonl
+calls  18 planned for 34 blocks; 34 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-22,^1-23,^1-24,^1-25,^1-26
+note   23 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→13, ^1-2: 1→7, ^1-3: 1→5, ^1-4: 1→9, ^1-5: 1→25, ^1-6: 1→3, ^1-7: 1→6, ^1-8: 1→27, ^1-10: 1→23, ^1-11: 1→2 …
+
+===== 2026-12-19T18:11:17 --headings
+source     : 1-SOURCES/Text/At_3CGS.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 15.5s  The Opening of the Torma Feast Offering (Gaṇacakra)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGS-en.md  (10 heading(s) translated this run)

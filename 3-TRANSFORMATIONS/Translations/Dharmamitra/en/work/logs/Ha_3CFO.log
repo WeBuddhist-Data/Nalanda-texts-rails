@@ -1,0 +1,122 @@
+
+===== 2026-12-19T23:55:57 blocks
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 202 total, 0 already in ledger, 202 to do
+batching   : 74 calls for 202 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/74] ^I-1,^I-2  (2 blk, 116 src, 1257 payload) … 10.3s  In the language of India:
+[2/74] ^1-1,^1-2,^1-3  (3 blk, 637 src, 2273 payload) … 5.0s  First, having prostrated to Mañjughoṣa,
+[3/74] ^2-1  (1 blk, 189 src, 2964 payload) … 3.5s  Regarding the statement "the second case is for the 
+[4/74] ^3-1  (1 blk, 203 src, 3278 payload) … 5.4s  Regarding the rule "the third case is used for the a
+[5/74] ^4-1  (1 blk, 212 src, 3296 payload) … 4.4s  Regarding the phrase "the fourth is for the purpose 
+[6/74] ^5-1  (1 blk, 197 src, 3229 payload) … 6.8s  Regarding the phrase "the fifth [case] is used for t
+[7/74] ^6-1  (1 blk, 199 src, 3181 payload) … 2.0s  Regarding the genitive case, it is stated: "The sixt
+[8/74] ^7-1  (1 blk, 186 src, 3205 payload) … 2.5s  Regarding the phrase “the seventh [case] for the fou
+[9/74] ^8-1,^8-2  (2 blk, 994 src, 4088 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.0s  Regarding the vocative, the first case endings are *
+[10/74] ^8-3,^8-4,^8-5  (3 blk, 1108 src, 3610 payload) … 13.8s  These [suffixes] are elided in succession: *su* and 
+[11/74] ^8-6,^8-7,^8-8  (3 blk, 916 src, 4061 payload) … 11.0s  Regarding the rule “*ṭā-ṅasi* [become] *ina-sya*”: t
+[12/74] ^8-9,^8-10,^8-11  (3 blk, 1162 src, 4074 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+10.1s  ! backend refused the batch; retrying 3 blocks singly
+    ^8-9 …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^8-9: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; 2 parts …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+STOPPED at ^8-9: rescue failed: backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md  (19/202 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ha_3CFO-en.jsonl
+calls  74 planned for 202 blocks; 19 blocks translated
+note   1 batch(es) fell back to one-block calls: ^8-9,^8-10,^8-11
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 1→3, ^1-3: 1→4, ^2-1: 1→3, ^8-1: 1→7, ^8-2: 1→5, ^8-3: 1→8, ^8-4: 1→27, ^8-5: 1→7, ^8-6: 1→7 …
+note   run stopped early at ^8-9; re-run to resume
+
+===== 2026-12-19T23:59:19 --headings
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 9.0s  The Verses on Grammatical Case Endings
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md  (10 heading(s) translated this run)
+
+===== 2026-12-20T10:27:38 blocks (skipping ^8-9: backend refuses it)
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 202 total, 19 already in ledger, 182 to do
+batching   : 63 calls for 182 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/63] ^8-10,^8-11,^8-12  (3 blk, 1163 src, 4075 payload) … 11.4s  Even after the elision of the *su* and other suffixe
+[2/63] ^8-13,^8-14,^8-15,^8-16  (4 blk, 1151 src, 4409 payload) … 18.6s  The letter *ṅa* has the sense of *ṅid*.
+[3/63] ^8-17,^8-18,^8-19  (3 blk, 943 src, 4462 payload) … 13.3s  *Āp* from a short vowel takes the augment *nuṭ*.
+[4/63] ^8-20,^8-21,^8-22  (3 blk, 840 src, 3942 payload) … 8.4s  *Eka-yaṇa* becomes *aca*.
+[5/63] ^8-23,^8-24  (2 blk, 833 src, 4403 payload) … 9.4s  [The substitution of *su* occurs] after [a stem endi
+[6/63] ^8-25,^8-26,^8-27,^8-28,^8-29,^8-30  (6 blk, 1187 src, 3586 payload) … 12.9s  *Kartṛ*
+[7/63] ^8-31,^8-32,^8-33  (3 blk, 1020 src, 3281 payload) … 19.2s  *nauḥ*
+[8/63] ^8-34,^8-35,^8-36  (3 blk, 876 src, 4090 payload) … 13.6s  [The suffix] *su*.
+[9/63] ^8-37,^8-38,^8-39  (3 blk, 1035 src, 4778 payload) … 18.7s  *yuṣmā*
+[10/63] ^8-40,^8-41,^8-42  (3 blk, 1029 src, 4092 payload) … 14.1s  The *ā* of the word *nā*.
+[11/63] ^8-43,^8-44,^8-45  (3 blk, 1178 src, 4424 payload) … 10.7s  Bhagavān
+[12/63] ^8-46,^8-47,^8-48,^8-49  (4 blk, 1162 src, 4263 payload) … 15.9s  Regarding the term *candramaḥ*, by the rule “*ata āḥ
+[13/63] ^8-50,^8-51,^8-52  (3 blk, 1009 src, 4838 payload) … 10.5s  *vidvān*
+[14/63] ^8-53,^8-54,^8-55,^8-56  (4 blk, 1072 src, 4115 payload) … 12.0s  Regarding the suffix *suṭ* [added] to masculine [ste
+[15/63] ^8-57,^8-58,^8-59,^8-60  (4 blk, 954 src, 4378 payload) … 9.6s  [The suffix] *su*.
+[16/63] ^8-61,^8-62,^8-63,^8-64  (4 blk, 1138 src, 4049 payload) … 11.7s  *ud-anc-*
+[17/63] ^8-65,^8-66,^8-67  (3 blk, 1023 src, 4750 payload) … 17.9s  *vyāghrapāt*
+[18/63] ^8-68,^8-69,^8-70,^8-71  (4 blk, 941 src, 4703 payload) … 18.0s  *Ac* [is substituted] for *eC*.
+[19/63] ^8-72,^8-73,^8-74,^8-75,^8-76  (5 blk, 1143 src, 4397 payload) … 14.6s  *sadṛk* | *sadṛśau* | *sadṛśaḥ* |
+[20/63] ^8-77,^8-78,^8-79,^8-80,^8-81  (5 blk, 1175 src, 4298 payload) … 17.7s  Regarding the rule *apād dhal*, the letter *pa* beco
+[21/63] ^8-82,^8-83,^8-84,^8-85,^8-86  (5 blk, 1188 src, 4115 payload) … 21.9s  Regarding the rule *ik-yaṇ-aaci*: this is the substi
+[22/63] ^8-87,^8-88,^8-89,^8-90  (4 blk, 970 src, 4013 payload) … 10.8s  *vadhūḥ*
+[23/63] ^8-91,^8-92,^8-93,^8-94  (4 blk, 916 src, 4079 payload) … 8.6s  *Sudhīḥ*
+[24/63] ^8-95,^8-96,^8-97  (3 blk, 1075 src, 4029 payload) … 14.6s  *Kīlālapaḥ*
+[25/63] ^8-98,^8-99,^8-100,^8-101  (4 blk, 969 src, 4790 payload) … 18.0s  For example:
+[26/63] ^8-102,^8-103,^8-104,^8-105,^8-106  (5 blk, 1086 src, 4776 payload) … 28.4s  *Ak-ah dīrgho 'k-i.* (A long vowel [is substituted] 
+[27/63] ^8-107,^8-108,^8-109  (3 blk, 910 src, 4309 payload) … 14.8s  Dhenus
+[28/63] ^8-110,^8-111,^8-112,^8-113,^8-114,^8-115,^8-116  (7 blk, 1188 src, 4884 payload) … 14.7s  *nannandā*
+[29/63] ^8-117,^8-118,^8-119,^8-120  (4 blk, 965 src, 3279 payload) … 13.2s  *saṃpat*
+[30/63] ^8-121,^8-122,^8-123  (3 blk, 482 src, 3674 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.5s  Niśā
+[31/63] ^8-124  (1 blk, 1059 src, 3377 payload) … 10.8s  Regarding the word *kula*, after the elision of *su*
+[32/63] ^8-125  (1 blk, 700 src, 1763 payload) … 11.7s  Regarding the rule “*ika* [takes] *suP* before *aC*,
+[33/63] ^8-126,^8-127,^8-128  (3 blk, 1190 src, 4273 payload) … 12.7s  Regarding the rule "for *ika* [vowels], before *aca*
+[34/63] ^8-129,^8-130  (2 blk, 1196 src, 4047 payload) … 23.8s  *ikaḥ su-pi aci.*
+[35/63] ^8-131,^8-132,^8-133  (3 blk, 1164 src, 3754 payload) … 20.8s  [The following rules apply] to that which has the na
+[36/63] ^8-134,^8-135  (2 blk, 999 src, 4344 payload) … 11.9s  The same applies to *sup* [suffixes] ending in *val*
+[37/63] ^8-136,^8-137  (2 blk, 1096 src, 4155 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.2s  The *jas* and *śas* [case endings] become *śi*.
+[38/63] ^8-138,^8-139,^8-140  (3 blk, 1101 src, 4069 payload) … 13.2s  *jhal* becomes *jaś*.
+[39/63] ^8-141  (1 blk, 704 src, 4136 payload) … 10.8s  Regarding the word *sarva*, even when the suffixes *
+[40/63] ^8-142  (1 blk, 514 src, 3562 payload) … 10.5s  Regarding this word *sará*:
+[41/63] ^8-143  (1 blk, 701 src, 3399 payload) … 12.7s  Before *am*, the preceding [vowel is lengthened].
+[42/63] ^8-144  (1 blk, 592 src, 3709 payload) … 9.4s  The letter *ca* has the sense of a vowel (*svara*).
+[43/63] ^8-145  (1 blk, 755 src, 3422 payload) … 7.7s  As follows:
+[44/63] ^8-146  (1 blk, 1077 src, 3876 payload) … 11.0s  The remainder is as before.
+[45/63] ^8-147  (1 blk, 1200 src, 4681 payload) … 14.4s  **Aka-c (Masculine):**
+[46/63] ^8-148  (1 blk, 143 src, 1206 payload) … 2.3s  Regarding this term *pūrva*: according to the rule "
+[47/63] ^8-149  (1 blk, 1535 src, 3068 payload) … long block, 2 parts … 21.9s  **Masculine:**
+[48/63] ^8-150,^8-151  (2 blk, 1121 src, 2378 payload) … 16.3s  Regarding this [pronominal stem] *tyad*:
+[49/63] ^8-152,^8-153,^8-154  (3 blk, 1061 src, 3725 payload) … 16.7s  tyā | tye | tyāḥ | tyām | tye | tyāḥ | tyayā | tyābh
+[50/63] ^8-155,^8-156  (2 blk, 1094 src, 3678 payload) … 18.7s  As follows:
+[51/63] ^8-157  (1 blk, 1012 src, 4366 payload) … 15.6s  *Asau*
+[52/63] ^8-158,^8-159  (2 blk, 1082 src, 2339 payload) … 9.7s  *Ata āt eṅi.*
+[53/63] ^8-160,^8-161,^8-162  (3 blk, 996 src, 4401 payload) … 15.3s  *Ata ed-āt-e*.
+[54/63] ^8-163,^8-164,^8-165  (3 blk, 1179 src, 3725 payload) … 10.5s  Regarding the word *eka*: from the domain of the sin
+[55/63] ^8-166,^8-167,^8-168,^8-169,^8-170  (5 blk, 1083 src, 4495 payload) … 22.1s  *ika* becomes *yaṇ* before *ac*.
+[56/63] ^8-171,^8-172,^8-173,^8-174  (4 blk, 1072 src, 4430 payload) … 13.3s  The nature of the *sup* [case endings]:
+[57/63] ^8-175,^8-176  (2 blk, 633 src, 4389 payload) … 7.7s  Regarding these [pronouns] *yuṣmad* and *asmad*: for
+[58/63] ^8-177,^8-178  (2 blk, 996 src, 4143 payload) … 23.3s  *Tva-m-ekasmin* (The suffix *tvam* is used in the si
+[59/63] ^8-179,^8-180  (2 blk, 886 src, 3647 payload) … 17.5s  Regarding this [term] *bhavatī*:
+[60/63] ^8-181,^8-182,^8-183,^8-184,^8-185,^8-186  (6 blk, 1133 src, 4900 payload) … 18.2s  Regarding this word *kim*:
+[61/63] ^8-187  (1 blk, 721 src, 2916 payload) … 12.6s  Regarding the statement, “From the verbal roots *ad*
+[62/63] ^8-188,^8-189  (2 blk, 983 src, 4494 payload) … 16.7s  In the twentieth chapter:
+[63/63] ^8-190,^8-191  (2 blk, 558 src, 2849 payload) … 4.9s  In the twenty-first chapter:
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md  (201/202 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ha_3CFO-en.jsonl
+calls  63 planned for 182 blocks; 182 blocks translated
+note   170 block(s) where the translation's line count differs from the source's (id: source→output): ^8-10: 1→11, ^8-11: 1→12, ^8-12: 1→27, ^8-13: 1→10, ^8-14: 1→11, ^8-15: 1→27, ^8-16: 1→9, ^8-17: 1→10, ^8-18: 1→26, ^8-19: 1→9 …

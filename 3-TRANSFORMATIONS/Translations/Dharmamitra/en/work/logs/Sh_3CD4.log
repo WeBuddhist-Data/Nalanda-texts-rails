@@ -1,0 +1,85 @@
+
+===== 2026-12-20T02:10:47 blocks
+source     : 1-SOURCES/Text/Sh_3CD4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 138 total, 0 already in ledger, 138 to do
+batching   : 59 calls for 138 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/59] ^I-1,^I-2  (2 blk, 149 src, 1356 payload) … 10.7s  The Ritual for Reciting the Dhāraṇī of the Detailed 
+[2/59] ^1-1  (1 blk, 1137 src, 2717 payload) … 8.7s  One who wishes to perform the ritual should thorough
+[3/59] ^1-2  (1 blk, 1255 src, 2384 payload) … 9.0s  Then, having arisen, one should meditate on the four
+[4/59] ^1-3  (1 blk, 2172 src, 3301 payload) … long block, 2 parts … 20.4s  Upon a ground beautifully adorned with lakes, ponds,
+[5/59] ^1-4  (1 blk, 620 src, 1749 payload) … 6.5s  Throughout the interior and exterior, in accordance 
+[6/59] ^2-1  (1 blk, 2650 src, 5292 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+113.9s  After consecrating the assembly of offerings, invite
+[7/59] ^2-2  (1 blk, 2407 src, 3536 payload) … long block, 3 parts … 27.4s  Formerly, when the Tathāgatas assembled in a great c
+[8/59] ^3-1,^3-2,^3-3  (3 blk, 1132 src, 2455 payload) … 10.4s  Having reflected in that way, one should generally p
+[9/59] ^3-4,^3-5,^3-6  (3 blk, 969 src, 4053 payload) … 13.5s  I prostrate to the Tathāgata, Arhat, Samyaksaṃbuddha
+[10/59] ^3-7  (1 blk, 1019 src, 4188 payload) … 11.7s  To all those assemblies of Noble Ones, I offer these
+[11/59] ^3-8  (1 blk, 1738 src, 5258 payload) … long block, 2 parts … 19.8s  Bhagavāns, Great Assembly, please turn your attentio
+[12/59] ^4-1  (1 blk, 1567 src, 2696 payload) … long block, 2 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+124.8s  Following that, I shall present offerings to each of
+[13/59] ^4-2  (1 blk, 2351 src, 3480 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+119.1s  Until they have attained manifest, complete enlighte
+[14/59] ^4-3  (1 blk, 226 src, 1355 payload) … 3.4s  Homage to the Bhagavān, the Tathāgata, the Arhat, th
+[15/59] ^4-4  (1 blk, 1120 src, 2816 payload) … 9.7s  Now, in the presence of the assembly of the Victors 
+[16/59] ^4-5,^4-6,^4-7  (3 blk, 995 src, 2318 payload) … 6.6s  May all those sentient beings, ourselves and others,
+[17/59] ^4-8,^4-9,^4-10  (3 blk, 1189 src, 4956 payload) … 15.5s  May all sentient beings, including ourselves—who wan
+[18/59] ^4-11,^4-12,^4-13  (3 blk, 1070 src, 4504 payload) … 21.0s  May all sentient beings, including ourselves, at the
+[19/59] ^4-14,^4-15,^4-16  (3 blk, 1175 src, 4971 payload) … 13.5s  Now, in the presence of the assembly of the Victors 
+[20/59] ^4-17  (1 blk, 502 src, 2956 payload) … 8.1s  May all those sentient beings, ourselves and others,
+[21/59] ^4-18  (1 blk, 1549 src, 4426 payload) … long block, 2 parts … 25.6s  Tadyathā:
+[22/59] ^4-19,^4-20  (2 blk, 738 src, 2061 payload) … 15.2s  With devotion, I prostrate to the Bhagavān, the Tath
+[23/59] ^4-21,^4-22  (2 blk, 909 src, 3972 payload) … 10.6s  May whatever sentient beings, ourselves and others, 
+[24/59] ^4-23,^4-24,^4-25  (3 blk, 915 src, 4477 payload) … 21.6s  May all sentient beings, including ourselves, who ar
+[25/59] ^4-26,^4-27  (2 blk, 1193 src, 4773 payload) … 8.0s  Now, in the presence of the Victors and their Sons, 
+[26/59] ^4-28,^4-29  (2 blk, 921 src, 3599 payload) … 12.6s  May whatever sentient beings, ourselves and others, 
+[27/59] ^4-30,^4-31  (2 blk, 639 src, 4165 payload) … 13.1s  After passing away from here, may I be born miraculo
+[28/59] ^4-32,^4-33,^4-34  (3 blk, 1119 src, 3921 payload) … 17.5s  Now, in the presence of the assembly of the Victors 
+[29/59] ^4-35,^4-36,^4-37  (3 blk, 999 src, 3485 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.1s  May all sentient beings, including ourselves, who ha
+[30/59] ^4-38  (1 blk, 202 src, 3735 payload) … 2.6s  I pay respectful homage to the Bhagavān, the Tathāga
+[31/59] ^4-39  (1 blk, 1115 src, 4576 payload) … 10.7s  Now, in the presence of the Victors and their Sons g
+[32/59] ^4-40,^4-41,^4-42,^4-43,^4-44  (5 blk, 1133 src, 4927 payload) … 14.3s  Through the immeasurable wisdom and skillful means o
+[33/59] ^4-45,^4-46,^4-47,^4-48  (4 blk, 998 src, 4324 payload) … 25.2s  May all those women who are thoroughly afflicted by 
+[34/59] ^4-49,^4-50,^4-51  (3 blk, 1145 src, 4414 payload) … 18.2s  May all sentient beings, including ourselves—who are
+[35/59] ^4-52  (1 blk, 2848 src, 5471 payload) … long block, 3 parts … 50.7s  Now, in the presence of the Victors and their Sons g
+[36/59] ^4-53,^4-54,^4-55  (3 blk, 310 src, 1633 payload) … 12.9s  Supreme lamp that dispels the darkness of ignorance,
+[37/59] ^4-56  (1 blk, 2384 src, 4468 payload) … long block, 2 parts … 59.7s  To the noble Bodhisattva Mahāsattva, the youthful Ma
+[38/59] ^4-57  (1 blk, 10 src, 1139 payload) … 1.7s  I prostrate and make offerings.
+[39/59] ^4-58  (1 blk, 1400 src, 2641 payload) … 25.0s  Recite "I take refuge" seven times.
+[40/59] ^5-1  (1 blk, 663 src, 1792 payload) … 16.3s  Regarding the practice of offering: Venerable Ānanda
+[41/59] ^5-2  (1 blk, 725 src, 3501 payload) … 7.6s  Venerable Ānanda, if any harm from disease should be
+[42/59] ^5-3,^5-4,^5-5  (3 blk, 1029 src, 4089 payload) … 13.9s  Furthermore, all sentient beings dwelling in that la
+[43/59] ^5-6  (1 blk, 1479 src, 5013 payload) … 30.4s  The Bodhisattva Mahāsattva Vajrapāṇi, Brahmā, Śakra 
+[44/59] ^5-7  (1 blk, 798 src, 1927 payload) … 21.3s  *Tadyathā:*
+[45/59] ^5-8  (1 blk, 527 src, 3440 payload) … 16.6s  Tadyathā:
+[46/59] ^5-9  (1 blk, 2143 src, 4430 payload) … long block, 2 parts … 43.7s  One should also fashion seven images of these Tathāg
+[47/59] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1023 src, 2346 payload) … 20.6s  To the twelve lay practitioners (*upāsaka*) endowed 
+[48/59] ^6-7  (1 blk, 523 src, 2840 payload) … 5.1s  At this point, present the offerings.
+[49/59] ^6-8  (1 blk, 910 src, 4136 payload) … 25.7s  "For the benefit of all sentient beings,
+[50/59] ^6-9  (1 blk, 1918 src, 5260 payload) … long block, 2 parts … 32.0s  In particular, so that the sublime Dharma of the scr
+[51/59] ^6-10  (1 blk, 919 src, 2048 payload) … 14.7s  May your body be free from illness and your life be 
+[52/59] ^7-1  (1 blk, 705 src, 4037 payload) … 15.9s  Then, the request for forbearance and the request fo
+[53/59] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (9 blk, 1130 src, 4339 payload) … 13.8s  Then, the request for departure is as follows:
+[54/59] ^8-10,^8-11,^8-12  (3 blk, 301 src, 2766 payload) … 8.4s  In this maṇḍala of the pure reality of phenomena,
+[55/59] ^9-1,^9-2,^9-3,^9-4  (4 blk, 496 src, 2782 payload) … 22.5s  Following that, perform a general prostration to the
+[56/59] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8  (8 blk, 1113 src, 3653 payload) … 18.4s  Following that, the individual offerings are as foll
+[57/59] ^10-9,^10-10,^10-11,^10-12,^10-13,^10-14,^10-15,^10-16  (8 blk, 1087 src, 3704 payload) … 16.6s  These various types of medicine,
+[58/59] ^10-17,^10-18,^10-19,^10-20,^10-21,^10-22,^10-23,^10-24  (8 blk, 1085 src, 3518 payload) … 21.0s  Completely purified of the mire of the desire realm,
+[59/59] ^10-25,^10-26,^10-27,^10-28  (4 blk, 649 src, 3279 payload) … 10.1s  In the western direction is the glorious King Virūpā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD4-en.md  (138/138 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD4-en.jsonl
+calls  59 planned for 138 blocks; 138 blocks translated
+note   50 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5, ^1-2: 1→20, ^1-3: 1→21, ^1-4: 1→3, ^2-1: 1→9, ^2-2: 1→24, ^3-1: 1→5, ^3-2: 1→3, ^3-3: 1→3, ^3-4: 1→5 …
+
+===== 2026-12-20T02:34:07 --headings
+source     : 1-SOURCES/Text/Sh_3CD4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 11.9s  The Ritual for Reciting the Dhāraṇī of the Extensive
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD4-en.md  (12 heading(s) translated this run)

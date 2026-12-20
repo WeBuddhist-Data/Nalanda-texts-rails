@@ -1,0 +1,25 @@
+
+===== 2026-12-19T16:26:45 blocks
+source     : 1-SOURCES/Text/Ar_3CC3.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 3 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 153 src, 1303 payload) … 11.5s  In the language of India:
+[2/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 764 src, 2493 payload) … 14.2s  One perceives a rope as being a snake;
+[3/3] ^a-1  (1 blk, 40 src, 2012 payload) … 9.9s  This concludes the work composed by the master Āryad
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC3-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CC3-en.jsonl
+calls  3 planned for 10 blocks; 10 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4
+
+===== 2026-12-19T16:27:21 --headings
+source     : 1-SOURCES/Text/Ar_3CC3.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.7s  The Verses on the Measurement of the Hand (*Hastapra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC3-en.md  (5 heading(s) translated this run)

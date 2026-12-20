@@ -1,0 +1,41 @@
+
+===== 2026-12-20T01:45:20 blocks
+source     : 1-SOURCES/Text/Sh_3CCp_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 69 total, 0 already in ledger, 69 to do
+batching   : 19 calls for 69 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/19] ^I-1,^I-2  (2 blk, 85 src, 1223 payload) … 4.8s  In the language of India:
+[2/19] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1147 src, 2735 payload) … 14.9s  In the infinite northern direction, in the land of P
+[3/19] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1191 src, 4850 payload) … 14.4s  Adada! Listen, O questioner! This matter of yours is
+[4/19] ^1-9,^1-10,^1-11  (3 blk, 934 src, 4453 payload) … 7.5s  Avaya.
+[5/19] ^1-12,^1-13,^1-14  (3 blk, 891 src, 4493 payload) … 9.0s  All your activities have become a source of delay. D
+[6/19] ^1-15,^1-16,^1-17,^1-18  (4 blk, 1079 src, 4685 payload) … 12.2s  Whether or not the purpose intended by your mind is 
+[7/19] ^1-19,^1-20,^1-21  (3 blk, 973 src, 3988 payload) … 8.1s  *Vava va!*
+[8/19] ^1-22,^1-23,^1-24,^1-25  (4 blk, 1155 src, 4224 payload) … 8.7s  Even externally, there are those who act as a basis 
+[9/19] ^1-26,^1-27,^1-28,^1-29  (4 blk, 1078 src, 4759 payload) … 9.5s  This necessary purpose is according to the intention
+[10/19] ^1-30,^1-31,^1-32,^1-33  (4 blk, 988 src, 4289 payload) … 10.1s  The matter is extremely difficult; it will not be ac
+[11/19] ^1-34,^1-35,^1-36,^1-37  (4 blk, 986 src, 4368 payload) … 7.2s  This undertaking will be successfully accomplished.
+[12/19] ^1-38,^1-39,^1-40,^1-41  (4 blk, 1099 src, 4378 payload) … 12.3s  This matter is extremely difficult.
+[13/19] ^1-42,^1-43,^1-44,^1-45,^1-46  (5 blk, 1163 src, 4647 payload) … 12.0s  Ya va ya.
+[14/19] ^1-47,^1-48,^1-49,^1-50  (4 blk, 995 src, 4197 payload) … 13.6s  Regarding this matter of activity, for example:
+[15/19] ^1-51,^1-52,^1-53,^1-54,^1-55  (5 blk, 1097 src, 4610 payload) … 7.4s  Now, now!
+[16/19] ^1-56,^1-57,^1-58,^1-59,^1-60  (5 blk, 975 src, 4229 payload) … 16.5s  Now, Ay!
+[17/19] ^1-61,^1-62,^1-63,^1-64  (4 blk, 1183 src, 4061 payload) … 16.3s  The fruit of this activity will arise swiftly.
+[18/19] ^1-65,^1-66  (2 blk, 215 src, 3748 payload) … 14.4s  This concludes the *Mokṣopāya* (The Way to Liberatio
+[19/19] ^a-1  (1 blk, 74 src, 2498 payload) … 2.4s  Translated, edited, and finalized by the Elder Śrī S
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCp_-en.md  (69/69 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCp_-en.jsonl
+calls  19 planned for 69 blocks; 69 blocks translated
+note   50 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→6, ^1-3: 1→3, ^1-4: 1→2, ^1-6: 1→2, ^1-7: 1→2, ^1-8: 1→2, ^1-9: 1→2, ^1-11: 1→2, ^1-15: 1→3 …
+
+===== 2026-12-20T01:48:41 --headings
+source     : 1-SOURCES/Text/Sh_3CCp_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.9s  The Divination Manual of Mañjughoṣa
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCp_-en.md  (5 heading(s) translated this run)

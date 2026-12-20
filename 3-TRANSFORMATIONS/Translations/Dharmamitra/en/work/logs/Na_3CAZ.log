@@ -1,0 +1,27 @@
+
+===== 2026-12-20T01:45:09 blocks
+source     : 1-SOURCES/Text/Na_3CAZ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 5 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 234 src, 1418 payload) … 7.9s  The Sādhana of the Three Sisters of the Yakṣiṇī Sama
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 359 src, 2333 payload) … 7.5s  Having prostrated to the glorious Vajrapāṇi, [I shal
+[3/5] ^2-1,^2-2  (2 blk, 833 src, 3196 payload) … 16.1s  First, regarding the drawing of the support: upon a 
+[4/5] ^3-1,^3-2  (2 blk, 870 src, 4557 payload) … 13.7s  First is food, second is clothing, and third is weal
+[5/5] ^a-1  (1 blk, 410 src, 4034 payload) … 4.9s  By summoning [the deity] to the front, whatever is d
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAZ-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAZ-en.jsonl
+calls  5 planned for 10 blocks; 10 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→4, ^1-3: 3→1, ^2-2: 1→5, ^3-1: 1→2, ^3-2: 1→13, ^a-1: 1→8
+
+===== 2026-12-20T01:45:59 --headings
+source     : 1-SOURCES/Text/Na_3CAZ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 2.8s  The Method of the Ga-String, Arising from the Realiz
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAZ-en.md  (7 heading(s) translated this run)

@@ -1,0 +1,33 @@
+
+===== 2026-12-19T21:13:19 blocks
+source     : 1-SOURCES/Text/At_3CFe_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 11 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 140 src, 1276 payload) … 6.0s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3  (3 blk, 865 src, 2543 payload) … 14.2s  At dawn in the early morning, sit upon a comfortable
+[3/11] ^1-4,^1-5,^1-6  (3 blk, 646 src, 4114 payload) … 23.5s  Then, one should recite the *sumbha* mantra:
+[4/11] ^1-7  (1 blk, 547 src, 3211 payload) … 8.0s  Then, from *yaṃ*, there arises a wind maṇḍala marked
+[5/11] ^1-8  (1 blk, 1033 src, 3931 payload) … 20.6s  In the center is the Bhagavān, with four faces,
+[6/11] ^1-9  (1 blk, 757 src, 1815 payload) … 17.9s  In front of him is the Bhagavatī Vajravārāhī, red in
+[7/11] ^1-10,^1-11  (2 blk, 888 src, 4174 payload) … 28.9s  Then, one should perform the blessing of the body, s
+[8/11] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (9 blk, 1144 src, 4658 payload) … 47.2s  Having thus generated the *samayasattva*, the invita
+[9/11] ^1-21,^1-22,^1-23  (3 blk, 1046 src, 3406 payload) … 25.0s  Then, meditate as much as you are able. If you becom
+[10/11] ^a-1  (1 blk, 93 src, 3725 payload) … 2.7s  The sadhana of the Thirteen-Deity [Vajrayoginī], com
+[11/11] ^a-2  (1 blk, 76 src, 2247 payload) … 12.1s  Translated by the Indian preceptor [Śāntarakṣita] hi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFe_-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFe_-en.jsonl
+calls  11 planned for 27 blocks; 27 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-4: 1→13, ^1-7: 1→9, ^1-8: 1→28, ^1-9: 1→3, ^1-10: 1→6, ^1-11: 1→3, ^1-12: 1→5, ^1-22: 1→17
+
+===== 2026-12-19T21:16:45 --headings
+source     : 1-SOURCES/Text/At_3CFe_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.4s  The Sādhana of Śrī Cakrasaṃvara
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFe_-en.md  (6 heading(s) translated this run)

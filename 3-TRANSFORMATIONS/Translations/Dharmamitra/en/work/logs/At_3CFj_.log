@@ -1,0 +1,29 @@
+
+===== 2026-12-19T21:22:28 blocks
+source     : 1-SOURCES/Text/At_3CFj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 7 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 106 src, 1225 payload) … 9.6s  In the language of India: *Caryāgīti*
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1126 src, 2735 payload) … 17.7s  Homage to the glorious Vajrāsana-pāda.
+[3/7] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (10 blk, 1177 src, 3673 payload) … 17.8s  Whatever entity is produced by various conceptual co
+[4/7] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 1080 src, 3136 payload) … 17.2s  As long as that very sun has risen,
+[5/7] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (6 blk, 875 src, 3593 payload) … 24.1s  Again and again, you mount the chariot of the skelet
+[6/7] ^a-1  (1 blk, 98 src, 2416 payload) … 3.9s  The Song of Ethical Conduct, composed by the great m
+[7/7] ^a-2  (1 blk, 92 src, 2217 payload) … 6.6s  Translated, edited, and finalized by the Paṇḍita Vaj
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFj_-en.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFj_-en.jsonl
+calls  7 planned for 35 blocks; 35 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2
+
+===== 2026-12-19T21:24:05 --headings
+source     : 1-SOURCES/Text/At_3CFj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 15.0s  The Song of Conduct
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFj_-en.md  (6 heading(s) translated this run)

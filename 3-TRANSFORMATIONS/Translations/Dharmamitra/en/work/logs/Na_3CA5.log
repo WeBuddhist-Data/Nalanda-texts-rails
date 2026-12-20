@@ -1,0 +1,30 @@
+
+===== 2026-12-20T01:32:13 blocks
+source     : 1-SOURCES/Text/Na_3CA5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 8 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 155 src, 1296 payload) … 2.4s  In the language of India:
+[2/8] ^1-1  (1 blk, 418 src, 2003 payload) … 3.9s  One who desires to increase their wisdom should prep
+[3/8] ^1-2  (1 blk, 872 src, 3567 payload) … 12.6s  Then, with the mantra *oṃ svabhāva viśuddhāḥ sarvadh
+[4/8] ^1-3  (1 blk, 470 src, 3712 payload) … 9.4s  Then, perform the recitation:
+[5/8] ^2-1  (1 blk, 360 src, 2612 payload) … 10.0s  As for the benefits of this: if practiced for one da
+[6/8] ^3-1  (1 blk, 31 src, 3251 payload) … 2.6s  The duration of the practice should be seven days.
+[7/8] ^4-1,^4-2,^4-3  (3 blk, 618 src, 4184 payload) … 17.0s  The signs are the emergence of light, sounds, and so
+[8/8] ^a-1  (1 blk, 111 src, 2942 payload) … 1.3s  This concludes “Increasing the Intelligence of Mañju
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA5-en.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CA5-en.jsonl
+calls  8 planned for 11 blocks; 11 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-2: 1→7, ^1-3: 1→7, ^2-1: 1→7, ^4-2: 1→8
+
+===== 2026-12-20T01:33:12 --headings
+source     : 1-SOURCES/Text/Na_3CA5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.6s  The Increase of Intelligence through Mañjuśrīvajra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA5-en.md  (8 heading(s) translated this run)
