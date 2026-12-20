@@ -144,6 +144,8 @@ def run_text(src, args, track, log_dir, print_lock):
                 "--out", str(track)]
         if args.public:
             base += ["--sleep", "4"]
+        if args.heading_style:
+            base += ["--heading-style", args.heading_style]
         results = []
         for extra in ([], ["--headings"]):
             with log.open("a", encoding="utf-8") as fh:
@@ -168,6 +170,8 @@ def main():
     p.add_argument("--lang", default="english")
     p.add_argument("--tag", default="en")
     p.add_argument("--track", default="3-TRANSFORMATIONS/Translations/Dharmamitra/en")
+    p.add_argument("--heading-style", default=None,
+                   help="passed to dm_translate.py --heading-style (default: its HEADING_STYLE)")
     p.add_argument("--shards", type=int, default=1, help="number of slices the corpus is split into")
     p.add_argument("--shard", type=int, default=0, help="which slice this session runs (0-based)")
     p.add_argument("--workers", type=int, default=4, help="texts at once in this session")

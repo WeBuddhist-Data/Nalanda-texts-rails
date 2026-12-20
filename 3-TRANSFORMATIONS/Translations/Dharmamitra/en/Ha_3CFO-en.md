@@ -29,7 +29,7 @@ style_instruction: Translate this passage of a classical Indian Buddhist treatis
 heading_style_instruction: "This is a section heading of a Tibetan Buddhist text. Translate it into the target language as a short heading: one line only, no sentence, no commentary, no explanation, no quotation marks. Keep any leading numeral such as '1.' exactly as it is. Keep proper names and mantra syllables in transliteration rather than translating them."
 rails_used: none
 generated: 2026-12-20
-blocks_translated: 201
+blocks_translated: 202
 blocks_total: 202
 headings_translated: 9
 title_translated: True
@@ -211,7 +211,33 @@ The *su* is changed to *ru*, which is then replaced by the visarga (*visarjanīy
 
 ![[Ha_3CFO#^8-9]]
 
-*[not yet translated]* ^8-9
+vṛkṣaḥ
+vṛkṣau
+vṛkṣāḥ
+vṛkṣam
+vṛkṣau
+vṛkṣān
+vṛkṣeṇa
+vṛkṣābhyām
+vṛkṣaiḥ
+vṛkṣāya
+vṛkṣābhyām
+vṛkṣebhyaḥ
+vṛkṣāt
+vṛkṣābhyām
+vṛkṣebhyaḥ
+vṛkṣasya
+vṛkṣayoḥ
+vṛkṣāṇām
+vṛkṣe
+vṛkṣayoḥ
+vṛkṣeṣu
+he vṛkṣa
+he vṛkṣau
+he vṛkṣāḥ
+Bhṛgu
+Gaja
+One should understand other words ending in *a*, such as *plakṣa* and so forth, in the same manner. ^8-9
 
 ![[Ha_3CFO#^8-10]]
 

@@ -120,3 +120,21 @@ wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md  (201/202 bloc
 ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ha_3CFO-en.jsonl
 calls  63 planned for 182 blocks; 182 blocks translated
 note   170 block(s) where the translation's line count differs from the source's (id: source→output): ^8-10: 1→11, ^8-11: 1→12, ^8-12: 1→27, ^8-13: 1→10, ^8-14: 1→11, ^8-15: 1→27, ^8-16: 1→9, ^8-17: 1→10, ^8-18: 1→26, ^8-19: 1→9 …
+
+===== 2026-12-20T13:03:02 blocks (^8-9 with the sanskrit-unspaced rescue)
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 202 total, 201 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^8-9  (1 blk, 314 src, 3032 payload) …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+
+    ! backend refused this input 2 times: backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'
+    rescue ^8-9: minimal context …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; 2 parts …     ! attempt 1/6 failed (backend error returned as translation: 'Error in translation: 400 Client Error: Bad Request for url: http://host.docker.internal:8078/v1/chat/completions'); retrying in 2s
+refused; Sanskrit words without ་ … 34.9s  vṛkṣaḥ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md  (202/202 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ha_3CFO-en.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^8-9: 1→28

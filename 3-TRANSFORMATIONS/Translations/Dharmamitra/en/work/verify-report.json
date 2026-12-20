@@ -1,26 +1,18 @@
 {
  "set": "root",
  "texts": 442,
- "passing": 441,
+ "passing": 442,
  "texts_with_problem": {
   "missing_file": 0,
   "ids": 0,
-  "untranslated": 1,
+  "untranslated": 0,
   "title": 0,
   "headings": 0,
   "tibetan": 0,
   "markers": 0,
   "api_error": 0
  },
- "parity_blocks": 19044,
+ "parity_blocks": 19045,
  "split_blocks": 654,
- "failing": [
-  {
-   "text": "Ha_3CFO",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ha_3CFO-en.md",
-   "untranslated": 1,
-   "parity": 182,
-   "split_blocks": 1
-  }
- ]
+ "failing": []
 }

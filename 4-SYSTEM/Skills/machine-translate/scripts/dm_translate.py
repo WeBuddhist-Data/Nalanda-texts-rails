@@ -168,6 +168,31 @@ class BackendErrorText(ValueError):
 class BackendRefused(RuntimeError):
     """The backend keeps refusing this exact input; retrying it unchanged won't help."""
 
+# Vowel signs and marks found only in Sanskrit written in Tibetan script
+# (long ā, anusvāra, visarga, vocalic ṛ/ṝ, candrabindu).
+SANSKRIT_MARKS_RE = re.compile("[\u0F71\u0F7E\u0F7F\u0F80\u0F81\u0F82\u0F83]")
+
+
+def sanskrit_unspaced(text, max_syllables=4):
+    """Drop the tsheg inside short Sanskrit words written in Tibetan script.
+
+    The backend refuses some such words with a tsheg inside them (e.g.
+    བྲྀཀྵཱ་བྷྱཱཾ) but takes them written solid (བྲྀཀྵཱབྷྱཱཾ). Only a shad-delimited
+    piece that carries a Sanskrit-only mark and has at most max_syllables
+    syllables is changed, so ordinary Tibetan prose is left as it is.
+    Used only as the last step of rescue_block; the source file is untouched.
+    """
+    pieces = re.split(r"(།)", text)
+    out = []
+    for p in pieces:
+        if (SANSKRIT_MARKS_RE.search(p) and "་" in p.strip().strip("་")
+                and len([s for s in p.split("་") if s.strip()]) <= max_syllables):
+            lead = p[: len(p) - len(p.lstrip())]
+            out.append(lead + p.strip().strip("་").replace("་", "") + p[len(p.rstrip()):])
+        else:
+            out.append(p)
+    return "".join(out)
+
 # Blocks longer than SPLIT_CHARS are translated in parts of at most
 # --batch-max-chars, split at Tibetan sentence ends, and joined back under their
 # one block ID. Single calls above ~2,000-2,500 characters time out, are cut
@@ -1314,6 +1339,16 @@ def main():
             return ("".join(o + j for o, j in outs).strip(), ctx0,
                     {"rescue": f"split-{len(parts)}", "split_parts": len(parts),
                      "split_part_chars": [len(pt) for pt, _ in parts]})
+        alt = sanskrit_unspaced(src)
+        if alt != src:
+            print("refused; Sanskrit words without ་ … ", end="", flush=True)
+            pb = dict(body0)
+            pb[SOURCE_LANG_FIELDS[args.source_language]] = alt
+            try:
+                return (call_api(pb, args.timeout, args.retries).strip(), ctx0,
+                        {"rescue": "sanskrit-unspaced", "sent_input": alt})
+            except BackendRefused as exc:
+                last = exc
         raise RuntimeError(f"rescue failed: {last}")
 
     for bi, batch in enumerate(batches, 1):
