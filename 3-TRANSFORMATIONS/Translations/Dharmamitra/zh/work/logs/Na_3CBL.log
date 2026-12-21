@@ -1,0 +1,24 @@
+
+===== 2026-12-21T05:40:47 blocks
+source     : 1-SOURCES/Text/Na_3CBL.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 3 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 140 src, 1396 payload) … 4.1s  梵语云：Dhūpayogaratnamālā-nāma；藏语云：《合香宝鬘》。
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 402 src, 2095 payload) … 4.5s  半两麝香脐中香，
+[3/3] ^a-1  (1 blk, 70 src, 1821 payload) … 5.1s  迦湿弥罗班智达亲承传授，译师仁钦桑布（Rin chen bzang po）译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBL-zh.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBL-zh.jsonl
+calls  3 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-21T05:41:00 --headings
+source     : 1-SOURCES/Text/Na_3CBL.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.3s  和香宝鬘
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBL-zh.md  (5 heading(s) translated this run)

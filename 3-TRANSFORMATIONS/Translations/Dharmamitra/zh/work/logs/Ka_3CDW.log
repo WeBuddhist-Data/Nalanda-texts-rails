@@ -1,0 +1,35 @@
+
+===== 2026-12-21T04:44:01 blocks
+source     : 1-SOURCES/Text/Ka_3CDW.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 64 total, 0 already in ledger, 64 to do
+batching   : 13 calls for 64 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1050 src, 2288 payload) … 7.6s  令诸有情于正法生信，
+[2/13] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1144 src, 3344 payload) … 7.7s  抛弃自利之解脱，
+[3/13] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (7 blk, 1137 src, 3685 payload) … 7.0s  若至病弱老迈与死亡之时，
+[4/13] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (6 blk, 1160 src, 3287 payload) … 13.8s  自身为死主魔所欺诳时，
+[5/13] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (6 blk, 1057 src, 3132 payload) … 9.8s  纵有如须弥之罪业聚，
+[6/13] ^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (6 blk, 1137 src, 3388 payload) … 6.8s  爱恋儿女为轮回牢桩，
+[7/13] ^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44  (7 blk, 1170 src, 3326 payload) … 13.6s  我今向汝作慈悲教诫，
+[8/13] ^1-45,^1-46,^1-47,^1-48,^1-49  (5 blk, 816 src, 3120 payload) … 8.8s  若欲求安乐并欲断痛苦，
+[9/13] ^1-50,^1-51,^1-52  (3 blk, 1164 src, 3217 payload) … 6.2s  分别为山所压之有情，
+[10/13] ^1-53,^1-54,^1-55  (3 blk, 589 src, 3642 payload) … 4.6s  手足颤抖口眼涕泪流，
+[11/13] ^1-56,^1-57  (2 blk, 985 src, 3307 payload) … 7.9s  死主魔绳紧缚时，
+[12/13] ^1-58,^1-59,^1-60  (3 blk, 1023 src, 3980 payload) … 6.0s  造恶之人死见过，
+[13/13] ^1-61,^1-62,^1-63,^1-64  (4 blk, 1067 src, 3881 payload) … 10.5s  见狱铁室心生喜，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDW-zh.md  (64/64 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ka_3CDW-zh.jsonl
+calls  13 planned for 64 blocks; 64 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 3→5, ^1-62: 6→7, ^1-64: 2→1
+
+===== 2026-12-21T04:45:52 --headings
+source     : 1-SOURCES/Text/Ka_3CDW.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 4.3s  生信明灯
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDW-zh.md  (2 heading(s) translated this run)

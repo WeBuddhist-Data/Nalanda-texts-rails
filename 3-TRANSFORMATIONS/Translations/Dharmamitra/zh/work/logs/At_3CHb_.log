@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:48:15 blocks
+source     : 1-SOURCES/Text/At_3CHb_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 1119 payload) … 5.0s  顶礼吉祥金刚摧破尊！
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1139 src, 2647 payload) … 7.9s  欲依大圣欢喜天之事业而满一切所愿、成就受用且具足誓言之修持者，当于悦意舍宅之中，作一极平坦如镜面之圆形曼
+[3/3] ^a-1  (1 blk, 70 src, 2373 payload) … 17.7s  吉祥燃灯贤（Dpal mar me mdzad bzang po）所造，令求财物与饮食者获益之殊胜法门圆
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHb_-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHb_-zh.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T00:48:46 --headings
+source     : 1-SOURCES/Text/At_3CHb_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.5s  欢喜天成就法·赐贫乏者宝藏
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHb_-zh.md  (5 heading(s) translated this run)

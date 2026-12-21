@@ -1,0 +1,37 @@
+
+===== 2026-12-21T05:10:34 blocks
+source     : 1-SOURCES/Text/Na_3CAG.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 15 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1  (1 blk, 120 src, 1189 payload) … 4.8s  梵语云：Ārya-mahāpratisarā-vidyācakra-nibandhanam；藏语云：《圣
+[2/15] ^1-1,^1-2  (2 blk, 919 src, 2548 payload) … 9.8s  稽首能满诸有情，一切心愿大随求。
+[3/15] ^1-3,^1-4,^1-5,^1-6  (4 blk, 907 src, 3827 payload) … 8.9s  其外四方，当钉入量约八指、以红栴檀所熏染红线周匝缠绕之佉陀罗木橛，以白芥子及“唵 伽伽伽多”（oṃ gh
+[4/15] ^1-7  (1 blk, 352 src, 2434 payload) … 5.1s  在如量之白氎布或桦皮上，以安住于玛尼迦皿之牛黄、郁金、龙脑、栴檀与摩罗迦等香药，用军荼花及阿罗迦花芽画作
+[5/15] ^2-1  (1 blk, 119 src, 2470 payload) … 5.3s  于第二辐圈，书写：“唵 尸佉隶 尸靤迦隶 瞿咤瞿咤尼 伽多耶 伽多耶 伽咤尼 某甲 扇底 俱嚧 娑嚩诃”
+[6/15] ^3-1  (1 blk, 155 src, 2596 payload) … 3.9s  于第三辐圈，书写：“唵 婆耶曩舍尼 怛罗娑尼 怛罗娑尼 怛罗娑耶 怛罗娑耶 怛罗娑耶 微矩致 吠咤多 尸
+[7/15] ^4-1,^4-2,^4-3  (3 blk, 1074 src, 3829 payload) … 7.8s  于第四辐圈，当随所欲画四瓣莲花，其间画四把三股金刚杵；于诸莲花上，当画由八个“吽”（hūṃ）字围绕之种子
+[8/15] ^5-1  (1 blk, 62 src, 3538 payload) … 4.3s  于第五辐圈，当书写二十五个“颉哩”（hrīḥ）字鬘。
+[9/15] ^6-1  (1 blk, 385 src, 3714 payload) … 7.2s  于第六辐圈，当书写：“唵 阿波啰尔多摩诃提尾怛啰咤”（oṃ aparājitāmahādevi traṭ
+[10/15] ^7-1  (1 blk, 407 src, 3507 payload) … 6.4s  于第七辐圈，当书写：“唵 准提 颉哩”（oṃ cunde hrīḥ）、“唵 摩尼准尼 颉哩”（oṃ ma
+[11/15] ^8-1  (1 blk, 374 src, 3774 payload) … 6.3s  于第八辐圈，当书写：“唵 曩隶 怛囕”（oṃ nare traṃ）、“唵 罗乞叉细枳尔帝 耽”（oṃ r
+[12/15] ^9-1,^9-2,^9-3  (3 blk, 1147 src, 4573 payload) … 7.1s  于第九辐圈，当画三十二竖立金刚杵。其上当书写如下诸种子字：乞闪（kṣaṃ）、苏冈（sūkaṃ）、部咙 唵
+[13/15] ^9-4  (1 blk, 60 src, 3213 payload) … 3.2s  圣大随求大明王母轮之净心。
+[14/15] ^a-1  (1 blk, 51 src, 2646 payload) … 6.4s  圣龙树阿阇黎所造圆满。
+[15/15] ^a-2  (1 blk, 69 src, 1701 payload) … 3.2s  班智达达摩塞那（Dharmasena）与译师沙弥虚空金刚（Namkha Dorje / nam mkha
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAG-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAG-zh.jsonl
+calls  15 planned for 23 blocks; 23 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4, ^1-4: 1→4
+
+===== 2026-12-21T05:12:04 --headings
+source     : 1-SOURCES/Text/Na_3CAG.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 7.5s  圣大随求大明王曼荼罗
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAG-zh.md  (14 heading(s) translated this run)

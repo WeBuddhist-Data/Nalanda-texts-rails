@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:35:59 blocks
+source     : 1-SOURCES/Text/At_3CH6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 168 src, 1430 payload) … 4.8s  梵语云：摩诃衍那波他 సాధన 僧蘖啰贺（Mahāyānapathasādhanasaṃgraha）；藏
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1124 src, 2878 payload) … 6.8s  过去与现在诸善逝，
+[3/5] ^1-11,^1-12  (2 blk, 111 src, 2063 payload) … 7.7s  我亦证得佛果位，
+[4/5] ^a-1  (1 blk, 62 src, 1671 payload) … 3.8s  大阿阇黎吉祥燃灯智（dpal mar me mdzad ye shes）所造圆满。
+[5/5] ^a-2  (1 blk, 107 src, 1739 payload) … 4.6s  印度堪布班智达彼本人与译师比丘善慧（dge ba'i blo gros）翻译、校订并决择审定。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH6-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH6-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:36:27 --headings
+source     : 1-SOURCES/Text/At_3CH6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.8s  大乘道修法极略
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH6-zh.md  (6 heading(s) translated this run)

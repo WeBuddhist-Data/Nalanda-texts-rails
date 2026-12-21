@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:48:51 blocks
+source     : 1-SOURCES/Text/At_3CHc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 26 total, 0 already in ledger, 26 to do
+batching   : 6 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1125 payload) … 4.0s  顶礼吉祥金刚摧破尊！
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1189 src, 2703 payload) … 14.3s  欲回遮恶曜凶时之具誓修行者，应如前绘制坛城。于坛城中央安置具相宝瓶，色蓝且具主尊之相，对其奉献主尊近修百
+[3/6] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 974 src, 2859 payload) … 5.1s  献供者：吽！十方一切清净殊胜物，
+[4/6] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1119 src, 3237 payload) … 6.9s  随后赞颂诸曜并奉献食子者：
+[5/6] ^2-7,^2-8,^2-9,^2-10,^2-11  (5 blk, 697 src, 3099 payload) … 20.1s  西北大曜太阳尊，
+[6/6] ^a-1  (1 blk, 39 src, 1804 payload) … 10.4s  吉祥Dīpaṅkarabhadra所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHc_-zh.md  (26/26 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHc_-zh.jsonl
+calls  6 planned for 26 blocks; 26 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 5→1, ^1-4: 4→5
+
+===== 2026-12-21T00:49:52 --headings
+source     : 1-SOURCES/Text/At_3CHc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.6s  回遮恶曜仪轨·海云
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHc_-zh.md  (6 heading(s) translated this run)

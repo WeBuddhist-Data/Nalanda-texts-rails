@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:47:42 blocks
+source     : 1-SOURCES/Text/At_3CHZ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 4 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 129 src, 1429 payload) … 7.8s  顶礼吉祥金刚摧破尊！
+[2/4] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1063 src, 2775 payload) … 8.3s  应从恶龙所居之地取土、石、木、水等，筑成一肘见方的坛台。于其上如前绘制八大龙王曼荼罗，四周环绕陈设诸种龙
+[3/4] ^1-5,^1-6  (2 blk, 285 src, 3088 payload) … 4.9s  此外，若针对刹帝利种姓，当用麻风病人之颅骨；针对吠舍种姓，当用红牛右角；针对婆罗门种姓，当用绝嗣者之颅骨
+[4/4] ^a-1  (1 blk, 39 src, 2068 payload) … 7.1s  吉祥Dīpaṅkarabhadra所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHZ-zh.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHZ-zh.jsonl
+calls  4 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-21T00:48:10 --headings
+source     : 1-SOURCES/Text/At_3CHZ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.5s  将所修龙众置于厌祷之仪轨：断命剃刀
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHZ-zh.md  (5 heading(s) translated this run)

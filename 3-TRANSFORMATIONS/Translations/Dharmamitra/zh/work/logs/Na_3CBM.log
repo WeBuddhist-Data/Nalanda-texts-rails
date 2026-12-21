@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:40:52 blocks
+source     : 1-SOURCES/Text/Na_3CBM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 4 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 36 src, 1092 payload) … 3.9s  顶礼三宝！
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1154 src, 2630 payload) … 14.7s  沉香、多摩罗叶、白胶香、石花、郁金、莎草根、蜂蜡、婆罗迦，
+[3/4] ^1-7,^1-8,^1-9  (3 blk, 382 src, 2444 payload) … 4.3s  木香、花蕊、干姜、芒果与柯拉相和，为熏染饮品之法；
+[4/4] ^a-1  (1 blk, 94 src, 1983 payload) … 6.0s  龙树（Klu sgrub）阿阇梨所造《合香棋盘格配方颂》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBM-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBM-zh.jsonl
+calls  4 planned for 11 blocks; 11 blocks translated
+
+===== 2026-12-21T05:41:21 --headings
+source     : 1-SOURCES/Text/Na_3CBM.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.6s  香剂合和图表
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBM-zh.md  (5 heading(s) translated this run)

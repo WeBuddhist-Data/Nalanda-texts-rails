@@ -1,0 +1,36 @@
+
+===== 2026-12-21T05:43:10 blocks
+source     : 1-SOURCES/Text/Na_3CBQ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 88 total, 0 already in ledger, 88 to do
+batching   : 14 calls for 88 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1,^I-2  (2 blk, 168 src, 1429 payload) … 3.7s  梵语云：Vyaśa-sujantu-bindupoṣa-nāma；藏语云：《世相论·养民水滴》。
+[2/14] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1167 src, 2904 payload) … 8.7s  吉祥生处妙吉祥，诸吉祥中之吉祥，
+[3/14] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (8 blk, 1088 src, 2985 payload) … 6.0s  虚诳之言切莫说，
+[4/14] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1175 src, 3369 payload) … 6.9s  年少之时当学明，
+[5/14] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1156 src, 3304 payload) … 10.4s  具智善巧若欲令，
+[6/14] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44  (8 blk, 1164 src, 3240 payload) … 10.4s  不尔自性恶劣人，
+[7/14] ^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52  (8 blk, 1151 src, 3209 payload) … 8.3s  亦有盲目愚蒙者，
+[8/14] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59,^1-60  (8 blk, 1154 src, 3395 payload) … 7.2s  杀生等类属于身，
+[9/14] ^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (8 blk, 1150 src, 3202 payload) … 7.1s  纵如芥子许疮口，
+[10/14] ^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75,^1-76  (8 blk, 1164 src, 3450 payload) … 7.4s  具德之人悭吝缚，
+[11/14] ^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (7 blk, 1184 src, 3241 payload) … 6.8s  如今嗔恚具傲慢，
+[12/14] ^1-84  (1 blk, 53 src, 2057 payload) … 4.6s  世俗规诫论·养育人滴论
+[13/14] ^a-1  (1 blk, 52 src, 1965 payload) … 6.9s  导师龙树亲造圆满。
+[14/14] ^a-2  (1 blk, 91 src, 1870 payload) … 3.2s  印度堪布尸罗因陀罗菩提（Śīlendrabodhi）与大校译官比丘智军（Yeshe De，Ye shes
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBQ-zh.md  (88/88 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBQ-zh.jsonl
+calls  14 planned for 88 blocks; 88 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 4→3, ^1-2: 4→2, ^1-56: 5→6
+
+===== 2026-12-21T05:44:47 --headings
+source     : 1-SOURCES/Text/Na_3CBQ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.5s  处世论·养生一滴
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBQ-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,32 @@
+
+===== 2026-12-21T05:06:26 blocks
+source     : 1-SOURCES/Text/Na_3C9z_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 46 total, 0 already in ledger, 46 to do
+batching   : 11 calls for 46 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 134 src, 1373 payload) … 2.8s  梵语云：Nirdeśanābhiṣekakrama-nāma；藏语云：灌顶次第开示。
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 714 src, 2395 payload) … 5.7s  依于何者作清净，
+[3/11] ^2-1  (1 blk, 134 src, 1961 payload) … 5.6s  部族三昧堪为器，
+[4/11] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1091 src, 3132 payload) … 8.7s  我所宣说之三类，
+[5/11] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (6 blk, 1039 src, 3063 payload) … 8.3s  不退转而从轮回，
+[6/11] ^3-14,^3-15  (2 blk, 302 src, 2650 payload) … 3.8s  复次空性之菩提，
+[7/11] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8  (8 blk, 1046 src, 3317 payload) … 6.3s  宝座祈祷发音声，
+[8/11] ^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15  (7 blk, 1124 src, 3234 payload) … 6.5s  诸法离言与文字，
+[9/11] ^4-16,^4-17,^4-18,^4-19,^4-20  (5 blk, 616 src, 2850 payload) … 3.9s  胜妙真实正等觉，
+[10/11] ^a-1  (1 blk, 63 src, 1903 payload) … 5.2s  至尊龙树所造《示灌顶次第》圆满。
+[11/11] ^a-2  (1 blk, 114 src, 1874 payload) … 3.6s  印度堪布迦耶陀罗（Gayādhara）尊前者与西藏译师比丘益西桑布（Ye shes bzang po）共
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9z_-zh.md  (46/46 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9z_-zh.jsonl
+calls  11 planned for 46 blocks; 46 blocks translated
+
+===== 2026-12-21T05:07:26 --headings
+source     : 1-SOURCES/Text/Na_3C9z_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 3.3s  灌顶次第开示
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9z_-zh.md  (9 heading(s) translated this run)

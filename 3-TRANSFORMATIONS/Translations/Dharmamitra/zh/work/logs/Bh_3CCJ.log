@@ -1,0 +1,26 @@
+
+===== 2026-12-21T01:14:09 blocks
+source     : 1-SOURCES/Text/Bh_3CCJ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 127 src, 1366 payload) … 3.6s  梵语云：Madhyamārthasaṃgraha；藏语云：《中观义集》。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 892 src, 2552 payload) … 9.2s  虽已如实证无生，
+[3/5] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 616 src, 2666 payload) … 5.0s  世俗如其显现者，
+[4/5] ^a-1  (1 blk, 66 src, 1925 payload) … 7.1s  清辩论师（Bhāviveka）所造《中观摄义》圆满。
+[5/5] ^a-2  (1 blk, 61 src, 1857 payload) … 4.1s  由译师楚臣杰哇（Tsultrim Gyalwa，Tshul khrims rgyal ba）翻译、校订并
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Bh_3CCJ-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Bh_3CCJ-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T01:14:38 --headings
+source     : 1-SOURCES/Text/Bh_3CCJ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.6s  中观摄义
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Bh_3CCJ-zh.md  (7 heading(s) translated this run)

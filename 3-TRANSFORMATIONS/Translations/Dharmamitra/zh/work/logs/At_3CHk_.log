@@ -1,0 +1,33 @@
+
+===== 2026-12-21T00:52:00 blocks
+source     : 1-SOURCES/Text/At_3CHk_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 9 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1  (1 blk, 60 src, 1122 payload) … 4.1s  顶礼薄伽梵吉祥金刚摧破尊！
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1129 src, 2643 payload) … 7.7s  如云“甚深佛行境”等，于圆满次第有三口诀。依住声静虑断除诸有情业际之声有二：空性之声与鬘声。空性之声有六
+[3/9] ^1-5,^1-6,^1-7,^1-8  (4 blk, 660 src, 3252 payload) … 5.6s  安住于基而放置故，远离境与心，名为印于顿超中决断。
+[4/9] ^2-1,^2-2  (2 blk, 1053 src, 3382 payload) … 11.9s  相遇之声有五种：摄持生起次第住声静虑、令心安住之身语轮鬘住声静虑、自性清净法性鬘住声静虑、圆满次第以法性
+[5/9] ^2-3,^2-4,^2-5  (3 blk, 1067 src, 4240 payload) … 11.1s  字鬘住声静虑者，修持者自身于安乐座上双足跏趺、双手结等持印，双目垂视鼻端。心意专注投入于迅速旋转之白色元
+[6/9] ^2-6,^2-7,^2-8  (3 blk, 1142 src, 4097 payload) … 8.3s  自性清净法鬘住声静虑者，以远离造作显现之相，将自性置于本然清净中，缘起定落于诸佛之行境，轮涅安住于各自本
+[7/9] ^2-9,^2-10  (2 blk, 1068 src, 4123 payload) … 7.2s  对此，初学者应行之次第为：晨起供养天尊，正午进行诵修，午后修习圆满次第；于夜间亦如是分段而修。如是行之，
+[8/9] ^2-11  (1 blk, 504 src, 3800 payload) … 7.4s  若问彼所缘当如何作观？第一、由虚空界中以“吽”字作护轮；第二、为清净身语罪业故，行供养、赞叹与忏悔；第三
+[9/9] ^a-1  (1 blk, 56 src, 3498 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+337.1s  大阿阇梨吉祥燃灯贤（dpal mar me mdzad bzang po）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHk_-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHk_-zh.jsonl
+calls  9 planned for 21 blocks; 21 blocks translated
+
+===== 2026-12-21T00:58:40 --headings
+source     : 1-SOURCES/Text/At_3CHk_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.2s  住声禅定
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHk_-zh.md  (6 heading(s) translated this run)

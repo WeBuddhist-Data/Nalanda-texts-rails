@@ -1,0 +1,31 @@
+
+===== 2026-12-21T05:06:52 blocks
+source     : 1-SOURCES/Text/Na_3CA3.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 32 total, 0 already in ledger, 32 to do
+batching   : 9 calls for 32 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 193 src, 1461 payload) … 4.6s  梵语云：Prajñāpāramitāhṛdayasādhana（般若波罗蜜多心成就法）；藏语云：般若波罗
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 906 src, 2693 payload) … 5.5s  三世一切诸佛基、道与果皆是彼，
+[3/9] ^1-5,^1-6  (2 blk, 1065 src, 3538 payload) … 6.5s  此世以及他方世界中，
+[4/9] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1006 src, 4216 payload) … 7.8s  佛子汝及此界他方中，
+[5/9] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (7 blk, 1070 src, 3251 payload) … 9.9s  于平等性界中观想须弥山王，
+[6/9] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (6 blk, 1059 src, 3230 payload) … 7.8s  怙主观音菩萨，
+[7/9] ^1-26,^1-27,^1-28  (3 blk, 634 src, 3103 payload) … 7.7s  若欲入定则将眷属等，
+[8/9] ^a-1  (1 blk, 104 src, 2360 payload) … 5.4s  大阿阇梨Klu sgrub snying po所造《般若波罗蜜多心要成就法》圆满。
+[9/9] ^a-2  (1 blk, 116 src, 2115 payload) … 5.9s  印度堪布Vairocanarakṣita与吐蕃译师Klan chung所译，后由Stag lo tsA 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA3-zh.md  (32/32 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA3-zh.jsonl
+calls  9 planned for 32 blocks; 32 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-8: 4→5, ^1-9: 3→4
+
+===== 2026-12-21T05:07:53 --headings
+source     : 1-SOURCES/Text/Na_3CA3.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.7s  般若波罗蜜多心经成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA3-zh.md  (6 heading(s) translated this run)

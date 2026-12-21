@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:13:01 blocks
+source     : 1-SOURCES/Text/At_3CFz_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 4 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 173 src, 1436 payload) … 8.1s  梵语云：Prajñāsukhaya-padmayamārisādhana-nāma；藏语云：莲花阎魔敌慧
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1134 src, 2885 payload) … 6.7s  忆念有情具悲心，
+[3/4] ^1-9,^1-10,^1-11,^1-12,^1-13  (5 blk, 546 src, 2768 payload) … 7.9s  吽，金刚三昧耶金刚语，
+[4/4] ^a-1  (1 blk, 117 src, 1892 payload) … 5.0s  印度堪布阿底峡（Atiśa，Dīpaṃkara）所造圆满。瑜伽士Prajñāśrījñānakīrti自
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFz_-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFz_-zh.jsonl
+calls  4 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:13:29 --headings
+source     : 1-SOURCES/Text/At_3CFz_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 7.5s  莲花阎魔敌智慧极乐成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFz_-zh.md  (5 heading(s) translated this run)

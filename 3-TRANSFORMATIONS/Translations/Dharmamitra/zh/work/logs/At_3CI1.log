@@ -1,0 +1,26 @@
+
+===== 2026-12-21T01:11:55 blocks
+source     : 1-SOURCES/Text/At_3CI1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1144 payload) … 3.4s  顶礼吉祥金刚摧破尊！
+[2/5] ^1-1  (1 blk, 894 src, 2233 payload) … 5.8s  具足誓言的修持者若欲于吉祥金刚摧破尊父母无二坛城中灌顶，当先于适悦房舍中先行地仪轨等，随后建立吉祥金刚摧
+[3/5] ^1-2,^1-3  (2 blk, 886 src, 3632 payload) … 6.9s  随后，如沐浴仪轨中所出而行近触、洒水等法。自身双手虚心合掌，二大拇指竖立，二小指内屈，诵：“唵 摩诃夜叉
+[4/5] ^1-4,^1-5,^1-6  (3 blk, 465 src, 3263 payload) … 5.2s  随后，具足誓言的四位修持者从四方作供养与赞叹，为息灭诸障难而各献食子一枚。继而观想父母尊之智慧萨埵，每执
+[5/5] ^a-1  (1 blk, 102 src, 2126 payload) … 3.1s  吉祥阿底峡（Atiśa）所造《父母双尊坛城灌顶妙施胜乐》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI1-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI1-zh.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-21T01:12:20 --headings
+source     : 1-SOURCES/Text/At_3CI1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.6s  双运父母坛城灌顶妙施乐
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI1-zh.md  (5 heading(s) translated this run)

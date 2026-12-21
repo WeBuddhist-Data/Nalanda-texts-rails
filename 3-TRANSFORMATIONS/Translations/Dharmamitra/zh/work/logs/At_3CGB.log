@@ -1,0 +1,34 @@
+
+===== 2026-12-21T00:18:03 blocks
+source     : 1-SOURCES/Text/At_3CGB.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 12 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 72 src, 1132 payload) … 4.2s  欲修持圣马头明王法者，首先应念诵此咒：
+[2/12] ^1-1,^1-2,^1-3  (3 blk, 1075 src, 2605 payload) … 8.8s  念诵“嗡 娑跋瓦 尾秫驮 萨尔瓦 达尔玛 娑跋瓦 尾秫度 吭”（oṃ svabhāva-viśuddhā
+[3/12] ^1-4,^1-5  (2 blk, 289 src, 3516 payload) … 8.9s  我于一切时分中，
+[4/12] ^1-6  (1 blk, 1084 src, 3957 payload) … 6.9s  随后，依序修习慈、悲、喜、舍四梵住。诵“嗡 舜若多 枳娘那 跋折啰 娑婆嚩 阿atm多郭 吭”（oṃ ś
+[5/12] ^1-7  (1 blk, 1572 src, 4799 payload) … long block, 2 parts … 13.0s  修行者观想自身心识为一“朗”（raṃ）字。自彼黄色“朗”字放光复收，观想化为一日轮。日轮之上，观想自身为
+[6/12] ^1-8  (1 blk, 1055 src, 4376 payload) … 10.9s  左手结期克印高举，安住于日轮之上，如是观想其标识手印。将舌观想为五钴金刚杵，于五钴金刚杵上安布“萨尔瓦嘎
+[7/12] ^1-9,^1-10,^1-11  (3 blk, 1006 src, 3835 payload) … 13.8s  从心间的十字金刚杵放射出如铁钩般的光芒，由此迎请安住于日轮之上的成就吉祥马头明王。从绿色十字金刚杵放射光
+[8/12] ^1-12,^1-13  (2 blk, 712 src, 3718 payload) … 6.3s  智慧哈雅格里瓦胜马尊，
+[9/12] ^1-14,^1-15,^1-16  (3 blk, 1119 src, 3971 payload) … 9.8s  若欲降伏天魔，当供养持五股金刚杵之手；若欲统摄一切大力天龙，当供养持大法螺之手；若欲息除自他一切痛苦，当
+[10/12] ^1-17,^1-18  (2 blk, 302 src, 3358 payload) … 4.6s  若遇一切痈疽、白喉与炭疽之疾，对泥土加持真言而涂抹患处，即得平息。
+[11/12] ^2-1,^2-2,^2-3  (3 blk, 1012 src, 3345 payload) … 11.2s  若欲施放食子，自观为吉祥马头明王，心间红色“hrīḥ”字放射光明照彻十方，观一切有情悉成马头明王。马头明
+[12/12] ^a-1  (1 blk, 53 src, 2828 payload) … 5.0s  吉祥燃灯智（dpal mar me mdzad ye shes）阿阇梨所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGB-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGB-zh.jsonl
+calls  12 planned for 23 blocks; 23 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-11: 1→5, ^1-12: 1→6
+
+===== 2026-12-21T00:19:46 --headings
+source     : 1-SOURCES/Text/At_3CGB.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.7s  圣马头明王成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGB-zh.md  (6 heading(s) translated this run)

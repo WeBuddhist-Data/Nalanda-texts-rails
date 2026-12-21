@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:08:55 blocks
+source     : 1-SOURCES/Text/Na_3CAA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 3 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1150 src, 2393 payload) … 7.0s  顶礼具德威力主金刚手！
+[2/3] ^1-7  (1 blk, 55 src, 2401 payload) … 9.6s  起后食时于食聚，观想所现诸损害，悉皆作意以焚烧。
+[3/3] ^a-1  (1 blk, 41 src, 2192 payload) … 3.1s  圣者龙树造毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAA-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAA-zh.jsonl
+calls  3 planned for 8 blocks; 8 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 4→6
+
+===== 2026-12-21T05:09:15 --headings
+source     : 1-SOURCES/Text/Na_3CAA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 6.2s  除障甘露
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAA-zh.md  (4 heading(s) translated this run)

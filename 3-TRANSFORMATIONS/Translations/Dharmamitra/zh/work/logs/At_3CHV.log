@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:46:48 blocks
+source     : 1-SOURCES/Text/At_3CHV.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 6 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 38 src, 1132 payload) … 3.9s  顶礼吉祥金刚手！
+[2/6] ^1-1  (1 blk, 702 src, 2027 payload) … 6.3s  具足三昧耶的修持者若欲修成种种神变以怖畏种种所修对象，当于悦意房舍中修习圣金刚摧碎之瑜伽。随宜积集近修、
+[3/6] ^1-2  (1 blk, 547 src, 2911 payload) … 7.4s  若修爪类猛兽之群，当取其自身之血肉、毛发及五根，与面团混合捏成其形，依随心所欲之色彩加以涂染，令彼形相口
+[4/6] ^2-1  (1 blk, 433 src, 3699 payload) … 4.7s  若修羽翼飞禽之群以怖畏所修对象，当取其随心所欲之血肉、毛羽及右翼翎毛之尖端研磨成粉，与面团混合捏成所欲之
+[5/6] ^3-1,^3-2  (2 blk, 632 src, 3621 payload) … 14.3s  若修寻常具蹄旁生，欲令所修对象之身语意惊怖者，当取所修动物之右眼、蹄尖、毛发，与红布汁及十三种谷物之粉混
+[6/6] ^a-1  (1 blk, 39 src, 2950 payload) … 8.0s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHV-zh.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHV-zh.jsonl
+calls  6 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-21T00:47:33 --headings
+source     : 1-SOURCES/Text/At_3CHV.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 5.4s  名为旋火轮怖畏违逆种种事业仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHV-zh.md  (7 heading(s) translated this run)

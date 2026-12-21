@@ -1,0 +1,46 @@
+
+===== 2026-12-21T04:58:50 blocks
+source     : 1-SOURCES/Text/Na_3C9j_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 87 total, 0 already in ledger, 87 to do
+batching   : 20 calls for 87 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2  (2 blk, 131 src, 1383 payload) … 5.9s  梵语云：Vajrapāṇimārgāṣṭāṅga；藏语云：金刚手八支道。
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1151 src, 2842 payload) … 8.1s  五部忿怒同一部，
+[3/20] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1085 src, 3142 payload) … 6.8s  我所积集诸善根，
+[4/20] ^1-15,^1-16,^1-17,^1-18  (4 blk, 464 src, 3061 payload) … 3.9s  次当不离三等持而作念诵：“oṃ vajra-caṇḍa-mahāroṣaṇa hūṃ phaṭ”。陀罗尼
+[5/20] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 619 src, 2632 payload) … 5.9s  次当真实善宣说，
+[6/20] ^3-1  (1 blk, 44 src, 2216 payload) … 7.1s  次作药供养：amṛta-pūjā hoḥ /
+[7/20] ^4-1  (1 blk, 31 src, 2043 payload) … 3.0s  血供养为：rakta-pibata yaḥ /
+[8/20] ^5-1  (1 blk, 35 src, 1711 payload) … 5.4s  荟供为：gaṇa-pūjā hoḥ /
+[9/20] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9  (9 blk, 1152 src, 2905 payload) … 6.5s  随后回向残食：诵此咒并观想融入。以“oṃ akāro mukhaṃ sarva-dharmāṇām ād
+[10/20] ^7-1,^7-2,^7-3  (3 blk, 389 src, 2452 payload) … 4.2s  其后咒之差别者：
+[11/20] ^8-1,^8-2,^8-3  (3 blk, 830 src, 3100 payload) … 5.0s  彼等所施猛咒者，
+[12/20] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1069 src, 4226 payload) … 7.4s  复次密咒诸加行，
+[13/20] ^9-8,^9-9  (2 blk, 569 src, 2985 payload) … 5.8s  oṃ caṇḍamahāroṣaṇa hūṃ phaṭ / 诵此咒王一遍，能焚烧一切罪障。若针对部多等魔
+[14/20] ^10-1,^10-2,^10-3,^10-4,^10-5  (5 blk, 1176 src, 3879 payload) … 8.0s  次当宣说开光仪轨：
+[15/20] ^10-6,^10-7  (2 blk, 363 src, 3173 payload) … 4.7s  ! marker split failed; retrying 2 blocks singly
+    ^10-6 … 7.4s  经卷函帙当加持为金刚法（Rdo rje chos）与佛母般若波罗蜜多；佛塔当加持为毗卢遮那佛；金刚杵、铃
+    ^10-7 … 4.7s  [无正文内容，此为卷首符]
+[16/20] ^11-1,^11-2,^11-3,^11-4  (4 blk, 667 src, 3231 payload) … 4.6s  其后，若欲作中阴追荐之法，当于先前行近修之后作生者防护，净除骨殖或灵牌等之垢秽，以本尊之悲愍将亡者自三恶
+[17/20] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7  (7 blk, 852 src, 2924 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.2s  次当宣说护摩法：
+[18/20] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9,^13-10  (10 blk, 1169 src, 3407 payload) … 9.9s  次当宣说诸鬼魅。为制三处妙坛城，
+[19/20] ^13-11,^13-12,^13-13,^13-14,^13-15,^13-16  (6 blk, 727 src, 2725 payload) … 4.9s  通脉糙泻耳泻等，
+[20/20] ^a-1  (1 blk, 47 src, 1805 payload) … 3.8s  圣者龙树亲造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9j_-zh.md  (87/87 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9j_-zh.jsonl
+calls  20 planned for 87 blocks; 87 blocks translated
+note   1 batch(es) fell back to one-block calls: ^10-6,^10-7
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^7-2: 1→4
+
+===== 2026-12-21T05:02:32 --headings
+source     : 1-SOURCES/Text/Na_3C9j_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 4.2s  金刚手八支道
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9j_-zh.md  (17 heading(s) translated this run)

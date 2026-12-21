@@ -1,0 +1,36 @@
+
+===== 2026-12-21T06:40:02 blocks
+source     : 1-SOURCES/Text/Sh_3CDF.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 60 total, 0 already in ledger, 60 to do
+batching   : 14 calls for 60 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1  (1 blk, 63 src, 1147 payload) … 3.4s  唵娑嚩悉底！顶礼无二无别之上师与本尊！
+[2/14] ^1-1,^1-2  (2 blk, 723 src, 2268 payload) … 6.0s  于此，若自或他遭受秽气所染，
+[3/14] ^1-3,^1-4,^1-5  (3 blk, 1184 src, 3840 payload) … 7.9s  诵：“唵娑嚩婆嚩秫驮萨嚩达摩娑嚩婆嚩秫驮含”，化为空性。自空性界中，由“唵”字化光而出生具足色、声、香、
+[4/14] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 1168 src, 4314 payload) … 5.5s  吽！
+[5/14] ^1-12,^1-13,^1-14  (3 blk, 584 src, 2863 payload) … 5.6s  吽！
+[6/14] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 871 src, 3245 payload) … 7.0s  随后陈设供品，如是而言：
+[7/14] ^2-6,^2-7  (2 blk, 514 src, 2858 payload) … 4.7s  我与施资檀越等，
+[8/14] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 751 src, 3322 payload) … 8.1s  随后，若为疾疫等，则转移病患于替身之法如下：
+[9/14] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18  (8 blk, 892 src, 2732 payload) … 9.8s  肾病翻腾犹如水，
+[10/14] ^3-19,^3-20,^3-21  (3 blk, 993 src, 3375 payload) … 7.1s  生起安乐诸法者，
+[11/14] ^3-22  (1 blk, 360 src, 3080 payload) … 6.5s  使身不致死灭者，
+[12/14] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1033 src, 4022 payload) … 6.7s  敕诫秽垢主者：
+[13/14] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1079 src, 3535 payload) … 10.7s  示道者：吽！
+[14/14] ^5-7,^5-8,^5-9,^5-10,^5-11  (5 blk, 717 src, 3008 payload) … 5.8s  上方宿债之主者，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CDF-zh.md  (60/60 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CDF-zh.jsonl
+calls  14 planned for 60 blocks; 60 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 3→1, ^1-3: 3→2, ^1-13: 2→1
+
+===== 2026-12-21T06:41:37 --headings
+source     : 1-SOURCES/Text/Sh_3CDF.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 2.9s  寂护论师所造《五部天女除秽法》
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CDF-zh.md  (7 heading(s) translated this run)

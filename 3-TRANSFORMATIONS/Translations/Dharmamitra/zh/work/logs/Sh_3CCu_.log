@@ -1,0 +1,37 @@
+
+===== 2026-12-21T06:03:41 blocks
+source     : 1-SOURCES/Text/Sh_3CCu_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 66 total, 0 already in ledger, 66 to do
+batching   : 16 calls for 66 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^1-1,^1-2  (2 blk, 1012 src, 2284 payload) … 10.7s  现在当说掷骰占卜之法。于初春黑半十四日之夜，在第二更中，寻找向北或向东伸展之葫芦树根，诵“唵 乞沁 乞沁
+[2/16] ^1-3,^1-4,^1-5  (3 blk, 860 src, 3905 payload) … 6.1s  阿达达。嗟，问事者听着！你所谋此事犹如狮子降伏他敌，当如八足兽（śarabha）般行事，若能如此便无须畏
+[3/16] ^1-6,^1-7,^1-8  (3 blk, 883 src, 3627 payload) … 5.3s  阿达哇。听着，问事者！你所谋求之事的吉祥福德正日渐增长，当以大威力充满信心！若得如此，便能彻底摧伏怨敌，
+[4/16] ^1-9,^1-10,^1-11  (3 blk, 980 src, 3749 payload) … 9.3s  阿达阿。问事者当明了！你所谋求之事甚好，思虑亦极周详。然而由于指望能够更加明朗，遂生拖延耽搁，你切勿延误
+[5/16] ^1-12,^1-13,^1-14,^1-15,^1-16  (5 blk, 1060 src, 3984 payload) … 6.9s  你往昔所谋之事恐难成办，由此亦将略生忧苦。虽受业力所缚稍有稽延，然自利终将逐渐成就，见者亦皆欢喜，所谋之
+[6/16] ^1-17,^1-18,^1-19,^1-20  (4 blk, 1049 src, 3441 payload) … 7.8s  此事实能速疾成办。凡蒙Lhas byin（lhas byin）加持之处，当心怀欣悦。你自身之心焦灼不安，
+[7/16] ^1-21,^1-22,^1-23  (3 blk, 962 src, 3650 payload) … 7.6s  哇达哇。问事者，当铭记于心！此事犹如获得善果。无病何须用药？安心安坐即可，诸事自当安乐善妙而成。外间虽稍
+[8/16] ^1-24,^1-25,^1-26,^1-27,^1-28  (5 blk, 1182 src, 4062 payload) … 7.2s  哇达达。问事者，听着！此事须历经极大艰辛方能成办，即使如此成办，纵有良策亦耗时甚久。犹如无舵手掌舵便无法
+[9/16] ^1-29,^1-30,^1-31,^1-32,^1-33  (5 blk, 1183 src, 3530 payload) … 7.2s  此事不可得，且多招怨敌，乃生起痛苦之因。若强加精进劳作，余事亦将荒废。不如转投他事为妙，故切莫为此事再费
+[10/16] ^1-34,^1-35,^1-36,^1-37,^1-38  (5 blk, 1157 src, 3772 payload) … 6.9s  此事可善得成办。当向本尊祈祷。譬如月渐盈满至于望日，如是汝之福德圆满亦将炽盛，战胜一切怨敌，使汝之事得以
+[11/16] ^1-39,^1-40,^1-41,^1-42,^1-43  (5 blk, 1151 src, 3744 payload) … 6.5s  雅哇哇。问事者，听着！此事可得。纵然如此，亦须数月之后事情方能成办。汝无论如何积聚福德至关重要。雅达阿。
+[12/16] ^1-44,^1-45,^1-46,^1-47,^1-48  (5 blk, 1161 src, 3711 payload) … 7.6s  雅雅阿。问事者，听着！于所求之事中见有财利与目标，汝亦如探囊取物般迅速办妥。汝对此方面久怀此念，定能成办
+[13/16] ^1-49,^1-50,^1-51,^1-52,^1-53  (5 blk, 1110 src, 3509 payload) … 6.2s  凡有所思者当听！汝之此事已知，犹如空中之花。若去营办，恐生错谬。纵然能成，亦须依凭佛法之加持或本尊之加持
+[14/16] ^1-54,^1-55,^1-56,^1-57,^1-58  (5 blk, 1148 src, 3503 payload) … 8.2s  达达阿。问事者，听着！此事必当成办。汝所思乃一善事，故莫自卑怯。然有一仇敌，对此亦无需畏惧。所求当成，甚
+[15/16] ^1-59,^1-60,^1-61,^1-62  (4 blk, 835 src, 3241 payload) … 5.8s  此事极难成办，恰如手入狮口难以抽回，莫如断绝希求。纵加勤勉又有何益？事终难成。达瓦达。问事者，听着！
+[16/16] ^1-63,^1-64,^1-65,^1-66  (4 blk, 946 src, 3395 payload) … 8.4s  此等诸事已然临近。切莫听信他人之言而生动摇，彼等之语复有何用？一切当坚守己位。汝正在行毫无损害之事，何以
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCu_-zh.md  (66/66 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCu_-zh.jsonl
+calls  16 planned for 66 blocks; 66 blocks translated
+
+===== 2026-12-21T06:05:39 --headings
+source     : 1-SOURCES/Text/Sh_3CCu_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.7s  吉祥寂天所说掷骰占卜法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCu_-zh.md  (2 heading(s) translated this run)

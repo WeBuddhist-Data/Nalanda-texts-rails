@@ -1,0 +1,54 @@
+
+===== 2026-12-21T00:31:19 blocks
+source     : 1-SOURCES/Text/At_3CGq_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 165 total, 0 already in ledger, 165 to do
+batching   : 32 calls for 165 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 179 src, 1441 payload) … 3.3s  梵语云：般若波罗蜜多摄义灯（Prajñāpāramitāpiṇḍārthapradīpa）。藏语云：般若
+[2/32] ^II-1  (1 blk, 118 src, 1701 payload) … 4.2s  出生三世诸胜母，
+[3/32] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1100 src, 3103 payload) … 8.6s  现观乃为四种相：
+[4/32] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1167 src, 3399 payload) … 11.9s  其摄义之宣说者，
+[5/32] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (9 blk, 1113 src, 3436 payload) … 6.4s  欲显所求之果者，
+[6/32] ^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (7 blk, 1153 src, 3271 payload) … 10.3s  基智亦如是具六，
+[7/32] ^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (7 blk, 967 src, 3239 payload) … 6.3s  渐次分类亦如是，
+[8/32] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 1161 src, 3273 payload) … 7.1s  彼广分别解释中，
+[9/32] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (7 blk, 1184 src, 3406 payload) … 7.5s  教授分八种，
+[10/32] ^3-14,^3-15,^3-16,^3-17,^3-18,^3-19  (6 blk, 1111 src, 3272 payload) … 11.6s  界限六法明了现，
+[11/32] ^3-20,^3-21,^3-22,^3-23,^3-24,^3-25,^3-26  (7 blk, 1074 src, 3315 payload) … 6.3s  断如金刚若有时，
+[12/32] ^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33,^3-34  (8 blk, 1059 src, 3232 payload) … 10.3s  有谓以是加行故，
+[13/32] ^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41  (7 blk, 1124 src, 3283 payload) … 7.6s  缘于欲界法忍起，
+[14/32] ^3-42,^3-43,^3-44,^3-45,^3-46,^3-47  (6 blk, 1184 src, 3272 payload) … 8.7s  谓见道无后得智，
+[15/32] ^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (6 blk, 1069 src, 3402 payload) … 11.9s  分别观待自与他，
+[16/32] ^3-54,^3-55,^3-56,^3-57,^3-58  (5 blk, 1084 src, 3510 payload) … 8.6s  得清净因非得因，
+[17/32] ^3-59,^3-60,^3-61,^3-62,^3-63  (5 blk, 930 src, 3211 payload) … 10.2s  界限加行之体性，
+[18/32] ^3-64,^3-65,^3-66,^3-67,^3-68,^3-69  (6 blk, 1131 src, 3456 payload) … 7.4s  体性承许各不同：
+[19/32] ^3-70,^3-71,^3-72,^3-73,^3-74  (5 blk, 1174 src, 3443 payload) … 7.7s  断过界限无定准，
+[20/32] ^3-75,^3-76,^3-77,^3-78  (4 blk, 1076 src, 3552 payload) … 8.9s  由解脱与决择分表，
+[21/32] ^3-79,^3-80,^3-81,^3-82  (4 blk, 951 src, 3555 payload) … 10.1s  小忍于四圣谛理，
+[22/32] ^3-83,^3-84,^3-85,^3-86,^3-87,^3-88  (6 blk, 1072 src, 3479 payload) … 6.1s  虽非究竟退失，
+[23/32] ^3-89,^3-90,^3-91,^3-92,^3-93  (5 blk, 1017 src, 3108 payload) … 7.0s  取梦水漂之喻后，
+[24/32] ^3-94,^3-95,^3-96,^3-97  (4 blk, 1134 src, 3460 payload) … 7.1s  七顶位中暖之顶，
+[25/32] ^3-98,^3-99,^3-100,^3-101,^3-102,^3-103  (6 blk, 1141 src, 3814 payload) … 6.4s  世第一法顶虽无量，
+[26/32] ^3-104,^3-105,^3-106,^3-107,^3-108  (5 blk, 961 src, 3354 payload) … 6.4s  犹如百川归大海，
+[27/32] ^3-109,^3-110,^3-111,^3-112  (4 blk, 1054 src, 3327 payload) … 13.9s  渐次行中六度者，
+[28/32] ^3-113,^3-114,^3-115,^3-116,^3-117  (5 blk, 1040 src, 3538 payload) … 7.9s  自性身之体性者，
+[29/32] ^3-118,^3-119,^3-120,^3-121,^3-122,^3-123  (6 blk, 1105 src, 3330 payload) … 7.4s  虽说相有三十二，
+[30/32] ^3-124  (1 blk, 119 src, 2215 payload) … 9.6s  以此所获诸无垢，
+[31/32] ^a-1  (1 blk, 101 src, 2022 payload) … 8.8s  吉祥燃灯智（dpal mar me mdzad ye shes）所造《般若波罗蜜多摄义明灯论》圆满。
+[32/32] ^a-2  (1 blk, 69 src, 1942 payload) … 3.1s  即由彼班智达与大智译师戒胜（Tsultrim Gyalwa, tshul khrims rgyal ba
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGq_-zh.md  (165/165 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGq_-zh.jsonl
+calls  32 planned for 165 blocks; 165 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^3-3: 6→7, ^3-8: 8→9, ^3-70: 7→6, ^3-71: 10→9
+
+===== 2026-12-21T00:35:38 --headings
+source     : 1-SOURCES/Text/At_3CGq_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 14.2s  般若波罗蜜多摄义明灯
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGq_-zh.md  (9 heading(s) translated this run)

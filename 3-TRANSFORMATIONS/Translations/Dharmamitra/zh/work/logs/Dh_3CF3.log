@@ -1,0 +1,41 @@
+
+===== 2026-12-21T01:33:57 blocks
+source     : 1-SOURCES/Text/Dh_3CF3.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 8 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 145 src, 1403 payload) … 3.3s  梵语云：Śrī-vajrasattva-nāma-sādhana（《吉祥金刚萨埵成就法》），藏语云：dP
+[2/8] ^1-1,^1-2,^1-3  (3 blk, 972 src, 2744 payload) … 9.8s  瑜伽士如法获得四种灌顶，宁舍生命亦不弃犯诸三昧耶戒，止住于山涧、岩洞、江河、尸陀林等处。清晨最初当以达玛
+[3/8] ^1-4,^1-5  (2 blk, 498 src, 3526 payload) … 5.6s  随后以愿心修观一切动静诸法皆离一与异之体性，自性光明。为令心坚固故，当诵此咒，诵言：“嗡 舜雅达 嘉纳 
+[4/8] ^1-6  (1 blk, 1095 src, 3444 payload) … 10.4s  随后以行心观极微细之自性，体性不可得。观“阿、阿阿、伊、伊伊、呜、呜呜、诶、艾、欧、奥、唵、阿、阿、嘎、
+[5/8] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1188 src, 4960 payload) … 9.5s  帝释方向之花瓣上有空行母（Ḍākinī），财主方向为喇嘛母（Lāmā），水主方向为段生母（Khaṇḍar
+[6/8] ^1-11,^1-12,^1-13  (3 blk, 914 src, 3396 payload) … 13.7s  次当自观为智慧萨埵。继而迎请安住于虚空中之空行母等五部等智慧萨埵，从自身口中融入，融归心间之智慧萨埵，观
+[7/8] ^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (6 blk, 1137 src, 3971 payload) … 10.8s  其后若欲出定，当施放朵玛。唵 阿惹勒 吼，班杂札格呢 萨玛雅 斯当 德日夏 吼。展放金刚合掌，于半夜施放
+[8/8] ^a-1  (1 blk, 829 src, 2766 payload) … 5.8s  大阿阇梨LU yi pa所造《胜乐成就法》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF3-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CF3-zh.jsonl
+calls  8 planned for 22 blocks; 22 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^a-1: 1→3
+
+===== 2026-12-21T01:35:06 --headings
+source     : 1-SOURCES/Text/Dh_3CF3.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 9.6s  吉祥金刚萨埵成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF3-zh.md  (5 heading(s) translated this run)
+===== 2026-12-21T08:51:40 no-tibetan rescue a-1
+source     : 1-SOURCES/Text/Dh_3CF3.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 22 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^a-1  (1 blk, 829 src, 2975 payload) … 11.0s  大阿阇梨鲁伊巴（Lūyipa）所造《胜乐成就法》圆满。〔编者按：又如觉囊尊者达 thermal 拿他（T
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF3-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CF3-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

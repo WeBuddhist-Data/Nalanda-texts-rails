@@ -1,0 +1,25 @@
+
+===== 2026-12-21T01:10:13 blocks
+source     : 1-SOURCES/Text/At_3CHr_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 4 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 197 src, 1476 payload) … 9.2s  梵语云：阿弥陀婆贺哩达雅惹迦雅玛哩萨达南那玛（Amitābha-hṛdaya-rāga-yamāri-s
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1078 src, 2896 payload) … 7.3s  身语意无二无别，
+[3/4] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (9 blk, 1052 src, 3484 payload) … 6.4s  金刚眼耳鼻与舌，
+[4/4] ^a-1  (1 blk, 42 src, 1899 payload) … 2.8s  阿底峡（Atiśa）阿阇梨所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHr_-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHr_-zh.jsonl
+calls  4 planned for 19 blocks; 19 blocks translated
+
+===== 2026-12-21T01:10:38 --headings
+source     : 1-SOURCES/Text/At_3CHr_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.7s  无量光心要贪欲阎魔敌成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHr_-zh.md  (5 heading(s) translated this run)

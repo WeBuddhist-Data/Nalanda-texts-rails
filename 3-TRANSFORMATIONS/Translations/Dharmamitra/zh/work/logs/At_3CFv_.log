@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:11:05 blocks
+source     : 1-SOURCES/Text/At_3CFv_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 5 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 124 src, 1366 payload) … 5.4s  梵语云：Śrī-guhyasamāja-stotra，藏语云：吉祥密集赞。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1177 src, 2838 payload) … 6.4s  悉皆断尽诸分别，
+[3/5] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (9 blk, 1087 src, 3108 payload) … 13.0s  以其威德演深妙，
+[4/5] ^a-1  (1 blk, 85 src, 1929 payload) … 3.3s  大阿阇梨Mar me mdzad ye shes所造《吉祥密集赞》圆满毕。
+[5/5] ^a-2  (1 blk, 67 src, 1872 payload) … 9.6s  由彼班智达本人与译师比丘Rinchen Zangpo（rin chen bzang po）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFv_-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFv_-zh.jsonl
+calls  5 planned for 23 blocks; 23 blocks translated
+
+===== 2026-12-21T00:11:43 --headings
+source     : 1-SOURCES/Text/At_3CFv_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.4s  吉祥密集赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFv_-zh.md  (6 heading(s) translated this run)

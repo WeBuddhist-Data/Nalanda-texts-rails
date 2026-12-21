@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:46:18 blocks
+source     : 1-SOURCES/Text/At_3CHT.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 4 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 47 src, 1143 payload) … 4.1s  顶礼吉祥金刚摧破尊！
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 1196 src, 2728 payload) … 10.6s  若欲修怖畏事业降雷击毁所修之身，具足誓言之修持者，当于称意房舍沐浴洁净，身着青衣等。地仪轨等预备悉皆先行
+[3/4] ^1-4  (1 blk, 73 src, 3098 payload) … 6.2s  出自《无疑成就》之以雷殛杀所修之暴恶仪轨
+[4/4] ^a-1  (1 blk, 39 src, 2221 payload) … 4.3s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHT-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHT-zh.jsonl
+calls  4 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T00:46:43 --headings
+source     : 1-SOURCES/Text/At_3CHT.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.8s  出自《无碍成就》之以雷霆殛诛所修怨敌之暴烈仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHT-zh.md  (5 heading(s) translated this run)

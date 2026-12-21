@@ -1,0 +1,27 @@
+
+===== 2026-12-21T04:46:59 blocks
+source     : 1-SOURCES/Text/Na_3C9A.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 6 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 160 src, 1416 payload) … 4.9s  梵语云：Prajñāpāramitāstotra（般若波罗蜜多赞）；藏语云：Shes rab kyi p
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1121 src, 2890 payload) … 8.3s  汝身一切皆无咎，
+[3/6] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1098 src, 3151 payload) … 6.6s  犹如朝露诸水滴，
+[4/6] ^1-19,^1-20,^1-21  (3 blk, 358 src, 2405 payload) … 4.0s  於此誰能讚歎汝？
+[5/6] ^a-1  (1 blk, 88 src, 1935 payload) … 5.6s  《赞般若波罗蜜多母》由圣者龙树阿阇梨所造圆满。
+[6/6] ^a-2  (1 blk, 73 src, 1877 payload) … 3.1s  由克什米尔班智达Bindukalaśa与译师Loden Sherab（Blo ldan shes rab
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9A-zh.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9A-zh.jsonl
+calls  6 planned for 25 blocks; 25 blocks translated
+
+===== 2026-12-21T04:47:32 --headings
+source     : 1-SOURCES/Text/Na_3C9A.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.5s  般若波罗蜜多赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9A-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,34 @@
+
+===== 2026-12-20T20:46:25 blocks
+source     : 1-SOURCES/Text/Ar_3CBm_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 76 total, 0 already in ledger, 76 to do
+batching   : 12 calls for 76 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 75 src, 1138 payload) … 12.1s  顶礼薄伽梵语自在文殊智慧萨埵！
+[2/12] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1172 src, 2704 payload) … 7.6s  乃至ya、ra、la、ha间，
+[3/12] ^1-5  (1 blk, 45 src, 2962 payload) … 9.5s  如是宣说。且此为字面之义。
+[4/12] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1103 src, 3210 payload) … 9.9s  今释通义：若依字音引申，“ya”为毛孔即风；“ra”为“raginī”或“rāgatā”，即火或贪；“l
+[5/12] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 819 src, 2648 payload) … 5.6s  即是此义。“ja”为“janama”，即无二智慧展转增胜。此亦如云：
+[6/12] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1075 src, 2940 payload) … 10.0s  复依隐密义而释，“ya”为“yavatana”，即离能所取之菩提心初智生起并增广。此亦如云：
+[7/12] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (10 blk, 1011 src, 2893 payload) … 6.8s  即是此义。“ka”为“kapāla”，即如此意身以自现之乐圆满，称为护乐。此亦如云：
+[8/12] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (10 blk, 857 src, 2811 payload) … 7.0s  此亦如云：
+[9/12] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1162 src, 2933 payload) … 12.4s  又为究竟义而宣说：依于幻身而现前胜义谛。此复具足七法：幻身、摄持方便、随灭、息灭庸常法、征相现起、如是了
+[10/12] ^4-5,^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14  (10 blk, 1061 src, 3353 payload) … 9.3s  所谓“ka su ka”，即证得无显现之大乐、无所缘之涅槃。此亦如云：
+[11/12] ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20  (6 blk, 927 src, 2698 payload) … 10.2s  即是此义。言“杂杂那”（jajana），即从双运身大金刚持化现并生起众多化身。言“达达达”（dadada
+[12/12] ^a-1  (1 blk, 78 src, 1996 payload) … 4.2s  阿阇梨圣天（Kāṇadeva）所造《吉祥密集圆满次第究竟》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBm_-zh.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBm_-zh.jsonl
+calls  12 planned for 76 blocks; 76 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-10: 4→5
+
+===== 2026-12-20T20:48:10 --headings
+source     : 1-SOURCES/Text/Ar_3CBm_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.7s  吉祥密集圆满次第究竟
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBm_-zh.md  (8 heading(s) translated this run)

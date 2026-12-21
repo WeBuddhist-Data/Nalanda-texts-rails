@@ -1,0 +1,28 @@
+
+===== 2026-12-21T01:12:25 blocks
+source     : 1-SOURCES/Text/At_3CI4.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 7 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 47 src, 1130 payload) … 3.1s  顶礼吉祥金刚摧破尊！
+[2/7] ^1-1,^1-2  (2 blk, 1171 src, 2690 payload) … 7.1s  欲于十方护方神坛城中灌顶之具戒修行者，当于悦意之房舍中建立诸护方神坛城。如灌顶仪轨作地仪轨等已，令三角形
+[3/7] ^1-3  (1 blk, 353 src, 3293 payload) … 3.7s  彼亦以誓言手印与密咒迎请。继而以护方神各自之手印迎请入各自宝瓶，依序诵心咒一百零八遍：唵伊娑诃、唵阿娑诃
+[4/7] ^1-4  (1 blk, 1295 src, 4643 payload) … 11.8s  如是，于各自宝瓶内之莲花与月轮上，生起黄色帝释天，手持金刚杵，与其王妃同骑大象。火天为仙人体态，执短杖、
+[5/7] ^1-5,^1-6  (2 blk, 954 src, 4653 payload) … 9.4s  如是生起已，迎请由“阿”字所生之智慧萨埵，安住于心间月轮之上彼彼自心咒处。观想自彼等一切之心间发出各自之
+[6/7] ^1-7,^1-8  (2 blk, 674 src, 3465 payload) … 11.3s  次后，复献阏伽等而已，广行食子仪轨。其后亦如法加持，将彼等食子饰以种种彩缎与伞盖，避开明灯（或日光处），
+[7/7] ^a-1  (1 blk, 89 src, 2817 payload) … 9.5s  吉祥燃灯（Atiśa）所造《十方护世曼荼罗灌顶仪轨》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI4-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI4-zh.jsonl
+calls  7 planned for 10 blocks; 10 blocks translated
+
+===== 2026-12-21T01:13:21 --headings
+source     : 1-SOURCES/Text/At_3CI4.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.6s  十方护法坛城灌顶仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI4-zh.md  (5 heading(s) translated this run)

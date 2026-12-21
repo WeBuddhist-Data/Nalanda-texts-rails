@@ -1,0 +1,39 @@
+
+===== 2026-12-20T20:51:40 blocks
+source     : 1-SOURCES/Text/Ar_3CBs_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 17 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1,^I-2  (2 blk, 223 src, 1482 payload) … 11.2s  忿怒触烧成就法部类。梵语云：Bhayana-krodha-sādhana-nāma；藏语云：忿怒触烧成就
+[2/17] ^II-1  (1 blk, 185 src, 1788 payload) … 6.3s  顶礼之境大猛烈炽燃摧伏凶暴者，
+[3/17] ^1-1,^1-2  (2 blk, 1049 src, 3167 payload) … 12.4s  诛灭仇敌或护卫自身之甚深要诀窍诀，
+[4/17] ^1-3  (1 blk, 1367 src, 4457 payload) … 10.4s  当观想具足九瓣之量度。
+[5/17] ^1-4  (1 blk, 255 src, 3803 payload) … 9.5s  观想上方有具恩上师，
+[6/17] ^1-5,^1-6  (2 blk, 603 src, 4408 payload) … 14.2s  随后，若欲回遮于彼自身，
+[7/17] ^1-7,^1-8  (2 blk, 1134 src, 3881 payload) … 11.8s  自观犹如离诸怖畏贪执之梵天，
+[8/17] ^1-9  (1 blk, 917 src, 4012 payload) … 14.2s  身语意三业，“毁坏！毁坏！摧破！摧破！镇压！镇压！”书写此等系缚文句置于佛塔之中。复安置无畏坚固之缘起心
+[9/17] ^1-10  (1 blk, 829 src, 3551 payload) … 12.2s  文字轮之诸字观想为诸尊，
+[10/17] ^1-11,^1-12,^1-13  (3 blk, 1112 src, 3785 payload) … 8.1s  从BHRŪṂ字如法生起轮。将文字三昧耶忿怒尊，钩召九尊智慧忿怒触烧尊融入其中。以缘起心咒散花。以瓶水洗沐
+[11/17] ^1-14,^1-15,^1-16  (3 blk, 852 src, 3938 payload) … 23.8s  坠入深坑与沉溺泥淖，
+[12/17] ^1-17  (1 blk, 351 src, 2957 payload) … 11.2s  后颈之魔处各观想一点具金刚之轮。若能办到，则遍涂头身。于彼剩余之小便，诵咒曰：“唵·怖畏·某甲·玛惹雅·
+[13/17] ^1-18  (1 blk, 1234 src, 4131 payload) … 13.5s  其后，若行诛杀加行，当通晓抛掷、焚烧、镇压三者。先前圆满诵满近修五十万遍及随近修三十万遍后，取黑山羊、黑
+[14/17] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (6 blk, 1163 src, 4905 payload) … 10.1s  神变力大骑于人，
+[15/17] ^1-25,^1-26  (2 blk, 169 src, 2605 payload) … 7.1s  从上以炽燃ram字镇压，
+[16/17] ^a-1  (1 blk, 59 src, 1718 payload) … 9.1s  为了破除外道诸加行而造者圆满。
+[17/17] ^a-2  (1 blk, 75 src, 1769 payload) … 3.9s  印度堪布金刚座主与西藏译师巴日瓦（Ba ri ba）译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBs_-zh.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBs_-zh.jsonl
+calls  17 planned for 31 blocks; 31 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^II-1: 1→4, ^1-1: 1→16, ^1-3: 1→30, ^1-4: 1→7, ^1-5: 1→11, ^1-7: 1→25, ^1-10: 1→22
+
+===== 2026-12-20T20:54:49 --headings
+source     : 1-SOURCES/Text/Ar_3CBs_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 6.7s  触烧忿怒尊成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBs_-zh.md  (10 heading(s) translated this run)

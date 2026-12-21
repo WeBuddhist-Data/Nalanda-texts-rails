@@ -1,0 +1,25 @@
+
+===== 2026-12-20T21:00:21 blocks
+source     : 1-SOURCES/Text/Ar_3CCA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 4 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 124 src, 1391 payload) … 3.9s  梵语云：Karma-mahākāla-sādhana-nāma；藏语云：事业大黑天成就法。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1055 src, 2746 payload) … 10.3s  身语意敬礼，
+[3/4] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (8 blk, 1139 src, 3530 payload) … 8.3s  着以虎皮为裙裳，
+[4/4] ^a-1  (1 blk, 51 src, 1870 payload) … 3.0s  由僧陀巴与Sangs rgyas grags pa所译，并已校订完毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CCA-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CCA-zh.jsonl
+calls  4 planned for 17 blocks; 17 blocks translated
+
+===== 2026-12-20T21:00:47 --headings
+source     : 1-SOURCES/Text/Ar_3CCA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 9.9s  黑颅近修根本文·事业怙主成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CCA-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:37:34 blocks
+source     : 1-SOURCES/Text/At_3CH9.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 7 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 124 src, 1371 payload) … 7.3s  梵语云：Daśākuśalakarmapatha；藏语云：显明十不善业道。
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 952 src, 2614 payload) … 5.8s  欲求善趣者所当断除之自性有罪十不善业道，即如下所示：
+[3/7] ^1-6  (1 blk, 844 src, 3073 payload) … 8.7s  欲邪行有四种：非处、非时、非道、非应行。其中所谓“非处”，是指正法、佛像等前，菩萨住处，阿阇梨、亲教师、
+[4/7] ^2-1,^2-2,^2-3,^2-4  (4 blk, 521 src, 3691 payload) … 5.2s  其中，所谓妄语，若具足此五支即成妄语：非真实事，乖违实事之况，起颠倒想，欺诳方便现前，施设彼之方便，兼且
+[5/7] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 813 src, 2677 payload) … 4.9s  所谓悭贪，是指对于他人的财物、权势与受用，生起难以堪忍的贪着之心。
+[6/7] ^a-1  (1 blk, 70 src, 2164 payload) … 8.9s  大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）尊前所造圆满。
+[7/7] ^a-2  (1 blk, 109 src, 1937 payload) … 4.7s  即由该印度堪布与大校订译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH9-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH9-zh.jsonl
+calls  7 planned for 19 blocks; 19 blocks translated
+
+===== 2026-12-21T00:38:19 --headings
+source     : 1-SOURCES/Text/At_3CH9.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 4.8s  十不善业道开示
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH9-zh.md  (8 heading(s) translated this run)

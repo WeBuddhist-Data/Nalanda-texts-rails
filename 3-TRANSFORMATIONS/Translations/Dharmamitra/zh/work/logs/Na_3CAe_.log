@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:19:01 blocks
+source     : 1-SOURCES/Text/Na_3CAe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 5 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 135 src, 1421 payload) … 5.7s  梵语云：室利摩诃迦罗萨达那玛（Śrī-mahākāla-sādhana-nāma）；藏语云：吉祥大黑天成
+[2/5] ^1-1  (1 blk, 790 src, 2329 payload) … 7.8s  如前所说次第观修空性之后，于杂色莲花日轮之上，有黑色“吽”（Hūṃ）字。由其彻底转变，生成至尊吉祥大黑天
+[3/5] ^1-2  (1 blk, 707 src, 3392 payload) … 12.8s  嗡·摩诃迦罗耶·夏萨那·乌巴哈日尼·埃夏·阿巴西·玛罗阿意·伊当·惹纳札雅耶·阿巴迦日尼·雅帝·札帝监·
+[4/5] ^a-1  (1 blk, 82 src, 3825 payload) … 3.0s  阿阇梨龙树（Klu sgrub）所造《吉祥大黑天成就法》圆满。
+[5/5] ^a-2  (1 blk, 169 src, 2839 payload) … 5.3s  吐蕃译师嘎若（Ga rod）翻译。此本系亚隆巴·僧格坚赞（Yar lung pa seng ge rgy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAe_-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAe_-zh.jsonl
+calls  5 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T05:19:36 --headings
+source     : 1-SOURCES/Text/Na_3CAe_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  吉祥大黑天成就法，龙树（Klu sgrub）造成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAe_-zh.md  (6 heading(s) translated this run)

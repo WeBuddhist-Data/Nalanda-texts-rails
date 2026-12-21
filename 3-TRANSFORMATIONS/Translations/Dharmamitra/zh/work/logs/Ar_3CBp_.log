@@ -1,0 +1,39 @@
+
+===== 2026-12-20T20:48:24 blocks
+source     : 1-SOURCES/Text/Ar_3CBp_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 46 total, 0 already in ledger, 46 to do
+batching   : 17 calls for 46 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1  (1 blk, 40 src, 1113 payload) … 3.5s  顶礼吉祥胜乐轮。
+[2/17] ^II-1,^II-2,^II-3  (3 blk, 355 src, 1855 payload) … 4.6s  “异生随顺诸异生，异生败坏异生故，于此为令异生解脱。”作此意趣之宣说。宣说了将系缚愚稚者转为道用。对此，
+[3/17] ^1-1,^1-2  (2 blk, 1196 src, 3244 payload) … 7.0s  智者当现前依修如上所说之义。因于此法当作极善摄受故，首先应观察相续。其中等分行者，虽不长久生起贪等烦恼，
+[4/17] ^1-3,^1-4  (2 blk, 899 src, 4075 payload) … 10.8s  诸根不柔顺、不温和、陵犯他人、易相背舍、易生厌离、妄发狂语、极具傲慢、多不信乐、作为坚固、禁戒坚固、多有
+[5/17] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1108 src, 4652 payload) … 10.8s  慢行补特伽罗者，于微小之傲慢事，亦生厚重且众多之慢因缠蔽，何况于中等与大事，更复长久安住。诸根浮躁、根如
+[6/17] ^1-9  (1 blk, 269 src, 1789 payload) … 8.5s  如是所说，若执普度解脱为不可思议、执不净之因为不可思议、执仅属一分者为不可思议、执极度过咎者为不可思议，
+[7/17] ^2-1  (1 blk, 241 src, 2058 payload) … 5.3s  所当受持者，即至极秘密不可思议。此复有六，即秘密不可思议、忍辱不可思议、方便不可思议、睡眠不可思议、迁识
+[8/17] ^2-2  (1 blk, 45 src, 2128 payload) … 4.3s  所谓秘密不可思议，即上师之教授。
+[9/17] ^2-3,^2-4,^2-5  (3 blk, 853 src, 3154 payload) … 6.6s  所谓忍辱不可思议，即是将隐密的五毒转为道用。虽然秘密不可思议等某些法类亦摄于五毒之中，然皆具深意密意。若
+[10/17] ^2-6,^2-7  (2 blk, 1052 src, 3752 payload) … 9.6s  如前所述，当将空性普遍运用于一切。而寻求五毒之法，应当如同寻求嗔恚一般普遍观察。对此，于晨起之时发愿：“
+[11/17] ^2-8  (1 blk, 440 src, 4030 payload) … 6.5s  何以故？初业补特伽罗若未专一教诫于一者，则五毒炽盛，心生厌舍不乐，后起懈怠。彼等不可预先宣说，唯于修习之
+[12/17] ^2-9,^2-10  (2 blk, 274 src, 3837 payload) … 6.8s  所谓一切不可思议者：
+[13/17] ^2-11,^2-12  (2 blk, 385 src, 2905 payload) … 9.4s  睡眠非由放逸眠，
+[14/17] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (10 blk, 1034 src, 3438 payload) … 7.1s  如《密集金刚》所说：
+[15/17] ^2-23,^2-24  (2 blk, 202 src, 2043 payload) … 7.8s  若问：然则积集资粮者，纵无临终之心，亦当生于善趣耶？
+[16/17] ^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (8 blk, 1044 src, 3066 payload) … 13.7s  不可思议果即身与本智：
+[17/17] ^a-1  (1 blk, 97 src, 1607 payload) … 4.3s  《隐秘五毒最胜极密不可思议道》由阿阇梨圣天（phags pa lha）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBp_-zh.md  (46/46 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBp_-zh.jsonl
+calls  17 planned for 46 blocks; 46 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-4: 1→2
+
+===== 2026-12-20T20:50:31 --headings
+source     : 1-SOURCES/Text/Ar_3CBp_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 9.3s  五毒潜隐之不可思议最胜秘密道
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBp_-zh.md  (13 heading(s) translated this run)

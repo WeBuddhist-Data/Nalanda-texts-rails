@@ -1,0 +1,26 @@
+
+===== 2026-12-20T21:00:57 blocks
+source     : 1-SOURCES/Text/As_3CDc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 5 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 61 src, 1122 payload) … 4.0s  赞法身所居不共功德
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1136 src, 2648 payload) … 8.6s  顶礼一切如来！
+[3/5] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (9 blk, 1186 src, 3202 payload) … 10.5s  智与能断及，
+[4/5] ^a-1  (1 blk, 43 src, 1976 payload) … 4.9s  无著论师造毕。
+[5/5] ^a-2  (1 blk, 123 src, 1956 payload) … 5.0s  印度堪布Jinamitra与Śīlendrabodhi，及主校译官比丘Yeshe De（Ye shes 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDc_-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDc_-zh.jsonl
+calls  5 planned for 22 blocks; 22 blocks translated
+
+===== 2026-12-20T21:01:30 --headings
+source     : 1-SOURCES/Text/As_3CDc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.0s  赞法身功德
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDc_-zh.md  (6 heading(s) translated this run)

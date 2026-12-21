@@ -1,0 +1,24 @@
+
+===== 2026-12-21T05:18:29 blocks
+source     : 1-SOURCES/Text/Na_3CAc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 2 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1142 src, 2423 payload) … 8.4s  唵！成办一切吉祥增胜天女您，
+[2/2] ^1-10,^1-11,^1-12  (3 blk, 420 src, 2496 payload) … 5.2s  四臂手持弓箭铁钩与优昙花，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAc_-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAc_-zh.jsonl
+calls  2 planned for 12 blocks; 12 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-6: 1→3, ^1-7: 1→2
+
+===== 2026-12-21T05:18:43 --headings
+source     : 1-SOURCES/Text/Na_3CAc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 3.9s  龙树导师赞一切成满吉祥增长天女颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAc_-zh.md  (2 heading(s) translated this run)

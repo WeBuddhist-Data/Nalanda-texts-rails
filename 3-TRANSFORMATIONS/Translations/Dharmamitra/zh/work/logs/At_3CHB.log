@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:38:24 blocks
+source     : 1-SOURCES/Text/At_3CHB.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 9 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 123 src, 1376 payload) … 10.7s  梵语云：Caryāsaṃgrahapradīpa；藏语云：摄行炬论。
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1152 src, 2818 payload) … 8.1s  彼以言教之光芒，
+[3/9] ^1-9  (1 blk, 192 src, 2274 payload) … 4.5s  尔后至于饮食时，
+[4/9] ^1-10  (1 blk, 27 src, 2141 payload) … 6.5s  其一清净奉供神，
+[5/9] ^1-11  (1 blk, 57 src, 1995 payload) … 3.2s  其后则向诸护法，
+[6/9] ^1-12  (1 blk, 28 src, 1781 payload) … 3.9s  自受饮食之份中，
+[7/9] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (9 blk, 1156 src, 2887 payload) … 9.1s  余剩施与诸鬼神。
+[8/9] ^a-1  (1 blk, 94 src, 1969 payload) … 4.0s  大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）所造《摄行炬论》圆满。
+[9/9] ^a-2  (1 blk, 117 src, 1944 payload) … 6.5s  印度堪布班智达Atiśa（dīpaṃkaraśrījñāna）亲身与译师比丘Tsultrim Gyalw
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHB-zh.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHB-zh.jsonl
+calls  9 planned for 25 blocks; 25 blocks translated
+
+===== 2026-12-21T00:39:21 --headings
+source     : 1-SOURCES/Text/At_3CHB.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 4.5s  行摄炬论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHB-zh.md  (10 heading(s) translated this run)

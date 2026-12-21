@@ -1,0 +1,61 @@
+
+===== 2026-12-20T13:06:02 blocks
+source     : 1-SOURCES/Text/Ar_3CBg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 190 total, 0 already in ledger, 190 to do
+batching   : 32 calls for 190 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 164 src, 1427 payload) … 6.0s  梵语云：Śrī-catuṣpīṭha-yoga-tantra-sādhanopāyikā；藏语云：吉祥四
+[2/32] ^II-1,^II-2  (2 blk, 371 src, 2116 payload) … 10.1s  四字以及诸手印，
+[3/32] ^1-1,^1-2,^1-3  (3 blk, 633 src, 2751 payload) … 5.8s  此中最初，欲令名为吉祥四座大瑜伽母续诸天尊欢喜者，具足寂静等功德之瑜伽士，于随顺己意之随一处所，为利益安
+[4/32] ^2-1,^2-2,^2-3,^2-4  (4 blk, 765 src, 3150 payload) … 16.1s  次当缘于最初等持而净治喉部等处。于右手观想日轮，自HŪṂ所生之五股金刚杵上，由OṂ、HŪṂ、SUṂ、KṢ
+[5/32] ^2-5,^2-6,^2-7,^2-8,^2-9  (5 blk, 1153 src, 3430 payload) … 14.1s  观想心间日轮之金刚脐中所住字HŪṂ之光芒云聚，精勤清净诸有情已，诸光鬘刹那彻底转变，于众宝庄严之处，坐于
+[6/32] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (6 blk, 1181 src, 3328 payload) … 9.8s  如是观想护轮已，以铁钩召请与智空行母和合，当示三昧耶印：结二金刚拳，左拳置于心间，右拳举于腰胯，当示安置
+[7/32] ^2-16,^2-17,^2-18,^2-19,^2-20,^2-21  (6 blk, 983 src, 3444 payload) … 10.6s  亦当诵自身菩提心之偈颂：
+[8/32] ^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28  (7 blk, 1074 src, 3024 payload) … 12.0s  东门莲花上，
+[9/32] ^2-29,^2-30,^2-31,^2-32,^2-33,^2-34  (6 blk, 1106 src, 3147 payload) … 7.8s  于其第二层之上，应观想居于四方花瓣之四天女作劝请：
+[10/32] ^2-35,^2-36,^2-37,^2-38,^2-39  (5 blk, 1082 src, 3141 payload) … 10.7s  天杖坚竖立，
+[11/32] ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45  (6 blk, 1062 src, 3435 payload) … 
+===== 2026-12-20T20:40:32 blocks
+source     : 1-SOURCES/Text/Ar_3CBg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 190 total, 46 already in ledger, 144 to do
+batching   : 22 calls for 144 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45  (6 blk, 1062 src, 3435 payload) … 7.7s  诵此咒曰：
+[2/22] ^2-46,^2-47,^2-48,^2-49,^2-50,^2-51,^2-52,^2-53  (8 blk, 1144 src, 3557 payload) … 9.2s  践踏孔雀之法座，
+[3/22] ^2-54,^2-55,^2-56,^2-57,^2-58,^2-59,^2-60  (7 blk, 1070 src, 3148 payload) … 10.9s  下裙乃为象皮作，
+[4/22] ^2-61,^2-62,^2-63,^2-64,^2-65,^2-66,^2-67  (7 blk, 1125 src, 3164 payload) … 7.2s  由“ḹ”字种子所生，
+[5/22] ^2-68,^2-69,^2-70,^2-71,^2-72,^2-73,^2-74,^2-75,^2-76  (9 blk, 1168 src, 3445 payload) … 14.2s  自咒所生吸饮女，
+[6/22] ^2-77,^2-78,^2-79,^2-80,^2-81,^2-82,^2-83,^2-84  (8 blk, 966 src, 3016 payload) … 6.1s  嬉女涂香居东北，
+[7/22] ^2-85,^2-86  (2 blk, 483 src, 2528 payload) … 10.2s  如是依位如实安置坛城诸天轮已，复以白铁钩迎请智慧坛城，安立于三昧耶坛城中，并以先说之密咒及手印结示三昧耶
+[8/22] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1188 src, 3524 payload) … 8.2s  尔后，为示手印而宣说：
+[9/22] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17  (9 blk, 1178 src, 3230 payload) … 11.9s  坚固结此手印已，
+[10/22] ^3-18,^3-19,^3-20,^3-21,^3-22,^3-23,^3-24,^3-25,^3-26  (9 blk, 1174 src, 3215 payload) … 6.7s  坚固结于月拳印，
+[11/22] ^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33,^3-34,^3-35,^3-36  (10 blk, 1075 src, 3186 payload) … 7.1s  合掌两手之后方，
+[12/22] ^3-37,^3-38,^3-39,^3-40,^3-41,^3-42,^3-43,^3-44,^3-45,^3-46  (10 blk, 1149 src, 3209 payload) … 17.3s  坚固结成日之拳，
+[13/22] ^3-47,^3-48,^3-49,^3-50,^3-51,^3-52,^3-53  (7 blk, 1114 src, 3162 payload) … 6.7s  结彼奉献焚香供，
+[14/22] ^3-54,^3-55,^3-56,^3-57,^3-58,^3-59  (6 blk, 1054 src, 3565 payload) … 7.3s  oṃ vajraghaṇṭa hoḥ
+[15/22] ^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66,^3-67  (8 blk, 1151 src, 3426 payload) … 9.5s  次当以赞而供养：
+[16/22] ^3-68,^3-69,^3-70,^3-71,^3-72,^3-73,^3-74,^3-75,^3-76  (9 blk, 1112 src, 3157 payload) … 11.8s  虚空无边恒常宝，
+[17/22] ^3-77,^3-78,^3-79,^3-80,^3-81,^3-82,^3-83,^3-84  (8 blk, 1120 src, 3270 payload) … 13.3s  谨德瓦惹毗萨纳果汝丹达。
+[18/22] ^3-85,^3-86,^3-87,^3-88,^3-89,^3-90  (6 blk, 1158 src, 3238 payload) … 16.3s  以恭敬心善供已，
+[19/22] ^3-91,^3-92  (2 blk, 293 src, 3179 payload) … 5.0s  以“嚩日啰 嘎嚩借那 唵 堾”（vajra-kavacena oṃ ṭuṃ）以及前述之印披甲后，向安住于
+[20/22] ^4-1,^4-2,^4-3  (3 blk, 314 src, 3122 payload) … 13.8s  此后当依续部所宣说，
+[21/22] ^a-1  (1 blk, 132 src, 1981 payload) … 4.8s  《吉祥四座大瑜伽续修法》，由阿阇黎尊者圣天（Kāṇadeva）亲造圆满。
+[22/22] ^a-2  (1 blk, 113 src, 2013 payload) … 13.6s  由印度堪布Kamalagupta与大总校译师比丘Rinchen Zangpo（Rin chen bzan
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBg_-zh.md  (190/190 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBg_-zh.jsonl
+calls  22 planned for 144 blocks; 144 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^2-42: 3→1, ^2-85: 5→1, ^2-86: 3→1, ^3-51: 6→3, ^3-52: 9→8, ^3-54: 5→3, ^3-82: 2→1, ^3-83: 5→7, ^3-89: 5→1, ^3-90: 13→14 …
+
+===== 2026-12-20T20:44:11 --headings
+source     : 1-SOURCES/Text/Ar_3CBg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 6.9s  瑜伽续吉祥四座成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBg_-zh.md  (10 heading(s) translated this run)

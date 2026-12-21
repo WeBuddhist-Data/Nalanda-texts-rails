@@ -1,0 +1,40 @@
+
+===== 2026-12-21T05:09:25 blocks
+source     : 1-SOURCES/Text/Na_3CAD.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 90 total, 0 already in ledger, 90 to do
+batching   : 18 calls for 90 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 134 src, 1388 payload) … 5.1s  梵语云：瓦扎巴尼曼扎拉维迪（Vajrapāṇi-maṇḍala-vidhi）；藏语云：金刚手坛城仪轨。
+[2/18] ^1-1,^1-2,^1-3  (3 blk, 425 src, 2121 payload) … 4.9s  虔诚顶礼具德金刚手，
+[3/18] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1060 src, 3180 payload) … 7.5s  如是圆满近修之后，当行地仪轨。于寺院、园林或树林等悦意之处，行乞地、净地、摄地与加持地。其中乞地者，乃向
+[4/18] ^2-5,^2-6,^2-7  (3 blk, 881 src, 3166 payload) … 5.4s  其后摄受土地者，当张设伞盖、幢幡及天盖等，陈列画像佛像，于四方熏燃妙香令不断绝。次以右手触地，诵百字明七
+[5/18] ^2-8  (1 blk, 325 src, 2830 payload) … 4.6s  随后生起自身为本尊，乃至迎入智慧萨埵、灌顶、以三字加持三处，继而供养地天女并作祈祷。随后由助伴修者以一百
+[6/18] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1164 src, 3874 payload) … 5.9s  向本尊祈祷之仪轨：
+[7/18] ^3-11,^3-12,^3-13,^3-14,^3-15  (5 blk, 1028 src, 3139 payload) … 7.0s  劫火炽燃聚中现，
+[8/18] ^3-16,^3-17,^3-18  (3 blk, 935 src, 3531 payload) … 8.6s  复云：“闻金刚手如此教敕，速速离去！若有不去者，以我此周遍炽燃之大智慧金刚，必令彼等头裂百片！”如是说三
+[9/18] ^4-1,^4-2,^4-3  (3 blk, 605 src, 3742 payload) … 7.0s  随后，以坛场五物及诵持根本咒之香水涂拭，于中央点涂香滴，陈设花堆，诵“匝吽榜霍”（JAḤ HŪṂ VAṂ
+[10/18] ^5-1,^5-2  (2 blk, 626 src, 2984 payload) … 5.2s  随后，善加清洗二宝瓶，以净布系颈，以具叶之树枝庄严瓶口，置入五宝、五药、五谷而行加持安住。次以甘露旋明王
+[11/18] ^6-1,^6-2,^6-3,^6-4  (4 blk, 1026 src, 3513 payload) … 6.9s  随后，如朵玛仪轨所出而施放食子，行弟子加持安住之礼：弟子沐浴已，手持鲜花，顶礼阿阇梨双足，启白祈请而行常
+[12/18] ^6-5,^6-6,^6-7,^6-8,^6-9  (5 blk, 867 src, 3484 payload) … 7.4s  随后生起本尊而作供养，掷齿木、授吉祥草、系护身线，并宣说甚深广大之法：
+[13/18] ^7-1,^7-2,^7-3  (3 blk, 911 src, 3098 payload) … 9.1s  次当布色。加持彩粉后，于中央莲花与月轮座上画五股金刚杵，依方向次第布色。绘五重墙垣，外层依次为白、黄、红
+[14/18] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (9 blk, 1107 src, 3863 payload) … 9.2s  次当行火供，奉施食子后，为弟子灌顶。随后当如法行自入坛城之仪轨及令弟子入坛城之仪轨。次向坛城诸天顶礼，并
+[15/18] ^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17,^8-18  (9 blk, 1127 src, 2938 payload) … 6.6s  我即金刚手，
+[16/18] ^8-19,^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28  (10 blk, 1095 src, 3079 payload) … 7.3s  此大金刚灌顶者，
+[17/18] ^8-29,^8-30,^8-31,^8-32,^8-33,^8-34,^8-35  (7 blk, 1048 src, 3134 payload) … 6.8s  令弟子居其上已，
+[18/18] ^8-36,^8-37,^8-38,^8-39,^8-40,^8-41,^8-42  (7 blk, 1130 src, 3447 payload) … 8.2s  于彼施予本尊开许：
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAD-zh.md  (90/90 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAD-zh.jsonl
+calls  18 planned for 90 blocks; 90 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^6-5: 1→3
+
+===== 2026-12-21T05:11:28 --headings
+source     : 1-SOURCES/Text/Na_3CAD.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 6.9s  金刚手坛城仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAD-zh.md  (10 heading(s) translated this run)

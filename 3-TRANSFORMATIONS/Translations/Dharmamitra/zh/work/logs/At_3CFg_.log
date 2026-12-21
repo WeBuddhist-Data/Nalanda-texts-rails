@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:04:53 blocks
+source     : 1-SOURCES/Text/At_3CFg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 128 src, 1379 payload) … 8.7s  梵语云：埃迦微惹萨达囊那玛（Ekavīrasādhanam-nāma）；藏语云：独雄成就法。
+[2/5] ^1-1,^1-2  (2 blk, 629 src, 2311 payload) … 6.3s  初从卧席而起，净除面容等处后，安坐于柔软坐垫上。于心间观由“榜”（paṃ）字化出八瓣红莲花，其上观由“朗
+[3/5] ^1-3  (1 blk, 856 src, 3170 payload) … 8.3s  光芒普放而焚烧一切障难，心间之“吽”字完全转变为五股金刚杵，观其脐处有“吽”字。由此光芒净除三界一切有情
+[4/5] ^1-4,^1-5  (2 blk, 760 src, 4350 payload) … 7.6s  次当尝受甘露，如是观想于法身：观想顶门、喉间、心间与脐间依次具足大乐轮、受用轮、法身轮与化身轮，并于诸轮
+[5/5] ^a-1  (1 blk, 145 src, 3691 payload) … 6.3s  大阿阇梨Ḍombīheruka所造《独勇成就法》圆满。由尊者Atiśa亲临指授与Nagtsho Tsul
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFg_-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFg_-zh.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-21T00:05:31 --headings
+source     : 1-SOURCES/Text/At_3CFg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.3s  独勇成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFg_-zh.md  (5 heading(s) translated this run)

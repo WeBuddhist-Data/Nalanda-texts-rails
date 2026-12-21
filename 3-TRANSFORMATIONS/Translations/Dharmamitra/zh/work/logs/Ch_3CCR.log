@@ -1,0 +1,53 @@
+
+===== 2026-12-21T01:16:34 blocks
+source     : 1-SOURCES/Text/Ch_3CCR.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 131 total, 0 already in ledger, 131 to do
+batching   : 30 calls for 131 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 137 src, 1397 payload) … 5.4s  梵语云：Vajrasattvasādhanam nāma；藏语云：金刚萨埵成就法。
+[2/30] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1102 src, 2797 payload) … 13.1s  具足现观佛乘之种姓者，遇宣说圣教之善知识而入于金刚乘已，等至通达之瑜伽三摩地。承事弃绝六边之说的金刚阿阇
+[3/30] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1131 src, 3428 payload) … 8.2s  于此，随顺对金刚乘之胜解与净信者，于获得真实性之传承后，依闻、思、修之次第，修习分别之本尊瑜伽。
+[4/30] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (7 blk, 1115 src, 3905 payload) … 7.9s  大阿兰若之方所，
+[5/30] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (7 blk, 1184 src, 3757 payload) … 9.3s  如是安住于嗔恚金刚等持，咒师诵长“hūṃ”字，当观由其所化生的Yamāri（gshin rje gshe
+[6/30] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (9 blk, 1175 src, 3787 payload) … 6.8s  对此真言如下：“oṃ gha gha / ghātaya ghātaya / sarva duṣṭaṃ 
+[7/30] ^1-32,^1-33,^1-34,^1-35,^1-36  (5 blk, 1191 src, 3114 payload) … 7.1s  于此有偈云：
+[8/30] ^1-37,^1-38,^1-39  (3 blk, 1047 src, 3950 payload) … 10.9s  对此，《第八品》经云：
+[9/30] ^1-40,^1-41,^1-42  (3 blk, 743 src, 3686 payload) … 10.5s  如是第三重东面台阶观想弥勒与地藏，南面台阶观想金刚手与虚空藏，西面台阶观想世自在与妙吉祥，北面台阶观想除
+[10/30] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1184 src, 3759 payload) … 7.2s  如是于外坛城中信解化现三十二尊已，复当于自身坛城中安布：蕴之自性五佛、界之自性诸明妃、处之自性诸菩萨，以
+[11/30] ^2-8,^2-9,^2-10  (3 blk, 596 src, 2655 payload) … 5.8s  如是宣说。
+[12/30] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1163 src, 3532 payload) … 7.8s  如是缘于空性而遣除一切烦恼垢染后，次当将自身生起为金刚萨埵（Vajrasattva）之大印身。依此次第，
+[13/30] ^3-5,^3-6,^3-7  (3 blk, 1058 src, 3186 payload) … 12.0s  经文如是说。如是依瑜伽与随瑜伽之次第，将自身生起为受用具足身（报身）已，为利益凡庸有情故，当以此随顺蕴、
+[14/30] ^3-8,^3-9  (2 blk, 1026 src, 3998 payload) … 10.4s  将眼处自性之地藏种子“唵”（Oṃ）字、耳处自性之金刚手种子“唵”（Oṃ）字、鼻处自性之虚空藏种子“唵”（
+[15/30] ^3-10,^3-11,^3-12,^3-13,^3-14  (5 blk, 997 src, 4416 payload) … 6.3s  此之契经者，即如第一品所云：“大明士之身以一切如来之密咒加持已，旋即仅由加持，菩提心金刚性即得见诸如来之
+[16/30] ^3-15,^3-16,^3-17,^3-18,^3-19,^3-20,^3-21  (7 blk, 1088 src, 2967 payload) … 6.3s  “愿今加持修习我，令作金刚之身！”祈请甫毕，由诸尊众互起贪爱为先导，领受极喜之乐，以白光之自性成智慧萨埵
+[17/30] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (7 blk, 1073 src, 3142 payload) … 6.5s  “以修无别三金刚，愿今加持于我已，令成金刚语自性！”如是祈请已，如前由二根交会，以大贪爱之火融化二聚，化
+[18/30] ^3-29,^3-30,^3-31,^3-32,^3-33,^3-34,^3-35  (7 blk, 1183 src, 3400 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.8s  如是方作祈请，即如前述由无二大贪爱之火融化，以黑色光芒之相融入心间，观想已得心之自在，当以此偈颂令其坚固
+[19/30] ^3-36,^3-37,^3-38,^3-39,^3-40  (5 blk, 694 src, 2919 payload) … 5.5s  具足一切最胜相，
+[20/30] ^4-1,^4-2  (2 blk, 1061 src, 3223 payload) … 9.3s  如是以四种瑜伽生起具三萨埵体性、自利圆满之自性“胜三摩地王”已，今为圆满利他，当入宣说名为“胜曼荼罗王”
+[21/30] ^4-3,^4-4,^4-5,^4-6,^4-7  (5 blk, 923 src, 4050 payload) … 13.2s  随后，先作金刚与莲华之加行，令二根和合，从菩提心化现不动佛等坛城轮，依种种三摩地净除有情之嗔恚等烦恼已，
+[22/30] ^4-8,^4-9  (2 blk, 952 src, 2970 payload) … 8.2s  如是，于内外体性之手印获得决定之后，今当坚固五部观择之次第：以“唵”（Oṃ）安于顶门；以“阿”（Āḥ）安
+[23/30] ^4-10,^4-11  (2 blk, 874 src, 3886 payload) … 6.1s  如是现前造作已，遣除庸常女人之体性，依此次第当加持金刚与莲花。以“吽”（Hūṃ）字观想自身之相为五钴金刚
+[24/30] ^4-12,^4-13,^4-14  (3 blk, 1146 src, 4746 payload) … 6.3s  随后，身坛城诸尊以领受胜乐之安乐故，由脉孔以明点之相降落于莲花之中。对此经中所说，于第一品中云：“一切如
+[25/30] ^4-15,^4-16,^4-17,^4-18,^4-19  (5 blk, 1189 src, 4264 payload) … 9.6s  彼世尊以佛眼佛母之三摩地，息除有情之疾病等；以玛玛姬佛母之三摩地令其增益；以白衣佛母之三摩地作护持；以度
+[26/30] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (6 blk, 1098 src, 3390 payload) … 6.4s  其歌词如下：
+[27/30] ^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34  (9 blk, 1128 src, 3512 payload) … 8.1s  不动即是大金刚，
+[28/30] ^4-35  (1 blk, 565 src, 2191 payload) … 5.3s  如是初业修习者安住三昧耶与律仪，既已得灌顶，遣除庸常我慢，于四座中勤修本尊瑜伽，信乐自他圆满义利，亦应行
+[29/30] ^a-1  (1 blk, 137 src, 2444 payload) … 5.0s  吉祥密集大瑜伽续依有生次第金刚萨埵成就法，阿阇梨月称所造圆满。
+[30/30] ^a-2  (1 blk, 374 src, 2688 payload) … 5.2s  此论篇幅为二百颂余句。于吉祥超戒大寺中，由大智班智达如来护（Tathāgatarakṣita）与译师洛嘉
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCR-zh.md  (131/131 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ch_3CCR-zh.jsonl
+calls  30 planned for 131 blocks; 131 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-7: 1→6, ^4-10: 1→6
+
+===== 2026-12-21T01:22:04 --headings
+source     : 1-SOURCES/Text/Ch_3CCR.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 6.1s  金刚萨埵成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCR-zh.md  (9 heading(s) translated this run)

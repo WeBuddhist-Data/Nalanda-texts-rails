@@ -1,0 +1,37 @@
+
+===== 2026-12-21T01:11:58 blocks
+source     : 1-SOURCES/Text/At_3CI2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 5 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1423 payload) … 5.0s  顶礼吉祥金刚摧破尊！
+[2/5] ^1-1  (1 blk, 565 src, 2075 payload) … 6.8s  应于心意相合之处，先行地仪轨等事，而建构四门母坛城。将三角坛城土台平整并坚实捣固，施以界线，敷设彩粉：中
+[3/5] ^1-2  (1 blk, 810 src, 3138 payload) … 6.5s  陈设五种各别的供品，善加陈设护方众食子。随后，于中央宝瓶观想金刚摧破尊，身色绿，具足一切庄严，以其本尊真
+[4/5] ^1-3,^1-4  (2 blk, 826 src, 4418 payload) … 6.7s  于北方，从“斛”（hoḥ）字化现绿黄色天女，手持并摇响金刚铃，如此观想生起。于彼等心间月轮之上，迎请各自
+[5/5] ^a-1  (1 blk, 67 src, 3736 payload) … 8.0s  名为《无垢宝》、吉祥阿底峡（Atiśa）所造之论圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI2-zh.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI2-zh.jsonl
+calls  5 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-21T01:12:31 --headings
+source     : 1-SOURCES/Text/At_3CI2.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.4s  四门天女坛城灌顶仪轨无垢宝
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI2-zh.md  (5 heading(s) translated this run)
+===== 2026-12-21T08:51:38 no-tibetan rescue 1-3
+source     : 1-SOURCES/Text/At_3CI2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 7 total, 7 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-3  (1 blk, 699 src, 4306 payload) … 7.8s  于北方，从“斛”（hoḥ）字化现绿黄色天女，手中摇铃，如此观想生起。于诸尊心间月轮之上迎请各自智慧萨埵；
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI2-zh.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI2-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

@@ -1,0 +1,29 @@
+
+===== 2026-12-21T05:19:52 blocks
+source     : 1-SOURCES/Text/Na_3CAh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 7 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2,^I-3  (3 blk, 325 src, 1588 payload) … 5.6s  如意宝成就法与大象仪轨在此。
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1029 src, 3039 payload) … 7.0s  欲除贫乏之诸苦，
+[3/7] ^1-6,^1-7,^1-8  (3 blk, 1144 src, 3670 payload) … 19.1s  怛你也他：尾惹曳 尾惹曳 坞羯 坞羯 娑嚩悉底 怛啰钵底 阿趋迷。钵啰娑啰驮。娑嚩地。钵啰贺契。牟泥 牟
+[4/7] ^1-9,^1-10,^1-11,^1-12  (4 blk, 1137 src, 4262 payload) … 8.8s  次于白纸之上，书画轮王七宝，各自背后书写此等咒语：唵 轮宝 斫讫啰啰怛曩 颇攞 悉地 吽。唵 如意宝 摩
+[5/7] ^1-13,^1-14,^1-15,^1-16  (4 blk, 546 src, 3061 payload) … 5.7s  诵缘起核心咒一百零八遍，
+[6/7] ^2-1  (1 blk, 470 src, 2476 payload) … 9.7s  放置之法如下：
+[7/7] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 822 src, 3350 payload) … 6.0s  如是而行之功德：
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAh_-zh.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAh_-zh.jsonl
+calls  7 planned for 25 blocks; 25 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→3, ^2-1: 1→15
+
+===== 2026-12-21T05:20:54 --headings
+source     : 1-SOURCES/Text/Na_3CAh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.2s  宝象求财窍诀
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAh_-zh.md  (5 heading(s) translated this run)

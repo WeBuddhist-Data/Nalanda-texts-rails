@@ -1,0 +1,29 @@
+
+===== 2026-12-20T20:58:30 blocks
+source     : 1-SOURCES/Text/Ar_3CC7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 43 total, 0 already in ledger, 43 to do
+batching   : 8 calls for 43 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 199 src, 1453 payload) … 4.0s  梵语云：Ārya-prajñāpāramitā-mahā-paripṛcchā-nāma，藏语云：圣般若
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1126 src, 2898 payload) … 8.2s  证悟日月摧无明妄念，
+[3/8] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1124 src, 3234 payload) … 12.2s  无二波罗蜜多义，
+[4/8] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (8 blk, 1088 src, 3406 payload) … 10.1s  如是身心无矫作，
+[5/8] ^1-23,^1-24,^1-25,^1-26  (4 blk, 918 src, 3128 payload) … 10.5s  断除心性之根本，
+[6/8] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33  (7 blk, 1131 src, 3655 payload) … 7.7s  修习无二波罗蜜，
+[7/8] ^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (7 blk, 872 src, 2888 payload) … 9.5s  若欲利益他有情，
+[8/8] ^a-1  (1 blk, 96 src, 1731 payload) … 7.3s  圣者圣天（Kāṇadeva）所造圆满。大班智达无能胜怙主（Kamalaśīla）亲译为藏文。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC7-zh.md  (43/43 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC7-zh.jsonl
+calls  8 planned for 43 blocks; 43 blocks translated
+
+===== 2026-12-20T20:59:40 --headings
+source     : 1-SOURCES/Text/Ar_3CC7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 9.5s  圣天（Kāṇadeva）所造希解派印度根本论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC7-zh.md  (5 heading(s) translated this run)

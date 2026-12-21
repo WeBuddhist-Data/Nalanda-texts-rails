@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:48:05 blocks
+source     : 1-SOURCES/Text/At_3CHa_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 5 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1113 payload) … 5.9s  顶礼吉祥金刚摧破尊！
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 625 src, 2127 payload) … 5.7s  若世间诸天背弃不顾，具足誓言之修持者欲以八大天仪轨令天欢喜，当如前建构坛城，如前陈设朵玛等供物，制作八大
+[3/5] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1103 src, 3480 payload) … 6.7s  随后赞颂并奉献朵玛者：
+[4/5] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 950 src, 3325 payload) … 29.6s  西南部多众主尊，
+[5/5] ^a-1  (1 blk, 59 src, 1855 payload) … 3.9s  吉祥然灯贤所造《成办事业》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHa_-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHa_-zh.jsonl
+calls  5 planned for 17 blocks; 17 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 2→1
+
+===== 2026-12-21T00:48:57 --headings
+source     : 1-SOURCES/Text/At_3CHa_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.9s  悦世间天成办义利
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHa_-zh.md  (6 heading(s) translated this run)

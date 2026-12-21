@@ -1,0 +1,97 @@
+
+===== 2026-12-21T03:40:43 blocks
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 202 total, 0 already in ledger, 202 to do
+batching   : 74 calls for 202 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/74] ^I-1,^I-2  (2 blk, 116 src, 1367 payload) … 5.6s  梵语云：Vibhaktikārikā；华语云：格分颂（《转声分别颂》）。
+[2/74] ^1-1,^1-2,^1-3  (3 blk, 637 src, 2295 payload) … 4.8s  首先顶礼文殊音，
+[3/74] ^2-1  (1 blk, 189 src, 2494 payload) … 5.8s  “表业事为第二格”，故为第二转声格。彼第二格之am、auṭ、śas即为第二格。于彼之中，表一义者为单数词
+[4/74] ^3-1  (1 blk, 203 src, 2592 payload) … 3.5s  “表能作者为第三格”，故为第三转声格。彼第三格之ṭā、bhyām、bhis即为第三格。于彼之中，表一义者
+[5/74] ^4-1  (1 blk, 212 src, 2515 payload) … 3.7s  “表正与者为第四格”，故为第四转声格。彼第四格之ṅe、bhyām、bhyas即为第四格。于彼之中，表一义
+[6/74] ^5-1  (1 blk, 197 src, 2435 payload) … 5.4s  “表生处者为第五格”，故为第五转声格。彼第五格之ṅasi、bhyām、bhyas即为第五格。于彼之中，表
+[7/74] ^6-1  (1 blk, 199 src, 2458 payload) … 3.0s  “表所属者为第六格”，故为第六转声格。彼第六格之ṅas、os、ām即为第六格。于彼之中，表一义者为单数词
+[8/74] ^7-1  (1 blk, 186 src, 2433 payload) … 3.5s  “表所依者为第七格”，故为第七转声格。若问彼第七格为何？即ṅi、os、sup。于彼之中，表一义者为单数词
+[9/74] ^8-1,^8-2  (2 blk, 994 src, 3399 payload) … 5.1s  表呼格者，为第一格之su、auṭ、jas，此等即为以su为首等转声格。自su字中除去u字，此u字即是“为
+[10/74] ^8-3,^8-4,^8-5  (3 blk, 1108 src, 4339 payload) … 6.5s  此等依序消除者，即为dṛṣad此词之su等。虽如前消除，由“为su之…”之规则而脱落su。于“终末亦…”
+[11/74] ^8-6,^8-7,^8-8  (3 blk, 916 src, 4206 payload) … 8.2s  由“ṭā、ṅas为ina、sya”之规则，将此等ṭā、ṅas转为此等ina、sya。由“从a，at与eṅ
+[12/74] ^8-9,^8-10,^8-11  (3 blk, 1162 src, 4097 payload) … 6.2s  vṛkṣaḥ、vṛkṣau、vṛkṣāḥ、vṛkṣam、vṛkṣau、vṛkṣān、vṛkṣeṇa、vṛ
+[13/74] ^8-12,^8-13,^8-14  (3 blk, 939 src, 4352 payload) … 7.8s  agniḥ、agnī、agnayaḥ、agnim、agnī、agnīn、agninā、agnibhyām
+[14/74] ^8-15,^8-16,^8-17  (3 blk, 907 src, 4021 payload) … 5.3s  sakhā、sakhāyau、sakhāyaḥ、sakhāyam、sakhāyau、sakhīn、sak
+[15/74] ^8-18,^8-19,^8-20  (3 blk, 876 src, 3947 payload) … 5.4s  patiḥ、patī、patayaḥ、patim、patī、patīn、patyā、patibhyām、
+[16/74] ^8-21,^8-22,^8-23  (3 blk, 1027 src, 4047 payload) … 7.8s  vāyuḥ、vāyū、vāyavaḥ、vāyum、vāyū、vāyūn、vāyunā、vāyubhyām
+[17/74] ^8-24,^8-25,^8-26,^8-27  (4 blk, 1184 src, 4447 payload) … 11.1s  由“从短音与āp作nuṭ”之规则。u字是为了发音之义。ṭ字是由“ṭ与kit为最初与最末”之规则作为标记之
+[18/74] ^8-28,^8-29,^8-30,^8-31,^8-32  (5 blk, 1032 src, 4154 payload) … 6.4s  由“rai于hal作ā”之规则而成为ā。由“ec作ay、av、āy、āv”之规则。具有止声。
+[19/74] ^8-33,^8-34,^8-35  (3 blk, 877 src, 3679 payload) … 7.3s  rājā、rājānau、rājānaḥ、rājānam、rājānau、rājñaḥ、rājñā、rā
+[20/74] ^8-36,^8-37,^8-38  (3 blk, 983 src, 4055 payload) … 5.9s  属su者。由属于sup本性而脱落na字。由“于śi与suṭ”之规则而成为长音。于śas等以ac（藏文作a
+[21/74] ^8-39,^8-40,^8-41  (3 blk, 972 src, 4164 payload) … 12.5s  daṇḍī、daṇḍinau（藏文误作daṇḍīnau）、daṇḍinaḥ（藏文误作daṇḍīnaḥ）、
+[22/74] ^8-42,^8-43,^8-44  (3 blk, 1153 src, 4640 payload) … 6.3s  依“atu与as二者”之规则成为长音。脱落su之su。依“连结之词”之规则脱落ta。依“于jhal之后非
+[23/74] ^8-45,^8-46,^8-47  (3 blk, 1090 src, 4665 payload) … 8.4s  śrīmān（藏文作śrīman）、śrīmantau（藏文作śrīmrantau）、śrīmantaḥ
+[24/74] ^8-48,^8-49,^8-50,^8-51  (4 blk, 1193 src, 4955 payload) … 6.5s  关于“ma字乃于mit之ac之后”，此为标示之义。u字为发音之义。于非呼唤之su。属su。关于复合词。于
+[25/74] ^8-52,^8-53,^8-54,^8-55  (4 blk, 1080 src, 4053 payload) … 7.0s  tasthivān、tasthivāṃsau（藏文作tasthivān-sau）、tasthivāṃsa
+[26/74] ^8-56,^8-57,^8-58,^8-59  (4 blk, 1182 src, 4231 payload) … 8.1s  anaḍvān、anaḍvāhau、anaḍvāhaḥ、anaḍvāham、anaḍvāhau、anaḍ
+[27/74] ^8-60,^8-61,^8-62,^8-63  (4 blk, 1023 src, 4056 payload) … 5.2s  依“kvin之……”之规则而成为ka字。依“jhal之jaś”之规则而成为ga字。于khar，jhal成
+[28/74] ^8-64,^8-65,^8-66  (3 blk, 872 src, 4093 payload) … 6.0s  属su。依“于终结亦可……”之规则而成为ta字。于śas等以ac开首者，依“pāda为pad”之规则，以
+[29/74] ^8-67,^8-68,^8-69,^8-70  (4 blk, 1102 src, 4207 payload) … 6.3s  pādaḥ、pādau、pādāḥ、pādam、pādau、pādān、pādāḥ、pādena、pad
+[30/74] ^8-71,^8-72,^8-73,^8-74,^8-75  (5 blk, 962 src, 3753 payload) … 5.5s  依“sṛj、mṛj、yaj、rāj、bhrāj及ś者为ṣ”之规则，即成ṣ。依“jhal之jaś”之规则，
+[31/74] ^8-76,^8-77,^8-78,^8-79  (4 blk, 915 src, 3202 payload) … 5.3s  mṛd、mṛt、mṛdau、mṛdaḥ、mṛdam、mṛdau、mṛdaḥ、mṛdā、mṛdbhyām（
+[32/74] ^8-80,^8-81,^8-82,^8-83  (4 blk, 1143 src, 3501 payload) …     ! attempt 1/6 failed (empty translation in response: {'translation': ''}); retrying in 2s
+14.5s  依“于ak，ak成为长音”之规则；依“从短音及āp引出nuṭ”之规则；依“于彼，ṅi成为ām”之规则，即
+[33/74] ^8-84,^8-85,^8-86,^8-87  (4 blk, 1016 src, 3988 payload) … 5.7s  kumārī、kumāryau、kumāryaḥ；kumārīm、kumāryau、kumārīḥ；ku
+[34/74] ^8-88,^8-89,^8-90,^8-91,^8-92  (5 blk, 1031 src, 3685 payload) … 10.4s  依“snu、词根、bhrū诸字之ī与ū成iya与uva”之规则，转为iya。依“彼iya与uva亦可”之
+[35/74] ^8-93,^8-94,^8-95  (3 blk, 1035 src, 3828 payload) … 5.9s  bhrūḥ、bhruvau、bhruvaḥ；bhruvam、bhruvau、bhruvaḥ；bhruvā
+[36/74] ^8-96,^8-97,^8-98,^8-99  (4 blk, 1152 src, 4465 payload) … 9.7s  依“在表示非极多施事者中，非sudhī之u亦在sup中”之规则，转变为yaṇ。依“从nī起，s”之规则，
+[37/74] ^8-100,^8-101,^8-102,^8-103,^8-104  (5 blk, 1178 src, 4444 payload) … 6.6s  如是，khalapūḥ、khalapvau、khalapvaḥ。关于此gati，具有止声。依“在初二格之
+[38/74] ^8-105,^8-106,^8-107,^8-108  (4 blk, 896 src, 3745 payload) … 6.4s  依“ak在ak中作长元音”；依“对彼，ṅi作ām”；依“ak在ak中作长元音”；依“ec转为ay、av、
+[39/74] ^8-109,^8-110,^8-111,^8-112,^8-113,^8-114  (6 blk, 1188 src, 4012 payload) … 7.7s  依“于初等之ac中”；依“ik在ac中作yaṇ”；依“ṛt作ut”而ṛ字唯作u字；依“从ṛk之aṇ转为r
+[40/74] ^8-115,^8-116,^8-117,^8-118,^8-119  (5 blk, 1030 src, 3187 payload) … 4.8s  kṣut、kṣud；kṣudhau、kṣudhaḥ；kṣudham、kṣudhau、kṣudhaḥ；kṣ
+[41/74] ^8-120,^8-121,^8-122,^8-123  (4 blk, 739 src, 3590 payload) … 5.3s  依“从āp之后au作śī”；依“从a之后at作eṅ”；依“于初二格之at”；依“于am在前”；在以śas
+[42/74] ^8-124  (1 blk, 1059 src, 3234 payload) … 6.6s  关于此kula，其删去su等亦如前。依“从at之后作am”而产生am。依“随am之后前形”而于后变为前形
+[43/74] ^8-125  (1 blk, 700 src, 4068 payload) … 5.4s  依“ik之ac于sup”而加num。依“从中性之后”而au字转变为śī。依“jas与śas转为śi”而转
+[44/74] ^8-126,^8-127,^8-128  (3 blk, 1190 src, 3748 payload) … 6.2s  依“ik之ac于sup”而加num。依“从中性之后”。依“jas与śas转为śi”。依“于非yam之śi
+[45/74] ^8-129,^8-130  (2 blk, 1196 src, 4790 payload) … 6.0s  依“ik之sup之后于ac”。依“从中性之后”。依“jas与śas转为śi”。依“于非yam之śi”。依
+[46/74] ^8-131,^8-132,^8-133  (3 blk, 1164 src, 4669 payload) … 5.9s  依“sup之自性”。依“从中性之后”。依“jas与śas转为śi”。依“于śi与suṭ”。依“于以ṭā等
+[47/74] ^8-134,^8-135  (2 blk, 999 src, 4504 payload) … 5.9s  依“于sup与val亦如是”。依“于中性亦或”。具有止声。carma、carmaṇī、carmaṇi、c
+[48/74] ^8-136,^8-137  (2 blk, 1096 src, 4591 payload) … 5.9s  依“jas与śas转为śi”。依“于非yam之śi”。依“于sa与mahat之num”。依“na于非词尾
+[49/74] ^8-138,^8-139,^8-140  (3 blk, 1101 src, 4419 payload) … 6.1s  依“jhal转为jaś”。依“于终结亦或”。依“从中性之后”。依“jas与śas转为śi”。依“于非ya
+[50/74] ^8-141  (1 blk, 704 src, 4078 payload) … 5.1s  关于此sarva，即使脱落su等之后，亦如前具有止声。依“于ec”，即为au。依“jas转为śī”，则变
+[51/74] ^8-142  (1 blk, 514 src, 3602 payload) … 7.1s  关于此sarvā：依“从dī、āp的长音之后”。依“从āp之后，aut转为śī”。依“从a之后，at与e
+[52/74] ^8-143  (1 blk, 701 src, 4158 payload) … 5.4s  依“于am为前同”。依“从中性之后”，字母au转为śī。依“从a之后，at与eṅ”。依“jas与śas转
+[53/74] ^8-144  (1 blk, 592 src, 4057 payload) … 4.7s  字母c是为声调之故，字母a是为发音之故。关于此sarvaka，如前所述：sarvakaḥ、sarvaka
+[54/74] ^8-145  (1 blk, 755 src, 4304 payload) … 5.1s  如下：viśvaḥ、viśvau、viśve；于女性，为viśvā、viśve、viśvāḥ；于中性，为
+[55/74] ^8-146  (1 blk, 1077 src, 4646 payload) … 7.1s  余者如前：katarat、katare、katarāṇi；katarat、katare、katarāṇi
+[56/74] ^8-147  (1 blk, 1200 src, 4300 payload) … 8.8s  加akac后缀：anyakaḥ、anyakau、anyake；于女性，为anyakā、anyake、an
+[57/74] ^8-148  (1 blk, 143 src, 3473 payload) … 4.9s  关于pūrva：依“从pūrva等九者之后亦加smāt与smin”之说，则可任选变为śī、smāt以及s
+[58/74] ^8-149  (1 blk, 1535 src, 5147 payload) … long block, 2 parts … 13.0s  pūrvaḥ、pūrvau、pūrve、pūrvāḥ；pūrvam、pūrvau、pūrvān；pūrv
+[59/74] ^8-150,^8-151  (2 blk, 1121 src, 2488 payload) … 7.8s  在此“tyad”（彼）字中：依“诸tyad直至dvi亦为a”而得a字。依“ataḥ后之at与eṅ”而成后
+[60/74] ^8-152,^8-153,^8-154  (3 blk, 1061 src, 4310 payload) … 7.7s  tyā、tye、tyāḥ；tyām、tye、tyāḥ；tyayā、tyābhyām、tyābhiḥ；ty
+[61/74] ^8-155,^8-156  (2 blk, 1094 src, 4412 payload) … 7.8s  如是，此“etad”如前：eṣaḥ、etau、ete；etam、etau、etān；etena、etāb
+[62/74] ^8-157  (1 blk, 1012 src, 4487 payload) … 6.9s  asau、amū、amī；amum、amū、amūn；amunā、amūbhyām、amībhiḥ；am
+[63/74] ^8-158,^8-159  (2 blk, 1082 src, 4110 payload) … 8.0s  依“at遇at、eṅ”；依“su、am来自中性”；遇非脱落者；依“ik遇ac则为sup”；自中性后，ja
+[64/74] ^8-160,^8-161,^8-162  (3 blk, 996 src, 4150 payload) … 5.8s  依“at遇at、eṅ”；依“aj等来自at”而加ḍāp；此“idā”，依“idam变ayam、iyam”
+[65/74] ^8-163,^8-164,^8-165  (3 blk, 1179 src, 4281 payload) … 5.3s  此“eka”，仅以其为单数之境，故知其表单数异义。ekaḥ、ekam、ekena、ekasmai、eka
+[66/74] ^8-166,^8-167,^8-168,^8-169,^8-170  (5 blk, 1083 src, 4418 payload) … 5.9s  依“ik遇ac变作yaṇ”；依“数词非at者”而作nuṭ；依“ra、ṣa后之na变作ṇa”；依“亦来自k
+[67/74] ^8-171,^8-172,^8-173,^8-174  (4 blk, 1072 src, 3775 payload) … 7.4s  依“sup之自性”；依“遇sup、val亦如是”；依“数词非at者”；依“na之长音”；pañcaḥ、p
+[68/74] ^8-175,^8-176  (2 blk, 633 src, 3677 payload) … 8.0s  此等“yuṣmad”与“asmad”，依“于yuṣmad、asmad，ṅas变作aś”而转变为aś；依“
+[69/74] ^8-177,^8-178  (2 blk, 996 src, 4351 payload) … 6.2s  tva与ma用于单数；依“于am等前形”而为前字之形；依“at之at遇eṅ”而唯取后形；依“ak遇ak变
+[70/74] ^8-179,^8-180  (2 blk, 886 src, 4323 payload) … 8.2s  此“bhavatī”之形：依“从ṅī与āp之长音”；依“遇ac，ik变yaṇ”；依“遇am变前形”；依“
+[71/74] ^8-181,^8-182,^8-183,^8-184,^8-185,^8-186  (6 blk, 1133 src, 4956 payload) … 7.0s  此“kim”：依“kim变ka”，转变为字母ka。其余皆如sarva。kaḥ、kau、ke；kam、ka
+[72/74] ^8-187  (1 blk, 721 src, 2627 payload) … 8.3s  在《字根论》等所谓“从‘ad’等字根，‘iṇ’、‘vī’与‘vā’表趋行”中，即以“iṇ”为字根。因其中
+[73/74] ^8-188,^8-189  (2 blk, 983 src, 4007 payload) … 6.9s  第二十章中所谓“于非‘nañ’复合词中‘ktvā’转为‘lyap’”，故将“ktvā”转为“lyap”。
+[74/74] ^8-190,^8-191  (2 blk, 558 src, 3554 payload) … 9.5s  第二十一章所谓“于‘ña’”，随顺前文所谓“āt”，故附加为“pā”。依据声明师之语所谓“无元音者令随元
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ha_3CFO-zh.md  (202/202 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ha_3CFO-zh.jsonl
+calls  74 planned for 202 blocks; 202 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^8-105: 6→1, ^8-191: 1→9
+
+===== 2026-12-21T03:49:02 --headings
+source     : 1-SOURCES/Text/Ha_3CFO.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 8.1s  声明转声颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ha_3CFO-zh.md  (10 heading(s) translated this run)

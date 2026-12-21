@@ -1,0 +1,54 @@
+
+===== 2026-12-21T00:58:44 blocks
+source     : 1-SOURCES/Text/At_3CHn_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 65 total, 0 already in ledger, 65 to do
+batching   : 24 calls for 65 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 149 src, 1417 payload) … 4.6s  梵语云：Ārya-tārā-devī-bhāvanā-vidhi-vistara；藏语云：圣度母天女广修
+[2/24] ^1-1,^1-2,^1-3  (3 blk, 906 src, 2634 payload) … 6.3s  断除无义且损己之世间诸务，
+[3/24] ^1-4,^1-5,^1-6  (3 blk, 926 src, 3669 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+79.2s  同样于彼中央，极柔软安适之妙座，
+[4/24] ^1-7,^1-8,^1-9,^1-10  (4 blk, 874 src, 3653 payload) … 47.2s  彼处亦建门向此室之
+[5/24] ^2-1,^2-2,^2-3,^2-4  (4 blk, 920 src, 3233 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+252.7s  于彼处所咒师为供故，
+[6/24] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1066 src, 3434 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+39.0s  具智者于前说之座上以金刚跏趺，
+[7/24] ^3-5,^3-6,^3-7  (3 blk, 613 src, 3155 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+202.4s  次当召集咒仆及具慧胜修伴二人，
+[8/24] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1182 src, 3551 payload) … 7.8s  其后咒师安住适意座，
+[9/24] ^4-5,^4-6  (2 blk, 820 src, 3808 payload) … 5.6s  复由种子字迎请智慧天女，
+[10/24] ^4-7,^4-8  (2 blk, 1145 src, 4504 payload) … 7.6s  若多作如是等持令密咒师心生疲厌，
+[11/24] ^4-9,^4-10,^4-11,^4-12  (4 blk, 1193 src, 5010 payload) … 7.6s  献供食子已，诵百字明三遍，
+[12/24] ^4-13  (1 blk, 45 src, 2766 payload) … 8.2s  此即成就法之分别。
+[13/24] ^5-1,^5-2  (2 blk, 1172 src, 3371 payload) … 7.1s  极欲发嗔且贪欲炽盛，
+[14/24] ^5-3  (1 blk, 64 src, 2987 payload) … 3.2s  此即魔碍之相及遣除之分别。
+[15/24] ^6-1,^6-2,^6-3  (3 blk, 559 src, 3697 payload) … 4.5s  极起芬芳妙香而心乐善法，
+[16/24] ^7-1,^7-2,^7-3,^7-4  (4 blk, 1051 src, 3350 payload) … 7.0s  如服胜药不善定化为剧毒，
+[17/24] ^7-5,^7-6,^7-7  (3 blk, 527 src, 3166 payload) … 5.1s  悉地与兆相二者，凡未蒙开许，
+[18/24] ^8-1  (1 blk, 1320 src, 3381 payload) … 7.4s  凡未于胜妙坛城得灌顶之人，
+[19/24] ^8-2,^8-3  (2 blk, 166 src, 3936 payload) … 4.0s  此等人纵如恒河沙劫精勤修持，
+[20/24] ^9-1,^9-2,^9-3  (3 blk, 318 src, 3823 payload) … 4.3s  若能远离前述诸过咎，彼即成就悉地之法器，
+[21/24] ^10-1,^10-2,^10-3,^10-4  (4 blk, 643 src, 2635 payload) … 5.0s  度母瑜伽士若染患疾疫，
+[22/24] ^11-1,^11-2,^11-3,^11-4  (4 blk, 465 src, 2616 payload) … 4.9s  次以护摩仪轨，息灾、增益、怀摄，
+[23/24] ^a-1  (1 blk, 107 src, 1896 payload) … 6.2s  大阿阇梨Dīpaṅkarabhadra亲造《圣度母天女广修仪轨》圆满。
+[24/24] ^a-2  (1 blk, 119 src, 1922 payload) … 4.3s  印度大堪布调伏天（Vinītadeva）与西藏译师比丘秋吉喜饶（Chos kyi shes rab）共同
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHn_-zh.md  (65/65 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHn_-zh.jsonl
+calls  24 planned for 65 blocks; 65 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^2-1: 6→8, ^2-3: 5→6
+
+===== 2026-12-21T01:10:56 --headings
+source     : 1-SOURCES/Text/At_3CHn_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 4.9s  圣救度佛母广轨修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHn_-zh.md  (16 heading(s) translated this run)

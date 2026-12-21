@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:13:26 blocks
+source     : 1-SOURCES/Text/Na_3CAP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 5 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 118 src, 1377 payload) … 3.4s  梵语云：Vajratārāsādhanam（金刚度母成就法）；藏语云：金刚度母成就法。
+[2/5] ^1-1,^1-2  (2 blk, 793 src, 2468 payload) … 9.4s  身色洁白意悦乐，
+[3/5] ^1-3,^1-4  (2 blk, 1113 src, 3742 payload) … 6.6s  随后，由paṃ字化为八瓣白莲花，其上由a字化为月轮，月轮之上由tāṃ字化为白优昙钵罗花。优昙钵罗花中心有
+[4/5] ^1-5,^1-6,^1-7,^1-8,^1-9  (5 blk, 608 src, 4493 payload) … 4.7s  智慧极清净，
+[5/5] ^a-1  (1 blk, 83 src, 1930 payload) … 3.0s  金刚度母成就法，阿阇梨圣龙树足（Klu sgrub zhabs）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAP-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAP-zh.jsonl
+calls  5 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T05:13:54 --headings
+source     : 1-SOURCES/Text/Na_3CAP.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.1s  金刚度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAP-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,43 @@
+
+===== 2026-12-21T00:37:47 blocks
+source     : 1-SOURCES/Text/At_3CHA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 69 total, 0 already in ledger, 69 to do
+batching   : 22 calls for 69 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1,^I-2  (2 blk, 116 src, 1351 payload) … 8.1s  梵语云：Karma-vibhaṅga-nāma；藏语云：业分别。
+[2/22] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1188 src, 2825 payload) … 7.3s  现今时代诸士夫，
+[3/22] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 1159 src, 3630 payload) … 7.4s  寒地狱亦处于冈底斯山之下、彼等前述诸地狱之正侧。彼等之寿量，若于以中印度之量器所量八十斛麻盛满盈溢之仓内
+[4/22] ^1-12,^1-13,^1-14,^1-15  (4 blk, 688 src, 3096 payload) … 8.9s  饿鬼之根本住处于王舍大城之下五百逾缮那处，饿鬼王阎罗住于彼处，其余者皆由此散居。详说当参阅《饿鬼譬喻经》
+[5/22] ^1-16  (1 blk, 547 src, 2511 payload) … 5.0s  诸天虽无余苦，然有五种死相与五种近死相现起。五种死相即：衣裳着垢、花鬘萎枯、腋下出汗、身上出垢秽，以及不
+[6/22] ^1-17,^1-18,^1-19  (3 blk, 1126 src, 3767 payload) … 7.6s  诸业之重与轻者，
+[7/22] ^1-20,^1-21  (2 blk, 523 src, 3510 payload) … 5.7s  依意乐而重者，谓生起大邪见及意之大恶业。依境而轻者，谓杀害旁生及尸陀林之食肉鬼等。依意乐而轻者，谓余非彼
+[8/22] ^1-22,^1-23,^1-24  (3 blk, 682 src, 3966 payload) … 6.2s  “秘密主，彼等恶行有重与中庸（常寻）。
+[9/22] ^1-25,^1-26,^1-27,^1-28  (4 blk, 1126 src, 3536 payload) … 7.1s  意之恶行有三，即心之恶行、心所之恶行与无明之恶行。其中，于彼十善业道不起贪着（心向）即是心之恶行；骄慢、
+[10/22] ^1-29,^1-30  (2 blk, 665 src, 2910 payload) … 6.5s  其中由贪所生之杀生者，谓为身支故、为财物故、为戏乐故，或为保全自身及亲友而行杀生。由嗔所生者，谓因争执及
+[11/22] ^1-31,^1-32  (2 blk, 1134 src, 3846 payload) … 6.0s  由贪所生之不与取者，谓随所希求而行劫夺，或为夺他利养、恭敬、名闻，或为保全自身及亲友而行劫夺。由嗔所生者
+[12/22] ^1-33,^1-34,^1-35  (3 blk, 715 src, 3836 payload) … 6.5s  王者犹如作戏谑，
+[13/22] ^1-36,^1-37  (2 blk, 1088 src, 3558 payload) … 7.7s  如是大乘亦复如是。此亦如《毗卢遮那现等菩提续》中，世尊告曰：“菩萨当遮止蓄意断命。当舍捶楚，亦当断除怀恨
+[14/22] ^1-38,^1-39,^1-40,^1-41  (4 blk, 1102 src, 4499 payload) … 7.4s  当遮止两舌，无论如何皆当成就不起离间之语及无所损恼之语，盖诸菩萨终不趣入离间有情也。
+[15/22] ^1-42,^1-43  (2 blk, 711 src, 3410 payload) … 5.5s  何以故？以菩萨非具足意之粗重，菩萨自性意乐极清净故。秘密主，是故菩萨当远离害心。
+[16/22] ^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (7 blk, 1029 src, 3692 payload) … 5.7s  境与意乐及烦恼，
+[17/22] ^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (8 blk, 1138 src, 3291 payload) … 6.4s  所谓“等”者，于断命等随一之中，仅作一次者为下品；于彼无悔者为中品；于彼依止对治者为上品。应受律仪防忍者
+[18/22] ^1-59  (1 blk, 110 src, 1772 payload) … 4.3s  极深系念者，
+[19/22] ^1-60  (1 blk, 128 src, 1785 payload) … 3.3s  顺现法受业，
+[20/22] ^1-61,^1-62,^1-63,^1-64,^1-65  (5 blk, 456 src, 2323 payload) … 9.7s  业有白与黑，
+[21/22] ^a-1  (1 blk, 68 src, 1865 payload) … 6.8s  大班智达吉祥燃灯智（dpal mar me mdzad ye shes）造讫。
+[22/22] ^a-2  (1 blk, 107 src, 1809 payload) … 4.9s  即由该印度堪布与大校译官比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHA-zh.md  (69/69 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHA-zh.jsonl
+calls  22 planned for 69 blocks; 69 blocks translated
+
+===== 2026-12-21T00:40:12 --headings
+source     : 1-SOURCES/Text/At_3CHA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 4.3s  分别业
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHA-zh.md  (11 heading(s) translated this run)

@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:11:46 blocks
+source     : 1-SOURCES/Text/At_3CFw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 3 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 152 src, 1401 payload) … 3.7s  梵语云：Karmavajriṇīgaurīsādhana-nāma，藏语云：羯磨金刚高哩成就法。
+[2/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1115 src, 2822 payload) … 10.7s  清净舍心大印性，
+[3/3] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 933 src, 3456 payload) … 5.9s  心间种子放光妙轮现，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFw_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFw_-zh.jsonl
+calls  3 planned for 15 blocks; 15 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 4→5, ^1-2: 4→5, ^1-5: 4→5
+
+===== 2026-12-21T00:12:07 --headings
+source     : 1-SOURCES/Text/At_3CFw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 4.6s  羯磨金刚高哩成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFw_-zh.md  (3 heading(s) translated this run)

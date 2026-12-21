@@ -1,0 +1,32 @@
+
+===== 2026-12-21T05:29:39 blocks
+source     : 1-SOURCES/Text/Na_3CB6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 54 total, 0 already in ledger, 54 to do
+batching   : 11 calls for 54 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 135 src, 1389 payload) … 3.2s  梵语云：Ārya-śālistamba-kārikā；藏语云：《圣稻秆经颂》（'Phags pa s'a
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1041 src, 2775 payload) … 6.9s  功德无边难思议，
+[3/11] ^1-6,^1-7,^1-8  (3 blk, 482 src, 3099 payload) … 5.6s  正法即为八圣道，
+[4/11] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1031 src, 3224 payload) … 5.6s  外因即是种子等，
+[5/11] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (7 blk, 1119 src, 3486 payload) … 6.3s  如是内法由因与，
+[6/11] ^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (7 blk, 1144 src, 3499 payload) … 7.4s  与识俱生者即是，
+[7/11] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (9 blk, 1154 src, 3353 payload) … 7.3s  十二支中三转趣，
+[8/11] ^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44  (7 blk, 1123 src, 3279 payload) … 6.8s  诸缘无有不具足，
+[9/11] ^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (6 blk, 1019 src, 3366 payload) … 5.9s  因缘不具火不燃，
+[10/11] ^1-51  (1 blk, 236 src, 2392 payload) … 4.9s  慈氏自尊如是语，
+[11/11] ^a-1  (1 blk, 82 src, 2310 payload) … 4.9s  圣者龙树所造《圣稻秆经颂》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB6-zh.md  (54/54 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CB6-zh.jsonl
+calls  11 planned for 54 blocks; 54 blocks translated
+
+===== 2026-12-21T05:30:44 --headings
+source     : 1-SOURCES/Text/Na_3CB6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 4.3s  圣稻秆经颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB6-zh.md  (7 heading(s) translated this run)

@@ -1,0 +1,45 @@
+
+===== 2026-12-21T01:38:53 blocks
+source     : 1-SOURCES/Text/Dh_3CF7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 75 total, 0 already in ledger, 75 to do
+batching   : 24 calls for 75 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 149 src, 1412 payload) … 3.5s  梵语云：Nyāyabindunāmaprakaraṇa（正理滴论）；藏语云：Rigs pa'i thig
+[2/24] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1193 src, 2955 payload) … 8.1s  正智是一切士夫义利圆满的前导，故当宣说。正智有两种，即现量与比量。
+[3/24] ^2-1,^2-2,^2-3  (3 blk, 1177 src, 3418 payload) … 6.2s  比量有二种，即自利比量与利他比量。其中，自利比量是指由具足三相之因，而对所比之境生起认知。于此，建立量与
+[4/24] ^2-4,^2-5,^2-6,^2-7  (4 blk, 1110 src, 4177 payload) … 6.7s  于此三者之中，二者是建立实事，一者是遮诠之因。
+[5/24] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (6 blk, 1150 src, 4076 payload) … 6.4s  果不可得，例如：“此地无烟之无碍效能诸因，以无烟故。”
+[6/24] ^2-14,^2-15,^2-16  (3 blk, 861 src, 3467 payload) … 5.9s  虽因余义之有及否定而致配设各异，然由展转之门，果不可得等十种不可得之配设，悉皆摄于自性不可得之中。由数数
+[7/24] ^3-1,^3-2,^3-3  (3 blk, 1117 src, 3782 payload) … 7.5s  为他比量者，乃宣说三相之因，此是以果假立因名故。依配设之差别，彼复有二种，即同品性与异品性。除配设之差别
+[8/24] ^3-4,^3-5,^3-6  (3 blk, 1082 src, 4071 payload) … 6.0s  所有彼等能立之法，皆当了知唯以能立自身之体性，成立其唯能立法与所立法之系属相随。实则以彼即是彼之自性故，
+[9/24] ^3-7,^3-8,^3-9  (3 blk, 970 src, 3919 payload) … 5.7s  以义准之，由同品配设亦能了达异品性，若无异品性，则所立法不随逐于因故。如是，由异品配设亦能了达同品随逐，
+[10/24] ^3-10,^3-11  (2 blk, 1038 src, 3840 payload) … 5.1s  于此二种配设中，亦无定须宣说宗支之必要。在此同品配设中，若示以“凡适于可得而不可得者，即是无之名言境；此
+[11/24] ^3-12,^3-13,^3-14  (3 blk, 734 src, 3855 payload) … 5.7s  所谓“自性”，谓彼时立论者所说之能立。由是，纵使依于某论而陈述能立，即便该论作者于彼有法承许诸多法，然立
+[12/24] ^3-15,^3-16,^3-17  (3 blk, 1059 src, 3579 payload) … 5.6s  所谓“非所害”，为显虽具彼等相，然凡欲成立之义，若为现量、比量、世间共极及自语所害者，彼即非宗。其中为现
+[13/24] ^3-18,^3-19,^3-20,^3-21,^3-22  (5 blk, 1150 src, 4071 payload) … 6.3s  若与有法相联之一相不成或存疑，即是不成似因。例如于成立“声是无常”中，“眼所取性”于立敌俱不成。于成立“
+[14/24] ^3-23,^3-24  (2 blk, 997 src, 3393 payload) … 6.2s  如是，若于彼相犹预生疑，亦唯是不定。例如于欲成立“某特定人非一切智”或“具贪等”中，“能说法”等法，即于
+[15/24] ^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (6 blk, 1103 src, 4296 payload) … 7.1s  贪等与言说等亦未成立因果实体故，非以非因之余义遮返，言说等即随之遮返。是故，于言说等之遮返具犹预者，即是
+[16/24] ^3-31,^3-32  (2 blk, 1167 src, 3711 payload) … 9.0s  于二相中，一相不成，于另一相生疑者，亦是不定。例如谓“某人离欲或是一切智人，能言语故”。于此因中，遮回不
+[17/24] ^3-33,^3-34  (2 blk, 876 src, 4204 payload) … 6.0s  是故，于随行与遮回二者皆生疑者，即是不定，以于所立及其异品皆无决定故。如是，于彼三相之中，每一相各对二者
+[18/24] ^3-35,^3-36  (2 blk, 944 src, 4690 payload) … 6.8s  此中之喻者：若有遍处一切方所，且与其相属者单独特相属，彼即遍在一切，例如虚空等；“总”亦遍于一切方所，与
+[19/24] ^3-37  (1 blk, 715 src, 4051 payload) … 7.0s  虽已总说因之性相为于同品定有及于一切异品遍无，然若分别而言，则说当知二者乃指由果性与自性而生起及唯随彼而
+[20/24] ^3-38,^3-39,^3-40  (3 blk, 1019 src, 4726 payload) … 6.1s  由此亦遣除了诸似喻。例如：“声是常，非有身故，如业、如极微、如瓶”，此等即是无所立法、无法立因、二俱无者
+[21/24] ^3-41,^3-42  (2 blk, 973 src, 3830 payload) … 5.8s  同理，于所立法退转生起疑惑等者，例如：“Ser skya等非一切智者，或非正量信士，以此人未开示作为一切
+[22/24] ^3-43,^3-44,^3-45  (3 blk, 989 src, 3969 payload) … 7.5s  于二者退转生起疑惑者，例如说：“Ser skya等非离贪者，以具有摄受与聚敛故。”在此异法喻中，如说：“
+[23/24] ^3-46,^3-47,^3-48,^3-49,^3-50  (5 blk, 655 src, 3474 payload) … 5.0s  由此等似喻，不能显示因之总相——唯于同品定有与于一切异品遍无，亦不能显示其别相。是故当知由义理之力已除遣
+[24/24] ^a-1  (1 blk, 110 src, 1767 payload) … 3.2s  由班智达利他善（Parahitabhadra）等与西藏译师Loden Sherab（Blo ldan s
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF7-zh.md  (75/75 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CF7-zh.jsonl
+calls  24 planned for 75 blocks; 75 blocks translated
+
+===== 2026-12-21T01:41:22 --headings
+source     : 1-SOURCES/Text/Dh_3CF7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.7s  正理滴论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF7-zh.md  (7 heading(s) translated this run)

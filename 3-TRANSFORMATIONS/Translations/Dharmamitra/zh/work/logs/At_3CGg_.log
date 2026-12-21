@@ -1,0 +1,29 @@
+
+===== 2026-12-21T00:29:04 blocks
+source     : 1-SOURCES/Text/At_3CGg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 7 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 177 src, 1441 payload) … 4.0s  梵语云：其净除殁者习气障碍并以蕴身供奉诸尊之遗体开示。穆拉玛德拉。藏语云：焚尸。
+[2/7] ^1-1  (1 blk, 344 src, 1887 payload) … 10.4s  为断除萨迦耶聚相续而宣说著作之必要。由是因缘，应造焚尸仪轨。首先开示此尸之基座，以红花为往生者沐浴严饰。
+[3/7] ^2-1  (1 blk, 108 src, 2172 payload) … 3.6s  第二、开示曼荼罗：于具有曼荼罗之其前或上方，于薪木与殁者之间，陈设具足之供品。
+[4/7] ^3-1  (1 blk, 176 src, 2209 payload) … 9.0s  第二、宣说向火天与如来行护摩。从此以后，对所缘宿债如是作食子，先向薄伽梵释迦牟尼回向食子，施发之后：
+[5/7] ^4-1  (1 blk, 642 src, 2862 payload) … 6.3s  第二、开示加持死尸：以净除恶趣之密咒作观想并诵咒，怀着净除殁者业障之意乐念诵七日，则能劝发如来之本誓。若
+[6/7] ^4-2  (1 blk, 1346 src, 3950 payload) … 7.5s  加持方面：将薪木置于点燃之火中。此为先行动作：以咒加持死尸后，用白檀香水遣除魔障并作涂抹，以香涂敷并以衣
+[7/7] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 960 src, 4224 payload) … 10.0s  开显宣说功德：审实宣说护摩功德。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGg_-zh.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGg_-zh.jsonl
+calls  7 planned for 13 blocks; 13 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→7
+
+===== 2026-12-21T00:29:55 --headings
+source     : 1-SOURCES/Text/At_3CGg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 5.4s  火化仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGg_-zh.md  (7 heading(s) translated this run)

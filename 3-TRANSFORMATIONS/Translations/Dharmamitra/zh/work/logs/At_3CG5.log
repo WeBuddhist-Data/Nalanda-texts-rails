@@ -1,0 +1,40 @@
+
+===== 2026-12-21T00:15:34 blocks
+source     : 1-SOURCES/Text/At_3CG5.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 89 total, 0 already in ledger, 89 to do
+batching   : 18 calls for 89 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 208 src, 1455 payload) … 4.2s  梵语云：Kāyavākcittasupratiṣṭhā-nāma，藏语云：《身语意安住》。
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1100 src, 2883 payload) … 11.3s  身语意依处上师，
+[3/18] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1035 src, 3252 payload) … 6.3s  彼等诸曜与宿度，
+[4/18] ^1-13,^1-14,^1-15  (3 blk, 530 src, 2872 payload) … 5.2s  安住须与不须二，
+[5/18] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 997 src, 3255 payload) … 8.8s  分类名义与过德，
+[6/18] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (7 blk, 1161 src, 3526 payload) … 9.1s  功德亦如根本续：
+[7/18] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (6 blk, 1069 src, 3191 payload) … 13.1s  广仪具德之上师，
+[8/18] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25  (6 blk, 1179 src, 3408 payload) … 15.0s  次行安住预备法，
+[9/18] ^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (7 blk, 1114 src, 3503 payload) … 7.1s  澡豆卷柏天门冬，
+[10/18] ^2-33,^2-34,^2-35,^2-36  (4 blk, 1158 src, 3403 payload) … 6.0s  此等即为共通之开光，
+[11/18] ^2-37,^2-38,^2-39,^2-40,^2-41  (5 blk, 963 src, 3745 payload) … 7.5s  化身法衣之施设：
+[12/18] ^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48  (7 blk, 1056 src, 3289 payload) … 7.5s  其后赞颂诸圣物，
+[13/18] ^2-49,^2-50,^2-51,^2-52,^2-53,^2-54,^2-55  (7 blk, 1168 src, 3422 payload) … 7.3s  其后工匠助伴等，
+[14/18] ^2-56,^2-57,^2-58,^2-59,^2-60  (5 blk, 1125 src, 3268 payload) … 7.5s  南方当设增益灶，
+[15/18] ^2-61,^2-62,^2-63,^2-64,^2-65  (5 blk, 1106 src, 3501 payload) … 8.7s  心间种子光芒射，
+[16/18] ^2-66,^2-67,^2-68,^2-69,^2-70  (5 blk, 710 src, 3334 payload) … 6.5s  施主见坛场即本尊，
+[17/18] ^a-1  (1 blk, 86 src, 2004 payload) … 8.3s  名为《身语意极安住》由吉祥燃灯智（Dpal mar me mdzad ye shes）所造圆满。
+[18/18] ^a-2  (1 blk, 108 src, 1901 payload) … 5.7s  由印度亲教师阿底峡（Atiśa）与译师甲·尊追僧格（Rgya brtson seng ge）于超戒寺翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG5-zh.md  (89/89 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CG5-zh.jsonl
+calls  18 planned for 89 blocks; 89 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-25: 3→4
+
+===== 2026-12-21T00:17:59 --headings
+source     : 1-SOURCES/Text/At_3CG5.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.8s  身语意开光仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG5-zh.md  (7 heading(s) translated this run)

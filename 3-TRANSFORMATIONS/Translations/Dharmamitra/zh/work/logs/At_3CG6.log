@@ -1,0 +1,29 @@
+
+===== 2026-12-21T00:15:39 blocks
+source     : 1-SOURCES/Text/At_3CG6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 8 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 137 src, 1378 payload) … 8.2s  梵语云：Akṣobhyasādhana-nāma，藏语云：不动如来成就法。
+[2/8] ^II-1  (1 blk, 56 src, 1536 payload) … 5.8s  顶礼不动如来尊，
+[3/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1189 src, 3009 payload) … 8.0s  具足暇满大乘种，
+[4/8] ^1-7,^1-8,^1-9,^1-10  (4 blk, 963 src, 3043 payload) … 6.5s  诵持根本八明咒：
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 840 src, 2932 payload) … 11.0s  引摄总持等持者，
+[6/8] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1013 src, 3183 payload) … 8.7s  成办悉地之念诵：
+[7/8] ^a-1  (1 blk, 95 src, 2525 payload) … 4.2s  阿阇梨燃灯吉祥智（Dīpaṃkara Śrījñāna）所造《薄伽梵不动如来广轨成就法》圆满。
+[8/8] ^a-2  (1 blk, 95 src, 2433 payload) … 10.6s  即由此班智达与西藏译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）翻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG6-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CG6-zh.jsonl
+calls  8 planned for 24 blocks; 24 blocks translated
+
+===== 2026-12-21T00:16:42 --headings
+source     : 1-SOURCES/Text/At_3CG6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 3.7s  不动佛成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG6-zh.md  (9 heading(s) translated this run)

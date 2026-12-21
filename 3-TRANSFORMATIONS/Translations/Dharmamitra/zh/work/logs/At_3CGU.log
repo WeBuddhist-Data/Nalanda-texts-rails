@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:25:48 blocks
+source     : 1-SOURCES/Text/At_3CGU.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1395 payload) … 11.6s  梵语云：Ārya-ṣaḍakṣara-sādhanam（《圣六字成就法》）。藏语云：’Phags pa 
+[2/5] ^1-1  (1 blk, 539 src, 2087 payload) … 8.5s  首先，密咒师应当洗脸，安坐于舒适之座，观想诸佛等而行归依等法。当生起信解道：“我已归依三宝。”随后，凡由
+[3/5] ^1-2,^1-3  (2 blk, 787 src, 3270 payload) … 8.3s  如此思惟已，随后念诵：Oṃ svabhāvaśuddhāḥ sarvadharmāḥ svabhāvaś
+[4/5] ^1-4,^1-5  (2 blk, 599 src, 3937 payload) … 8.3s  如是修习已，其后观想世间自在尊心间月轮上有如鬘环绕，自口中出，入于脐中，以法轮之相状，无相而持诵此一切佛
+[5/5] ^a-1  (1 blk, 125 src, 2461 payload) … 9.4s  大阿阇梨吉祥燃灯智（Atiśa）所造《六字明成就法》圆满。阿底峡尊者于吉祥耶尔巴造毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGU-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGU-zh.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-21T00:26:34 --headings
+source     : 1-SOURCES/Text/At_3CGU.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.5s  圣六字真言修法：觉卧（jo bo）之论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGU-zh.md  (5 heading(s) translated this run)

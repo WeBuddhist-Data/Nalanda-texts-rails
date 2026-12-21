@@ -1,0 +1,43 @@
+
+===== 2026-12-21T06:46:41 blocks
+source     : 1-SOURCES/Text/Va_3CEQ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 21 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/21] ^I-1,^I-2  (2 blk, 153 src, 1417 payload) … 5.7s  梵语云：Vyākhyāyukti-sūtra-khaṇḍa-śatam，藏语云：释轨经部百段。
+[2/21] ^1-1  (1 blk, 2219 src, 3747 payload) … long block, 2 parts … 13.8s  如经中说：“若法初善、中善、后善，义善、文善，纯一、圆满、清净、鲜白，宣示梵行，如是名为多闻、依闻而住、
+[3/21] ^1-2,^1-3,^1-4  (3 blk, 510 src, 1890 payload) … 8.7s  犹如独蹄且无角，
+[4/21] ^1-5  (1 blk, 1628 src, 3647 payload) … long block, 2 parts … 14.5s  又如经云：“乔达摩（Gau ta ma）等，汝等众生具诸烦恼、具足痛苦、具足忧戚、具足扰乱，汝等有何所得
+[5/21] ^1-6,^1-7  (2 blk, 626 src, 4430 payload) … 4.6s  饮食以及诸美味，
+[6/21] ^1-8  (1 blk, 1081 src, 3161 payload) … 6.2s  又如经云：“以于见贪着、极著、缚束、偏著、遍生贪爱为因，诸出家人与诸出家人相诤竞”；又云：“诸比丘，彼等
+[7/21] ^1-9,^1-10  (2 blk, 998 src, 4687 payload) … 6.6s  知诸行即苦，
+[8/21] ^1-11,^1-12  (2 blk, 948 src, 3741 payload) … 8.2s  又如经云：“如色如是，乃至识亦复如是”；又云：“颇有色为常、恒、坚实、无变易法，于如实中恒常安住如是之色
+[9/21] ^1-13  (1 blk, 1474 src, 5160 payload) … 7.2s  又如经云：“若于能引后有、具喜贪、随处贪着之爱，无余断除、弃舍、除灭、穷尽、离欲、息灭、寂静、隐没者”；
+[10/21] ^1-14  (1 blk, 2269 src, 5624 payload) … long block, 2 parts … 16.5s  “又如经云：‘乃至此日月具如是大神通、具如是大威德、具如是大威光，亦能以手摩挲抚触；乃至梵世，以身自在役
+[11/21] ^1-15  (1 blk, 1999 src, 3185 payload) … long block, 2 parts … 13.3s  作是念“我不应生”而趣入。如是获得舍心，念言“凡所有、凡所生，悉当断除”，于彼不生耽著，其后以慧审察上上
+[12/21] ^1-16  (1 blk, 2212 src, 5952 payload) … long block, 2 parts … 17.4s  “诸比丘，若于无常想亲近、修习、多作，游履之、依托之、勤勉之、极圆满之、善加策励，则能正摧灭一切欲贪，正
+[13/21] ^1-17  (1 blk, 3400 src, 4586 payload) … long block, 3 parts … 27.5s  如是，若将无常想如理示现、修习、多作，游履之，依止之，精勤之，极令圆满，善加发起，则能正断一切欲贪，亦能
+[14/21] ^1-18  (1 blk, 2688 src, 3874 payload) … long block, 3 parts … 22.6s  “诸比丘，若邪见不可舍断，我便不说‘汝等当断邪见’。正因邪见可得舍断，是故诸比丘，我如是说‘汝等当断邪见
+[15/21] ^1-19  (1 blk, 2396 src, 3582 payload) … long block, 3 parts … 29.7s  “如贪欲亦如是，嗔恚与愚痴亦复如是”；以及“诸比丘，眼即士夫之大海，由此生起因色所生之激流。若能堪忍此因
+[16/21] ^1-20  (1 blk, 1809 src, 2995 payload) … long block, 2 parts … 16.4s  当他如此审视时，贪爱、忧恼以及恶不善法便不会随逐流注于心；若向南方、西方与北方审视，亦以全心思维而审视。
+[17/21] ^1-21  (1 blk, 3307 src, 6882 payload) … long block, 3 parts … 25.3s  “诸比丘，凡此具色麤身，由四大种所造，由父母精血凝聚而生，以饭食衣服而得长养，常加涂抹、沐浴及摩拭，具有
+[18/21] ^1-22  (1 blk, 2123 src, 3309 payload) … long block, 2 parts … 14.8s  “诸比丘，如是若有业，亦有诸烦恼、贪爱、见、慢及无明，则如是于后世将生起诸行”；又如说：“诸比丘，此等新
+[19/21] ^1-23  (1 blk, 1914 src, 3100 payload) … long block, 2 parts … 13.8s  “凡无我者，彼一切皆非我，彼非我之我，彼非我之自体”，当以此如实正慧而观照。如观色一般，乃至对识，亦当以
+[20/21] ^1-24  (1 blk, 54 src, 3627 payload) … 5.2s  印度堪布毗输陀僧诃（Viśuddhasimha）与萨婆若提婆（Sarvajñādeva）以及，
+[21/21] ^a-1  (1 blk, 108 src, 3855 payload) … 4.2s  译师吉祥赞班智达德文陀罗拉克希塔（Devendrarakṣita）翻译，大校译师吉祥赞文殊吉祥铠（Man
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEQ-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEQ-zh.jsonl
+calls  21 planned for 27 blocks; 27 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 4→6, ^1-17: 1→8
+
+===== 2026-12-21T06:51:23 --headings
+source     : 1-SOURCES/Text/Va_3CEQ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.6s  释理百经段
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEQ-zh.md  (5 heading(s) translated this run)

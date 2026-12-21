@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:47:10 blocks
+source     : 1-SOURCES/Text/At_3CHX.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 5 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1146 payload) … 3.3s  顶礼吉祥摧碎金刚！
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1164 src, 2698 payload) … 8.6s  若欲以施予一切所欲而令龙等众生皆得满足之仪轨圆满，当于极美妙无垢之器中，盛入无虫之净水，并以种种杂粮之粉
+[3/5] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1130 src, 3223 payload) … 5.7s  随后，念诵“那嘛 萨曼达 拔杂拉喃”（namaḥ samanta vajrāṇām），结铁钩印，迎请上师
+[4/5] ^1-13,^1-14,^1-15,^1-16  (4 blk, 414 src, 2964 payload) … 7.4s  成为悲愍之宾客：
+[5/5] ^a-1  (1 blk, 115 src, 1863 payload) … 3.7s  吉祥燃灯贤所造《悦龙水施甘露海》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHX-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHX-zh.jsonl
+calls  5 planned for 18 blocks; 18 blocks translated
+
+===== 2026-12-21T00:47:39 --headings
+source     : 1-SOURCES/Text/At_3CHX.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  悦龙水食甘露海
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHX-zh.md  (5 heading(s) translated this run)

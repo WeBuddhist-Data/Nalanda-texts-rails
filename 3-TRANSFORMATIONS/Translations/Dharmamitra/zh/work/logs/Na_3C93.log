@@ -1,0 +1,27 @@
+
+===== 2026-12-21T04:45:51 blocks
+source     : 1-SOURCES/Text/Na_3C93.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 6 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 115 src, 1353 payload) … 5.7s  梵语云：Nirupama-stava，藏语云：《无譬喻赞》。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1125 src, 2766 payload) … 6.8s  为诸恶见所穷匮，
+[3/6] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1149 src, 3181 payload) … 6.7s  苦乐如是诸法中，
+[4/6] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 970 src, 3022 payload) … 5.6s  汝身无病无不净，
+[5/6] ^a-1  (1 blk, 70 src, 1989 payload) … 6.0s  阿阇梨圣龙树所造《无比赞》圆满。
+[6/6] ^a-2  (1 blk, 84 src, 1923 payload) … 4.4s  印度堪布黑班智达与译师比丘戒胜翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C93-zh.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C93-zh.jsonl
+calls  6 planned for 29 blocks; 29 blocks translated
+
+===== 2026-12-21T04:46:26 --headings
+source     : 1-SOURCES/Text/Na_3C93.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.3s  无双赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C93-zh.md  (6 heading(s) translated this run)

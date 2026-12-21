@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:29:47 blocks
+source     : 1-SOURCES/Text/At_3CGi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 4 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 162 src, 1390 payload) … 5.5s  梵语云：依骨所依为积胜资粮示擦擦齐达瓦帝（tsī ta ba ti）；藏语云：擦擦仪轨。
+[2/4] ^1-1  (1 blk, 678 src, 2174 payload) … 10.7s  首先，持明咒者当观一切事物诸法皆无我空性，次当意乐空性以大悲为藏而修无量瑜伽。其后，于远离含生泥土与诸不
+[3/4] ^1-2  (1 blk, 1006 src, 3537 payload) … 10.5s  其后，以左手寂止与右手胜观二手搓弄捏合、祈请安住，并以此咒加持：嗡·萨尔瓦·达他嘎达·亲达玛那耶·梭哈（
+[4/4] ^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (6 blk, 1081 src, 4106 payload) … 8.9s  其后，亦可以此咒祈请诸佛各于一大劫中广作利生事业而行开光安住：“诸法从缘起，如来说其因，彼法之息灭，大沙
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGi_-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGi_-zh.jsonl
+calls  4 planned for 10 blocks; 10 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-8: 1→3
+
+===== 2026-12-21T00:30:23 --headings
+source     : 1-SOURCES/Text/At_3CGi_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 4.3s  擦擦仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGi_-zh.md  (3 heading(s) translated this run)

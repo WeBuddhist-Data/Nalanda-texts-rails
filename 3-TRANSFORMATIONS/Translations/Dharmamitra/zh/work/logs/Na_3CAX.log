@@ -1,0 +1,58 @@
+
+===== 2026-12-21T05:16:10 blocks
+source     : 1-SOURCES/Text/Na_3CAX.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 181 total, 0 already in ledger, 181 to do
+batching   : 36 calls for 181 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1,^I-2  (2 blk, 132 src, 1378 payload) … 2.7s  梵语云：Piṇḍīkrama-sādhanam；藏语云：摄次第成就法。
+[2/36] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1073 src, 2744 payload) … 5.5s  超脱三界行，证同虚空等，万法之自性，
+[3/36] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1079 src, 3104 payload) … 7.0s  炽光赫奕令生畏，
+[4/36] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (8 blk, 1041 src, 3237 payload) … 4.9s  手持金刚之铁锤，
+[5/36] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (9 blk, 1093 src, 3132 payload) … 9.7s  四种坛城善摄集，
+[6/36] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (9 blk, 1110 src, 3145 payload) … 7.2s  世间自在妙吉祥，
+[7/36] ^2-19,^2-20,^2-21,^2-22,^2-23,^2-24  (6 blk, 731 src, 2770 payload) … 6.9s  想蕴妙观察智并，
+[8/36] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 580 src, 2495 payload) … 7.8s  出定起显亦当说：
+[9/36] ^4-1  (1 blk, 181 src, 1959 payload) … 3.4s  次当修持随瑜伽。
+[10/36] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1109 src, 3163 payload) … 9.9s  极瑜伽当善修持，
+[11/36] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1189 src, 3213 payload) … 9.9s  “贪”字安置于双目，
+[12/36] ^5-19,^5-20,^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27,^5-28  (10 blk, 1172 src, 3204 payload) … 8.4s  尔后思念身金刚，
+[13/36] ^5-29,^5-30,^5-31,^5-32,^5-33,^5-34,^5-35,^5-36,^5-37,^5-38  (10 blk, 1179 src, 3222 payload) … 5.5s  十方住世诸佛陀，
+[14/36] ^5-39  (1 blk, 45 src, 1901 payload) … 2.9s  唵 萨尔瓦 达他嘎达 唧达 班杂 刷拔瓦 阿达玛果 杭（oṃ sarvatathāgata-citta-
+[15/36] ^6-1,^6-2,^6-3,^6-4  (4 blk, 531 src, 2531 payload) … 10.3s  如是由三部差别，
+[16/36] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 1142 src, 3150 payload) … 7.5s  应当发起修手印。
+[17/36] ^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17  (7 blk, 1017 src, 3032 payload) … 8.4s  如是阿字所生出，
+[18/36] ^7-18,^7-19,^7-20,^7-21,^7-22,^7-23  (6 blk, 1075 src, 3287 payload) … 8.4s  此复从于心间出，
+[19/36] ^7-24,^7-25,^7-26,^7-27,^7-28,^7-29  (6 blk, 1104 src, 3236 payload) … 5.9s  惹纳德日克咒所生，
+[20/36] ^7-30,^7-31,^7-32,^7-33,^7-34,^7-35,^7-36  (7 blk, 1040 src, 3484 payload) … 8.8s  宝剑羯磨金刚杵，
+[21/36] ^7-37,^7-38,^7-39,^7-40,^7-41  (5 blk, 1134 src, 3338 payload) … 6.1s  金刚法轮如是持，
+[22/36] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 917 src, 3417 payload) … 5.3s  瑜伽士于第二轮，
+[23/36] ^8-6,^8-7  (2 blk, 1100 src, 3289 payload) … 11.0s  第三阶梯之东方，
+[24/36] ^8-8,^8-9  (2 blk, 973 src, 4119 payload) … 5.3s  由般若德迦咒所生，
+[25/36] ^8-10,^8-11  (2 blk, 964 src, 4293 payload) … 5.1s  由尾觐曩德迦咒生，
+[26/36] ^8-12,^8-13  (2 blk, 814 src, 4291 payload) … 6.6s  由自真言文字圆满生，
+[27/36] ^8-14,^8-15  (2 blk, 932 src, 4251 payload) … 6.0s  由自真言文字所生，
+[28/36] ^8-16,^8-17  (2 blk, 633 src, 4037 payload) … 8.4s  由自真言文字所圆成，
+[29/36] ^9-1,^9-2,^9-3  (3 blk, 816 src, 3828 payload) … 6.3s  随后修习微细瑜伽，
+[30/36] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6  (6 blk, 1027 src, 3672 payload) … 6.4s  以此四种颂偈句，
+[31/36] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7  (7 blk, 1006 src, 3231 payload) … 4.7s  诸如来等作赞叹：
+[32/36] ^11-8,^11-9  (2 blk, 602 src, 2774 payload) … 5.6s  持咒专注三摩地，
+[33/36] ^12-1,^12-2  (2 blk, 332 src, 2892 payload) … 4.5s  初当喉间观白螺，
+[34/36] ^13-1,^13-2,^13-3,^13-4  (4 blk, 681 src, 2991 payload) … 6.6s  此亦即是内护摩，
+[35/36] ^a-1  (1 blk, 63 src, 1822 payload) … 2.9s  大阿阇梨吉祥龙树（Klu sgrub）亲造圆满。
+[36/36] ^a-2  (1 blk, 324 src, 2017 payload) … 8.7s  印度堪布阿阇梨Shrad+d+ha ka ra warma与总校译师班第Rin chen bzang p
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAX-zh.md  (181/181 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAX-zh.jsonl
+calls  36 planned for 181 blocks; 181 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^8-12: 12→13
+
+===== 2026-12-21T05:20:11 --headings
+source     : 1-SOURCES/Text/Na_3CAX.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 18 total, 0 already in ledger, 18 to do
+batching   : 1 call(s) for 18 heading(s)
+[1/1] 18 heading(s) ^0… 8.4s  摄次第成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAX-zh.md  (18 heading(s) translated this run)

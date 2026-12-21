@@ -1,0 +1,41 @@
+
+===== 2026-12-21T05:51:02 blocks
+source     : 1-SOURCES/Text/Sh_3CCr_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 32 total, 0 already in ledger, 32 to do
+batching   : 8 calls for 32 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 154 src, 1409 payload) … 7.1s  梵语云：Śikṣāsamuccayakārikā（学处集要颂）；藏语云：བསླབ་པ་ཀུན་ལས་བཏ
+[2/8] ^1-1,^1-2,^1-3,^1-4  (4 blk, 438 src, 2189 payload) … 8.0s  若我与诸他人，
+[3/8] ^1-5  (1 blk, 52 src, 1831 payload) … 2.9s  施予一切诸有情，
+[4/8] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (9 blk, 1118 src, 3006 payload) … 7.6s  为令有情得受用，
+[5/8] ^1-15,^1-16,^1-17  (3 blk, 369 src, 2430 payload) … 3.7s  应当勤修诸善行，
+[6/8] ^1-18,^1-19,^1-20,^1-21,^1-22  (5 blk, 616 src, 2667 payload) … 6.0s  若能善净治其身，
+[7/8] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (7 blk, 756 src, 2805 payload) … 4.7s  所应摄受极繁多，
+[8/8] ^a-1  (1 blk, 35 src, 1781 payload) … 4.1s  堪布寂天造毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCr_-zh.md  (32/32 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCr_-zh.jsonl
+calls  8 planned for 32 blocks; 32 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-26: 3→4
+
+===== 2026-12-21T05:51:46 --headings
+source     : 1-SOURCES/Text/Sh_3CCr_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 5.2s  大乘集菩萨学论颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCr_-zh.md  (9 heading(s) translated this run)
+===== 2026-12-21T08:52:03 no-tibetan rescue I-1
+source     : 1-SOURCES/Text/Sh_3CCr_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 32 total, 32 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^I-1  (1 blk, 96 src, 1366 payload) … 7.8s  梵语云：Śikṣāsamuccayakārikā；藏语云：《大乘集菩萨学论颂》（bsLab pa kun
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCr_-zh.md  (32/32 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCr_-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

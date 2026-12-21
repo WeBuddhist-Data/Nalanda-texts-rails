@@ -1,0 +1,37 @@
+
+===== 2026-12-21T05:15:05 blocks
+source     : 1-SOURCES/Text/Na_3CAW.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 28 total, 0 already in ledger, 28 to do
+batching   : 15 calls for 28 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2,^I-3  (3 blk, 225 src, 1513 payload) … 4.4s  圣救度母成就法
+[2/15] ^1-1,^1-2,^1-3,^1-4  (4 blk, 947 src, 2850 payload) … 6.8s  以照见拔济有情诸苦之菩提心眼，
+[3/15] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1003 src, 3054 payload) … 8.3s  心间月轮上安住“hrīḥ”字，其周边围绕“oṃ kurukulle hrīḥ hūṃ phaṭ”。观想具
+[4/15] ^1-9,^1-10,^1-11  (3 blk, 922 src, 3233 payload) … 5.8s  清净目观众生吁！
+[5/15] ^1-12  (1 blk, 827 src, 3392 payload) … 6.7s  南无三宝！南无一切诸佛菩萨！南无八大普伽罗！南无七俱胝诸佛！哆侄他：唵 颉哩 颉哩 颉哩 萨哩嚩 那誐南
+[6/15] ^1-13,^1-14  (2 blk, 1009 src, 4297 payload) … 7.9s  若欲怀召天神、龙族或夜叉等，当于具足围辋之怀爱曼荼罗中安布标帜。将前述诸物研磨成粉，置于净器之中，依口诀
+[7/15] ^2-1  (1 blk, 592 src, 3285 payload) … 5.3s  若欲降雨，当往有龙之泉水处，以彩粉妙善绘制十六瓣莲花。在蛇与蛙之腹内书写半边轮相并埋入，周围环绕各种树枝
+[8/15] ^2-2  (1 blk, 642 src, 4203 payload) … 6.3s  随后，于座间对白芥子等念诵：“唵 唵 咕噜咕咧 颉哩 那迦 摩诃 阿悉多 普利 普利 啰 摩摩 嚩嚩 丽
+[9/15] ^3-1  (1 blk, 699 src, 4250 payload) … 6.2s  若欲修成大龙财宝，当于自室之内绘制八瓣莲花。中央以三白三甜调和，并以龙所居之水揉合，造具蛇首兜兜、合掌之
+[10/15] ^4-1  (1 blk, 489 src, 3666 payload) … 5.0s  若欲依怀柔夜叉而成就资财，当绘制八瓣莲花，散布鲜花。于金刚铁链母面前如法观想大夜叉，陈设寂静供养，念诵：
+[11/15] ^5-1  (1 blk, 528 src, 3431 payload) … 5.9s  复次，若欲怀柔非人，当如法观想自身，观想从心间执持铁钩，自自身三处化现出无量忿怒马头明王，融入彼等非人之
+[12/15] ^6-1  (1 blk, 527 src, 4251 payload) … 5.5s  若欲回遮恶梦，当对柽柳、土块与粪丸亲自念诵真言，并抛掷于水中。亦当观想为界自在母，观想回遮一切恶兆与凶相
+[13/15] ^7-1  (1 blk, 294 src, 3834 payload) … 8.4s  若欲增益智慧，当观想自身凡常的心间月轮之上，有十六辐红色轮，各辐之上安布元音字母各一。外圈围辋之上，辅音
+[14/15] ^8-1,^8-2,^8-3  (3 blk, 643 src, 4151 payload) … 16.6s  若欲抚育幼儿，瑜伽士自身当着新衣，如仪轨建置宝瓶，佩带成办一切事业轮，观想所护者位于大忿怒尊或大悲观自在
+[15/15] ^a-1  (1 blk, 35 src, 2266 payload) … 2.9s  自译圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAW-zh.md  (28/28 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAW-zh.jsonl
+calls  15 planned for 28 blocks; 28 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→11, ^1-9: 1→12, ^8-2: 1→4
+
+===== 2026-12-21T05:16:47 --headings
+source     : 1-SOURCES/Text/Na_3CAW.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 5.8s  胜伏三界圣度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAW-zh.md  (12 heading(s) translated this run)

@@ -1,0 +1,29 @@
+
+===== 2026-12-21T05:07:57 blocks
+source     : 1-SOURCES/Text/Na_3CA7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 7 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 183 src, 1453 payload) … 3.3s  梵语云：Āryāvalokiteśvara-ṣaḍakṣara-sādhana，藏语云：圣世间自在六字成
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1178 src, 2945 payload) … 6.1s  何人胜义心性以悲力，
+[3/7] ^1-6,^1-7,^1-8,^1-9  (4 blk, 1062 src, 3420 payload) … 5.7s  于其中央莲花月轮上，
+[4/7] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 1152 src, 3825 payload) … 6.1s  自心清净明现本尊，
+[5/7] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (6 blk, 888 src, 3341 payload) … 5.3s  随后请宽恕且智慧尊奉请还返，
+[6/7] ^a-1  (1 blk, 104 src, 2162 payload) … 3.6s  名为《大悲观音如意宝成就法》、由阿阇梨圣龙树（Klu sgrub）所造毕。
+[7/7] ^a-2  (1 blk, 107 src, 2130 payload) … 4.8s  由天竺堪布莲花阿阇梨（Ācārya Padma）亲临，与吐蕃译师嘉哇却央（Gyalwa Chokyang
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA7-zh.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA7-zh.jsonl
+calls  7 planned for 25 blocks; 25 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 7→8
+
+===== 2026-12-21T05:08:32 --headings
+source     : 1-SOURCES/Text/Na_3CA7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.6s  圣世间自在六字成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA7-zh.md  (6 heading(s) translated this run)

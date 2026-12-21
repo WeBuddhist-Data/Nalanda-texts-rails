@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:46:22 blocks
+source     : 1-SOURCES/Text/At_3CHU.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 1108 payload) … 7.0s  顶礼吉祥金刚摧破尊！
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1148 src, 2645 payload) … 11.6s  欲行令所修敌怖畏之事业及毁坏违逆者庄稼之诛业者，具誓修持者当于悦意舍宅中，建立大曜起尸坛城。中央绘红黑色
+[3/3] ^a-1  (1 blk, 39 src, 1964 payload) … 3.6s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHU-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHU-zh.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T00:46:44 --headings
+source     : 1-SOURCES/Text/At_3CHU.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 8.3s  令所修生怖之水滴事业
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHU-zh.md  (5 heading(s) translated this run)

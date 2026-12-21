@@ -1,0 +1,29 @@
+
+===== 2026-12-21T05:30:48 blocks
+source     : 1-SOURCES/Text/Na_3CBE.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 36 total, 0 already in ledger, 36 to do
+batching   : 7 calls for 36 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 125 src, 1373 payload) … 5.7s  梵语云：Svapnacintāmaṇiparikathā；藏语云：《梦之如意宝论》。
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1189 src, 2858 payload) … 7.1s  若为了悟于梦终，
+[3/7] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (8 blk, 1189 src, 3304 payload) … 5.7s  乃至无间恶趣中，
+[4/7] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (9 blk, 1184 src, 3309 payload) … 8.3s  解脱之乐知名无，
+[5/7] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (7 blk, 978 src, 3054 payload) … 6.0s  依彼得成于伟大，
+[6/7] ^a-1  (1 blk, 80 src, 1971 payload) … 3.2s  阿阇梨圣龙树（Klu sgrub）所造《梦境如意宝语》圆满毕。
+[7/7] ^a-2  (1 blk, 77 src, 1906 payload) … 7.4s  由迦湿弥罗班智达室利罗陀（Śrīratha）与译师比丘扎觉喜饶（Grags 'byor shes rab
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBE-zh.md  (36/36 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBE-zh.jsonl
+calls  7 planned for 36 blocks; 36 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-32: 4→3
+
+===== 2026-12-21T05:31:32 --headings
+source     : 1-SOURCES/Text/Na_3CBE.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.8s  梦如意宝论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBE-zh.md  (6 heading(s) translated this run)

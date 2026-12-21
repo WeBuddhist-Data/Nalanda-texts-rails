@@ -1,0 +1,29 @@
+
+===== 2026-12-20T21:01:16 blocks
+source     : 1-SOURCES/Text/As_3CDd_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 8 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 163 src, 1419 payload) … 3.6s  梵语云：般若波罗蜜多修法（Prajñāpāramitāsādhana）；藏语云：般若波罗蜜多修法。
+[2/8] ^1-1,^1-2,^1-3  (3 blk, 753 src, 2483 payload) … 7.8s  般若波罗蜜无二，
+[3/8] ^1-4  (1 blk, 1034 src, 3594 payload) … 9.9s  于其前方，诵：“唵 捺谟 吠嚧遮那耶 唵 唵 跋折啰 布瑟闭 吽 娑嚩诃（oṃ namo vairoca
+[4/8] ^1-5  (1 blk, 439 src, 3690 payload) … 6.6s  此时当思维真如性：于此，有情众生为轮回诸苦所逼恼，数数流转于轮回之中。念及“呜呼！彼等甚受痛苦”，从而生
+[5/8] ^1-6  (1 blk, 1052 src, 2871 payload) … 7.0s  随后，观想自心间有一如披云雾璎珞、似自在天大笑般皎洁且如甘露聚之月轮。观想其上有一金色dhīḥ字，放百千
+[6/8] ^1-7,^1-8  (2 blk, 1167 src, 4534 payload) … 9.6s  随后，当诵此明咒：“oṃ svabhāvaśuddhāḥ sarvadharmāḥ svabhāvaśu
+[7/8] ^1-9,^1-10,^1-11  (3 blk, 821 src, 3907 payload) … 9.3s  复由彼等一切完全转变，而现为安坐于杂色莲花之上、结说法印、身呈金色、一切支分皆以一切如来为庄严、左右复各
+[8/8] ^a-1  (1 blk, 89 src, 2540 payload) … 4.8s  阿阇梨圣无著（Thogs med）所造《般若波罗蜜多佛母成就法》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDd_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDd_-zh.jsonl
+calls  8 planned for 14 blocks; 14 blocks translated
+
+===== 2026-12-20T21:02:15 --headings
+source     : 1-SOURCES/Text/As_3CDd_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 11.6s  般若波罗蜜多成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDd_-zh.md  (5 heading(s) translated this run)

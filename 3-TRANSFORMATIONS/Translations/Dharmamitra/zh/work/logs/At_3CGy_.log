@@ -1,0 +1,34 @@
+
+===== 2026-12-21T00:32:45 blocks
+source     : 1-SOURCES/Text/At_3CGy_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 66 total, 0 already in ledger, 66 to do
+batching   : 12 calls for 66 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 142 src, 1380 payload) … 4.4s  梵语云：Bodhipathapradīpam；藏语云：菩提道灯。
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 668 src, 2340 payload) … 6.6s  敬礼三世一切佛，
+[3/12] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1072 src, 3097 payload) … 13.1s  诸胜士夫求胜觉，
+[4/12] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (8 blk, 1153 src, 3473 payload) … 12.0s  《勇施所问经》之中，
+[5/12] ^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (9 blk, 1130 src, 3154 payload) … 9.4s  善巧律仪之仪轨，
+[6/12] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (9 blk, 1159 src, 3179 payload) … 6.8s  自身身语意清净之因，
+[7/12] ^2-33,^2-34,^2-35  (3 blk, 373 src, 2412 payload) … 7.9s  瑜伽寂止若成办，
+[8/12] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1094 src, 3133 payload) … 6.7s  何者智慧何方便，
+[9/12] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (8 blk, 973 src, 3151 payload) … 8.7s  是故一切诸法者，
+[10/12] ^3-17,^3-18,^3-19,^3-20,^3-21,^3-22  (6 blk, 1137 src, 3195 payload) … 7.2s  由咒力所成之，
+[11/12] ^a-1  (1 blk, 85 src, 2114 payload) … 4.4s  《菩提道灯》大阿阇梨吉祥燃灯智（Dpal mar me mdzad ye shes）所造圆满。
+[12/12] ^a-2  (1 blk, 143 src, 1998 payload) … 4.2s  即由印度大堪布自身与大校译师格威罗珠（Dge ba'i blo gros）翻译并定本。此法乃于象雄托林寺
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGy_-zh.md  (66/66 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGy_-zh.jsonl
+calls  12 planned for 66 blocks; 66 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^3-12: 6→5, ^3-14: 5→4
+
+===== 2026-12-21T00:34:16 --headings
+source     : 1-SOURCES/Text/At_3CGy_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 7.1s  菩提道灯论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGy_-zh.md  (8 heading(s) translated this run)

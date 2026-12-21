@@ -1,0 +1,32 @@
+
+===== 2026-12-21T05:21:22 blocks
+source     : 1-SOURCES/Text/Na_3CAl_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 65 total, 0 already in ledger, 65 to do
+batching   : 10 calls for 65 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 151 src, 1405 payload) … 3.5s  梵语云：Yuktiṣaṣṭikākārikā-nāma；藏语云：《六十正理论颂》。
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1103 src, 2807 payload) … 6.9s  以此理断除，
+[3/10] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1080 src, 3092 payload) … 6.5s  若诸蕴未灭，
+[4/10] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1079 src, 3101 payload) … 6.6s  若于有为法，
+[5/10] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1080 src, 3105 payload) … 6.7s  犹如芭蕉无坚实，
+[6/10] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (10 blk, 1182 src, 3230 payload) … 9.4s  乃至心意有动摇，
+[7/10] ^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (9 blk, 1114 src, 3146 payload) … 7.6s  若许实事有自性，
+[8/10] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61  (6 blk, 749 src, 2781 payload) … 8.3s  愚夫贪著于诸色，
+[9/10] ^a-1  (1 blk, 103 src, 1960 payload) … 5.0s  阿阇梨圣龙树（Klu sgrub）亲造《六十正理论颂》圆满。
+[10/10] ^a-2  (1 blk, 105 src, 1939 payload) … 3.8s  由天竺堪布穆迪达室利（Muditaśrī）与吐蕃译师巴察·日称（Pa tshab nyi ma grag
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAl_-zh.md  (65/65 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAl_-zh.jsonl
+calls  10 planned for 65 blocks; 65 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 4→5, ^1-4: 4→5, ^1-49: 5→4, ^1-53: 3→4
+
+===== 2026-12-21T05:22:26 --headings
+source     : 1-SOURCES/Text/Na_3CAl_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.0s  六十正理论颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAl_-zh.md  (6 heading(s) translated this run)

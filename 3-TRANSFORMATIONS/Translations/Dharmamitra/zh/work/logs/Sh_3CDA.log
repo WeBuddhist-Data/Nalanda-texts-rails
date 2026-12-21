@@ -1,0 +1,36 @@
+
+===== 2026-12-21T06:36:45 blocks
+source     : 1-SOURCES/Text/Sh_3CDA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 100 total, 0 already in ledger, 100 to do
+batching   : 14 calls for 100 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1,^I-2  (2 blk, 141 src, 1394 payload) … 4.4s  梵语云：Madhyamakālaṃkārakārikā；藏语云：《中观庄严论颂》。
+[2/14] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1085 src, 2778 payload) … 6.4s  自他所说诸事法，
+[3/14] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1177 src, 3208 payload) … 8.5s  连结方所各异故，
+[4/14] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (10 blk, 1085 src, 3116 payload) … 6.0s  于有相派之诸识，
+[5/14] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38  (10 blk, 1190 src, 3238 payload) … 8.6s  如是诸际之连缀，
+[6/14] ^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (10 blk, 1160 src, 3203 payload) … 6.6s  事物自体具三种，
+[7/14] ^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (10 blk, 1163 src, 3187 payload) … 11.0s  设若如诸相之数，
+[8/14] ^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (10 blk, 1153 src, 3183 payload) … 6.8s  若彼无有彼识亦，
+[9/14] ^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75,^1-76  (8 blk, 1111 src, 3139 payload) … 7.8s  是故真实之中者，
+[10/14] ^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84,^1-85  (9 blk, 1100 src, 3324 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.7s  我不遮拨显现性，
+[11/14] ^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93  (8 blk, 1081 src, 3123 payload) … 6.6s  如是从于不清净，
+[12/14] ^1-94,^1-95,^1-96  (3 blk, 277 src, 2474 payload) … 5.9s  是故于执邪说宗，
+[13/14] ^a-1  (1 blk, 169 src, 1903 payload) … 4.7s  到自他宗派大海彼岸、顶戴圣语自在足下无垢莲花蕊之寂护（Śāntirakṣita）论师所造圆满。
+[14/14] ^a-2  (1 blk, 111 src, 1904 payload) … 5.4s  印度堪布苏仁陀罗菩提（Surendrabodhi）与终审大译师比丘智军（Yeshe De，ye shes
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CDA-zh.md  (100/100 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CDA-zh.jsonl
+calls  14 planned for 100 blocks; 100 blocks translated
+
+===== 2026-12-21T06:39:58 --headings
+source     : 1-SOURCES/Text/Sh_3CDA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.5s  中观庄严论颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CDA-zh.md  (6 heading(s) translated this run)

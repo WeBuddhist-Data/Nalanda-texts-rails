@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:03:45 blocks
+source     : 1-SOURCES/Text/Na_3C9t_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 5 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 105 src, 1338 payload) … 6.6s  梵语云：Bhāvasañcara-nāma；藏语云：事物之净化（Dngos po sbyong ba z
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1120 src, 2776 payload) … 7.1s  于无事中执为事，
+[3/5] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1073 src, 3100 payload) … 7.6s  布施持戒忍精进，
+[4/5] ^a-1  (1 blk, 91 src, 1930 payload) … 6.3s  《净治事》大阿阇梨圣龙树亲造圆满。
+[5/5] ^a-2  (1 blk, 101 src, 1888 payload) … 4.3s  印度堪布金刚手（Badzra pA Ni）与西藏译师玛班却拔（Rma ban chos 'bar）翻译、
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9t_-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9t_-zh.jsonl
+calls  5 planned for 22 blocks; 22 blocks translated
+
+===== 2026-12-21T05:04:17 --headings
+source     : 1-SOURCES/Text/Na_3C9t_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.5s  净化事
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9t_-zh.md  (6 heading(s) translated this run)

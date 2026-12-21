@@ -1,0 +1,46 @@
+
+===== 2026-12-20T13:06:02 blocks
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 134 total, 0 already in ledger, 134 to do
+batching   : 18 calls for 134 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 165 src, 1438 payload) … 6.9s  梵语云：Cittāvaraṇaviśodhana-nāma-prakaraṇam；藏语云：净化心障论。
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1123 src, 2869 payload) … 19.6s  顶礼文殊师利童子！
+[3/18] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1116 src, 3173 payload) … 11.0s  心为诸法之前导，
+[4/18] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1115 src, 3191 payload) … 19.3s  如幻阳焰寻香城，
+[5/18] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1081 src, 3163 payload) … 12.9s  凡俗分别之色彩，
+[6/18] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1085 src, 3172 payload) … 10.3s  如以耳水出耳水，
+[7/18] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (9 blk, 1187 src, 3250 payload) … 12.7s  如是此心亦复然，
+[8/18] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63  (9 blk, 1074 src, 3287 payload) … 10.4s  寒风等等诸痛苦，
+[9/18] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71  (8 blk, 1070 src, 3134 payload) … 
+===== 2026-12-20T20:44:18 blocks
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 134 total, 65 already in ledger, 69 to do
+batching   : 10 calls for 69 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71  (8 blk, 1070 src, 3134 payload) … 7.4s  贪爱嗔恚与愚痴，
+[2/10] ^1-72,^1-73,^1-74,^1-75,^1-76,^1-77,^1-78,^1-79  (8 blk, 1125 src, 3220 payload) … 11.3s  无明泥垢所覆蔽，
+[3/10] ^1-80,^1-81,^1-82,^1-83,^1-84,^1-85,^1-86,^1-87,^1-88  (9 blk, 1190 src, 3321 payload) … 13.0s  如超世间诸凡夫，
+[4/10] ^1-89,^1-90,^1-91,^1-92,^1-93,^1-94,^1-95,^1-96,^1-97  (9 blk, 1158 src, 3362 payload) … 8.6s  二木猛烈摩擦故，
+[5/10] ^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104,^1-105  (8 blk, 1078 src, 3129 payload) … 11.5s  五大体性之精液，
+[6/10] ^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112,^1-113,^1-114,^1-115  (10 blk, 1116 src, 3179 payload) … 8.9s  完全弃舍自自身，
+[7/10] ^1-116,^1-117,^1-118,^1-119,^1-120,^1-121,^1-122,^1-123,^1-124,^1-125  (10 blk, 1180 src, 3259 payload) … 14.7s  分别假立之瓶体，
+[8/10] ^1-126,^1-127,^1-128,^1-129,^1-130  (5 blk, 639 src, 2660 payload) … 11.1s  过失全然不可观，
+[9/10] ^a-1  (1 blk, 96 src, 1974 payload) … 7.2s  圣天论师所造《净除心障论》圆满毕。
+[10/10] ^a-2  (1 blk, 54 src, 1885 payload) … 10.5s  阿阇梨Dz+nyA na ka ra与译师Tsultrim Gyalwa（Tshul khrims rg
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBi_-zh.md  (134/134 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBi_-zh.jsonl
+calls  10 planned for 69 blocks; 69 blocks translated
+
+===== 2026-12-20T20:46:03 --headings
+source     : 1-SOURCES/Text/Ar_3CBi_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.2s  净治心障论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBi_-zh.md  (6 heading(s) translated this run)

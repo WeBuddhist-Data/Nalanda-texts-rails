@@ -1,0 +1,27 @@
+
+===== 2026-12-20T20:54:56 blocks
+source     : 1-SOURCES/Text/Ar_3CBy_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 5 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1377 payload) … 4.0s  梵语云：摩诃提婆特罗娑那遮那（Mahādeva-traya-sādhana），藏语云：三大天修法。
+[2/5] ^1-1  (1 blk, 127 src, 1636 payload) … 8.3s  顶礼烈齐众眷属，
+[3/5] ^1-2  (1 blk, 150 src, 1910 payload) … 9.3s  大天观想在中位，以龙首及食肉者之心作为所依，当诵此等：
+[4/5] ^1-3  (1 blk, 127 src, 2004 payload) … 5.4s  次当持诵三大天，
+[5/5] ^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (6 blk, 1082 src, 3250 payload) … 8.0s  置灵嘎于使者膝，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBy_-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBy_-zh.jsonl
+calls  5 planned for 11 blocks; 11 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 4→6, ^1-2: 1→3
+
+===== 2026-12-20T20:55:31 --headings
+source     : 1-SOURCES/Text/Ar_3CBy_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 8.8s  三大天成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBy_-zh.md  (6 heading(s) translated this run)

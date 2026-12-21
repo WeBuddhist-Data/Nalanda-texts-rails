@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:27:04 blocks
+source     : 1-SOURCES/Text/At_3CGZ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 5 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 183 src, 1418 payload) … 4.3s  梵语云：萨达达（Sradata）；藏语云：具三昧耶者因须令本尊欢喜，故向本尊与上师奉献无量宫之开示——奉
+[2/5] ^1-1  (1 blk, 793 src, 2330 payload) … 11.1s  瑜伽士修持空性之初，即生起本尊。于胜义中虽是如此，然以此设问，因未能了达之故，遂以大悲心缘于一切众生由轮
+[3/5] ^1-2  (1 blk, 1531 src, 4151 payload) … long block, 2 parts … 17.6s  次从心间月轮所安住之种子字放光，迎请供养上师与本尊之坛城于前方，以具足七支净业及四无量发心自体之意乐，发
+[4/5] ^1-3  (1 blk, 184 src, 3561 payload) … 8.8s  经教中说，如《观自在第十一品续》云：
+[5/5] ^a-1  (1 blk, 207 src, 3900 payload) … 4.7s  诸佛于何处宣说密咒，诵持彼咒而造作曼荼罗以作奉献者，彼将统御千佛刹土。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGZ-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGZ-zh.jsonl
+calls  5 planned for 6 blocks; 6 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→6, ^a-1: 1→4
+
+===== 2026-12-21T00:27:51 --headings
+source     : 1-SOURCES/Text/At_3CGZ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 10.7s  布施无量宫
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGZ-zh.md  (5 heading(s) translated this run)

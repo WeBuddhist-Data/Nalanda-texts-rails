@@ -1,0 +1,28 @@
+
+===== 2026-12-21T06:42:12 blocks
+source     : 1-SOURCES/Text/Va_3CEL.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 7 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 126 src, 1373 payload) … 4.3s  梵语云：Triṃśikākārikā；藏语云：三十颂。
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1056 src, 2714 payload) … 6.9s  由假说我法，
+[3/7] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1078 src, 3342 payload) … 6.5s  初触等及欲，
+[4/7] ^1-14,^1-15,^1-16,^1-17  (4 blk, 467 src, 2479 payload) … 4.6s  由业习气及，
+[5/7] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 930 src, 2933 payload) … 5.8s  依于三自性，
+[6/7] ^a-1  (1 blk, 79 src, 1882 payload) … 5.0s  大阿阇梨世亲所造《唯识三十颂》圆满毕。
+[7/7] ^a-2  (1 blk, 127 src, 1892 payload) … 3.5s  印度堪布Jinamitra与Śīlendrabodhi，及主校译官僧Yeshe De（Ye shes s
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEL-zh.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEL-zh.jsonl
+calls  7 planned for 29 blocks; 29 blocks translated
+
+===== 2026-12-21T06:42:49 --headings
+source     : 1-SOURCES/Text/Va_3CEL.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 6.9s  唯识三十颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEL-zh.md  (7 heading(s) translated this run)

@@ -1,0 +1,36 @@
+
+===== 2026-12-21T04:52:49 blocks
+source     : 1-SOURCES/Text/Na_3C9d_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 61 total, 0 already in ledger, 61 to do
+batching   : 13 calls for 61 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^I-1,^I-2  (2 blk, 123 src, 1367 payload) … 3.4s  梵语云：Ṣeka-catur-prakaraṇa；藏语云：四灌顶论。
+[2/13] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1082 src, 2741 payload) … 8.9s  顶礼圣观自在菩萨！
+[3/13] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 1147 src, 3291 payload) … 6.4s  汝身之内无空隙，
+[4/13] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 970 src, 3191 payload) … 5.9s  出家护持净戒律，
+[5/13] ^3-1  (1 blk, 210 src, 2026 payload) … 3.4s  屠儿等诸少女辈，
+[6/13] ^4-1,^4-2,^4-3,^4-4  (4 blk, 931 src, 3097 payload) … 6.7s  与手印母俱同时，
+[7/13] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1098 src, 3652 payload) … 6.5s  自心本初未曾生，
+[8/13] ^5-7,^5-8,^5-9,^5-10,^5-11,^5-12,^5-13,^5-14  (8 blk, 1063 src, 3334 payload) … 6.5s  e为趣入vaṃ为住，
+[9/13] ^5-15,^5-16,^5-17,^5-18,^5-19  (5 blk, 1062 src, 3061 payload) … 5.7s  第四仪轨之教授，
+[10/13] ^5-20,^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27  (8 blk, 1119 src, 3546 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+74.9s  乐以空性为印证，
+[11/13] ^5-28,^5-29,^5-30,^5-31,^5-32,^5-33  (6 blk, 640 src, 2636 payload) … 6.0s  从如虚空空性法身中，
+[12/13] ^a-1  (1 blk, 66 src, 1779 payload) … 3.0s  导师龙树（Nāgārjuna）所作《第四灌顶品》圆满。
+[13/13] ^a-2  (1 blk, 79 src, 1765 payload) … 3.9s  印度堪布寂藏（Śāntigarbha）与吐蕃译师廓·勒策（'Gos Lhas btsas）翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9d_-zh.md  (61/61 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9d_-zh.jsonl
+calls  13 planned for 61 blocks; 61 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 5→3, ^1-4: 4→2, ^1-5: 4→2, ^1-6: 2→1, ^1-7: 8→4
+
+===== 2026-12-21T04:55:10 --headings
+source     : 1-SOURCES/Text/Na_3C9d_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 5.6s  第四灌顶论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9d_-zh.md  (10 heading(s) translated this run)

@@ -1,0 +1,27 @@
+
+===== 2026-12-21T06:52:20 blocks
+source     : 1-SOURCES/Text/Va_3CET.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 6 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 154 src, 1419 payload) … 3.2s  汉语音译为“大乘百法明门论”，藏语意译为《大乘百法明门论》。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1181 src, 2888 payload) … 6.2s  如世尊所说“一切法无我”，何等是一切法？所谓无我是指什么？略而言之，一切法有五类：心法、心所有法、色法、
+[3/6] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 962 src, 3064 payload) … 5.6s  善十一者为何？即：信、精进、惭、愧、无贪、无嗔、无痴、轻安、不放逸、行舍、不害。
+[4/6] ^1-12,^1-13  (2 blk, 808 src, 3140 payload) … 5.5s  假立心不相应行法略分为二十四种体性者为何？即：得、命根、众同分、异生性、无想天、无想定、灭尽定、名身、句
+[5/6] ^2-1,^2-2,^2-3  (3 blk, 284 src, 3099 payload) … 4.5s  彼等若略摄亦有二种体性：一者补特伽罗无我，二者法无我。
+[6/6] ^a-1  (1 blk, 310 src, 2064 payload) … 10.6s  具德自在汉地译师唐三藏（thang sam tsang，Mokṣadeva）自印度传译至汉地；其后，因导
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CET-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CET-zh.jsonl
+calls  6 planned for 19 blocks; 19 blocks translated
+
+===== 2026-12-21T06:52:56 --headings
+source     : 1-SOURCES/Text/Va_3CET.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.2s  大乘百法明门论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CET-zh.md  (6 heading(s) translated this run)

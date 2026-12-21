@@ -1,0 +1,26 @@
+
+===== 2026-12-21T02:09:28 blocks
+source     : 1-SOURCES/Text/Di_3CEx_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1380 payload) … 3.8s  梵语云：Hetucakra-ḍamaru；藏语云：因轮抉择论。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 989 src, 2658 payload) … 5.7s  摧伏迷惑罗网者，
+[3/5] ^1-11,^1-12  (2 blk, 365 src, 2170 payload) … 10.9s  依于九种因轮门，
+[4/5] ^a-1  (1 blk, 71 src, 1997 payload) … 4.6s  陈那（Dignāga）阿阇梨所造《九宗法轮》圆满。
+[5/5] ^a-2  (1 blk, 90 src, 2037 payload) … 3.4s  由萨霍尔（Zahor）班智达寂护（Śāntirakṣita）与比丘达摩阿鲁迦（Dharmāloka，d+
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEx_-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEx_-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T02:09:56 --headings
+source     : 1-SOURCES/Text/Di_3CEx_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.7s  因轮决择论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEx_-zh.md  (6 heading(s) translated this run)

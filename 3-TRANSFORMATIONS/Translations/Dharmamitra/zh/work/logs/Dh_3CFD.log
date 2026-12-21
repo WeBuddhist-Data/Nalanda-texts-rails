@@ -1,0 +1,47 @@
+
+===== 2026-12-21T01:51:28 blocks
+source     : 1-SOURCES/Text/Dh_3CFD.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 48 total, 0 already in ledger, 48 to do
+batching   : 14 calls for 48 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1,^I-2  (2 blk, 156 src, 1420 payload) … 4.5s  梵语云：Santānāntarasiddhi-nāma-prakaraṇa；藏语云：རྒྱུད་གཞན་
+[2/14] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1068 src, 2841 payload) … 7.2s  见自身动作，
+[3/14] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1105 src, 3338 payload) … 6.9s  于他者亦未曾真实体验自身之等起心，故两者相同；又显现为表色之识，以自身心之动摇为因者，亦是由向内而观之显
+[4/14] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (7 blk, 1100 src, 3779 payload) … 8.1s  于此，若谓某者非以前导为因，则一切皆应非以此为前导，以无差别故。是故作业差别之总相，乃是了知动摇之总相者
+[5/14] ^1-18,^1-19,^1-20,^1-21  (4 blk, 948 src, 3008 payload) … 8.6s  若谓于梦中识亦具境，彼时所缘亦唯是他相续者，
+[6/14] ^1-22,^1-23,^1-24,^1-25  (4 blk, 1165 src, 3831 payload) … 5.6s  于此，彼时若谓“由他心而生作业，由作业而生认知，由认知而了达彼心”，何须此等传续过程？唯显现为作业之、具
+[7/14] ^1-26,^1-27,^1-28,^1-29,^1-30  (5 blk, 1040 src, 3614 payload) … 6.8s  所生者唯是缘取，而非作业。若由作业而了达动转，则于错乱位亦无作业。由生起无境之识故，并无过失。
+[8/14] ^1-31,^1-32,^1-33,^1-34  (4 blk, 1051 src, 3490 payload) … 6.9s  若尔又是如何？答曰：以彼为其果故。诸表色者，唯是从具作动与言说相之识及能发起之心相续而生者。能发起之心亦
+[9/14] ^1-35,^1-36,^1-37  (3 blk, 1192 src, 3585 payload) … 22.7s  此过失亦同样招致。若谓依动作与言语而了知他心，设若以彼之自性为境，则于彼时，应如了知自心一般亦了知彼之行
+[10/14] ^1-38,^1-39,^1-40  (3 blk, 928 src, 4046 payload) … 10.4s  于比量他心亦唯有于所欲之义不相诳惑，由彼能引生趣入之因而了知有余有情，若数数趣入诸名言，则能获得由彼增上
+[11/14] ^1-41,^1-42  (2 blk, 767 src, 3528 payload) … 5.1s  于此，如前诸作表之识间接依摇动之增上力而生，于彼后位所存者亦与彼同。作表之识之所依，唯从间接摇动之后位心
+[12/14] ^1-43,^1-44  (2 blk, 824 src, 3733 payload) … 8.0s  因未转依故，未断能取与所取分别之瑜伽师了知他心，亦由名言中不诳惑故，如见色等般正是正量。由瑜伽之力，彼等
+[13/14] ^a-1  (1 blk, 84 src, 3025 payload) … 3.6s  导师法称（Dharmakīrti）所造《成他相续论》圆满。
+[14/14] ^a-2  (1 blk, 117 src, 2651 payload) … 4.2s  由印度堪布毗输陀僧诃（Bi shud+d+ha siṃ ha）与大校勘译师吉祥积（Dpal brtseg
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFD-zh.md  (48/48 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CFD-zh.jsonl
+calls  14 planned for 48 blocks; 48 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 4→5
+
+===== 2026-12-21T01:53:17 --headings
+source     : 1-SOURCES/Text/Dh_3CFD.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.9s  成他相续论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFD-zh.md  (6 heading(s) translated this run)
+===== 2026-12-21T08:51:46 no-tibetan rescue I-1
+source     : 1-SOURCES/Text/Dh_3CFD.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 48 total, 48 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^I-1  (1 blk, 110 src, 1389 payload) … 10.1s  梵语云：Santānānyatara-siddhi-nāma-prakaraṇa，藏语云：名为《成他相续
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFD-zh.md  (48/48 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CFD-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

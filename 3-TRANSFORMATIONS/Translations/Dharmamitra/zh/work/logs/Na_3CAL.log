@@ -1,0 +1,24 @@
+
+===== 2026-12-21T05:12:24 blocks
+source     : 1-SOURCES/Text/Na_3CAL.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 129 src, 1380 payload) … 5.4s  梵语云：Kurukulle-sādhanam；藏语云：作明佛母成就法。
+[2/3] ^1-1,^1-2,^1-3  (3 blk, 858 src, 2529 payload) … 6.0s  首先安坐于舒适之垫上，化身为作明佛母之相，发起怀柔一切有情之心。于自心间观日轮，其上有一红色“得朗”（t
+[3/3] ^a-1  (1 blk, 70 src, 2611 payload) … 3.4s  班智达金刚座（Vajrāsana）与康区译师比丘巴日（ba ris）翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAL-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAL-zh.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T05:12:39 --headings
+source     : 1-SOURCES/Text/Na_3CAL.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.0s  作明佛母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAL-zh.md  (5 heading(s) translated this run)

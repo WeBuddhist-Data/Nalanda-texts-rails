@@ -1,0 +1,60 @@
+
+===== 2026-12-21T04:49:10 blocks
+source     : 1-SOURCES/Text/Na_3C9N.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 39 total, 0 already in ledger, 39 to do
+batching   : 18 calls for 39 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 107 src, 1346 payload) … 3.5s  梵语云：Tārāsādhanam。藏语云：度母成就法。
+[2/18] ^1-1,^1-2  (2 blk, 238 src, 1867 payload) … 3.4s  能令轮回一切诸有情，
+[3/18] ^1-3  (1 blk, 633 src, 2347 payload) … 5.4s  于悦意适意之处沐浴已，安坐于舒适之座，刹那间自观为至尊圣母。于其心间杂色莲花及月轮之上，观想绿色“当”（
+[4/18] ^1-4  (1 blk, 893 src, 3386 payload) … 10.0s  其后，诵“嗡舜若达嘉那班杂 स्वभाव ཨཱཏྨ་ཀོ྅ཧཾ”（oṃ śūnyatājñānavajr
+[5/18] ^1-5,^1-6,^1-7  (3 blk, 1138 src, 4927 payload) … 5.3s  其后，于四方莲花之四瓣上，观想由四个白色“阿”（a）字完全转变而成为四个月轮。随后，由自之脐间放射四道光
+[6/18] ^1-8,^1-9,^1-10  (3 blk, 1018 src, 4114 payload) … 5.4s  北方为一髻母，身色青黑，具忿怒相，一面二臂三目，右手执金刚钺刀，左手持盛满鲜血之颅器，腰围虎皮裙，结跏趺
+[7/18] ^1-11,^1-12,^1-13  (3 blk, 712 src, 3741 payload) … 4.8s  诵：“abhiṣiñcatu māṃ sarvatathāgatāḥ”，观想以盛满甘露水之宝瓶灌顶，而以
+[8/18] ^1-14  (1 blk, 1161 src, 3454 payload) … 5.3s  两手结拳，二大拇指置于食指之上，触于顶门，诵“oṃ svāhā”，此为顶门印。两手结拳，二食指自然弯曲而
+[9/18] ^1-15,^1-16,^1-17,^1-18,^1-19  (5 blk, 1189 src, 4793 payload) … 6.5s  结印之必要，乃为守护三昧耶，依止身语意三善，以及了知一切世俗与胜义诸法皆依于心。复有二种必要，即生起一切
+[10/18] ^1-20  (1 blk, 888 src, 3016 payload) … 5.4s  加行事业之时，转变主尊之身色，而不变眷属之身色。彼亦于息灾法，当诵：“oṃ tāre tuttāre t
+[11/18] ^1-21,^1-22,^1-23  (3 blk, 745 src, 4260 payload) … 7.3s  其后当献食子。应观想前方由白色“a”字化为月轮，其上食子之器为银所成。其内由白色“a”字化为月轮，月轮之
+[12/18] ^1-24  (1 blk, 887 src, 3283 payload) … 8.7s  今当说明清净观：主尊显现一面，表通达一切法皆为一智慧；身色显现绿色，表自在成办诸般事业；显现二手，表通达
+[13/18] ^1-25,^1-26  (2 blk, 886 src, 4195 payload) … 5.2s  大随求佛母身色洁白，表具足一切法无垢；显现一面二手，与主尊相同；具三目，表遍知三世；右手持宝珠，表满一切
+[14/18] ^1-27,^1-28  (2 blk, 843 src, 4661 payload) … 6.3s  金刚亥母一面二手，与主尊相同；身色赤红，表对一切有情具足悲心；猪面，表降伏一切魔障；右手持红莲花，表通达
+[15/18] ^1-29  (1 blk, 459 src, 3409 payload) … 5.7s  眷属四尊皆结跏趺坐，表于利他极为坚固；四隅莲花上显现之四优昙钵罗花，即佛眼母、摩摩计母、白衣母与度母四天
+[16/18] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (6 blk, 1182 src, 4419 payload) … 15.6s  胜解空性而修圆满次第即是受用身。复次，于自身心间杂色莲花与月轮座垫上之绿色“当”（Tāṃ）字，放射毗卢遮
+[17/18] ^a-1  (1 blk, 75 src, 1931 payload) … 4.6s  此从《度母大海续》中摘录、圣龙树所造者圆满。
+[18/18] ^a-2  (1 blk, 200 src, 2097 payload) … 4.7s  由印度大班智达达玛班杂（D+harmA badzra）与吐蕃多译师比丘达玛仁钦（Dar ma rin c
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9N-zh.md  (39/39 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9N-zh.jsonl
+calls  18 planned for 39 blocks; 39 blocks translated
+
+===== 2026-12-21T04:51:03 --headings
+source     : 1-SOURCES/Text/Na_3C9N.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.1s  度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9N-zh.md  (8 heading(s) translated this run)
+===== 2026-12-21T08:51:53 no-tibetan rescue 1-4
+source     : 1-SOURCES/Text/Na_3C9N.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 39 total, 39 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-4  (1 blk, 893 src, 3595 payload) … 9.7s  其后，诵“嗡舜若达嘉那班杂 स्वभाव ཨཱཏྨ་ཀོ྅ཧཾ”（oṃ śūnyatājñānavajr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9N-zh.md  (39/39 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9N-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated
+source     : 1-SOURCES/Text/Na_3C9N.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 39 total, 39 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-4  (1 blk, 893 src, 3595 payload) … 8.4s  其后，诵“嗡休酿达加纳班杂梭巴瓦阿玛果杭”（oṃ śūnyatājñānavajrasvabhāvātm
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9N-zh.md  (39/39 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9N-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

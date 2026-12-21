@@ -1,0 +1,37 @@
+
+===== 2026-12-21T04:51:56 blocks
+source     : 1-SOURCES/Text/Na_3C9b_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 63 total, 0 already in ledger, 63 to do
+batching   : 16 calls for 63 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1,^I-2  (2 blk, 252 src, 1561 payload) … 3.8s  梵语云：Śrī-guhyasamāja-mahāyoga-tantra-utpādakrama-sādh
+[2/16] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 893 src, 2823 payload) … 6.3s  为了使深入修持大瑜伽续吉祥密集大金刚持等之修行者能够决定生起次第之三摩地，特自第十七品中采撷汇集，名为《
+[3/16] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1061 src, 3470 payload) … 7.1s  如是略说之中，最初唯当生起所谓“菩提心金刚色相身”。如第十五品中所说：“宛如毗卢遮那光，金刚萨埵大君王，
+[4/16] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 1192 src, 3607 payload) … 8.3s  依此所说，以忿怒甘露军荼利之金刚橛，诵“唵　伽伽”（Oṃ ghā ghā）等真言，敕命秽迹金刚而钉入金刚
+[5/16] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (6 blk, 1043 src, 3777 payload) … 10.5s  依此等所说，如实观修一切如来之住处。又依“居处生起为前导，当修生起三金刚”所说，以具胜解之心观想自身化为
+[6/16] ^1-22,^1-23,^1-24,^1-25,^1-26  (5 blk, 1173 src, 3410 payload) … 7.0s  如第八品中所说：“住虚空界中，当修智慧海。”依此所说，自身转成智慧海相；复从其起，于智慧海中生起日轮，其
+[7/16] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (6 blk, 1101 src, 3300 payload) … 8.6s  双乳之中至顶际，
+[8/16] ^1-33,^1-34,^1-35,^1-36  (4 blk, 1070 src, 3650 payload) … 6.6s  金刚坛城之中央，
+[9/16] ^1-37,^1-38  (2 blk, 1069 src, 3859 payload) … 13.1s  以如是所说，于誓言萨埵心间以种子字召请智慧萨埵，并于顶冠观修自部之主。其后，如第十一品所说：“心间思惟H
+[10/16] ^1-39,^1-40,^1-41  (3 blk, 1101 src, 4361 payload) … 6.2s  女人具容妙色泽，
+[11/16] ^1-42,^1-43,^1-44,^1-45,^1-46  (5 blk, 900 src, 3946 payload) … 6.3s  其后，为令利他圆满，依第一品中所说，以秘密方式显发名为“智慧灯金刚”之三摩地阿閦如来，以此极善清净行嗔恚
+[12/16] ^1-47,^1-48,^1-49  (3 blk, 1048 src, 3040 payload) … 8.9s  由如是等说当忆念金刚诵。第十三品中云：“诵已放金刚，究竟当遍摄。”当以如是等作诵而已收摄。又如第十七品所
+[13/16] ^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57  (8 blk, 1154 src, 4106 payload) … 6.8s  由如是说，应当观想以吽字遍满虚空界为金刚萨埵（Vajrasattva）之自性而行收摄。如是初业者获得契入
+[14/16] ^2-1,^2-2  (2 blk, 860 src, 3050 payload) … 5.5s  今当略说：于此应当了知，初为决定处所、缘大悲心、修护轮、缘空性、生起地界、无量宫、安立坛城、入胜义坛城、
+[15/16] ^a-1  (1 blk, 59 src, 2573 payload) … 3.8s  大阿阇梨龙树（Klu sgrub）尊前所造圆满。
+[16/16] ^a-2  (1 blk, 97 src, 2644 payload) … 3.2s  印度堪布达摩室利跋陀罗（Dharmashrībhadra）与译师比丘仁钦桑波（Rin chen bzan
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9b_-zh.md  (63/63 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9b_-zh.jsonl
+calls  16 planned for 63 blocks; 63 blocks translated
+
+===== 2026-12-21T04:53:49 --headings
+source     : 1-SOURCES/Text/Na_3C9b_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 7.7s  大瑜伽续吉祥密集生起次第结合经部修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9b_-zh.md  (7 heading(s) translated this run)

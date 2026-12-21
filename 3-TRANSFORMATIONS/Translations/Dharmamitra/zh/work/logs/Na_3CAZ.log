@@ -1,0 +1,27 @@
+
+===== 2026-12-21T05:17:31 blocks
+source     : 1-SOURCES/Text/Na_3CAZ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 5 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 234 src, 1528 payload) … 3.5s  夜叉女普旋三姊妹成就法
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 359 src, 2223 payload) … 4.6s  顶礼吉祥金刚手！礼拜已而为余者说。
+[3/5] ^2-1,^2-2  (2 blk, 833 src, 2901 payload) … 8.2s  初图画所依身，于大布、树皮等清净底基上，
+[4/5] ^3-1,^3-2  (2 blk, 870 src, 3788 payload) … 7.3s  初者饮食，二者衣服，三者财物，依次为饮食、衣服、财物三胜事。初求饮食藏者：唵 依利基闭即基利基 娑嚩诃（
+[5/5] ^a-1  (1 blk, 410 src, 3094 payload) … 5.1s  奉献于前则随欲皆得。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAZ-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAZ-zh.jsonl
+calls  5 planned for 10 blocks; 10 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→2, ^a-1: 1→8
+
+===== 2026-12-21T05:18:00 --headings
+source     : 1-SOURCES/Text/Na_3CAZ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 5.8s  食肉夜叉空行普漩成就法所出随身护轮仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAZ-zh.md  (7 heading(s) translated this run)

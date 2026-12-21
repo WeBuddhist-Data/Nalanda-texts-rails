@@ -1,0 +1,25 @@
+
+===== 2026-12-21T01:13:21 blocks
+source     : 1-SOURCES/Text/At_3CI9.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 4 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 47 src, 1141 payload) … 7.0s  顶礼吉祥金刚摧破尊！
+[2/4] ^1-1,^1-2  (2 blk, 534 src, 2064 payload) … 5.2s  如是清净罪障已，若欲以所余骨殖印造擦擦，具足誓言之修持者，最初当从空性境界中，由“朗”（raṃ）字完全转
+[3/4] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 611 src, 3027 payload) … 5.1s  次印造擦擦者，随其所愿诵持广或略之心咒而作印造。此即于土印造之仪轨。
+[4/4] ^a-1  (1 blk, 36 src, 1825 payload) … 4.4s  吉祥燃灯智（Atiśa）造讫。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI9-zh.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI9-zh.jsonl
+calls  4 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-21T01:13:43 --headings
+source     : 1-SOURCES/Text/At_3CI9.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.0s  造塔净除亡者罪业自生无畏仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI9-zh.md  (6 heading(s) translated this run)

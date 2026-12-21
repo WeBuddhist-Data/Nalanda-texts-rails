@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:18:57 blocks
+source     : 1-SOURCES/Text/At_3CGD.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 5 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 155 src, 1411 payload) … 9.5s  梵语云：Ārya-acala-krodha-rāja-stotra（圣不动忿怒王赞）
+[2/5] ^1-1,^1-2,^1-3,^1-4  (4 blk, 994 src, 2718 payload) … 5.6s  名为不动忿怒尊，
+[3/5] ^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (6 blk, 914 src, 3411 payload) … 5.5s  调伏凶顽圆满利众生，
+[4/5] ^a-1  (1 blk, 49 src, 1728 payload) … 3.8s  班智达阿底峡（Dīpaṃkaraśrījñāna）所造圆满。
+[5/5] ^a-2  (1 blk, 84 src, 1744 payload) … 4.4s  即由该班智达与译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）共同翻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGD-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGD-zh.jsonl
+calls  5 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2
+
+===== 2026-12-21T00:19:26 --headings
+source     : 1-SOURCES/Text/At_3CGD.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.1s  圣不动明王忿怒王赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGD-zh.md  (6 heading(s) translated this run)

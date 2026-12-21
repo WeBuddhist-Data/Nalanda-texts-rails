@@ -1,0 +1,31 @@
+
+===== 2026-12-21T00:34:53 blocks
+source     : 1-SOURCES/Text/At_3CH3.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 9 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 153 src, 1417 payload) … 5.1s  梵语云：菩提萨埵羯磨阿迪玛格阿瓦达惹德夏那（Bodhisattvakarmādimārgāvatārad
+[2/9] ^1-1,^1-2  (2 blk, 879 src, 2625 payload) … 6.9s  摧伏恶趣与轮回，
+[3/9] ^1-3  (1 blk, 341 src, 2876 payload) … 4.7s  其后，具足如犬、旃陀罗与奴仆之想，且远离谄诳之彼菩萨，因处于资粮道之故，昼夜身语意之一切事业皆令不空过。
+[4/9] ^1-4  (1 blk, 995 src, 3924 payload) … 6.7s  其后，彼愿内外呼吸之出入亦皆利济于他者，当于黎明时分起坐，妥善处置便溺等威仪已，依于中土或边地之别而行沐
+[5/9] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1092 src, 4275 payload) … 7.0s  凡转法轮已而欲舍寿行者，当祈请其尽轮回际不般涅槃；以此一切善根，悉皆回向无上正等菩提。当如经中所出，于彼
+[6/9] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 1186 src, 3747 payload) … 11.6s  次当开目呼气，见外内诸事时，应作是念：“咄哉稀有！咄哉稀有！于如虚空般无生之中，依缘起之力而显现安立种种
+[7/9] ^1-15,^1-16,^1-17,^1-18,^1-19  (5 blk, 1116 src, 3312 payload) … 8.3s  其后，午前之座亦当如黎明之座所说悉皆奉行。于日中之座、午后之座、初夜之座及中夜之座中，悉皆圆满如前所说诸
+[8/9] ^a-1  (1 blk, 55 src, 1947 payload) … 3.4s  阿阇黎吉祥燃灯智（Dpal mar me mdzad ye shes）所造圆满。
+[9/9] ^a-2  (1 blk, 54 src, 1848 payload) … 7.4s  即由该班智达与译师Tsultrim Gyalwa（Tshul khrims rgyal ba）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH3-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH3-zh.jsonl
+calls  9 planned for 23 blocks; 23 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 1→6
+
+===== 2026-12-21T00:35:54 --headings
+source     : 1-SOURCES/Text/At_3CH3.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.5s  示菩萨初业者入道论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH3-zh.md  (6 heading(s) translated this run)

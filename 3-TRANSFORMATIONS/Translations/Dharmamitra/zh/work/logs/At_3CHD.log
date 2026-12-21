@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:39:25 blocks
+source     : 1-SOURCES/Text/At_3CHD.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 5 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 115 src, 1352 payload) … 9.4s  梵语云：Āpattideśanāvidhi，藏语云：堕罪忏悔仪轨。
+[2/5] ^1-1  (1 blk, 1161 src, 2608 payload) … 8.2s  大德僧伽伏请忆念！我比丘某甲，以愚稚性与无知性，由贪爱、瞋恚、愚痴、嫉妒与悭吝之增上，身未修习、戒未修习
+[3/5] ^1-2  (1 blk, 1979 src, 4959 payload) … long block, 2 parts … 19.6s  大德僧伽伏请忆念！我比丘某甲，于五类堕罪，以身语意之加行、根本与后起，由贪爱所发起、由瞋恚所发起、由愚痴
+[4/5] ^a-1  (1 blk, 81 src, 3786 payload) … 4.1s  一切有部班智达天寂（Devaśānti）所作《忏悔堕罪仪轨》圆满。
+[5/5] ^a-2  (1 blk, 115 src, 1457 payload) … 5.1s  印度堪布阿底峡（Dīpaṃkaraśrījñāna）与西藏译师比丘戒胜（Tshul khrims rgy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHD-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHD-zh.jsonl
+calls  5 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T00:40:12 --headings
+source     : 1-SOURCES/Text/At_3CHD.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  忏罪仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHD-zh.md  (6 heading(s) translated this run)

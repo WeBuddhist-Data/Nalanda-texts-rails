@@ -1,0 +1,32 @@
+
+===== 2026-12-21T05:29:24 blocks
+source     : 1-SOURCES/Text/Na_3CB5.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 10 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 151 src, 1401 payload) … 4.3s  梵语云：Bodhicittotpādavidhi（菩提心发心仪轨）；藏语云：Byang chub tu 
+[2/10] ^1-1,^1-2,^1-3  (3 blk, 720 src, 2464 payload) … 5.5s  顶礼住于十方无边无际一切世界中的如来、应供、正等觉，以及妙法与诸大菩萨僧伽！
+[3/10] ^2-1,^2-2  (2 blk, 375 src, 2828 payload) … 6.0s  祈请一切诸佛及菩萨忆念我！犹如诸佛世尊了达无上随喜福德，我某甲亦如是随喜一切佛、菩萨、辟支佛、圣声闻以及
+[4/10] ^4-1,^4-2,^4-3  (3 blk, 1108 src, 3182 payload) … 9.1s  祈请一切诸佛及菩萨忆念我！我某甲为令佛种不断故，从今时起乃至趋入菩提藏，皈依正等觉两足之尊；皈依具足大悲
+[5/10] ^5-1  (1 blk, 1437 src, 4158 payload) … 5.9s  祈请一切诸佛及菩萨忆念我！犹如往昔诸如来、应供、正等觉于往昔修菩萨行时，为度脱一切有情、解脱一切有情、苏
+[6/10] ^5-2,^5-3,^5-4  (3 blk, 716 src, 4483 payload) … 4.9s  犹如往昔诸如来、应供、正等觉现前证得等正觉已转妙法轮；如是我某甲亦必当现前证得等正觉而转妙法轮。犹如往昔
+[7/10] ^6-1,^6-2  (2 blk, 791 src, 3219 payload) … 5.9s  以此我发菩提心之善根，以及我于过去所作、现在所作、未来将作之一切微少福德，悉皆为父母等一切有情及我自身之
+[8/10] ^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (6 blk, 1029 src, 3653 payload) … 6.3s  尔后，凡我所修布施、持戒、修忍、精进、入定、辨析智慧以及研习善巧方便等一切善行，悉皆为一切有情之利益、安
+[9/10] ^a-1  (1 blk, 68 src, 1728 payload) … 3.3s  大阿阇梨圣者龙树所造圆满。
+[10/10] ^a-2  (1 blk, 108 src, 1665 payload) … 4.3s  印度堪布苏仁陀罗菩提（Surendrabodhi）与总校译官比丘智军（Yeshe De）翻译、校订并厘定
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB5-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CB5-zh.jsonl
+calls  10 planned for 24 blocks; 24 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^6-2: 1→4, ^6-5: 4→3
+
+===== 2026-12-21T05:30:20 --headings
+source     : 1-SOURCES/Text/Na_3CB5.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 3.1s  发菩提心仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB5-zh.md  (11 heading(s) translated this run)

@@ -1,0 +1,30 @@
+
+===== 2026-12-21T05:39:11 blocks
+source     : 1-SOURCES/Text/Na_3CBK.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 8 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1  (1 blk, 53 src, 1123 payload) … 4.4s  阿阇梨龙树（Klu sgrub）所宣说阿嚩药仪轨
+[2/8] ^1-1  (1 blk, 489 src, 1821 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+97.5s  此阿嚩药，乃是对身体骨折、手足骨折、扭伤、创口开裂、关节突起、负伤所致大创伤，以及风病、涎病、胆病、痛风
+[3/8] ^2-1  (1 blk, 101 src, 2149 payload) … 6.8s  择定星宿，则以临至伐楼拏（Varuṇa）之时的水天星宿，即与甘露相合之星宿为善，宜于此时进药。
+[4/8] ^3-1  (1 blk, 220 src, 2487 payload) … 4.4s  进药之法，无论患何种疾，皆先调配蜂蜜进服；其后调配酥油进服；其后再调配芝麻油进服。蜂蜜等诸物各各相同，皆
+[5/8] ^4-1,^4-2  (2 blk, 1125 src, 3791 payload) … 6.4s  其功效之品类为：对身体骨折、手足一切骨折损伤、身上一切疮伤、心痛、胁肋痛、上体刺痛、肺痛以及一切骨折，尤
+[6/8] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1190 src, 4510 payload) … 7.0s  又有一配方：取三果每种各一钱，铁屑三钱，牛酥二两，置于三倍之水中煎煮。煎至所余汁液，过滤后于微温之时加入
+[7/8] ^5-7,^5-8,^5-9,^5-10  (4 blk, 773 src, 3201 payload) … 5.6s  阿嚩索玛拉札药，
+[8/8] ^a-1  (1 blk, 57 src, 2352 payload) … 5.2s  阿阇梨龙树（Klu sgrub）所造《阿嚩药仪轨》终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBK-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBK-zh.jsonl
+calls  8 planned for 17 blocks; 17 blocks translated
+
+===== 2026-12-21T05:41:28 --headings
+source     : 1-SOURCES/Text/Na_3CBK.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 4.3s  龙树导师所说阿瓦药仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBK-zh.md  (9 heading(s) translated this run)

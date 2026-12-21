@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:51:19 blocks
+source     : 1-SOURCES/Text/At_3CHh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 6 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1144 payload) … 3.3s  顶礼吉祥金刚摧破尊！
+[2/6] ^1-1,^1-2,^1-3  (3 blk, 863 src, 2396 payload) … 9.0s  具足誓言的修持者若欲利益遭受难忍魔障逼恼的有情，欲供养八大龙王，应如前建立坛城，周匝环绕宝剑与箭矢。中央
+[3/6] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1035 src, 3772 payload) … 6.1s  随后赞颂并奉献食子：
+[4/6] ^2-6,^2-7,^2-8,^2-9  (4 blk, 1026 src, 3615 payload) … 10.0s  东南龙王婆苏吉，
+[5/6] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16  (7 blk, 945 src, 3531 payload) … 7.2s  各各佛母身肤色，
+[6/6] ^a-1  (1 blk, 39 src, 1743 payload) … 6.7s  吉祥燃灯贤（Dīpaṅkarabhadra）所作圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHh_-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHh_-zh.jsonl
+calls  6 planned for 21 blocks; 21 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 2→1
+
+===== 2026-12-21T00:52:01 --headings
+source     : 1-SOURCES/Text/At_3CHh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.7s  供养八大龙王脱离难忍剧烈瘟疫法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHh_-zh.md  (6 heading(s) translated this run)

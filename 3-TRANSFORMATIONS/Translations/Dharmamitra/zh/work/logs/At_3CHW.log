@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:46:53 blocks
+source     : 1-SOURCES/Text/At_3CHW.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 1114 payload) … 3.6s  顶礼吉祥金刚摧破尊！
+[2/3] ^1-1,^1-2,^1-3,^1-4  (4 blk, 887 src, 2390 payload) … 6.6s  具足誓言的修行者若欲行龙王降雨之业，当如前建立曼荼罗。在龙类所居之处搭设帐篷，陈设龙形与朵玛，供养主尊及
+[3/3] ^a-1  (1 blk, 39 src, 2123 payload) … 3.7s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHW-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHW-zh.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T00:47:07 --headings
+source     : 1-SOURCES/Text/At_3CHW.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.5s  龙族降雨法·甘露流
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHW-zh.md  (5 heading(s) translated this run)

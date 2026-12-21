@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:45:24 blocks
+source     : 1-SOURCES/Text/Na_3CBT.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 4 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 144 src, 1392 payload) … 3.8s  梵语云：Ārya-nāgārjuna-praṇidhāna-nāma，藏语云：圣龙树发愿文。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 880 src, 2572 payload) … 6.7s  流转轮回生处诸趣中，
+[3/4] ^1-7,^1-8  (2 blk, 559 src, 2619 payload) … 4.9s  甫一降生逢正法，
+[4/4] ^a-1  (1 blk, 68 src, 2313 payload) … 2.5s  导师圣者龙树所造《发愿文》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBT-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBT-zh.jsonl
+calls  4 planned for 11 blocks; 11 blocks translated
+
+===== 2026-12-21T05:45:42 --headings
+source     : 1-SOURCES/Text/Na_3CBT.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 39.7s  圣龙树菩萨愿文
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBT-zh.md  (5 heading(s) translated this run)

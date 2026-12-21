@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:44:54 blocks
+source     : 1-SOURCES/Text/Na_3CBS.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 5 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 131 src, 1376 payload) … 3.4s  梵语云：菩提阿迦罗波罗尼陀那（Bodhyākarapraṇidhāna）；藏语云：菩提生处发愿文（Bya
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1143 src, 2859 payload) … 8.8s  除倒想暗胜智莲舒放，
+[3/5] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1185 src, 3354 payload) … 7.1s  随处利生诸善逝，
+[4/5] ^1-15,^1-16  (2 blk, 319 src, 2515 payload) … 4.7s  但凡见闻触念我，
+[5/5] ^a-1  (1 blk, 75 src, 2047 payload) … 5.3s  圣者龙树阿阇梨所作《发菩提心愿文》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBS-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBS-zh.jsonl
+calls  5 planned for 19 blocks; 19 blocks translated
+
+===== 2026-12-21T05:45:24 --headings
+source     : 1-SOURCES/Text/Na_3CBS.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.6s  菩提生发发愿文
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBS-zh.md  (5 heading(s) translated this run)

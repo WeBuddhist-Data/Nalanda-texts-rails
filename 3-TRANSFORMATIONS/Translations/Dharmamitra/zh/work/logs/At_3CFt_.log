@@ -1,0 +1,77 @@
+
+===== 2026-12-21T00:09:11 blocks
+source     : 1-SOURCES/Text/At_3CFt_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 137 total, 0 already in ledger, 137 to do
+batching   : 41 calls for 137 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/41] ^I-1,^I-2  (2 blk, 218 src, 1486 payload) … 4.2s  梵语云：Śrī-samāja-lokeśvara-sādhana-nāma；藏语云：吉祥密集世间自在修法
+[2/41] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1158 src, 2960 payload) … 14.4s  化现无量诸光明，
+[3/41] ^1-10,^1-11,^1-12,^1-13,^1-14  (5 blk, 798 src, 2873 payload) … 6.6s  戒律悉圆满，
+[4/41] ^1-15,^1-16,^1-17  (3 blk, 780 src, 3275 payload) … 7.1s  随后，观想自心间由第一元音字母化为月轮，其上有一红色“纥哩”（Hrīḥ）字。首先由此字放光照亮自身，继而
+[5/41] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1158 src, 3891 payload) … 6.5s  如是行忏悔等：
+[6/41] ^3-1,^3-2,^3-3  (3 blk, 634 src, 2470 payload) … 5.3s  离自性故为真空，
+[7/41] ^3-4  (1 blk, 780 src, 3024 payload) … 6.8s  随后，观想由此所出的金刚自性光芒普照十方，遣除一切障碍。复由彼金刚自性之光化作金刚墙与金刚网，高逾百千由
+[8/41] ^3-5  (1 blk, 794 src, 3891 payload) … 11.7s  由彼完全转变，观想世尊毗卢遮那佛，以白、蓝、红三色身相庄严，具六臂，前二手拥抱与己相同之明妃，右第二手持
+[9/41] ^3-6,^3-7,^3-8,^3-9  (4 blk, 1163 src, 4722 payload) … 9.0s  观想内层为圆形，由金刚鬘周匝围绕，以八柱为庄严，具足安住于带茎杂色莲花瓣之上的十二月轮与七日轮垫。于彼中
+[10/41] ^3-10,^3-11  (2 blk, 874 src, 3160 payload) … 7.4s  随后，由彼金刚杵与吽（HŪṂ）字所发出的无量光芒净治一切有情，并将彼等生起为金刚萨埵（Vajrasatt
+[11/41] ^4-1,^4-2  (2 blk, 1145 src, 4219 payload) … 8.9s  在此，清净以大贪欲所调伏之有情界的次第如下：以极大欢喜之音声，将安住于虚空界的一切如来融入自身，复化为佛
+[12/41] ^4-3,^4-4,^4-5  (3 blk, 713 src, 4571 payload) … 5.6s  由匝（JAḤ）、吽（HŪṂ）、邦（VAṂ）、霍（HOḤ）、堪（KHAṂ）、朗（RAṂ）诸种子字，散发出作
+[13/41] ^4-6,^4-7,^4-8,^4-9  (4 blk, 1190 src, 3776 payload) … 9.9s  随后，观想这能依所依的一切坛城皆归于空而犹如虚空。其后，观想在前方虚空中，有白、红、黑三色，具足金刚身、
+[14/41] ^4-10,^4-11,^4-12,^4-13,^4-14  (5 blk, 948 src, 3249 payload) … 7.1s  金刚身汝教之轮益众生，
+[15/41] ^4-15,^4-16  (2 blk, 976 src, 3472 payload) … 6.7s  彼完全转变，当观想红莲花中央月轮之上，住有“hrīḥ”（ཧྲཱིཿ）字，放射光明。从彼所出之光聚，普照一
+[16/41] ^4-17  (1 blk, 918 src, 3984 payload) … 6.1s  此后，于双目中，由白色“a”（ཨ）字所出之月轮上，有“kṣiṃ”（ཀྵིཾ）字与宝轮完全转变，成地藏菩萨
+[17/41] ^4-18,^4-19,^4-20,^4-21  (4 blk, 1168 src, 4214 payload) … 9.0s  随后，为出生法身、受用圆满身与化身三身故，当如是作意秘密等加持：观想自心间月轮上之“hūṃ”（ཧཱུྃ）
+[18/41] ^4-22,^4-23  (2 blk, 595 src, 2684 payload) … 5.6s  令成金刚心自性！随后，胜解自心已被加持为一切如来之意金刚，念诵：“oṃ sarva-tathāgata-
+[19/41] ^4-24,^4-25,^4-26,^4-27  (4 blk, 1002 src, 3560 payload) … 7.6s  在此之上，于喉部月轮之上，由红色“āḥ”（ཨཱཿ）字变转为红莲华，观想其中心月轮上安住“āḥ”字。由此放
+[20/41] ^4-28,^4-29,^4-30,^4-31,^4-32  (5 blk, 1164 src, 3095 payload) … 8.7s  次令彼等入于自身之语金刚，作是慢云：oṃ sarvatathāgatavākvajrasvabhāvāt
+[21/41] ^4-33,^4-34,^4-35  (3 blk, 963 src, 3225 payload) … 5.8s  如菩提金刚，
+[22/41] ^5-1,^5-2,^5-3  (3 blk, 1070 src, 3845 payload) … 9.6s  其次第为：自乳以上至头部，由白色唵（OṂ）字转变，为毗卢遮那极微自性；自乳以下至脐以上，由蓝色吽（HŪṀ
+[23/41] ^6-1,^6-2  (2 blk, 978 src, 4015 payload) … 6.2s  此后，以极喜悦之声将五部如来纳入口中，由大贪爱之火融化，从金刚之道出生，观想在与自身相类的明妃莲花之中，
+[24/41] ^6-3,^6-4,^6-5  (3 blk, 1119 src, 4384 payload) … 6.6s  此后，诵“日怛那·特哩迦”（RATNADHR‌IK），观出宝生佛，身色黄，具黄、蓝、白三面，具足六臂，根
+[25/41] ^6-6,^6-7,^6-8,^6-9  (4 blk, 705 src, 3768 payload) … 5.1s  随后，诵“谟贺·啰帝”（MOHARATI），观出佛眼佛母，面与臂等同于毗卢遮那佛，安置于东南火方之月轮之
+[26/41] ^6-10,^6-11  (2 blk, 1185 src, 3560 payload) … 12.8s  此后，于“唵 阿 噜叭嚩日啰 吽”（OṂ ĀḤ RŪPAVAJRA HŪṂ）三字之间安插各尊名号，分别念
+[27/41] ^6-12,^6-13  (2 blk, 675 src, 4196 payload) … 7.4s  同样，诵“般若曼德迦哩德”（Prajñāntakṛt），观出般若敌（Prajñāntaka），身色红，具
+[28/41] ^6-14,^6-15,^6-16  (3 blk, 1131 src, 4069 payload) … 6.3s  同样，诵“尾觐曩德迦哩德”（Vighnāntakṛt），观出除障敌（Vighnāntaka），身色黑，具
+[29/41] ^6-17,^6-18,^6-19  (3 blk, 698 src, 3750 payload) … 5.7s  此亦如前加持眼等，即是异熟大果与广大近修。
+[30/41] ^6-20,^6-21  (2 blk, 1006 src, 3450 payload) … 6.9s  对此，诸如来之顶上为不动如来；不动如来之顶上为金刚萨埵；佛眼母、色金刚与Yamāri之顶上为毗卢遮那；玛
+[31/41] ^6-22,^6-23,^6-24,^6-25,^6-26,^6-27  (6 blk, 1143 src, 4549 payload) … 13.2s  随后，以智慧萨埵心间种子字之光芒聚，将安住于虚空界之色等一切境界，如仪纳入与自身相同之明妃心间，并观想于
+[32/41] ^7-1,^7-2,^7-3  (3 blk, 1112 src, 3173 payload) … 7.7s  随后当行尝受甘露之仪轨：观想前方由“养”（yaṃ）字彻底转变而成弓形风坛，其上有幢幡标志；观其上方由“朗
+[33/41] ^8-1  (1 blk, 101 src, 2974 payload) … 4.2s  因当修明点瑜伽，故为令心坚固，应修“胜羯磨王（殊胜事业王）”。
+[34/41] ^9-1,^9-2  (2 blk, 1144 src, 3611 payload) … 5.9s  是故，当以智慧萨埵心间种子字之光明照亮三界，悉化为本尊行相而摄入坛城轮中。坛城轮摄入自身，自身摄入智慧萨
+[35/41] ^10-1,^10-2  (2 blk, 622 src, 3769 payload) … 9.1s  其后，将住于虚空之五部如来引入自身口中，化为融解之菩提心，从金刚道中出。如前观于同于自身之莲花脐中，融解
+[36/41] ^11-1  (1 blk, 575 src, 3632 payload) … 5.6s  随后，若修习生厌倦，则对围绕智慧萨埵心间种子字而住之九字作诵持。诵“唵阿唵摩尼 padme 吽吽”（oṃ
+[37/41] ^12-1,^12-2,^12-3  (3 blk, 773 src, 3932 payload) … 10.0s  随后，为消除修习与诵持之疲惫，以天女之歌赞劝请。观想顶上一搩手量处之月轮上，住有白色“唵”（oṃ）字，流
+[38/41] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9,^13-10  (10 blk, 1189 src, 3893 payload) … 9.6s  随后，为回向功德，应如是发愿：
+[39/41] ^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18  (8 blk, 1003 src, 3080 payload) … 6.6s  若因忘失等过失，
+[40/41] ^a-1  (1 blk, 70 src, 1943 payload) … 2.9s  大阿阇梨吉祥燃灯智（Dpal mar me mdzad ye shes）尊前所造圆满。
+[41/41] ^a-2  (1 blk, 125 src, 1929 payload) … 6.2s  印度堪布阿底峡（Dīpaṃkaraśrījñāna）与主校译师比丘仁钦桑布（Rin chen bzang
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFt_-zh.md  (137/137 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFt_-zh.jsonl
+calls  41 planned for 137 blocks; 137 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-3: 4→5
+
+===== 2026-12-21T00:14:19 --headings
+source     : 1-SOURCES/Text/At_3CFt_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 18 total, 0 already in ledger, 18 to do
+batching   : 1 call(s) for 18 heading(s)
+[1/1] 18 heading(s) ^0… 6.8s  吉祥密集世间自在成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFt_-zh.md  (18 heading(s) translated this run)
+===== 2026-12-21T08:51:10 no-tibetan rescue 4-14,4-15,4-17,4-18,4-19,4-23,4-24
+source     : 1-SOURCES/Text/At_3CFt_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 137 total, 137 already in ledger, 7 to do
+batching   : 4 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^4-14,^4-15  (2 blk, 1099 src, 3486 payload) … 10.0s  如是以妙歌劝请之后，当观一切诸法如幻，为将自身生起为具足契合以大贪所化众生之大丈夫相好所严饰之圣观自在菩
+[2/4] ^4-17  (1 blk, 918 src, 4168 payload) … 8.2s  其后，于双目中，由白色a字所化月轮之上住有kṣiṃ字及法轮，转变为地藏菩萨，具宝冠，面貌、手臂及标帜等如
+[3/4] ^4-18,^4-19  (2 blk, 927 src, 4131 payload) … 6.5s  此后，为生起法身、受用身及化身三身故，当如是作意秘密等加持：观想自心间月轮之上住有hūṃ（吽）字，转变为
+[4/4] ^4-23,^4-24  (2 blk, 1118 src, 3533 payload) … 8.9s  于其上方、喉部下方，观想月轮上之红莲花胎藏中有月轮，其上有红色hrīḥ字。由彼所放光芒迎请一切如来已，复
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFt_-zh.md  (137/137 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFt_-zh.jsonl
+calls  4 planned for 7 blocks; 7 blocks translated

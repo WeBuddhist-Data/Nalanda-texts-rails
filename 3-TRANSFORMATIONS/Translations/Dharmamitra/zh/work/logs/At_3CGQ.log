@@ -1,0 +1,34 @@
+
+===== 2026-12-21T00:22:28 blocks
+source     : 1-SOURCES/Text/At_3CGQ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 12 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 37 src, 1074 payload) … 2.8s  顶礼大悲尊！
+[2/12] ^1-1  (1 blk, 440 src, 1705 payload) … 6.7s  将水施的各种资具陈设于前，自身首先依成就法修持本尊瑜伽，并加持身、语、意三门。随后诵：“嗡 娑婆瓦 顺达
+[3/12] ^2-1  (1 blk, 437 src, 2415 payload) … 8.6s  至于内盛之物，当观想于每一器皿中，具有甘露之自性、由诸药所成的如意树、由诸宝所成的宝瓶，以及绫罗等种种衣
+[4/12] ^3-1  (1 blk, 292 src, 2917 payload) … 7.1s  由彼等种子字放射光明，策动十方一切善逝之本愿，从诸善逝心间召引犹如乳海之色的智慧甘露水流融汇而至，彼等悉
+[5/12] ^4-1  (1 blk, 170 src, 3124 payload) … 7.2s  随后，从修者自身心间放射出宛如铁钩与绢索般的光明，将五趣众生各自以其自身之形相召引至前方虚空之中。此为迎
+[6/12] ^5-1  (1 blk, 459 src, 2997 payload) … 5.2s  结金刚合掌印或三叉手印，以此咒施供：oṃ namaḥ sarvatathāgatāvalokite sa
+[7/12] ^6-1  (1 blk, 87 src, 2719 payload) … 4.2s  随后作法施，当尽己所能诵持佛亲口所说的经典偈颂。
+[8/12] ^7-1  (1 blk, 23 src, 2394 payload) … 7.7s  随后发愿。
+[9/12] ^8-1  (1 blk, 281 src, 2454 payload) … 4.9s  随后行真实力谛语咒愿：以佛之真实、法之真实、僧之真实，以及密咒、明咒、手印、等持与我清净意乐之力，愿诸有
+[10/12] ^9-1,^9-2,^9-3  (3 blk, 483 src, 2537 payload) … 5.2s  随后发愿：
+[11/12] ^a-1  (1 blk, 154 src, 2133 payload) … 9.1s  能遣除一切缘难障碍、总摄一切功德的《无垢水食子仪轨》，由阿阇梨吉祥燃灯智（dpal mar me mdz
+[12/12] ^a-2  (1 blk, 177 src, 2264 payload) … 4.5s  此论乃祈请者甘敦善慧（kan ston legs pa'i shes rab）向彼阿阇梨祈请作为积资支分
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGQ-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGQ-zh.jsonl
+calls  12 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^9-2: 1→3
+
+===== 2026-12-21T00:23:41 --headings
+source     : 1-SOURCES/Text/At_3CGQ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 3.9s  水施食仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGQ-zh.md  (14 heading(s) translated this run)

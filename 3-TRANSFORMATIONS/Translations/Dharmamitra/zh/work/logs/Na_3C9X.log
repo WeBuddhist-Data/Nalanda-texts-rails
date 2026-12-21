@@ -1,0 +1,26 @@
+
+===== 2026-12-21T04:51:23 blocks
+source     : 1-SOURCES/Text/Na_3C9X.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 5 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 161 src, 1432 payload) … 2.9s  梵语云：Śrī-mahākālasyāṣṭamantra-stotra-nāma，藏语云：吉祥大黑天八足
+[2/5] ^1-1,^1-2,^1-3  (3 blk, 905 src, 2648 payload) … 5.7s  唵！愿得圆满成就！
+[3/5] ^1-4,^1-5,^1-6,^1-7  (4 blk, 1142 src, 3909 payload) … 7.8s  极现威猛首鬘庄严身，可怖有如阎魔死主尊，
+[4/5] ^1-8,^1-9,^1-10  (3 blk, 920 src, 3571 payload) … 8.5s  “邦邦邦”如阎罗般游行，观照如无垢种种水流，
+[5/5] ^a-1  (1 blk, 116 src, 2707 payload) … 4.2s  由印度堪布室利毗卢遮那金刚（Śrīvairocanavajra）与吐蕃译师比丘帝日法称（Diri Chö
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9X-zh.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9X-zh.jsonl
+calls  5 planned for 13 blocks; 13 blocks translated
+
+===== 2026-12-21T04:51:53 --headings
+source     : 1-SOURCES/Text/Na_3C9X.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.9s  吉祥大黑天八足赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9X-zh.md  (5 heading(s) translated this run)

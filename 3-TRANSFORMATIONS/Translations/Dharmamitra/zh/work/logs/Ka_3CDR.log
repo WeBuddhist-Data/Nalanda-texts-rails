@@ -1,0 +1,31 @@
+
+===== 2026-12-21T04:42:48 blocks
+source     : 1-SOURCES/Text/Ka_3CDR.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 25 total, 0 already in ledger, 25 to do
+batching   : 9 calls for 25 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 129 src, 1376 payload) … 3.0s  梵语云：Bhāvanā-yoga-avatāra，藏语云：rNal ’byor bsgom pa la 
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 899 src, 2601 payload) … 5.6s  若欲断尽一切无余障垢而证得法身者，当如是精进于发菩提心及修习止观。若非如此，则不可能无因而获证法身等果，
+[3/9] ^2-1,^2-2  (2 blk, 792 src, 2904 payload) … 6.0s  其后，当修习作为一切三摩地自性的奢摩他。如经所云：
+[4/9] ^3-1  (1 blk, 454 src, 3011 payload) … 4.5s  其后，当修习作为一切般若自性的毗钵舍那。对此亦应广博多闻。云何多闻？如经所云：“毗钵舍那者，乃以闻思所生
+[5/9] ^3-2  (1 blk, 1168 src, 4141 payload) … 7.7s  其后，当行一切极为赞叹之务，知量适度而食，排弃大小便利、洟涕涎沫。以大悲心作如是思惟：“我当安置一切有情
+[6/9] ^3-3,^3-4,^3-5,^3-6  (4 blk, 946 src, 4881 payload) … 5.9s  是故，当常常以心审察于心。若心能趣入所缘，亦当如是任运而转、无所功用，极其明了地安住于真如之中。由此令心
+[7/9] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (7 blk, 1067 src, 3610 payload) … 7.5s  如是安住，若极生疲厌，当从定起而不解跏趺坐，思惟：“一切诸法于胜义中虽如实不可得，然于世俗中因缘所生如幻
+[8/9] ^a-1  (1 blk, 86 src, 1973 payload) … 3.0s  大阿阇梨莲花戒（Kamalaśīla）所造《修习瑜伽入》圆满毕。
+[9/9] ^a-2  (1 blk, 107 src, 1924 payload) … 3.1s  印度大堪布般若跋摩（Prajñāvarman）与主校译官比丘智军（Yeshe De，Ye shes sd
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDR-zh.md  (25/25 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ka_3CDR-zh.jsonl
+calls  9 planned for 25 blocks; 25 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-1: 1→6
+
+===== 2026-12-21T04:43:35 --headings
+source     : 1-SOURCES/Text/Ka_3CDR.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.6s  入第三瑜伽
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDR-zh.md  (8 heading(s) translated this run)

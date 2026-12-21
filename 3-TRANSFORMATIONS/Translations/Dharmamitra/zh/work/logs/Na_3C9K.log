@@ -1,0 +1,25 @@
+
+===== 2026-12-21T04:48:43 blocks
+source     : 1-SOURCES/Text/Na_3C9K.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 4 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 119 src, 1364 payload) … 7.3s  梵语云：那洛迦乌陀利名（Narakoddhāra-nāma）；藏语云：拔济地狱。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1152 src, 2812 payload) … 7.7s  于轮回之大海中，
+[3/4] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 740 src, 2790 payload) … 5.2s  此世之中无安乐，
+[4/4] ^a-1  (1 blk, 71 src, 1921 payload) … 4.8s  大阿阇梨龙树所造《拔出地狱》圆满终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9K-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9K-zh.jsonl
+calls  4 planned for 18 blocks; 18 blocks translated
+
+===== 2026-12-21T04:49:08 --headings
+source     : 1-SOURCES/Text/Na_3C9K.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.0s  拔济地狱
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9K-zh.md  (5 heading(s) translated this run)

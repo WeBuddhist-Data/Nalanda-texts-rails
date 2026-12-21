@@ -1,0 +1,66 @@
+
+===== 2026-12-21T05:07:32 blocks
+source     : 1-SOURCES/Text/Na_3CA6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 75 total, 0 already in ledger, 75 to do
+batching   : 33 calls for 75 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/33] ^I-1,^I-2  (2 blk, 171 src, 1443 payload) … 9.6s  梵语云：Āryāvalokiteśvarasahasrabhuja-sādhanaṃ；藏语云：圣千手观自
+[2/33] ^1-1,^1-2,^1-3  (3 blk, 747 src, 2506 payload) … 5.5s  观音自在三界怙，
+[3/33] ^1-4  (1 blk, 527 src, 2903 payload) … 7.2s  其中，视一切有情如独子者，即是慈；思惟“嗟乎！此等有情没于轮回大海，久历痛苦”，进而发愿“此后我当立时将
+[4/33] ^1-5  (1 blk, 879 src, 3716 payload) … 9.4s  随后，当生起坚固意乐，发愿：“为利益等同虚空之一切有情，我当证得观世音自在尊之果位，并将胎生、卵生、湿生
+[5/33] ^1-6  (1 blk, 827 src, 4300 payload) … 7.5s  随后，观想自“赫利”字放光，化现无量持花白肤天女作供养，诵：“唵 瓦及拉 布瑟贝 阿 吽 梭哈”（Oṃ 
+[6/33] ^2-1,^2-2,^2-3  (3 blk, 259 src, 3028 payload) … 7.5s  随后应当忏悔罪业：
+[7/33] ^3-1,^3-2  (2 blk, 253 src, 2226 payload) … 4.1s  诸佛以及诸菩萨，
+[8/33] ^4-1,^4-2  (2 blk, 241 src, 2391 payload) … 4.3s  诸佛以及诸菩萨，
+[9/33] ^5-1,^5-2  (2 blk, 251 src, 2480 payload) … 5.8s  异生之地与诸恶作罪，
+[10/33] ^6-1,^6-2  (2 blk, 230 src, 2458 payload) … 4.3s  为欲利益一切诸有情，
+[11/33] ^7-1,^7-2,^7-3  (3 blk, 814 src, 3036 payload) … 9.8s  为生等诸苦所极逼切，
+[12/33] ^7-4  (1 blk, 1298 src, 3975 payload) … 10.0s  其后，因唯住于空性则不能成办一切有情之义利，故由大悲心所策发，观想由“邦”（paṃ）字生出宽广博大的八叶
+[13/33] ^7-5  (1 blk, 1253 src, 4808 payload) … 6.0s  根本二手于心前合掌；其下一左手持带茎金莲花，下一右手持念珠；左第三手持净瓶，右第三手作除饿鬼饥渴之施胜印
+[14/33] ^7-6,^7-7  (2 blk, 480 src, 3486 payload) … 9.9s  由其化现出救度一切怖畏之无量观世音菩萨，右侧有不空羂索与长者子善财恭敬作礼，左侧有马头明王与度母恭敬作礼
+[15/33] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 760 src, 4541 payload) … 7.3s  随后，双手合掌作莲花绽放之状置于心间，此即莲花部之三昧耶印。诵：“oṃ padmodbhavāya sv
+[16/33] ^8-6  (1 blk, 2791 src, 4825 payload) … long block, 3 parts … 72.5s  随后，当对一切有情生起大悲心，并诵此密咒十万遍：namo ratnatrayāya / namaḥ ār
+[17/33] ^8-7,^8-8  (2 blk, 934 src, 2322 payload) … 6.0s  受持此法之人，圣观自在菩萨将以千目之大悲恒常垂顾，以千手恒常护佑。纵犯五无间罪、五近无间罪及盗夺僧祇物者
+[18/33] ^8-9,^8-10  (2 blk, 1023 src, 3709 payload) … 5.8s  当向住于彼地之非人施设食子，对圣千手观自在菩萨之身像作广大供养，诵持明咒二十一遍，奏种种乐器右绕三匝，则
+[19/33] ^8-11,^8-12,^8-13  (3 blk, 1183 src, 4709 payload) … 6.2s  若发生任何疾病与灾害，于具千手千眼圣观自在菩萨前作供养，诵持陀罗尼咒一千零八遍，则一切痛苦皆得息灭。若有
+[20/33] ^8-14,^8-15,^8-16  (3 blk, 1176 src, 4252 payload) … 9.3s  或者搓成如兔粪般大小之药丸，诵咒二十一遍后服下。当断除肉食、饮酒、大蒜与争斗，如此亦能痊愈。
+[21/33] ^8-17  (1 blk, 788 src, 3681 payload) … 4.8s  若双目昏暗不明、失其光彩者，当供养持日精摩尼之手。若染热病而欲得清凉者，当供养持月精摩尼之手。若欲升任高
+[22/33] ^8-18  (1 blk, 744 src, 4453 payload) … 4.5s  若为成就种种功德者，当供养持白莲花之手。若欲往生十方清净佛刹者，当供养持青莲花之手。若欲具足大智慧者，当
+[23/33] ^8-19  (1 blk, 1017 src, 4307 payload) … 4.7s  若欲役使一切鬼神者，当供养持骷髅杖之手。若欲十方诸佛速疾来临、摩顶安慰者，当供养持数珠之手。若欲成就一切
+[24/33] ^8-20,^8-21  (2 blk, 889 src, 4613 payload) … 5.6s  若欲从今身乃至成佛之间常不退转菩提心者，当供养持不退金轮之手。若欲以无畏等四种布施满足有情者，当供养作施
+[25/33] ^8-22,^8-23  (2 blk, 420 src, 4359 payload) … 5.8s  多劫多生中所积集之一切不善业障皆得清净，来世往生诸佛刹土。佛世尊释迦牟尼证菩提时，一切魔众前来侵扰，即以
+[26/33] ^9-1,^9-2,^9-3,^9-4  (4 blk, 1187 src, 3769 payload) … 6.7s  今当宣说圣千手观世音之坛城仪轨。首先应当寻觅近山、地质清净且吉祥之处。于彼掘地，清除碎石、瓦砾、骨殖与诸
+[27/33] ^9-5,^9-6,^9-7,^9-8  (4 blk, 1012 src, 3383 payload) … 5.6s  坛城周边当安置各七座佛塔，塔上插五色幡旗。此时，当诵念根本咒一千零八遍。
+[28/33] ^9-9,^9-10  (2 blk, 753 src, 3425 payload) … 4.9s  若有人欲求种种事，当以黑沉香水作四方坛城，诵根本咒一百零八遍，结满愿印，则所求悉皆圆满获得。彼时若依此经
+[29/33] ^10-1,^10-2,^10-3,^10-4  (4 blk, 1146 src, 3894 payload) … 7.4s  随后当修圆满次第。甚深微细之圆满次第，当依上师窍诀而了知。
+[30/33] ^10-5,^10-6,^10-7,^10-8,^10-9,^10-10,^10-11,^10-12  (8 blk, 1141 src, 4108 payload) … 5.1s  若被行刑投火坑，
+[31/33] ^10-13,^10-14  (2 blk, 669 src, 2816 payload) … 6.8s  圣天如法善祈请，
+[32/33] ^a-1  (1 blk, 117 src, 2557 payload) … 9.1s  蒙受授记将于名为清净光的世界成办名为智生光如来的圣业圆满。
+[33/33] ^a-2  (1 blk, 116 src, 2519 payload) … 3.2s  由印度堪布、大班智达阿底峡（Dīpaṃkaraśrījñāna，Atiśa）与大总校译师比丘仁钦桑波（R
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA6-zh.md  (75/75 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA6-zh.jsonl
+calls  33 planned for 75 blocks; 75 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^8-6: 1→182
+
+===== 2026-12-21T05:12:15 --headings
+source     : 1-SOURCES/Text/Na_3CA6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 4.8s  圣千手观自在菩萨成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA6-zh.md  (15 heading(s) translated this run)
+===== 2026-12-21T08:51:56 no-tibetan rescue 8-6
+source     : 1-SOURCES/Text/Na_3CA6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 75 total, 75 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^8-6  (1 blk, 2791 src, 5034 payload) … long block, 3 parts … 24.4s  随后，当对一切有情发起大悲心，持诵此密咒十万遍：namo ratnatrayāya, nama āryā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA6-zh.md  (75/75 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA6-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

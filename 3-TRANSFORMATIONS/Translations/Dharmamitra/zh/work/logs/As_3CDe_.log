@@ -1,0 +1,39 @@
+
+===== 2026-12-20T21:01:35 blocks
+source     : 1-SOURCES/Text/As_3CDe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 6 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 119 src, 1361 payload) … 4.4s  梵语云：Ārya-maitreya-sādhanaṃ；藏语云：圣弥勒成就法。
+[2/6] ^1-1  (1 blk, 695 src, 2156 payload) … 10.3s  首先由A字化出月轮，其上金色maiṃ（མཻཾ）字放大光明，迎请上师、诸佛菩萨众以及以胜者弥勒为主尊，诵“
+[3/6] ^1-2,^1-3,^1-4,^1-5,^1-6  (5 blk, 1176 src, 3922 payload) … 10.0s  随后诵“oṃ śūnyatājñānavajrasvabhāvātmako 'haṃ”咒三遍。为净治由熏
+[4/6] ^1-7,^1-8,^1-9,^1-10  (4 blk, 524 src, 2532 payload) … 8.0s  随后如前作供养，以“匝吽榜霍”四字作勾召，令其向自身誓言萨埵行勾召、引入、缚结与令喜，并祈请赐予灌顶。
+[5/6] ^a-1  (1 blk, 69 src, 1852 payload) … 5.4s  圣弥勒修法，阿阇梨无著所造圆满。
+[6/6] ^a-2  (1 blk, 145 src, 1876 payload) … 7.7s  此由大尊者与仲敦巴（Dge bshes ston pa）所译，后由大班智达佛吉祥（Buddhaśrī）及
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDe_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDe_-zh.jsonl
+calls  6 planned for 14 blocks; 14 blocks translated
+
+===== 2026-12-20T21:02:21 --headings
+source     : 1-SOURCES/Text/As_3CDe_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.8s  圣弥勒成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDe_-zh.md  (6 heading(s) translated this run)
+===== 2026-12-21T08:51:06 no-tibetan rescue 1-1,1-3
+source     : 1-SOURCES/Text/As_3CDe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 14 already in ledger, 2 to do
+batching   : 1 calls for 2 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-3  (2 blk, 1003 src, 2867 payload) … 6.7s  首先，从A字所生的月轮之上，金色Maiṃ字放射光明，迎请以上师、诸佛菩萨众以及胜者弥勒为主尊悉皆安住。先
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDe_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDe_-zh.jsonl
+calls  1 planned for 2 blocks; 2 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→4

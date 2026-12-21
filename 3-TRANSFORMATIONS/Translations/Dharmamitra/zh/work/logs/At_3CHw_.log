@@ -1,0 +1,25 @@
+
+===== 2026-12-21T01:10:56 blocks
+source     : 1-SOURCES/Text/At_3CHw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 4 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 162 src, 1419 payload) … 3.8s  梵语云：Mudgara-krodha-yamāri-sādhana-nāma；藏语云：忿怒铁槌阎魔敌成就
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1159 src, 2890 payload) … 11.3s  具足帝青之妙光，
+[3/4] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 678 src, 2931 payload) … 6.2s  吽吽大力金刚尊，
+[4/4] ^a-1  (1 blk, 50 src, 1854 payload) … 6.7s  印度亲教师阿底峡（Atiśa）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHw_-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHw_-zh.jsonl
+calls  4 planned for 17 blocks; 17 blocks translated
+
+===== 2026-12-21T01:11:24 --headings
+source     : 1-SOURCES/Text/At_3CHw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.1s  忿怒铁锤大威德金刚成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHw_-zh.md  (5 heading(s) translated this run)

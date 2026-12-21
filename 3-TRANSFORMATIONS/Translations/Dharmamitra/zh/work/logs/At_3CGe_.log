@@ -1,0 +1,36 @@
+
+===== 2026-12-21T00:28:33 blocks
+source     : 1-SOURCES/Text/At_3CGe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 4 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 176 src, 1405 payload) … 4.2s  瑜伽士若寿命短促、无暇修持而出现死相，则宣说禳解死难之法。梵语云：米土马夏那（Mṛtyuvañcana）
+[2/4] ^1-1,^1-2  (2 blk, 1170 src, 2914 payload) … 7.2s  对于体验之方便，极度精进之瑜伽士当知一切显现皆非真实，一切事物悉如梦境之识，当意念空性真如。若修持禳解死
+[3/4] ^1-3  (1 blk, 852 src, 3802 payload) … 7.5s  春季阳焰升起之时，于寂静处，己身赤裸，踝骨相抵，交叉双手按于头顶，屏息凝神而观：若影子之头部残缺，则当死
+[4/4] ^2-1,^2-2,^2-3  (3 blk, 720 src, 4434 payload) … 6.5s  对此之禳解仪轨者：若出现见恶梦之兆，当如上所说修持无量寿佛之仪轨。现量所生之兆者，当成为极忆念无常之行境
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGe_-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGe_-zh.jsonl
+calls  4 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-21T00:28:59 --headings
+source     : 1-SOURCES/Text/At_3CGe_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 5.3s  赎死法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGe_-zh.md  (4 heading(s) translated this run)
+===== 2026-12-21T08:51:16 no-tibetan rescue I-1
+source     : 1-SOURCES/Text/At_3CGe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 8 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^I-1  (1 blk, 137 src, 1381 payload) … 5.8s  若瑜伽行者寿命短促，无暇修持而出现死相，则宣说赎死之法：梵语云“密杜摩夏那”（Mṛtyuvañcana）
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGe_-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGe_-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

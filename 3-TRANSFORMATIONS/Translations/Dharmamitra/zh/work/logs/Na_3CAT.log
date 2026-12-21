@@ -1,0 +1,44 @@
+
+===== 2026-12-21T05:13:59 blocks
+source     : 1-SOURCES/Text/Na_3CAT.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 86 total, 0 already in ledger, 86 to do
+batching   : 21 calls for 86 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/21] ^I-1  (1 blk, 159 src, 1200 payload) … 9.4s  敬礼应供三宝！
+[2/21] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1128 src, 2745 payload) … 6.9s  无常诸法差别思难尽，
+[3/21] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 995 src, 3225 payload) … 6.4s  虽有财而不励善业，
+[4/21] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (6 blk, 1112 src, 3439 payload) … 5.8s  信戒布施与多闻，
+[5/21] ^1-17,^1-18,^1-19,^1-20  (4 blk, 830 src, 3065 payload) … 5.6s  不久即为凫犬禽，
+[6/21] ^1-21,^1-22,^1-23,^1-24  (4 blk, 951 src, 3256 payload) … 7.0s  是故于轮回法不散乱，
+[7/21] ^1-25,^1-26,^1-27,^1-28,^1-29  (5 blk, 1066 src, 3372 payload) … 6.0s  若能善修人法轨，
+[8/21] ^1-30,^1-31,^1-32,^1-33,^1-34  (5 blk, 1005 src, 3236 payload) … 6.6s  非理诸罪昔虽造，
+[9/21] ^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (6 blk, 1068 src, 3433 payload) … 7.7s  明知因果赖善友，
+[10/21] ^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (6 blk, 1125 src, 3360 payload) … 6.3s  复为利养为他说，
+[11/21] ^1-47,^1-48  (2 blk, 876 src, 3074 payload) … 6.4s  如是修持得菩提，
+[12/21] ^1-49,^1-50,^1-51,^1-52  (4 blk, 1136 src, 4006 payload) … 8.5s  犹如往昔诸善逝，
+[13/21] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (6 blk, 950 src, 3483 payload) … 8.4s  受食非为贪与饱，
+[14/21] ^1-59,^1-60,^1-61,^1-62,^1-63  (5 blk, 1180 src, 3244 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+70.7s  如法而行正法士，
+[15/21] ^2-1  (1 blk, 265 src, 2514 payload) … 5.6s  宣说作续三昧耶：
+[16/21] ^3-1,^3-2  (2 blk, 192 src, 2668 payload) … 3.9s  宣说外瑜伽三昧耶：
+[17/21] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1074 src, 3200 payload) … 5.8s  宣说内瑜伽三昧耶：
+[18/21] ^4-7,^4-8,^4-9,^4-10,^4-11  (5 blk, 984 src, 3135 payload) … 11.6s  初时未依法护三昧耶，
+[19/21] ^4-12,^4-13,^4-14,^4-15,^4-16  (5 blk, 1143 src, 3449 payload) … 8.1s  自称真言行者诸补特伽罗，
+[20/21] ^4-17,^4-18  (2 blk, 293 src, 2760 payload) … 7.7s  深信甚深密咒之义理，
+[21/21] ^a-1  (1 blk, 73 src, 2021 payload) … 2.7s  智者阿阇梨龙树（Klu sgrub）所作《厌离明灯》圆满终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAT-zh.md  (86/86 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAT-zh.jsonl
+calls  21 planned for 86 blocks; 86 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 6→7, ^1-9: 6→7, ^1-11: 7→8, ^1-31: 6→7, ^1-33: 9→10, ^1-34: 4→7, ^1-35: 6→7, ^1-39: 3→4, ^1-58: 3→4
+
+===== 2026-12-21T05:17:26 --headings
+source     : 1-SOURCES/Text/Na_3CAT.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.4s  回遮耽著明灯
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAT-zh.md  (8 heading(s) translated this run)

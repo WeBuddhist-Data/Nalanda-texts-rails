@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:50:40 blocks
+source     : 1-SOURCES/Text/At_3CHg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 4 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1  (1 blk, 47 src, 1142 payload) … 3.6s  顶礼吉祥金刚摧破尊！
+[2/4] ^1-1  (1 blk, 1039 src, 2376 payload) … 10.1s  具足誓言的修行者若欲成办游行星宿的种种事业，当以吉祥金刚摧破尊之瑜伽为先行。若欲行息灾事业，应于轸宿行之
+[3/4] ^1-2,^1-3  (2 blk, 1192 src, 4186 payload) … 7.0s  复次，欲成办种种世间善事者，应于鬼宿行之；欲令彼敌遭受种种衰损者，应于胃宿行之；如是欲引兵出征、获求财物
+[4/4] ^a-1  (1 blk, 39 src, 2954 payload) … 9.7s  具德吉祥燃灯贤（Dīpaṅkarabhadra）所造终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHg_-zh.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHg_-zh.jsonl
+calls  4 planned for 5 blocks; 5 blocks translated
+
+===== 2026-12-21T00:51:10 --headings
+source     : 1-SOURCES/Text/At_3CHg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 8.7s  成办星宿诸业善持时仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHg_-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:20:53 blocks
+source     : 1-SOURCES/Text/At_3CGL.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 5 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 125 src, 1373 payload) … 9.4s  梵语云：Ārya-tārā-stotra，藏语云：圣度母赞。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1140 src, 2800 payload) … 6.5s  天与非天以宝冠，
+[3/5] ^1-10,^1-11  (2 blk, 252 src, 2353 payload) … 6.1s  犹如清水如意珠，
+[4/5] ^a-1  (1 blk, 72 src, 1963 payload) … 3.7s  阿底峡（dI paM kA ra shrI dz+nyA na）所造《圣度母赞》圆满。
+[5/5] ^a-2  (1 blk, 77 src, 1892 payload) … 6.0s  由印度堪布彼自体与西藏译师Tsultrim Gyalwa（Tshul khrims rgyal ba）共
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGL-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGL-zh.jsonl
+calls  5 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T00:21:24 --headings
+source     : 1-SOURCES/Text/At_3CGL.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.6s  圣救度佛母赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGL-zh.md  (6 heading(s) translated this run)

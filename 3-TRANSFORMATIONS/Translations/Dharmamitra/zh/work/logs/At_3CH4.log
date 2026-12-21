@@ -1,0 +1,39 @@
+
+===== 2026-12-21T00:35:03 blocks
+source     : 1-SOURCES/Text/At_3CH4.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 18 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 114 src, 1352 payload) … 5.2s  梵语云：Śaraṇaṃ gacchāmi deśa，藏语云：皈依开示。
+[2/18] ^1-1,^1-2,^1-3  (3 blk, 336 src, 1977 payload) … 4.8s  能除三恶趣以及五道中，
+[3/18] ^1-4  (1 blk, 88 src, 1892 payload) … 12.6s  其中所依补特伽罗有二种，即大乘种姓者与小乘种姓者。
+[4/18] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1066 src, 3018 payload) … 5.8s  处有二种，即依大、小乘之差别。其中依大乘教典，三宝乃是如此，即：真如三宝、现观三宝与现前三宝。其中所谓真
+[5/18] ^1-9  (1 blk, 111 src, 1690 payload) … 3.7s  关于意乐，大乘者乃是为一切有情之义利而作意；另一者则仅为自身之义利而作意。
+[6/18] ^1-10  (1 blk, 105 src, 1801 payload) … 9.5s  关于期限，大乘者乃是直至菩提藏之间；另一者则是誓愿尽形寿之间。
+[7/18] ^1-11  (1 blk, 91 src, 1771 payload) … 7.9s  关于自性，乃是具足惭愧，并生起无表色。
+[8/18] ^1-12  (1 blk, 72 src, 1841 payload) … 4.0s  关于量，乃是承诺、行皈依，以及生起表色。
+[9/18] ^1-13  (1 blk, 68 src, 1783 payload) … 3.7s  关于方式，乃是皈依的仪轨，而这应当向上述师祈请求受。
+[10/18] ^1-14  (1 blk, 81 src, 1754 payload) … 3.2s  关于学处，分为共同与不共，应从上师尊前了知。
+[11/18] ^1-15  (1 blk, 83 src, 1749 payload) … 3.9s  关于训词，乃是成为臣仆，或者不再寻觅其他的主尊，以此名为皈依。
+[12/18] ^1-16  (1 blk, 166 src, 1854 payload) … 10.8s  关于作用，乃是成为菩提心妙树生长的根本，进入解脱大城之门，以及作为斋戒等一切律仪的依止。
+[13/18] ^1-17  (1 blk, 100 src, 1904 payload) … 3.8s  关于譬喻，犹如国王或大臣的臣仆不违越其敕命，无论如何皆令其欢喜一般。
+[14/18] ^1-18  (1 blk, 61 src, 1896 payload) … 3.8s  关于分类，乃有共同与不共的差别。
+[15/18] ^1-19,^1-20,^1-21  (3 blk, 257 src, 2249 payload) … 4.3s  关于过患，乃有二种：失坏皈依或无知。关于舍弃或失坏，如月称（Candrakīrti）尊者云：
+[16/18] ^1-22,^1-23,^1-24,^1-25  (4 blk, 723 src, 2625 payload) … 8.0s  关于其必要，如世尊云：
+[17/18] ^1-26,^1-27,^1-28  (3 blk, 748 src, 3177 payload) … 7.2s  对此，功德利益有三，即：因位之功德、道位之功德与果位之功德。因位之中，又有现世与后世之分。现世之功德，谓
+[18/18] ^a-1  (1 blk, 62 src, 2371 payload) … 4.6s  上师菩萨阿底峡（Atiśa）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH4-zh.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH4-zh.jsonl
+calls  18 planned for 31 blocks; 31 blocks translated
+
+===== 2026-12-21T00:36:51 --headings
+source     : 1-SOURCES/Text/At_3CH4.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 5.5s  皈依开示
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH4-zh.md  (20 heading(s) translated this run)

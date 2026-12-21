@@ -1,0 +1,40 @@
+
+===== 2026-12-21T00:24:23 blocks
+source     : 1-SOURCES/Text/At_3CGS.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 34 total, 0 already in ledger, 34 to do
+batching   : 18 calls for 34 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1  (1 blk, 43 src, 1098 payload) … 8.6s  顶礼薄伽梵胜乐金刚！
+[2/18] ^1-1  (1 blk, 317 src, 1610 payload) … 6.6s  外供养包含：加持酒与以酒供养、加持手与以手供养、加持曼荼罗与以曼荼罗供养、加持坛城与以坛城供养、加持朵玛
+[3/18] ^1-2  (1 blk, 1137 src, 2888 payload) … 16.9s  其中首先加持酒者：于颅器等中注入未损之美酒，置于自生为誓言萨埵之前。观想自之左手掌心有“唵”（Oṃ）字，
+[4/18] ^1-3  (1 blk, 254 src, 3638 payload) … 6.5s  随后弹洒于住所，加持为金刚住所；弹洒于供物，加持为无量世间与出世间之供物；弹洒于金刚兄弟姊妹，加持为勇士
+[5/18] ^1-4  (1 blk, 900 src, 4553 payload) … 7.1s  加持手与以手供养者：观想左手掌心有一莲花，具五瓣及花蕊合为六处。蕊心有“唵贪”（Oṃ thaṃ），花瓣上
+[6/18] ^1-5  (1 blk, 802 src, 3846 payload) … 6.7s  对手上所住之四大种，应观为令堕母、能杀母、能引母与舞自在母，以及具莲花网者。此等勇士与勇母亦当加持为父母
+[7/18] ^1-6  (1 blk, 418 src, 2712 payload) … 6.7s  于手背之轮上，以三字明供养勇士各自之种子字“吽”；随后以父母八足赞叹；以百字明忏悔罪业；祈请宽恕身语意三
+[8/18] ^1-7  (1 blk, 374 src, 3284 payload) … 4.3s  加持曼荼罗者，于如明镜之曼荼罗上，诵“唵班杂布美阿吽”，涂敷曼荼罗与处所。随后诵“唵班杂热客班玛曼札拉吽
+[9/18] ^1-8  (1 blk, 1317 src, 4788 payload) … 8.7s  随后诵“唵杭玛哈微拉纳玛”三遍，献供于中央。诵“唵央萨尔瓦微热雅纳玛”，东胜身洲；诵“唵朗赞布热纳玛”，
+[10/18] ^1-9,^1-10  (2 blk, 1090 src, 4923 payload) … 7.8s  功德无量。
+[11/18] ^1-11,^1-12,^1-13,^1-14,^1-15  (5 blk, 1179 src, 4170 payload) … 15.3s  总赞者，即赞叹传承上师等，以及总赞三种宾客。别赞者，即摄一切勇父于父尊八足赞中，摄一切勇母于母尊八足赞中
+[12/18] ^1-16,^1-17  (2 blk, 342 src, 2507 payload) … 8.9s  意持佛菩提，
+[13/18] ^1-18  (1 blk, 963 src, 2885 payload) … 10.5s  顶礼第五、世尊胜乐金刚！加持朵玛与以朵玛供养者：首先于自身誓言曼荼罗之前，由“阿”字化出外白内红之颅器，
+[14/18] ^1-19,^1-20,^1-21  (3 blk, 1101 src, 4403 payload) … 9.8s  迎请宾客者：观想自身誓言曼荼罗，六道众生亦化为勇父、勇母。右足踏左足拇趾，双手结罗网印，双目上视，口中诵
+[15/18] ^1-22,^1-23,^1-24,^1-25,^1-26  (5 blk, 1102 src, 4208 payload) … 11.5s  随后应迎请玛嫫、护地与护方护法。结铁钩印，诵迎请咒：“唵 嘎嘎甘达纳，拔哇班达纳，喀喀堪达纳，萨日哇度斯
+[16/18] ^1-27,^1-28,^1-29,^1-30,^1-31  (5 blk, 1139 src, 3059 payload) … 8.4s  胜母（Rgyal ma）与尊胜母（Rnam par rgyal ma），
+[17/18] ^a-1  (1 blk, 48 src, 1859 payload) … 4.0s  吉祥燃灯智（dpal mar me mdzad ye shes）所造圆满。
+[18/18] ^a-2  (1 blk, 46 src, 1825 payload) … 6.1s  吐蕃译师仁钦桑波（rin chen bzang po）所译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGS-zh.md  (34/34 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGS-zh.jsonl
+calls  18 planned for 34 blocks; 34 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-23: 1→4
+
+===== 2026-12-21T00:26:57 --headings
+source     : 1-SOURCES/Text/At_3CGS.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 4.0s  朵玛会供仪轨之始
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGS-zh.md  (10 heading(s) translated this run)

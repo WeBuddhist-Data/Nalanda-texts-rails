@@ -1,0 +1,28 @@
+
+===== 2026-12-21T05:26:21 blocks
+source     : 1-SOURCES/Text/Na_3CAu_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 6 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 121 src, 1361 payload) … 7.4s  梵语云：摩诃衍微摄迦（Mahāyānaviṃśikā）；藏语云：大乘二十颂。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1096 src, 2753 payload) … 12.1s  无著证悟诸佛陀，
+[3/6] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1101 src, 3091 payload) … 6.1s  犹如画师绘其形，
+[4/6] ^1-19,^1-20,^1-21,^1-22,^1-23  (5 blk, 604 src, 2623 payload) … 5.6s  此等一切唯是心，
+[5/6] ^a-1  (1 blk, 73 src, 1911 payload) … 5.0s  《大乘二十颂》，导师龙树亲造圆满。
+[6/6] ^a-2  (1 blk, 74 src, 1844 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+75.3s  印度堪布旃陀罗童子（Candrakumāra）与比丘释迦光译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAu_-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAu_-zh.jsonl
+calls  6 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-21T05:28:13 --headings
+source     : 1-SOURCES/Text/Na_3CAu_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.7s  大乘二十颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAu_-zh.md  (6 heading(s) translated this run)

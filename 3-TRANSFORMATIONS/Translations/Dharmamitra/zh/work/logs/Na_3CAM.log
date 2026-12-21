@@ -1,0 +1,40 @@
+
+===== 2026-12-21T05:12:30 blocks
+source     : 1-SOURCES/Text/Na_3CAM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 8 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 158 src, 1431 payload) … 3.4s  梵语云：Kalpokta-kurukullā-sādhanam，藏语云：rtog pa las gsun
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1163 src, 2963 payload) … 6.6s  若仅忆念彼，
+[3/8] ^1-7  (1 blk, 880 src, 2757 payload) … 6.0s  次对一切受苦众生修大悲心，观自心成种子字形相。由其变现，于红优昙婆罗花（红优钵罗花）上，安住于由第一元音
+[4/8] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1123 src, 4180 payload) … 13.5s  如是生起誓言萨埵后，复于刹那间勾召智慧萨埵于前，如法供养，并以誓言印自口引入。其誓言印即：双手合掌，二中
+[5/8] ^1-15,^1-16  (2 blk, 772 src, 3160 payload) … 5.0s  其后，于第一个月将临近百种疾病等损害；于第二个月，不经乞求而获适意筵席；于第三个月，获得种种衣服；于第四
+[6/8] ^1-17,^1-18  (2 blk, 550 src, 3599 payload) … 5.0s  设若未能显现，则结先述之手印，以供养及食子为前导，于六个月间，在满月之夜彻夜持诵。尔后手印炽盛而得成就。
+[7/8] ^a-1  (1 blk, 73 src, 2518 payload) … 6.5s  阿阇梨圣龙树所造作之作明佛母成就法圆满。
+[8/8] ^a-2  (1 blk, 72 src, 2252 payload) … 6.1s  班智达Vajrāsana与康区译师比丘Ba ris（ba ris）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAM-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAM-zh.jsonl
+calls  8 planned for 22 blocks; 22 blocks translated
+
+===== 2026-12-21T05:13:22 --headings
+source     : 1-SOURCES/Text/Na_3CAM.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.2s  依据密续所说作明佛母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAM-zh.md  (6 heading(s) translated this run)
+===== 2026-12-21T08:51:59 no-tibetan rescue 1-2
+source     : 1-SOURCES/Text/Na_3CAM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 22 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-2  (1 blk, 522 src, 2542 payload) … 7.9s  首先，持明咒者于悦意之处，远离妇女及喧闹众等，于清晨安坐于舒适之座。观想自心间第一元音所化之月轮上，有具
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAM-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAM-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

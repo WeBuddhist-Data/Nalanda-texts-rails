@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:12:11 blocks
+source     : 1-SOURCES/Text/At_3CFx_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 4 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 175 src, 1448 payload) … 4.4s  梵语云：Daṇḍadhṛgvidārayamārisādhana-nāma；藏语云：执杖摧伏阎魔敌成就法
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1191 src, 2950 payload) … 6.7s  心之真如等主尊，
+[3/4] ^1-9,^1-10,^1-11,^1-12  (4 blk, 536 src, 2511 payload) … 6.1s  三字真言所加持，
+[4/4] ^a-1  (1 blk, 107 src, 1953 payload) … 3.7s  大阿阇梨Atiśa（燃灯智）造毕。瑜伽士Prajñāśrījñānakīrti自译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFx_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFx_-zh.jsonl
+calls  4 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T00:12:32 --headings
+source     : 1-SOURCES/Text/At_3CFx_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.6s  杖大威德金刚摧伏成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFx_-zh.md  (5 heading(s) translated this run)

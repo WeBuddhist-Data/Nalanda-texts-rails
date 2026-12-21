@@ -1,0 +1,29 @@
+
+===== 2026-12-21T04:47:13 blocks
+source     : 1-SOURCES/Text/Na_3C9B.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 57 total, 0 already in ledger, 57 to do
+batching   : 8 calls for 57 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 120 src, 1366 payload) … 3.4s  梵语云：Acintyastava，藏语云：不可思议赞。
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1099 src, 2748 payload) … 7.3s  若人宣说缘起法，
+[3/8] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1180 src, 3195 payload) … 12.1s  未生之法无自性，
+[4/8] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 1178 src, 3211 payload) … 7.0s  若有于何未能了，
+[5/8] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38  (9 blk, 1139 src, 3161 payload) … 9.2s  大牟尼由诸有情，
+[6/8] ^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (8 blk, 1147 src, 3326 payload) … 10.3s  彼即真实不虚妄，
+[7/8] ^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (8 blk, 1083 src, 3187 payload) … 6.8s  如是大医王善示，
+[8/8] ^a-1  (1 blk, 86 src, 1932 payload) … 5.5s  《不可思议赞》，大阿阇梨龙树尊者所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9B-zh.md  (57/57 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9B-zh.jsonl
+calls  8 planned for 57 blocks; 57 blocks translated
+
+===== 2026-12-21T04:48:15 --headings
+source     : 1-SOURCES/Text/Na_3C9B.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.9s  不可思议赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9B-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,37 @@
+
+===== 2026-12-21T05:41:28 blocks
+source     : 1-SOURCES/Text/Na_3CBO.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 109 total, 0 already in ledger, 109 to do
+batching   : 15 calls for 109 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2  (2 blk, 145 src, 1402 payload) … 4.2s  梵语云：Prajñāśataka-nāma-prakaraṇa，藏语云：Shes rab brgya p
+[2/15] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1077 src, 2827 payload) … 5.7s  若能善通达，
+[3/15] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1083 src, 3109 payload) … 6.1s  无有智慧诸圆满，
+[4/15] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1131 src, 3186 payload) … 9.2s  劣夫不能作侵害，
+[5/15] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1109 src, 3168 payload) … 8.8s  谄佞之人耗损语，
+[6/15] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1088 src, 3138 payload) … 9.8s  虽具些微之功德，
+[7/15] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (10 blk, 1080 src, 3135 payload) … 6.8s  口中吐露悦意语，
+[8/15] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65  (10 blk, 1071 src, 2966 payload) … 7.4s  若有养育诸众生，
+[9/15] ^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74  (9 blk, 1091 src, 3060 payload) … 7.6s  若依大庇护，
+[10/15] ^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84  (10 blk, 1071 src, 3084 payload) … 6.3s  以深宿怨罥，
+[11/15] ^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94  (10 blk, 1152 src, 3173 payload) … 5.6s  若无助伴者，
+[12/15] ^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104  (10 blk, 1163 src, 3097 payload) … 6.1s  虽谏劣恶者，
+[13/15] ^1-105  (1 blk, 177 src, 2014 payload) … 3.4s  证得菩萨初极喜地，通达遍行法界义，蒙受成办如来智生光佛之授记，名扬为第二佛陀者。
+[14/15] ^a-1  (1 blk, 96 src, 2014 payload) … 3.5s  圣者龙树阿阇梨所造《百慧论》圆满。
+[15/15] ^a-2  (1 blk, 110 src, 1986 payload) … 4.8s  印度堪布Sarvajñadeva与总校译师吉祥积（ban de dpal brtsegs）翻译、校订并厘
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBO-zh.md  (109/109 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBO-zh.jsonl
+calls  15 planned for 109 blocks; 109 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-54: 2→1, ^1-55: 2→3
+
+===== 2026-12-21T05:43:03 --headings
+source     : 1-SOURCES/Text/Na_3CBO.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.3s  百慧论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBO-zh.md  (6 heading(s) translated this run)

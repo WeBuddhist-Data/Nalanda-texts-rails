@@ -1,0 +1,43 @@
+
+===== 2026-12-21T00:14:26 blocks
+source     : 1-SOURCES/Text/At_3CG1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 138 total, 0 already in ledger, 138 to do
+batching   : 21 calls for 138 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/21] ^I-1,^I-2  (2 blk, 120 src, 1361 payload) … 3.4s  梵语云：达磨驮睹萨啰拟多（Dharmadhātu-sara-gīta）；藏语云：法界观道歌。
+[2/21] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1107 src, 2770 payload) … 9.2s  若于何者未遍知，
+[3/21] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (8 blk, 1190 src, 3207 payload) … 11.5s  法界非是生，
+[4/21] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (10 blk, 1166 src, 3327 payload) … 7.0s  微尘自体性，
+[5/21] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (9 blk, 1177 src, 3176 payload) … 7.4s  如实非如实，
+[6/21] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43  (8 blk, 955 src, 2971 payload) … 9.1s  若见自性与他性，
+[7/21] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1175 src, 3198 payload) … 8.2s  唯识论者诸学者，
+[8/21] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 1126 src, 3156 payload) … 6.6s  虚空大地风与日，
+[9/21] ^2-20  (1 blk, 117 src, 2018 payload) … 6.2s  与彼解脱身无别，
+[10/21] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 752 src, 2846 payload) … 6.6s  入声闻乘诸行者，
+[11/21] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7  (7 blk, 936 src, 2957 payload) … 8.2s  声闻四种应化身，
+[12/21] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7  (7 blk, 1129 src, 3150 payload) … 6.3s  求索独觉菩提者，
+[13/21] ^5-8,^5-9,^5-10,^5-11,^5-12,^5-13,^5-14,^5-15  (8 blk, 1146 src, 3261 payload) … 9.5s  於十二支彼等中，
+[14/21] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (8 blk, 1111 src, 3210 payload) … 6.4s  外道凡有二种类，
+[15/21] ^6-9,^6-10,^6-11,^6-12,^6-13  (5 blk, 997 src, 3015 payload) … 10.4s  自性之中生起大，
+[16/21] ^6-14,^6-15,^6-16,^6-17,^6-18,^6-19  (6 blk, 1154 src, 3563 payload) … 11.4s  弥曼差派说四义，
+[17/21] ^6-20,^6-21,^6-22,^6-23,^6-24,^6-25,^6-26,^6-27  (8 blk, 1035 src, 3293 payload) … 11.5s  令虚空风以及地，
+[18/21] ^6-28,^6-29,^6-30,^6-31,^6-32,^6-33,^6-34  (7 blk, 1135 src, 3212 payload) … 6.9s  若自在天不如陶师化现诸万象，
+[19/21] ^6-35,^6-36,^6-37,^6-38,^6-39,^6-40,^6-41,^6-42,^6-43  (9 blk, 1130 src, 3113 payload) … 13.3s  谁令荆棘生锋锐，
+[20/21] ^6-44,^6-45  (2 blk, 118 src, 2080 payload) … 3.0s  《看法界歌》，
+[21/21] ^a-1  (1 blk, 56 src, 1652 payload) … 6.4s  吐蕃译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG1-zh.md  (138/138 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CG1-zh.jsonl
+calls  21 planned for 138 blocks; 138 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^5-8: 6→5, ^6-3: 6→5
+
+===== 2026-12-21T00:17:15 --headings
+source     : 1-SOURCES/Text/At_3CG1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 5.2s  法界观之歌
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG1-zh.md  (10 heading(s) translated this run)

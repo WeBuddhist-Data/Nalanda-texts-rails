@@ -1,0 +1,23 @@
+
+===== 2026-12-21T05:12:20 blocks
+source     : 1-SOURCES/Text/Na_3CAK.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 4 total, 0 already in ledger, 4 to do
+batching   : 2 calls for 4 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3  (3 blk, 740 src, 1982 payload) … 6.0s  伊利密帝 提利密帝 伊提利密帝 敦贝 敦巴利美 杜美 杜玛勒耶 达尔开 达尔卡拉内 玛尔美 玛尔玛尔内 
+[2/2] ^a-1  (1 blk, 70 src, 2411 payload) … 3.0s  由班智达金刚座（Vajrāsana）与康区译师比丘拔日（Ba ris）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAK-zh.md  (4/4 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAK-zh.jsonl
+calls  2 planned for 4 blocks; 4 blocks translated
+
+===== 2026-12-21T05:12:29 --headings
+source     : 1-SOURCES/Text/Na_3CAK.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 3.9s  圣消毒佛母陀罗尼
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAK-zh.md  (4 heading(s) translated this run)

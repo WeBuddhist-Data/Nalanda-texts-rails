@@ -1,0 +1,33 @@
+
+===== 2026-12-21T04:49:46 blocks
+source     : 1-SOURCES/Text/Na_3C9Q.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 26 total, 0 already in ledger, 26 to do
+batching   : 11 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 173 src, 1430 payload) … 3.4s  梵语云：Strī-prajñā-śrī-mahākāla-sādhana-nāma，藏语云：吉祥具妃大黑
+[2/11] ^1-1,^1-2,^1-3  (3 blk, 1133 src, 2881 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.3s  双足平立践踏僵伏尸，矮壮威猛大腹甚宽垂。
+[3/11] ^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (6 blk, 1117 src, 4163 payload) … 6.8s  世尊母者，由种子“纥凌”（HRĪṂ）字所生，身色极黑，赤裸无饰，发色赤黄而向上耸立，右手执钺刀，左手持颅
+[4/11] ^1-10,^1-11  (2 blk, 1119 src, 3332 payload) … 10.9s  次献由毒、大血与白芥子所制之熏香已，将豆、占部果、酒、花、熏香，五肉五甘露之朵玛化为甘露，以咒“唵 师凌
+[5/11] ^1-12,^1-13,^1-14  (3 blk, 1118 src, 4966 payload) … 8.0s  乃至未获征相之间当恒诵持。其相即于亲见或梦境中，大黑妇人、黑禽、黑犬以及野干等皆生喜悦，此即亲近仪轨。
+[6/11] ^1-15,^1-16  (2 blk, 619 src, 3647 payload) … 7.7s  如是行前行已，自此之后，每日四座当圆满行持前述之仪轨。尤当于此屡屡赞叹并兼诵事业劝请之辞。若感疲惫，则以
+[7/11] ^2-1  (1 blk, 719 src, 3528 payload) … 12.5s  当书写差遣作事业之文：“凡常怀嗔恨阿阇梨者、损恼三宝者，以及损害诸多有情者，大黑天祈请噉食其肉！祈请将其
+[8/11] ^2-2  (1 blk, 1231 src, 4415 payload) … 9.1s  外圈当书写五天女咒等：“嗡 玛哈嘎哩耶 某甲 杜施当 迪那 迈给那 玛惹雅 呸 娑哈”（OṂ MAHĀK
+[9/11] ^2-3,^2-4  (2 blk, 1140 src, 4259 payload) … 7.8s  经遍主劝请，五瑜伽母现大游戏身相，手持钺刀与颅器，随风力而至，割其肉、饮其血、断其肠、抽其脐根。自大黑天
+[10/11] ^2-5,^2-6,^2-7  (3 blk, 660 src, 3708 payload) … 8.2s  或者，将前述之灵魂牌置于朵玛之中，诵插有被修者姓名的长陀罗尼，并向吉祥大黑天奉献朵玛。于黑月十四日夜，以
+[11/11] ^a-1  (1 blk, 104 src, 2334 payload) … 3.2s  由东印度班智达ShrI ba*na rat+na亲炙，与法轮译师Jam dpal ye shes共同翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9Q-zh.md  (26/26 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9Q-zh.jsonl
+calls  11 planned for 26 blocks; 26 blocks translated
+
+===== 2026-12-21T04:52:45 --headings
+source     : 1-SOURCES/Text/Na_3C9Q.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.8s  吉祥具明妃大黑天成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9Q-zh.md  (6 heading(s) translated this run)

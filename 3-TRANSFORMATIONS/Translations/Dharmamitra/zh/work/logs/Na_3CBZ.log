@@ -1,0 +1,30 @@
+
+===== 2026-12-21T05:47:10 blocks
+source     : 1-SOURCES/Text/Na_3CBZ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 8 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 318 src, 1611 payload) … 4.7s  梵语云：Īśvara-kartṛtva-nirākṛti-viṣṇor-eka-kartṛtva-nir
+[2/8] ^1-1,^1-2  (2 blk, 940 src, 2995 payload) … 7.3s  敬礼上师足莲华，
+[3/8] ^1-3,^1-4  (2 blk, 512 src, 3871 payload) … 6.5s  若谓作未成者，因沙中之油未成、龟毛等亦未成，若即作彼等，则于此以作者性亦不能成。梵语云：kutaḥ / 
+[4/8] ^1-5  (1 blk, 888 src, 4071 payload) … 10.0s  凡已成者即是已成，凡未成者即是未成，是故彼等互为相违。犹如光明与黑暗，以及梵语云：krayor jīva
+[5/8] ^1-6,^1-7  (2 blk, 532 src, 4449 payload) … 5.1s  复有其他过难：其自生已而作他者耶？抑未生而作耶？若自身未生，则暂不能作他，何以故？因自身唯是未生之自性故
+[6/8] ^1-8,^1-9,^1-10  (3 blk, 1046 src, 3451 payload) … 5.2s  若谓其自生已而作他者，尔时为从自、从他、从二俱、抑从何而生？于此，且非从自生，以于自身作业相违故。极利之
+[7/8] ^1-11,^1-12,^1-13,^1-14  (4 blk, 667 src, 3662 payload) … 6.2s  如是从他生亦有无穷之过，以无始故。梵语云：sato yasyauderabhāvas tasyāvasā
+[8/8] ^a-1  (1 blk, 259 src, 2071 payload) … 7.0s  此乃吉祥阿阇梨龙树（Klu sgrub）足所作。由夏鲁译师达摩波罗跋陀罗（D+harma pA la b
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBZ-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBZ-zh.jsonl
+calls  8 planned for 17 blocks; 17 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→6
+
+===== 2026-12-21T05:48:02 --headings
+source     : 1-SOURCES/Text/Na_3CBZ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.2s  破大自在天为主宰造作者及破遍入天为唯一造作者论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBZ-zh.md  (5 heading(s) translated this run)

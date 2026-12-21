@@ -1,0 +1,53 @@
+
+===== 2026-12-21T06:06:21 blocks
+source     : 1-SOURCES/Text/Sh_3CD1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 58 total, 0 already in ledger, 58 to do
+batching   : 30 calls for 58 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1  (1 blk, 107 src, 1275 payload) … 5.1s  诵读《圣普门入光芒无垢顶髻陀罗尼》并建造一百零八座佛塔或五座佛塔之仪轨·经部节选：诵读圣普门入光芒无垢顶
+[2/30] ^1-1  (1 blk, 1294 src, 2822 payload) … 7.3s  建造五座佛塔之仪轨·经部节选。关于持诵无垢顶髻光明如意宝珠陀罗尼并印造佛塔之法：凡参与其中者皆应行外在沐
+[3/30] ^1-2  (1 blk, 1159 src, 4447 payload) … 7.6s  其后印造佛塔，陈设供品，于圆满正法诸事后结护处所。少憩片刻后，上午僧众普集，依次举行供养等事。陈设供品之
+[4/30] ^1-3  (1 blk, 1769 src, 4626 payload) … long block, 2 parts … 15.0s  最初所应作者，当陈设供品，僧众集会后，顶礼十方一切圣者。其后随力修习一切法无所得之空性三昧。次从三昧起，
+[5/30] ^1-4  (1 blk, 3405 src, 6986 payload) … long block, 3 parts … 23.6s  如是发起悲愍与慈爱之心后，为欲成办有情义利，当陈设诸圣集会之宫殿与供养，发谛实语并于意中回向：“以三宝之
+[6/30] ^1-5  (1 blk, 2703 src, 3987 payload) … long block, 3 parts … 18.7s  愿内外一切方所，皆如其应有，悉以殊胜的天人资具、饮食、衣服、庄严具、伎乐等种种圆满供具，以及《三聚经》与
+[7/30] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1183 src, 2661 payload) … 6.8s  其后，当向诸圣者发愿成办事业：至诚顶礼并皈依以薄伽梵不动佛（Mi 'khrugs pa）为主的东方一切如
+[8/30] ^2-8,^2-9,^2-10,^2-11,^2-12  (5 blk, 1055 src, 3339 payload) … 5.5s  至诚顶礼并皈依以薄伽梵胜莲花吉祥佛为主的东南方一切如来、应供、正等觉！
+[9/30] ^2-13,^2-14,^2-15,^2-16  (4 blk, 1019 src, 3586 payload) … 6.9s  至诚顶礼并皈依诸如来所善说、善修成、善通达的一切无上妙法宝！
+[10/30] ^2-17  (1 blk, 817 src, 3347 payload) … 5.2s  至诚顶礼并皈依药叉大将金刚手（Lag na rdo rje），四大天王持国天王、增长天王（'Phags 
+[11/30] ^2-18  (1 blk, 3238 src, 6336 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.2s  以实设之一切阏伽、涂香、华鬘、烧香、馔食、明灯、伎乐、钹音、伞盖、宝幢等供品，十方无主所摄之一切资具，诸
+[12/30] ^2-19,^2-20,^2-21,^2-22,^2-23  (5 blk, 716 src, 2194 payload) … 6.9s  犹如烈火焚干草，
+[13/30] ^2-24  (1 blk, 1047 src, 3079 payload) … 8.7s  书写此陀罗尼咒，安置于新建或修茸之佛塔中。作香泥曼荼罗，散诸鲜花，以沉水香及兜楼婆香熏之。顶礼一切如来，
+[14/30] ^2-25  (1 blk, 718 src, 3881 payload) … 4.7s  以五孔雀尾羽拂拭之。若依此仪轨作一次，即远离十万劫所积之业障。解脱一切疾病、一切烦恼、一切恶趣及一切怖畏
+[15/30] ^2-26,^2-27  (2 blk, 801 src, 4607 payload) … 6.4s  若加持细沙诵念二十一遍，撒于尸陀林中，凡此沙触及之骨骸，其亡者纵已堕入地狱，亦悉皆解脱而生于善趣天界。生
+[16/30] ^2-28  (1 blk, 1895 src, 5295 payload) … long block, 2 parts … 13.5s  甚至仅为阴影所覆者亦得彻底解脱，更何况广行修作，其功德无量无边！如是所宣说之一切无量功德，祈请加持令某某
+[17/30] ^3-1  (1 blk, 1844 src, 3128 payload) … long block, 2 parts … 13.1s  其后，为令诸圣者如所祈请而行事业，利济有情，当宣说谛实语并于心中回向：以三宝之谛实，一切佛与菩萨之威力及
+[18/30] ^3-2  (1 blk, 1573 src, 5216 payload) … long block, 2 parts … 11.4s  复次，愿此诸光合集为一，周遍宝瓶陀罗尼水，成为仅由触及即可平息一切损害、不祥与不安，生起吉祥福善之甘露净
+[19/30] ^4-1  (1 blk, 1197 src, 4565 payload) … 6.5s  尔后，病患自四方作供养已，令其发起菩提心并发愿言：“至心顶礼十方三世一切如来、应供、正遍礼，正法，以及菩
+[20/30] ^4-2  (1 blk, 954 src, 3793 payload) … 10.9s  “以现前所办之阏伽、香水、烧香、妙华、饮食、灯烛、伎乐、铙钹、伞盖、宝幢等供具，以及十方无主所摄之一切殊
+[21/30] ^4-3,^4-4  (2 blk, 968 src, 3709 payload) … 5.7s  “犹如诸佛世尊了知无上福德之随喜，如是我某甲亦随喜一切佛、菩萨、独觉、圣声闻以及一切无余众生之所有福德！
+[22/30] ^4-5,^4-6,^4-7  (3 blk, 581 src, 3358 payload) … 7.0s  “我某甲从今时起，乃至坐菩提道场之间，于一切佛及菩萨前，随其时节与己所有之力而奉献自身，唯愿具大悲之依怙
+[23/30] ^4-8  (1 blk, 702 src, 2900 payload) … 8.7s  如往昔诸如来、应供、正遍知，昔日行菩萨行时，为度脱一切有情、解脱一切有情、安慰一切有情、令一切有情得般涅
+[24/30] ^4-9  (1 blk, 1163 src, 3894 payload) … 4.7s  如往昔诸佛世尊与菩萨远离一切事体，断除蕴、界、处及能取、所取，以法无我平等性，发自心本无生、空性自性之菩
+[25/30] ^4-10,^4-11,^4-12,^4-13  (4 blk, 989 src, 4841 payload) … 5.2s  我当发起胜菩提心，
+[26/30] ^4-14,^4-15,^4-16,^4-17,^4-18  (5 blk, 946 src, 3631 payload) … 8.5s  是故，我凡行布施、持戒、修忍辱、发勤精进、入禅定、辨析智慧，以及修学善巧方便等，一切皆为一切有情之利益、
+[27/30] ^4-19  (1 blk, 2433 src, 4439 payload) … long block, 3 parts … 16.4s  如是顶礼诸胜上师，以此供养与发起殊胜菩提心等福德，乃至宣说正法之施，以及如法建造法身舍利塔并作供养等广大
+[28/30] ^4-20  (1 blk, 3456 src, 4740 payload) … long block, 3 parts … 22.8s  如是将广大殊胜的一切善根毫无保留地奉献给诸圣者，并施予、回向于一切众生等，以此之力，以及某甲自无始轮回以
+[29/30] ^4-21  (1 blk, 1238 src, 2522 payload) … 6.6s  此后洒陀罗尼水。随后绕塔一百零八匝，诵《绕塔偈》与《胜光王偈》，讽诵《普贤行愿品》等。供养之后祈请宽宥道
+[30/30] ^a-1  (1 blk, 76 src, 2972 payload) … 5.6s  寂护（Śāntirakṣita）阿阇梨所造《建一百零八塔仪轨》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CD1-zh.md  (58/58 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CD1-zh.jsonl
+calls  30 planned for 58 blocks; 58 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^4-2: 1→3
+
+===== 2026-12-21T06:12:48 --headings
+source     : 1-SOURCES/Text/Sh_3CD1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 4.2s  普门入光芒无垢顶髻陀罗尼念诵及建一百零八塔或五塔仪轨·经部集要
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CD1-zh.md  (8 heading(s) translated this run)

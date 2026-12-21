@@ -1,0 +1,26 @@
+
+===== 2026-12-21T01:09:41 blocks
+source     : 1-SOURCES/Text/At_3CHp_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 4 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 162 src, 1426 payload) … 9.5s  梵语云：Vairocana-yamāri-nāmopāyikā；藏语云：
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 870 src, 2598 payload) … 6.3s  佛陀金刚常寂光，
+[3/4] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 1150 src, 3634 payload) … 9.0s  明现安住火坛之智慧萨埵，行六支分，
+[4/4] ^a-1  (1 blk, 97 src, 1966 payload) … 3.2s  吉祥燃灯（Atiśa）所造圆满。瑜伽士Prajñāśrījñānakīrti自译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHp_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHp_-zh.jsonl
+calls  4 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 4→6
+
+===== 2026-12-21T01:10:09 --headings
+source     : 1-SOURCES/Text/At_3CHp_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.5s  大日阎魔敌现观
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHp_-zh.md  (5 heading(s) translated this run)

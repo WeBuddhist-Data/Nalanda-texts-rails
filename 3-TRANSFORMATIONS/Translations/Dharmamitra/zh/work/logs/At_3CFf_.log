@@ -1,0 +1,37 @@
+
+===== 2026-12-21T00:03:45 blocks
+source     : 1-SOURCES/Text/At_3CFf_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 16 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1,^I-2  (2 blk, 154 src, 1406 payload) … 5.2s  梵语云：Śrī-bhagavaty-abhisamaya-nāma，藏语云：吉祥世尊现观。
+[2/16] ^1-1  (1 blk, 71 src, 1586 payload) … 2.9s  首先，瑜伽自在者应当修习四梵住。
+[3/16] ^2-1,^2-2,^2-3  (3 blk, 729 src, 2596 payload) … 6.9s  随后应当生起五蕴佛慢：色蕴即毗卢遮那佛，受蕴即宝生佛，想蕴即无量光佛，行蕴即不空成就佛，识蕴即金刚萨埵，
+[4/16] ^2-4,^2-5  (2 blk, 947 src, 3440 payload) … 9.1s  随后，由自观为黑鲁迦的心间吽（HŪṂ）字放光，遣除三界作障鬼魅。继而光芒收回，自身生起为三面六臂的降三世
+[5/16] ^2-6  (1 blk, 371 src, 3725 payload) … 5.4s  随后，由自心月轮上之吽（HŪṂ）字放光迎请上师等，化光融入后，观为胜乐金刚本尊之体性，并作供养与赞颂，复
+[6/16] ^3-1  (1 blk, 702 src, 4302 payload) … 6.1s  从该光明之境中，由样（YAṂ）字彻底转变而生起蓝色、如弓形的风轮。其上由让（RAṂ）字彻底转变而生起红色
+[7/16] ^3-2  (1 blk, 1020 src, 4672 payload) … 8.1s  由彼等一切彻底转变，生起吉祥黑噜嘎（Śrī Heruka），四面三目，具十二臂，身色深蓝，额际持金刚鬘，
+[8/16] ^3-3,^3-4  (2 blk, 722 src, 4574 payload) … 5.1s  其面前之佛母身色赤红，一面三目，具二手，发披散，赤裸，系以碎骨腰带。左手持颅器而相拥父尊，右手作金刚期克
+[9/16] ^4-1  (1 blk, 446 src, 4180 payload) … 5.4s  随后加持身语意者：应观想于头部有白色“唵”（oṃ）、喉间有红色“阿”（āḥ）、双乳之间有黑色“吽”（hū
+[10/16] ^5-1  (1 blk, 452 src, 3503 payload) … 10.6s  随后应观想铠甲：赫鲁嘎（Heruka）心间为白色“oṃ ha”，头部为黄色“nama hi”，顶髻为红色
+[11/16] ^6-1  (1 blk, 215 src, 3592 payload) … 6.7s  如是披甲已，迎请智慧尊者：以咒印观想其降临于前方虚空之中，令誓言尊与智慧尊无二无别融合已，诵念：“oṃ 
+[12/16] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 899 src, 4196 payload) … 7.0s  随后，为灌顶故，以心间“吽”（hūṃ）字之光明迎请智慧尊，观想其降临于虚空中。随后以身、语、意三种秘密供
+[13/16] ^8-1  (1 blk, 546 src, 2699 payload) … 5.3s  如是依于生起次第而作念诵：oṃ śrī vajra he he ru ru kaṃ hūṃ hūṃ ph
+[14/16] ^9-1  (1 blk, 112 src, 2822 payload) … 4.5s  其后出定，次第收摄本尊，具足独勇佛慢，修持后得与威仪瑜伽。
+[15/16] ^10-1,^10-2,^10-3  (3 blk, 364 src, 3261 payload) … 3.8s  其后，若欲趣入圆满次第者：
+[16/16] ^a-1  (1 blk, 116 src, 1948 payload) … 4.2s  印度亲教师吉祥燃灯智（Dpal mar me mdzad ye shes）造，吐蕃译师仁钦桑布（Rin 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFf_-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFf_-zh.jsonl
+calls  16 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-21T00:05:21 --headings
+source     : 1-SOURCES/Text/At_3CFf_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 4.7s  吉祥世尊现观仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFf_-zh.md  (14 heading(s) translated this run)

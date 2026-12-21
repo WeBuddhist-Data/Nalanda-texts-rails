@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:06:04 blocks
+source     : 1-SOURCES/Text/At_3CFl_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 130 src, 1375 payload) … 3.8s  梵语云：Vajrayoginī-stotra；藏语云：金刚瑜伽母赞。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1159 src, 2827 payload) … 7.4s  薄伽梵母金刚瑜伽母，
+[3/5] ^1-8,^1-9,^1-10,^1-11,^1-12  (5 blk, 804 src, 2985 payload) … 5.8s  大乐自生金刚空行母，
+[4/5] ^a-1  (1 blk, 90 src, 2071 payload) … 5.4s  大班智达阿底峡（Atiśa）所造《吉祥金刚瑜伽母赞》圆满。
+[5/5] ^a-2  (1 blk, 50 src, 1950 payload) … 4.1s  即由此班智达与译师库内措（Khu Ne tso）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFl_-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFl_-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:06:31 --headings
+source     : 1-SOURCES/Text/At_3CFl_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 8.5s  金刚瑜伽母赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFl_-zh.md  (6 heading(s) translated this run)

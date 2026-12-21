@@ -1,0 +1,59 @@
+
+===== 2026-12-21T04:51:52 blocks
+source     : 1-SOURCES/Text/Na_3C9a_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 178 total, 0 already in ledger, 178 to do
+batching   : 35 calls for 178 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/35] ^I-1,^I-2  (2 blk, 126 src, 1370 payload) … 3.1s  梵语云：Piṇḍavidhisādhanam；藏语云：成就法摄略。
+[2/35] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 889 src, 2548 payload) … 11.2s  解脱三界行如虚空之实相，
+[3/35] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 873 src, 2919 payload) … 5.8s  于柔软座安坐已，
+[4/35] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 1139 src, 3182 payload) … 12.1s  善诵彼之密咒已，
+[5/35] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21  (9 blk, 1119 src, 3181 payload) … 8.1s  二HŪṂ种字由VAṂ生，
+[6/35] ^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (8 blk, 1054 src, 3091 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.7s  如是色金刚等尊，
+[7/35] ^2-30,^2-31,^2-32,^2-33,^2-34,^2-35,^2-36  (7 blk, 938 src, 3058 payload) … 9.1s  此义于《金刚鬘》中，
+[8/35] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 645 src, 2792 payload) … 10.2s  善入于彼光明已，
+[9/35] ^4-1  (1 blk, 175 src, 2093 payload) … 5.0s  如是缘于加行已，
+[10/35] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (9 blk, 1137 src, 3333 payload) … 6.6s  先当观想怙主已，
+[11/35] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (9 blk, 1181 src, 3212 payload) … 10.9s  置“梯陵”（thiṃ）于两目，
+[12/35] ^5-19,^5-20,^5-21  (3 blk, 507 src, 2538 payload) … 5.1s  尔后身金刚，
+[13/35] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7  (7 blk, 1081 src, 3265 payload) … 7.1s  思与佛眼俱，
+[14/35] ^6-8,^6-9,^6-10,^6-11,^6-12,^6-13,^6-14  (7 blk, 1104 src, 3231 payload) … 6.1s  咒师于心间，
+[15/35] ^6-15  (1 blk, 120 src, 2160 payload) … 3.5s  心间中央当明观，
+[16/35] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9  (9 blk, 1159 src, 3310 payload) … 6.8s  具足三萨埵体性，
+[17/35] ^7-10  (1 blk, 103 src, 2004 payload) … 3.1s  尔时彼之锋端中，
+[18/35] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 1192 src, 3268 payload) … 7.1s  观五色光遍照已，
+[19/35] ^8-8,^8-9,^8-10,^8-11,^8-12,^8-13,^8-14  (7 blk, 1148 src, 3496 payload) … 7.4s  持明者于彼心间，
+[20/35] ^8-15,^8-16,^8-17,^8-18,^8-19,^8-20,^8-21  (7 blk, 1189 src, 3314 payload) … 5.9s  如是从自心间出，
+[21/35] ^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28  (7 blk, 1103 src, 3137 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.7s  以“摩诃罗底”咒化出，
+[22/35] ^8-29,^8-30,^8-31,^8-32,^8-33,^8-34  (6 blk, 1164 src, 3281 payload) … 6.8s  左手执持于宝铃，
+[23/35] ^8-35,^8-36,^8-37,^8-38,^8-39,^8-40  (6 blk, 1088 src, 3372 payload) … 7.0s  西北方隅所安布，
+[24/35] ^8-41,^8-42,^8-43  (3 blk, 1046 src, 3401 payload) … 5.3s  此等净治诸处已，
+[25/35] ^8-44,^8-45,^8-46  (3 blk, 934 src, 3872 payload) … 6.7s  以Padmāntakṛt咒，
+[26/35] ^8-47,^8-48  (2 blk, 852 src, 3647 payload) … 5.0s  以自真言所生起，
+[27/35] ^8-49,^8-50  (2 blk, 926 src, 4033 payload) … 4.9s  由自真言所生起，
+[28/35] ^8-51,^8-52  (2 blk, 962 src, 4216 payload) … 9.8s  由自真言所生起，
+[29/35] ^9-1,^9-2,^9-3,^9-4  (4 blk, 845 src, 4305 payload) … 5.4s  本尊三十二自性，
+[30/35] ^10-1,^10-2,^10-3,^10-4,^10-5  (5 blk, 986 src, 3317 payload) … 6.9s  尔时住于坛城者，
+[31/35] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9  (9 blk, 1176 src, 3544 payload) … 8.8s  如是宣说实功德，
+[32/35] ^11-10,^11-11,^11-12  (3 blk, 433 src, 2576 payload) … 4.6s  量度约有一搩手，
+[33/35] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7  (7 blk, 1030 src, 3158 payload) … 6.0s  以唵字镇令炽盛，
+[34/35] ^a-1  (1 blk, 76 src, 1958 payload) … 4.6s  大阿阇黎龙树所造《略明成就法》圆满。
+[35/35] ^a-2  (1 blk, 117 src, 1943 payload) … 3.4s  印度堪布阿阇黎Shraddhākaravarma与大校译僧Rinchen Zangpo（rin chen
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9a_-zh.md  (178/178 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9a_-zh.jsonl
+calls  35 planned for 178 blocks; 178 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 4→3, ^6-8: 8→9
+
+===== 2026-12-21T04:58:53 --headings
+source     : 1-SOURCES/Text/Na_3C9a_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 4.2s  摄行成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9a_-zh.md  (17 heading(s) translated this run)

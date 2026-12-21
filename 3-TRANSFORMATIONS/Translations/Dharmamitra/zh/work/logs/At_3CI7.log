@@ -1,0 +1,37 @@
+
+===== 2026-12-21T01:13:08 blocks
+source     : 1-SOURCES/Text/At_3CI7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 36 total, 0 already in ledger, 36 to do
+batching   : 15 calls for 36 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1  (1 blk, 47 src, 1171 payload) … 2.9s  顶礼吉祥金刚摧破尊！
+[2/15] ^1-1,^1-2  (2 blk, 1033 src, 2593 payload) … 13.3s  欲依吉祥金刚摧破尊沐浴仪轨修持宝瓶之具誓修持者，应于合意之住所，将地面善加平整，以涂香等洒净。依坛城或依
+[3/15] ^1-3  (1 blk, 1296 src, 4125 payload) … 9.5s  如是宝瓶，无有破损、凹陷、裂纹、黑斑瑕秽与凹凸不平，具足相好者，定为能得灌顶之助缘与加持。于此具相宝瓶之
+[4/15] ^1-4,^1-5  (2 blk, 1013 src, 4242 payload) … 12.5s  随后，修行者自身着新衣，于左手掌中倾注净水，观想彼水由阿（A）字化为月轮；观想右手三指为三钴金刚杵，诵：
+[5/15] ^1-6,^1-7,^1-8  (3 blk, 1082 src, 4001 payload) … 8.5s  三世一切诸佛之，
+[6/15] ^1-9  (1 blk, 167 src, 3030 payload) … 3.4s  随后献阏伽七遍、或二十一遍、或三十五遍。复以各尊之三昧耶印迎请并诵真言，于彼一一尊前亦各献五供养。
+[7/15] ^2-1,^2-2,^2-3,^2-4  (4 blk, 972 src, 4006 payload) … 5.5s  随后以诸护方者之手印作迎请：起立而作右足舒展之势，左手现金刚印，右手金刚印置于胯部。真言为：“唵 诃曩 
+[8/15] ^2-5,^2-6,^2-7  (3 blk, 1068 src, 3585 payload) … 8.1s  面朝罗刹天（离质天）之方，双足平齐而置。右手作拳，食指与中指如剑般并拢竖立；左手亦同此式，如带劲势置于左
+[9/15] ^2-8,^2-9,^2-10  (3 blk, 912 src, 4010 payload) … 5.2s  面朝俱吠罗（多闻天）之方，作金刚缚向内翻转，两小指并拢伸展，此时两无名指相合。真言为：“唵 俱吠罗 药乞
+[10/15] ^2-11,^2-12  (2 blk, 767 src, 3629 payload) … 6.3s  真言为：“曩莫 三满多 部多喃 醯湿嚩啰 钵罗陀  refurbishment/jyoti... 唵 娑
+[11/15] ^2-13  (1 blk, 982 src, 3909 payload) … 7.0s  随后当行诵修：将智慧萨埵融入瓶中本尊，观想各尊心间有一如麦粒大小、无孔隙的青色金刚杵，其脐部随自意愿由广
+[12/15] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (6 blk, 1126 src, 4577 payload) … 8.0s  如是略摄心要真言，或诵一百、一千、一万、十万遍，或随己所愿而作诵持。弟子沐浴并着清净新衣，行皈依三宝、发
+[13/15] ^2-20,^2-21,^2-22  (3 blk, 592 src, 3011 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+68.7s  此胜沐浴具吉祥，
+[14/15] ^2-23,^2-24,^2-25  (3 blk, 1133 src, 3530 payload) … 7.1s  若恒常如是沐浴，诸国王则福德增广、魔魅平息、统摄敌阵、摧伏诤难。同样，大臣、求子者、怖畏诅咒蛊毒者、怖畏
+[15/15] ^a-1  (1 blk, 53 src, 2951 payload) … 5.3s  大阿阇梨吉祥燃灯智（Atiśa）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI7-zh.md  (36/36 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI7-zh.jsonl
+calls  15 planned for 36 blocks; 36 blocks translated
+
+===== 2026-12-21T01:15:59 --headings
+source     : 1-SOURCES/Text/At_3CI7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.4s  解脱过去现在未来一切罪业圣金刚摧碎沐浴仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI7-zh.md  (6 heading(s) translated this run)

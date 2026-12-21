@@ -1,0 +1,34 @@
+
+===== 2026-12-21T00:58:54 blocks
+source     : 1-SOURCES/Text/At_3CHo_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 146 src, 1395 payload) …     ! attempt 1/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+78.3s  梵语云：Kṛṣṇayamārisādhana-nāma；藏语云：黑阎摩敌成就法。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1050 src, 2743 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+    ! attempt 2/6 failed ([Errno 54] Connection reset by peer); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+327.6s  至尊金刚心（Rdo rje sems）自真言，
+[3/4] ^1-6,^1-7,^1-8,^1-9  (4 blk, 476 src, 3054 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+231.8s  唵嘎拉汝巴吽。唵雅玛拉扎。萨多美雅。雅美多汝。那约达雅。雅达约尼。拉雅切雅。雅切雅恰。尼拉玛雅。吽吽呸呸
+[4/4] ^a-1  (1 blk, 120 src, 1876 payload) … 8.2s  大班智达阿底峡（Atiśa）所造圆满。瑜伽士般若吉祥智称（Prajñāśrījñānakīrti）自译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHo_-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHo_-zh.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T01:09:40 --headings
+source     : 1-SOURCES/Text/At_3CHo_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.1s  黑阎魔敌成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHo_-zh.md  (5 heading(s) translated this run)

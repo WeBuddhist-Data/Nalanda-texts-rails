@@ -1,0 +1,41 @@
+
+===== 2026-12-21T02:05:51 blocks
+source     : 1-SOURCES/Text/Di_3CEv_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 30 total, 0 already in ledger, 30 to do
+batching   : 18 calls for 30 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 167 src, 1434 payload) … 5.3s  梵语云：Nyāyapraveśa-nāma-pramāṇa-prakaraṇa，藏语云：Tshad ma
+[2/18] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1148 src, 2953 payload) … 8.4s  能立与能破，
+[3/18] ^1-6,^1-7  (2 blk, 916 src, 3522 payload) … 5.8s  喻分为二种，即同法与异法。于中，同法者，谓显示因于同品定有，如说“若是所作，见彼无常，犹如瓶等”。异法者
+[4/18] ^1-8,^1-9  (2 blk, 1105 src, 4433 payload) … 6.1s  虽欲立为所立，然为现量等所违害者，即是似宗。所谓现量相违、比量相违、世间相违、自教相违、自语相违、能别不
+[5/18] ^1-10  (1 blk, 162 src, 3523 payload) … 5.3s  此等言说乃遮遣法自性之门，以无有正解及能立无果之故，即是宗之过失。
+[6/18] ^2-1  (1 blk, 595 src, 3556 payload) … 5.3s  不成、不定及相违三者，即是似因。于中，不成有四种差别：两俱不成、随一不成、犹豫不成以及所依不成。其中，于
+[7/18] ^2-2  (1 blk, 685 src, 3572 payload) … 4.8s  不定分为六种，即：共、不共、同品一分转异品遍转、异品一分转同品遍转、俱品一分转，以及相违决定。于中，共者
+[8/18] ^2-3,^2-4  (2 blk, 926 src, 4314 payload) … 5.7s  同品一分转异品遍转者，如说“声非勤勇无间所发，无常性故”。此中，异品即勤勇所发，电与虚空等即是同品。于中
+[9/18] ^2-5,^2-6  (2 blk, 661 src, 4241 payload) … 9.8s  俱品一分转者，犹如说“声常，无质碍性故”。此中，常即是宗；虚空与微尘等为同品，于中同品一分虚空有无质碍性
+[10/18] ^2-7  (1 blk, 1376 src, 4087 payload) … 11.7s  相违分为四种，即：能颠倒成立法自相、能颠倒成立法差别、能颠倒成立有法自相，以及能颠倒成立有法差别。其中，
+[11/18] ^3-1  (1 blk, 392 src, 3691 payload) … 4.1s  似同法喻与似异法喻等诸似喻如下：能立法不成、所立法不成、俱不成、无合与倒合，此等由同法而立；于异法中亦有
+[12/18] ^3-2  (1 blk, 989 src, 4505 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.2s  其中，能立法不成者，犹如立“声常，无质碍故。诸无质碍者，皆见为常，譬如极微”。在此，极微虽有所立之常性，
+[13/18] ^3-3,^3-4  (2 blk, 1032 src, 4270 payload) … 11.1s  倒合者，本应说“诸所作者，皆见无常”，却言“诸无常者，皆是所作”。于异法中，能立不遣者，且如于业之上，虽
+[14/18] ^4-1,^4-2  (2 blk, 955 src, 3749 payload) … 6.9s  为令自身了悟之义，亦唯有现量与比量二量。其中，现量远离分别。凡于色等境远离名、类等分别之识，依于各别根者
+[15/18] ^5-1  (1 blk, 362 src, 3088 payload) … 8.4s  说能立之过失，即是能破。能立之过，亦即残缺不具，以及现量相违等宗过、不成因性与不定因性及相违因性等因过、
+[16/18] ^6-1,^6-2  (2 blk, 645 src, 3884 payload) … 4.7s  若于无过之能立说有过失，即是似能破。犹如于真实圆满具足之能立说为残缺不具，于无过之宗说有宗过，于已成之因
+[17/18] ^a-1  (1 blk, 81 src, 2712 payload) … 3.5s  大论师陈那（Dignāga）所造《因明入正理论》终。
+[18/18] ^a-2  (1 blk, 141 src, 2438 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+66.0s  此论系释迦比丘扎巴坚赞吉祥贤（Drakpa Gyaltsen Palzangpo / Grags pa 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEv_-zh.md  (30/30 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEv_-zh.jsonl
+calls  18 planned for 30 blocks; 30 blocks translated
+
+===== 2026-12-21T02:10:26 --headings
+source     : 1-SOURCES/Text/Di_3CEv_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 3.7s  量理入门论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEv_-zh.md  (11 heading(s) translated this run)

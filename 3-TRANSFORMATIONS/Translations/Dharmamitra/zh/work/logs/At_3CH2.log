@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:34:23 blocks
+source     : 1-SOURCES/Text/At_3CH2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 45 total, 0 already in ledger, 45 to do
+batching   : 6 calls for 45 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 127 src, 1376 payload) … 7.7s  梵语云：菩提萨埵摩尼阿瓦利（Bodhisattvamaṇyāvalī）；藏语云：菩萨宝鬘论。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 745 src, 2424 payload) … 5.4s  顶礼信奉本尊！
+[3/6] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 796 src, 2670 payload) … 6.0s  悉皆断除邪命业，
+[4/6] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (10 blk, 811 src, 2625 payload) … 5.8s  于诸贪执当断除，
+[5/6] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (10 blk, 795 src, 2672 payload) … 6.1s  恒常坚固诸誓愿，
+[6/6] ^1-41,^1-42,^1-43  (3 blk, 412 src, 2211 payload) … 5.2s  三世所积诸善根，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH2-zh.md  (45/45 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH2-zh.jsonl
+calls  6 planned for 45 blocks; 45 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-10: 4→3
+
+===== 2026-12-21T00:35:00 --headings
+source     : 1-SOURCES/Text/At_3CH2.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 3.6s  菩萨宝鬘论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH2-zh.md  (3 heading(s) translated this run)

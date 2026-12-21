@@ -1,0 +1,27 @@
+
+===== 2026-12-21T04:46:50 blocks
+source     : 1-SOURCES/Text/Na_3C99.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 5 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 121 src, 1370 payload) … 4.6s  梵语云：Sattvārādhana-stava；藏语云：欢喜有情赞。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1024 src, 2685 payload) … 7.1s  敬我即是利有情，除此别无余恭敬。
+[3/5] ^1-6,^1-7,^1-8,^1-9  (4 blk, 966 src, 3354 payload) … 6.4s  是故利益有情者，即为于我胜供养，
+[4/5] ^1-10,^1-11  (2 blk, 732 src, 3260 payload) … 7.7s  若无有情何由成此利，轮中无量难忍诸烦恼，
+[5/5] ^a-1  (1 blk, 122 src, 2789 payload) … 4.8s  印度大堪布阿底峡（Atiśa）与译师比丘纳错戒胜（Nagtsho Tshul khrims rgyal 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C99-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C99-zh.jsonl
+calls  5 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-10: 4→7
+
+===== 2026-12-21T04:47:21 --headings
+source     : 1-SOURCES/Text/Na_3C99.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.6s  欢喜有情赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C99-zh.md  (5 heading(s) translated this run)

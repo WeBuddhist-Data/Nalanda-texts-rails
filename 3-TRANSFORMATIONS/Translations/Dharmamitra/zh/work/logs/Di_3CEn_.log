@@ -1,0 +1,26 @@
+
+===== 2026-12-21T02:03:19 blocks
+source     : 1-SOURCES/Text/Di_3CEn_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 5 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 119 src, 1355 payload) … 4.1s  梵语云：瑜伽阿跋多罗（Yogāvatāra）；藏语云：入瑜伽。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1183 src, 2827 payload) … 6.4s  听闻广大诸论典，
+[3/5] ^1-9,^1-10,^1-11  (3 blk, 323 src, 2436 payload) … 5.5s  名为般若波罗蜜，
+[4/5] ^a-1  (1 blk, 57 src, 1821 payload) … 3.2s  陈那论师所造圆满。
+[5/5] ^a-2  (1 blk, 106 src, 1757 payload) … 4.6s  印度堪布达摩室利跋陀罗（Dharmaśrībhadra）与译师比丘仁钦桑波（Rinchen Zangpo
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEn_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEn_-zh.jsonl
+calls  5 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T02:03:43 --headings
+source     : 1-SOURCES/Text/Di_3CEn_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.6s  入瑜伽论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEn_-zh.md  (6 heading(s) translated this run)

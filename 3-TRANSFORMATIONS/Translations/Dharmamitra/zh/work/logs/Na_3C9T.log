@@ -1,0 +1,25 @@
+
+===== 2026-12-21T04:50:51 blocks
+source     : 1-SOURCES/Text/Na_3C9T.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 4 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 130 src, 1380 payload) … 4.9s  梵语云：Śrīmahākālasādhanaṁ；藏语云：吉祥大黑天修法。
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 688 src, 2376 payload) … 6.3s  依前文所说仪轨修习空性之境中，杂色莲花与日轮之上，由黑色“吽”（Hūṃ）字圆满显现至尊吉祥大黑天，一面二
+[3/4] ^2-1  (1 blk, 427 src, 2760 payload) … 9.0s  其真言如下：唵 玛哈嘎拉雅 沙萨诺帕嘎热雅 萨日雅穆希札 希玛夏纳 瓦斯纳 齐达雅 埃修 阿帕西玛 嘎洛
+[4/4] ^3-1,^3-2,^3-3,^3-4  (4 blk, 520 src, 3465 payload) … 5.3s  对此之运用如下：于吉祥草所制所诛之像上，如仪轨涂抹三辛、毒物与芥子油，以橛刺透使其沾满鲜血，若称其姓名而
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9T-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9T-zh.jsonl
+calls  4 planned for 10 blocks; 10 blocks translated
+
+===== 2026-12-21T04:51:17 --headings
+source     : 1-SOURCES/Text/Na_3C9T.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.3s  吉祥大黑天成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9T-zh.md  (5 heading(s) translated this run)

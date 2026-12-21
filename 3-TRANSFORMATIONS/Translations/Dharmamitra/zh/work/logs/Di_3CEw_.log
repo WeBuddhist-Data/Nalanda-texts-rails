@@ -1,0 +1,41 @@
+
+===== 2026-12-21T02:07:59 blocks
+source     : 1-SOURCES/Text/Di_3CEw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 51 total, 0 already in ledger, 51 to do
+batching   : 20 calls for 51 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2  (2 blk, 138 src, 1397 payload) … 6.3s  汉语音译为“因明入正理论”，藏语音译为“量论·入正理”。
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1176 src, 2859 payload) … 10.2s  能立与能破，
+[3/20] ^1-8,^1-9,^1-10,^1-11  (4 blk, 968 src, 3162 payload) … 7.2s  喻亦有二种：第一为同法喻，第二为异法喻。同法喻者，谓凡具有所立之义处，因即于此同品中随有；例如“见诸所作
+[4/20] ^2-1,^2-2,^2-3  (3 blk, 1139 src, 3673 payload) … 7.3s  虽欲立为所立，然由现量等所违害故，为似所立。即：现量相违、比量相违、自教相违、世间相违、自语相违、所立法
+[5/20] ^2-4  (1 blk, 191 src, 2987 payload) … 5.8s  如是所说种种，由其自相已显照故、无须成立故，以及虽能成立亦无果利故，是为所立之过失，故成似所立。似所立已
+[6/20] ^3-1,^3-2  (2 blk, 714 src, 3586 payload) … 5.0s  今当宣说似因。不成、不定以及相违，此等即是似因。
+[7/20] ^3-3,^3-4  (2 blk, 748 src, 3470 payload) … 4.4s  不定有六种：共、不共、同品一分转异品遍转、异品一分转同品遍转、俱品一分转以及相违决定。其中“共”者，例如
+[8/20] ^3-5,^3-6  (2 blk, 1008 src, 4282 payload) … 5.4s  同品一分转异品遍转者，例如立“声非勤勇无间所发，无常性故”。此中所立之法为非勤勇无间所发，其同品为闪电与
+[9/20] ^3-7,^3-8  (2 blk, 623 src, 3715 payload) … 5.0s  俱品一分转者，例如立“声是常，无质碍故”。此中为成立是常，其同品为虚空与极微等，彼“无质碍”之因于虚空等
+[10/20] ^3-9  (1 blk, 1276 src, 3948 payload) … 7.8s  相违有四种：法自相相违因、法差别相违因、有法自相相违因、有法差别相违因。此中，法自相相违因者，例如立“声
+[11/20] ^3-10  (1 blk, 30 src, 3224 payload) … 5.4s  似因已说讫。
+[12/20] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1076 src, 4573 payload) … 4.6s  今当说似喻。同法似喻亦有五种：能立法不成、所立法不成、俱不成、不合作、倒合。
+[13/20] ^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (7 blk, 1160 src, 3601 payload) … 7.9s  无配合者，谓于彼义绝无譬喻之结合，唯于瓶等显示能立与所立二法而已，例如于瓶说“所作性及无常性”。
+[14/20] ^4-13  (1 blk, 106 src, 1983 payload) … 3.8s  如是宗、因及喻等，皆是似能立，非真正能立。
+[15/20] ^5-1,^5-2,^5-3  (3 blk, 683 src, 2635 payload) … 6.0s  因此，当知自悟唯依现量与比量二种量。在此，所谓现量，即离分别且无错乱。谓于色等境，远离名言等分别，各各现
+[16/20] ^6-1,^6-2  (2 blk, 457 src, 2875 payload) … 4.5s  具分别之识亦是似现量。诸识所生瓶等之分别，即是似现量，以于彼识中境之自相不显现故。
+[17/20] ^7-1  (1 blk, 345 src, 2481 payload) … 4.1s  复次，若如实宣说立论者之过失，即是真正能破。谓能显明能立支分不具足、所立之过失、不成因、不定因、相违因，
+[18/20] ^8-1,^8-2,^8-3  (3 blk, 670 src, 3239 payload) … 5.1s  若不能显明能立之诸过失，或非过而说为过，即是似能破。谓于能立支分圆满说为不圆满，于所立无过说为有过，于能
+[19/20] ^a-1  (1 blk, 95 src, 2299 payload) … 5.8s  大阿阇梨陈那（Dignāga）所造《量论理门论》圆满讫。
+[20/20] ^a-2  (1 blk, 447 src, 2134 payload) … 5.0s  由汉地译师玄奘（thang saM tsang / Mokṣadeva）自梵文译出，其后汉地善知识辛江主
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEw_-zh.md  (51/51 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEw_-zh.jsonl
+calls  20 planned for 51 blocks; 51 blocks translated
+
+===== 2026-12-21T02:09:56 --headings
+source     : 1-SOURCES/Text/Di_3CEw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 3.5s  因明入正理论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEw_-zh.md  (13 heading(s) translated this run)

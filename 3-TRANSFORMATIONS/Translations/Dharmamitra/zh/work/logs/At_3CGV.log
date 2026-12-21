@@ -1,0 +1,36 @@
+
+===== 2026-12-21T00:25:59 blocks
+source     : 1-SOURCES/Text/At_3CGV.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 15 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2,^1-1  (3 blk, 927 src, 2224 payload) … 7.5s  梵语云：正法源流纯正，译师恩德宏深，于文义略为了知。Mahā-yakṣa-senāpati-nīlāmb
+[2/15] ^2-1  (1 blk, 527 src, 3150 payload) … 5.3s  为一切有情之利而发菩提心并获灌顶。于此宣说灌顶之义与加持之教授，令上师欢喜，入于自身之所趣法门，断除彼上
+[3/15] ^2-2  (1 blk, 1304 src, 4213 payload) … 8.8s  具足瑜伽。于此获得密咒传承之开许密咒，获得息灾等事业传承以行持诸事业之开许。以悲悯为缘，心念：“于现世亦
+[4/15] ^2-3  (1 blk, 1766 src, 4783 payload) … long block, 2 parts … 16.7s  应修福德次第，当复忆念慈、悲、喜、舍四无量心。随后以放光收摄为前导，修空性智慧资粮。为一切有情之利而愿证
+[5/15] ^2-4  (1 blk, 669 src, 4317 payload) … 9.8s  随后观修佛塔为空性，自其中生起金刚手。继而摄入智尊、迎请部主与灌顶等，当如前文自生起次第时所明示之仪轨而
+[6/15] ^2-5,^2-6  (2 blk, 1191 src, 3565 payload) … 8.9s  随后为念诵次第：观想自心月轮金刚杵上，有密咒之王旋绕。语念诵从右鼻孔流出，融入前方所住之持金刚尊身中。心
+[7/15] ^2-7  (1 blk, 1133 src, 4061 payload) … 9.0s  既先行近修已，梦境有三：初夜显现习气之相，半夜显现沉睡之相，黎明显现兆示之相，谓极明了也。上述诸相显现之
+[8/15] ^2-8,^2-9,^2-10,^2-11,^2-12  (5 blk, 1111 src, 4687 payload) … 7.4s  其后，行者居于西方，作意于西门而坐于门处。行沐浴清净，双手执持金刚杵与铃，将自身生起为持金刚，迎请智慧萨
+[9/15] ^2-13,^2-14,^2-15  (3 blk, 720 src, 3282 payload) … 7.9s  以无量光明充溢于前方所化之金刚持与自身体内，从毛孔中尽皆盈满而向外放射，触及诸龙众。彼等龙众之全身亦皆充
+[10/15] ^2-16  (1 blk, 1347 src, 3722 payload) … 10.4s  随后为诸事业次第：如回遮忘念等事，当知正如根本陀罗尼中他处所示。回遮龙魔之次第者：首先于所作四方坛城中央
+[11/15] ^2-17,^2-18  (2 blk, 1052 src, 4736 payload) … 6.7s  其后于第二座中，一切仪轨唯如前所示圆满备足，自身生起为持金刚；心间月轮上安住之金刚腹中有吽（hūṃ）字，
+[12/15] ^2-19,^2-20,^2-21  (3 blk, 1192 src, 4124 payload) … 13.6s  其后，若于此观修生起厌倦，则当思为智慧之体性而融入。此中教授谓：若于彼观修生厌，当思由吽（hūṃ）字化为
+[13/15] ^3-1  (1 blk, 326 src, 3329 payload) … 11.1s  结义之义：燃灯吉祥智（Atiśa）依于陀罗尼等续部，以及自上师所闻持金刚者之教授，造此金刚持金刚手之修法
+[14/15] ^a-1  (1 blk, 62 src, 2901 payload) … 10.8s  大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）所造圆满。
+[15/15] ^a-2  (1 blk, 368 src, 3104 payload) … 7.8s  天竺堪布D+hi paM ka ra shrI dz+nyA na与大校勘译师苾刍仁钦桑波（Rin ch
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGV-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGV-zh.jsonl
+calls  15 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-21T00:28:20 --headings
+source     : 1-SOURCES/Text/At_3CGV.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 7.2s  夜叉大将蓝衣金刚手成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGV-zh.md  (8 heading(s) translated this run)

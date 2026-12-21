@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:51:52 blocks
+source     : 1-SOURCES/Text/At_3CHj_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 8 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1  (1 blk, 47 src, 1125 payload) … 3.6s  顶礼吉祥金刚摧破尊！
+[2/8] ^1-1  (1 blk, 918 src, 2238 payload) … 6.3s  欲解脱龙等魅崇具三昧耶之修行者，当如前绘制坛城。以事业咒净治主尊宝瓶后，置于坛城中央。次以面团捏制八大龙
+[3/8] ^1-2,^1-3,^1-4,^1-5  (4 blk, 1006 src, 3785 payload) … 6.6s  次于坛城之诸方隅中，在洁净陶器或宝器之内，倾入红牛奶、蜂蜜、石蜜及红糖等诸甜味物，以及那伽蕊等种种龙药，
+[4/8] ^1-6,^1-7  (2 blk, 691 src, 3114 payload) … 4.9s  吽！为除诸恶剧毒疾，
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 1107 src, 3881 payload) … 5.9s  其后疗愈诸龙之仪轨为：
+[6/8] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1101 src, 2937 payload) … 7.0s  如是用药祛除身病之后，拔除龙毒及解脱龙祟之仪轨为：向镜坛城供奉药汁供品，以孔雀翎拂除毒素，并诵如下词句：
+[7/8] ^3-8,^3-9  (2 blk, 305 src, 2658 payload) … 4.9s  随后，将那坛城连同形像沉入大河之中，或埋藏于地宝之中。接着赐予长寿灌顶并祈祝吉祥。行沐浴，令其随愿念诵广
+[8/8] ^a-1  (1 blk, 39 src, 1954 payload) … 6.4s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHj_-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHj_-zh.jsonl
+calls  8 planned for 24 blocks; 24 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-1: 1→2
+
+===== 2026-12-21T00:52:38 --headings
+source     : 1-SOURCES/Text/At_3CHj_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 7.3s  解脱龙魔执蛇净除仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHj_-zh.md  (7 heading(s) translated this run)

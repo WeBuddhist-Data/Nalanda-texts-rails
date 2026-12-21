@@ -1,0 +1,46 @@
+
+===== 2026-12-21T04:56:10 blocks
+source     : 1-SOURCES/Text/Na_3C9i_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 94 total, 0 already in ledger, 94 to do
+batching   : 24 calls for 94 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 188 src, 1468 payload) … 3.6s  梵语云：Caṇḍavajrakrodhadevapañcanāmamandalavidhi；华言：五尊暴
+[2/24] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1098 src, 2885 payload) … 7.0s  暴怒瞋恚摧嗔毒，
+[3/24] ^1-5,^1-6,^1-7,^1-8,^1-9  (5 blk, 879 src, 3760 payload) … 8.8s  为愍诸弟子，
+[4/24] ^2-1,^2-2,^2-3  (3 blk, 900 src, 3024 payload) … 6.9s  次为瓶之预备法：
+[5/24] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1068 src, 3843 payload) … 6.1s  次为弟子预备法：
+[6/24] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11  (6 blk, 909 src, 3358 payload) … 5.0s  上师金刚阿阇梨，
+[7/24] ^3-12,^3-13,^3-14  (3 blk, 841 src, 2931 payload) … 5.5s  发胜菩提心者：
+[8/24] ^3-15,^3-16,^3-17,^3-18  (4 blk, 1151 src, 3833 payload) … 7.2s  次当授律仪：
+[9/24] ^3-19,^3-20,^3-21,^3-22  (4 blk, 779 src, 3274 payload) … 7.8s  以五供养善供已，
+[10/24] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1123 src, 3744 payload) … 7.4s  随后当施作弹线：
+[11/24] ^5-1,^5-2,^5-3,^5-4  (4 blk, 1187 src, 3653 payload) … 6.4s  四部暴烈为自身。
+[12/24] ^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (6 blk, 1082 src, 3798 payload) … 6.3s  如是生起三昧耶，
+[13/24] ^5-11,^5-12  (2 blk, 368 src, 2721 payload) … 5.4s  其后应当作答言：
+[14/24] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7  (7 blk, 974 src, 3520 payload) … 8.2s  律仪戒与摄善戒，
+[15/24] ^6-8,^6-9,^6-10,^6-11,^6-12,^6-13,^6-14  (7 blk, 1160 src, 3422 payload) … 7.5s  心间持金刚，
+[16/24] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 1073 src, 3118 payload) … 8.4s  示本尊面灌顶已：
+[17/24] ^7-6,^7-7,^7-8,^7-9  (4 blk, 1124 src, 3900 payload) … 9.7s  以不空成就佛（Don rnams grub pa）之放收，
+[18/24] ^7-10,^7-11  (2 blk, 548 src, 3461 payload) … 4.6s  其后授记灌顶者，
+[19/24] ^8-1,^8-2,^8-3,^8-4  (4 blk, 763 src, 3894 payload) … 4.5s  次授秘密灌顶者，
+[20/24] ^9-1,^9-2,^9-3,^9-4  (4 blk, 1009 src, 3331 payload) … 9.7s  尔后慧智之灌顶，
+[21/24] ^9-5,^9-6,^9-7  (3 blk, 696 src, 3325 payload) … 6.1s  于智慧母婆伽中，
+[22/24] ^10-1,^10-2,^10-3  (3 blk, 557 src, 3112 payload) … 5.3s  第四法性现观灌顶，
+[23/24] ^11-1,^11-2  (2 blk, 208 src, 2830 payload) … 3.5s  此后四种威仪中，
+[24/24] ^a-1  (1 blk, 108 src, 1907 payload) … 4.2s  圣者龙树所造《金刚忿怒暴恶五尊坛城仪轨》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9i_-zh.md  (94/94 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9i_-zh.jsonl
+calls  24 planned for 94 blocks; 94 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^3-16: 10→11, ^3-17: 6→7, ^3-21: 8→9, ^3-22: 6→7, ^6-1: 4→3, ^10-2: 4→3
+
+===== 2026-12-21T04:58:45 --headings
+source     : 1-SOURCES/Text/Na_3C9i_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 4.4s  金刚忿怒暴恶五尊坛城仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9i_-zh.md  (15 heading(s) translated this run)

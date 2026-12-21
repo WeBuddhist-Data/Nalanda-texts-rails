@@ -1,0 +1,47 @@
+
+===== 2026-12-21T05:46:42 blocks
+source     : 1-SOURCES/Text/Na_3CBY.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 169 total, 0 already in ledger, 169 to do
+batching   : 25 calls for 169 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/25] ^I-1,^I-2  (2 blk, 77 src, 1344 payload) … 3.3s  顶礼三界之上师！
+[2/25] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1104 src, 2723 payload) … 9.4s  所施造之根本藏，
+[3/25] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1116 src, 3488 payload) … 11.4s  于鬼宿（Puṣya）时采曼陀罗（dhatūra）之果，柳宿（Aśleṣā）时采其皮，轸宿（Hasta）时
+[4/25] ^1-13,^1-14,^1-15,^1-16,^1-17  (5 blk, 1043 src, 3049 payload) … 6.0s  干姜、毕拨、胡椒、无患子、姜黄、小檗、大青盐、山木苹果（bilva）、沉香根、海螺脐（śaṅkhanāb
+[5/25] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (7 blk, 1069 src, 3523 payload) … 9.6s  将鹡鸰肉与蜂蜜调合，行事之时涂抹于产门；男子若与任何女子行房，彼女亦将如初，且得生彼男子之子。
+[6/25] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (8 blk, 1098 src, 3211 payload) … 9.5s  将曼陀罗、菖蒲、木香、黄果茄（kaṇṭakārī）与天冬（śatāvarī）等分研和，以芝麻油熬炼成熟，
+[7/25] ^1-33,^1-34,^1-35,^1-36  (4 blk, 942 src, 3139 payload) … 7.0s  将补骨脂（bāgujika）果实的粉末与酪浆一同研磨并搓和，若与酪浆拌饭及一切酸物同食，能消除痔疮、象皮
+[8/25] ^1-37,^1-38,^1-39,^1-40,^1-41  (5 blk, 791 src, 3412 payload) … 6.8s  诃梨勒、落葵（zhu mkhan）、余甘子（lung thang）叶、曼陀罗（dha du ra）、石榴
+[9/25] ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47  (6 blk, 1144 src, 3178 payload) … 6.4s  namaś caṇḍavajrapāṇaye mahāyakṣasenāpataye / tadyath
+[10/25] ^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (8 blk, 1118 src, 3520 payload) … 7.0s  将梵杖（brahmadaṇḍī）、菖蒲与树叶同蜂蜜一起研磨，涂抹于阴茎后行房，女子便不再思慕其他男子。
+[11/25] ^1-56  (1 blk, 1033 src, 3206 payload) … 6.8s  mūlamayastu punarbhavayaḥ vivatikṣīraṇavapratyacurṇa
+[12/25] ^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65  (9 blk, 1144 src, 4641 payload) … 10.0s  南无拉怛纳怛啰夜雅（敬礼三宝）！敬礼暴恶金刚手大药叉大将！即说咒曰：唵　惹嚩啰揭哩拏　惹嚩啰揭哩拏（发热
+[13/25] ^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74,^1-75  (10 blk, 822 src, 2725 payload) … 7.2s  研磨 bhūmicampaka 之根后饮用，能除腹痛。
+[14/25] ^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (8 blk, 1142 src, 2994 payload) … 7.5s  若将 bhojanāñca ekabalāyādugdhena sahakāra、艾草根、droṇapu
+[15/25] ^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93  (10 blk, 856 src, 2868 payload) … 6.7s  taṃsthā kṛmyaḥ nāśayati. 若取 bhṛṅgarāja 根、aparājitā 根
+[16/25] ^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102,^1-103  (10 blk, 835 src, 2827 payload) … 7.0s  若于乌鸦未鸣之时，安详拔取未经洗涤的 navamālī 根，以七色线系于腰间，则能除疟疾。
+[17/25] ^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112,^1-113  (10 blk, 1034 src, 2934 payload) … 6.3s  若于鬼宿日拔取 aparājitā 根，涂油于棉布上并引其生烟。以此作为眼药，则一切众人皆生欢喜。
+[18/25] ^1-114,^1-115,^1-116,^1-117,^1-118,^1-119,^1-120,^1-121  (8 blk, 1116 src, 3207 payload) … 7.2s  armapabhuthunmosvanīṣṭaṃ / rañjatikāśakapālansanhaha
+[19/25] ^1-122,^1-123,^1-124,^1-125,^1-126,^1-127,^1-128,^1-129,^1-130,^1-131  (10 blk, 836 src, 2953 payload) … 6.7s  以 taṇḍulikā 之根，能除空行母等魅祟所执之心痛。
+[20/25] ^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138,^1-139,^1-140,^1-141  (10 blk, 1026 src, 2932 payload) … 9.6s  若将青莲华与无能胜（aparājitā）之根调入涂齿药中施用，为作怀服之最胜者。
+[21/25] ^1-142,^1-143,^1-144,^1-145,^1-146,^1-147,^1-148,^1-149,^1-150,^1-151  (10 blk, 1063 src, 3219 payload) … 6.7s  将 kokilākṣa 之根、guḍūcī、杖青莲、suvarce-phalikā 之种子与 bṛhat
+[22/25] ^1-152,^1-153,^1-154,^1-155,^1-156,^1-157  (6 blk, 1176 src, 3375 payload) … 7.4s  将黑芝麻、余甘子与 bhṛṅgarāja 等分，配酥油一同服食，能除白发、目翳与水肿（黄疸）。
+[23/25] ^1-158,^1-159,^1-160,^1-161,^1-162,^1-163,^1-164  (7 blk, 777 src, 3290 payload) … 6.4s  吉祥圣者龙树（Klu sgrub）亲造《圣根本藏大药次第》圆满。
+[24/25] ^1-165,^1-166  (2 blk, 621 src, 2734 payload) … 5.4s  uddhata-galitaṃ vanāni sikta-mṛttikāṃ gṛhya … caturd
+[25/25] ^a-1  (1 blk, 84 src, 2447 payload) … 4.8s  由夏鲁译师比丘Chokyong Zangpo（Chos skyong bzang po）依梵本尽其所能理
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBY-zh.md  (169/169 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBY-zh.jsonl
+calls  25 planned for 169 blocks; 169 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4
+
+===== 2026-12-21T05:49:44 --headings
+source     : 1-SOURCES/Text/Na_3CBY.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 2.8s  圣龙树亲造甚深窍诀
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBY-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,27 @@
+
+===== 2026-12-21T01:45:34 blocks
+source     : 1-SOURCES/Text/Dh_3CF9.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 6 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 135 src, 1388 payload) … 2.9s  梵语云：Sambandha-parīkṣā-prakaraṇa，藏语云：观关系品（《观关系论》）。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1188 src, 2885 payload) … 8.8s  若谓关系唯依他，
+[3/6] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (8 blk, 1079 src, 3114 payload) … 7.4s  若谓住二即关系，
+[4/6] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 747 src, 2781 payload) … 5.4s  纵由具和合，
+[5/6] ^a-1  (1 blk, 58 src, 1785 payload) … 3.0s  大智者法称论师所造圆满。
+[6/6] ^a-2  (1 blk, 145 src, 1791 payload) … 3.7s  印度堪布Jñānagarbha与译师班第Nam mkha'翻译，后由班智达Subhūtiśānti与译师
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF9-zh.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CF9-zh.jsonl
+calls  6 planned for 29 blocks; 29 blocks translated
+
+===== 2026-12-21T01:46:05 --headings
+source     : 1-SOURCES/Text/Dh_3CF9.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.3s  观系属论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF9-zh.md  (6 heading(s) translated this run)

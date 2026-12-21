@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:28:28 blocks
+source     : 1-SOURCES/Text/At_3CGc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 9 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 159 src, 1394 payload) … 4.9s  梵语云：为自在摄受所欲成就而供奉天神提婆布札迦摩（Devapūjākrama）；藏语云：供奉本尊次第。
+[2/9] ^1-1  (1 blk, 317 src, 1824 payload) … 3.8s  欲积聚福德资粮者，首先开示供奉本尊之必要：初发业瑜伽士若能现前令本尊欢喜，以欢喜之力为自在摄受所期求之成
+[3/9] ^2-1  (1 blk, 331 src, 2328 payload) … 8.8s  第二，开示加持与陈设供品：了知年月日时之加持，以及语息不迁变之时刻；以物、咒、印、定、音五者加持外五供养
+[4/9] ^3-1  (1 blk, 553 src, 2805 payload) … 5.9s  第三，开示供养之境：先生起通达胜义谛之慧，并先前导以对远离戏论之义极生胜解之心，此亦通于自他二者。云何行
+[5/9] ^3-2  (1 blk, 672 src, 3616 payload) … 5.6s  观想为法基（法源），色白，底细口阔，呈三角形之相。次由三摩地萨埵，于法基之中断落“赫利”（hrīḥ）字，
+[6/9] ^4-1  (1 blk, 247 src, 3660 payload) … 7.4s  第四，开示如何供养：自身此异熟之身如影般分出于旁，亦化为本尊；由此分出后，从其心间化现诸多供养天女，化现
+[7/9] ^5-1  (1 blk, 681 src, 3986 payload) … 6.0s  第五，开示本尊作利生事业：坛城众会连同上师皆大欢喜，放射光明遍照一切有情之众，以悦意欲妙之大欢喜广行施予
+[8/9] ^5-2  (1 blk, 723 src, 4168 payload) … 6.8s  随后，为清净本尊之曼荼罗物以及大坛城本尊圣众本性智慧所化诸众之二取故，诵金刚语于自身作灌顶，并诵吉祥偈化
+[9/9] ^6-1,^6-2  (2 blk, 292 src, 3962 payload) … 3.7s  第六，开示供养之功德利益：如己所愿，于此生中亦示现成就细微悉地之处；转生之后，得获如愿之极乐世界等净土自
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGc_-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGc_-zh.jsonl
+calls  9 planned for 11 blocks; 11 blocks translated
+
+===== 2026-12-21T00:29:21 --headings
+source     : 1-SOURCES/Text/At_3CGc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 10.3s  供神次第
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGc_-zh.md  (8 heading(s) translated this run)

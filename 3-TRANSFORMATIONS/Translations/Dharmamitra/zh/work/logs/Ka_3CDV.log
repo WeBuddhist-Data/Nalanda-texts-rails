@@ -1,0 +1,31 @@
+
+===== 2026-12-21T04:43:39 blocks
+source     : 1-SOURCES/Text/Ka_3CDV.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 29 total, 0 already in ledger, 29 to do
+batching   : 10 calls for 29 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 276 src, 1353 payload) … 3.7s  名为洛萨梵音（Lho za Tshangs dbyangs）的弟子散花供养、奉上茶饮并致以崇敬之后，启请
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1090 src, 2933 payload) … 7.1s  自无始旷劫计数以来，
+[3/10] ^1-8,^1-9  (2 blk, 291 src, 2512 payload) … 3.6s  出胎之时犹如穿过狭孔，
+[4/10] ^2-1,^2-2  (2 blk, 418 src, 2605 payload) … 4.9s  此蕴定当为衰老所侵，
+[5/10] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 778 src, 3072 payload) … 5.4s  此蕴定当为疾患所侵，
+[6/10] ^4-1,^4-2,^4-3  (3 blk, 759 src, 2881 payload) … 5.8s  求不得苦者，
+[7/10] ^5-1  (1 blk, 302 src, 2659 payload) … 3.7s  守护已有而力不能及之大苦者：
+[8/10] ^6-1  (1 blk, 203 src, 2614 payload) … 3.5s  忧惧遭遇仇敌之苦者：
+[9/10] ^7-1,^7-2  (2 blk, 527 src, 3014 payload) … 4.7s  忧惧与挚爱亲友别离之苦者：
+[10/10] ^8-1,^8-2,^8-3,^8-4,^8-5  (5 blk, 950 src, 3485 payload) … 20.6s  此八苦者即取蕴，成办五蕴本为五毒。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDV-zh.md  (29/29 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ka_3CDV-zh.jsonl
+calls  10 planned for 29 blocks; 29 blocks translated
+
+===== 2026-12-21T04:44:42 --headings
+source     : 1-SOURCES/Text/Ka_3CDV.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 3.7s  向洛萨摩梵音示痛苦差别
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDV-zh.md  (10 heading(s) translated this run)

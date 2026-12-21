@@ -1,0 +1,37 @@
+
+===== 2026-12-21T00:33:18 blocks
+source     : 1-SOURCES/Text/At_3CH0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 5 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 124 src, 1357 payload) … 8.5s  梵语云：Saṃgraha-garbha-nāma，藏语云：摄藏。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1034 src, 2679 payload) … 6.7s  三界苦海之
+[3/5] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 754 src, 3096 payload) … 11.7s  三身生起之相者：
+[4/5] ^a-1  (1 blk, 62 src, 2003 payload) … 4.3s  大阿阇梨吉祥燃灯智（Dpal mar me mdzad ye shes）所造圆满。
+[5/5] ^a-2  (1 blk, 96 src, 1757 payload) … 10.5s  即由该班智达与译师比丘Tshul khrims 'byung gnas（ཚུལ་ཁྲིམས་འབྱུང་
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH0-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH0-zh.jsonl
+calls  5 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T00:34:00 --headings
+source     : 1-SOURCES/Text/At_3CH0.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.3s  摄要
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH0-zh.md  (6 heading(s) translated this run)
+===== 2026-12-21T08:51:22 no-tibetan rescue a-2
+source     : 1-SOURCES/Text/At_3CH0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 15 already in ledger, 1 to do
+batching   : 1 calls for 1 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^a-2  (1 blk, 96 src, 1966 payload) … 4.4s  即由该班智达与译师比丘Tshul khrims 'byung gnas翻译、校订并决择。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH0-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH0-zh.jsonl
+calls  1 planned for 1 blocks; 1 blocks translated

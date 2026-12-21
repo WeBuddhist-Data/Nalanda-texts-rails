@@ -1,0 +1,35 @@
+
+===== 2026-12-21T05:36:04 blocks
+source     : 1-SOURCES/Text/Na_3CBJ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 44 total, 0 already in ledger, 44 to do
+batching   : 12 calls for 44 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 114 src, 1349 payload) … 12.0s  梵语云：Jīvasūtra，藏语云：《养生经》（或《寿命名医经》）。第一卷。
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1098 src, 2741 payload) … 8.8s  稽首顶礼医中之胜尊、除灭烦恼病苦者！
+[3/12] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1098 src, 3170 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.1s  既说身域与时已，略示六味之差别：
+[4/12] ^1-14  (1 blk, 166 src, 2139 payload) … 4.5s  风胆与涎三者同，皆因自性而自生；
+[5/12] ^2-1,^2-2,^2-3  (3 blk, 1094 src, 3276 payload) … 7.6s  是故宜与不宜等，今于此中如理说：
+[6/12] ^2-4,^2-5  (2 blk, 789 src, 3788 payload) … 6.0s  夏后二月积胆而发风，
+[7/12] ^2-6,^2-7,^2-8  (3 blk, 1054 src, 4144 payload) … 6.3s  此季之水无毒清净，以之沐浴及饮用皆有益；
+[8/12] ^2-9,^2-10,^2-11,^2-12  (4 blk, 1140 src, 4131 payload) … 8.0s  纵然如是，亦当随顺身之体质与诸病而行；
+[9/12] ^2-13,^2-14,^2-15,^2-16,^2-17  (5 blk, 1037 src, 3950 payload) … 6.1s  于天色朦胧、日正中天与夕阳落照时，
+[10/12] ^2-18,^2-19,^2-20,^2-21  (4 blk, 1061 src, 3494 payload) … 9.0s  常洁净身体，佩带药、明咒与宝物；
+[11/12] ^2-22,^2-23,^2-24,^2-25  (4 blk, 997 src, 3715 payload) … 6.5s  果品与杂菜过量则发病，遭霜冻者有害；
+[12/12] ^2-26,^2-27,^2-28  (3 blk, 1168 src, 3835 payload) … 7.8s  饮热乳后饮冷水及食黑豆有害；
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBJ-zh.md  (44/44 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBJ-zh.jsonl
+calls  12 planned for 44 blocks; 44 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^2-4: 12→17, ^2-27: 5→9
+
+===== 2026-12-21T05:39:07 --headings
+source     : 1-SOURCES/Text/Na_3CBJ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 3.9s  药养经
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBJ-zh.md  (4 heading(s) translated this run)

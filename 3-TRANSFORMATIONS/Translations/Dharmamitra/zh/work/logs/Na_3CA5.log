@@ -1,0 +1,30 @@
+
+===== 2026-12-21T05:07:29 blocks
+source     : 1-SOURCES/Text/Na_3CA5.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 8 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 155 src, 1406 payload) … 3.0s  梵语云：曼殊室利金刚增慧（Mañjuśrī-vajra-prajñā-vardhana-nāma）；藏语
+[2/8] ^1-1  (1 blk, 418 src, 1950 payload) … 8.2s  欲增慧者，当于寂静悦意之净室中，洒以香水，作一肘量之曼荼罗。于其中央作黄色八瓣莲花，花心为白色。于其上方
+[3/8] ^1-2  (1 blk, 872 src, 3020 payload) … 8.7s  随后，诵“嗡娑跋嚩秫驮萨嚩达摩娑跋嚩秫度憾”（oṃ svabhāvaśuddhāḥ sarvadharm
+[4/8] ^1-3  (1 blk, 470 src, 3631 payload) … 6.0s  随后行诵咒：那谟曼殊室利嚩拟说哩牟ṃ，嚩拟说哩呼ḥ，邬波提舍钵啰谟陀多驮嚩尼纥哩ḥ娑嚩贺（namo ma
+[5/8] ^2-1  (1 blk, 360 src, 3564 payload) … 5.6s  此法之功德利益如下：若修持一日，则能一日受持千颂；若修持二日，则能通达一切论典；若修持三日，则能忆念宿命
+[6/8] ^3-1  (1 blk, 31 src, 3778 payload) … 7.8s  修持之期当量以七日行之。
+[7/8] ^4-1,^4-2,^4-3  (3 blk, 618 src, 3421 payload) … 10.4s  其相即现光明与音声等。至第八日，将坛城之本尊融入自身与药丸，修持者服食彼丸，则智慧与妙吉祥平等。
+[8/8] ^a-1  (1 blk, 111 src, 2279 payload) … 3.3s  由导师龙树足所造之不共《文殊金刚增长智慧》圆满终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA5-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA5-zh.jsonl
+calls  8 planned for 11 blocks; 11 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^4-2: 1→7
+
+===== 2026-12-21T05:08:22 --headings
+source     : 1-SOURCES/Text/Na_3CA5.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.2s  文殊金刚增长智慧法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA5-zh.md  (8 heading(s) translated this run)

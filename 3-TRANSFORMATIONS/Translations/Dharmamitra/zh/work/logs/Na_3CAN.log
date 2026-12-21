@@ -1,0 +1,30 @@
+
+===== 2026-12-21T05:12:33 blocks
+source     : 1-SOURCES/Text/Na_3CAN.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 36 total, 0 already in ledger, 36 to do
+batching   : 8 calls for 36 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 119 src, 1376 payload) … 4.9s  梵语云：Vajratārāsādhanam（金刚度母成就法）；藏语云：金刚度母成就法。
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1155 src, 2830 payload) … 6.3s  依护摩之业轨，
+[3/8] ^1-6,^1-7,^1-8  (3 blk, 390 src, 2915 payload) … 7.3s  南方熏香度母尊，
+[4/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1087 src, 3157 payload) … 9.6s  依于钩等之分别，
+[5/8] ^2-11,^2-12,^2-13,^2-14,^2-15  (5 blk, 998 src, 2902 payload) … 9.8s  速疾观想金刚帐，
+[6/8] ^2-16,^2-17,^2-18  (3 blk, 1126 src, 3498 payload) … 8.2s  复次又有相应修法，咒曰：唵 达咧 都达咧 都咧 阿目迦 阿毗驮曩 娑哇萨他那 爹 阿嘎尔沙雅 玛曼底给 
+[7/8] ^2-19,^2-20,^2-21  (3 blk, 1009 src, 4068 payload) … 6.2s  复次又有相应修法：诵度母陀罗尼一百遍，将双头蛇首煅烧成灰，以红牛乳之酥油与牛角花绵作灯芯，点燃后取烟墨制
+[8/8] ^2-22,^2-23,^2-24,^2-25,^2-26  (5 blk, 969 src, 3863 payload) … 6.9s  复次又有相应修法：以大脂涂抹自身，具足观想而诵度母陀罗尼一万遍。诵毕，以娑罗米饭搓擦身体收集垢秽，施与何
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAN-zh.md  (36/36 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAN-zh.jsonl
+calls  8 planned for 36 blocks; 36 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 1→2
+
+===== 2026-12-21T05:13:32 --headings
+source     : 1-SOURCES/Text/Na_3CAN.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 4.3s  金刚度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAN-zh.md  (4 heading(s) translated this run)

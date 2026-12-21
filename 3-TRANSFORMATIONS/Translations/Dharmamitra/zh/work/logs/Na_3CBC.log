@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:30:23 blocks
+source     : 1-SOURCES/Text/Na_3CBC.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 4 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^1-1,^1-2  (2 blk, 380 src, 1616 payload) … 5.2s  祈请阿阇梨存念！我某甲从今日起，乃至证得菩提藏之间，皈依二足中尊、一切智、一切见的佛薄伽梵。同样，皈依离
+[2/4] ^2-1,^2-2  (2 blk, 752 src, 2701 payload) … 5.4s  祈请阿阇梨存念！我某甲从今日起，乃至明日日出之间，悉皆远离杀害一切生命、强夺一切他人财物、非梵行、妄语、
+[3/4] ^3-1  (1 blk, 346 src, 2708 payload) … 4.4s  祈请阿阇梨存念！我某甲从今日起，乃至坐于菩提道场之间，断除杀生，远离杀生。如是，远离不与取、欲邪行、妄语
+[4/4] ^a-1  (1 blk, 126 src, 2832 payload) … 3.3s  如是乃至再三。以上《十学处仪轨》，为龙树亲口宣说，泽当译师童足（Rtse thang Lo tsā ba
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBC-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBC-zh.jsonl
+calls  4 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-21T05:30:41 --headings
+source     : 1-SOURCES/Text/Na_3CBC.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.9s  十学处仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBC-zh.md  (6 heading(s) translated this run)

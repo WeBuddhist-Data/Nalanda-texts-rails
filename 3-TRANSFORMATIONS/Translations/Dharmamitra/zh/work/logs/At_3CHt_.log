@@ -1,0 +1,25 @@
+
+===== 2026-12-21T01:10:23 blocks
+source     : 1-SOURCES/Text/At_3CHt_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 4 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 145 src, 1393 payload) … 3.3s  梵语云：Vajracarcikāsādhanam-nāma，藏语云：金刚妙喜母成就法。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1051 src, 2745 payload) … 12.8s  顶礼具足智慧铠甲之方便王，
+[3/4] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1000 src, 3404 payload) … 8.5s  自身心间种子圆满具，
+[4/4] ^a-1  (1 blk, 160 src, 2227 payload) … 4.6s  《金刚心母大乐成就法》，大善巧师阿底峡（Atiśa）所造圆满。瑜伽士般若吉祥智称（Prajñāśrījñ
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHt_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHt_-zh.jsonl
+calls  4 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T01:10:52 --headings
+source     : 1-SOURCES/Text/At_3CHt_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.0s  金刚心母极乐成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHt_-zh.md  (5 heading(s) translated this run)

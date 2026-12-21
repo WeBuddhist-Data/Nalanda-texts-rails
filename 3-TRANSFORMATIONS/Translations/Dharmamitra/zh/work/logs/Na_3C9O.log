@@ -1,0 +1,28 @@
+
+===== 2026-12-21T04:49:12 blocks
+source     : 1-SOURCES/Text/Na_3C9O.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 7 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 46 src, 1139 payload) … 3.6s  顶礼至尊圣度母！
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1096 src, 2622 payload) … 7.5s  以度母羯磨之加行，
+[3/7] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 738 src, 3232 payload) … 7.6s  随后观想轮宝者：
+[4/7] ^2-1  (1 blk, 225 src, 2162 payload) … 3.1s  以度母事业之加行，
+[5/7] ^3-1,^3-2  (2 blk, 322 src, 2557 payload) … 5.9s  以度母之三摩地，
+[6/7] ^4-1,^4-2  (2 blk, 248 src, 2575 payload) … 4.8s  复次应作之加行，
+[7/7] ^a-1  (1 blk, 49 src, 1973 payload) … 5.4s  阿阇梨圣龙树造讫。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9O-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9O-zh.jsonl
+calls  7 planned for 18 blocks; 18 blocks translated
+
+===== 2026-12-21T04:49:50 --headings
+source     : 1-SOURCES/Text/Na_3C9O.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.4s  圣救度母总现观成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9O-zh.md  (8 heading(s) translated this run)

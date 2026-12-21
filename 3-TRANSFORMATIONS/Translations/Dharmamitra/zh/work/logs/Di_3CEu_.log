@@ -1,0 +1,28 @@
+
+===== 2026-12-21T02:05:09 blocks
+source     : 1-SOURCES/Text/Di_3CEu_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 36 total, 0 already in ledger, 36 to do
+batching   : 7 calls for 36 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 81 src, 1120 payload) … 4.0s  梵语云：Trikāla-parīkṣā-nāma；藏语云：Dus gsum brtag pa zhes 
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1181 src, 2749 payload) … 6.2s  初时为有及从此有，
+[3/7] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 1174 src, 3197 payload) … 6.3s  无事实无随显故，
+[4/7] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (9 blk, 1096 src, 3097 payload) … 8.7s  杂相亦非有，
+[5/7] ^1-30,^1-31,^1-32,^1-33  (4 blk, 381 src, 2331 payload) … 6.1s  故依功能相，
+[6/7] ^a-1  (1 blk, 54 src, 1739 payload) … 2.8s  大阿阇梨陈那（Dignāga）造毕。
+[7/7] ^a-2  (1 blk, 101 src, 1714 payload) … 4.0s  大班智达寂矿护（Śāntākaragupta）亲随与译师比丘Tsultrim Gyaltsen（tshu
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEu_-zh.md  (36/36 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEu_-zh.jsonl
+calls  7 planned for 36 blocks; 36 blocks translated
+
+===== 2026-12-21T02:05:47 --headings
+source     : 1-SOURCES/Text/Di_3CEu_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.0s  观三世论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEu_-zh.md  (6 heading(s) translated this run)

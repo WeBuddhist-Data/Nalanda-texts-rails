@@ -1,0 +1,41 @@
+
+===== 2026-12-21T05:48:58 blocks
+source     : 1-SOURCES/Text/Sh_3CCp_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 69 total, 0 already in ledger, 69 to do
+batching   : 19 calls for 69 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/19] ^I-1,^I-2  (2 blk, 85 src, 1333 payload) … 5.9s  梵语云：格巴里（Kapali）；藏语云：
+[2/19] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1147 src, 2759 payload) … 8.3s  无边北方波利刹之境，
+[3/19] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1191 src, 4199 payload) … 9.7s  阿！达！达！嗟，问卜者谛听！汝之此事，犹如狮子降伏怨敌，当如八足兽（Śarabha）般行事。若能如此，则
+[4/19] ^1-9,^1-10,^1-11  (3 blk, 934 src, 3642 payload) … 6.4s  阿！巴！雅！问卜者谛听！所求之事极甚艰难。汝与眷属相争论，即便如此，汝岂未省察乎？友亦化作怨敌，耗损财物
+[5/19] ^1-12,^1-13,^1-14  (3 blk, 891 src, 3691 payload) … 6.7s  汝诸事悉已落于迁延拖沓。莫依傍他人之言而过怀希冀，当守自之分寸，于险阻难行之处自护甚为紧要。轮回之中善恶
+[6/19] ^1-15,^1-16,^1-17,^1-18  (4 blk, 1079 src, 3837 payload) … 6.8s  心之所思之事，无论成与不成，且当笃守此计议。往昔既已圆满具足，往后亦必吉祥善妙，具足士夫作用，心愿必当成
+[7/19] ^1-19,^1-20,^1-21  (3 blk, 973 src, 3406 payload) … 6.9s  瓦！瓦！瓦！问卜者当铭记于心！所求之事悉如所愿而得成就，当心满意足。身体安康，见者皆悦。天神加持亦降临于
+[8/19] ^1-22,^1-23,^1-24,^1-25  (4 blk, 1155 src, 4005 payload) … 7.3s  外境亦稍有仇敌作障之象。是故当将自身观为本尊身相，如是行之，则自身无敌而所愿成就，诸仇敌亦渐趋衰败。以此
+[9/19] ^1-26,^1-27,^1-28,^1-29  (4 blk, 1078 src, 3881 payload) … 10.2s  所求之事乃起于行往之念，前往彼处即可无碍相遇。纵有微恙小疾，其事亦必善妙圆满。此事实情自某位士夫之言语即
+[10/19] ^1-30,^1-31,^1-32,^1-33  (4 blk, 988 src, 3569 payload) … 7.2s  此事极难，若无大精进则不能成办。犹如欲以泅泳渡越汪洋之人，纵能成就，亦生大苦，如此而行实为烦恼之因。
+[11/19] ^1-34,^1-35,^1-36,^1-37  (4 blk, 986 src, 3579 payload) … 5.8s  此事善得成办。当祈祷本尊，犹如随顺时节而渐趋圆满之满月，汝之圆满福德亦将增长，功德具足炽盛，战胜一切仇敌
+[12/19] ^1-38,^1-39,^1-40,^1-41  (4 blk, 1099 src, 3658 payload) … 11.8s  此事极难。若如明行其事旋即遁入暗中之人，则其形质全无，事之根本唯是痛苦。纵令长久期盼，此事亦难以顺利成办
+[13/19] ^1-42,^1-43,^1-44,^1-45,^1-46  (5 blk, 1163 src, 3863 payload) … 12.4s  雅！瓦！雅！问卜者谛听！汝虽欣喜于此事，然对汝并无善果，亦非合乎来世正道之规矩。纵有能极力摧灭阻碍之人出
+[14/19] ^1-47,^1-48,^1-49,^1-50  (4 blk, 995 src, 3560 payload) … 11.4s  此所行之事，譬如时而降雨，时而日出，亦如或寒或暖，皆是令人生起忧厌之事。于此将生诸多苦难，故于此二者之事
+[15/19] ^1-51,^1-52,^1-53,^1-54,^1-55  (5 blk, 1097 src, 3698 payload) … 8.5s  达！雅！雅！问卜者谛听！此事宛如铁石般坚硬顽劣，切莫劳作营求，不合汝心意之事终不可成。心怀极大忧恼，受制
+[16/19] ^1-56,^1-57,^1-58,^1-59,^1-60  (5 blk, 975 src, 3518 payload) … 8.4s  达！阿！雅！当铭记于心！问卜者，此事众人皆抱有信心，汝当与自心商榷而行之。若能如是，一切事皆得成办！
+[17/19] ^1-61,^1-62,^1-63,^1-64  (4 blk, 1183 src, 3549 payload) … 7.4s  此事将速得果报，汝见之即生欢喜，宛如所愿皆足。为令此事成办，且听此言：必获殊胜善利！对此汝当自心坚稳，如
+[18/19] ^1-65,^1-66  (2 blk, 215 src, 2955 payload) … 5.6s  此吉祥寂天（Śāntideva）所说之占卜法圆满毕。
+[19/19] ^a-1  (1 blk, 74 src, 2125 payload) … 2.8s  上座吉祥日幢吉祥贤（Nyima Gyaltsen Palzangpo）翻译、校订并终审定稿。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCp_-zh.md  (69/69 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCp_-zh.jsonl
+calls  19 planned for 69 blocks; 69 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4
+
+===== 2026-12-21T05:51:27 --headings
+source     : 1-SOURCES/Text/Sh_3CCp_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.9s  妙音占算论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCp_-zh.md  (5 heading(s) translated this run)

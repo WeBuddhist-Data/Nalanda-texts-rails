@@ -1,0 +1,29 @@
+
+===== 2026-12-21T06:05:41 blocks
+source     : 1-SOURCES/Text/Sh_3CCy_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 7 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 184 src, 1463 payload) … 7.2s  梵语云：赫瓦吉若德拔瓦·咕噜咕咧雅·般杂·摩诃波代夏（Hevajrodbhava-kurukullāyā
+[2/7] ^1-1,^1-2  (2 blk, 655 src, 2485 payload) … 5.4s  心间中央由胜命风劝请，入于胜中脉内而上行，
+[3/7] ^2-1,^2-2  (2 blk, 286 src, 2779 payload) … 3.7s  如前自箭中出已，入于所修莲花之左方，
+[4/7] ^3-1,^3-2  (2 blk, 291 src, 2280 payload) … 4.3s  明见蛇所啮者心间月轮中安住，
+[5/7] ^4-1,^4-2  (2 blk, 146 src, 2138 payload) … 3.4s  具足坚定明灯相，
+[6/7] ^5-1,^5-2,^5-3  (3 blk, 592 src, 2409 payload) … 4.7s  明现风坛而住铁钩穿刺心，
+[7/7] ^a-1  (1 blk, 586 src, 2712 payload) … 6.5s  阿阇梨Śāntirakṣita所造《源自喜金刚之咕噜咕咧五大要诀》圆满。班智达达那尸罗（Dānaśīla
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCy_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCy_-zh.jsonl
+calls  7 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^a-1: 1→3
+
+===== 2026-12-21T06:06:17 --headings
+source     : 1-SOURCES/Text/Sh_3CCy_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 3.8s  喜金刚所出作明佛母五大教授
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCy_-zh.md  (9 heading(s) translated this run)

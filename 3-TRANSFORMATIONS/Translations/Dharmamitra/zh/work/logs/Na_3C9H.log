@@ -1,0 +1,25 @@
+
+===== 2026-12-21T04:48:20 blocks
+source     : 1-SOURCES/Text/Na_3C9H.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 149 src, 1410 payload) … 6.4s  梵语云：Aṣṭamahāsthānacaityastotra，藏语云：八大胜地佛塔赞。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1155 src, 2864 payload) … 6.7s  最初发起殊胜菩提心，
+[3/4] ^1-8,^1-9  (2 blk, 199 src, 2381 payload) … 3.7s  为调伏有情了知无常之意趣，
+[4/4] ^a-1  (1 blk, 51 src, 1892 payload) … 3.4s  大阿阇梨龙树所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9H-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9H-zh.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T04:48:40 --headings
+source     : 1-SOURCES/Text/Na_3C9H.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.0s  又八大圣地佛塔赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9H-zh.md  (5 heading(s) translated this run)

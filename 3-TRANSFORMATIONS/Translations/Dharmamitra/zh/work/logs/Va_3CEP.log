@@ -1,0 +1,43 @@
+
+===== 2026-12-21T06:44:34 blocks
+source     : 1-SOURCES/Text/Va_3CEP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 156 total, 0 already in ledger, 156 to do
+batching   : 22 calls for 156 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1,^I-2  (2 blk, 123 src, 1381 payload) … 4.9s  梵语云：Pañcaskandhaprakaraṇa，藏语云：五蕴论。
+[2/22] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 840 src, 2515 payload) … 4.8s  五蕴者，即色蕴、受蕴、想蕴、行蕴和识蕴。
+[3/22] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 1081 src, 3054 payload) … 8.9s  何为鼻根？即以香为境之净色。
+[4/22] ^1-21,^1-22,^1-23,^1-24,^1-25  (5 blk, 1139 src, 3424 payload) … 8.1s  何为想？即于境取相。彼复有三种，谓小、大与无量。
+[5/22] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (10 blk, 837 src, 3493 payload) … 5.5s  五者为别境，十一者为善，六者为烦恼，余者为随烦恼，四者亦通于余。
+[6/22] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (10 blk, 988 src, 2928 payload) … 5.5s  何为惭？谓依于自或法，羞耻诸罪过。
+[7/22] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55  (10 blk, 1055 src, 3200 payload) … 5.6s  何为贪？谓于五取蕴深生耽着、极度贪恋。
+[8/22] ^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63  (8 blk, 1165 src, 3144 payload) … 8.0s  何为无明？谓于业果、真谛与诸宝不了知。此复分为俱生与分别。
+[9/22] ^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73  (10 blk, 684 src, 2859 payload) … 4.1s  何为疑？谓于谛等犹豫不决。
+[10/22] ^1-74,^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (10 blk, 797 src, 2633 payload) … 10.4s  何为憍？谓贪著自之圆满，其极度欣悦执取于心。
+[11/22] ^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92  (9 blk, 1086 src, 3035 payload) … 6.7s  何为散乱？谓由贪、嗔、痴之一分，心于五妙欲境流散。
+[12/22] ^1-93,^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102  (10 blk, 1184 src, 3434 payload) … 5.6s  何为无想定？谓已离遍净天之贪、未离上地之贪，由作意出离想为先，而灭除不恒行心及心所有法。
+[13/22] ^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109  (7 blk, 1146 src, 2959 payload) … 6.7s  何为句身？谓诸法差别之增语。
+[14/22] ^1-110,^1-111  (2 blk, 444 src, 2984 payload) … 5.2s  若据真实，意乃缘阿赖耶识，恒常与我痴、我见、我慢、我爱等相应之识，同类相续而转，除阿罗汉、圣道及灭尽定之
+[15/22] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1164 src, 3918 payload) … 5.5s  十二处者，谓眼处、色处、耳处、声处、鼻处、香处、舌处、味处、身处、触处、意处及法处。
+[16/22] ^2-11  (1 blk, 71 src, 1869 payload) … 4.6s  何故名为处？以是识生之门故。
+[17/22] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1129 src, 3042 payload) … 5.6s  十八界即：眼界、色界、眼识界；耳界、声界、耳识界；鼻界、香界、鼻识界；舌界、味界、舌识界；身界、触界、身
+[18/22] ^3-5,^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (10 blk, 741 src, 3192 payload) … 7.6s  何故说蕴等？谓如其次第，为对治三类我执故。三类我执者，即执为一体、执为受者、执为作者。
+[19/22] ^3-15,^3-16,^3-17,^3-18,^3-19,^3-20,^3-21,^3-22,^3-23,^3-24  (10 blk, 835 src, 2684 payload) … 4.4s  几系属于色界？谓十四界，除香、味、鼻识及舌识界。
+[20/22] ^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (6 blk, 516 src, 2383 payload) … 5.5s  几有分别？谓意界、意识界及法界之一分。
+[21/22] ^a-1  (1 blk, 70 src, 1768 payload) … 3.2s  世亲论师所造《大乘五蕴论》终。
+[22/22] ^a-2  (1 blk, 152 src, 1880 payload) … 4.9s  印度堪布Jinamitra、Śīlendrabodhi、Dānaśīla与总校译师比丘Yeshe De（
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEP-zh.md  (156/156 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEP-zh.jsonl
+calls  22 planned for 156 blocks; 156 blocks translated
+
+===== 2026-12-21T06:46:46 --headings
+source     : 1-SOURCES/Text/Va_3CEP.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 4.0s  大乘五蕴论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEP-zh.md  (8 heading(s) translated this run)

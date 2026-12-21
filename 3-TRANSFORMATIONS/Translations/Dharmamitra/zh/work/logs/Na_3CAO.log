@@ -1,0 +1,31 @@
+
+===== 2026-12-21T05:12:42 blocks
+source     : 1-SOURCES/Text/Na_3CAO.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 43 total, 0 already in ledger, 43 to do
+batching   : 9 calls for 43 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 117 src, 1375 payload) … 3.0s  梵语云：Vajratārasādhanam；藏语云：金刚度母成就法。
+[2/9] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1166 src, 2830 payload) … 10.5s  以护摩事业之仪轨，
+[3/9] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (7 blk, 1134 src, 3177 payload) … 5.9s  黄黑与白及红色，
+[4/9] ^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (9 blk, 1141 src, 3284 payload) … 8.4s  如是观想一切曼荼罗轮已，以自心咒字之光明迎请智慧轮，诵“拶吽榜霍”，于此作勾召等事。
+[5/9] ^1-23,^1-24,^1-25  (3 blk, 330 src, 2342 payload) … 4.4s  唵达咧度达咧度咧娑诃。如是身语意加持、灌顶、明点、微细瑜伽、诵持等亦当修习，如是说。
+[6/9] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1071 src, 3064 payload) … 13.5s  对此，此中之运用法为：若以此咒执衣服之角，诵咒七遍而作结，则随往何等具怖畏处，皆不生怖畏。亦不为虎、贼、
+[7/9] ^2-6,^2-7,^2-8  (3 blk, 992 src, 3531 payload) … 5.7s  复次，摄受他人之修法为：以咒曰“唵达咧度达咧度咧阿木嘎毗塔囊娑萨塔纳达阿嘎尔卡雅玛曼德给杂”（oṃ tā
+[8/9] ^2-9,^2-10,^2-11  (3 blk, 942 src, 3940 payload) … 6.0s  复次，摄受他人之修法为：诵度母陀罗尼一百零八遍，将双头蛇首煅烧成灰，以红牛乳酪酥油及牛角花棉为灯芯，点燃
+[9/9] ^2-12,^2-13,^2-14,^2-15,^2-16  (5 blk, 926 src, 3763 payload) … 9.5s  复次，又一修法为：以大脂涂抹自身，并配合修观，诵度母陀罗尼一万遍。诵毕，以粳米饭团揉擦其身，将揉擦所成之
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAO-zh.md  (43/43 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAO-zh.jsonl
+calls  9 planned for 43 blocks; 43 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-4: 1→2
+
+===== 2026-12-21T05:13:49 --headings
+source     : 1-SOURCES/Text/Na_3CAO.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 3.8s  金刚度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAO-zh.md  (4 heading(s) translated this run)

@@ -1,0 +1,28 @@
+
+===== 2026-12-21T05:13:59 blocks
+source     : 1-SOURCES/Text/Na_3CAS.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 6 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 144 src, 1400 payload) … 8.6s  梵语云：Khadiravanatārāsādhanam（珂地罗林度母成就法）；藏语云：仙登林度母成就法。
+[2/6] ^1-1,^1-2,^1-3,^1-4  (4 blk, 995 src, 2704 payload) … 6.2s  首先，持明咒者当于地势善好、平坦、洁净，且以悦意百花庄严的寂静处所，就舒适坐垫而坐。观想自心月轮之上，有
+[3/6] ^1-5,^1-6,^1-7,^1-8  (4 blk, 1140 src, 3691 payload) … 6.0s  继而，忆念往昔誓愿，观想虚空界中由“榜”（paṃ）字化为杂色莲花，其花蕊处由“嗡”（oṃ）字化为月轮，其
+[4/6] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 996 src, 3328 payload) … 7.6s  复于左侧，安住除毒母（Jāṅgulī），身色翠绿；右手结与愿印，左手执持毒蛇，以诸严具为庄严。
+[5/6] ^a-1  (1 blk, 51 src, 2189 payload) … 2.9s  阿阇梨圣龙树（klu sgrub）造讫。
+[6/6] ^a-2  (1 blk, 79 src, 1856 payload) … 6.0s  印度堪布吉祥毗卢遮那金刚（Śrīvairocanavajra）翻译、校订并定稿。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAS-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAS-zh.jsonl
+calls  6 planned for 18 blocks; 18 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-4: 1→4
+
+===== 2026-12-21T05:14:36 --headings
+source     : 1-SOURCES/Text/Na_3CAS.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.3s  紫檀林度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAS-zh.md  (6 heading(s) translated this run)

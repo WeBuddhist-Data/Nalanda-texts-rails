@@ -1,0 +1,30 @@
+
+===== 2026-12-21T06:58:24 blocks
+source     : 1-SOURCES/Text/Va_3CEc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 33 total, 0 already in ledger, 33 to do
+batching   : 9 calls for 33 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 118 src, 1348 payload) … 4.8s  梵语云：Saṃbhāraparikathā，藏语云：Tshogs kyi gtam（《资粮论说》）。
+[2/9] ^1-1,^1-2  (2 blk, 239 src, 1895 payload) … 3.6s  我于今日当修何，
+[3/9] ^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (7 blk, 1155 src, 3068 payload) … 9.0s  若能以此身与命，
+[4/9] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (6 blk, 1087 src, 3528 payload) … 6.1s  此诸众生没溺于，
+[5/9] ^1-16,^1-17,^1-18,^1-19,^1-20  (5 blk, 1090 src, 3426 payload) … 5.8s  若诸欲界天人等，
+[6/9] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (7 blk, 1087 src, 3509 payload) … 8.2s  犹如久燃之酥灯，
+[7/9] ^1-28,^1-29  (2 blk, 351 src, 2527 payload) … 4.8s  布施以及爱语者，
+[8/9] ^a-1  (1 blk, 58 src, 2028 payload) … 9.8s  世亲论师所造《福资粮论》圆满。
+[9/9] ^a-2  (1 blk, 110 src, 2000 payload) … 4.4s  天竺堪布Gang gA ta ra与主校译官比丘Rinchen Zangpo（rin chen bzan
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEc_-zh.md  (33/33 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEc_-zh.jsonl
+calls  9 planned for 33 blocks; 33 blocks translated
+
+===== 2026-12-21T06:59:21 --headings
+source     : 1-SOURCES/Text/Va_3CEc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 12.0s  资粮论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEc_-zh.md  (8 heading(s) translated this run)

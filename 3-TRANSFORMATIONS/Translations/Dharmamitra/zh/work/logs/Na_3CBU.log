@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:45:27 blocks
+source     : 1-SOURCES/Text/Na_3CBU.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 3 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1153 src, 2454 payload) … 7.2s  顶礼三宝！
+[2/3] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (6 blk, 1097 src, 3166 payload) … 7.3s  悉皆善巧于方便，
+[3/3] ^1-17,^1-18,^1-19,^1-20,^1-21  (5 blk, 624 src, 2862 payload) … 4.4s  如地水火风，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBU-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBU-zh.jsonl
+calls  3 planned for 21 blocks; 21 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 3→4
+
+===== 2026-12-21T05:45:46 --headings
+source     : 1-SOURCES/Text/Na_3CBU.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 4.0s  出自《宝鬘论》之二十颂发愿文
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBU-zh.md  (2 heading(s) translated this run)

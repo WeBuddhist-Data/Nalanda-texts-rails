@@ -1,0 +1,34 @@
+
+===== 2026-12-21T04:31:46 blocks
+source     : 1-SOURCES/Text/Ka_3CDN.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 38 total, 0 already in ledger, 38 to do
+batching   : 12 calls for 38 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 110 src, 1359 payload) … 5.1s  梵语云：菩提质多婆嚩曩（Bodhicittabhāvanā）；藏语云：修习菩提心。
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1186 src, 2840 payload) … 8.7s  今当宣说菩提心释。世尊曾说：“一切诸法皆由心造。”正因如此，且当审察何为心之自性。
+[3/12] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1072 src, 3672 payload) … 8.7s  色蕴且以大种及大种所造为自性。诸大种即地界、水界、火界与风界；诸大种所造即色、声、香、味、触。
+[4/12] ^1-11,^1-12  (2 blk, 674 src, 2952 payload) … 4.9s  世尊亦言：“心者无境、无示、无处、无寻、无见、无显现、无了别。”若是者，彼心之中复有何等受耶？由是因无心
+[5/12] ^1-13,^1-14  (2 blk, 1045 src, 3677 payload) … 7.2s  行蕴亦如是无实，何以无实？以唯是和合故。所谓受、想、思、欲、触、慧、念、作意、胜解等诸心所法，以及生等不
+[6/12] ^1-15,^1-16,^1-17  (3 blk, 771 src, 4043 payload) … 5.4s  意识者，依于意而缘法生起意识；彼若已成过去，则无因之中识又云何得生？如是且说过去之识已灭，未来者未得，现
+[7/12] ^1-18,^1-19  (2 blk, 1028 src, 3553 payload) … 5.1s  且无所取者云何？如世尊告秘密主言：“心者，诸如来、应供、正遍知过去未见、现在不见、未来亦当不见。秘密主，
+[8/12] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (6 blk, 1082 src, 4218 payload) … 5.9s  何以故？秘密主，以彼心自性清净故。是故诸法若于一切种遍推求时自性不可得者，彼云何可取？如是心解脱于所取与
+[9/12] ^1-26,^1-27,^1-28,^1-29,^1-30  (5 blk, 1131 src, 3206 payload) … 7.0s  对此世尊亦宣说：“何谓菩提？谓如实遍知心，此即无上正等正觉。于彼之中，秘密主，一切法皆无且不可得，是以名
+[10/12] ^1-31,^1-32,^1-33,^1-34  (4 blk, 670 src, 3177 payload) … 6.9s  凡如是修习者，即是修习菩提心。对此，世尊亦云：
+[11/12] ^a-1  (1 blk, 83 src, 2196 payload) … 3.7s  莲花戒论师足所造《修习菩提心》圆满。
+[12/12] ^a-2  (1 blk, 76 src, 2144 payload) … 3.2s  此系夏鲁译师比丘达摩波罗跋陀罗（D+har+m+ma pA la b+ha dra）于扎塘所译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDN-zh.md  (38/38 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ka_3CDN-zh.jsonl
+calls  12 planned for 38 blocks; 38 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-21: 1→3
+
+===== 2026-12-21T04:32:58 --headings
+source     : 1-SOURCES/Text/Ka_3CDN.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.1s  菩提心观修
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDN-zh.md  (6 heading(s) translated this run)

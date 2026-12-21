@@ -1,0 +1,68 @@
+
+===== 2026-12-21T00:21:58 blocks
+source     : 1-SOURCES/Text/At_3CGP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 76 total, 0 already in ledger, 76 to do
+batching   : 30 calls for 76 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 170 src, 1426 payload) … 4.6s  梵语云：阿密哩多达亚微提巴林答那摩（Amṛtodaya-vidhi-bali-nāma）；藏语云：甘露生
+[2/30] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1077 src, 2821 payload) … 6.3s  断尽一切分别垢、唯是有境具德福德之行境，
+[3/30] ^1-8,^1-9,^1-10,^1-11,^1-12  (5 blk, 1088 src, 3080 payload) … 6.0s  菩提心若略摄，
+[4/30] ^1-13,^1-14,^1-15,^1-16  (4 blk, 654 src, 3261 payload) … 8.7s  其中，此乃因之一分，即布施一分之支分；若以慧善加审察，则非持戒与三摩地等。
+[5/30] ^2-1,^2-2  (2 blk, 885 src, 3118 payload) … 5.7s  今当宣说支分之义。为令欲受用之具分瑜伽士获益，故宣说自“常修祠祀食子”乃至“亦当诵持佛亲口所说”等文，当
+[6/30] ^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (6 blk, 1176 src, 4046 payload) … 9.6s  所谓“食子”，因其普摄一切方便与智慧故。如云：“以无所缺减故为方便，以三轮体空清净故为智慧。”因此，开示
+[7/30] ^2-9,^2-10  (2 blk, 1099 src, 2938 payload) … 6.6s  此后，须臾明现诸圣尊，修作忏悔罪业等七支供养。此中亦说：“此等七支即是资粮支。”其后，明现真实义之精华而
+[8/30] ^2-11,^2-12,^2-13  (3 blk, 887 src, 3955 payload) … 16.5s  其后，复为近示其因故，说云“随顺力办于水朵玛之大小器皿中置入炒面”等。此中所谓“水”者，因能润泽故；实则
+[9/30] ^2-14,^2-15  (2 blk, 789 src, 3530 payload) … 6.6s  其后，复为开示遍净之方便故，说云“于朵玛中之月轮上，观想白色‘raṃ’（རཾ）字”等。所谓“朵玛中”者，
+[10/30] ^2-16  (1 blk, 859 src, 3508 payload) … 11.1s  其后，为开示清净之方便本身故，说云“自彼字”等。所谓“自彼字”者，即自“raṃ”（རྃ）字也。所谓“一切
+[11/30] ^2-17,^2-18  (2 blk, 1150 src, 4962 payload) … 7.9s  为开示彼之方便故，说云“其后”等。所谓“其后”者，即遍净之后也。所谓“于彼月轮上”者，即于前述之彼月轮上
+[12/30] ^2-19,^2-20  (2 blk, 1054 src, 4128 payload) … 10.2s  此后，为令甘露等同虚空故，说云“其后”等。所谓“其后”者，即化为甘露之后也。所谓“于彼月轮上”者，当与前
+[13/30] ^2-21,^2-22  (2 blk, 854 src, 4205 payload) … 6.9s  所谓“于彼”者，处所之义也。所谓“奉献”者，向圣者也。所谓“回向”者，向有情也。所谓“如”者，与彼相符也
+[14/30] ^2-23,^2-24  (2 blk, 1018 src, 4565 payload) … 7.7s  所谓“三指”者，即中指、无名指与食指。所谓“张开”者，即互不相触而张开宽广。所谓“作金刚相”者，即作三股
+[15/30] ^2-25,^2-26  (2 blk, 887 src, 4141 payload) … 12.1s  其后，为开示转变甘露之明咒故，说云“于彼以此明咒”等。所谓“明咒即此”者，如前所述。所谓“加持”者，即诵
+[16/30] ^2-27,^2-28,^2-29,^2-30  (4 blk, 605 src, 4285 payload) … 6.8s  其后，为开示息灭明咒故，说云“此明咒”等。为无谬成办故，所谓“加持”者，即息灭明咒也。所谓“令平等获得”
+[17/30] ^2-31  (1 blk, 756 src, 2337 payload) … 6.1s  随后，为示宣回向彼加持之朵玛，故说“此等密咒”等。“此等密咒”者，即前文所说者；“三次”者，谓悉皆如是相
+[18/30] ^2-32,^2-33  (2 blk, 1155 src, 3862 payload) … 6.6s  所谓“一切”者，谓无余，即从初发心乃至住于无学位之一切。“威力”者，即胜力，谓彼等之胜力，此乃由内外悲悯
+[19/30] ^2-34  (1 blk, 569 src, 3380 payload) … 8.6s  彼复为何？即世间与出世间法施。世间法者，谓静虑、无量、等至与十善等，无论向谁宣示彼等，即是世间法施；出世
+[20/30] ^2-35  (1 blk, 762 src, 4360 payload) … 5.6s  所谓“受用”者，即上述诸物，以此能令心相续餍足故。所谓“无量”、“不可思议”及“不可言说”，依次即是超越
+[21/30] ^2-36,^2-37,^2-38  (3 blk, 1080 src, 4991 payload) … 5.7s  其后，为于回向之后宣说谛实力，故云“随后称扬谛实”等。“随后”者，即于回向之后；“称扬谛实”者，即下文所
+[22/30] ^2-39,^2-40,^2-41,^2-42  (4 blk, 1049 src, 3987 payload) … 9.2s  所谓“谛实”者，即彼等广大功德颠倒不起之真如，此与“以此加持力”相连结。于“密咒与”中，“密”者，谓不共
+[23/30] ^2-43,^2-44  (2 blk, 1087 src, 3198 payload) … 7.1s  所谓“加持”，即自彼所生之威力。“谛实”者，即彼颠倒不起，当与“愿成”相连。“具誓者之威力”者，谓获不越
+[24/30] ^2-45  (1 blk, 642 src, 3594 payload) … 5.8s  若问此于何处生起？即于有情与圣者前生起。若问由彼将成何事？即说“令身心怡悦”等。令身怡悦者，谓大种增长，
+[25/30] ^2-46,^2-47  (2 blk, 1183 src, 4989 payload) … 6.2s  今为开示法受用，故说“复次”等。“复次”者，谓异于财物。若问彼为何物？即称为“法受用”，以法乃白净故；言
+[26/30] ^2-48  (1 blk, 779 src, 4471 payload) … 6.6s  为略示彼所净事，故说“总而言之”。若问此于何处开示？即说“圣者与有情之相续”。“圣者”者，谓已超迈远拔于
+[27/30] ^2-49,^2-50  (2 blk, 888 src, 3951 payload) … 13.8s  其后，为示果之其余殊胜，故说“如来”等等。“如如而去”，即是“如来”。“一切”者，谓悉皆摄受，即毗卢遮那
+[28/30] ^2-51  (1 blk, 1185 src, 4720 payload) … 7.7s  其后，为示彼之果，故说“苦”等等。“苦”者，谓生起即欲舍离之自相受，即三界之不悦意事。“三”者，谓行苦等
+[29/30] ^2-52,^2-53,^2-54,^2-55,^2-56,^2-57  (6 blk, 905 src, 4314 payload) … 9.7s  又为以法施润泽彼等心相续故，说“诵亲口所说之经”。所谓“亲口所说”，乃至善逝之语。彼自体即：
+[30/30] ^a-1  (1 blk, 103 src, 2181 payload) … 5.3s  由印度堪布阿底峡（Dīpaṃkaraśrījñāna）造并翻译，译师库·欧珠（khu dngos gru
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGP-zh.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGP-zh.jsonl
+calls  30 planned for 76 blocks; 76 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4, ^2-49: 1→5
+
+===== 2026-12-21T00:25:55 --headings
+source     : 1-SOURCES/Text/At_3CGP.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.9s  甘露生朵玛仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGP-zh.md  (6 heading(s) translated this run)
+===== 2026-12-21T08:51:13 no-tibetan rescue 2-14,2-15,2-16,2-17,2-18,2-19,2-21,2-24,2-25,2-26,2-27
+source     : 1-SOURCES/Text/At_3CGP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 76 total, 76 already in ledger, 11 to do
+batching   : 6 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^2-14,^2-15  (2 blk, 789 src, 3739 payload) … 9.1s  其后，复为开示周遍净治之方便故，说云“于朵玛之中、月轮之上，观想白色raṃ字”等。所谓“朵玛之中”者，谓
+[2/6] ^2-16  (1 blk, 859 src, 3699 payload) … 7.4s  其后，为开示清净之方便故，说云“依彼字”等。所谓“自彼字”者，谓从raṃ字也。所谓“一切法”者，“法”于
+[3/6] ^2-17,^2-18  (2 blk, 1150 src, 5141 payload) … 7.2s  为开示彼之方便故，说云“其后”等。所谓“其后”者，谓周遍净治之紧接后也。所谓“于彼月轮之上”者，即于前文
+[4/6] ^2-19,^2-21  (2 blk, 1043 src, 4315 payload) … 7.7s  其后，为令甘露等同虚空故，说云“其后”等。所谓“其后”者，谓成为甘露之紧接后也。所谓“于彼月轮之上”者，
+[5/6] ^2-24,^2-25  (2 blk, 723 src, 4415 payload) … 6.4s  其后，为开示清净等真言故，说云“此真言”等等。于彼等之中，亦为最初开示清净真言故，所谓“此真言”者，为令
+[6/6] ^2-26,^2-27  (2 blk, 1035 src, 4585 payload) … 8.9s  所谓“其后”者，因是放散之真言故，说云“其后”等等。所谓“其后”者，即出生甘露之紧随其后。所谓“加持此真
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGP-zh.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGP-zh.jsonl
+calls  6 planned for 11 blocks; 11 blocks translated

@@ -1,0 +1,24 @@
+
+===== 2026-12-21T01:33:38 blocks
+source     : 1-SOURCES/Text/Dh_3CF1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 2 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1108 src, 2359 payload) … 6.6s  任何坛城画线时，
+[2/2] ^a-1  (1 blk, 54 src, 1951 payload) … 8.7s  导师法称（Dharmakīrti）所造界线仪轨圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF1-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CF1-zh.jsonl
+calls  2 planned for 10 blocks; 10 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 5→4
+
+===== 2026-12-21T01:33:53 --headings
+source     : 1-SOURCES/Text/Dh_3CF1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 3.2s  曼荼罗量度仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CF1-zh.md  (4 heading(s) translated this run)

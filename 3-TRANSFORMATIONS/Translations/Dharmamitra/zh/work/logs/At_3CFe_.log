@@ -1,0 +1,32 @@
+
+===== 2026-12-21T00:03:29 blocks
+source     : 1-SOURCES/Text/At_3CFe_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 11 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 140 src, 1386 payload) … 5.1s  梵语云：室利遮讫罗散嚩啰修法（Śrīcakrasaṃvara-sādhana）；藏语云：吉祥胜乐轮修法。
+[2/11] ^1-1,^1-2,^1-3  (3 blk, 865 src, 2562 payload) … 5.8s  清晨黎明之时，安坐于舒适之垫上，当观修自之本尊。
+[3/11] ^1-4,^1-5,^1-6  (3 blk, 646 src, 3327 payload) … 7.5s  随后诵降三世咒：唵 逊婆 尼逊婆 吽 吽 呸。唵 格日纳 格日纳 吽 吽 呸。唵 格日纳巴雅 格日纳巴雅
+[4/11] ^1-7  (1 blk, 547 src, 3185 payload) … 4.6s  随后观想：由“养”（yaṃ）字生起以“养”字为标帜之风坛；其上由“让”（raṃ）字生起以“让”字为标帜之
+[5/11] ^1-8  (1 blk, 1033 src, 3369 payload) … 7.6s  于其中心，观想薄伽梵具四面、身青色、具三目、十二臂，以右展之势而住，双足践踏大怖畏与时黑天；以拥抱金刚亥
+[6/11] ^1-9  (1 blk, 757 src, 4322 payload) … 6.9s  于其眼前，观想薄伽梵母金刚亥母，身红色，一面二臂，具三目，披散发髻，裸体，佩骨饰腰带；以拥抱之左手持盛满
+[7/11] ^1-10,^1-11  (2 blk, 888 src, 4701 payload) … 12.0s  随后应当加持身语意：当观想头部有白色oṃ字，咽喉有红色āḥ字，两乳之间有黑色hūṃ字，心间有蓝色hūṃ字
+[8/11] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (9 blk, 1144 src, 4994 payload) … 7.7s  如是生起誓言萨埵后，迎请智慧萨埵者，观想以真言与手印，并以真言迎请降临于前方虚空。结根本印，左右手回旋，
+[9/11] ^1-21,^1-22,^1-23  (3 blk, 1046 src, 3092 payload) … 9.3s  随后尽力而修。若生疲厌，则当诵咒。
+[10/11] ^a-1  (1 blk, 93 src, 2887 payload) … 3.8s  天竺大堪布阿底峡所造十三尊仪轨圆满。
+[11/11] ^a-2  (1 blk, 76 src, 2908 payload) … 7.8s  由天竺堪布彼自身与译师比丘Rinchen Zangpo（rin chen bzang po）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFe_-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFe_-zh.jsonl
+calls  11 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-21T00:04:47 --headings
+source     : 1-SOURCES/Text/At_3CFe_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 6.1s  吉祥胜乐轮修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFe_-zh.md  (6 heading(s) translated this run)

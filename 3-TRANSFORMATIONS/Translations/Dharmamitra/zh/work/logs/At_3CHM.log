@@ -1,0 +1,29 @@
+
+===== 2026-12-21T00:43:02 blocks
+source     : 1-SOURCES/Text/At_3CHM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 7 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 130 src, 1386 payload) … 5.1s  梵语云：Rakṣāsādhanopikā，藏语云：守护轮成就法。
+[2/7] ^1-1  (1 blk, 105 src, 1586 payload) … 5.0s  于文殊阎魔敌怙主，
+[3/7] ^2-1,^2-2,^2-3  (3 blk, 608 src, 2495 payload) … 6.9s  圆满近修仪轨者，
+[4/7] ^3-1,^3-2,^3-3,^3-4  (4 blk, 692 src, 3049 payload) … 8.1s  书写彼等之次第，
+[5/7] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1048 src, 3478 payload) … 6.9s  如是所画之轮盘，
+[6/7] ^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13  (8 blk, 1139 src, 3548 payload) … 9.4s  了达面之印契者，诵：“OM YAMĀNTAKA DEVA ŚODHAYA TRAṂ PRAVEŚAYA 
+[7/7] ^a-1  (1 blk, 39 src, 1944 payload) … 5.1s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHM-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHM-zh.jsonl
+calls  7 planned for 24 blocks; 24 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^3-3: 5→6
+
+===== 2026-12-21T00:43:48 --headings
+source     : 1-SOURCES/Text/At_3CHM.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 7.0s  护轮修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHM-zh.md  (8 heading(s) translated this run)

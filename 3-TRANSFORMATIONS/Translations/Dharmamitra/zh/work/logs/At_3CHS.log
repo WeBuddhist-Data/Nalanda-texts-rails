@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:45:47 blocks
+source     : 1-SOURCES/Text/At_3CHS.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 3 total, 0 already in ledger, 3 to do
+batching   : 3 calls for 3 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1  (1 blk, 47 src, 1117 payload) … 8.7s  顶礼吉祥金刚摧破尊！
+[2/3] ^1-1  (1 blk, 1278 src, 2590 payload) … 11.5s  欲将所修目标置于诸曜蛊害之中的具誓修行者，当行至岩石与水流冲荡之处，作一肘见方的四方坛城。以遭雷殛而亡者
+[3/3] ^a-1  (1 blk, 82 src, 3235 payload) … 5.8s  吉祥燃灯贤所造《令所修目标入曜蛊轮》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHS-zh.md  (3/3 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHS-zh.jsonl
+calls  3 planned for 3 blocks; 3 blocks translated
+
+===== 2026-12-21T00:46:13 --headings
+source     : 1-SOURCES/Text/At_3CHS.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.4s  吉祥具轮令所修入曜法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHS-zh.md  (5 heading(s) translated this run)

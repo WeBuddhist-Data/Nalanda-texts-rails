@@ -1,0 +1,37 @@
+
+===== 2026-12-21T00:19:13 blocks
+source     : 1-SOURCES/Text/At_3CGE.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 15 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2  (2 blk, 154 src, 1414 payload) … 4.3s  梵语云：Ārya-acala-krodha-rāja-stotra，藏语云：圣不动明王赞。
+[2/15] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1102 src, 2819 payload) … 6.5s  大悲自性忿怒王坚固身，
+[3/15] ^1-5,^1-6  (2 blk, 200 src, 2796 payload) … 4.9s  中与四方五部不动尊，
+[4/15] ^1-7  (1 blk, 117 src, 1965 payload) … 4.0s  金刚极力身色绀黑相，
+[5/15] ^1-8  (1 blk, 154 src, 1952 payload) … 6.4s  化现忿怒王金刚大贪，
+[6/15] ^1-9  (1 blk, 158 src, 1947 payload) … 6.1s  化现忿怒尊金刚利，
+[7/15] ^1-10  (1 blk, 146 src, 2091 payload) … 6.1s  化现忿怒尊金刚炽燃，
+[8/15] ^1-11  (1 blk, 150 src, 2137 payload) … 3.3s  金刚忿怒尊身现金黄，
+[9/15] ^1-12  (1 blk, 159 src, 2148 payload) … 4.0s  金刚大猛身现黑绿，
+[10/15] ^1-13  (1 blk, 151 src, 2136 payload) … 4.6s  化现忿怒尊金刚方便主，
+[11/15] ^1-14  (1 blk, 156 src, 2146 payload) … 3.7s  化现忿怒金刚大猛尊，
+[12/15] ^1-15  (1 blk, 159 src, 2154 payload) … 3.7s  金刚因力身红黑，
+[13/15] ^1-16,^1-17,^1-18,^1-19  (4 blk, 442 src, 2634 payload) … 4.7s  金刚善作具种种事业，
+[14/15] ^a-1  (1 blk, 62 src, 1810 payload) … 6.1s  大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）所造圆满。
+[15/15] ^a-2  (1 blk, 98 src, 1732 payload) … 4.7s  即由印度堪布彼自身与译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGE-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGE-zh.jsonl
+calls  15 planned for 23 blocks; 23 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-12: 4→3
+
+===== 2026-12-21T00:20:26 --headings
+source     : 1-SOURCES/Text/At_3CGE.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 3.9s  圣不动明王赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGE-zh.md  (16 heading(s) translated this run)

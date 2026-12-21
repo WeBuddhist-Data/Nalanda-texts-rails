@@ -1,0 +1,23 @@
+
+===== 2026-12-21T01:58:22 blocks
+source     : 1-SOURCES/Text/Di_3CEi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 7 total, 0 already in ledger, 7 to do
+batching   : 2 calls for 7 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/2] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 179 src, 1480 payload) … 3.6s  陈那（Dignāga）说道：
+[2/2] ^a-1  (1 blk, 159 src, 1683 payload) … 3.4s  此《五十成就者譬喻·明点光鬘》，乃自空行母之秘密藏中取出，赐予尊者巴丹迦罗（dam pa rgya ga
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEi_-zh.md  (7/7 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEi_-zh.jsonl
+calls  2 planned for 7 blocks; 7 blocks translated
+
+===== 2026-12-21T01:58:29 --headings
+source     : 1-SOURCES/Text/Di_3CEi_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 4.6s  五十成就者传·明点光鬘
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEi_-zh.md  (4 heading(s) translated this run)

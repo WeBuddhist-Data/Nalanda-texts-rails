@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:28:01 blocks
+source     : 1-SOURCES/Text/At_3CGb_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 9 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 178 src, 1420 payload) … 10.0s  为了特别积聚资粮与遣除障碍而开示火供：梵语云：Mahomavidhi，藏语云：Jinsek gi Cho
+[2/9] ^1-1  (1 blk, 506 src, 2051 payload) … 4.9s  首先，行持火供的咒师应具足誓言等所应守护之戒，信解诸法于胜义中皆无我之后，当发起具足慈（maitrī）与
+[3/9] ^2-1  (1 blk, 99 src, 2384 payload) … 4.0s  第二开示柴薪：以旃檀、桧柏等具乳汁之树木，制成五指长之护摩木。
+[4/9] ^3-1  (1 blk, 93 src, 2306 payload) … 6.4s  第三开示然火：点燃由钻木所生之火，由白色“朗”（raṃ）字，刹那间
+[5/9] ^4-1  (1 blk, 157 src, 2457 payload) … 5.5s  第四生起誓言火天：观想火天呈仙人形相，以念珠为璎珞，手持杖与军持净瓶，骑乘公羊。
+[6/9] ^5-1  (1 blk, 300 src, 2128 payload) … 4.2s  第五生起智慧火天：迎请自心间放射出铁钩形光芒，勾召自性火天，融入事业火天之中，诵“嗡 阿格那耶”（oṃ 
+[7/9] ^6-1,^6-2  (2 blk, 578 src, 2871 payload) … 6.0s  第六奉献焦粮（烧烤供物）：奉献七次注杓所盛之物以息除身语意三者之违缘。举出自身罪业之名，观想欲天心间放射
+[8/9] ^7-1  (1 blk, 681 src, 3290 payload) … 6.5s  第七于灶中供养智慧众尊：随后对诸供物作洒净净治。观想火天心间月轮之上，由“吽”（hūṃ）字化现无量宫；于
+[9/9] ^7-2,^7-3  (2 blk, 811 src, 4107 payload) … 8.0s  奉献注杓与满杓之供物，夹入各自之名与息灾之辞而诵念。念诵此咒：“嗡 班杂 嘎底 阿德摩 萨尔瓦 巴巴 达
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGb_-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGb_-zh.jsonl
+calls  9 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T00:28:57 --headings
+source     : 1-SOURCES/Text/At_3CGb_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 7.2s  息灾火供仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGb_-zh.md  (9 heading(s) translated this run)

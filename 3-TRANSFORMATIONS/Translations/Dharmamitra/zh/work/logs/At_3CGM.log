@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:21:24 blocks
+source     : 1-SOURCES/Text/At_3CGM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 8 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 118 src, 1360 payload) … 6.5s  梵语云：Ārya-tārā-sādhanam，藏语云：圣救度母成就法。
+[2/8] ^1-1,^1-2,^1-3  (3 blk, 686 src, 2337 payload) … 10.3s  稽首三界怙主母广目，
+[3/8] ^1-4,^1-5,^1-6,^1-7,^1-8  (5 blk, 1136 src, 3650 payload) … 10.7s  其后，观想由Paṃ字所生之广大莲华中央，于极圆满之月轮上，有绿色Tāṃ字。由其转变，自身即成自尊本尊度母
+[4/8] ^1-9,^1-10,^1-11  (3 blk, 706 src, 2752 payload) … 5.4s  其后，若欲起座之时，由自心间所居种子字放光，触及一切有情；复放光明，观其融入彼等心间，由此深心胜解彼等一
+[5/8] ^2-1,^2-2  (2 blk, 1149 src, 3671 payload) … 6.8s  今当略说护轮加行：如前所说之仪轨诵根本咒一百万遍、安住于度母三摩地之瑜伽士，于如前诵修仪轨中，特于咒语中
+[6/8] ^2-3,^2-4  (2 blk, 426 src, 3700 payload) … 7.3s  同样，行路之时若具足三摩地、结作护结，并忆念咒语而行，则盗贼、虎、黑熊、棕熊、蛇、野牛以及水中生物皆不能
+[7/8] ^a-1  (1 blk, 72 src, 3028 payload) … 8.2s  吉祥燃灯智（dpal mar me mdzad ye shes）所造《圣度母修法》圆满。
+[8/8] ^a-2  (1 blk, 116 src, 2142 payload) … 4.8s  印度堪布布达迦罗跋摩（Buddhākaravarma）与西藏译师比丘确吉喜饶（chos kyi shes
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGM-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGM-zh.jsonl
+calls  8 planned for 19 blocks; 19 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→4, ^1-2: 12→13, ^2-4: 1→4
+
+===== 2026-12-21T00:22:24 --headings
+source     : 1-SOURCES/Text/At_3CGM.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 4.3s  圣救度母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGM-zh.md  (7 heading(s) translated this run)

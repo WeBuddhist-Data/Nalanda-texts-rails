@@ -1,0 +1,34 @@
+
+===== 2026-12-21T00:52:06 blocks
+source     : 1-SOURCES/Text/At_3CHl_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 20 total, 0 already in ledger, 20 to do
+batching   : 10 calls for 20 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 84 src, 1384 payload) … 5.8s  顶礼吉祥金刚摧破尊！
+[2/10] ^1-1,^1-2,^1-3  (3 blk, 906 src, 2557 payload) … 8.5s  截断二趣轮回相续之教授，宣示法性不住声之义有三：所缘极清净静虑、截断所缘不住声静虑，以及所缘灭于边际不住
+[3/10] ^2-1,^2-2  (2 blk, 1092 src, 3895 payload) … 9.5s  截断所缘不住声静虑者，有共同修习次第与殊胜截断所缘次第。一具信之共通补特伽罗，最初如何积集资粮作为前行之
+[4/10] ^2-3,^2-4  (2 blk, 841 src, 4341 payload) … 6.2s  调治身心者，如是令资粮圆满后，次当调适其身令得安适。第一刹那修天尊瑜伽；第二刹那化为光蕴；第三刹那归于空
+[5/10] ^2-5,^2-6  (2 blk, 793 src, 4339 payload) … 7.0s  第四觉受如何生起与增益之教授者：初者，唯以忆念为法度所摄之觉受现于心中，故身语之明照偏重；次者，通晓心显
+[6/10] ^2-7,^2-8,^2-9  (3 blk, 1117 src, 4240 payload) … 6.1s  第五法性不住于声而决择果之实相或得相者：心识不住于种种分别之声，故外境成为法性；不住于显现声音言说之声，
+[7/10] ^2-10,^2-11  (2 blk, 797 src, 3881 payload) … 6.0s  于本尊之所缘者，谓恒常修习本尊以为道，断除执其为实有自相续之所缘故，于贪着自身而执为实有自相续之境，何者
+[8/10] ^2-12  (1 blk, 489 src, 3369 payload) … 7.1s  发收显色之所缘者，谓息灾缘为白色、增益为黄色、怀摄为红色、诛伏为绿色等，将彼等断定为显现自净故，因与缘悉
+[9/10] ^3-1,^3-2  (2 blk, 588 src, 3933 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+339.3s  若问如是不住于何声？因不住于具足支分所缘之生起次第，故即便假名为“法性声自解脱静虑”亦不相违。既不住于密
+[10/10] ^a-1  (1 blk, 56 src, 2903 payload) … 4.7s  大阿阇梨吉祥燃灯贤（dpal mar me mdzad bzang po）造毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHl_-zh.md  (20/20 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHl_-zh.jsonl
+calls  10 planned for 20 blocks; 20 blocks translated
+
+===== 2026-12-21T00:58:46 --headings
+source     : 1-SOURCES/Text/At_3CHl_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 7.2s  不住于声静虑：拔除瑜伽士随行缘起
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHl_-zh.md  (7 heading(s) translated this run)

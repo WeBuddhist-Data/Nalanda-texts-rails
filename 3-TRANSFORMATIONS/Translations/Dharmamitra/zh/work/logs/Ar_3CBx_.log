@@ -1,0 +1,35 @@
+
+===== 2026-12-20T20:54:49 blocks
+source     : 1-SOURCES/Text/Ar_3CBx_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 13 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^I-1,^I-2  (2 blk, 138 src, 1381 payload) … 4.4s  梵语云：巴利达比帝那玛（Balividhi-nāma）。藏语云：食子仪轨。忿怒触焚之食子。
+[2/13] ^1-1  (1 blk, 164 src, 1652 payload) … 6.3s  陈设、净治与洒净，
+[3/13] ^1-2  (1 blk, 207 src, 1978 payload) … 6.3s  以五谷面团作食子，
+[4/13] ^1-3,^1-4  (2 blk, 109 src, 2205 payload) … 5.2s  一切作障诸魔碍，
+[5/13] ^1-5  (1 blk, 71 src, 1854 payload) … 3.7s  食子连同容器等，
+[6/13] ^1-6  (1 blk, 291 src, 1885 payload) … 5.0s  于空性自性中，
+[7/13] ^1-7  (1 blk, 81 src, 2070 payload) … 13.3s  观想其上有“唵”、“阿”、“吽”三字，
+[8/13] ^1-8  (1 blk, 122 src, 2136 payload) … 6.3s  自心间放射如铁钩般之光明，
+[9/13] ^1-9  (1 blk, 57 src, 2143 payload) … 3.6s  放光迎请九尊本尊
+[10/13] ^1-10,^1-11,^1-12  (3 blk, 301 src, 2222 payload) … 5.3s  诵此真言而作奉献：
+[11/13] ^1-13  (1 blk, 124 src, 1922 payload) … 6.1s  忿怒王触焦具大力，
+[12/13] ^1-14,^1-15  (2 blk, 201 src, 2316 payload) … 4.0s  劫火炽盛界中央，
+[13/13] ^1-16  (1 blk, 76 src, 1859 payload) … 9.4s  诵“班杂目”祈请奉送。愿以此善普具丰饶！吉祥！
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBx_-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBx_-zh.jsonl
+calls  13 planned for 18 blocks; 18 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^1-5: 1→2, ^1-6: 1→6, ^1-7: 1→2, ^1-8: 1→3, ^1-9: 1→2, ^1-11: 1→5
+
+===== 2026-12-20T20:56:08 --headings
+source     : 1-SOURCES/Text/Ar_3CBx_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 4.4s  忿怒触炽食仪
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBx_-zh.md  (14 heading(s) translated this run)

@@ -1,0 +1,30 @@
+
+===== 2026-12-21T00:40:48 blocks
+source     : 1-SOURCES/Text/At_3CHI.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 62 total, 0 already in ledger, 62 to do
+batching   : 8 calls for 62 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 132 src, 1380 payload) … 4.3s  梵语云：Vimalaratnalekhanāma；藏语云：无垢宝书函。
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 920 src, 2592 payload) … 8.3s  顶礼圣度母！
+[3/8] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 622 src, 2580 payload) … 5.9s  应当断除利养与恭敬，
+[4/8] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (10 blk, 1033 src, 2849 payload) … 10.9s  具德殊胜诸士夫，
+[5/8] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (10 blk, 789 src, 2664 payload) … 6.3s  凡最初所作诸事，
+[6/8] ^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (10 blk, 850 src, 2686 payload) … 12.4s  贪欲害心惛与沉，
+[7/8] ^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59  (9 blk, 1116 src, 2918 payload) … 8.0s  恒常恭敬三宝尊，
+[8/8] ^a-1  (1 blk, 65 src, 1930 payload) … 3.8s  译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）共同翻译。计四十颂。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHI-zh.md  (62/62 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHI-zh.jsonl
+calls  8 planned for 62 blocks; 62 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-26: 8→7, ^1-58: 2→1
+
+===== 2026-12-21T00:41:48 --headings
+source     : 1-SOURCES/Text/At_3CHI.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.4s  无垢宝书信
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHI-zh.md  (5 heading(s) translated this run)

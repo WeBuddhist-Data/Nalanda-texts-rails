@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:26:04 blocks
+source     : 1-SOURCES/Text/At_3CGW.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 7 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^1-1,^1-2,^1-3  (3 blk, 1074 src, 2311 payload) … 7.3s  因有名为“匝”之国王谓密咒乘非佛说，为破斥彼之邪分别而造此论。此为迪潘嘎拉（ti paM ka ra）之
+[2/7] ^1-4  (1 blk, 1007 src, 3772 payload) … 7.4s  因生起如是证悟，为决断其问答，故较彼二乘尤为殊胜。三界轮回中诸法以心识了知，故将身语意转为道用，依修持而
+[3/7] ^1-5,^1-6  (2 blk, 1023 src, 4262 payload) … 8.3s  于此，密咒自身于言诠上，如何具足如五蕴等而趣入之因由者：若自“曼陀罗”（Mantra）之名声引申，即是修
+[4/7] ^1-7  (1 blk, 577 src, 3233 payload) … 10.2s  由比量此理而言，此四种殊胜正是前文所说密咒乘之殊胜法：一、于真如自性不愚昧故，于受生之方便不致堕入地狱等
+[5/7] ^1-8  (1 blk, 727 src, 4232 payload) … 9.4s  其分类虽依身、语、意如是划分而修持，然系将身金刚及身之身、语、意如是相应于自身。为令诸有情皆得具足如是身
+[6/7] ^1-9  (1 blk, 706 src, 4464 payload) … 7.9s  若将如何修持之义转为道用，修持身、语、意时若生起如是分别，则当如是了知：下根者于生起次第，随顺自身所了达
+[7/7] ^1-10,^1-11,^1-12  (3 blk, 1126 src, 4528 payload) … 6.8s  若中根者亦无能取之心，则自境相较波罗蜜多而言，密咒之此种殊胜譬喻，当知亦如通达点金剂之理。具一切相之空性
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGW-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGW-zh.jsonl
+calls  7 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T00:27:01 --headings
+source     : 1-SOURCES/Text/At_3CGW.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 2.9s  入密咒义
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGW-zh.md  (2 heading(s) translated this run)

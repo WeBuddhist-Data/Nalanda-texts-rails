@@ -1,0 +1,31 @@
+
+===== 2026-12-21T00:08:54 blocks
+source     : 1-SOURCES/Text/At_3CFs_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 10 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 125 src, 1361 payload) … 9.2s  梵语云：摩诃迦罗跋哩帝悉名（Mahākāla-balite-sya-nāma）；藏语云：吉祥怙主朵玛（《
+[2/10] ^1-1  (1 blk, 195 src, 1683 payload) … 5.1s  在尸陀林等悦意之处，先发菩提心，修尸陀林法或献食子。食子分为三部分：自身殊胜化、食子殊胜化及宾客殊胜化。
+[3/10] ^1-2  (1 blk, 109 src, 1915 payload) … 3.8s  第一、自刹那间观修自身为不动明王世尊，并当加持身语意智慧。
+[4/10] ^1-3,^1-4  (2 blk, 724 src, 2707 payload) … 6.5s  第二、于颅器或嘎巴拉内，陈设以人肉大肉或血肉庄严之上好怙主食子；若无彼者，则于其他器皿中陈设以酥油庄严者
+[5/10] ^1-5,^1-6  (2 blk, 1036 src, 3680 payload) … 10.4s  于彼观“啥”字亦融化为甘露。其后，于高出食子一肘之上方，由“让”字化出日轮，其上有深蓝“吽”字，由彼完全
+[6/10] ^1-7  (1 blk, 1039 src, 4513 payload) … 6.8s  令宾客殊胜化之法为：于食子前方之虚空中，由“让”字变现为日轮，其上观想一深蓝色“吽”字。自彼放光照触一切
+[7/10] ^1-8,^1-9  (2 blk, 1155 src, 4123 payload) … 7.1s  又于怙主左方，由灰蓝色“养”字变现为风轮，其上有紫黑色“觉”字，自彼放光照触有情，罪障皆净，悉皆化为吉祥
+[8/10] ^1-10,^1-11  (2 blk, 956 src, 3957 payload) … 9.1s  随后若行念诵：观想自心间由“让”字变现为日轮，其上深蓝色“吽”字耸然而立，以“嗡赞扎玛哈嘎拉班杂丹查那吽
+[9/10] ^1-12,^1-13  (2 blk, 314 src, 3222 payload) … 4.0s  随后当祈请所欲之义：“嗡，汝已成办众生利，请赐相应诸成就，虽已逝往诸佛刹，复为众生祈降临。”诵“嗡阿吽穆
+[10/10] ^a-1  (1 blk, 147 src, 2494 payload) … 4.1s  译师Dromtön（Brom ston）译。嗡 师日玛哈嘎拉 德日样杂。嗡 扎惹恰 麦吞炯 玛哈雅恰 德
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFs_-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFs_-zh.jsonl
+calls  10 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:10:00 --headings
+source     : 1-SOURCES/Text/At_3CFs_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.5s  吉祥怙主朵玛仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFs_-zh.md  (8 heading(s) translated this run)

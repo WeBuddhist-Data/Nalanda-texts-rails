@@ -1,0 +1,35 @@
+
+===== 2026-12-21T05:03:19 blocks
+source     : 1-SOURCES/Text/Na_3C9r_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 12 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 137 src, 1380 payload) … 5.9s  梵语云：Caturmudrā-niścaya，藏语云：决择四印。
+[2/12] ^1-1,^1-2,^1-3,^1-4  (4 blk, 919 src, 2592 payload) … 5.9s  体具清净妙智慧，
+[3/12] ^1-5  (1 blk, 522 src, 2886 payload) … 4.1s  四刹那即种种、异熟、离相与摧灭。离相示于中位，应从灌顶而了知。依强力方便之加行灌顶，当知离相与俱生住于后
+[4/12] ^1-6  (1 blk, 1087 src, 3665 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.5s  是故，决定非由智慧本智而生俱生。何以故？所谓俱生之自性，乃至诸法无造作之自相。是故，依于羯磨印而得等流果
+[5/12] ^1-7,^1-8,^1-9  (3 blk, 1018 src, 4504 payload) … 11.9s  如是，从无造作之法印自性，出生无造作之俱生。是故，于法印之因性行无分别者，则成大手印之因。若尔，何故世尊
+[6/12] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1047 src, 3892 payload) … 7.4s  唵！法印即法界之自性，离戏论、无分别、无造作、离生起，由大悲自性之胜喜而成为极妙方便，恒常相续，自俱生之
+[7/12] ^2-5,^2-6  (2 blk, 451 src, 2466 payload) … 8.4s  如是亦云：
+[8/12] ^3-1,^3-2  (2 blk, 773 src, 3128 payload) … 5.9s  āḥ所谓“大手印”，因既是印亦是大，故称大手印。即无自性性，已断所知等障，如秋日中天之虚空般无垢，为一切
+[9/12] ^4-1  (1 blk, 739 src, 3409 payload) … 5.3s  hūṃ所谓“誓言手印”，即具圆满受用身与化身相之自性，本初体性为利有情而示现为金刚持嘿噜迦之相，此许为誓
+[10/12] ^4-2,^4-3  (2 blk, 786 src, 4233 payload) … 5.5s  是故，凡愚夫所遍计之一切情器事物，若以俱生之水银点化，彼等即成菩提之黄金。以此便能如实修习三界之轮。如彼
+[11/12] ^a-1  (1 blk, 79 src, 3366 payload) … 5.3s  大阿阇梨Klu sgrub snying po（龙树藏）所造《决择四印》圆满。
+[12/12] ^a-2  (1 blk, 102 src, 2586 payload) … 3.0s  由上师D+hi ri shrI dz+nyA na足前与西藏译师Maban Chobar（Rma ban
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9r_-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9r_-zh.jsonl
+calls  12 planned for 24 blocks; 24 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-5: 1→6
+
+===== 2026-12-21T05:06:17 --headings
+source     : 1-SOURCES/Text/Na_3C9r_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 4.6s  决择四大手印
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9r_-zh.md  (9 heading(s) translated this run)

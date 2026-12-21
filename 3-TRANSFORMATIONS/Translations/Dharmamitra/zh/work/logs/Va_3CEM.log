@@ -1,0 +1,27 @@
+
+===== 2026-12-21T06:42:56 blocks
+source     : 1-SOURCES/Text/Va_3CEM.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 26 total, 0 already in ledger, 26 to do
+batching   : 6 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 121 src, 1367 payload) … 4.2s  梵语云：Viṃśikākārikā；藏语云：二十颂。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1077 src, 2728 payload) … 8.0s  此等唯是唯表色，
+[3/6] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1189 src, 3210 payload) … 8.0s  如是悟入补特伽罗无我，
+[4/6] ^1-20,^1-21,^1-22  (3 blk, 361 src, 2393 payload) … 6.9s  仙人忿恚弹宅迦，
+[5/6] ^a-1  (1 blk, 71 src, 1911 payload) … 3.4s  世亲论师所造《唯识二十颂》圆满毕。
+[6/6] ^a-2  (1 blk, 143 src, 1919 payload) … 5.1s  由印度堪布Jinamitra、Śīlendrabodhi、Dānaśīla，以及主校译师比丘Yeshe 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEM-zh.md  (26/26 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEM-zh.jsonl
+calls  6 planned for 26 blocks; 26 blocks translated
+
+===== 2026-12-21T06:43:31 --headings
+source     : 1-SOURCES/Text/Va_3CEM.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.6s  唯识二十论颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEM-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,33 @@
+
+===== 2026-12-21T00:27:18 blocks
+source     : 1-SOURCES/Text/At_3CGa_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 12 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 37 src, 1074 payload) … 4.0s  顶礼大悲观世音菩萨！
+[2/12] ^1-1  (1 blk, 440 src, 1709 payload) … 6.2s  于面前陈设水食子等诸资具，自身先依仪轨修本尊瑜伽，加持身语意三业。次诵“唵娑嚩婆嚩秫驮萨嚩达摩娑嚩婆嚩秫
+[3/12] ^2-1  (1 blk, 437 src, 2398 payload) … 5.1s  至于情物，当观每一器皿之内，具甘露之自性、种种药草所成之妙树、种种珍宝所成之伏藏宝瓶，以及绸缎等诸般衣服
+[4/12] ^3-1  (1 blk, 292 src, 2898 payload) … 3.6s  从彼等种子字放射光明，策动十方一切善逝之本誓愿，自彼等心间勾召色如乳海般之智慧甘露水流融汇而至，彼等悉皆
+[5/12] ^4-1  (1 blk, 170 src, 3101 payload) … 9.2s  次从修者自身心间放射犹如铁钩与羂索般之光明，勾召五趣众生各依自身形相驻留于前方虚空之中。此即迎请宾客。
+[6/12] ^5-1  (1 blk, 459 src, 2990 payload) … 6.4s  当结金刚合掌印或三叉印，以此咒献供。诵“唵 那莫 萨尔瓦 达他嘎达 阿瓦洛格得 桑拔惹 桑拔惹 吽（oṃ
+[7/12] ^6-1  (1 blk, 87 src, 2787 payload) … 4.8s  次作法施，当尽己所能诵持佛亲口所说的经典偈颂。
+[8/12] ^7-1  (1 blk, 23 src, 2461 payload) … 3.3s  次当发愿。
+[9/12] ^8-1  (1 blk, 281 src, 2526 payload) … 9.3s  次当谛语发誓：以佛实谛、法实谛、僧实谛，以及密咒、明咒、手印、三摩地与自身清净意乐之力，愿诸有情之一切损
+[10/12] ^9-1,^9-2,^9-3,^9-4  (4 blk, 488 src, 2539 payload) … 5.1s  次发愿：
+[11/12] ^a-1  (1 blk, 154 src, 2108 payload) … 3.7s  能遣除一切逆缘障碍、总集一切功德之《无垢水施仪轨》，由阿阇梨吉祥燃灯智（dpal mar me mdza
+[12/12] ^a-2  (1 blk, 177 src, 2164 payload) … 9.6s  此文系请法者干敦善慧（kan ston legs pa'i shes rab）向彼阿阇梨祈请，作为积聚资
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGa_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGa_-zh.jsonl
+calls  12 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T00:28:28 --headings
+source     : 1-SOURCES/Text/At_3CGa_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 4.2s  水食子仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGa_-zh.md  (14 heading(s) translated this run)

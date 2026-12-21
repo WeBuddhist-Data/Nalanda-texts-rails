@@ -1,0 +1,52 @@
+
+===== 2026-12-21T05:19:40 blocks
+source     : 1-SOURCES/Text/Na_3CAg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 147 total, 0 already in ledger, 147 to do
+batching   : 27 calls for 147 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/27] ^I-1  (1 blk, 38 src, 1094 payload) … 3.2s  顶礼吉祥大黑天！
+[2/27] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1178 src, 2659 payload) … 11.4s  朵玛之事业法如下：广作设营框架之后，进行二段禳解仪式。随后身着黑衣，鸣击皮鼓、海螺与诸乐器之声，挥舞彩幡
+[3/27] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 1144 src, 3077 payload) … 5.0s  依怙黑啖肉，
+[4/27] ^1-20,^1-21,^1-22  (3 blk, 912 src, 3052 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+163.0s  此乃修成之无量宫，
+[5/27] ^1-23,^1-24,^1-25,^1-26  (4 blk, 1157 src, 3920 payload) … 7.5s  𡤪！
+[6/27] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (10 blk, 835 src, 3417 payload) … 5.3s  五干骷髅庄严顶，
+[7/27] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46  (10 blk, 824 src, 2695 payload) … 5.0s  右下炽燃宝剑挥，
+[8/27] ^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54,^1-55,^1-56  (10 blk, 1143 src, 3024 payload) … 8.0s  骨灰粉团极严饰，
+[9/27] ^1-57,^1-58,^1-59,^1-60,^1-61,^1-62,^1-63,^1-64  (8 blk, 1129 src, 3269 payload) … 8.3s  以熔铁陨铁之喙爪，
+[10/27] ^1-65,^1-66,^1-67,^1-68,^1-69,^1-70  (6 blk, 1182 src, 3545 payload) … 6.1s  外内密之供养物，
+[11/27] ^1-71,^1-72,^1-73,^1-74,^1-75  (5 blk, 1096 src, 3582 payload) … 6.2s  若违怙主之誓盟，
+[12/27] ^1-76,^1-77,^1-78,^1-79,^1-80,^1-81  (6 blk, 1093 src, 3269 payload) … 7.1s  自东方回遮者，
+[13/27] ^1-82,^1-83,^1-84,^1-85,^1-86,^1-87  (6 blk, 865 src, 3372 payload) … 4.8s  十八大金刚鬼眷属围绕，
+[14/27] ^1-88,^1-89  (2 blk, 1110 src, 3234 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+75.1s  毁誓仇魔之血肉，
+[15/27] ^1-90,^1-91,^1-92,^1-93,^1-94,^1-95  (6 blk, 882 src, 4126 payload) … 5.9s  吽！自上方回遮者，
+[16/27] ^1-96,^1-97,^1-98,^1-99  (4 blk, 1116 src, 3228 payload) … 7.1s  以毁誓仇敌之血肉，
+[17/27] ^1-100,^1-101,^1-102,^1-103  (4 blk, 828 src, 3418 payload) … 6.2s  自南方回遮者，
+[18/27] ^1-104,^1-105,^1-106,^1-107  (4 blk, 1154 src, 3650 payload) … 6.1s  吽！救！自南方黑黄三角坛城中，
+[19/27] ^1-108,^1-109,^1-110,^1-111  (4 blk, 1046 src, 3129 payload) … 7.7s  自后方而回遮者，
+[20/27] ^1-112,^1-113,^1-114,^1-115  (4 blk, 1092 src, 3893 payload) … 9.3s  吽！莫懈怠莫懈怠诸护法！
+[21/27] ^1-116,^1-117,^1-118,^1-119  (4 blk, 995 src, 3731 payload) … 5.4s  吽！吉祥黑袍大怙主，
+[22/27] ^1-120,^1-121,^1-122,^1-123,^1-124  (5 blk, 1141 src, 3690 payload) … 8.0s  吽！吉祥黑袍大怙主，
+[23/27] ^1-125,^1-126,^1-127,^1-128,^1-129,^1-130  (6 blk, 1149 src, 3564 payload) … 6.1s  十万食肉夜叉之机缘已至，请受此供养！
+[24/27] ^1-131  (1 blk, 102 src, 2605 payload) … 2.9s  众皆如是呼“救”击禳。此外，亦当行诸种回遮之事业，并当行其他诸般劝请抛掷诛法利刃（佐尔）之仪轨。
+[25/27] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1148 src, 3888 payload) … 6.3s  随后指示灵线坛道者：
+[26/27] ^2-11,^2-12,^2-13,^2-14  (4 blk, 1173 src, 3234 payload) … 7.2s  居高位者亦缩足，
+[27/27] ^a-1  (1 blk, 52 src, 2627 payload) … 9.3s  圣者黑龙树导师所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAg_-zh.md  (147/147 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAg_-zh.jsonl
+calls  27 planned for 147 blocks; 147 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^1-59: 1→2, ^1-63: 3→1, ^1-96: 8→11, ^1-98: 5→7, ^1-125: 2→5, ^1-131: 3→1
+
+===== 2026-12-21T05:26:24 --headings
+source     : 1-SOURCES/Text/Na_3CAg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 5.3s  鸦面怙主食子线阵仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAg_-zh.md  (6 heading(s) translated this run)

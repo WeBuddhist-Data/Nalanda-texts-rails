@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:30:48 blocks
+source     : 1-SOURCES/Text/At_3CGn_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 191 src, 1427 payload) … 5.9s  《大圣欢喜天秘修成就法》。梵语云：Gaṇapati-guhya-sādhana-nāma；藏语云：Tsh
+[2/5] ^1-1,^1-2  (2 blk, 1094 src, 2897 payload) … 8.3s  菩萨修习利益有情之行，因需无量福德资粮等故，当修成就大圣欢喜天。于不闻人声犬吠之处，高峻雪山之巅，即大自
+[3/5] ^1-3,^1-4,^1-5,^1-6,^1-7  (5 blk, 1085 src, 4111 payload) … 9.0s  空性之中自前方化出“嘎”（gha）字，由彼化为四臂猿猴。从三十三天之所依智慧界，迎请大圣欢喜天融入。自性
+[4/5] ^1-8,^1-9  (2 blk, 768 src, 3429 payload) … 8.5s  次则用于事业法：随心所欲高举男女依处，并于虚空中招引招拂。当如作轮法中所说而行运用。以赤铜制作世间祖翁男
+[5/5] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 962 src, 3882 payload) … 12.4s  次则曼荼罗轮之事业运用：于坛城之上插立四箭。于其上所置娼妓之布上书写，焚烧轮印，置于娼妓舍宅之六辐处。放
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGn_-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGn_-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:31:32 --headings
+source     : 1-SOURCES/Text/At_3CGn_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 3.5s  象头财神密修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGn_-zh.md  (4 heading(s) translated this run)

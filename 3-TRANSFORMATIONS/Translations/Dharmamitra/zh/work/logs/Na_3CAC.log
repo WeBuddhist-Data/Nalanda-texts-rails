@@ -1,0 +1,28 @@
+
+===== 2026-12-21T05:09:21 blocks
+source     : 1-SOURCES/Text/Na_3CAC.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 6 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 52 src, 1102 payload) … 4.4s  顶礼薄伽梵具德金刚手！
+[2/6] ^1-1,^1-2  (2 blk, 337 src, 1829 payload) … 4.6s  欲行圆满近修之持明者，当于静虑室内作青色曼荼罗，陈设青色佛塔、食子、宝瓶、供物及殊胜所依。
+[3/6] ^2-1  (1 blk, 51 src, 1910 payload) … 3.5s  智慧之守护，即修习空而自明。
+[4/6] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 981 src, 3036 payload) … 7.7s  此二无别之守护，即单续取为道而修持之窍诀：
+[5/6] ^3-8  (1 blk, 262 src, 2148 payload) … 4.6s  皈依发心慈悲心，
+[6/6] ^a-1  (1 blk, 76 src, 2143 payload) … 4.5s  愿得解脱诸毒疾。阿阇梨圣龙树造讫。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAC-zh.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAC-zh.jsonl
+calls  6 planned for 13 blocks; 13 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 2→1, ^3-8: 8→9
+
+===== 2026-12-21T05:09:50 --headings
+source     : 1-SOURCES/Text/Na_3CAC.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.0s  七支成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAC-zh.md  (7 heading(s) translated this run)

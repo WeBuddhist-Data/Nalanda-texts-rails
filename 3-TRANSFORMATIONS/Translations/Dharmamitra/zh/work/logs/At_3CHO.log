@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:43:55 blocks
+source     : 1-SOURCES/Text/At_3CHO.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 7 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 47 src, 1157 payload) … 7.5s  顶礼吉祥金刚摧破尊！
+[2/7] ^1-1,^1-2  (2 blk, 709 src, 2255 payload) … 6.5s  欲于部派四忿怒尊坛城中灌顶之具足誓言修持者，当于意乐适悦之房舍中，具足部派四忿怒尊之慢，先修治地等仪轨后
+[3/7] ^1-3,^1-4  (2 blk, 740 src, 3342 payload) … 8.5s  以毒木所制之四橛上系深蓝绫罗冠带。诵“oṃ trāsaya trāsaya vajrakīlikīlāy
+[4/7] ^1-5,^1-6,^1-7  (3 blk, 1173 src, 4046 payload) … 6.5s  其后，密咒师自身以甘露漩真言净化坛城，右手作如三峰金刚杵印，左手于心前持轮器，专注缘于东方之宝瓶，诵“o
+[5/7] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 1168 src, 4424 payload) … 11.0s  于北方，右手作如高举宝杖状，左手作如橛状，诵“oṃ bandha bandha krodha kīlik
+[6/7] ^1-14  (1 blk, 219 src, 2079 payload) … 7.2s  随后收摄坛城，诵吉祥颂。将火供之灰烬用于镇伏事业。向上述上师献供养并如法积聚资粮。开示如何念诵之教敕，令
+[7/7] ^a-1  (1 blk, 118 src, 2029 payload) … 4.1s  由吉祥燃灯贤（Dpal mar me mdzad bzang po）所造《甘露和合：入四忿怒尊坛城甚深灌
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHO-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHO-zh.jsonl
+calls  7 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T00:44:47 --headings
+source     : 1-SOURCES/Text/At_3CHO.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.7s  甘露军荼利四忿怒尊坛城甚深灌顶仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHO-zh.md  (5 heading(s) translated this run)

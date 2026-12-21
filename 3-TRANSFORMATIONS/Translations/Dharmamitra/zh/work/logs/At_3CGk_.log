@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:30:01 blocks
+source     : 1-SOURCES/Text/At_3CGk_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 5 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 31 src, 1115 payload) … 6.7s  顶礼诸上师！
+[2/5] ^1-1,^1-2  (2 blk, 1070 src, 2570 payload) … 10.3s  欲修吉祥怙主者，于心意悦意处安坐于舒适坐垫，先修皈依、发心。观想于莲花与日轮坛城之上有一仰卧之死尸。其上
+[3/5] ^1-3,^1-4,^1-5,^1-6  (4 blk, 576 src, 3682 payload) … 11.6s  征相者：外相、内相、不成相，
+[4/5] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12  (6 blk, 1185 src, 3207 payload) … 9.8s  念诵：“嗡 玛哈嘎拉 哈纳哈纳 班杂纳 达拉 松形松形 吽 呸 娑哈。”（oṃ mahākāla han
+[5/5] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (8 blk, 523 src, 2416 payload) … 7.8s  右手执持钺刀者，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGk_-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGk_-zh.jsonl
+calls  5 planned for 21 blocks; 21 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→9, ^1-8: 1→4
+
+===== 2026-12-21T00:30:47 --headings
+source     : 1-SOURCES/Text/At_3CGk_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 5.6s  持钺刀智慧怙主自生念诵及赞颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGk_-zh.md  (3 heading(s) translated this run)

@@ -1,0 +1,34 @@
+
+===== 2026-12-21T01:23:59 blocks
+source     : 1-SOURCES/Text/Ch_3CCZ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 72 total, 0 already in ledger, 72 to do
+batching   : 11 calls for 72 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 137 src, 1393 payload) … 3.4s  梵语云：Triśaraṇasaptati，藏语云：皈依三宝七十颂。
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1111 src, 2795 payload) … 6.7s  优婆塞等归依三，
+[3/11] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1098 src, 3146 payload) … 10.1s  若离戏论之智慧，
+[4/11] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (9 blk, 1095 src, 3139 payload) … 6.5s  如意宝珠虽无有，
+[5/11] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (9 blk, 1089 src, 3132 payload) … 6.8s  尽离染与寂灭涅槃，
+[6/11] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1082 src, 3137 payload) … 6.4s  若未生起圣道者，
+[7/11] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53,^1-54  (9 blk, 1127 src, 3173 payload) … 6.2s  彼等非有真涅槃，
+[8/11] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61,^1-62  (8 blk, 1120 src, 3168 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.9s  如是广博三藏中，
+[9/11] ^1-63,^1-64,^1-65,^1-66,^1-67,^1-68  (6 blk, 645 src, 2865 payload) … 7.1s  一切相智之智慧，
+[10/11] ^a-1  (1 blk, 52 src, 1797 payload) … 4.4s  月称论师所造圆满。
+[11/11] ^a-2  (1 blk, 138 src, 1794 payload) … 13.9s  由印度亲教师、大班智达阿底峡（Dīpaṃkaraśrījñāna）与译师比丘仁钦桑布（Rin chen 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCZ-zh.md  (72/72 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ch_3CCZ-zh.jsonl
+calls  11 planned for 72 blocks; 72 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-58: 4→3
+
+===== 2026-12-21T01:26:51 --headings
+source     : 1-SOURCES/Text/Ch_3CCZ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.8s  皈依三宝七十颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCZ-zh.md  (6 heading(s) translated this run)

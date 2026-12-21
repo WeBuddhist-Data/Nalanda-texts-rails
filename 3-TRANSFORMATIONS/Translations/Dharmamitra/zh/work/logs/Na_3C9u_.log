@@ -1,0 +1,41 @@
+
+===== 2026-12-21T05:04:21 blocks
+source     : 1-SOURCES/Text/Na_3C9u_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 50 total, 0 already in ledger, 50 to do
+batching   : 19 calls for 50 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/19] ^I-1  (1 blk, 47 src, 1099 payload) … 2.8s  阿阇梨Klu sgrub snying po亲口所说：
+[2/19] ^1-1,^1-2,^1-3  (3 blk, 1175 src, 2680 payload) … 8.5s  希求之喻似黄色，
+[3/19] ^1-4,^1-5  (2 blk, 204 src, 3330 payload) … 7.7s  若人有所希求者，
+[4/19] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 835 src, 3275 payload) … 9.0s  往昔之时，有一位名为善客的王子。其父王大力刹帝利为他灌顶加冕，并告诫说：“嗟，王子！当谨严守门，精勤莫令
+[5/19] ^3-1,^3-2,^3-3  (3 blk, 418 src, 2267 payload) … 6.7s  昔时于鸡足山，比丘阿波罗罗（Apalāla）行至彼处，极受干渴逼恼，误以阳焰为水而往饮之。后极度疲乏，坐
+[6/19] ^4-1  (1 blk, 790 src, 2699 payload) … 5.9s  昔时髀生王（Uruveḷa/Ūruja）有五百王妃，育有一千子。王子那迦（Nāga）乞娶仙人巴嘎摩（Dp
+[7/19] ^5-1,^5-2,^5-3  (3 blk, 658 src, 3549 payload) … 6.6s  往昔于祇陀林中，王子悉达多（Don grub）与黑魔提婆达多（Lha sbyin）二者生为共命鸟，一体而
+[8/19] ^6-1  (1 blk, 1135 src, 3384 payload) … 11.5s  往昔于迦毗罗卫城中，有名为尼玛钦（Nyi ma sbyin）的婆罗门，拥有一颗名为牟娑罗揭婆（musār
+[9/19] ^7-1,^7-2,^7-3  (3 blk, 1088 src, 4373 payload) … 8.8s  往昔在人间摩揭陀国，有名为高丽玛（Ko'u ri ma）的染妇，居于城郊一茅舍中。其将红黄色染料盛于一瓦
+[10/19] ^7-4,^7-5  (2 blk, 304 src, 3322 payload) … 4.5s  不凭心力而前行，
+[11/19] ^8-1,^8-2,^8-3  (3 blk, 728 src, 3046 payload) … 4.8s  往昔在憍萨罗国，有一位名为雅舒哈的比丘，因修习遮止六聚之禅定，出入息与动转皆息止，得寿五百年。尔时，转轮
+[12/19] ^9-1  (1 blk, 474 src, 2797 payload) … 4.5s  往昔有一名为珍纳巴（'Dzin na pa）的婆罗门，在凉殿中寝卧时于梦中见：善男子，当起行清净之行！发
+[13/19] ^10-1,^10-2,^10-3  (3 blk, 800 src, 3687 payload) … 5.9s  往昔有一名为桑炯（Bzang skyong）之王的公主，以身语意三业与资具，承事供养名为杰古达摩（Sky
+[14/19] ^11-1,^11-2,^11-3,^11-4,^11-5  (5 blk, 779 src, 3432 payload) … 6.0s  如《吉祥第一续》中所说：
+[15/19] ^12-1,^12-2,^12-3  (3 blk, 1101 src, 3497 payload) … 10.1s  吉祥东比黑噜嘎（Ḍombī Heruka）之弟子名吉祥僧伽（Shrī sing nga）者，于空行母及男
+[16/19] ^13-1,^13-2,^13-3  (3 blk, 896 src, 3906 payload) … 6.0s  达摩波罗王（Dharmapāla）之女名恒伽（Gaṅgā）者，阅如来一切经续，生如实解悟而作修习。其后，
+[17/19] ^14-1,^14-2,^14-3  (3 blk, 648 src, 3364 payload) … 5.4s  羯罗拏王（Karṇa）之子名讫栗瑟拏（Kṛṣṇa）者，宗奉中观至上，遂谤毁一切教法及论典。其后为北方夜叉
+[18/19] ^15-1,^15-2  (2 blk, 1063 src, 3464 payload) … 7.2s  有一名曰唐桑鲁之王，从吉祥甘巴拉（Kambala）受灌顶后，于邬坚（Uḍḍiyāna）之尸陀林中修习乐受
+[19/19] ^15-3,^15-4,^15-5  (3 blk, 813 src, 3947 payload) … 5.4s  初以空性理，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9u_-zh.md  (50/50 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9u_-zh.jsonl
+calls  19 planned for 50 blocks; 50 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^4-1: 1→8, ^6-1: 1→9, ^13-2: 8→9, ^14-1: 1→3, ^15-1: 1→6
+
+===== 2026-12-21T05:06:29 --headings
+source     : 1-SOURCES/Text/Na_3C9u_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 8.4s  四颂半论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9u_-zh.md  (17 heading(s) translated this run)

@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:05:35 blocks
+source     : 1-SOURCES/Text/At_3CFj_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 7 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 106 src, 1335 payload) … 3.7s  梵语云：Caryāgīti，藏语云：Spyod pa'i glu（行道道歌）。
+[2/7] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1126 src, 2756 payload) … 9.4s  顶礼吉祥金刚座主！
+[3/7] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (10 blk, 1177 src, 3285 payload) … 6.4s  诸种分别所生一切事，
+[4/7] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 1080 src, 2946 payload) … 10.7s  乃至真如日轮升起时，
+[5/7] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (6 blk, 875 src, 3088 payload) … 9.4s  屡屡跨骑白骨骑，
+[6/7] ^a-1  (1 blk, 98 src, 2009 payload) … 4.2s  大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）所造《戒律行歌》圆满。
+[7/7] ^a-2  (1 blk, 92 src, 1937 payload) … 4.0s  班智达跋折罗波尼（Badzra pA Ni）与译师比丘却吉协绕（Chos kyi shes rab）翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFj_-zh.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFj_-zh.jsonl
+calls  7 planned for 35 blocks; 35 blocks translated
+
+===== 2026-12-21T00:06:23 --headings
+source     : 1-SOURCES/Text/At_3CFj_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.9s  行歌
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFj_-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:30:08 blocks
+source     : 1-SOURCES/Text/At_3CGl_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 6 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 245 src, 1527 payload) … 3.8s  《极速大天障碍王成就法》。梵语云：Buṇa-deva-mahā-bigha-rā-dzā-sā-dha-
+[2/6] ^1-1,^1-2  (2 blk, 700 src, 2571 payload) … 6.6s  在怡人之境、悦意之舍中，若欲开启成办所求之事业，当先悬挂唐卡画像，陈设供品与朵玛，自己安坐于舒适之垫上，
+[3/6] ^2-1  (1 blk, 85 src, 2497 payload) … 8.6s  “唵 嘎嘎悉地悉地 萨尔瓦阿尔塔萨达美 普拉萨达雅 吽 匝匝 娑哈”（Oṃ gaḥ gaḥ siddhi
+[4/6] ^3-1  (1 blk, 38 src, 2585 payload) … 3.8s  近修咒为：“唵 阿 嘎 吽 娑哈”（Oṃ a gaḥ hūṃ svāhā）。
+[5/6] ^4-1,^4-2,^4-3  (3 blk, 479 src, 3057 payload) … 5.3s  近修之遍数：念诵真言百遍或千遍后，当诵事业真言百遍。以黑芝麻修作所欲之一切事业。
+[6/6] ^a-1  (1 blk, 41 src, 2067 payload) … 5.8s  阿阇梨燃灯智（Atiśa）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGl_-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGl_-zh.jsonl
+calls  6 planned for 10 blocks; 10 blocks translated
+
+===== 2026-12-21T00:30:42 --headings
+source     : 1-SOURCES/Text/At_3CGl_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.1s  极速大天障碍王成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGl_-zh.md  (8 heading(s) translated this run)

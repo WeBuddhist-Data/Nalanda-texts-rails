@@ -1,0 +1,30 @@
+
+===== 2026-12-21T05:08:37 blocks
+source     : 1-SOURCES/Text/Na_3CA9.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 9 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 160 src, 1413 payload) … 3.2s  梵语云：Nīlāmbaradhara-upasiddhi-nāma；藏语云：蓝袍尊者近成就。
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 665 src, 2383 payload) … 7.2s  上师金刚持，
+[3/9] ^2-1,^2-2,^2-3  (3 blk, 278 src, 2534 payload) … 6.5s  宝瓶之内于汉纸，
+[4/9] ^3-1  (1 blk, 30 src, 1761 payload) … 4.8s  众多灌顶如论作。
+[5/9] ^4-1,^4-2  (2 blk, 214 src, 2066 payload) … 3.6s  外内供品恒奉献，
+[6/9] ^5-1  (1 blk, 310 src, 2002 payload) … 6.1s  随力诵匝百与千，
+[7/9] ^6-1,^6-2  (2 blk, 469 src, 2716 payload) … 5.3s  焚无始障近悉地，
+[8/9] ^a-1  (1 blk, 91 src, 2471 payload) … 7.9s  导师龙树所造《令近悉地佛塔口诀》圆满。
+[9/9] ^a-2  (1 blk, 120 src, 2211 payload) … 4.1s  印度堪智燃灯吉祥智（Atiśa）与吐蕃译师嘉·精进狮子（Gya Tsondru Senge, Rgya 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA9-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA9-zh.jsonl
+calls  9 planned for 17 blocks; 17 blocks translated
+
+===== 2026-12-21T05:09:26 --headings
+source     : 1-SOURCES/Text/Na_3CA9.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 4.0s  蓝衣金刚手近修成就仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA9-zh.md  (11 heading(s) translated this run)

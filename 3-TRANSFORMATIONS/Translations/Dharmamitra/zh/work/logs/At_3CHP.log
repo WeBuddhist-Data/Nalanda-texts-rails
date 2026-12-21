@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:44:20 blocks
+source     : 1-SOURCES/Text/At_3CHP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 7 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1  (1 blk, 47 src, 1155 payload) … 3.9s  敬礼吉祥金刚摧破！
+[2/7] ^1-1,^1-2  (2 blk, 877 src, 2420 payload) … 9.7s  欲于二十八宿坛城中灌顶之具戒修行者，当于悦意房舍内散布散花，先行地法等事，而后建立诸宿之坛城。中央为八叶
+[3/7] ^1-3,^1-4,^1-5  (3 blk, 885 src, 3667 payload) … 6.2s  随后，以一切庄严严饰二十九只宝瓶，涂抹各种香水以作各自之标识，置于相应方位。于四方四隅以橛围绕而置，其间
+[4/7] ^1-6,^1-7,^1-8  (3 blk, 980 src, 3745 payload) … 8.8s  于南方生起：星宿，身色黄，具百千无量手臂，以诸宝严饰，诸手持火，骑鸟；张宿，身色浅青，手持水，骑象；翼宿
+[5/7] ^1-9,^1-10  (2 blk, 1094 src, 4004 payload) … 7.2s  危宿，身色深蓝，诸手持杖，骑云；室宿，身色黄绿，诸手持花猫，骑鹅；壁宿，身色青绿，手持青牛，骑山羊；奎宿
+[6/7] ^1-11,^1-12,^1-13  (3 blk, 484 src, 4193 payload) … 5.6s  其后，随宜行供养与赞颂等诸差别事，为所希求之诸事作祈请。随后，弟子着新衣，出浴后引入坛城，为指示投花所中
+[7/7] ^a-1  (1 blk, 39 src, 2085 payload) … 6.0s  吉祥燃灯贤（Dīpaṅkarabhadra）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHP-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHP-zh.jsonl
+calls  7 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T00:45:08 --headings
+source     : 1-SOURCES/Text/At_3CHP.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.8s  二十八宿灌顶坛城仪轨·金刚铠甲
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHP-zh.md  (5 heading(s) translated this run)

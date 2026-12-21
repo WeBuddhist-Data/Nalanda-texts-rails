@@ -1,0 +1,29 @@
+
+===== 2026-12-21T01:11:01 blocks
+source     : 1-SOURCES/Text/At_3CHy_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 33 total, 0 already in ledger, 33 to do
+batching   : 8 calls for 33 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 192 src, 1474 payload) … 7.1s  梵语云：萨尔瓦嘎尔玛阿瓦惹纳尾效达呢曼扎拉尾提（Sarva-karma-āvaraṇa-viśodhan
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1117 src, 2952 payload) … 10.7s  顶礼如实宣说者，
+[3/8] ^1-11,^1-12,^1-13  (3 blk, 364 src, 2511 payload) … 4.8s  以诸主尊之心咒，
+[4/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 1027 src, 3100 payload) … 5.5s  如是所说于此差别者：
+[5/8] ^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (7 blk, 1174 src, 3430 payload) … 14.3s  咸皆菩萨跏趺坐，
+[6/8] ^2-16  (1 blk, 87 src, 2126 payload) … 2.5s  书写此法诸善业，
+[7/8] ^a-1  (1 blk, 66 src, 2058 payload) … 4.4s  阿底峡（Atiśa）阿阇梨所造之坛城仪轨圆满。
+[8/8] ^a-2  (1 blk, 54 src, 1913 payload) … 4.8s  由该班智达亲自与译师仁钦桑波（Rin chen bzang po）共同翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHy_-zh.md  (33/33 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHy_-zh.jsonl
+calls  8 planned for 33 blocks; 33 blocks translated
+
+===== 2026-12-21T01:11:55 --headings
+source     : 1-SOURCES/Text/At_3CHy_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.5s  摧灭一切业障坛城仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHy_-zh.md  (7 heading(s) translated this run)

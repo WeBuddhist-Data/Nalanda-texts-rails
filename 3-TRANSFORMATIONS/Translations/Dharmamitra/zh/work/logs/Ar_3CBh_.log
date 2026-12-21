@@ -1,0 +1,65 @@
+
+===== 2026-12-20T13:06:02 blocks
+source     : 1-SOURCES/Text/Ar_3CBh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 138 total, 0 already in ledger, 138 to do
+batching   : 36 calls for 138 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1,^I-2  (2 blk, 132 src, 1379 payload) … 5.0s  梵语云：Jñāneśvarī-sādhana-nāma；藏语云：智自在母成就法。
+[2/36] ^II-1  (1 blk, 123 src, 1606 payload) … 10.1s  方便智慧胜体性，
+[3/36] ^1-1,^1-2,^1-3,^1-4  (4 blk, 969 src, 2877 payload) … 7.5s  对此，初得开许之瑜伽士，应于右手掌中观想阿（A）字，于食指等诸指上，如次观想苏（SUṃ）、克熏（KṢUṃ
+[4/36] ^1-5,^1-6,^1-7  (3 blk, 1016 src, 3397 payload) … 18.3s  结金刚缚印而伸直中指，如针印般结之，旋转而布设金刚网与金刚栏等。诵“嗡达杜娑哈”（OM ḌA ṬU SV
+[5/36] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1091 src, 4338 payload) … 14.9s  佛陀法以及僧伽，
+[6/36] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (6 blk, 1033 src, 3092 payload) … 11.3s  生于大菩提之中，
+[7/36] ^1-21,^1-22,^1-23  (3 blk, 1085 src, 3603 payload) … 12.3s  随后观想月轮，诵云：“oṃ jñāna aham”。于其上方，亦应观想面前出现由“a”等字所生之月轮。于
+[8/36] ^1-24,^1-25,^1-26  (3 blk, 940 src, 3960 payload) … 11.6s  随后诵云：“oṃ uddhapo 'haṃ ā ā ā oṃ hūṃ svāhā”。又诵：“oṃ yog
+[9/36] ^1-27,^1-28,^1-29,^1-30  (4 blk, 1085 src, 4038 payload) … 
+===== 2026-12-20T20:40:32 blocks
+source     : 1-SOURCES/Text/Ar_3CBh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 138 total, 29 already in ledger, 109 to do
+batching   : 28 calls for 109 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/28] ^1-27,^1-28,^1-29,^1-30  (4 blk, 1085 src, 4038 payload) … 7.0s  毗卢遮那、阿閦、宝生、无量光与业怙主诸尊，身色依次为白、蓝、黄、红、绿。其显现之相，依次观想为最胜菩提印
+[2/28] ^1-31,^1-32,^1-33,^1-34,^1-35  (5 blk, 1048 src, 3460 payload) … 6.7s  于其中央，应见月轮以五狮子座善为严饰，具足白盖。中央狮子座上加持莲花，其上日轮以“hūṃ”字为标志；由此
+[3/28] ^1-36,^1-37,^1-38,^1-39  (4 blk, 1111 src, 3412 payload) … 12.5s  以“smryuṃ”字化狮子面母，以“hmryuṃ”字化虎面母，以“ymryuṃ”字化豺狼面母，以“kṣm
+[4/28] ^1-40,^1-41  (2 blk, 655 src, 3190 payload) … 5.7s  双手结金刚拳，伸中指且令指端相合，为智慧天女根本印。结金刚缚而大拇指与中指相合，为金刚天女印。即由此印而
+[5/28] ^1-42,^1-43,^1-44,^1-45  (4 blk, 1132 src, 3702 payload) … 12.5s  oṃ phuṃ svāhā, oṃ pheṃ svāhā, oṃ phroṃ svāhā, oṃ phr
+[6/28] ^1-46,^1-47,^1-48,^1-49,^1-50  (5 blk, 787 src, 3200 payload) … 8.1s  解脱有及无，
+[7/28] ^2-1,^2-2,^2-3  (3 blk, 953 src, 3162 payload) … 14.3s  此后，于朵玛器中悉皆具足诸食用之物，将新鲜鱼肉、具足真实肉之五甘露并同五钩安放于前，以金刚手触之，用一切
+[8/28] ^2-4,^2-5,^2-6  (3 blk, 781 src, 3599 payload) … 6.9s  于喉间明观佛塔之相，献三次注滴供养。向身、语、意各献三次。向一切瑜伽母献三次注滴供养。诵：“pi ci 
+[9/28] ^2-7,^2-8,^2-9  (3 blk, 1064 src, 3866 payload) … 7.8s  其后，于坛城之外三角红色坛城之周缘，当观第五之五的外围诸尊居于八方。当观居于尸垫之空行母，以及忿怒五尊持
+[10/28] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17  (8 blk, 1178 src, 4132 payload) … 9.7s  于左胁处陈设食子之器，右手竖立期克印，左手结三幡印，诵食子偈诵三遍而作坚固回向：
+[11/28] ^2-18,^2-19,^2-20,^2-21,^2-22,^2-23,^2-24  (7 blk, 1096 src, 3358 payload) … 7.9s  念诵：“唵 嘎嘎达纳 瓦瓦班达纳 喀喀卡达纳 萨尔瓦度希达纳 哈纳哈纳 嘎达雅嘎达雅 阿木嘎夏 伊当嘎惹
+[12/28] ^2-25,^2-26  (2 blk, 401 src, 2304 payload) … 10.0s  系属彼支证大乐菩提，
+[13/28] ^2-27,^2-28,^2-29  (3 blk, 1190 src, 3476 payload) … 9.8s  光明自性种子摩尼种姓所生无垢身，
+[14/28] ^2-30,^2-31,^2-32,^2-33,^2-34  (5 blk, 1025 src, 4121 payload) … 12.0s  未度者我当令度，
+[15/28] ^2-35,^2-36,^2-37,^2-38,^2-39  (5 blk, 653 src, 3090 payload) … 5.6s  尸陀林主悉地容，
+[16/28] ^2-40,^2-41,^2-42,^2-43,^2-44  (5 blk, 1036 src, 3111 payload) … 6.4s  按上文所说之次第圆满自加持，供养自身后，当先依瓶预备之次第而作。于金等瓶中盛满五宝、药、乳及神圣所依之水
+[17/28] ^2-45,^2-46,^2-47,^2-48  (4 blk, 1147 src, 3418 payload) … 12.4s  随后将诸物盛于器皿之中，右方积置护摩物，左方依次陈列金刚杵与铃，并安放朵玛器与阏伽器。以具吉祥草结之息除
+[18/28] ^2-49,^2-50,^2-51,^2-52  (4 blk, 784 src, 3626 payload) … 9.2s  随后依此次第作供养：诵“唵 嚩日啰 健驮 娑诃”（oṃ vajragandhe svāhā），供涂香。诵
+[19/28] ^2-53,^2-54,^2-55  (3 blk, 1028 src, 3342 payload) … 11.2s  如前施作金刚围等，其后行沐浴者，应依沐浴仪轨，以殊胜涂香奉献于本尊之身。诵“唵·吽·松·克松·永·吽·发
+[20/28] ^2-56,^2-57,^2-58,^2-59  (4 blk, 982 src, 3862 payload) … 12.1s  随后以钻木等生起火，以吉祥草水作三次洒净，行供养后投入火坛之中。诵“唵·跋折罗·药叉·吽”加持酥油七遍，
+[21/28] ^2-60,^2-61,^2-62,^2-63  (4 blk, 963 src, 3561 payload) … 14.4s  随后诵“唵·因捺罗耶·娑诃”、“唵·阎摩耶·娑诃”、“唵·嚩噜拏耶·娑诃”、“唵·吠室啰嚩拏耶·娑诃”、
+[22/28] ^2-64,^2-65,^2-66  (3 blk, 992 src, 3391 payload) … 7.1s  随后，观想于前述之前方，当观想Jñānaḍākinī（智慧空行母）居于火中。设盛宴会，亦以作嬉女等善加供
+[23/28] ^2-67,^2-68,^2-69,^2-70  (4 blk, 738 src, 3595 payload) … 11.4s  随后，当设前述之朵玛坛城轮，以如前所说之一切咒语与手印献供朵玛。诵“唵·咕噜·咕噜·摩诃·瓦达哩·吽·娑
+[24/28] ^2-71,^2-72,^2-73  (3 blk, 913 src, 3064 payload) … 11.4s  随后宣说供养之仪轨：张设华盖，垂悬种种天衣，以芳馨之白香粉制成四方形曼荼罗，并用白色涂敷宝瓶与中央器皿。
+[25/28] ^2-74,^2-75,^2-76,^2-77  (4 blk, 1021 src, 3768 payload) … 8.3s  身色白，具二臂，以菩萨跏趺坐而住，当观其左手持金刚杵、右手持杖。其东方为Rdo rje ma，北方为忿怒
+[26/28] ^2-78,^2-79,^2-80,^2-81,^2-82,^2-83  (6 blk, 895 src, 3360 payload) … 5.7s  于息灾法中，当备白色供品，面朝东方而行供养。于偈颂之间安插姓名而作劝请。以食指拨动一百颗数珠之念珠，以寂
+[27/28] ^a-1  (1 blk, 68 src, 1835 payload) … 3.5s  圣天（phags pa lha）所造吉祥智慧自在母成就法圆满。
+[28/28] ^a-2  (1 blk, 98 src, 1708 payload) … 5.4s  由班智达Smṛtijñānakīrti翻译。后由班智达Samayaśrījñāna对照梵文原本校订。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBh_-zh.md  (138/138 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBh_-zh.jsonl
+calls  28 planned for 109 blocks; 109 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^1-43: 1→5, ^2-5: 1→5, ^2-24: 3→1, ^2-27: 1→20, ^2-66: 1→6
+
+===== 2026-12-20T20:44:47 --headings
+source     : 1-SOURCES/Text/Ar_3CBh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 9.8s  智慧自在母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBh_-zh.md  (11 heading(s) translated this run)

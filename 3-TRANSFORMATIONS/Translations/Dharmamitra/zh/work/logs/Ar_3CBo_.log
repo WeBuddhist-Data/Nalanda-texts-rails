@@ -1,0 +1,39 @@
+
+===== 2026-12-20T20:48:15 blocks
+source     : 1-SOURCES/Text/Ar_3CBo_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 106 total, 0 already in ledger, 106 to do
+batching   : 17 calls for 106 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1,^I-2  (2 blk, 128 src, 1373 payload) … 4.0s  梵语云：Pratipatti-sāra-śatakaṃ；藏语云：解悟心要百颂。
+[2/17] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1118 src, 2802 payload) … 6.0s  何者虽具极妙诸法平等性，
+[3/17] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (7 blk, 1093 src, 3234 payload) … 11.5s  诸相一切悉离相，
+[4/17] ^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (7 blk, 1191 src, 3480 payload) … 9.1s  犹如信度罗粉所染污，
+[5/17] ^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (8 blk, 1087 src, 3170 payload) … 7.5s  所谓苦乐之二种差别，
+[6/17] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37  (8 blk, 1147 src, 3191 payload) … 8.3s  彼相亦是无相性，
+[7/17] ^1-38,^1-39,^1-40,^1-41,^1-42,^1-43  (6 blk, 912 src, 3011 payload) … 15.2s  奇哉智慧奇智慧！
+[8/17] ^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (7 blk, 1107 src, 3149 payload) … 8.9s  以风策发般若母，拙火炽燃极明广，
+[9/17] ^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59  (9 blk, 1169 src, 3343 payload) … 9.4s  数目亦是证悟性，
+[10/17] ^1-60,^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68,^1-69  (10 blk, 1176 src, 3207 payload) … 7.4s  虽无实事惑乱心，
+[11/17] ^1-70,^1-71,^1-72,^1-73,^1-74,^1-75,^1-76,^1-77,^1-78  (9 blk, 1175 src, 3196 payload) … 8.2s  此等五波罗蜜多，
+[12/17] ^1-79,^1-80,^1-81,^1-82,^1-83,^1-84,^1-85,^1-86  (8 blk, 1099 src, 3227 payload) … 10.1s  此处无别所修法，
+[13/17] ^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94  (8 blk, 1139 src, 3330 payload) … 6.4s  如是食子之次第，
+[14/17] ^1-95,^1-96,^1-97,^1-98,^1-99,^1-100  (6 blk, 989 src, 3077 payload) … 9.9s  因断除一切分别，
+[15/17] ^1-101,^1-102  (2 blk, 313 src, 2693 payload) … 6.6s  以事物体意趣多众大抵游戏之味，
+[16/17] ^a-1  (1 blk, 57 src, 2223 payload) … 9.7s  大阿阇梨Kāṇadeva所造圆满。
+[17/17] ^a-2  (1 blk, 277 src, 2120 payload) … 9.2s  此乃东方萨特那迦罗（Sadnagara）之长老、大乘善知识、智者成就庄严吉祥林宝（Śrīvanaratn
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBo_-zh.md  (106/106 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBo_-zh.jsonl
+calls  17 planned for 106 blocks; 106 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-34: 3→2, ^1-38: 3→4, ^1-44: 3→4, ^1-78: 3→2
+
+===== 2026-12-20T20:50:43 --headings
+source     : 1-SOURCES/Text/Ar_3CBo_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.9s  开晓百精要
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBo_-zh.md  (6 heading(s) translated this run)

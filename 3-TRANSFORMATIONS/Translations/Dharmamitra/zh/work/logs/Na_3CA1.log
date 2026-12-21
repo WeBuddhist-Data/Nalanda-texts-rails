@@ -1,0 +1,23 @@
+
+===== 2026-12-20T13:04:43 blocks
+seeded 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/about.md
+source     : 1-SOURCES/Text/Na_3CA1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 1 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 313 src, 1552 payload) … 8.3s  顶礼诸上师！
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA1-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA1-zh.jsonl
+calls  1 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-20T13:04:52 --headings
+source     : 1-SOURCES/Text/Na_3CA1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 6.9s  第七支分罪
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA1-zh.md  (2 heading(s) translated this run)

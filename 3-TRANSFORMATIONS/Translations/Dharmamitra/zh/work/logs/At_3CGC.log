@@ -1,0 +1,27 @@
+
+===== 2026-12-21T00:18:29 blocks
+source     : 1-SOURCES/Text/At_3CGC.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 5 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 73 src, 1315 payload) … 6.0s  吉祥马头明王成就法
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1125 src, 2706 payload) … 9.5s  断除于无义者作害等业，
+[3/5] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 698 src, 2744 payload) … 10.1s  褐黑头发向上耸立，
+[4/5] ^1-14  (1 blk, 716 src, 2490 payload) … 10.8s  唵哈哈嘿嘿赫林赫林赫利赫利吽吽呸呸（oṃ ha ha hi hi hrīṃ hrīṃ hrī hrī h
+[5/5] ^a-1  (1 blk, 87 src, 3138 payload) … 3.2s  吉祥马头明王成就法，大阿阇梨吉祥燃灯智（dpal mar me mdzad ye shes）造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGC-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGC-zh.jsonl
+calls  5 planned for 17 blocks; 17 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-14: 1→9
+
+===== 2026-12-21T00:19:09 --headings
+source     : 1-SOURCES/Text/At_3CGC.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.6s  吉祥马头明王成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGC-zh.md  (5 heading(s) translated this run)

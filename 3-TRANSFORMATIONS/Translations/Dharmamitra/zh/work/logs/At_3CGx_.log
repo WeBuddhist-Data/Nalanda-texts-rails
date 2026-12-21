@@ -1,0 +1,28 @@
+
+===== 2026-12-21T00:32:25 blocks
+source     : 1-SOURCES/Text/At_3CGx_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 32 total, 0 already in ledger, 32 to do
+batching   : 6 calls for 32 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 177 src, 1442 payload) … 9.5s  梵语云：菩提萨埵遮耶苏得利讫哩多波嚩啰（Bodhisattvacaryāsūtrīkṛtāvavāda）
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1149 src, 2917 payload) … 8.0s  欲求定胜菩提果，
+[3/6] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (8 blk, 1096 src, 3212 payload) … 10.4s  高下同道诸友处，
+[4/6] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (8 blk, 1072 src, 3080 payload) … 6.3s  莫赞莫毁不善业，
+[5/6] ^1-27,^1-28,^1-29  (3 blk, 372 src, 2479 payload) … 7.2s  断除耽著我见根，
+[6/6] ^a-1  (1 blk, 60 src, 1925 payload) … 3.9s  大阿阇黎吉祥燃灯智造讫。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGx_-zh.md  (32/32 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGx_-zh.jsonl
+calls  6 planned for 32 blocks; 32 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-25: 4→5
+
+===== 2026-12-21T00:33:10 --headings
+source     : 1-SOURCES/Text/At_3CGx_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 7.3s  菩萨行略集要门
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGx_-zh.md  (5 heading(s) translated this run)

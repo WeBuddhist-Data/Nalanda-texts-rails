@@ -1,0 +1,22 @@
+
+===== 2026-12-21T01:22:10 blocks
+source     : 1-SOURCES/Text/Ch_3CCU.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 1 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/1] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 175 src, 1471 payload) … 5.2s  月称（Candrakīrti）说道：
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCU-zh.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ch_3CCU-zh.jsonl
+calls  1 planned for 5 blocks; 5 blocks translated
+
+===== 2026-12-21T01:22:16 --headings
+source     : 1-SOURCES/Text/Ch_3CCU.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 2 total, 0 already in ledger, 2 to do
+batching   : 1 call(s) for 2 heading(s)
+[1/1] 2 heading(s) ^0… 3.0s  五十成就者传明点光鬘
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCU-zh.md  (2 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:28:16 blocks
+source     : 1-SOURCES/Text/Na_3CB0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 5 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 89 src, 1140 payload) … 7.0s  梵语云：Ratnāsūkoṣa-nāma；华语云：无生宝藏论。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1186 src, 2736 payload) … 9.3s  大孔雀如孔雀般妙美之善逝佛母，
+[3/5] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (7 blk, 1121 src, 3178 payload) … 5.9s  诸事实唯显现时，
+[4/5] ^a-1  (1 blk, 80 src, 2049 payload) … 3.4s  《无生珍宝藏》由圣者Klu sgrub snying po（鲁珠宁波）所造圆满。
+[5/5] ^a-2  (1 blk, 80 src, 1986 payload) … 4.3s  由印度堪布Ka na ka*barma与译师Sur+ya kIrtis于拉萨小昭寺翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB0-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CB0-zh.jsonl
+calls  5 planned for 19 blocks; 19 blocks translated
+
+===== 2026-12-21T05:28:46 --headings
+source     : 1-SOURCES/Text/Na_3CB0.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.4s  无生宝藏论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB0-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-21T05:44:54 blocks
+source     : 1-SOURCES/Text/Na_3CBR.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 5 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 112 src, 1349 payload) … 4.5s  梵语云：Vajrapraṇidhānam；藏语云：金刚愿。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1091 src, 2727 payload) … 5.3s  愿如智慧海，
+[3/5] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1124 src, 3128 payload) … 5.9s  人若唯由见，
+[4/5] ^a-1  (1 blk, 62 src, 1886 payload) … 3.8s  吉祥龙树足所造《金刚愿》圆满。
+[5/5] ^a-2  (1 blk, 360 src, 2112 payload) … 5.4s  东印度大班智达、证得成就之自在吉祥Vanaratna亲临，与承蒙其恩德而略知梵文之比丘说法语索南嘉措德（
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBR-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBR-zh.jsonl
+calls  5 planned for 21 blocks; 21 blocks translated
+
+===== 2026-12-21T05:45:19 --headings
+source     : 1-SOURCES/Text/Na_3CBR.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 4.8s  金刚愿文
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBR-zh.md  (6 heading(s) translated this run)

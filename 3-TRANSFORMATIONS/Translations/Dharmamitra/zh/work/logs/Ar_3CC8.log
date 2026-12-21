@@ -1,0 +1,27 @@
+
+===== 2026-12-20T20:59:49 blocks
+source     : 1-SOURCES/Text/Ar_3CC8.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 5 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 175 src, 1431 payload) … 11.0s  梵语云：Śrī-kāka-mahākāla-caturbhuja-sādhana-nāma；藏语云：吉祥
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1061 src, 2814 payload) … 9.8s  敬礼具德饮血众生怙，
+[3/5] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (8 blk, 964 src, 3447 payload) … 11.1s  虎皮围绕于下身，
+[4/5] ^1-15  (1 blk, 268 src, 2075 payload) … 6.2s  我今随顺上师语次第，
+[5/5] ^a-1  (1 blk, 229 src, 2226 payload) … 6.4s  阿阇梨圣天（Kāṇadeva）所造圆满。关于此本，虽有一本称系龙树（Klu sgrub）与马鸣（Rta 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC8-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC8-zh.jsonl
+calls  5 planned for 18 blocks; 18 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-8: 4→5, ^1-15: 3→6
+
+===== 2026-12-20T21:00:34 --headings
+source     : 1-SOURCES/Text/Ar_3CC8.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.1s  圣天论师所造修法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC8-zh.md  (5 heading(s) translated this run)

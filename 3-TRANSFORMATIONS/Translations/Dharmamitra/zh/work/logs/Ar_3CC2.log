@@ -1,0 +1,39 @@
+
+===== 2026-12-20T20:55:46 blocks
+source     : 1-SOURCES/Text/Ar_3CC2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 51 total, 0 already in ledger, 51 to do
+batching   : 17 calls for 51 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/17] ^I-1,^I-2  (2 blk, 172 src, 1430 payload) … 6.7s  梵语云：Skhalitapramardanayuktihetusiddhi-nāma，藏语云：破除迷乱正
+[2/17] ^II-1,^II-2,^II-3  (3 blk, 803 src, 2548 payload) … 11.1s  导师世间明灯尊，
+[3/17] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1075 src, 3656 payload) … 6.4s  于中有执有为无之迷乱者，如有人言：
+[4/17] ^1-5,^1-6,^1-7,^1-8  (4 blk, 762 src, 3366 payload) … 5.7s  复有余者作是说：
+[5/17] ^2-1,^2-2,^2-3,^2-4  (4 blk, 886 src, 3243 payload) … 6.0s  对此，于无常性决定错乱者，有说云：
+[6/17] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 1109 src, 3592 payload) … 7.3s  对此，于无中执有之迷乱者，复有说云：
+[7/17] ^4-1,^4-2,^4-3,^4-4  (4 blk, 763 src, 3118 payload) … 11.3s  对此执为常住之谬误，复有说云：
+[8/17] ^5-1,^5-2  (2 blk, 538 src, 2865 payload) … 6.3s  对此，以错乱欺诳错乱，有人说云：
+[9/17] ^6-1,^6-2  (2 blk, 365 src, 2999 payload) … 4.1s  对此，以错乱成立错乱之错乱者，有人说云：
+[10/17] ^7-1  (1 blk, 433 src, 2633 payload) … 7.9s  对此，由错乱力于真实义错乱者：
+[11/17] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6  (6 blk, 1067 src, 3686 payload) … 8.2s  对此，于因错乱者，有人说云：
+[12/17] ^8-7,^8-8  (2 blk, 282 src, 2523 payload) … 5.1s  复有人说云：
+[13/17] ^9-1,^9-2,^9-3,^9-4  (4 blk, 1042 src, 3289 payload) … 9.2s  对此，因于错乱之缘而错乱为三恶趣之果者：
+[14/17] ^9-5,^9-6  (2 blk, 578 src, 3253 payload) … 12.0s  无间极大热热与，
+[15/17] ^10-1,^10-2,^10-3  (3 blk, 512 src, 3072 payload) … 11.1s  对此当无误解说者：
+[16/17] ^a-1  (1 blk, 40 src, 2086 payload) … 5.8s  圣天（'Phags pa lha）论师所造圆满。
+[17/17] ^a-2  (1 blk, 109 src, 1784 payload) … 4.4s  印度堪布Sarvajñadeva与总校译师班智达·吉祥积（Paltseg，Dpal brtsegs）翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC2-zh.md  (51/51 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC2-zh.jsonl
+calls  17 planned for 51 blocks; 51 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-6: 5→6, ^1-8: 8→9, ^4-1: 4→6, ^9-2: 11→12
+
+===== 2026-12-20T20:57:55 --headings
+source     : 1-SOURCES/Text/Ar_3CC2.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 5.7s  遣除错乱因明论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC2-zh.md  (16 heading(s) translated this run)

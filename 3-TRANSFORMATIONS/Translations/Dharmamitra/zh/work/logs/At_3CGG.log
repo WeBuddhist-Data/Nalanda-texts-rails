@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:19:52 blocks
+source     : 1-SOURCES/Text/At_3CGG.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 3 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1113 src, 2350 payload) … 6.2s  沐浴更衣著淨服，
+[2/3] ^1-11  (1 blk, 151 src, 1998 payload) … 3.4s  忏罪随喜诸福德，
+[3/3] ^a-1  (1 blk, 600 src, 2489 payload) … 5.8s  吉祥燃智（Atiśa）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGG-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGG-zh.jsonl
+calls  3 planned for 12 blocks; 12 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 5→4, ^a-1: 1→3
+
+===== 2026-12-21T00:20:08 --headings
+source     : 1-SOURCES/Text/At_3CGG.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 6.5s  印造五擦擦仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGG-zh.md  (4 heading(s) translated this run)

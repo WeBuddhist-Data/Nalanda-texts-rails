@@ -1,0 +1,45 @@
+
+===== 2026-12-21T00:40:45 blocks
+source     : 1-SOURCES/Text/At_3CHH.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 45 total, 0 already in ledger, 45 to do
+batching   : 23 calls for 45 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/23] ^I-1,^I-2  (2 blk, 189 src, 1447 payload) … 5.5s  梵语云：Karmāvaraṇa-viśodhana-vidhi-bhāṣyaṃ-nāma；藏语云：净除业
+[2/23] ^1-1  (1 blk, 970 src, 2539 payload) … 10.6s  牟尼无垢染，
+[3/23] ^1-2  (1 blk, 799 src, 3664 payload) … 7.1s  于彼忏悔之中，亦因须执持彼等能忏除自之诸障者为怙伴，并恭敬顶礼、祈请故，最初归依者，谓“我某甲归依佛”等
+[4/23] ^2-1,^2-2,^2-3  (3 blk, 1003 src, 4914 payload) … 8.0s  所谓顶礼，即“顶礼如来、应供、正遍知释迦牟尼佛”等。此三十五尊如来于修持菩萨行时曾发弘愿：“愿我等现前成
+[5/23] ^2-4  (1 blk, 458 src, 3156 payload) … 5.4s  “释迦牟尼”者，因释迦族中出生之能仁，故如是称呼。正等觉之智慧不可坏故，谓之“金刚”；以彼金刚藏摧伏萨迦
+[6/23] ^3-1,^3-2,^3-3,^3-4  (4 blk, 986 src, 3816 payload) … 6.6s  祈请者，谓“彼等诸佛等”云云。“薄伽梵”者，谓破灭诸过失，或具足吉祥等功德。“乃至”者，谓无余。“住、存
+[7/23] ^3-5  (1 blk, 741 src, 2844 payload) … 6.4s  “若此生若无始无终诸生”，乃所作之时；“流转轮回时之余诸生处”，乃所作之处。“罪业”等语，总说所作恶业之
+[8/23] ^3-6,^3-7,^3-8  (3 blk, 1029 src, 3915 payload) … 8.0s  极苦过患之因者，谓“无间业”等。造杀父等此诸业者，受生于难忍剧苦降临之无间地狱，以超胜于余诸地狱之苦受生
+[9/23] ^3-9,^3-10  (2 blk, 1023 src, 3887 payload) … 10.0s  谓受生于如是所说之处者，即舍弃甚深正法，不畏细微堕罪，以悭吝执著资具等而丝毫不施等，对佛陀等不恭敬，以不
+[10/23] ^3-11,^3-12,^3-13  (3 blk, 948 src, 3969 payload) … 6.8s  “发露”者，谓如实自陈“我作此罪”而口宣说。“忏悔”者，谓见彼等多门过患，内心执为违害而已显发有过。“不
+[11/23] ^3-14,^3-15  (2 blk, 824 src, 3599 payload) … 8.3s  若能作意彼四力，且由衷读诵，则一切业障皆悉薄弱。如经所云：“弥勒，此四法能令作已积集之一切罪恶悉皆薄弱。
+[12/23] ^4-1  (1 blk, 84 src, 2633 payload) … 3.8s  其中，向所对之境祈请回向者，谓“诸佛”等句。
+[13/23] ^5-1,^5-2  (2 blk, 998 src, 3713 payload) … 9.7s  所回向之善者，谓“我”等句；此中“我”等如前所释。善之体性有三种，即施所生、戒所生与修所生。其中，施所生
+[14/23] ^5-3,^5-4,^5-5  (3 blk, 982 src, 3925 payload) … 5.7s  唯依菩萨而言，即成熟有情与菩提心之善根；盖以加行成熟有情，以意乐绝不舍弃菩提心，此二者方为菩萨清净戒律故
+[15/23] ^5-6,^5-7  (2 blk, 966 src, 3764 payload) … 7.6s  修所成者，谓无上智之善根。无上智即一切相智，通达世俗所摄一切尽所有性，以及胜义所摄一切如所有性，超越声闻
+[16/23] ^6-1  (1 blk, 358 src, 3292 payload) … 5.1s  回向之相，即谓“总集”等。此谓以心念将彼一切摄于一处，超胜于余者。其中，“总集”乃从自性门而言；“聚合”
+[17/23] ^7-1  (1 blk, 67 src, 3121 payload) … 4.0s  回向于何处者，即谓“无上”等，乃指回向于彼位。
+[18/23] ^8-1,^8-2  (2 blk, 1154 src, 3310 payload) … 8.2s  以何种方便回向者，即谓“如……”等，意谓如过去等之回向。此复如佛世尊于诸善根知其非真实有而置于前，于彼诸
+[19/23] ^8-3  (1 blk, 941 src, 3855 payload) … 8.0s  因此，世亲论师亦云：“获得大菩提之因，即谓‘一切罪业皆各忏悔，一切福德悉皆随喜，劝请一切诸佛，愿我成就无
+[20/23] ^8-4,^8-5,^8-6,^8-7  (4 blk, 1122 src, 4425 payload) … 5.9s  以此亦总摄了其余契经中所说的“三聚”：忏悔罪业即是忏悔聚；回向善根即是回向聚；依获得大菩提之方便而[对治
+[21/23] ^8-8,^8-9,^8-10  (3 blk, 470 src, 2877 payload) … 6.4s  佛世尊已拔除一切过咎，具足无倒了达之智，乃具大悲心、愿令他众离苦之大士，故于此断无微少疑虑，以佛绝无妄语
+[22/23] ^a-1  (1 blk, 104 src, 2081 payload) … 4.7s  《净治业障仪轨释》由阿底峡（Atiśa）阿阇梨造讫。
+[23/23] ^a-2  (1 blk, 67 src, 1898 payload) … 3.4s  即由该班智达与译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）共同翻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHH-zh.md  (45/45 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHH-zh.jsonl
+calls  23 planned for 45 blocks; 45 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→6
+
+===== 2026-12-21T00:43:21 --headings
+source     : 1-SOURCES/Text/At_3CHH.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 4.5s  净除业障仪轨释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHH-zh.md  (13 heading(s) translated this run)

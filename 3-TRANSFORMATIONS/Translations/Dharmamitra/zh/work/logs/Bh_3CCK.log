@@ -1,0 +1,55 @@
+
+===== 2026-12-21T01:14:42 blocks
+source     : 1-SOURCES/Text/Bh_3CCK.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 53 total, 0 already in ledger, 53 to do
+batching   : 32 calls for 53 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/32] ^I-1,^I-2  (2 blk, 139 src, 1395 payload) … 4.5s  梵语云：Kāyabhedavibhaṅgavyākhyāna，藏语云：部派差别与决择解说。
+[2/32] ^1-1,^1-2  (2 blk, 708 src, 2402 payload) … 7.6s  若问：彼十八部派为何？彼等之差别复如何生起？
+[3/32] ^1-3  (1 blk, 655 src, 2960 payload) … 6.3s  上座部亦渐次分化，变为十种，即：上座部本身亦被称为雪山部；一切有部本身亦被称为分别说部、说因部，有人亦称
+[4/32] ^1-4  (1 blk, 667 src, 3800 payload) … 5.1s  有人施设言说：“诸佛世尊以一心而了知诸法，以具足一刹那之智慧而遍知一切法。”故称为一说部。因诸佛世尊已超
+[5/32] ^1-5  (1 blk, 566 src, 3571 payload) … 4.4s  显明属于圣上座部之种姓者，即是上座部。彼亦被称为雪山部，因依止雪山而住故。因宣说凡一切过去、未来及现在皆
+[6/32] ^1-6  (1 blk, 1004 src, 3863 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.6s  彼等之中，有人因住于姆伦达山（Murunda），故称为姆伦达波迦部（Muruntaka）。居处种姓之女即
+[7/32] ^1-7,^1-8  (2 blk, 635 src, 4253 payload) … 5.4s  彼等之中，先前所说的大众部等八部，以及其后所说的上座部、一切有部、化地部、法上部与饮光部，皆是主张无我者
+[8/32] ^2-1  (1 blk, 878 src, 4445 payload) … 7.9s  根本部分为三，即：上座部、大众部与分别说部。其中，上座部亦分为二，即：一切有部与犊子部。一切有部复分为二
+[9/32] ^2-2  (1 blk, 859 src, 4120 payload) … 6.4s  复有余者作如是说：自世尊般涅槃起，经一百三十七年时，于华氏城中，在名为难陀（Dga' bo）与大莲华（P
+[10/32] ^3-1,^3-2  (2 blk, 932 src, 4776 payload) … 6.8s  其后分裂为两部而住，即上座部与大众部。如是经过六十三年之间，僧团分裂而处于纷扰之中。其后过二百年时，长老
+[11/32] ^3-3  (1 blk, 902 src, 4524 payload) … 8.6s  为成熟有情，随自愿力受生于诸恶趣；以一刹那智遍知四圣谛；六识皆通有贪与离贪；以眼根见诸色；阿罗汉亦依余者
+[12/32] ^3-4,^3-5  (2 blk, 985 src, 4774 payload) … 6.9s  又牛家部之分裂，即多闻部与施设部。其中多闻部的根本宗旨为：于出离道无有审察；苦谛、世俗谛与圣谛皆是真实谛
+[13/32] ^3-6,^3-7,^3-8  (3 blk, 1088 src, 4927 payload) … 6.3s  又牛家部分派为上座制多山部（或作制多部），此因一名为Lha chen po（大天）之游方者出家后，居于具
+[14/32] ^3-9,^3-10,^3-11,^3-12  (4 blk, 693 src, 3632 payload) … 7.2s  又最初之上座部亦分为二种，即说一切有部与犊子部。其中说一切有部之根本宗旨为：一切皆摄于二者中，即有为与无
+[15/32] ^3-13,^3-14  (2 blk, 887 src, 2996 payload) … 7.4s  四圣谛为渐次现观；以空、无愿、无相入于正性离生；由十五心顷住预流果向；预流者得禅定；阿罗汉亦容有退堕；异
+[16/32] ^3-15  (1 blk, 566 src, 3260 payload) … 5.0s  在此，化地部诸人之根本宗旨为：过去与未来为无；唯现在之有为法为有；见苦即见四谛；随眠是一，缠现行亦是另一
+[17/32] ^3-16,^3-17  (2 blk, 957 src, 4291 payload) … 5.5s  供养僧伽获大果报，佛则不然；佛与声闻之解脱同一；不睹补特伽罗；唯心与心所法，然生法亦无少许从此世迁至后世
+[18/32] ^3-18,^3-19  (2 blk, 707 src, 4142 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.0s  在此，饮光部诸人之宗旨为：异熟之法，其当来生起之法亦为有；有已断而未遍知者；且承许法藏部之一切主张。此等
+[19/32] ^3-20,^3-21  (2 blk, 1048 src, 3871 payload) … 6.0s  又犊子部之宗旨为：具有所取与能取者乃是假立；诸法皆无从此世迁至后世者；补特伽罗执取五蕴而有迁转；有为法亦
+[20/32] ^3-22,^3-23  (2 blk, 583 src, 3971 payload) … 8.5s  又大山部亦分二种：法上部与贤道部。法上部诸人之根本宗旨为：不待生而生，不待灭而灭。贤道部亦复如是。关于密
+[21/32] ^3-24,^3-25  (2 blk, 1151 src, 4016 payload) … 7.6s  说一切有部之宗义差别，亦依类异、相异、位异与待异而分为四种。其中，第一说“类异”者为尊者Dharmatr
+[22/32] ^3-26,^3-27,^3-28  (3 blk, 1025 src, 4132 payload) … 5.8s  说“位异”者为尊者世友，彼谓：诸法流行于三世时，所作种种言说唯由时位变异，而非实体转变。譬如以筹计数，置
+[23/32] ^3-29  (1 blk, 765 src, 3455 payload) … 5.1s  同理，在无心睡眠中无有心，其余相应法悉皆具有。于灭想受（灭尽定）中，唯想与受灭，余法则有相应。犹如厌意者
+[24/32] ^3-30,^3-31,^3-32  (3 blk, 1116 src, 4475 payload) … 8.0s  有人谓广大果有三种，即他心果、广大果与无量果。同理，由烦恼力而往生诸趣时，助伴者即是业；同理，若断彼烦恼
+[25/32] ^3-33,^3-34  (2 blk, 1183 src, 4148 payload) … 6.1s  依作意欲界所系诸行无常之十三心而得预流果，住彼法者无有退堕；向者亦然。阿罗汉亦有退法。中有亦有。过去与未
+[26/32] ^3-35  (1 blk, 685 src, 3948 payload) … 6.8s  无由他遍推寻，无发语之说，以能生根、力与菩提分法故。世尊声闻不生于北俱卢洲、魔界及无想有情天。预流者不得
+[27/32] ^3-36  (1 blk, 600 src, 4247 payload) … 4.8s  成办六十七等至已，菩萨乃真实净治十九等至，及诸根、诸力与菩提分法。除诸结之外，皆由无间道所应断。有行之道
+[28/32] ^3-37  (1 blk, 752 src, 4288 payload) … 6.3s  色界具有四显色。同样，中有或具十色，或色如蚌蛤。同样，中有或住五日，或住七日，乃至长时。同样，业永不归于
+[29/32] ^3-38  (1 blk, 839 src, 3783 payload) … 11.1s  即在胎藏中亦具无碍解脱之力。诸佛世尊之智转入受用。异生亦以一心而灭，以一心断一切障，以一心亦极得一切智无
+[30/32] ^3-39  (1 blk, 707 src, 3943 payload) … 4.6s  一切阿罗汉皆由分离而死，非由迁殁而死。如说“由离身而命终，阿罗汉由离最后身而离故”，此中之身许为诸根之身
+[31/32] ^a-1  (1 blk, 69 src, 3244 payload) … 3.9s  清辩论师所造《异部宗轮释》讫。
+[32/32] ^a-2  (1 blk, 247 src, 3577 payload) … 4.6s  在拉萨幻现寺，应比丘Legs pa'i shes rab祈请，由东印度孟加拉大善巧者班智达阿底峡（Dīp
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Bh_3CCK-zh.md  (53/53 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Bh_3CCK-zh.jsonl
+calls  32 planned for 53 blocks; 53 blocks translated
+
+===== 2026-12-21T01:21:16 --headings
+source     : 1-SOURCES/Text/Bh_3CCK.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.3s  部执异论释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Bh_3CCK-zh.md  (8 heading(s) translated this run)

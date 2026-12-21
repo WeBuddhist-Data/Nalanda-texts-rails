@@ -1,0 +1,25 @@
+
+===== 2026-12-21T00:15:03 blocks
+source     : 1-SOURCES/Text/At_3CG4.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 4 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 159 src, 1414 payload) … 4.8s  梵语云：Lokātītasaptakavidhi；藏语云：出世间七支仪轨。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 983 src, 2693 payload) … 6.3s  顶礼吉祥金刚萨埵！
+[3/4] ^1-8  (1 blk, 298 src, 2402 payload) … 8.7s  凡有攀缘之趣入，
+[4/4] ^a-1  (1 blk, 156 src, 2501 payload) … 4.1s  《出世间七支仪轨》，大善巧师吉祥燃灯智（dpal mar me mdzad ye shes）于吉祥桑耶任
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG4-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CG4-zh.jsonl
+calls  4 planned for 11 blocks; 11 blocks translated
+
+===== 2026-12-21T00:15:27 --headings
+source     : 1-SOURCES/Text/At_3CG4.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.6s  出世间七支仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG4-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-21T04:46:33 blocks
+source     : 1-SOURCES/Text/Na_3C96.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 16 total, 0 already in ledger, 16 to do
+batching   : 5 calls for 16 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 114 src, 1351 payload) … 3.7s  梵语云：Paramārtha-stava，藏语云：胜义赞。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1076 src, 2714 payload) … 5.0s  无生亦无住，
+[3/5] ^1-10,^1-11,^1-12  (3 blk, 276 src, 2271 payload) … 3.1s  断除生与灭，
+[4/5] ^a-1  (1 blk, 51 src, 1749 payload) … 4.0s  圣者龙树阿阇梨造毕。
+[5/5] ^a-2  (1 blk, 106 src, 1720 payload) … 6.2s  印度堪布黑班智达（Kṛṣṇa Paṇḍita）与译师比丘戒胜（Tsultrim Gyalwa，Tshul
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C96-zh.md  (16/16 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C96-zh.jsonl
+calls  5 planned for 16 blocks; 16 blocks translated
+
+===== 2026-12-21T04:46:55 --headings
+source     : 1-SOURCES/Text/Na_3C96.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.7s  胜义赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C96-zh.md  (6 heading(s) translated this run)

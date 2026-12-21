@@ -1,0 +1,26 @@
+
+===== 2026-12-21T06:57:51 blocks
+source     : 1-SOURCES/Text/Va_3CEb_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 15 total, 0 already in ledger, 15 to do
+batching   : 5 calls for 15 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 105 src, 1340 payload) … 3.6s  梵语云：Śīlaparikathā；藏语云：戒律法语。
+[2/5] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1102 src, 2723 payload) … 11.1s  大海与那牛蹄迹，
+[3/5] ^1-9,^1-10,^1-11  (3 blk, 481 src, 2618 payload) … 4.7s  戒为疗疾之胜医，
+[4/5] ^a-1  (1 blk, 63 src, 2010 payload) … 6.4s  世亲论师所造《戒香论》圆满毕。
+[5/5] ^a-2  (1 blk, 100 src, 1935 payload) … 3.5s  印度堪布扎然达那（Dza ran+d+ha na）与总校译师仁钦桑布（Rin chen bzang po
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEb_-zh.md  (15/15 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEb_-zh.jsonl
+calls  5 planned for 15 blocks; 15 blocks translated
+
+===== 2026-12-21T06:58:21 --headings
+source     : 1-SOURCES/Text/Va_3CEb_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.7s  戒律语
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEb_-zh.md  (6 heading(s) translated this run)

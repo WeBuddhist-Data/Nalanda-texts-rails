@@ -1,0 +1,25 @@
+
+===== 2026-12-21T04:51:43 blocks
+source     : 1-SOURCES/Text/Na_3C9Y.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 138 src, 1396 payload) … 3.9s  梵语云：Vajramahākālāṣṭakastotra，藏语云：金刚大黑天八赞。
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 955 src, 2649 payload) … 7.0s  发出“哈哈吽”与“乞里乞里”之啸吼，以此音声彻底摧碎诸部多鬼魅，
+[3/4] ^1-4,^1-5,^1-6  (3 blk, 952 src, 3807 payload) … 9.6s  具足妩媚游戏之娇态，垂腹大肚，手持宝剑“堪堪堪”，
+[4/4] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1065 src, 3919 payload) … 10.7s  具忍辱之身者，发出恶徒难忍之喧嚣“乞审乞审乞审”，
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9Y-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9Y-zh.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-21T04:52:14 --headings
+source     : 1-SOURCES/Text/Na_3C9Y.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 3 total, 0 already in ledger, 3 to do
+batching   : 1 call(s) for 3 heading(s)
+[1/1] 3 heading(s) ^0… 6.7s  金刚大黑天八赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9Y-zh.md  (3 heading(s) translated this run)

@@ -1,0 +1,64 @@
+
+===== 2026-12-21T05:00:04 blocks
+source     : 1-SOURCES/Text/Na_3C9n_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 198 total, 0 already in ledger, 198 to do
+batching   : 40 calls for 198 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/40] ^I-1,^I-2  (2 blk, 244 src, 1537 payload) … 5.4s  梵语云：Ārya-vajrapāṇi-nīlāmbara-dhara-sarva-maṇḍala-vid
+[2/40] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1108 src, 2989 payload) … 6.1s  得胜殊胜大空性，
+[3/40] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15  (7 blk, 963 src, 3304 payload) … 10.5s  次当召摄诸佛陀，
+[4/40] ^2-1,^2-2  (2 blk, 232 src, 2381 payload) … 4.2s  为善应允之基址，
+[5/40] ^3-1  (1 blk, 296 src, 2091 payload) … 3.6s  充填善妙之土时，
+[6/40] ^4-1,^4-2,^4-3  (3 blk, 375 src, 2678 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+96.9s  其后地中放大光，
+[7/40] ^5-1,^5-2,^5-3,^5-4  (4 blk, 635 src, 2782 payload) … 5.7s  自此身着蓝衣尊，
+[8/40] ^6-1,^6-2  (2 blk, 190 src, 2352 payload) … 3.4s  既得灌顶诵密咒，
+[9/40] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 1083 src, 2962 payload) … 5.8s  次于四方想四瑜伽，
+[10/40] ^7-11,^7-12  (2 blk, 176 src, 2138 payload) … 2.8s  次由四方四忿怒，
+[11/40] ^8-1,^8-2,^8-3  (3 blk, 457 src, 2332 payload) … 4.6s  从此起始蓝衣尊，
+[12/40] ^9-1,^9-2,^9-3,^9-4,^9-5  (5 blk, 755 src, 2956 payload) … 5.8s  左手执铃倚于胯，
+[13/40] ^10-1,^10-2  (2 blk, 137 src, 2597 payload) … 4.2s  从具德蓝衣心咒中，
+[14/40] ^11-1,^11-2  (2 blk, 196 src, 2491 payload) … 3.4s  尔后足作金刚步，
+[15/40] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6  (6 blk, 1185 src, 3076 payload) … 5.7s  自此当行坛城之，
+[16/40] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1078 src, 3474 payload) … 6.2s  自此当修蓝衣法，
+[17/40] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9  (9 blk, 1155 src, 3125 payload) … 6.7s  随后应行观察弟子之仪轨：
+[18/40] ^14-10,^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17  (8 blk, 988 src, 2979 payload) … 6.3s  于大殊胜宝部中，
+[19/40] ^14-18,^14-19,^14-20,^14-21,^14-22,^14-23  (6 blk, 1101 src, 3554 payload) … 4.8s  随后加持护身线，
+[20/40] ^14-24,^14-25,^14-26,^14-27,^14-28,^14-29  (6 blk, 1131 src, 3308 payload) … 6.0s  与佛法相契顺之，
+[21/40] ^15-1,^15-2,^15-3  (3 blk, 564 src, 2855 payload) … 7.2s  应当修作下线轨，
+[22/40] ^16-1,^16-2,^16-3,^16-4,^16-5  (5 blk, 974 src, 3321 payload) … 5.5s  随后应当敷彩粉：
+[23/40] ^17-1,^17-2,^17-3,^17-4  (4 blk, 497 src, 2769 payload) … 7.7s  尔后开启供养仪，
+[24/40] ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8,^18-9  (9 blk, 1040 src, 3176 payload) … 6.3s  次当令弟子趣入，
+[25/40] ^18-10,^18-11,^18-12,^18-13,^18-14,^18-15,^18-16,^18-17,^18-18,^18-19  (10 blk, 1126 src, 3124 payload) … 7.6s  自今而后汝诸子，
+[26/40] ^18-20,^18-21,^18-22,^18-23,^18-24,^18-25,^18-26,^18-27,^18-28,^18-29  (10 blk, 1037 src, 3138 payload) … 8.0s  以审视之目而顾视：
+[27/40] ^18-30,^18-31,^18-32,^18-33,^18-34,^18-35,^18-36,^18-37,^18-38,^18-39  (10 blk, 957 src, 3043 payload) … 10.8s  “嗡！持具五种智慧相，
+[28/40] ^18-40,^18-41,^18-42,^18-43,^18-44,^18-45,^18-46,^18-47  (8 blk, 736 src, 2626 payload) … 5.8s  颂曰。
+[29/40] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6  (6 blk, 1005 src, 3000 payload) … 5.9s  有贪与解脱补特伽罗之，
+[30/40] ^19-7,^19-8  (2 blk, 443 src, 2735 payload) … 4.1s  于如来之身像前，
+[31/40] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7  (7 blk, 1041 src, 3437 payload) … 11.5s  次当灌顶于秘密，
+[32/40] ^20-8,^20-9  (2 blk, 280 src, 2708 payload) … 5.6s  起死回生令苏息，
+[33/40] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6,^21-7,^21-8,^21-9  (9 blk, 1137 src, 3345 payload) … 7.9s  尔后灌顶般若智，善涂香气曼荼罗，
+[34/40] ^21-10  (1 blk, 717 src, 2644 payload) … 5.1s  次当铺设适悦座，
+[35/40] ^22-1,^22-2  (2 blk, 318 src, 3070 payload) … 4.2s  次当予以授记言：
+[36/40] ^23-1,^23-2  (2 blk, 206 src, 3172 payload) … 6.8s  随其应化当调伏，
+[37/40] ^24-1,^24-2  (2 blk, 301 src, 2238 payload) … 4.3s  尔时胜妙彼弟子，
+[38/40] ^25-1,^25-2,^25-3,^25-4,^25-5  (5 blk, 898 src, 3020 payload) … 10.6s  尔后应当授誓言：
+[39/40] ^26-1,^26-2,^26-3,^26-4  (4 blk, 1074 src, 3315 payload) … 8.8s  自此起始行吉祥，
+[40/40] ^a-1  (1 blk, 84 src, 2482 payload) … 3.3s  吉祥蓝袍尊坛城仪轨，阿阇梨龙树（Nāgārjuna）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9n_-zh.md  (198/198 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9n_-zh.jsonl
+calls  40 planned for 198 blocks; 198 blocks translated
+note   11 block(s) where the translation's line count differs from the source's (id: source→output): ^3-1: 1→11, ^5-1: 1→7, ^13-1: 1→7, ^17-2: 1→5, ^18-30: 1→4, ^18-32: 1→4, ^18-34: 1→4, ^18-41: 1→6, ^20-1: 5→6, ^25-2: 7→8 …
+
+===== 2026-12-21T05:05:40 --headings
+source     : 1-SOURCES/Text/Na_3C9n_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 30 total, 0 already in ledger, 30 to do
+batching   : 2 call(s) for 30 heading(s)
+[1/2] 20 heading(s) ^0… 3.8s  圣蓝衣金刚手坛城仪轨一切圆满
+[2/2] 10 heading(s) ^19-0… 6.9s  统摄八坛城仪轨为一之仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9n_-zh.md  (30 heading(s) translated this run)

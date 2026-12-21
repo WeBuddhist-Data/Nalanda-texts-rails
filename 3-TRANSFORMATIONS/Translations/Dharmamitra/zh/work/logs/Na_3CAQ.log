@@ -1,0 +1,33 @@
+
+===== 2026-12-21T05:13:36 blocks
+source     : 1-SOURCES/Text/Na_3CAQ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 24 total, 0 already in ledger, 24 to do
+batching   : 11 calls for 24 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 184 src, 1470 payload) … 3.0s  梵语云：Muktakena-tārodbhava-kurukullā-sādhanam，藏语云：度母仪轨
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1110 src, 2901 payload) … 6.1s  仅凭忆念彼，
+[3/11] ^1-6,^1-7  (2 blk, 938 src, 3103 payload) … 6.7s  嗡 舜尼亚达 嘉那 班杂 斯瓦巴瓦 阿德玛果 航（oṃ śūnyatājñānavajrasvabhāv
+[4/11] ^1-8,^1-9,^1-10,^1-11,^1-12,^1-13  (6 blk, 956 src, 4030 payload) … 8.3s  如是生起誓言萨埵后，刹那迎请智慧萨埵于前，如法供养已，以誓言印由口中引入身内。此中誓言印即：双掌紧合，二
+[5/11] ^1-14  (1 blk, 270 src, 2271 payload) … 7.0s  如是按三时次第，以奉献饼与糖等朵玛为前导，恒常无间、坚定精进修持六个月，成就之征相即当显现。于其之后，第
+[6/11] ^2-1  (1 blk, 61 src, 2375 payload) … 3.8s  第二月内，不假乞求即可获得丰盛筵席。
+[7/11] ^3-1  (1 blk, 42 src, 2275 payload) … 4.9s  第三月内，将获得种种衣服。
+[8/11] ^4-1  (1 blk, 62 src, 1953 payload) … 3.3s  第四月内，将源源不断获得种种嚼食。
+[9/11] ^5-1  (1 blk, 107 src, 1739 payload) … 4.1s  第五月内，将得具足种种妙色等功德庄严之诸女为伴。
+[10/11] ^6-1,^6-2,^6-3  (3 blk, 1047 src, 2925 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.9s  第六月内，将与天、龙、夜叉、乾闼婆、紧那罗等悦意女子相遇。若修持薄伽梵母，多将以此等女子为活命资粮。于此
+[11/11] ^a-1  (1 blk, 117 src, 2818 payload) … 3.8s  出自《度母仪轨》之散文作明佛母成就法，阿阇梨圣Klu sgrub所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAQ-zh.md  (24/24 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAQ-zh.jsonl
+calls  11 planned for 24 blocks; 24 blocks translated
+
+===== 2026-12-21T05:16:06 --headings
+source     : 1-SOURCES/Text/Na_3CAQ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 3.9s  出自度母仪轨的散文作明佛母成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAQ-zh.md  (10 heading(s) translated this run)

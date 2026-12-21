@@ -1,0 +1,37 @@
+
+===== 2026-12-21T00:27:02 blocks
+source     : 1-SOURCES/Text/At_3CGY.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 15 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2  (2 blk, 146 src, 1376 payload) … 3.5s  梵语云：萨玛嘎巴达（Samāgabhata）；藏语云：灌顶之后须护誓言故示誓言·隐密誓言。
+[2/15] ^1-1  (1 blk, 492 src, 1975 payload) … 6.4s  略示誓言衰损，由十三种成就法门广说。若依自性，因誓言衰损，于坛城中纵守灌顶之誓言，亦不得成就。是故具慧瑜
+[3/15] ^2-1  (1 blk, 374 src, 2561 payload) … 10.9s  于听闻恭敬之妙脉、自脉气出声之兄弟，灌顶一体敬奉之兄弟，窍诀兄弟与修持兄弟，共食根本誓言金刚瓶、窍诀所系
+[4/15] ^3-1  (1 blk, 164 src, 2687 payload) … 3.7s  文句与补特伽罗，
+[5/15] ^4-1  (1 blk, 170 src, 2864 payload) … 6.1s  纹彩女与螺女，
+[6/15] ^5-1  (1 blk, 232 src, 2513 payload) … 4.5s  所说饮食之誓言，谓如佛略得所见，
+[7/15] ^6-1  (1 blk, 175 src, 2271 payload) … 4.5s  一切摄于器情无量宫之法，
+[8/15] ^7-1  (1 blk, 154 src, 2268 payload) … 5.3s  于赞誉毁谤、喜乐不乐、恭敬与不恭敬，
+[9/15] ^8-1  (1 blk, 199 src, 2305 payload) … 4.1s  若为仙人比丘行、傲慢失相、不见实义之苦行者，
+[10/15] ^9-1  (1 blk, 232 src, 2306 payload) … 4.9s  于胜解下乘、毁谤且懈怠，
+[11/15] ^10-1  (1 blk, 187 src, 2335 payload) … 6.5s  大悲大慢、无余慈心，
+[12/15] ^11-1  (1 blk, 148 src, 2337 payload) … 7.1s  三昧耶印、业印与法印，
+[13/15] ^12-1  (1 blk, 169 src, 2288 payload) … 5.0s  恒常念及法性常与无常、苦、
+[14/15] ^13-1,^13-2,^13-3  (3 blk, 561 src, 2787 payload) … 5.3s  法中无有超离言说者，
+[15/15] ^a-1  (1 blk, 30 src, 2128 payload) … 8.1s  Ti paṁ ka ra（ti paM ka ra）造讫。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGY-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGY-zh.jsonl
+calls  15 planned for 18 blocks; 18 blocks translated
+note   11 block(s) where the translation's line count differs from the source's (id: source→output): ^3-1: 1→4, ^4-1: 1→3, ^5-1: 1→5, ^6-1: 1→4, ^7-1: 1→3, ^8-1: 1→4, ^9-1: 1→5, ^10-1: 1→4, ^11-1: 1→4, ^12-1: 1→4 …
+
+===== 2026-12-21T00:28:28 --headings
+source     : 1-SOURCES/Text/At_3CGY.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 5.7s  密意三昧耶
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGY-zh.md  (17 heading(s) translated this run)

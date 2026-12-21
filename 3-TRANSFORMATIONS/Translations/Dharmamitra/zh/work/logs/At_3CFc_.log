@@ -1,0 +1,30 @@
+
+===== 2026-12-20T23:53:43 blocks
+source     : 1-SOURCES/Text/At_3CFc_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 32 total, 0 already in ledger, 32 to do
+batching   : 9 calls for 32 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2  (2 blk, 126 src, 1354 payload) … 8.1s  梵语云：Bali-vidhi；藏语云：食子仪轨（朵玛仪轨）。
+[2/9] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1185 src, 2829 payload) … 7.5s  为息诸障难损害，
+[3/9] ^1-5,^1-6,^1-7,^1-8,^1-9  (5 blk, 594 src, 3583 payload) … 8.5s  其中最初于上方，
+[4/9] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1023 src, 3131 payload) … 7.4s  对此，今当宣说令一切有情悉皆清净之仪轨：自观自之智慧萨埵心间种子字中，出如俱胝月光之白色“唵”（OṂ）字
+[5/9] ^2-5,^2-6,^2-7  (3 blk, 1152 src, 3560 payload) … 7.4s  将护世者等及其眷属一切，皆修成各自部族之如来身：其中色界诸众为如来毗卢遮那部；欲界诸天及世间众为不动部；
+[6/9] ^2-8,^2-9,^2-10,^2-11,^2-12  (5 blk, 949 src, 3969 payload) … 6.8s  于其上观想由“吽”（HŪṂ）字所成之金刚杵；随后以“唵”（OṂ）字之光明迎请一切如来之智慧甘露，彻底融入
+[7/9] ^3-1,^3-2,^3-3  (3 blk, 370 src, 2368 payload) … 5.3s  此中加持食子之咒即是：oṃ akāro mukhaṃ sarvadharmāṇām ādyanutpan
+[8/9] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 593 src, 2651 payload) … 14.1s  此中奉送之咒即是：oṃ 汝等已作众生利，赐予随顺诸悉地，纵趣佛陀之刹土，亦祈复来而降临。oṃ āḥ hū
+[9/9] ^a-1  (1 blk, 60 src, 1783 payload) … 15.7s  大阿阇梨吉祥燃灯智（Dpal mar me mdzad ye shes）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFc_-zh.md  (32/32 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFc_-zh.jsonl
+calls  9 planned for 32 blocks; 32 blocks translated
+
+===== 2026-12-20T23:55:04 --headings
+source     : 1-SOURCES/Text/At_3CFc_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 6.0s  朵玛仪轨
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFc_-zh.md  (8 heading(s) translated this run)

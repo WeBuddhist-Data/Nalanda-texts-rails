@@ -1,0 +1,52 @@
+
+===== 2026-12-20T23:45:55 blocks
+source     : 1-SOURCES/Text/As_3CDw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 97 total, 0 already in ledger, 97 to do
+batching   : 30 calls for 97 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/30] ^I-1,^I-2  (2 blk, 147 src, 1399 payload) … 3.7s  梵语云：达惹那滴巴那摩巴得夏（Dhyānadīpa-nāmopadeśa）；藏语云：静虑明灯诀要（《禅定
+[2/30] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 667 src, 2383 payload) … 4.9s  总纲曰：
+[3/30] ^2-1,^2-2,^2-3  (3 blk, 589 src, 2727 payload) … 4.5s  其中何为真正的止？即：执持所缘、摄心专注、烦恼轻微、沉掉平衡、饶益胜观、心归泰然、全无动摇、坚固安定，以
+[4/30] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1107 src, 3420 payload) … 8.7s  其中何为止之因？即凡能生起止并对止有饶益者。彼等复为何者？所谓：如来之教法及依止于彼、殊胜所缘、厌患、对
+[5/30] ^3-5,^3-6,^3-7  (3 blk, 1094 src, 3539 payload) … 6.2s  依所缘云何？谓若有从他处所生之所缘，如依膨胀相与青瘀相，不净静虑得以圆满；如云依劫尽火等，遍处等持得以圆
+[6/30] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (6 blk, 753 src, 3676 payload) … 5.9s  如是所说。又余处云：
+[7/30] ^3-14,^3-15  (2 blk, 1115 src, 3068 payload) … 6.7s  依自体验云何？若由前时所摄持、违逆、圆满与现前，则于何所专注，彼即增广。如云：“若有大士欲圆满真实性之静
+[8/30] ^3-16,^3-17  (2 blk, 841 src, 3841 payload) … 5.4s  依境土云何？“善男子！具热病之有情，若居极高胜处、有清凉触、有牛头栴檀及蛇心栴檀等之境域、阿兰若旷野或大
+[9/30] ^3-18,^3-19,^3-20  (3 blk, 1189 src, 4443 payload) … 7.4s  依饮食云何？谓如说：“若有善男子或善女人，知饮食之分量、知饮食之相、知适顺饮食之身，彼如是受用饮食，静虑
+[10/30] ^3-21,^3-22,^3-23,^3-24,^3-25  (5 blk, 645 src, 3712 payload) … 5.4s  依远离云何？谓如远离善趣、远离罪业，以及远离仇敌、毒蛇、虎、狮等静虑之怨敌。
+[11/30] ^4-1  (1 blk, 100 src, 1967 payload) … 3.9s  于中奢摩他之助伴云何？谓现前所缘之时，凡能于彼有益者，皆是也。
+[12/30] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 1084 src, 3143 payload) … 9.0s  加行云何？谓先行者当安坐于适意之座，结好跏趺，端正其身，当修折伏与策励二者。应思维断除而作是念：“嗟乎！
+[13/30] ^5-9,^5-10,^5-11,^5-12,^5-13  (5 blk, 534 src, 2351 payload) … 5.5s  尔后我具果，
+[14/30] ^5-14  (1 blk, 927 src, 2594 payload) … 8.9s  此中亦有具加行而摄心者，谓由善修加行，故于此得一境性。亦有以伴差别而摄心者，谓将某所缘作等持之境时，由念
+[15/30] ^5-15,^5-16,^5-17  (3 blk, 1083 src, 4012 payload) … 7.2s  亦有以相而摄心者，谓由金刚、宝珠、轮宝等庄严明显，故成彼相。亦有以余所缘于余摄心者，谓由三界清净而成，以
+[16/30] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1084 src, 4026 payload) … 7.4s  次当宣说后行之仪轨。摄颂曰：
+[17/30] ^6-7  (1 blk, 186 src, 1958 payload) … 4.2s  量度界分者为何？谓若修彼静虑于身界有所损恼，便当以短座而住；若于身界无所损恼，则当延长时间，并以多次短暂
+[18/30] ^7-1  (1 blk, 196 src, 2087 payload) … 5.8s  修习之量为何？谓有二种，即串习之量与究竟之量。谓由何力能以功用令所缘明了，并能变异为余相；又如所显现者，
+[19/30] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7  (7 blk, 1150 src, 3402 payload) … 7.0s  威仪为何？谓有三种，即初业者之威仪、中等者之威仪，以及究竟者之威仪。
+[20/30] ^8-8,^8-9,^8-10,^8-11  (4 blk, 391 src, 2354 payload) … 4.3s  自现显现于他诸一切，
+[21/30] ^9-1,^9-2,^9-3,^9-4  (4 blk, 948 src, 2867 payload) … 8.8s  若问心之验相有几？摄颂曰：
+[22/30] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7  (7 blk, 688 src, 3435 payload) … 6.4s  对此之对治方便为何？颂曰：
+[23/30] ^11-1,^11-2,^11-3  (3 blk, 838 src, 2898 payload) … 9.1s  对此，静虑之功德为何？谓于其中令自总相所缘明了，令彼以外之其余所缘增长；未生之不善种子令不生，已生者令损
+[24/30] ^12-1  (1 blk, 287 src, 2741 payload) … 6.0s  次第为何？初安住于外在粗显所缘，次安住于微细及极微细所缘，次现前空性。其后随行之所作，亦如是修习空性三摩
+[25/30] ^13-1  (1 blk, 387 src, 2377 payload) … 4.5s  差别为何？即止有三种：有学的止、串习的止与现前的止。其与作功用亦不明了、不作功用亦不明了，作功用则明了、
+[26/30] ^14-1  (1 blk, 59 src, 2338 payload) … 4.0s  彼之加行如何？即止观无二。
+[27/30] ^15-1  (1 blk, 50 src, 2373 payload) … 2.8s  彼之果为何？即功德之少分。
+[28/30] ^16-1,^16-2,^16-3  (3 blk, 1151 src, 3369 payload) … 13.4s  若问对具足止者，以何、如何作审察？即依相而作审察。彼之相为何？当知以无一切忿恚、无嗔恚、无傲慢，不贪财物
+[29/30] ^16-4,^16-5,^16-6  (3 blk, 649 src, 3647 payload) … 5.6s  善示诸大善义之胜利者善说，
+[30/30] ^a-1  (1 blk, 106 src, 2307 payload) … 6.9s  瑜伽师眼目精要圣者无著（Thogs med）阿阇梨所造《静虑明灯》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDw_-zh.md  (97/97 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDw_-zh.jsonl
+calls  30 planned for 97 blocks; 97 blocks translated
+note   5 block(s) where the translation's line count differs from the source's (id: source→output): ^3-8: 1→6, ^5-17: 1→3, ^6-1: 1→7, ^10-1: 1→5, ^11-2: 4→6
+
+===== 2026-12-20T23:49:04 --headings
+source     : 1-SOURCES/Text/As_3CDw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 5.2s  禅定明灯教授
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDw_-zh.md  (20 heading(s) translated this run)

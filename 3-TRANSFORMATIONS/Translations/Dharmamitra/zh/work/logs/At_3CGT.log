@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:25:29 blocks
+source     : 1-SOURCES/Text/At_3CGT.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 3 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 129 src, 1410 payload) … 4.0s  梵语云：Vajrayoginī-sādhana-nāma；藏语云：金刚瑜伽母成就法（Vajrayogin
+[2/3] ^1-1,^1-2  (2 blk, 423 src, 2166 payload) … 5.6s  舍弃对我身语意三门所作徒劳无益的损害，
+[3/3] ^a-1  (1 blk, 101 src, 2121 payload) … 4.8s  班智达阿底峡（Atiśa）吉祥智所造圆满。即由该班智达与译师仁钦桑布（Rin chen bzang po
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGT-zh.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGT-zh.jsonl
+calls  3 planned for 5 blocks; 5 blocks translated
+
+===== 2026-12-21T00:25:43 --headings
+source     : 1-SOURCES/Text/At_3CGT.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.5s  金刚瑜伽母成就法·白空行母法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGT-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,25 @@
+
+===== 2026-12-21T05:08:26 blocks
+source     : 1-SOURCES/Text/Na_3CA8.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 4 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 127 src, 1378 payload) … 4.4s  梵语云：洛开奢瓦啰萨达南（Lokeśvara-sādhanam）；藏语云：世间自在成就法。
+[2/4] ^1-1,^1-2,^1-3  (3 blk, 1139 src, 2819 payload) … 8.1s  欲修习至尊世间自在者，先皈依、发心已，当观自心间白色“阿”（A）字完全变为月轮，其上有一白色“hrīḥ”
+[3/4] ^1-4,^1-5,^1-6  (3 blk, 465 src, 3476 payload) … 15.7s  复由自心间之“hrīḥ”字放射光明，触及一切有情，净除彼等之二障，观想一切众生皆变为至尊世间自在；彼等口
+[4/4] ^a-1  (1 blk, 58 src, 2040 payload) … 5.0s  恰译师法主吉祥（Chag lo tsA ba chos rje dpal）略摄翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA8-zh.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA8-zh.jsonl
+calls  4 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-21T05:08:59 --headings
+source     : 1-SOURCES/Text/Na_3CA8.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.5s  世间自在成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA8-zh.md  (5 heading(s) translated this run)

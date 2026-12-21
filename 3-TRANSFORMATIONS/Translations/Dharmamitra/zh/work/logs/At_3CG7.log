@@ -1,0 +1,24 @@
+
+===== 2026-12-21T00:16:46 blocks
+source     : 1-SOURCES/Text/At_3CG7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 3 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1150 src, 2402 payload) … 7.1s  顶礼薄伽梵不动如来！
+[2/3] ^a-1  (1 blk, 82 src, 2214 payload) … 8.7s  吉祥燃灯智（Dpal mar me mdzad ye shes）所造《薄伽梵不动佛成就法》圆满。
+[3/3] ^a-2  (1 blk, 88 src, 2096 payload) … 3.6s  由印度堪布其人与西藏译师比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG7-zh.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CG7-zh.jsonl
+calls  3 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-21T00:17:06 --headings
+source     : 1-SOURCES/Text/At_3CG7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 8.5s  不动佛成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CG7-zh.md  (5 heading(s) translated this run)

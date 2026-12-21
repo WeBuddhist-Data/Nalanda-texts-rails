@@ -1,0 +1,34 @@
+
+===== 2026-12-21T05:16:53 blocks
+source     : 1-SOURCES/Text/Na_3CAY.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 12 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2,^I-3  (3 blk, 188 src, 1437 payload) … 3.4s  龙树（Klu sgrub）所造《六支瑜伽》在此。
+[2/12] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1072 src, 2888 payload) … 11.1s  收摄以及静虑等，
+[3/12] ^1-10,^1-11,^1-12,^1-13,^1-14  (5 blk, 655 src, 2901 payload) … 5.9s  心入于灭金刚时，
+[4/12] ^1-15  (1 blk, 590 src, 2445 payload) … 10.7s  为了于广说中予以分别开示，故说“十根之”等。于诸根与诸根之境中，彼十根如其各自境与具境之转趣，以自身能取
+[5/12] ^2-1  (1 blk, 442 src, 2898 payload) … 10.4s  为了审察收摄，故说第二支，即“五欲”等。所谓五欲，以色等诸法为诸根之境所摄故，亦与诸根为一体自性故。五佛
+[6/12] ^2-2  (1 blk, 1127 src, 4095 payload) … 6.3s  彼亦分为寻等五种，所谓“寻与”等，即宣说彼之差别。所谓“于三密”等，根、境与识即是三密。五根、诸根之识及
+[7/12] ^3-1  (1 blk, 731 src, 4003 payload) … 12.0s  所谓“由五智”等，具大圆镜智等五智自性之向下气息，即具入息等自性者，当观想其自自身金刚孔道而出，于莲华鼻
+[8/12] ^4-1  (1 blk, 421 src, 4074 payload) … 4.8s  所谓“自身根”等，“自身”即色等诸境，“根”即眼等。于此，自身灭没融入于根；随后，作为境与根之依托的大宝
+[9/12] ^5-1,^5-2,^5-3,^5-4  (4 blk, 1037 src, 4006 payload) … 5.9s  所谓“于至灭金刚之心，生起总摄诸相”，其中“灭金刚”即是光明。若由此而生，即是心总摄诸相。“总摄诸相”者
+[10/12] ^5-5  (1 blk, 549 src, 2213 payload) … 5.4s  所谓“若得稳固”等，言“稳固”者，即清净之义。依不越金刚之道五相之次第而趣入光明，心当放射散布于虚空界，
+[11/12] ^6-1  (1 blk, 654 src, 2950 payload) … 7.0s  所谓“彼中各别显现生起”，此中从随念支生起各别显现，非从余处生起。一切事相即动与不动。方便与智慧等至，即
+[12/12] ^6-2,^6-3,^6-4  (3 blk, 1044 src, 4154 payload) … 7.6s  此乃承一切智Rong ston chos rje（rong ston chos rje）之命劝请，由东印
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAY-zh.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAY-zh.jsonl
+calls  12 planned for 31 blocks; 31 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-9: 1→11, ^6-3: 1→3
+
+===== 2026-12-21T05:18:23 --headings
+source     : 1-SOURCES/Text/Na_3CAY.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 5.8s  六支瑜伽
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAY-zh.md  (8 heading(s) translated this run)

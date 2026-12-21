@@ -1,0 +1,29 @@
+
+===== 2026-12-21T05:28:51 blocks
+source     : 1-SOURCES/Text/Na_3CB2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 45 total, 0 already in ledger, 45 to do
+batching   : 8 calls for 45 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 127 src, 1378 payload) … 5.5s  梵语云：Svabhāvatrayapraveśasādhana，藏语云：入三自性成就。
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1090 src, 2765 payload) … 5.9s  遍计所执与依他，
+[3/8] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1137 src, 3175 payload) … 6.3s  由有无故二一故，
+[4/8] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (8 blk, 994 src, 3053 payload) … 5.4s  以无二性自性故，
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (9 blk, 1116 src, 3160 payload) … 6.3s  通达未达及分别，
+[6/8] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15  (6 blk, 632 src, 2671 payload) … 4.9s  象无所缘取，
+[7/8] ^a-1  (1 blk, 88 src, 1787 payload) … 4.3s  《入三相论》，大阿阇梨圣龙树亲造圆满。
+[8/8] ^a-2  (1 blk, 49 src, 1705 payload) … 5.0s  由迦湿弥罗班智达比丘月称（Candrakīrti）所译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB2-zh.md  (45/45 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CB2-zh.jsonl
+calls  8 planned for 45 blocks; 45 blocks translated
+
+===== 2026-12-21T05:29:34 --headings
+source     : 1-SOURCES/Text/Na_3CB2.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 4.5s  入三性成论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CB2-zh.md  (7 heading(s) translated this run)

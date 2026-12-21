@@ -1,0 +1,26 @@
+
+===== 2026-12-21T00:29:31 blocks
+source     : 1-SOURCES/Text/At_3CGh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 11 total, 0 already in ledger, 11 to do
+batching   : 5 calls for 11 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1,^I-2  (2 blk, 165 src, 1400 payload) … 4.2s  梵语云：为息中阴诸苦生于色究竟天等，阿帝尾帝；藏语云：七七之仪轨。
+[2/5] ^1-1  (1 blk, 154 src, 1649 payload) … 3.7s  首先阐明必要：瑜伽士若欲利益亡者，当其时至，于亡者死后每隔七日之各期，于此当行如下仪轨：
+[3/5] ^2-1,^2-2,^2-3  (3 blk, 1114 src, 3072 payload) … 8.0s  第二即与死魔分离，初为与死魔分离；第三即摄持识；第四即行沐浴；第五即生起本尊；第六即灌顶与示道。
+[4/5] ^2-4,^2-5  (2 blk, 752 src, 3792 payload) … 8.4s  随后行沐浴者：取具颈饰之青色宝瓶，配以具谷物之口严与五心物等作净浴。依随喜好之宝瓶加持仪轨，以悲悯调诵：
+[5/5] ^2-6,^2-7,^2-8  (3 blk, 1032 src, 3862 payload) … 8.5s  灌顶者：迎请并献五供，祈请灌顶，观想赐予灌顶。得受之后，圆满趣入坛城。由心间种子字放光，迎请十方无量诸佛
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGh_-zh.md  (11/11 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGh_-zh.jsonl
+calls  5 planned for 11 blocks; 11 blocks translated
+
+===== 2026-12-21T00:30:04 --headings
+source     : 1-SOURCES/Text/At_3CGh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 4.3s  七七祭仪
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGh_-zh.md  (4 heading(s) translated this run)

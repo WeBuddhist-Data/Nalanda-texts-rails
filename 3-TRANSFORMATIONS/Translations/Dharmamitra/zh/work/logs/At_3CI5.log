@@ -1,0 +1,27 @@
+
+===== 2026-12-21T01:12:36 blocks
+source     : 1-SOURCES/Text/At_3CI5.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 17 total, 0 already in ledger, 17 to do
+batching   : 6 calls for 17 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1  (1 blk, 47 src, 1143 payload) … 3.1s  顶礼吉祥金刚摧破尊！
+[2/6] ^1-1,^1-2,^1-3  (3 blk, 1186 src, 2718 payload) … 6.7s  欲于八大执曜坛城中受灌顶之具戒修行者，当于悦意之处建立八大执曜坛城，先行地仪轨等，在四方土台上使其极为平
+[3/6] ^1-4,^1-5,^1-6,^1-7  (4 blk, 957 src, 4180 payload) … 7.2s  左手握拳，大拇指与食指相捻呈半月印，诵“namaḥ candrāya śita-ha-prabhāva-
+[4/6] ^1-8,^1-9,^1-10,^1-11,^1-12  (5 blk, 1111 src, 3770 payload) … 6.0s  左手仰展作器皿之相，诵“namo bhiśama-ge'u-smraśi-jalita-acaśa sv
+[5/6] ^1-13,^1-14,^1-15  (3 blk, 785 src, 3383 payload) … 6.9s  随后应开始胜妙念诵。观想宝瓶而作各自的念诵：“oṃ mahākāle vegaraṇa ajite jv
+[6/6] ^a-1  (1 blk, 109 src, 2617 payload) … 4.0s  吉祥阿底峡（Atiśa）所造《八大曜坛城灌顶仪轨·日光摄石》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI5-zh.md  (17/17 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI5-zh.jsonl
+calls  6 planned for 17 blocks; 17 blocks translated
+
+===== 2026-12-21T01:13:10 --headings
+source     : 1-SOURCES/Text/At_3CI5.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 10.8s  八大执曜坛城灌顶仪轨·日光精华
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI5-zh.md  (5 heading(s) translated this run)

@@ -1,0 +1,26 @@
+
+===== 2026-12-20T13:04:43 blocks
+seeded 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/about.md
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 4 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 134 src, 1389 payload) … 8.0s  梵语云：Vajravārāhītārāstotram；藏语云：金刚亥母度母赞。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1115 src, 2799 payload) … 11.2s  空性悲心大亥母，
+[3/4] ^1-9  (1 blk, 127 src, 2002 payload) … 7.8s  于八大尸林刹土中，
+[4/4] ^a-1  (1 blk, 45 src, 1920 payload) … 3.4s  班智达月称所造赞颂圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCP-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ch_3CCP-zh.jsonl
+calls  4 planned for 12 blocks; 12 blocks translated
+
+===== 2026-12-20T13:05:14 --headings
+source     : 1-SOURCES/Text/Ch_3CCP.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.6s  金剛亥母度母讚
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCP-zh.md  (5 heading(s) translated this run)

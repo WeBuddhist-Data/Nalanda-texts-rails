@@ -1,0 +1,28 @@
+
+===== 2026-12-21T05:19:17 blocks
+source     : 1-SOURCES/Text/Na_3CAf_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 12 total, 0 already in ledger, 12 to do
+batching   : 6 calls for 12 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2,^I-3  (3 blk, 211 src, 1463 payload) … 4.4s  龙树（Klu sgrub）派独尊四臂大黑天成就法。
+[2/6] ^1-1,^1-2  (2 blk, 760 src, 2617 payload) … 5.3s  首先，持咒者应圆满自成本尊瑜伽。其后，于虚空中由“邦（Paṃ）”字化为莲花；其上由“阿（Āḥ）”字化为日
+[3/6] ^1-3,^1-4  (2 blk, 1028 src, 3701 payload) … 6.4s  随后，于莲花上由“阿（A）”字化为月轮。观该月轮上有白色“吽（Hūṃ）”字，其化为宝剑。于其上方月轮以种
+[4/6] ^1-5,^1-6,^1-7  (3 blk, 849 src, 4189 payload) … 5.9s  随后应向彼奉献五甘露、朵玛与供品。奉献之咒为：Namaḥ samanta-kāya-vāk-citta-
+[5/6] ^a-1  (1 blk, 52 src, 2946 payload) … 4.1s  此由龙树（Klu sgrub）阿阇梨足所造圆满。
+[6/6] ^a-2  (1 blk, 78 src, 1751 payload) … 5.8s  于得成就之大班智达Vanaratna（Nags kyi rin chen）尊前翻译。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAf_-zh.md  (12/12 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAf_-zh.jsonl
+calls  6 planned for 12 blocks; 12 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→2
+
+===== 2026-12-21T05:19:49 --headings
+source     : 1-SOURCES/Text/Na_3CAf_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 3.3s  四臂大黑天成就法
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAf_-zh.md  (6 heading(s) translated this run)

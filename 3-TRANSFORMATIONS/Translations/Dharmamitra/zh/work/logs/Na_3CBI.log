@@ -1,0 +1,48 @@
+
+===== 2026-12-21T05:34:43 blocks
+source     : 1-SOURCES/Text/Na_3CBI.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 128 total, 0 already in ledger, 128 to do
+batching   : 24 calls for 128 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/24] ^I-1,^I-2  (2 blk, 128 src, 1362 payload) … 3.3s  梵语云：Yogaśataka，藏语云：Sbyor ba brgya pa（《百方论》）。
+[2/24] ^II-1,^II-2  (2 blk, 285 src, 1950 payload) … 5.6s  顶礼圣龙树（Klu sgrub）！
+[3/24] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1075 src, 3076 payload) … 7.2s  宽筋藤、莎草根、蒺藜与干姜，
+[4/24] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1168 src, 3138 payload) … 7.0s  香薷、木苹果与白乌头，
+[5/24] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (7 blk, 1047 src, 3075 payload) … 7.1s  刺苋之根孔雀石，
+[6/24] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (8 blk, 1109 src, 3282 payload) … 7.2s  阎浮树、止泻木、牛角花、辣木、大戟、漆树、黄果茄、牛茄子、
+[7/24] ^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40,^1-41  (9 blk, 1121 src, 3265 payload) … 8.6s  干姜、香附与诃子研粉，
+[8/24] ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (7 blk, 1105 src, 3241 payload) … 7.6s  马齿苋、木香、马兜铃、生姜，
+[9/24] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (7 blk, 1141 src, 3231 payload) … 9.3s  砂糖同红花等分，入酥油煎熬，
+[10/24] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (7 blk, 996 src, 3312 payload) … 7.6s  甘草、青莲华、海螵蛸、肉桂、琥珀、牛黄与茜草，
+[11/24] ^2-15,^2-16,^2-17,^2-18  (4 blk, 728 src, 2884 payload) … 5.7s  鸭嘴花、苦楝、蛇豆与烟草、胡椒、山椒及小檗根，
+[12/24] ^3-1,^3-2,^3-3,^3-4  (4 blk, 730 src, 2912 payload) … 6.4s  海螺与青荚叶以火焚烧之灰置于器中，
+[13/24] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 938 src, 3114 payload) … 10.5s  以阔荚合欢之花汁，
+[14/24] ^5-1,^5-2,^5-3  (3 blk, 979 src, 3184 payload) … 19.7s  白芥子、三果、合欢、胡黄连、细子、宽筋藤，
+[15/24] ^5-4,^5-5  (2 blk, 543 src, 3386 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.0s  紫苜蓿、甘草、细子、紫草茸、栝楼叶、红叶草、白菖蒲、叶香与阿魏，白芥子、黄连、二黄、藤黄与胡黄连，
+[16/24] ^6-1,^6-2,^6-3,^6-4  (4 blk, 435 src, 3312 payload) … 5.3s  小檗、白芥、止泻木子，
+[17/24] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7  (7 blk, 1102 src, 3049 payload) … 6.4s  余甘子粉六十四两浸于自汁，蜂蜜与酥油等分，
+[18/24] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6  (6 blk, 876 src, 2833 payload) … 6.2s  甘草煎汤具岩盐，
+[19/24] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6  (6 blk, 1037 src, 3032 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.6s  热病多当配帕尔帕达，大渴配余甘子与呕吐，
+[20/24] ^9-7,^9-8,^9-9,^9-10,^9-11,^9-12,^9-13  (7 blk, 1138 src, 3212 payload) … 7.2s  辛、酸、酒与咸，锐、热、芝麻油，
+[21/24] ^9-14,^9-15,^9-16,^9-17,^9-18  (5 blk, 1113 src, 3321 payload) … 8.3s  心性怠惰意不净，
+[22/24] ^9-19,^9-20,^9-21,^9-22,^9-23,^9-24  (6 blk, 963 src, 3365 payload) … 6.0s  孟冬雨季季冬风病时，
+[23/24] ^a-1  (1 blk, 84 src, 2072 payload) … 3.3s  圣者龙树（Klu sgrub）足所造名为《百方剂》之医药论典圆满毕。
+[24/24] ^a-2  (1 blk, 800 src, 2727 payload) … 5.4s  尼泊尔大班智达婆罗门Jetakarṇa尊前，最初曾宣讲根本与注释一遍；其后，东印度班智达Bud+d+ha
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBI-zh.md  (128/128 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CBI-zh.jsonl
+calls  24 planned for 128 blocks; 128 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^5-3: 2→1, ^a-2: 1→6
+
+===== 2026-12-21T05:40:42 --headings
+source     : 1-SOURCES/Text/Na_3CBI.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 4.2s  百方剂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CBI-zh.md  (15 heading(s) translated this run)

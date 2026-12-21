@@ -1,0 +1,26 @@
+
+===== 2026-12-21T01:12:37 blocks
+source     : 1-SOURCES/Text/At_3CI6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 8 total, 0 already in ledger, 8 to do
+batching   : 5 calls for 8 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1133 payload) … 3.5s  顶礼吉祥摧碎金刚！
+[2/5] ^1-1  (1 blk, 602 src, 1929 payload) … 9.2s  欲于八大龙王坛城中受灌顶之具誓修行者，应于悦意房舍中，以青色花等善加供养地天等圣众，修治地仪轨等先行法后
+[3/5] ^1-2,^1-3  (2 blk, 1182 src, 3551 payload) … 10.0s  如是陈设已，于虚空中幻化资粮田以积集资粮。随后，具足各自之标帜，于瓶内如前生起主尊。诸眷属龙王则结手印如
+[4/5] ^1-4,^1-5,^1-6  (3 blk, 553 src, 3778 payload) … 5.2s  随后，以“匝吽榜霍”（jaḥ hūṃ vaṃ hoḥ）勾召融入各自之智慧萨埵，观想瓶水融为龙之体性而化为
+[5/5] ^a-1  (1 blk, 105 src, 2267 payload) … 3.3s  阿底峡（Atiśa）阿阇梨所造《八大龙王坛城灌顶降伏诸毒》终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI6-zh.md  (8/8 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI6-zh.jsonl
+calls  5 planned for 8 blocks; 8 blocks translated
+
+===== 2026-12-21T01:13:08 --headings
+source     : 1-SOURCES/Text/At_3CI6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.9s  八大龙王坛城灌顶胜伏诸毒
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI6-zh.md  (5 heading(s) translated this run)

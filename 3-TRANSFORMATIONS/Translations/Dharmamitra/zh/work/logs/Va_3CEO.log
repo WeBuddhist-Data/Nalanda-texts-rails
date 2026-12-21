@@ -1,0 +1,29 @@
+
+===== 2026-12-21T06:43:36 blocks
+source     : 1-SOURCES/Text/Va_3CEO.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 42 total, 0 already in ledger, 42 to do
+batching   : 8 calls for 42 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/8] ^I-1,^I-2  (2 blk, 132 src, 1379 payload) … 3.3s  梵语云：Tri-svabhāva-nirdeśa；藏语云：显明三自性论。
+[2/8] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1078 src, 2753 payload) … 9.1s  遍计与依他，
+[3/8] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1100 src, 3103 payload) … 8.7s  有与非有二及一，
+[4/8] ^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (7 blk, 839 src, 2887 payload) … 6.4s  以无二体之真如，
+[5/8] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 595 src, 2623 payload) … 5.9s  彼等三种之自性，
+[6/8] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 998 src, 3023 payload) … 12.7s  了知义之真如时，
+[7/8] ^a-1  (1 blk, 74 src, 1934 payload) … 4.2s  世亲论师所造《显扬三性论》圆满。
+[8/8] ^a-2  (1 blk, 103 src, 1896 payload) … 3.7s  大班智达寂贤（Śāntibhadra）与总校译师郭·拉孜（'gos lhas btsas）校订并善加翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEO-zh.md  (42/42 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CEO-zh.jsonl
+calls  8 planned for 42 blocks; 42 blocks translated
+
+===== 2026-12-21T06:44:30 --headings
+source     : 1-SOURCES/Text/Va_3CEO.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 8 total, 0 already in ledger, 8 to do
+batching   : 1 call(s) for 8 heading(s)
+[1/1] 8 heading(s) ^0… 3.9s  三性决定示说
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CEO-zh.md  (8 heading(s) translated this run)

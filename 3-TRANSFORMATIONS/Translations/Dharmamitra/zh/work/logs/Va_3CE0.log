@@ -1,0 +1,25 @@
+
+===== 2026-12-20T13:04:43 blocks
+seeded 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/about.md
+source     : 1-SOURCES/Text/Va_3CE0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 6 total, 0 already in ledger, 6 to do
+batching   : 3 calls for 6 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2  (2 blk, 114 src, 1361 payload) … 3.5s  梵语云：Triratna-stotram；藏语云：
+[2/3] ^1-1,^1-2,^1-3  (3 blk, 289 src, 1935 payload) … 5.7s  无缘法身尊，
+[3/3] ^a-1  (1 blk, 72 src, 1811 payload) … 7.1s  世亲论师所造《赞三宝》终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE0-zh.md  (6/6 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CE0-zh.jsonl
+calls  3 planned for 6 blocks; 6 blocks translated
+
+===== 2026-12-20T13:05:00 --headings
+source     : 1-SOURCES/Text/Va_3CE0.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.0s  三宝赞
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE0-zh.md  (5 heading(s) translated this run)

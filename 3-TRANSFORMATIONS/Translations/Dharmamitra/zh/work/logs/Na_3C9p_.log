@@ -1,0 +1,27 @@
+
+===== 2026-12-21T05:02:54 blocks
+source     : 1-SOURCES/Text/Na_3C9p_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 28 total, 0 already in ledger, 28 to do
+batching   : 6 calls for 28 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/6] ^I-1,^I-2  (2 blk, 107 src, 1345 payload) … 3.0s  梵语云：普罗底瑟吒阿朗迦罗（Pratiṣṭhālaṃkāra）；藏语云：安住庄严（开光庄严）。
+[2/6] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1098 src, 2746 payload) … 7.0s  一切三世佛之尊，
+[3/6] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (9 blk, 1108 src, 3311 payload) … 6.8s  供养资具既圆满，
+[4/6] ^1-18,^1-19,^1-20,^1-21,^1-22  (5 blk, 678 src, 2757 payload) … 5.2s  以二食子与净品，
+[5/6] ^2-1,^2-2,^2-3  (3 blk, 386 src, 2158 payload) … 6.9s  亡者后世之仪轨，
+[6/6] ^a-1  (1 blk, 39 src, 1899 payload) … 5.2s  比丘那嘎日朱纳（Nāgārjuna）所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9p_-zh.md  (28/28 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9p_-zh.jsonl
+calls  6 planned for 28 blocks; 28 blocks translated
+
+===== 2026-12-21T05:03:28 --headings
+source     : 1-SOURCES/Text/Na_3C9p_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 2.9s  开光庄严
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9p_-zh.md  (6 heading(s) translated this run)

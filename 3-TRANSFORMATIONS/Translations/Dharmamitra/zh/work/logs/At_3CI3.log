@@ -1,0 +1,26 @@
+
+===== 2026-12-21T01:11:58 blocks
+source     : 1-SOURCES/Text/At_3CI3.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 5 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/5] ^I-1  (1 blk, 47 src, 1125 payload) … 3.0s  顶礼吉祥金刚摧破尊！
+[2/5] ^1-1  (1 blk, 884 src, 2204 payload) … 8.7s  欲于四大天王坛城中受灌顶之具誓修行者，应于合意之所圆满地仪轨，并建置四大天王坛城。将三角土坛筑得平整坚实
+[3/5] ^1-2  (1 blk, 1304 src, 3853 payload) … 7.7s  随后行遣除魔障等事，于中央宝瓶中，吉祥金刚摧破尊化现为白色身，以宝瓶印迎请，诵咒一百零八遍，圆满奉献供养
+[4/5] ^1-3  (1 blk, 390 src, 3426 payload) … 7.6s  随后，修法者自身沐浴，换着新衣。行持诵咒时，观想彼等诸尊心间坛城咒语自声等，诵“唵 遮啰 尼遮啰”（oṃ
+[5/5] ^a-1  (1 blk, 83 src, 3812 payload) … 6.2s  吉祥阿底峡（Atiśa）所造《四大天王坛城灌顶》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI3-zh.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CI3-zh.jsonl
+calls  5 planned for 5 blocks; 5 blocks translated
+
+===== 2026-12-21T01:12:32 --headings
+source     : 1-SOURCES/Text/At_3CI3.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 5.3s  四大天王坛城灌顶
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CI3-zh.md  (5 heading(s) translated this run)

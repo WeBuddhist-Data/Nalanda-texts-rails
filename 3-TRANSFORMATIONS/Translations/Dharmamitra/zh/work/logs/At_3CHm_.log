@@ -1,0 +1,48 @@
+
+===== 2026-12-21T00:52:45 blocks
+source     : 1-SOURCES/Text/At_3CHm_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 21 total, 0 already in ledger, 21 to do
+batching   : 15 calls for 21 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1  (1 blk, 47 src, 1124 payload) … 2.7s  顶礼吉祥金刚摧破尊！
+[2/15] ^1-1  (1 blk, 905 src, 2224 payload) … 6.6s  渐次之诀窍：依声渐次静虑所生之生起次第与圆满次第，斩断修持者身心之系缚。于具教量上师之相，明示声之究竟诀
+[3/15] ^1-2  (1 blk, 698 src, 3253 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed ([Errno 54] Connection reset by peer); retrying in 32s
+414.8s  如是先修具足静虑支分趋入之相已，今说静虑正行斩断身心系缚之九法，即：依于转迁身体之驭乘如何修持身瑜伽之次
+[4/15] ^1-3  (1 blk, 326 src, 3847 payload) … 4.2s  初说依于转迁身体之驭乘如何修持身瑜伽之次第者：以身转迁脱离大种自缘，故随意受用共同与殊胜悉地；以转迁入于
+[5/15] ^1-4,^1-5  (2 blk, 1163 src, 4011 payload) … 7.4s  转迁于大种之缘者，恒常修持四大种或五大种瑜伽：地瑜伽者，于身作种种沐浴与宝瓶仪轨。如是于水、火、风作沐浴
+[6/15] ^1-6,^1-7,^1-8  (3 blk, 785 src, 4305 payload) … 7.1s  转迁入于本尊之身色与威仪者，与生起次第相同：由息除庸常之身执等，显现为智慧本尊身，故执身之罪障决无滞留之
+[7/15] ^1-9  (1 blk, 596 src, 3033 payload) … 6.4s  认持自心而求取功德者：如是所作之三身之时心如何安住？于大种时，因缘离散而住；以无五大种所系缚之过患故，五
+[8/15] ^1-10,^1-11  (2 blk, 487 src, 3670 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+49.5s  寻求心之住处者，即于外境寻求与于内心寻求。外境者即五门之境，根门执显中所显现之一切，若于其上不起思量、不
+[9/15] ^1-12  (1 blk, 199 src, 3017 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (Remote end closed connection without response); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 16s
+274.2s  安住于自身之上者：于平常之时，置于自现自起；于修本尊之时，置于明空无二；于住静虑之时，置于变动即缘；于断
+[10/15] ^1-13  (1 blk, 247 src, 2560 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+242.4s  于将安住断决为无住智慧之时：首先令心无所住，随后换座安住，于显声所摄之一切诸法而修学。第二、令境与识归于
+[11/15] ^1-14,^1-15  (2 blk, 524 src, 2861 payload) … 10.6s  若问断决与自心相应时如何行持计度心之瑜伽：于无住所住与自心相应之时，第一、境即自身不住，于彼时当善巧于再
+[12/15] ^1-16  (1 blk, 315 src, 2711 payload) … 5.3s  究竟若落入静虑瑜伽之对治者：于身上涂抹旃檀香泥，令支分具足吽（HŪṂ）字，使心与风息之出入相契合，明了所
+[13/15] ^1-17  (1 blk, 415 src, 2907 payload) … 7.2s  不贪着声之边际的见地真义于瑜伽士相续中生起者：因对作意内外所缘回心转意，于世俗中相续依止共见有法之义，唯
+[14/15] ^1-18,^1-19  (2 blk, 542 src, 3322 payload) … 5.7s  从心之作意相中生起厌离时，依声究竟而决定于静虑之量者：生圆二次第之心行皆自性清净，绝不可能存有贪求轮回之
+[15/15] ^a-1  (1 blk, 95 src, 2750 payload) … 3.2s  大阿阇梨吉祥燃灯贤所造、总摄圆满次第于一处者圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHm_-zh.md  (21/21 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CHm_-zh.jsonl
+calls  15 planned for 21 blocks; 21 blocks translated
+
+===== 2026-12-21T01:10:13 --headings
+source     : 1-SOURCES/Text/At_3CHm_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 9.9s  声究竟瑜伽士截断身心关联
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CHm_-zh.md  (14 heading(s) translated this run)

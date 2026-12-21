@@ -1,0 +1,29 @@
+
+===== 2026-12-21T00:34:04 blocks
+source     : 1-SOURCES/Text/At_3CH1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 7 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/7] ^I-1,^I-2  (2 blk, 124 src, 1361 payload) … 7.5s  梵语云：Hṛdayanikṣipta-nāma；华语云：《摄精要论》。
+[2/7] ^1-1,^1-2  (2 blk, 251 src, 1901 payload) … 3.8s  能赐增上与定胜，
+[3/7] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 943 src, 2856 payload) … 9.5s  解脱相者即菩提，
+[4/7] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (6 blk, 1017 src, 3155 payload) … 6.5s  从无始之轮回以来，
+[5/7] ^2-13,^2-14,^2-15,^2-16,^2-17  (5 blk, 859 src, 2927 payload) … 6.9s  成就三身体相者，
+[6/7] ^a-1  (1 blk, 106 src, 2105 payload) … 4.1s  大班智达吉祥燃灯智（Dpal mar me mdzad ye shes）于卫地涅塘寺所造圆满。
+[7/7] ^a-2  (1 blk, 119 src, 1840 payload) … 7.2s  由印度大堪布自身与大总校译师比丘戒胜（Tsultrim Gyalwa，Tshul khrims rgya
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH1-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CH1-zh.jsonl
+calls  7 planned for 23 blocks; 23 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-7: 10→9
+
+===== 2026-12-21T00:34:50 --headings
+source     : 1-SOURCES/Text/At_3CH1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0… 3.4s  摄精要论
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CH1-zh.md  (7 heading(s) translated this run)

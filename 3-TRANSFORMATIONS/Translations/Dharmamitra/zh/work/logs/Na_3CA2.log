@@ -1,0 +1,33 @@
+
+===== 2026-12-21T05:06:38 blocks
+source     : 1-SOURCES/Text/Na_3CA2.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 12 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2  (2 blk, 131 src, 1383 payload) … 3.6s  梵语云：Vajrayāna-sthūlāpatti；藏语云：金刚乘粗罪。
+[2/12] ^1-1,^1-2  (2 blk, 118 src, 1795 payload) … 6.1s  于上师之莲足，
+[3/12] ^1-3  (1 blk, 30 src, 1602 payload) … 7.2s  以力摄取智慧女，
+[4/12] ^1-4  (1 blk, 32 src, 1597 payload) … 2.9s  强取彼之甘露物，
+[5/12] ^1-5  (1 blk, 27 src, 1602 payload) … 2.9s  对非器者不保密，
+[6/12] ^1-6  (1 blk, 28 src, 1526 payload) … 4.0s  于僧众中生争诤，
+[7/12] ^1-7  (1 blk, 28 src, 1524 payload) … 3.9s  对具信者说余法，
+[8/12] ^1-8  (1 blk, 27 src, 1519 payload) … 2.9s  于声闻中宿七日，
+[9/12] ^1-9  (1 blk, 34 src, 1526 payload) … 3.4s  妄起瑜伽之慢心，
+[10/12] ^1-10  (1 blk, 143 src, 1641 payload) … 3.4s  向无信者宣说法。
+[11/12] ^a-1  (1 blk, 85 src, 1736 payload) … 3.0s  阿阇梨龙树所造《金刚乘粗堕》圆满。
+[12/12] ^a-2  (1 blk, 270 src, 1988 payload) … 3.7s  印度堪布Padmākaravarman与大校译官比丘Rinchen Zangpo（rin chen bz
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA2-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CA2-zh.jsonl
+calls  12 planned for 14 blocks; 14 blocks translated
+
+===== 2026-12-21T05:07:25 --headings
+source     : 1-SOURCES/Text/Na_3CA2.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 14 total, 0 already in ledger, 14 to do
+batching   : 1 call(s) for 14 heading(s)
+[1/1] 14 heading(s) ^0… 6.7s  金刚乘粗堕
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CA2-zh.md  (14 heading(s) translated this run)

@@ -1,0 +1,25 @@
+
+===== 2026-12-20T20:59:52 blocks
+source     : 1-SOURCES/Text/Ar_3CC9.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 13 total, 0 already in ledger, 13 to do
+batching   : 4 calls for 13 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^I-1,^I-2  (2 blk, 136 src, 1404 payload) … 3.4s  梵语云：摩诃迦罗成就法（Mahākāla-sādhana）；藏语云：大黑天成就法。
+[2/4] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1136 src, 2841 payload) … 8.6s  大黑命之轮，
+[3/4] ^1-8,^1-9,^1-10  (3 blk, 267 src, 2704 payload) … 4.7s  施事实践之时代，
+[4/4] ^a-1  (1 blk, 92 src, 1829 payload) … 8.8s  导师帕巴拉（'phags pa lha）所作《具庄严三合吉祥乌鸦面母秘密成就法》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC9-zh.md  (13/13 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC9-zh.jsonl
+calls  4 planned for 13 blocks; 13 blocks translated
+
+===== 2026-12-20T21:00:17 --headings
+source     : 1-SOURCES/Text/Ar_3CC9.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 4.2s  吉祥鸦面母密修法·三合具庄严
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC9-zh.md  (5 heading(s) translated this run)

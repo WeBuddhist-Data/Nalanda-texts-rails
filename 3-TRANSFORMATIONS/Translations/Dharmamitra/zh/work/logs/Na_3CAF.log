@@ -1,0 +1,55 @@
+
+===== 2026-12-21T05:09:54 blocks
+source     : 1-SOURCES/Text/Na_3CAF.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 96 total, 0 already in ledger, 96 to do
+batching   : 33 calls for 96 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/33] ^I-1,^I-2  (2 blk, 117 src, 1353 payload) … 4.1s  梵语云：Kalyāṇa-kāmadhenu；藏语云：善妙如意牛（《德善如意宝》）。
+[2/33] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 1097 src, 2748 payload) … 8.3s  能令回遮恶趣道，
+[3/33] ^1-8  (1 blk, 189 src, 2227 payload) … 4.3s  “诸咒”，与“亦当相合”相连；“与归命礼及娑嚩诃相合”，指初当具足“唵”（Oṃ），尾当具足“娑嚩诃”（S
+[4/33] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1142 src, 3418 payload) … 8.4s  以“冠于首与尾”等语，亦开示了此等余义：依通达真言真实之上师窍诀，当了知交织真言、拔举真言、令真言发显威
+[5/33] ^2-6,^2-7  (2 blk, 481 src, 3475 payload) … 5.6s  内空威光习财续，
+[6/33] ^2-8,^2-9  (2 blk, 997 src, 3504 payload) … 9.5s  此中瑜伽修法如下：观想心间有火色三角曼荼罗，其上有一朵八瓣白莲花。于诸花瓣上，安布财续母（Vasudha
+[7/33] ^2-10,^2-11  (2 blk, 1067 src, 4610 payload) … 8.9s  颂云“以示唵亲陀亲陀，及以吽发吒等咒，目不暂瞬息若入，明达串习摄血肉”，其中真言为：“唵 亲陀亲陀 嚩娑
+[8/33] ^2-12,^2-13,^2-14  (3 blk, 1121 src, 4281 payload) … 9.2s  颂云“难陀尼嚩罗陀，吉尼企尼，吉尼企尼，乘水牛之心咒十万遍，当以安息香丸作护摩，纵具罪愆亦得荣华增益”，
+[9/33] ^2-15,^2-16,^2-17,^2-18  (4 blk, 1110 src, 4212 payload) … 7.4s  所谓“夜间绘画像”，因具新娘之体性而含羞之故，当于夜间绘制，非在日间。“如法”者，谓具足一切肢节，相貌寂
+[10/33] ^2-19,^2-20,^2-21  (3 blk, 705 src, 3336 payload) … 5.7s  所谓“禁语”，谓唯与修法之侍者言说，而不与其余无三昧耶者交谈。所谓“露天卧”，谓于无上方遮蔽之处，以牛粪
+[11/33] ^2-22  (1 blk, 615 src, 2895 payload) … 5.7s  白阿迦木拇指量，
+[12/33] ^2-23,^2-24,^2-25,^2-26  (4 blk, 1182 src, 4156 payload) … 8.5s  阿玛惹尼吉万帝耶，
+[13/33] ^2-27  (1 blk, 927 src, 2975 payload) … 8.7s  对此，其咒曰：唵·那莫·讫哩瑟拏·萨嚩惹喃·阿迦尔迦·玛迦尔迦·希那嘎玛尼·泮咤（oṃ namaḥ kṛ
+[14/33] ^2-28,^2-29,^2-30  (3 blk, 1072 src, 4266 payload) … 8.0s  所谓“百”，即一百零八遍。当观想以彼橛钉入彼所谓“生处”之女根时炽然发光。随后以诸红色供品供养彼像，若于
+[15/33] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1064 src, 4048 payload) … 7.9s  另一第二种修法亦是以兔血于桦树皮上分别绘制所修者与能修者之像，所修者之名书于能修者之额间，能修者之名书于
+[16/33] ^3-5,^3-6  (2 blk, 1190 src, 3679 payload) … 7.4s  所谓咒语为：唵·目吉利·娑诃，摩诃尼·娑诃，丹底利·娑诃（oṃ mucili svāhā, mohani
+[17/33] ^3-7,^3-8  (2 blk, 1060 src, 4403 payload) … 7.3s  随后，于曼荼罗中央置宝瓶，颈系白新布，内满香水，口插悦意树叶以为庄严。以花、香等物供养后，令前述童男与童
+[18/33] ^3-9  (1 blk, 457 src, 3385 payload) … 4.9s  “瓦啰达迦娑诃六，
+[19/33] ^3-10  (1 blk, 746 src, 4386 payload) … 10.0s  “勃啰摩计细·勃啰摩摩底·勃啰摩尾勃啰·穆界·摩酰·娑诃。初具两勃啰摩，次序诵兼邬尔内。”
+[20/33] ^4-1,^4-2,^4-3,^4-4  (4 blk, 1059 src, 4275 payload) … 10.2s  生睡之修法。
+[21/33] ^4-5  (1 blk, 1040 src, 3830 payload) … 7.5s  “唵·咕噜咕咧·娑诃（oṃ kurukulle svāhā）。
+[22/33] ^4-6,^4-7,^4-8,^4-9  (4 blk, 1189 src, 4975 payload) … 9.1s  “未尝适悦女之字，
+[23/33] ^4-10,^4-11,^4-12  (3 blk, 850 src, 3368 payload) … 6.4s  其咒为：“唵·尾唧·摩醯·娑诃（oṃ vici mahe svāhā）”。先当念诵近修七十万遍。其后，于
+[24/33] ^4-13,^4-14,^4-15  (3 blk, 1073 src, 3859 payload) … 6.7s  所谓彼者，其咒为：“唵·噜窒哩·弥尾·泥·瑜祇湿嚩哩·目佉·吽·发吒·娑诃（oṃ rudri divi 
+[25/33] ^4-16,^4-17,^4-18,^4-19  (4 blk, 1091 src, 4129 payload) … 8.0s  “唵·嚩怛啰·尾那啰·尾那哩·娑诃（oṃ vatra vidara vidari svāhā）”，此为十
+[26/33] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25,^4-26  (7 blk, 1142 src, 3439 payload) … 10.2s  所谓“讷尔革·尾讷尔革（durge vidurge）”者，焚烧具乳木之护摩木，并焚烧丈夫相百遍。纵然先前
+[27/33] ^4-27,^4-28  (2 blk, 1054 src, 3218 payload) … 7.0s  “以诵干多底耶娑诃，
+[28/33] ^4-29,^4-30,^4-31,^4-32  (4 blk, 1123 src, 4405 payload) … 7.7s  “迦摩娑罗娑诃！蛇口烧眼药，
+[29/33] ^4-33,^4-34,^4-35  (3 blk, 1015 src, 3867 payload) … 6.5s  “人首具二生二线，
+[30/33] ^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43  (8 blk, 1169 src, 4130 payload) … 7.3s  于此，最初于清晨时分，以映现于内之日影连同诵咒施予六捧之水，且于城邑之北以沾染三甜之尼拘陀树护摩木作火供
+[31/33] ^4-44  (1 blk, 36 src, 1966 payload) … 7.0s  《善愿如意宝牛释》圆满。
+[32/33] ^a-1  (1 blk, 51 src, 1992 payload) … 2.8s  大阿阇梨龙树所造圆满。
+[33/33] ^a-2  (1 blk, 107 src, 1955 payload) … 4.1s  印度堪布黑足（Kṛṣṇa）与西藏译师郭·勒则（'gos lhas btsas）共同翻译、校订并厘定。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAF-zh.md  (96/96 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAF-zh.jsonl
+calls  33 planned for 96 blocks; 96 blocks translated
+note   20 block(s) where the translation's line count differs from the source's (id: source→output): ^2-22: 1→5, ^2-23: 1→5, ^3-6: 1→5, ^3-9: 1→8, ^3-10: 1→5, ^4-2: 1→4, ^4-4: 1→3, ^4-5: 1→5, ^4-6: 1→6, ^4-14: 1→6 …
+
+===== 2026-12-21T05:13:54 --headings
+source     : 1-SOURCES/Text/Na_3CAF.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 4.4s  善满所愿
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAF-zh.md  (9 heading(s) translated this run)
