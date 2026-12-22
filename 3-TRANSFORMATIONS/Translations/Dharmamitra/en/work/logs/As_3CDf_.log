@@ -1,0 +1,87 @@
+
+===== 2026-12-20T13:06:10 blocks
+source     : 1-SOURCES/Commentaries/As_3CDf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 209 total, 0 already in ledger, 209 to do
+batching   : 55 calls for 209 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/55] ^I-1  (1 blk, 150 src, 1108 payload) … 9.7s  In the language of India:
+[2/55] ^1-1  (1 blk, 3297 src, 4755 payload) … long block, 3 parts … 79.2s  The introductory setting of the Mahāyāna sūtra *Saṃd
+[3/55] ^1-2,^1-3  (2 blk, 496 src, 1764 payload) … 15.4s  In that regard, the Blessed One taught five characte
+[4/55] ^1-4  (1 blk, 629 src, 3096 payload) … 15.8s  According to the meaning of the *Saṃdhinirmocana-sūt
+[5/55] ^1-5  (1 blk, 194 src, 3407 payload) … 4.0s  The praise of the Buddha is presented through four a
+[6/55] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 612 src, 3964 payload) … 14.4s  "Possessing a mind that has thoroughly realized" is 
+[7/55] ^1-12,^1-13,^1-14,^1-15  (4 blk, 551 src, 2617 payload) … 14.9s  The phrase “having realized the unobscured realizati
+[8/55] ^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (7 blk, 600 src, 3226 payload) … 14.3s  The third limb is called “possessing a body that has
+[9/55] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (8 blk, 975 src, 3016 payload) … 12.1s  The phrase “perfectly assuming the primordial wisdom
+[10/55] ^1-31,^1-32,^1-33  (3 blk, 1170 src, 3623 payload) … 35.7s  There is another enumeration by way of the inclusion
+[11/55] ^1-34  (1 blk, 43 src, 1819 payload) … 1.6s  The praise of the śrāvakas is due to their being tho
+[12/55] ^1-35,^1-36,^1-37,^1-38,^1-39  (5 blk, 1111 src, 3260 payload) … 30.4s  That thoroughbred horse is also demonstrated by way 
+[13/55] ^1-40,^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48  (9 blk, 907 src, 3381 payload) … 31.9s  The inexpressible is taught:
+[14/55] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1111 src, 3039 payload) … 46.1s  Second, the analysis of meaning based on logic (*tar
+[15/55] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (10 blk, 757 src, 3235 payload) … 10.3s  Regarding the phrase “at a very early time”: it refe
+[16/55] ^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23,^2-24  (10 blk, 576 src, 2655 payload) … 15.9s  “Dispute” (*vāda*) refers to the mind.
+[17/55] ^2-25,^2-26  (2 blk, 179 src, 2222 payload) … 5.1s  “Analyzed” means for the purpose of clearly demonstr
+[18/55] ^3-1  (1 blk, 196 src, 2279 payload) … 2.6s  Regarding the third, a bodhisattva dwelling on the s
+[19/55] ^3-2  (1 blk, 84 src, 2314 payload) … 11.9s  This is because those who are utterly deluded regard
+[20/55] ^3-3,^3-4,^3-5,^3-6,^3-7  (5 blk, 816 src, 3328 payload) … 26.2s  Extreme ignorance regarding reasoning is due to the 
+[21/55] ^4-1  (1 blk, 225 src, 2081 payload) … 11.2s  Regarding the fourth, as an antidote to the three ty
+[22/55] ^4-2  (1 blk, 193 src, 2468 payload) … 11.2s  Regarding the teaching on the antidote to the manife
+[23/55] ^4-3  (1 blk, 113 src, 2679 payload) … 9.1s  The teaching on the antidote to the manifest pride o
+[24/55] ^4-4  (1 blk, 120 src, 2771 payload) … 2.5s  The teaching presented as the antidote to the pride 
+[25/55] ^5-1  (1 blk, 158 src, 2600 payload) … 15.0s  Regarding the fifth [topic], there are three types o
+[26/55] ^5-2  (1 blk, 179 src, 2560 payload) … 4.0s  Regarding that, the teaching as an antidote to extre
+[27/55] ^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (6 blk, 754 src, 3528 payload) … 22.2s  There are five types of classification:
+[28/55] ^5-9,^5-10  (2 blk, 398 src, 2740 payload) … 9.7s  Regarding the classification of the response to the 
+[29/55] ^6-1  (1 blk, 205 src, 2752 payload) … 17.8s  Regarding the sixth, the definition of the Dharma en
+[30/55] ^6-2  (1 blk, 259 src, 3117 payload) … 7.4s  Regarding that, the purpose of the remedy is to serv
+[31/55] ^6-3  (1 blk, 153 src, 3187 payload) … 15.1s  In that regard, the purposes for universal demonstra
+[32/55] ^6-4  (1 blk, 86 src, 3011 payload) … 3.2s  In that regard, the purpose of actualization is for 
+[33/55] ^6-5  (1 blk, 66 src, 2627 payload) … 9.6s  In that regard, the purpose of the method is that wh
+[34/55] ^6-6  (1 blk, 141 src, 2229 payload) … 17.4s  In that regard, the purpose of realization is to tho
+[35/55] ^6-7,^6-8,^6-9  (3 blk, 321 src, 2512 payload) … 7.6s  In that regard, the purpose of the benefit is the at
+[36/55] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6  (6 blk, 1144 src, 3387 payload) … 23.6s  ! marker split failed; retrying 6 blocks singly
+    ^7-1 … 5.3s  Regarding the seventh [point]: if this teaching of t
+    ^7-2 … 27.7s  In that regard, the four types of misconceptions con
+    ^7-3 … 4.3s  If the remedies for those who desire the teachings a
+    ^7-4 … 4.3s  Regarding that, the specific aspects of the practice
+    ^7-5 … 3.4s  Regarding those who possess the basis of the lineage
+    ^7-6 … 18.6s  Regarding the possession of the basis of conditions:
+[37/55] ^7-7,^7-8,^7-9,^7-10,^7-11  (5 blk, 1058 src, 3604 payload) … 29.9s  There are five types of distinctions in inclination 
+[38/55] ^8-1  (1 blk, 217 src, 3213 payload) … 15.0s  Regarding the eighth [topic], the path of yoga is ta
+[39/55] ^8-2  (1 blk, 62 src, 3170 payload) … 4.5s  In that regard, that which is fully subsumed by śama
+[40/55] ^8-3  (1 blk, 106 src, 2888 payload) … 3.5s  Focusing on the presentation of the designation of p
+[41/55] ^8-4  (1 blk, 77 src, 2306 payload) … 2.5s  "Maitreya, 'this presentation of the designation of 
+[42/55] ^8-5  (1 blk, 83 src, 1968 payload) … 6.0s  “Bhagavān, for how long that bodhisattva...” and so 
+[43/55] ^8-6,^8-7,^8-8,^8-9,^8-10,^8-11,^8-12  (7 blk, 1132 src, 3231 payload) … 19.8s  The remainder should be understood as the definitive
+[44/55] ^8-13,^8-14,^8-15,^8-16,^8-17,^8-18,^8-19,^8-20  (8 blk, 1125 src, 3845 payload) … 32.8s  Regarding the non-wastage of conceptualization and m
+[45/55] ^8-21,^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28,^8-29,^8-30  (10 blk, 834 src, 2914 payload) … 10.0s  Regarding the summary of all topics through the teac
+[46/55] ^8-31,^8-32,^8-33,^8-34,^8-35,^8-36,^8-37,^8-38,^8-39  (9 blk, 1049 src, 2887 payload) … 34.4s  To ensure that mere *śamatha* is not wasted is for t
+[47/55] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7  (7 blk, 1084 src, 2981 payload) … 28.8s  Regarding the ninth [topic], questions are posed and
+[48/55] ^9-8,^9-9,^9-10,^9-11,^9-12,^9-13,^9-14,^9-15,^9-16  (9 blk, 1115 src, 3822 payload) … 17.0s  Skill in the means for completely fulfilling one’s i
+[49/55] ^9-17,^9-18,^9-19,^9-20,^9-21,^9-22,^9-23,^9-24,^9-25  (9 blk, 1189 src, 3512 payload) … 34.8s  Skill in the differentiation of distinctions:
+[50/55] ^9-26,^9-27,^9-28,^9-29,^9-30,^9-31,^9-32  (7 blk, 975 src, 3191 payload) … 44.7s  Skill in [recognizing] obstacles to benefiting senti
+[51/55] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8,^10-9,^10-10  (10 blk, 901 src, 3425 payload) … 33.7s  Regarding the tenth [topic], in order to serve as an
+[52/55] ^10-11,^10-12,^10-13,^10-14,^10-15,^10-16,^10-17  (7 blk, 585 src, 2893 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.9s  In this context, the basis is the bodhisattva.
+[53/55] ^10-18,^10-19,^10-20  (3 blk, 823 src, 3244 payload) … 6.1s  There are seventeen types of classification:
+[54/55] ^a-1  (1 blk, 88 src, 3275 payload) … 2.2s  The Explanation of the Noble Sūtra Unraveling the In
+[55/55] ^a-2  (1 blk, 120 src, 1992 payload) … 1.4s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDf_-en.md  (209/209 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDf_-en.jsonl
+calls  55 planned for 209 blocks; 209 blocks translated
+note   1 batch(es) fell back to one-block calls: ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6
+note   58 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-1: 1→46, ^1-2: 1→6, ^1-4: 1→3, ^1-7: 1→2, ^1-13: 1→2, ^1-31: 1→23, ^1-32: 1→2, ^1-35: 1→16, ^1-38: 1→6 …
+
+===== 2026-12-20T13:24:07 --headings
+source     : 1-SOURCES/Commentaries/As_3CDf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 44 total, 0 already in ledger, 44 to do
+batching   : 3 call(s) for 44 heading(s)
+[1/3] 20 heading(s) ^0… 7.0s  The Explanation of the Noble *Saṃdhinirmocana-sūtra*
+[2/3] 20 heading(s) ^5-0… 5.1s  Fifth.
+[3/3] 4 heading(s) ^10-0… 2.1s  Tenth
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDf_-en.md  (44 heading(s) translated this run)

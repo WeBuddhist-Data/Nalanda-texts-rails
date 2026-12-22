@@ -1,0 +1,32 @@
+
+===== 2026-12-21T09:54:30 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE6.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 10 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 112 src, 1057 payload) … 2.6s  In the language of India: *Ekagāthābhāṣya*. In the l
+[2/10] ^1-1  (1 blk, 292 src, 1707 payload) … 7.2s  Great Bull among Men, there is no great ascetic like
+[3/10] ^2-1  (1 blk, 411 src, 2567 payload) … 4.3s  By means of this verse, in order to distinguish him 
+[4/10] ^2-2  (1 blk, 708 src, 3809 payload) … 4.9s  Regarding that, those who are masters of particular 
+[5/10] ^2-3  (1 blk, 527 src, 4147 payload) … 4.6s  Those who reign as masters of indeterminate particul
+[6/10] ^2-4,^2-5,^2-6  (3 blk, 519 src, 2999 payload) … 4.0s  Those who have generally attained liberation—pratyek
+[7/10] ^3-1  (1 blk, 216 src, 2610 payload) … 3.1s  Alternatively, through the presentation and explanat
+[8/10] ^3-2,^3-3,^3-4  (3 blk, 439 src, 2606 payload) … 3.7s  The remainder is the individual explanation of those
+[9/10] ^4-1  (1 blk, 222 src, 2566 payload) … 3.1s  The summarized meaning is that with this verse the B
+[10/10] ^b-1  (1 blk, 126 src, 2763 payload) … 3.4s  The Explanation of the Single Verse, taken from the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE6-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE6-en.jsonl
+calls  10 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5
+
+===== 2026-12-21T09:55:12 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE6.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 3.2s  Explanation of the Single Verse
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE6-en.md  (13 heading(s) translated this run)

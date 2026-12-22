@@ -1,0 +1,25 @@
+
+===== 2026-12-20T13:09:46 blocks
+source     : 1-SOURCES/Commentaries/As_3CDh_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 3 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6,^I-7,^I-8,^I-9  (9 blk, 1140 src, 2274 payload) … 34.6s  In the language of India: *Dharmānusmṛtivṛtti*
+[2/3] ^I-10,^I-11,^I-12,^I-13  (4 blk, 581 src, 2821 payload) … 19.9s  Regarding the instruction, “Look here at the uncommo
+[3/3] ^a-1  (1 blk, 69 src, 2377 payload) … 10.4s  The commentary on the recollection of the Dharma com
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDh_-en.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDh_-en.jsonl
+calls  3 planned for 14 blocks; 14 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^I-2: 1→5
+
+===== 2026-12-20T13:10:51 --headings
+source     : 1-SOURCES/Commentaries/As_3CDh_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 5.3s  The Commentary on the Recollection of the Dharma
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDh_-en.md  (4 heading(s) translated this run)

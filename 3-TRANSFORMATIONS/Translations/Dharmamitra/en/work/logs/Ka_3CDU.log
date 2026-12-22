@@ -1,0 +1,201 @@
+
+===== 2026-12-21T06:45:20 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 288 total, 0 already in ledger, 288 to do
+batching   : 108 calls for 288 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/108] ^I-1,^I-2  (2 blk, 685 src, 1855 payload) … 11.2s  Homage to the Omniscient One!
+[2/108] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1169 src, 4416 payload) … 13.2s  If these fifty precepts for renunciants are summariz
+[3/108] ^1-10,^1-11,^1-12  (3 blk, 181 src, 2131 payload) … 6.9s  The above [passage] teaches the activities to be per
+[4/108] ^1-13  (1 blk, 827 src, 2562 payload) … 8.2s  In that regard, the deities of the Buddha’s disciple
+[5/108] ^1-14  (1 blk, 418 src, 3835 payload) … 7.2s  By the term “Omniscient” (*sarvajña*), it is shown t
+[6/108] ^1-15  (1 blk, 147 src, 2334 payload) … 5.7s  By the term “Dharma,” it is shown that one praises a
+[7/108] ^1-16  (1 blk, 48 src, 2691 payload) … 1.6s  In that regard, the twelve branches of the excellent
+[8/108] ^1-17  (1 blk, 71 src, 2925 payload) … 2.1s  For oneself, the thirty-seven factors of enlightenme
+[9/108] ^1-18  (1 blk, 82 src, 2066 payload) … 1.8s  Nirvāṇa is the phenomenon of the result.
+[10/108] ^1-19  (1 blk, 253 src, 2064 payload) … 5.4s  The phrase “to the assembly of the noble ones” (*āry
+[11/108] ^1-20  (1 blk, 243 src, 2613 payload) … 5.3s  In that regard, there are seven types of individuals
+[12/108] ^1-21  (1 blk, 94 src, 2988 payload) … 6.3s  A person beyond training is one who has attained the
+[13/108] ^1-22  (1 blk, 103 src, 3026 payload) … 3.3s  In that regard, there are also three ways of prostra
+[14/108] ^1-23  (1 blk, 76 src, 2545 payload) … 2.3s  Regarding that, prostration with the body consists o
+[15/108] ^1-24  (1 blk, 62 src, 2063 payload) … 4.8s  Prostrating with speech means expressing their quali
+[16/108] ^1-25  (1 blk, 133 src, 2023 payload) … 3.5s  Prostrating with the mind means prostrating with a m
+[17/108] ^1-26,^1-27,^1-28  (3 blk, 442 src, 2626 payload) … 7.7s  If one asks, "Having prostrated, what should be done
+[18/108] ^2-1  (1 blk, 140 src, 2581 payload) … 6.1s  The practice of the trainings is also taught by mean
+[19/108] ^2-2,^2-3  (2 blk, 144 src, 3035 payload) … 2.4s  How it is to be accomplished:
+[20/108] ^2-4,^2-5,^2-6  (3 blk, 1044 src, 3210 payload) … 12.6s  The perfection of the Teacher and the perfection of 
+[21/108] ^2-7  (1 blk, 607 src, 4225 payload) … 10.5s  The term “teaching” (*śāsana*) indicates the excelle
+[22/108] ^2-8  (1 blk, 185 src, 3785 payload) … 2.2s  "Having gone forth through faith,"
+[23/108] ^2-9  (1 blk, 322 src, 3350 payload) … 8.1s  The term “faith” (*śraddhā*) indicates the perfectio
+[24/108] ^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16  (7 blk, 1048 src, 3621 payload) … 13.0s  By the phrase “having gone forth” (*pravrajya*), the
+[25/108] ^2-17,^2-18  (2 blk, 276 src, 2845 payload) … 3.9s  By the phrase “having gone forth from the household 
+[26/108] ^2-19,^2-20  (2 blk, 685 src, 3063 payload) … 11.2s  “By being intensely diligent through the teaching of
+[27/108] ^2-21  (1 blk, 364 src, 3611 payload) … 8.7s  "Guard the trainings as you would your own body."
+[28/108] ^3-1  (1 blk, 254 src, 3372 payload) … 4.9s  Regarding the teaching on the activities to be perfo
+[29/108] ^3-2,^3-3  (2 blk, 422 src, 3454 payload) … 6.2s  One should perform the dedication of merit and [the 
+[30/108] ^3-4,^3-5,^3-6  (3 blk, 1112 src, 4401 payload) … 19.4s  Having washed the impurities from the face and teeth
+[31/108] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (7 blk, 1062 src, 4076 payload) … 13.9s  At the door of the place where the guru resides,
+[32/108] ^3-14,^3-15,^3-16,^3-17  (4 blk, 964 src, 4226 payload) … 12.5s  ! marker split failed; retrying 4 blocks singly
+    ^3-14 … 9.2s  Thus it is said:
+    ^3-15 … 1.5s  If one asks, "Having thus inquired about his illness
+    ^3-16 … 1.9s  Having asked, "What should these be done for?"
+    ^3-17 … 4.4s  Thus it is said:
+[33/108] ^3-18,^3-19,^3-20,^3-21,^3-22  (5 blk, 925 src, 3470 payload) … 9.4s  Examine the water using mother-of-pearl and the like
+[34/108] ^3-23,^3-24,^3-25,^3-26  (4 blk, 664 src, 3914 payload) … 12.9s  If one asks, “How should one examine?”
+[35/108] ^3-27,^3-28,^3-29  (3 blk, 1136 src, 3606 payload) … 13.2s  ! marker split failed; retrying 3 blocks singly
+    ^3-27 … 8.8s  Thus it is said:
+    ^3-28 … 4.2s  If there are no water-born creatures, but flies and 
+    ^3-29 … 5.1s  If one asks, "What method should be employed?" for t
+[36/108] ^3-30,^3-31  (2 blk, 649 src, 3116 payload) … 12.0s  If there are living beings, strain [the liquid] well
+[37/108] ^3-32  (1 blk, 1336 src, 4375 payload) … 16.4s  Regarding water that has been strained and examined:
+[38/108] ^3-33,^3-34,^3-35,^3-36  (4 blk, 845 src, 2131 payload) … 8.2s  If one uses water after having examined and filtered
+[39/108] ^3-37,^3-38,^3-39,^3-40,^3-41,^3-42  (6 blk, 1017 src, 4299 payload) … 8.7s  Prepare the seat, water, earth, and tooth-stick,
+[40/108] ^3-43,^3-44,^3-45  (3 blk, 767 src, 3728 payload) … 7.8s  Then, having recognized the proper time, one should 
+[41/108] ^3-46,^3-47,^3-48,^3-49,^3-50  (5 blk, 621 src, 4111 payload) … 8.6s  Having washed one’s hands, in the proper manner,
+[42/108] ^3-51  (1 blk, 641 src, 2940 payload) … 3.7s  This explains that one should eat with a perfect int
+[43/108] ^3-52,^3-53,^3-54,^3-55  (4 blk, 911 src, 4726 payload) … 5.5s  Having eaten and likewise drunk,
+[44/108] ^4-1,^4-2  (2 blk, 228 src, 3526 payload) … 5.8s  If one possesses the pith instructions, one should p
+[45/108] ^4-3,^4-4  (2 blk, 796 src, 3843 payload) … 8.8s  One should maintain ethical discipline without letti
+[46/108] ^4-5  (1 blk, 457 src, 3845 payload) … 4.1s  "One should read with great diligence," thus it is t
+[47/108] ^4-6  (1 blk, 423 src, 2774 payload) … 5.3s  “Skilled in the vows and the rituals,”
+[48/108] ^4-7  (1 blk, 165 src, 3624 payload) … 1.9s  "Exert yourself in practice," thus it is taught that
+[49/108] ^5-1,^5-2,^5-3  (3 blk, 1174 src, 4086 payload) … 10.3s  Now, the points concerning the defeats (*pārājika*) 
+[50/108] ^5-4,^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (7 blk, 564 src, 4212 payload) … 6.6s  Commit no evil whatsoever;
+[51/108] ^5-11  (1 blk, 1513 src, 3511 payload) … long block, 2 parts … 10.5s  First, the defeat involving the taking of life (*prā
+[52/108] ^5-12,^5-13  (2 blk, 269 src, 1555 payload) … 5.8s  The setting is the region of Vṛji.
+[53/108] ^5-14  (1 blk, 95 src, 1989 payload) … 1.5s  Regarding the presentation of the grounds for defeat
+[54/108] ^5-15  (1 blk, 122 src, 2350 payload) … 2.0s  If one who abides in the ascetic observances with an
+[55/108] ^5-16  (1 blk, 2540 src, 4815 payload) … long block, 3 parts … 21.7s  This indicates that [the offense] was committed by o
+[56/108] ^5-17  (1 blk, 360 src, 1452 payload) … 4.2s  In that regard, there are also three ways in which I
+[57/108] ^5-18  (1 blk, 215 src, 2275 payload) … 5.8s  What is "projected by an external object"?
+[58/108] ^5-19  (1 blk, 198 src, 2872 payload) … 3.8s  What is it to possess both?
+[59/108] ^5-20  (1 blk, 351 src, 3607 payload) … 2.9s  Regarding the statement, "If others kill [the victim
+[60/108] ^5-21,^5-22,^5-23,^5-24  (4 blk, 428 src, 3954 payload) … 2.8s  ! marker split failed; retrying 4 blocks singly
+    ^5-21 … 1.9s  Whether one possesses ethical discipline or is of co
+    ^5-22 … 1.4s  One should not speak of the dharma of certain death.
+    ^5-23 … 2.3s  "If one kills, the ascetic discipline (*vrata*) will
+    ^5-24 … 1.8s  Whether one possesses ethical discipline or has fall
+[61/108] ^5-25,^5-26  (2 blk, 1056 src, 3489 payload) … 9.1s  ! marker split failed; retrying 2 blocks singly
+    ^5-25 … 7.6s  By this, the methods of killing through verbal means
+    ^5-26 … 5.2s  Likewise, for one who is afflicted by illness,
+[62/108] ^5-27  (1 blk, 503 src, 1934 payload) … 3.2s  This refers to the case of a patient. For the sake o
+[63/108] ^5-28  (1 blk, 1696 src, 4472 payload) … long block, 2 parts … 13.6s  Regarding the phrase "medicine and":
+[64/108] ^5-29,^5-30  (2 blk, 484 src, 1770 payload) … 3.5s  ! marker split failed; retrying 2 blocks singly
+    ^5-29 … 5.4s  Regarding the phrase "sent toward death": if a śrama
+    ^5-30 … 4.3s  If one kills another person by means of various meth
+[65/108] ^5-31  (1 blk, 991 src, 3414 payload) … 8.5s  Regarding this, if one kills another through a metho
+[66/108] ^5-32,^5-33  (2 blk, 211 src, 1497 payload) … 3.0s  ! marker split failed; retrying 2 blocks singly
+    ^5-32 … 2.9s  Whether it be an animal, a hell-being,
+    ^5-33 … 1.6s  One will incur a grave misdeed (*sthūlātyaya*).
+[67/108] ^5-34  (1 blk, 1747 src, 3508 payload) … long block, 2 parts … 19.5s  "...there are three types of *avadya* (faults)."
+[68/108] ^5-35,^5-36,^5-37  (3 blk, 959 src, 2245 payload) … 7.8s  Regarding the phrase, “The one who observes the asce
+[69/108] ^5-38  (1 blk, 110 src, 2688 payload) … 2.7s  One should not strike with stones, clubs, or fists,
+[70/108] ^5-39  (1 blk, 1115 src, 4037 payload) … 9.0s  This indicates the basis for the *duṣkṛta* (wrongdoi
+[71/108] ^5-40  (1 blk, 2515 src, 3607 payload) … long block, 3 parts … 23.1s  The introductory narrative concerning taking what is
+[72/108] ^5-41  (1 blk, 113 src, 1205 payload) … 1.5s  Whether by myself or by others,
+[73/108] ^5-42  (1 blk, 3509 src, 4963 payload) … long block, 3 parts … 30.0s  "Even if it originates from one's own country,
+[74/108] ^5-43,^5-44,^5-45,^5-46  (4 blk, 844 src, 2130 payload) … 10.2s  ! marker split failed; retrying 4 blocks singly
+    ^5-43 … 2.1s  If any part is incomplete, it is classified as a *st
+    ^5-44 … 5.4s  Regarding this: if a monk intends to steal a boat an
+    ^5-45 … 1.9s  Likewise, one should also apply [the rule] to "the t
+    ^5-46 … 3.5s  If one who observes the ascetic vows should, with a 
+[75/108] ^5-47,^5-48  (2 blk, 1167 src, 4705 payload) … 8.9s  ! marker split failed; retrying 2 blocks singly
+    ^5-47 … 9.6s  Regarding this:
+    ^5-48 … 1.9s  If it is seen and its value is complete, it is a *st
+[76/108] ^5-49  (1 blk, 566 src, 2015 payload) … 5.2s  Alternatively, ransom it for its value.
+[77/108] ^5-50,^5-51  (2 blk, 1123 src, 4278 payload) … 9.3s  The introductory narrative for the third *pārājika*,
+[78/108] ^5-52,^5-53,^5-54,^5-55  (4 blk, 1069 src, 2757 payload) … 8.9s  ! marker split failed; retrying 4 blocks singly
+    ^5-52 … 4.7s  By saying this, the nature of sexual misconduct is s
+    ^5-53 … 1.9s  If a man, a woman, or a hermaphrodite
+    ^5-54 … 7.2s  This means: when I, a śramaṇa who is weak and feeble
+    ^5-55 … 2.1s  Desiring pleasure after the limbs have grown,
+[79/108] ^5-56,^5-57,^5-58  (3 blk, 829 src, 3666 payload) … 13.6s  ! marker split failed; retrying 3 blocks singly
+    ^5-56 … 3.2s  Regarding this:
+    ^5-57 … 2.1s  Even if one should be killed by a snake,
+    ^5-58 … 4.3s  Thus it is said:
+[80/108] ^5-59  (1 blk, 1704 src, 5035 payload) … long block, 2 parts … 16.2s  The introductory narrative (*nidāna*) for the fourth
+[81/108] ^5-60,^5-61,^5-62,^5-63,^5-64,^5-65,^5-66,^5-67  (8 blk, 829 src, 2115 payload) … 9.7s  "I have seen the gods"—if one hears such a report, o
+[82/108] ^5-68,^5-69  (2 blk, 1069 src, 3035 payload) … 11.0s  ! marker split failed; retrying 2 blocks singly
+    ^5-68 … 9.0s  Regarding this:
+    ^5-69 … 3.8s  Regarding the phrase "one who has attained the speci
+[83/108] ^5-70  (1 blk, 1293 src, 3248 payload) … 9.3s  Regarding the statement, "If one speaks while lackin
+[84/108] ^5-71,^5-72,^5-73,^5-74,^5-75,^5-76,^5-77,^5-78,^5-79  (9 blk, 1154 src, 2440 payload) … 9.6s  Any other false words besides those,
+[85/108] ^5-80  (1 blk, 187 src, 2162 payload) … 2.7s  This means that, as explained above, if one commits 
+[86/108] ^6-1  (1 blk, 147 src, 2464 payload) … 1.9s  Having thus taught the points concerning the defeats
+[87/108] ^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (7 blk, 869 src, 3373 payload) … 9.3s  Grain-based liquor (*surā*) is a specific type of be
+[88/108] ^6-9,^6-10  (2 blk, 446 src, 3514 payload) … 7.2s  ! marker split failed; retrying 2 blocks singly
+    ^6-9 … 5.8s  Thus it is said:
+    ^6-10 … 1.3s  Therefore, keep the Teacher’s command in mind.
+[89/108] ^6-11  (1 blk, 825 src, 3564 payload) … 8.8s  Thus it is said. Therefore, the meaning is: having k
+[90/108] ^6-12,^6-13,^6-14  (3 blk, 1105 src, 4923 payload) … 13.3s  The introductory narrative concerning song, dance, a
+[91/108] ^6-15,^6-16  (2 blk, 506 src, 3229 payload) … 7.9s  Even if one is asked to perform song and dance for t
+[92/108] ^6-17,^6-18,^6-19,^6-20,^6-21,^6-22  (6 blk, 1135 src, 3929 payload) … 7.0s  The introductory narrative concerning garlands, ince
+[93/108] ^6-23,^6-24,^6-25,^6-26  (4 blk, 897 src, 2891 payload) … 12.4s  ! marker split failed; retrying 4 blocks singly
+    ^6-23 … 3.1s  Regarding this:
+    ^6-24 … 1.9s  One should not apply eye medicines, such as collyriu
+    ^6-25 … 1.5s  This means that a monk, provided his own eyes are no
+    ^6-26 … 4.4s  One should not look into mirrors, clear water, or ot
+[94/108] ^6-27,^6-28,^6-29,^6-30  (4 blk, 797 src, 4253 payload) … 9.5s  "Wooden beds higher than a cubit,"
+[95/108] ^6-31,^6-32,^6-33  (3 blk, 809 src, 3841 payload) … 6.3s  Regarding the permission to possess leather mats: in
+[96/108] ^6-34,^6-35,^6-36,^6-37,^6-38,^6-39,^6-40,^6-41,^6-42,^6-43  (10 blk, 1173 src, 4645 payload) … 8.3s  ! marker split failed; retrying 10 blocks singly
+    ^6-34 … 4.1s  From the time of midday onwards,
+    ^6-35 … 1.5s  Before the break of dawn is not the [proper] time;
+    ^6-36 … 1.5s  Thus, it has been taught.
+    ^6-37 … 6.4s  Well then, what is the time for a śramaṇa to eat foo
+    ^6-38 … 1.5s  From the breaking of dawn until midday,
+    ^6-39 … 2.3s  This is shown by the following:
+    ^6-40 … 2.7s  Perceiving what is untimely as timely,
+    ^6-41 … 2.6s  This means that from the midpoint [of the day] onwar
+    ^6-42 … 1.1s  Regarding the permission to eat at an improper time:
+    ^6-43 … 2.3s  If a physician prescribes [a treatment] for the sake
+[97/108] ^6-44  (1 blk, 660 src, 2526 payload) … 4.8s  Regarding the phrase “and so forth”: if a physician 
+[98/108] ^6-45,^6-46,^6-47,^6-48,^6-49,^6-50,^6-51  (7 blk, 1169 src, 4588 payload) … 6.6s  “*Sālecchama* is gold,” and so forth—these three ver
+[99/108] ^6-52,^6-53,^6-54,^6-55,^6-56  (5 blk, 671 src, 3404 payload) … 5.4s  Even if one should touch gold and silver
+[100/108] ^6-57  (1 blk, 658 src, 2605 payload) … 5.7s  If a śramaṇa, out of a desire for profit, entrusts h
+[101/108] ^6-58,^6-59  (2 blk, 968 src, 4798 payload) … 6.8s  ! marker split failed; retrying 2 blocks singly
+    ^6-58 … 8.4s  "Sensual desires create obstacles." This was declare
+    ^6-59 … 1.9s  Then, one will become like a corpse.
+[102/108] ^6-60,^6-61,^6-62,^6-63,^6-64,^6-65,^6-66  (7 blk, 1009 src, 4830 payload) … 8.9s  "One should not act [in such ways], reflecting upon 
+[103/108] ^6-67,^6-68  (2 blk, 560 src, 3002 payload) … 7.1s  ! marker split failed; retrying 2 blocks singly
+    ^6-67 … 3.8s  Regarding this:
+    ^6-68 … 3.3s  If one asks how one should behave toward the gurus:
+[104/108] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8  (8 blk, 1106 src, 4318 payload) … 10.9s  ! marker split failed; retrying 8 blocks singly
+    ^7-1 … 2.1s  Having thoroughly washed one's hands,
+    ^7-2 … 3.7s  This means that after eating, once the hands and mou
+    ^7-3 … 2.9s  "If there are living beings, strain [the water] thor
+    ^7-4 … 1.8s  This means that until ten or five years have passed 
+    ^7-5 … 1.2s  One should not remain heedlessly upon the bedding an
+    ^7-6 … 2.5s  This means:
+    ^7-7 … 1.9s  Brushing one's teeth, drinking water,
+    ^7-8 … 2.0s  This indicates that those things which arise under s
+[105/108] ^7-9,^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16  (8 blk, 1183 src, 4017 payload) … 10.7s  Whatever other tasks a practitioner of ascetic disci
+[106/108] ^7-17,^7-18,^7-19,^7-20,^7-21,^7-22,^7-23  (7 blk, 700 src, 2987 payload) … 10.6s  ! marker split failed; retrying 7 blocks singly
+    ^7-17 … 1.5s  It has been done exactly as requested.
+    ^7-18 … 5.6s  Regarding this: even when sleep comes and you have l
+    ^7-19 … 1.6s  With a continuum of mindfulness and intention,
+    ^7-20 … 2.2s  Regarding this: sleeping with the perception of ligh
+    ^7-21 … 1.9s  Having thus awakened,
+    ^7-22 … 2.2s  Rise from bed during the final watch of the night.
+    ^7-23 … 4.7s  This means that one should practice and meditate exa
+[107/108] ^8-1,^8-2,^8-3  (3 blk, 607 src, 2531 payload) … 4.3s  Now, by means of these three lines, it is taught tha
+[108/108] ^b-1  (1 blk, 90 src, 2867 payload) … 2.5s  A Brief Explanation of the Fifty Verses on the Ascet
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDU-en.md  (288/288 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDU-en.jsonl
+calls  108 planned for 288 blocks; 288 blocks translated
+note   18 batch(es) fell back to one-block calls: ^3-14,^3-15,^3-16,^3-17; ^3-27,^3-28,^3-29; ^5-21,^5-22,^5-23,^5-24; ^5-25,^5-26; ^5-29,^5-30 …
+note   102 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→3, ^1-1: 1→9, ^1-7: 3→1, ^1-9: 3→1, ^1-13: 1→7, ^1-18: 1→2, ^1-20: 1→8, ^1-22: 1→4, ^1-28: 1→3, ^2-4: 1→2 …
+
+===== 2026-12-21T07:03:40 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 66 total, 0 already in ledger, 66 to do
+batching   : 4 call(s) for 66 heading(s)
+[1/4] 20 heading(s) ^0… 5.5s  A Memorandum on the Words of the *Śramaṇapañcāśatkār
+[2/4] 20 heading(s) ^2-1-1-0… 5.4s  The Perfection of the Teacher
+[3/4] 20 heading(s) ^4-4-0… 4.7s  Maintaining ethical discipline without impairment.
+[4/4] 6 heading(s) ^6-5-0… 3.2s  The Fault of Eating Food at an Improper Time
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDU-en.md  (66 heading(s) translated this run)

@@ -1,0 +1,42 @@
+
+===== 2026-12-20T13:06:10 blocks
+source     : 1-SOURCES/Commentaries/As_3CDg_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 85 total, 0 already in ledger, 85 to do
+batching   : 20 calls for 85 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6  (6 blk, 1138 src, 2277 payload) … 26.9s  In the language of India: *Buddhānusmṛtivṛtti*
+[2/20] ^I-7,^I-8  (2 blk, 281 src, 2859 payload) … 23.3s  In this regard, the term *bhagavān* (Blessed One) in
+[3/20] ^1-1  (1 blk, 205 src, 2363 payload) … 10.0s  The terms "Tathāgata, Arhat, Samyaksaṃbuddha" demons
+[4/20] ^1-2  (1 blk, 169 src, 2586 payload) … 7.7s  Furthermore, the Teacher acts by teaching without er
+[5/20] ^1-3  (1 blk, 85 src, 2475 payload) … 9.5s  Realization is also twofold: the perfection of aband
+[6/20] ^1-4,^1-5  (2 blk, 125 src, 2542 payload) … 1.6s  Because he is endowed with the perfection of abandon
+[7/20] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (9 blk, 1163 src, 3105 payload) … 46.2s  Because he has abandoned all unwholesome phenomena a
+[8/20] ^1-15,^1-16,^1-17,^1-18,^1-19  (5 blk, 850 src, 3346 payload) … 17.3s  The remaining limb is the feet.
+[9/20] ^1-20,^1-21,^1-22  (3 blk, 1025 src, 4066 payload) … 30.8s  Furthermore, regarding those three, [the Buddha] rea
+[10/20] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (6 blk, 1184 src, 2899 payload) … 30.6s  Regarding that, by means of the four perfections, on
+[11/20] ^1-29,^1-30,^1-31,^1-32  (4 blk, 534 src, 2919 payload) … 14.0s  Furthermore, in the sense of possessing that very [k
+[12/20] ^2-1  (1 blk, 224 src, 2416 payload) … 14.8s  By mentioning the two lines beginning with "the Know
+[13/20] ^2-2,^2-3,^2-4  (3 blk, 560 src, 3098 payload) … 29.5s  In this regard, the expression “Knower of the World”
+[14/20] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (6 blk, 1160 src, 4087 payload) … 23.9s  By the expression “the charioteer who tames beings,”
+[15/20] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 1141 src, 3943 payload) … 18.4s  Those who possess the fortunate potential (*bhavya*)
+[16/20] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (10 blk, 902 src, 3137 payload) … 15.0s  Regarding the term "accomplished" (*siddha*), the ni
+[17/20] ^2-30,^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39  (10 blk, 857 src, 2887 payload) … 16.5s  It is because the mind has fully comprehended.
+[18/20] ^2-40,^2-41,^2-42,^2-43  (4 blk, 281 src, 2559 payload) … 6.3s  Second, because he has become the protector of all, 
+[19/20] ^a-1  (1 blk, 77 src, 1862 payload) … 16.9s  The Commentary on the Recollection of the Buddha.
+[20/20] ^a-2  (1 blk, 107 src, 1866 payload) … 12.4s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDg_-en.md  (85/85 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDg_-en.jsonl
+calls  20 planned for 85 blocks; 85 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-20: 1→5, ^2-4: 1→10
+
+===== 2026-12-20T13:12:22 --headings
+source     : 1-SOURCES/Commentaries/As_3CDg_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 15.0s  The Commentary on the Recollection of the Buddha
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDg_-en.md  (13 heading(s) translated this run)

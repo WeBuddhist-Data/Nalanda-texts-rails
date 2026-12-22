@@ -1,0 +1,125 @@
+
+===== 2026-12-20T19:35:13 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDS.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 523 total, 0 already in ledger, 523 to do
+batching   : 88 calls for 523 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/88] ^I-1,^I-2,^I-3  (3 blk, 292 src, 1459 payload) … 21.0s  In the language of India:
+[2/88] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1058 src, 3272 payload) … 19.0s  In this regard, one who wishes to explain a sūtra sh
+[3/88] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (7 blk, 1102 src, 3409 payload) … 14.3s  Therefore, those who, having heard the meaning of th
+[4/88] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 1044 src, 3439 payload) … 16.9s  In this regard, the summarized meaning of this *dhār
+[5/88] ^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (7 blk, 1029 src, 3397 payload) … 10.5s  From the words, “When he had spoken thus,” up to “fa
+[6/88] ^2-13,^2-14,^2-15  (3 blk, 318 src, 2725 payload) … 4.2s  From the words, “Noble sons, it is, for example, as 
+[7/88] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (8 blk, 1185 src, 3368 payload) … 10.7s  The meaning of the words and so forth will be explai
+[8/88] ^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (6 blk, 1042 src, 2956 payload) … 15.8s  Alternatively, the term "heard" (*śruta*) serves to 
+[9/88] ^3-15,^3-16,^3-17,^3-18  (4 blk, 964 src, 3562 payload) … 32.4s  Therefore, the Blessed One also gave the instruction
+[10/88] ^3-19,^3-20,^3-21,^3-22  (4 blk, 848 src, 4228 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+97.8s  Through the mere power of the Blessed One, the teach
+[11/88] ^3-23,^3-24,^3-25  (3 blk, 1114 src, 3950 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+110.3s  Regarding the statement, “The Blessed One spoke thes
+[12/88] ^3-26,^3-27,^3-28,^3-29,^3-30,^3-31,^3-32,^3-33,^3-34,^3-35  (10 blk, 982 src, 3969 payload) … 10.0s  Alternatively, it is a presentation of the self in m
+[13/88] ^3-36,^3-37,^3-38,^3-39,^3-40,^3-41,^3-42  (7 blk, 1003 src, 3215 payload) … 6.8s  Regarding the term *Rājagṛha* (Royal Residence):
+[14/88] ^3-43,^3-44,^3-45,^3-46,^3-47,^3-48,^3-49  (7 blk, 1172 src, 3696 payload) … 8.2s  Alternatively, the "palace" (*kūṭāgāra*) refers to a
+[15/88] ^3-50,^3-51,^3-52,^3-53,^3-54,^3-55  (6 blk, 1178 src, 3307 payload) … 9.5s  Therefore, only the distinction of the location is d
+[16/88] ^3-56,^3-57,^3-58,^3-59,^3-60,^3-61,^3-62,^3-63  (8 blk, 1021 src, 3544 payload) … 14.5s  Because even in a single instant, the Buddhas and Bo
+[17/88] ^3-64,^3-65,^3-66,^3-67,^3-68,^3-69,^3-70,^3-71  (8 blk, 1077 src, 3682 payload) … 14.4s  Furthermore, regarding the question of who possesses
+[18/88] ^3-72,^3-73,^3-74,^3-75,^3-76,^3-77,^3-78,^3-79,^3-80,^3-81  (10 blk, 1044 src, 3534 payload) … 19.7s  Regarding the term “Mahāsattva” (Great Being): it is
+[19/88] ^3-82,^3-83,^3-84,^3-85,^3-86,^3-87,^3-88,^3-89,^3-90,^3-91  (10 blk, 1025 src, 3106 payload) … 11.7s  Regarding the term "non-conceptual" (*nirvikalpa*): 
+[20/88] ^3-92,^3-93,^3-94,^3-95  (4 blk, 416 src, 2743 payload) … 11.1s  The remaining names are not analyzed here, as they a
+[21/88] ^3-96,^3-97,^3-98,^3-99,^3-100  (5 blk, 507 src, 2857 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+102.7s  The Introduction:
+[22/88] ^3-101,^3-103,^3-104,^3-105,^3-106,^3-107  (6 blk, 683 src, 2972 payload) … 21.3s  Therefore, when teaching the Dharma as it has been s
+[23/88] ^3-108,^3-109  (2 blk, 95 src, 2646 payload) … 4.5s  “Grasp it” means to cause [one] to enter by means of
+[24/88] ^3-110,^3-111,^3-112,^3-113,^3-114,^3-115,^3-116,^3-117  (8 blk, 636 src, 2602 payload) … 12.2s  By the phrase “If one grasps that,” and so forth, th
+[25/88] ^3-118,^3-119,^3-120,^3-121,^3-122,^3-123  (6 blk, 1158 src, 3346 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+101.8s  Now follows the supplication. Thus, the words beginn
+[26/88] ^3-124,^3-125,^3-126,^3-127,^3-128,^3-129,^3-130,^3-131,^3-132  (9 blk, 991 src, 3769 payload) … 12.5s  Having considered granting the request made in those
+[27/88] ^3-133,^3-134,^3-135,^3-136,^3-137,^3-138,^3-139  (7 blk, 785 src, 3209 payload) … 7.5s  Otherwise, if the Bhagavān himself were to perform e
+[28/88] ^3-140,^3-141,^3-142,^3-143,^3-144,^3-145,^3-146,^3-147,^3-148  (9 blk, 1044 src, 2994 payload) … 12.3s  Now, by the words "the Blessed One," the meaning of 
+[29/88] ^3-149,^3-150  (2 blk, 305 src, 3022 payload) … 10.8s  Regarding that, because one applies oneself to the m
+[30/88] ^3-151,^3-152,^3-153,^3-154,^3-155,^3-156  (6 blk, 1158 src, 3513 payload) … 7.3s  Since these become increasingly lighter and subtler,
+[31/88] ^3-157,^3-158,^3-159,^3-160,^3-161,^3-162,^3-163,^3-164  (8 blk, 1172 src, 4227 payload) … 9.5s  When something becomes manifest through appearing, i
+[32/88] ^3-165,^3-166,^3-167,^3-168,^3-169,^3-170,^3-171,^3-172,^3-173,^3-174  (10 blk, 970 src, 3550 payload) … 13.3s  Once the obscurations have been abandoned, stainless
+[33/88] ^3-175,^3-176,^3-177,^3-178,^3-179,^3-180,^3-181  (7 blk, 777 src, 3049 payload) … 10.3s  Also, from the *Ārya-Samādhirāja-sūtra*:
+[34/88] ^3-182,^3-183,^3-184  (3 blk, 1180 src, 3793 payload) … 7.3s  In that regard, when a yogin is about to meditate, h
+[35/88] ^3-185,^3-186,^3-187,^3-188,^3-189  (5 blk, 1166 src, 4046 payload) … 6.7s  Then, when abandoning that [notion], yogis might occ
+[36/88] ^3-190,^3-191,^3-192,^3-193,^3-194,^3-195,^3-196,^3-197,^3-198  (9 blk, 1176 src, 4284 payload) … 8.7s  Otherwise, if one does not rely even upon meditative
+[37/88] ^3-199,^3-200,^3-201,^3-202,^3-203,^3-204,^3-205,^3-206,^3-207,^3-208  (10 blk, 1012 src, 3084 payload) … 6.8s  One-pointedness of mind is the essential nature of a
+[38/88] ^3-209,^3-210,^3-211,^3-212,^3-213,^3-214,^3-215  (7 blk, 749 src, 2894 payload) … 7.8s  Now follows the third abandonment of signs, which is
+[39/88] ^3-216,^3-217,^3-218,^3-219,^3-220,^3-221,^3-222  (7 blk, 1141 src, 3283 payload) … 11.2s  “Noble son, if the ultimate did not exist, the holy 
+[40/88] ^3-223,^3-224,^3-225,^3-226,^3-227,^3-228,^3-229  (7 blk, 1110 src, 3071 payload) … 9.2s  Because it is the cause of all the qualities of a Bu
+[41/88] ^3-230,^3-231,^3-232,^3-233,^3-234,^3-235,^3-236  (7 blk, 1087 src, 3582 payload) … 10.7s  Now follows the fourth [section] on the complete aba
+[42/88] ^3-237,^3-238,^3-239,^3-240,^3-241,^3-242,^3-243,^3-244,^3-245  (9 blk, 1175 src, 3649 payload) … 12.0s  It is as follows:
+[43/88] ^3-246,^3-247,^3-248,^3-249,^3-250,^3-251,^3-252  (7 blk, 1149 src, 3472 payload) … 26.1s  The ninth [ground] is the antidote to delusion regar
+[44/88] ^3-253,^3-254,^3-255,^3-256,^3-257,^3-258,^3-259,^3-260,^3-261,^3-262  (10 blk, 1052 src, 2848 payload) … 16.8s  On the fifth bhūmi, the number is one thousand koṭis
+[45/88] ^3-263,^3-264,^3-265,^3-266,^3-267,^3-268,^3-269  (7 blk, 936 src, 3259 payload) … 8.5s  The Tathāgata is the eternally unborn *dharma*;
+[46/88] ^3-270,^3-271,^3-272,^3-273,^3-274,^3-275,^3-276  (7 blk, 1062 src, 3401 payload) … 11.4s  If, being overwhelmed by torpor and so forth, the mo
+[47/88] ^3-277,^3-278,^3-279,^3-280,^3-281  (5 blk, 1003 src, 3351 payload) … 15.6s  Then, if one wishes to arise from meditative absorpt
+[48/88] ^3-282,^3-283,^3-284,^3-285,^3-286  (5 blk, 1006 src, 3219 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.8s  What is emptiness endowed with the supreme of all as
+[49/88] ^3-287,^3-288,^3-289,^3-290  (4 blk, 1102 src, 4178 payload) … 10.0s  Having thus taught the correct application (*samyakp
+[50/88] ^3-291,^3-292,^3-293,^3-294  (4 blk, 958 src, 2975 payload) … 5.6s  “Following through by frequent practice” refers to t
+[51/88] ^3-295,^3-296,^3-297,^3-298,^3-299,^3-300,^3-301,^3-302,^3-303,^3-304  (10 blk, 916 src, 4474 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+106.5s  Regarding the phrase “Why?” and so forth, this teach
+[52/88] ^3-305,^3-306,^3-307,^3-308,^3-309,^3-310,^3-311  (7 blk, 1188 src, 3457 payload) … 16.5s  Regarding the phrase “completely transcending all co
+[53/88] ^3-312,^3-313,^3-314,^3-315,^3-316,^3-317  (6 blk, 791 src, 3814 payload) … 16.5s  If it were within the sphere of conventional discour
+[54/88] ^3-318,^3-319,^3-320  (3 blk, 970 src, 3221 payload) … 13.3s  Now, the signs of having entered the non-conceptual 
+[55/88] ^3-321,^3-322,^3-323,^3-324,^3-325,^3-326  (6 blk, 1155 src, 4285 payload) … 32.7s  Although all phenomena are indeed without intrinsic 
+[56/88] ^3-327,^3-328,^3-329,^3-330,^3-331,^3-332,^3-333,^3-334,^3-335  (9 blk, 1125 src, 4140 payload) … 30.4s  If, because a present cognition arises in the form o
+[57/88] ^3-336,^3-337,^3-338,^3-339,^3-340,^3-341,^3-342  (7 blk, 1096 src, 3708 payload) … 24.5s  Regarding the term “attained subsequent to that”: be
+[58/88] ^3-343,^3-344,^3-345,^3-346,^3-347,^3-348,^3-349,^3-350  (8 blk, 1074 src, 3576 payload) … 17.5s  Those things comprised by the complete purification 
+[59/88] ^3-351,^3-352  (2 blk, 333 src, 2750 payload) … 21.8s  All conditioned phenomena (*saṃskṛtadharma*) are sim
+[60/88] ^3-353,^3-354  (2 blk, 198 src, 2887 payload) … 18.8s  Now, regarding its benefits—the eleventh summarized 
+[61/88] ^3-355,^3-356  (2 blk, 412 src, 2849 payload) … 6.2s  The latter two concern the perfection of the welfare
+[62/88] ^3-357,^3-358  (2 blk, 387 src, 3120 payload) … 7.6s  By being skilled in thoroughly distinguishing all as
+[63/88] ^3-359,^3-360,^3-361  (3 blk, 527 src, 3473 payload) … 13.4s  This is the twelfth summarized point. Regarding the 
+[64/88] ^3-362,^3-363,^3-364,^3-365,^3-366,^3-367,^3-368,^3-369,^3-370,^3-371  (10 blk, 742 src, 3534 payload) … 16.0s  By presenting the illustrations beginning with “It i
+[65/88] ^3-372,^3-373,^3-374,^3-375,^3-376,^3-377,^3-378,^3-379,^3-380  (9 blk, 1095 src, 3056 payload) … 14.9s  The phrase “without the volitional effort of digging
+[66/88] ^3-381,^3-382,^3-383,^3-384,^3-385,^3-386,^3-387  (7 blk, 1179 src, 3743 payload) … 15.1s  Because attachment to all extremes is difficult to s
+[67/88] ^3-388,^3-389,^3-390,^3-391,^3-392,^3-393,^3-394,^3-395  (8 blk, 939 src, 4049 payload) … 15.4s  Because he has gone (*gata*) to suchness (*tathatā*)
+[68/88] ^3-396,^3-397,^3-398,^3-399,^3-400  (5 blk, 1169 src, 3678 payload) … 17.7s  Generosity and the other perfections when embraced b
+[69/88] ^3-401,^3-402,^3-403,^3-404  (4 blk, 1058 src, 3634 payload) … 16.7s  Now, in order to demonstrate the characteristics of 
+[70/88] ^3-405  (1 blk, 104 src, 3716 payload) … 3.6s  In that regard, there are two types of the extreme o
+[71/88] ^3-406  (1 blk, 144 src, 3316 payload) … 4.9s  The so-called "form of oneself and others" is a conc
+[72/88] ^3-407  (1 blk, 103 src, 2559 payload) … 2.7s  The extreme of superimposition regarding phenomena i
+[73/88] ^3-408  (1 blk, 59 src, 2231 payload) … 6.3s  To say, "This form exists," is to superimpose an int
+[74/88] ^3-409,^3-410,^3-411,^3-412  (4 blk, 431 src, 2679 payload) … 16.7s  The remaining four phrases are specific superimposit
+[75/88] ^3-413,^3-414,^3-415,^3-416,^3-417,^3-418,^3-419,^3-420,^3-421,^3-422  (10 blk, 804 src, 2950 payload) … 11.8s  Now, by means of the passage beginning with “there i
+[76/88] ^3-423,^3-424,^3-425,^3-426,^3-427  (5 blk, 536 src, 2420 payload) … 10.3s  Karma is that which has the capacity to project its 
+[77/88] ^3-428,^3-429,^3-430,^3-431,^3-432,^3-433,^3-434,^3-435,^3-436,^3-437  (10 blk, 1173 src, 3710 payload) … 16.4s  Having thus taught the two extremes, in order to now
+[78/88] ^3-438,^3-439,^3-440,^3-441,^3-442  (5 blk, 1152 src, 3303 payload) … 24.5s  By the statement, “One does not correctly perceive e
+[79/88] ^3-443,^3-444,^3-445,^3-446,^3-447,^3-448,^3-449  (7 blk, 1105 src, 4257 payload) … 17.9s  One does not correctly perceive the *dharmadhātu* an
+[80/88] ^3-450,^3-451,^3-452,^3-453,^3-454,^3-455  (6 blk, 1080 src, 3155 payload) … 28.4s  If one views it thus, thinking, “That which is not c
+[81/88] ^3-456,^3-457,^3-458,^3-459,^3-460,^3-461,^3-462  (7 blk, 782 src, 3955 payload) … 7.3s  Therefore, since there is nothing to be abandoned, o
+[82/88] ^3-463,^3-464  (2 blk, 211 src, 2157 payload) … 2.9s  By means of these two verses, the points taught abov
+[83/88] ^3-465,^3-466,^3-467,^3-468,^3-469  (5 blk, 637 src, 2691 payload) … 12.6s  ! marker split failed; retrying 5 blocks singly
+    ^3-465 … 4.6s  The second [verse] concerns its benefits:
+    ^3-466 … 7.2s  This explains what was stated: "Having heard the Dha
+    ^3-467 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+94.2s  "Having completely transcended the conceptualization
+    ^3-468 … 11.2s  "Gradually, one will attain non-conceptuality." This
+    ^3-469 … 3.3s  Alternatively, regarding the phrase "gradually":
+[84/88] ^3-470,^3-471,^3-472,^3-473,^3-474,^3-475,^3-476,^3-477,^3-478,^3-479  (10 blk, 739 src, 3309 payload) … 13.4s  “From that” refers to the cause for attaining non-co
+[85/88] ^3-480,^3-481,^3-482,^3-483,^3-484,^3-485  (6 blk, 477 src, 2408 payload) … 6.2s  Alternatively, it is equal because of its utter tran
+[86/88] ^a-1,^a-2,^a-3  (3 blk, 179 src, 2324 payload) … 3.4s  By thoroughly explaining this dhāraṇī of non-concept
+[87/88] ^b-1  (1 blk, 99 src, 1827 payload) … 4.2s  The Extensive Commentary on the Noble Dhāraṇī of Ent
+[88/88] ^b-2  (1 blk, 125 src, 1982 payload) … 10.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDS-en.md  (523/523 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDS-en.jsonl
+calls  88 planned for 523 blocks; 523 blocks translated
+note   1 batch(es) fell back to one-block calls: ^3-465,^3-466,^3-467,^3-468,^3-469
+note   24 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^I-2: 3→4, ^2-1: 1→15, ^2-6: 1→2, ^3-16: 1→3, ^3-24: 1→3, ^3-30: 4→5, ^3-36: 1→2, ^3-38: 1→4, ^3-96: 1→2 …
+
+===== 2026-12-20T20:05:28 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDS.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 41 total, 0 already in ledger, 41 to do
+batching   : 3 call(s) for 41 heading(s)
+[1/3] 20 heading(s) ^0… 21.2s  The Extensive Commentary on the Noble Dhāraṇī of Ent
+[2/3] 20 heading(s) ^3-10-0… 16.2s  Signs of entering the non-conceptual expanse (*nirvi
+[3/3] 1 heading(s) ^b-2-0… 1.1s  Translator's Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDS-en.md  (41 heading(s) translated this run)

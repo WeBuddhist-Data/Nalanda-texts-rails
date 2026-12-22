@@ -1,0 +1,648 @@
+
+===== 2026-12-20T19:16:43 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFW.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 2438 total, 0 already in ledger, 2438 to do
+batching   : 556 calls for 2438 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/556] ^1-1,^1-2  (2 blk, 1187 src, 2365 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^1-1: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFW-en.md  (0/2438 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFW-en.jsonl
+calls  556 planned for 2438 blocks; 0 blocks translated
+note   run stopped early at ^1-1; re-run to resume
+
+===== 2026-12-20T19:28:21 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFW.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^0: cat-translate failed after 6 attempts: Remote end closed connection without response
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFW-en.md  (0 heading(s) translated this run)
+
+===== 2026-12-20T23:23:33 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFW.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 2438 total, 0 already in ledger, 2438 to do
+batching   : 556 calls for 2438 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/556] ^1-1,^1-2  (2 blk, 1187 src, 2365 payload) … 11.0s  Regarding the statement, “The *kaṭhina* should be sp
+[2/556] ^1-3,^1-4  (2 blk, 572 src, 3470 payload) … 9.2s  If there is no need for him to carry the *saṃghāṭī*,
+[3/556] ^1-5  (1 blk, 1147 src, 3750 payload) … 16.3s  If one asks what is meant by "in relation to those t
+[4/556] ^1-6,^1-7,^1-8  (3 blk, 985 src, 2279 payload) … 13.0s  Regarding the statement, “If they have obtained that
+[5/556] ^1-9,^1-10  (2 blk, 1059 src, 4646 payload) … 14.9s  Regarding the statement, "Those who have gone over t
+[6/556] ^1-11  (1 blk, 493 src, 3555 payload) … 6.4s  Alternatively, it is individual:
+[7/556] ^1-12,^1-13  (2 blk, 1017 src, 3599 payload) … 13.7s  It should be understood that whatever acquisitions o
+[8/556] ^1-14,^1-15,^1-16,^1-17  (4 blk, 1099 src, 3239 payload) … 10.6s  Regarding the statement, “that which is to be spread
+[9/556] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (6 blk, 1148 src, 4270 payload) … 15.4s  Others also say that during the weaving process, the
+[10/556] ^1-24,^1-25,^1-26,^1-27  (4 blk, 913 src, 4045 payload) … 10.3s  As it is said: "One who wears old dharma-robes shoul
+[11/556] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33,^1-34  (7 blk, 1189 src, 3996 payload) … 21.7s  Regarding the term *saṃdhānika* (“patched”):
+[12/556] ^1-35,^1-36,^1-37  (3 blk, 980 src, 3714 payload) … 19.3s  Regarding the scriptural authority here:
+[13/556] ^1-38,^1-39,^1-40,^1-41  (4 blk, 1126 src, 4024 payload) … 20.9s  Regarding the phrase “the remainder as well”: becaus
+[14/556] ^1-42,^1-43,^1-44,^1-45  (4 blk, 968 src, 3725 payload) … 16.0s  Regarding the phrase, “one should spread [the *kaṭhi
+[15/556] ^1-46,^1-47,^1-48,^1-49  (4 blk, 1175 src, 4517 payload) … 15.0s  Regarding the scriptural passage here:
+[16/556] ^1-50,^1-51,^1-52  (3 blk, 837 src, 4625 payload) … 11.2s  Regarding the phrase "it should be entrusted to him,
+[17/556] ^1-53,^1-54  (2 blk, 1056 src, 4681 payload) … 9.9s  Regarding the scriptural passage here:
+[18/556] ^1-55,^1-56,^1-57,^1-58,^1-59  (5 blk, 994 src, 3347 payload) … 10.3s  If it is asked, "Since the procedure for the formal 
+[19/556] ^1-60,^1-61,^1-62,^1-63  (4 blk, 894 src, 3525 payload) … 13.0s  It is stated, “by reciting it three times.”
+[20/556] ^1-64,^1-65  (2 blk, 1065 src, 3866 payload) … 13.2s  Regarding this, the *Mātṛkā* states:
+[21/556] ^1-66  (1 blk, 819 src, 3719 payload) … 14.0s  The explanation of how that *niṣīdana* (sitting mat)
+[22/556] ^1-67,^1-68  (2 blk, 1107 src, 4573 payload) … 12.9s  It is the *kaṭhina* robe that is spread out in accor
+[23/556] ^1-69,^1-70,^1-71  (3 blk, 1186 src, 3815 payload) … 18.1s  Therefore, it is stated: "When the boundary has been
+[24/556] ^1-72,^1-73  (2 blk, 544 src, 3718 payload) … 8.6s  Some might think: “Even if [the robe] is brought bac
+[25/556] ^1-74  (1 blk, 2057 src, 4697 payload) … long block, 2 parts … 28.4s  Regarding the statement, “Doubt is like the removal 
+[26/556] ^1-75,^1-76,^1-77  (3 blk, 1131 src, 2425 payload) … 16.9s  If one asks, "What is the limit of the dismantling o
+[27/556] ^1-78,^1-79,^1-80  (3 blk, 1155 src, 3996 payload) … 19.3s  The phrase “immediately” (*mo da la*) is stated in o
+[28/556] ^1-81,^1-82,^1-83,^1-84  (4 blk, 931 src, 4486 payload) … 12.6s  Regarding the statement, “For one who possesses that
+[29/556] ^1-85,^1-86  (2 blk, 722 src, 3962 payload) … 8.0s  Regarding the summary of the subject matter, it is s
+[30/556] ^1-87,^1-88,^1-89  (3 blk, 987 src, 4145 payload) … 14.5s  By stating “of the middle autumn month,” if the time
+[31/556] ^1-90,^1-91,^1-92  (3 blk, 1052 src, 3435 payload) … 13.7s  If it is understood here that [the ceremony] is prox
+[32/556] ^1-93,^1-94,^1-95  (3 blk, 1009 src, 4188 payload) … 14.7s  Regarding the statement, “Because there are Dharma-p
+[33/556] ^1-96,^1-97,^1-98  (3 blk, 937 src, 3713 payload) … 14.6s  Regarding the statement, “It is not [the case] for t
+[34/556] ^1-99,^1-100,^1-101,^1-102,^1-103  (5 blk, 1150 src, 3926 payload) … 18.1s  The response to that is as follows:
+[35/556] ^1-104,^1-105,^1-106  (3 blk, 1016 src, 4074 payload) … 11.5s  When those who have simultaneously committed to the 
+[36/556] ^1-107,^1-108,^1-109,^1-110  (4 blk, 1182 src, 4425 payload) … 12.7s  Regarding the statement, "If, after having spread [t
+[37/556] ^1-111,^1-112  (2 blk, 979 src, 4288 payload) … 14.8s  Regarding the phrase “when there is a schism, each f
+[38/556] ^1-113,^1-114,^1-115  (3 blk, 768 src, 3305 payload) … 13.2s  Regarding the statement, "The fact that [a robe] doe
+[39/556] ^1-116,^1-117  (2 blk, 1093 src, 4561 payload) … 13.8s  Regarding the statement, “There is no fault in enter
+[40/556] ^2-1  (1 blk, 265 src, 1603 payload) … 4.0s  Regarding the statement, “One should not use garment
+[41/556] ^2-2,^2-3  (2 blk, 1182 src, 3514 payload) … 12.1s  It is stated: “One should consecrate [the cloth] tha
+[42/556] ^2-4,^2-5,^2-6,^2-7  (4 blk, 982 src, 2823 payload) … 14.3s  Regarding the statement, “A bhikṣuṇī [should bless] 
+[43/556] ^2-8,^2-9,^2-10  (3 blk, 1091 src, 4339 payload) … 15.4s  Regarding the statement, “Having set those aside, on
+[44/556] ^2-11,^2-12,^2-13,^2-14  (4 blk, 1195 src, 4319 payload) … 13.1s  Regarding the statement, “If it is available, one sh
+[45/556] ^2-15,^2-16  (2 blk, 955 src, 4749 payload) … 10.8s  Regarding the statement, “One must not use any seat 
+[46/556] ^2-17,^2-18,^2-19  (3 blk, 1135 src, 4823 payload) … 13.7s  Regarding the phrase “without a *niṣīdana* (seating 
+[47/556] ^2-20,^2-21,^2-22,^2-23,^2-24  (5 blk, 1118 src, 4588 payload) … 15.7s  Regarding those that are not [of that type]: here, s
+[48/556] ^2-25,^2-26,^2-27,^2-28,^2-29  (5 blk, 1126 src, 4057 payload) … 18.7s  Regarding the statement, “One who possesses that itc
+[49/556] ^2-30,^2-31,^2-32  (3 blk, 1065 src, 3986 payload) … 13.9s  If one adopts any of the three insignia of the non-B
+[50/556] ^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40,^2-41  (9 blk, 1140 src, 4365 payload) … 12.9s  Tearing out one’s hair;
+[51/556] ^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48,^2-49  (8 blk, 1144 src, 3138 payload) … 15.8s  Regarding the phrase "even the banner of the non-Bud
+[52/556] ^2-50,^2-51,^2-52,^2-53,^2-54,^2-55,^2-56  (7 blk, 1164 src, 3789 payload) … 14.7s  First, for those of uncertain intellect who wonder w
+[53/556] ^2-57,^2-58,^2-59,^2-60,^2-61,^2-62,^2-63,^2-64,^2-65  (9 blk, 1165 src, 3640 payload) … 15.3s  Regarding the statement, “One should receive [the re
+[54/556] ^2-66,^2-67,^2-68,^2-69,^2-70,^2-71,^2-72  (7 blk, 839 src, 3339 payload) … 12.7s  Because it is established here that for all of those
+[55/556] ^2-73,^2-74,^2-75  (3 blk, 966 src, 3319 payload) … 10.6s  Regarding the statement, “There is no reason why pos
+[56/556] ^2-76,^2-77,^2-78,^2-79  (4 blk, 1164 src, 3731 payload) … 13.6s  Regarding this, since there might be a doubt that it
+[57/556] ^2-80,^2-81,^2-82,^2-83  (4 blk, 957 src, 4653 payload) … 14.1s  Having analyzed such matters as, “One should receive
+[58/556] ^2-84,^2-85,^2-86  (3 blk, 1148 src, 4614 payload) … 17.9s  In this context, regarding the presentation of every
+[59/556] ^2-87,^2-88,^2-89  (3 blk, 914 src, 3747 payload) … 11.9s  If, relying upon a certain man, woman, or hermaphrod
+[60/556] ^2-90,^2-91,^2-92,^2-93,^2-94  (5 blk, 1025 src, 4848 payload) … 14.5s  Regarding the phrase “if this sequence of precious t
+[61/556] ^2-95,^2-96,^2-97,^2-98  (4 blk, 1117 src, 3788 payload) … 11.8s  Regarding the phrase “if the mind has not turned awa
+[62/556] ^2-99,^2-100  (2 blk, 715 src, 4377 payload) … 8.6s  Regarding the scriptural passage here:
+[63/556] ^2-101,^2-102  (2 blk, 1001 src, 4353 payload) … 13.2s  Regarding the statement, “When the *jñapti* (motion)
+[64/556] ^2-103,^2-104,^2-105  (3 blk, 981 src, 3541 payload) … 12.2s  Regarding the statement, “Those who belong to the bo
+[65/556] ^2-106,^2-107,^2-108,^2-109  (4 blk, 863 src, 4665 payload) … 8.0s  Regarding the statement, “Wherever there is somethin
+[66/556] ^2-110,^2-111,^2-112  (3 blk, 955 src, 3672 payload) … 10.1s  ! marker split failed; retrying 3 blocks singly
+    ^2-110 … 8.0s  Regarding the phrase, “If he has abandoned it, as we
+    ^2-111 … 7.0s  The scriptural passage here is as follows:
+    ^2-112 … 3.3s  The purpose of this is to establish individual owner
+[67/556] ^2-113,^2-114,^2-115,^2-116,^2-117  (5 blk, 1120 src, 4905 payload) … 23.0s  Regarding the statement, “Even when outside, if they
+[68/556] ^2-118,^2-119,^2-120,^2-121  (4 blk, 1034 src, 3904 payload) … 20.6s  Regarding the alms bowl and religious robes remainin
+[69/556] ^2-122,^2-123,^2-124  (3 blk, 987 src, 4302 payload) … 18.4s  Furthermore, it shall be explained:
+[70/556] ^2-125,^2-126,^2-127,^2-128  (4 blk, 1055 src, 3717 payload) … 20.3s  Regarding that which is established in conjunction w
+[71/556] ^2-129,^2-130,^2-131  (3 blk, 1181 src, 4554 payload) … 15.4s  Regarding the statement, “He shall not incur a debt 
+[72/556] ^2-132,^2-133,^2-134,^2-135,^2-136  (5 blk, 1165 src, 4929 payload) … 13.6s  Furthermore, that which is expressed by the word "if
+[73/556] ^2-137,^2-138,^2-139,^2-140,^2-141,^2-142,^2-143,^2-144  (8 blk, 1175 src, 4232 payload) … 23.2s  Regarding the statement, “If there are many, it is c
+[74/556] ^2-145,^2-146,^2-147,^2-148  (4 blk, 881 src, 3949 payload) … 12.8s  Regarding the statement, "One must not fail to provi
+[75/556] ^2-149,^2-150,^2-151  (3 blk, 898 src, 4056 payload) … 11.8s  Regarding the statement, “At the time of death, the 
+[76/556] ^2-152,^2-153,^2-154,^2-155  (4 blk, 1124 src, 4048 payload) … 13.5s  Elephants, horses, donkeys, mules, and armor are to 
+[77/556] ^2-156,^2-157,^2-158,^2-159,^2-160,^2-161,^2-162,^2-163  (8 blk, 1091 src, 4582 payload) … 22.2s  Regarding the statement, “Those should be fashioned 
+[78/556] ^2-164,^2-165  (2 blk, 687 src, 3352 payload) … 11.5s  Regarding the statement, “The other items of the Saṅ
+[79/556] ^2-166,^2-167,^2-168  (3 blk, 1031 src, 4778 payload) … 11.9s  Regarding the statement: “Cotton cloth, large pieces
+[80/556] ^2-169,^2-170,^2-171  (3 blk, 1040 src, 3088 payload) … 10.0s  Regarding the statement, “The full-width panels (*pa
+[81/556] ^2-172,^2-173,^2-174,^2-175,^2-176  (5 blk, 1007 src, 4247 payload) … 14.7s  Regarding the phrase “the patches as well,” they sho
+[82/556] ^2-177,^2-178,^2-179,^2-180,^2-181,^2-182,^2-183,^2-184  (8 blk, 1172 src, 3998 payload) … 14.1s  For that purpose, a *gthan pa* (wedge) should be mad
+[83/556] ^2-185,^2-186,^2-187,^2-188  (4 blk, 947 src, 3954 payload) … 10.6s  Regarding the statement in some sources, “One should
+[84/556] ^2-189,^2-190,^2-191  (3 blk, 1124 src, 4168 payload) … 12.1s  Regarding the phrase “also with a needle,” the word 
+[85/556] ^2-192,^2-193,^2-194,^2-195,^2-196  (5 blk, 890 src, 4262 payload) … 13.3s  Regarding the statement, “One should not rely on tho
+[86/556] ^2-197,^2-198,^2-199,^2-200,^2-201,^2-202,^2-203  (7 blk, 1164 src, 4189 payload) … 11.3s  Regarding the rule: "One should not have a dyer wash
+[87/556] ^2-204,^2-205,^2-206,^2-207,^2-208,^2-209,^2-210  (7 blk, 1141 src, 3560 payload) … 17.9s  Regarding the instruction, “One should guard against
+[88/556] ^2-211,^2-212,^2-213,^2-214,^2-215,^2-216,^2-217  (7 blk, 1180 src, 4181 payload) … 13.9s  Regarding the phrase "boil without the robes": this 
+[89/556] ^2-218,^2-219,^2-220,^2-221,^2-222,^2-223,^2-224,^2-225,^2-226,^2-227  (10 blk, 1087 src, 3643 payload) … 11.9s  Regarding the statement, "It is good to pour new dye
+[90/556] ^2-228,^2-229,^2-230,^2-231,^2-232  (5 blk, 1036 src, 3631 payload) … 9.1s  Regarding the instruction, “One should tie a belt ov
+[91/556] ^2-233,^2-234,^2-235  (3 blk, 1028 src, 3656 payload) … 8.3s  Regarding the statement, "One should not leave relig
+[92/556] ^2-236,^2-237,^2-238,^2-239,^2-240,^2-241,^2-242,^2-243,^2-244  (9 blk, 1182 src, 3556 payload) … 17.6s  Regarding the instruction, “One should not wear the 
+[93/556] ^2-245,^2-246,^2-247,^2-248,^2-249,^2-250,^2-251,^2-252,^2-253  (9 blk, 1149 src, 3571 payload) … 20.8s  Regarding the phrase “one and a half cubits and one 
+[94/556] ^2-254,^2-255,^2-256,^2-257,^2-258,^2-259,^2-260  (7 blk, 938 src, 3370 payload) … 11.1s  Regarding the instruction, “One should soak it with 
+[95/556] ^2-261,^2-262,^2-263,^2-264,^2-265,^2-266  (6 blk, 1188 src, 3843 payload) … 15.5s  "For that purpose" means for the purpose of establis
+[96/556] ^2-267,^2-268,^2-269,^2-270,^2-271,^2-272,^2-273,^2-274,^2-275,^2-276  (10 blk, 1075 src, 3301 payload) … 18.6s  Regarding the statement, “In that case, one should m
+[97/556] ^2-277,^2-278,^2-279,^2-280,^2-281,^2-282,^2-283,^2-284,^2-285,^2-286  (10 blk, 1092 src, 3505 payload) … 13.6s  Regarding the phrase “the third continuous recitatio
+[98/556] ^2-287,^2-288,^2-289,^2-290  (4 blk, 1111 src, 3442 payload) … 21.1s  Regarding the phrase “if one does not know”: here, i
+[99/556] ^2-291,^2-292,^2-293,^2-294,^2-295,^2-296,^2-297,^2-298,^2-299,^2-300  (10 blk, 1174 src, 4338 payload) … 12.3s  Regarding the phrase “if it falls while being offere
+[100/556] ^2-301,^2-302,^2-303,^2-304,^2-305,^2-306,^2-307,^2-308,^2-309  (9 blk, 1089 src, 3053 payload) … 14.7s  Regarding the statement, “One should provide suitabl
+[101/556] ^2-310,^2-311,^2-312,^2-313,^2-314,^2-315,^2-316  (7 blk, 1186 src, 3536 payload) … 15.1s  Regarding the phrase, “having made it known that ‘I 
+[102/556] ^2-317,^2-318,^2-319,^2-320,^2-321,^2-322,^2-323  (7 blk, 1094 src, 3791 payload) … 16.1s  Regarding the statement, “In all cases, it is improp
+[103/556] ^2-324,^2-325,^2-326,^2-327,^2-328,^2-329  (6 blk, 1022 src, 3295 payload) … 15.1s  Regarding the phrases “made by a fan-maker” and “pal
+[104/556] ^2-330,^2-331,^2-332,^2-333  (4 blk, 1157 src, 3812 payload) … 15.5s  Regarding the statement, "One should possess stuffed
+[105/556] ^2-334,^2-335,^2-336,^2-337,^2-338,^2-339,^2-340  (7 blk, 922 src, 4402 payload) … 11.8s  Regarding the phrase “to whatever extent desired”:
+[106/556] ^2-341,^2-342,^2-343,^2-344,^2-345,^2-346,^2-347,^2-348,^2-349,^2-350  (10 blk, 1070 src, 3564 payload) … 16.4s  Regarding the textual passage stating, “By offering 
+[107/556] ^2-351,^2-352,^2-353,^2-354,^2-355,^2-356,^2-357,^2-358  (8 blk, 1156 src, 3289 payload) … 20.9s  Regarding the statement, “Alternatively, the Jātaka 
+[108/556] ^2-359,^2-360,^2-361,^2-362  (4 blk, 977 src, 3362 payload) … 19.8s  When the distribution of utensils is concluded, the 
+[109/556] ^2-363,^2-364,^2-365,^2-366,^2-367,^2-368  (6 blk, 1177 src, 4994 payload) … 25.2s  If one asks, "How should it be distributed?"
+[110/556] ^2-369,^2-370,^2-371,^2-372,^2-373,^2-374  (6 blk, 1108 src, 3522 payload) … 22.4s  If someone dies before the distribution [of the good
+[111/556] ^2-375,^2-376,^2-377,^2-378,^2-379  (5 blk, 1026 src, 3737 payload) … 12.4s  Regarding the statement, “For one who is lazy, what 
+[112/556] ^2-380,^2-381,^2-382,^2-383,^2-384,^2-385  (6 blk, 1122 src, 3800 payload) … 18.7s  Regarding earthenware vessels: bowls (*pātra*), smal
+[113/556] ^2-386,^2-387,^2-388,^2-389,^2-390,^2-391,^2-392,^2-393,^2-394,^2-395  (10 blk, 1150 src, 4145 payload) … 17.2s  Regarding the phrase "it is not to be set aside," it
+[114/556] ^2-396,^2-397,^2-398,^2-399  (4 blk, 895 src, 2980 payload) … 15.2s  The fringes and borders should be left natural.
+[115/556] ^2-400,^2-401  (2 blk, 1178 src, 4969 payload) … 21.7s  Regarding the statement, "Without such circumstances
+[116/556] ^2-402,^2-403,^2-404,^2-405,^2-406,^2-407  (6 blk, 911 src, 4181 payload) … 17.2s  One should not consecrate a furry garment as one of 
+[117/556] ^2-408,^2-409,^2-410,^2-411  (4 blk, 1179 src, 4375 payload) … 14.2s  If there is no harm, one should not wear [a woolen g
+[118/556] ^2-412,^2-413  (2 blk, 444 src, 4028 payload) … 9.8s  "One should not always remain in a single place" ref
+[119/556] ^2-414,^2-415,^2-416  (3 blk, 1178 src, 4215 payload) … 17.7s  "One should maintain the thirteen requisites: the *s
+[120/556] ^2-417,^2-418,^2-419,^2-420,^2-421,^2-422,^2-423,^2-424  (8 blk, 1078 src, 3436 payload) … 14.8s  Regarding the statement, “Alternatively, it may also
+[121/556] ^2-425,^2-426,^2-427,^2-428,^2-429,^2-430,^2-431  (7 blk, 1021 src, 3175 payload) … 12.0s  One should not do so even when it is unclear. Regard
+[122/556] ^2-432,^2-433,^2-434  (3 blk, 924 src, 3490 payload) … 15.0s  If the instructors have not assigned the task, and s
+[123/556] ^2-435,^2-436,^2-437,^2-438,^2-439,^2-440  (6 blk, 1092 src, 4876 payload) … 13.0s  From whom should one not receive [it]?
+[124/556] ^2-441,^2-442,^2-443,^2-444  (4 blk, 1154 src, 3956 payload) … 15.5s  Regarding the statement: “The property of a *caitya*
+[125/556] ^2-445,^2-446,^2-447  (3 blk, 827 src, 3886 payload) … 12.3s  Regarding the term “suitable for the sick” (*glānaka
+[126/556] ^2-448,^2-449,^2-450,^2-451,^2-452  (5 blk, 1157 src, 4886 payload) … 17.6s  But if other monks have been invited to that residen
+[127/556] ^2-453,^2-454,^2-455  (3 blk, 927 src, 4280 payload) … 10.1s  Regarding the statement, “One who has been expelled 
+[128/556] ^2-456,^2-457,^2-458  (3 blk, 1037 src, 4416 payload) … 17.8s  Regarding the statement, "In the case of accepting a
+[129/556] ^2-459,^2-460,^2-461  (3 blk, 837 src, 3878 payload) … 14.8s  ! marker split failed; retrying 3 blocks singly
+    ^2-459 … 4.8s  Regarding the phrase "those who wish to receive full
+    ^2-460 … 3.0s  Regarding the scriptural sources here, from the *Vin
+    ^2-461 … 5.5s  Regarding the distribution of the shares of the *bhi
+[130/556] ^2-462,^2-463,^2-464  (3 blk, 1138 src, 4636 payload) … 10.0s  In this context, the text states: “It should be divi
+[131/556] ^2-465,^2-466,^2-467,^2-468  (4 blk, 1142 src, 3674 payload) … 14.7s  Regarding the instruction for the distributor to set
+[132/556] ^2-469,^2-470,^2-471,^2-472,^2-473,^2-474,^2-475  (7 blk, 1056 src, 4673 payload) … 12.6s  However, O monks, if the number of monks is small wh
+[133/556] ^2-476,^2-477,^2-478,^2-479,^2-480,^2-481,^2-482,^2-483  (8 blk, 971 src, 3302 payload) … 16.5s  Regarding the statement, “One should not take [these
+[134/556] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 911 src, 3024 payload) … 12.6s  In order to definitively identify the borderlands, t
+[135/556] ^3-7,^3-8,^3-9,^3-10  (4 blk, 1175 src, 3296 payload) … 20.9s  When sitting on a seat provided with footrests, the 
+[136/556] ^3-11,^3-12,^3-13,^3-14,^3-15,^3-16,^3-17  (7 blk, 1026 src, 4634 payload) … 16.6s  Regarding the scriptural authority here:
+[137/556] ^3-18,^3-19,^3-20,^3-21  (4 blk, 1148 src, 3803 payload) … 18.8s  One should not wear [sandals] resembling the leaves 
+[138/556] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (7 blk, 1148 src, 4164 payload) … 12.8s  Regarding the statement, “*khachu chü-jung ngo*,” on
+[139/556] ^3-29,^3-30,^3-31,^3-32,^3-33  (5 blk, 1049 src, 3633 payload) … 12.4s  Regarding the statement, “In a region where water fr
+[140/556] ^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41,^3-42,^3-43  (10 blk, 1160 src, 4037 payload) … 16.6s  Regarding the statement, "They threw [them] at ordin
+[141/556] ^3-44,^3-45,^3-46,^3-47,^3-48,^3-49,^3-50,^3-51,^3-52  (9 blk, 1126 src, 3274 payload) … 22.2s  For a patient suffering from a severe wind disorder,
+[142/556] ^3-53,^3-54,^3-55,^3-56,^3-57,^3-58,^3-59,^3-60  (8 blk, 1110 src, 3408 payload) … 18.1s  Regarding the instruction, “One should wear sandals,
+[143/556] ^3-61,^3-62,^3-63,^3-64  (4 blk, 1147 src, 3636 payload) … 20.5s  Regarding the phrase, “even by placing one on top of
+[144/556] ^3-65,^3-66,^3-67,^3-68,^3-69,^3-70  (6 blk, 1030 src, 4405 payload) … 13.6s  Alternatively, regarding the phrase "a leather bag (
+[145/556] ^3-71,^3-72,^3-73  (3 blk, 468 src, 2899 payload) … 16.9s  Even regarding what has become a summary, this proce
+[146/556] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 1171 src, 3773 payload) … 21.0s  One should employ medicine.
+[147/556] ^4-6,^4-7,^4-8,^4-9  (4 blk, 940 src, 3123 payload) … 13.0s  Regarding "boiled *zwa*," "grain *zwa*," "buttermilk
+[148/556] ^4-10,^4-11,^4-12,^4-13,^4-14  (5 blk, 1093 src, 4140 payload) … 20.5s  Regarding the statement, “Prior to such [a person], 
+[149/556] ^4-15,^4-16,^4-17,^4-18  (4 blk, 898 src, 4055 payload) … 8.2s  Those four types shall now be explained. Therefore, 
+[150/556] ^4-19,^4-20,^4-21,^4-22  (4 blk, 948 src, 3953 payload) … 15.2s  Because its substance is not that [of the original],
+[151/556] ^4-23,^4-24  (2 blk, 762 src, 3581 payload) … 15.2s  Regarding the phrase "if it is something else, it is
+[152/556] ^4-25,^4-26  (2 blk, 1160 src, 4876 payload) … 14.2s  ! marker split failed; retrying 2 blocks singly
+    ^4-25 … 11.9s  That is not the case, because if one relies on an ex
+    ^4-26 … 10.7s  Regarding the statement, "In this case, drinks prepa
+[153/556] ^4-27,^4-28,^4-29,^4-30,^4-31  (5 blk, 980 src, 2923 payload) … 16.7s  Regarding the statement, “Even very thin medicinal e
+[154/556] ^4-32,^4-33,^4-34  (3 blk, 1177 src, 4225 payload) … 22.6s  The scriptural passage here is as follows:
+[155/556] ^4-35,^4-36,^4-37,^4-38,^4-39,^4-40,^4-41  (7 blk, 1181 src, 4290 payload) … 23.6s  It is stated: “These are generally administered to t
+[156/556] ^4-42,^4-43,^4-44,^4-45,^4-46,^4-47  (6 blk, 1101 src, 3871 payload) … 24.2s  What are the roots? They are as follows: *musta*, *v
+[157/556] ^4-48,^4-49,^4-50,^4-51,^4-52,^4-53,^4-54,^4-55  (8 blk, 983 src, 4425 payload) … 9.7s  Regarding the term "alkalis" (*kṣāra*): they are as 
+[158/556] ^4-56,^4-57,^4-58,^4-59,^4-60,^4-61  (6 blk, 1075 src, 3614 payload) … 11.6s  This is also stated in the *Kṣudraka-vastu*:
+[159/556] ^4-62,^4-63,^4-64,^4-65,^4-66  (5 blk, 926 src, 3315 payload) … 13.2s  Regarding the statement, “All [meat] should be taken
+[160/556] ^4-67,^4-68,^4-69,^4-70,^4-71,^4-72  (6 blk, 1175 src, 4371 payload) … 14.2s  If the broth is strained through a filter,
+[161/556] ^4-73,^4-74  (2 blk, 981 src, 3467 payload) … 12.5s  Regarding the statement, “Therefore, for that which 
+[162/556] ^4-75,^4-76,^4-77,^4-78  (4 blk, 1061 src, 2828 payload) … 13.2s  Regarding the statement, “The *’gor* should be under
+[163/556] ^4-79,^4-80,^4-81,^4-82  (4 blk, 1011 src, 4627 payload) … 16.9s  Regarding the meaning of the *pauruṣī* (the period o
+[164/556] ^4-83,^4-84,^4-85,^4-86  (4 blk, 1021 src, 4551 payload) … 13.6s  Regarding the scriptural source here, from the *Vina
+[165/556] ^4-87,^4-88,^4-89,^4-90,^4-91  (5 blk, 1131 src, 4452 payload) … 20.1s  Regarding the statement, “The sequence of medicines 
+[166/556] ^4-92,^4-93,^4-94,^4-95,^4-96  (5 blk, 1173 src, 4461 payload) … 18.8s  Regarding the instruction, “Dry it at the proper tim
+[167/556] ^4-97,^4-98,^4-99,^4-100,^4-101,^4-102,^4-103  (7 blk, 1137 src, 4085 payload) … 14.8s  Here, the text says:
+[168/556] ^4-104,^4-105,^4-106,^4-107,^4-108,^4-109,^4-110  (7 blk, 1065 src, 3194 payload) … 23.6s  In this regard, according to certain texts:
+[169/556] ^4-111,^4-112,^4-113,^4-114,^4-115,^4-116,^4-117  (7 blk, 1114 src, 3405 payload) … 14.2s  Regarding the statement, "If it is possible to recov
+[170/556] ^4-118,^4-119,^4-120,^4-121,^4-122,^4-123,^4-124,^4-125,^4-126  (9 blk, 1147 src, 3717 payload) … 38.7s  Regarding the statement, “One should not cut hemorrh
+[171/556] ^4-127,^4-128,^4-129,^4-130,^4-131,^4-132,^4-133,^4-134  (8 blk, 943 src, 3293 payload) … 25.4s  Regarding the statement, “One should place it in fir
+[172/556] ^4-135,^4-136,^4-137  (3 blk, 905 src, 3046 payload) … 13.2s  Regarding the statement, "In that case, for the sake
+[173/556] ^4-138,^4-139,^4-140,^4-141,^4-142  (5 blk, 1122 src, 4870 payload) … 19.6s  One should not eat the flesh of elephants, horses, o
+[174/556] ^4-143,^4-144,^4-145,^4-146  (4 blk, 905 src, 3781 payload) … 23.0s  Regarding the phrase "if the former fails, the latte
+[175/556] ^4-147,^4-148,^4-149,^4-150  (4 blk, 1143 src, 4649 payload) … 21.5s  Regarding the scriptural source here:
+[176/556] ^4-151,^4-152,^4-153,^4-154,^4-155  (5 blk, 995 src, 4344 payload) … 23.4s  In order to explain the procedure for brewing alcoho
+[177/556] ^4-156,^4-157,^4-158,^4-159,^4-160  (5 blk, 1155 src, 4346 payload) … 14.1s  In order to become free from the state of intoxicati
+[178/556] ^4-161,^4-162,^4-163,^4-164,^4-165  (5 blk, 1173 src, 3970 payload) … 15.2s  Regarding the phrase “it is also good if it is beaut
+[179/556] ^4-166,^4-167,^4-168,^4-169,^4-170,^4-171,^4-172,^4-173,^4-174,^4-175  (10 blk, 1122 src, 4237 payload) … 12.5s  From the *Vinayakṣudraka*, beginning with this [rule
+[180/556] ^4-176,^4-177,^4-178,^4-179,^4-180,^4-181,^4-182  (7 blk, 863 src, 3467 payload) … 11.4s  One should not enter houses.
+[181/556] ^4-183,^4-184  (2 blk, 732 src, 3935 payload) … 6.4s  Regarding the cave-dweller, the one who employs dece
+[182/556] ^4-185,^4-186,^4-187,^4-188,^4-189,^4-190,^4-191  (7 blk, 1167 src, 4400 payload) … 17.2s  Regarding places such as the foot of a tree, this [p
+[183/556] ^4-192,^4-193,^4-194,^4-195,^4-196,^4-197  (6 blk, 925 src, 3274 payload) … 12.4s  Regarding the phrase “when the monks have arrived” b
+[184/556] ^4-198,^4-199,^4-200  (3 blk, 914 src, 3222 payload) … 13.0s  ! marker split failed; retrying 3 blocks singly
+    ^4-198 … 3.4s  Regarding the first [case], it is stated: “even by t
+    ^4-199 … 7.7s  First, if one asks how this should be consecrated fo
+    ^4-200 … 6.0s  Regarding the second [case], the phrase “by a great 
+[185/556] ^4-201,^4-202,^4-203  (3 blk, 1051 src, 4684 payload) … 15.6s  Regarding the third, the phrase “by means of the for
+[186/556] ^4-204,^4-205,^4-206  (3 blk, 936 src, 4170 payload) … 14.9s  Regarding the statement, “There is nothing unseemly 
+[187/556] ^4-207,^4-208,^4-209,^4-210,^4-211  (5 blk, 1101 src, 4937 payload) … 15.8s  Furthermore, some say this:
+[188/556] ^4-212,^4-213,^4-214,^4-215  (4 blk, 1045 src, 4078 payload) … 14.1s  Regarding the statement, “One should not take up foo
+[189/556] ^4-216,^4-217,^4-218,^4-219,^4-220,^4-221,^4-222,^4-223,^4-224,^4-225  (10 blk, 1080 src, 4665 payload) … 14.8s  If one asks, “What is that which is called ‘lotus’?”
+[190/556] ^4-226,^4-227,^4-228,^4-229,^4-230,^4-231,^4-232,^4-233  (8 blk, 1122 src, 3167 payload) … 14.9s  Regarding the statement, "One should not perform an 
+[191/556] ^4-234,^4-235,^4-236,^4-237  (4 blk, 930 src, 3314 payload) … 12.2s  Cows, buffaloes, goats, and sheep; elephants, horses
+[192/556] ^4-238,^4-239,^4-240,^4-241,^4-242  (5 blk, 1171 src, 4340 payload) … 16.2s  Regarding the statement, "It is not improper for tho
+[193/556] ^4-243,^4-244,^4-245,^4-246,^4-247,^4-248,^4-249,^4-250,^4-251,^4-252  (10 blk, 1060 src, 4591 payload) … 11.7s  Their attire consists of having a dharma robe tied a
+[194/556] ^4-253,^4-254,^4-255,^4-256,^4-257,^4-258,^4-259  (7 blk, 1131 src, 3652 payload) … 18.6s  Regarding the textual source here:
+[195/556] ^4-260,^4-261,^4-262  (3 blk, 969 src, 3233 payload) … 11.9s  Regarding the statement, "One should not practice en
+[196/556] ^4-263,^4-264,^4-265,^4-266,^4-267  (5 blk, 1132 src, 4937 payload) … 14.6s  Regarding this, the scriptural source is as follows:
+[197/556] ^4-268,^4-269,^4-270,^4-271,^4-272,^4-273,^4-274,^4-275,^4-276  (9 blk, 1080 src, 4254 payload) … 9.1s  "If there is no water, one should wash the feet with
+[198/556] ^4-277,^4-278,^4-279,^4-280,^4-281,^4-282  (6 blk, 1152 src, 4097 payload) … 13.2s  Regarding the statement, “In this case, the bhikṣuṇī
+[199/556] ^4-283,^4-284,^4-285,^4-286,^4-287  (5 blk, 911 src, 3680 payload) … 11.3s  One should not touch the base of the alms bowl with 
+[200/556] ^4-288,^4-289,^4-290  (3 blk, 1037 src, 4030 payload) … 9.3s  Regarding the statement, “If one is staying after ha
+[201/556] ^4-291,^4-292,^4-293  (3 blk, 1069 src, 3957 payload) … 15.9s  Regarding the statement, “To take from those who are
+[202/556] ^4-294,^4-295,^4-296,^4-297,^4-298,^4-299,^4-300  (7 blk, 1038 src, 3973 payload) … 14.5s  One should share [the alms-food] with one’s parents,
+[203/556] ^4-301,^4-302,^4-303,^4-304  (4 blk, 1060 src, 3273 payload) … 12.5s  Regarding the phrase "by following their ritual proc
+[204/556] ^4-305,^4-306,^4-307,^4-308,^4-309,^4-310,^4-311,^4-312,^4-313  (9 blk, 1115 src, 4770 payload) … 14.4s  Regarding the statement, "One should not suspect tha
+[205/556] ^4-314,^4-315,^4-316,^4-317,^4-318,^4-319  (6 blk, 1141 src, 3861 payload) … 14.5s  It has been taught that after eating, those who rema
+[206/556] ^4-320,^4-321,^4-322,^4-323  (4 blk, 1179 src, 4582 payload) … 12.1s  One should give [food] while holding it for the serv
+[207/556] ^4-324,^4-325,^4-326,^4-327,^4-328,^4-329  (6 blk, 953 src, 4787 payload) … 14.7s  Regarding the statement, “One should not do so while
+[208/556] ^4-330,^4-331,^4-332,^4-333,^4-334,^4-335,^4-336  (7 blk, 1187 src, 4373 payload) … 22.7s  One should not instruct a person who is sitting down
+[209/556] ^4-337,^4-338,^4-339,^4-340,^4-341,^4-342,^4-343,^4-344  (8 blk, 1171 src, 3705 payload) … 11.2s  Regarding "similarity": it is as follows—cooked rice
+[210/556] ^4-345,^4-346,^4-347,^4-348,^4-349,^4-350,^4-351  (7 blk, 1081 src, 3760 payload) … 11.9s  “By means of established mindfulness” means the sens
+[211/556] ^4-352,^4-353,^4-354,^4-355,^4-356  (5 blk, 984 src, 3977 payload) … 16.0s  Regarding the statement, “One should not [eat] while
+[212/556] ^4-357,^4-358,^4-359,^4-360,^4-361  (5 blk, 1192 src, 4575 payload) … 20.4s  Regarding the statement, "Having ascertained that ev
+[213/556] ^4-362,^4-363,^4-364,^4-365,^4-366  (5 blk, 1180 src, 4589 payload) … 19.6s  If non-timely eructations (*udgāra*) should occur du
+[214/556] ^4-367,^4-368,^4-369,^4-370,^4-371  (5 blk, 1168 src, 3883 payload) … 19.9s  Regarding the statement, “If one is unable [to spit]
+[215/556] ^4-372,^4-373,^4-374,^4-375,^4-376,^4-377,^4-378,^4-379,^4-380  (9 blk, 1131 src, 4668 payload) … 19.6s  Regarding the statement, “One should not make noise 
+[216/556] ^4-381,^4-382,^4-383,^4-384,^4-385,^4-386,^4-387,^4-388,^4-389,^4-390  (10 blk, 1178 src, 3341 payload) … 26.9s  One should close the door.
+[217/556] ^4-391,^4-392,^4-393,^4-394,^4-395,^4-396,^4-397,^4-398,^4-399  (9 blk, 976 src, 3978 payload) … 16.2s  Regarding the instruction, “The *karmadāna* (steward
+[218/556] ^4-400,^4-401,^4-402,^4-403,^4-404,^4-405  (6 blk, 993 src, 3456 payload) … 16.2s  Regarding the statement, "If it is not possible, cut
+[219/556] ^4-406,^4-407,^4-408,^4-409,^4-410,^4-411,^4-412,^4-413,^4-414  (9 blk, 1130 src, 4014 payload) … 13.3s  Regarding the statement, “Having defecated, one shou
+[220/556] ^4-415,^4-416  (2 blk, 253 src, 2565 payload) … 6.8s  Regarding the statement, “Other than that, if there 
+[221/556] ^5-1,^5-2,^5-3,^5-4  (4 blk, 1135 src, 3689 payload) … 17.4s  Regarding the statement, “If one deviates from the r
+[222/556] ^5-5,^5-6,^5-7,^5-8,^5-9  (5 blk, 1139 src, 3401 payload) … 16.9s  Regarding the statement, “The formal acts (*karma*) 
+[223/556] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15  (6 blk, 1103 src, 4436 payload) … 18.3s  “Those who are discordant shall not act” means that 
+[224/556] ^5-16,^5-17,^5-18  (3 blk, 997 src, 4082 payload) … 21.0s  Regarding the statement, “The *pravāraṇā* [invitatio
+[225/556] ^5-19,^5-20,^5-21,^5-22,^5-23,^5-24,^5-25  (7 blk, 1149 src, 4368 payload) … 19.4s  How should they bring about harmony with the saṅgha 
+[226/556] ^5-26,^5-27,^5-28,^5-29,^5-30,^5-31  (6 blk, 815 src, 3234 payload) … 12.6s  “By him also, likewise” means that when those two *b
+[227/556] ^5-32,^5-33  (2 blk, 787 src, 3325 payload) … 11.0s  Regarding the phrase “the two preliminary vows and t
+[228/556] ^5-34,^5-35  (2 blk, 943 src, 4627 payload) … 24.5s  Regarding the statement, “If the officiating *karmad
+[229/556] ^5-36,^5-37,^5-38,^5-39,^5-40  (5 blk, 1128 src, 4920 payload) … 30.9s  The basis for the *pravāraṇā* (invitation for critic
+[230/556] ^5-41  (1 blk, 753 src, 3847 payload) … 27.5s  Those who are not fully ordained (*upasampadā*), tho
+[231/556] ^5-42,^5-43  (2 blk, 1189 src, 4952 payload) … 14.8s  Regarding the phrase "those residing on another leve
+[232/556] ^5-44,^5-45,^5-46,^5-47,^5-48,^5-49  (6 blk, 1127 src, 3424 payload) … 15.8s  Regarding this, the scriptural source is from the *V
+[233/556] ^5-50,^5-51  (2 blk, 759 src, 4001 payload) … 8.7s  If it is asked, "Should those things that ought to b
+[234/556] ^5-52,^5-53,^5-54  (3 blk, 1027 src, 4615 payload) … 16.6s  For this reason, it is taught as follows:
+[235/556] ^5-55,^5-56,^5-57,^5-58  (4 blk, 962 src, 3753 payload) … 11.1s  Regarding the statement, "For minor offenses, one sh
+[236/556] ^5-59,^5-60  (2 blk, 822 src, 4146 payload) … 13.0s  Venerable One, if formal acts (*karman*) are perform
+[237/556] ^5-61,^5-62  (2 blk, 621 src, 4294 payload) … 17.3s  Regarding the statement, “One who has engaged in the
+[238/556] ^5-63  (1 blk, 980 src, 3865 payload) … 12.7s  In order to specify certain exceptions among those [
+[239/556] ^5-64,^5-65  (2 blk, 825 src, 2119 payload) … 12.8s  If it is asked: “In that case, when it is said ‘by t
+[240/556] ^5-66,^5-67  (2 blk, 947 src, 4634 payload) … 18.1s  Regarding that which is not to be heard, how is it t
+[241/556] ^5-68,^5-69,^5-70  (3 blk, 680 src, 2896 payload) … 11.7s  Regarding this, the *Mātṛkā* states:
+[242/556] ^5-71,^5-72  (2 blk, 732 src, 4148 payload) … 14.8s  Therefore, these [vows] are indeed to be applied to 
+[243/556] ^5-73,^5-74,^5-75  (3 blk, 1000 src, 4485 payload) … 15.4s  In order to demonstrate the nature of the discordanc
+[244/556] ^5-76,^5-77,^5-78,^5-79  (4 blk, 1062 src, 3247 payload) … 13.3s  In what manner is there a failure to participate in 
+[245/556] ^5-80,^5-81  (2 blk, 1049 src, 4392 payload) … 12.2s  Regarding the scriptural source, from the *Nidānas*:
+[246/556] ^5-82,^5-83,^5-84  (3 blk, 803 src, 3616 payload) … 9.0s  Regarding the phrase "together with internal resentm
+[247/556] ^5-85  (1 blk, 651 src, 3983 payload) … 9.2s  Regarding the term "unimpaired":
+[248/556] ^5-86,^5-87  (2 blk, 1085 src, 4376 payload) … 12.2s  If one asks, “Is it only by that [lying] that speech
+[249/556] ^5-88,^5-89,^5-90,^5-91,^5-92,^5-93  (6 blk, 1032 src, 3034 payload) … 16.7s  To rise from one’s seat within the *saṃgha* constitu
+[250/556] ^5-94,^5-95,^5-96,^5-97  (4 blk, 1162 src, 4108 payload) … 22.3s  Regarding this, the *Mātṛkā* states:
+[251/556] ^5-98,^5-99,^5-100,^5-101  (4 blk, 800 src, 4282 payload) … 9.8s  Regarding the statement, “After one has been appoint
+[252/556] ^5-102,^5-103,^5-104,^5-105,^5-106  (5 blk, 1032 src, 4055 payload) … 15.0s  Regarding the statement, "If there is no appointee, 
+[253/556] ^5-107,^5-108,^5-109,^5-110,^5-111,^5-112,^5-113,^5-114  (8 blk, 1149 src, 3561 payload) … 19.2s  Regarding the phrase, “One who is unfit to fill the 
+[254/556] ^5-115,^5-116,^5-117  (3 blk, 794 src, 3159 payload) … 10.2s  Regarding the statement, “If the performers depart w
+[255/556] ^5-118  (1 blk, 787 src, 4178 payload) … 12.1s  If one wishes to perform that as well, one should di
+[256/556] ^5-119  (1 blk, 1127 src, 4378 payload) … 15.1s  Therefore, the mention of "to the Saṅgha" in this co
+[257/556] ^5-120,^5-121,^5-122,^5-123,^5-124  (5 blk, 917 src, 2211 payload) … 18.6s  Regarding the phrase “granting *parivāsa* other than
+[258/556] ^5-125,^5-126,^5-127  (3 blk, 974 src, 4063 payload) … 25.1s  Regarding what is called a "formal act of censure" (
+[259/556] ^5-128,^5-129,^5-130,^5-131,^5-132,^5-133,^5-134,^5-135,^5-136  (9 blk, 1156 src, 3530 payload) … 18.2s  “Venerable One, among those one hundred and one form
+[260/556] ^5-137,^5-138,^5-139,^5-140,^5-141,^5-142  (6 blk, 567 src, 2879 payload) … 17.0s  The teaching on houses and large buildings,
+[261/556] ^5-143,^5-144  (2 blk, 1100 src, 3285 payload) … 14.8s  Now, those summary verses shall be explained:
+[262/556] ^5-145,^5-146,^5-147  (3 blk, 854 src, 2410 payload) … 19.4s  Regarding the phrase “if the bolt is offered, then i
+[263/556] ^5-148,^5-149,^5-150,^5-151,^5-152  (5 blk, 1069 src, 4237 payload) … 16.0s  Regarding the phrase “the *kaṭhina* and,” this refer
+[264/556] ^5-153,^5-154,^5-155,^5-156  (4 blk, 1144 src, 4389 payload) … 13.2s  “Not to be prostrated to” refers to the appointment 
+[265/556] ^5-157,^5-158  (2 blk, 1105 src, 4284 payload) … 30.0s  ! marker split failed; retrying 2 blocks singly
+    ^5-157 … 22.6s  Regarding the phrase "releasing the boundary" (*sīmā
+    ^5-158 … 7.7s  Regarding the phrase “those who are to be admonished
+[266/556] ^5-159,^5-160,^5-161  (3 blk, 1112 src, 3507 payload) … 21.0s  "It is a formal act consisting of a motion and three
+[267/556] ^5-162,^5-163,^5-164,^5-165,^5-166,^5-167  (6 blk, 1154 src, 3659 payload) … 14.1s  Regarding the phrase “for one’s own sake,” this refe
+[268/556] ^5-168,^5-169,^5-170  (3 blk, 1133 src, 3509 payload) … 19.3s  Regarding the phrase "women [should sit] on stuffed 
+[269/556] ^5-171,^5-172,^5-173,^5-174,^5-175  (5 blk, 1186 src, 4778 payload) … 19.6s  Regarding the statement, “For the sake of another, o
+[270/556] ^5-176,^5-177,^5-178,^5-179,^5-180,^5-181,^5-182  (7 blk, 1158 src, 3859 payload) … 13.5s  Regarding the procedure for lifting [a formal act], 
+[271/556] ^5-183,^5-184,^5-185,^5-186,^5-187  (5 blk, 1128 src, 4514 payload) … 18.7s  Since it is taught that beings perform such essentia
+[272/556] ^5-188,^5-189,^5-190,^5-191,^5-192,^5-193  (6 blk, 1095 src, 3657 payload) … 19.0s  This is for the purpose of consecrating the robes, t
+[273/556] ^5-194,^5-195,^5-196,^5-197  (4 blk, 793 src, 3511 payload) … 17.6s  The ritual is to be recited in the presence of the p
+[274/556] ^5-198  (1 blk, 407 src, 3368 payload) … 9.4s  Regarding the statement, "The relinquishing and the 
+[275/556] ^5-199  (1 blk, 1133 src, 3773 payload) … 28.5s  Regarding this, the scriptural source states: “Monks
+[276/556] ^5-200,^5-201,^5-202,^5-203,^5-204,^5-205  (6 blk, 1017 src, 2311 payload) … 23.7s  Regarding the statement, “If the former has not been
+[277/556] ^5-206,^5-207,^5-208  (3 blk, 911 src, 3845 payload) … 17.7s  Regarding the phrase “also for the assembly when [th
+[278/556] ^5-209,^5-210  (2 blk, 1127 src, 4928 payload) … 21.7s  Regarding the phrase “joining the palms when stating
+[279/556] ^5-211,^5-212,^5-213  (3 blk, 916 src, 3265 payload) … 24.6s  Following that, the phrase "it is well" (*sādhu*) re
+[280/556] ^5-214,^5-215,^5-216,^5-217,^5-218  (5 blk, 1110 src, 3881 payload) … 22.7s  Regarding the statement, “The act of delimiting a bo
+[281/556] ^5-219,^5-220  (2 blk, 651 src, 3450 payload) … 8.3s  Regarding the statement, “In matters of what is to b
+[282/556] ^5-221  (1 blk, 611 src, 3914 payload) … 10.1s  Regarding the statement, “One should not participate
+[283/556] ^5-222,^5-223  (2 blk, 1066 src, 4097 payload) … 19.2s  Regarding the statement, “except for the *poṣadha* a
+[284/556] ^5-224,^5-225  (2 blk, 1056 src, 3438 payload) … 22.4s  Regarding the statement, "If one goes there, the con
+[285/556] ^5-226,^5-227,^5-228,^5-229,^5-230,^5-231  (6 blk, 1133 src, 4664 payload) … 16.9s  Regarding the statement, “If one foot is in one plac
+[286/556] ^5-232,^5-233,^5-234,^5-235,^5-236  (5 blk, 960 src, 3736 payload) … 17.1s  Why is space (*ākāśa*) not mentioned among these rit
+[287/556] ^5-237,^5-238,^5-239,^5-240,^5-241  (5 blk, 840 src, 3840 payload) … 8.3s  Although it is mostly completed, because the action 
+[288/556] ^5-242,^5-243,^5-244,^5-245  (4 blk, 1184 src, 3500 payload) … 18.4s  If one asks, "Is everything that is mostly performed
+[289/556] ^5-246,^5-247,^5-248,^5-249,^5-250  (5 blk, 1042 src, 4614 payload) … 20.4s  Regarding the statement, “By means of a formal resid
+[290/556] ^5-251,^5-252,^5-253  (3 blk, 851 src, 3458 payload) … 15.5s  Regarding the statement, “The performance of the act
+[291/556] ^5-254,^5-255,^5-256,^5-257  (4 blk, 1189 src, 5020 payload) … 21.8s  Regarding the scriptural source here, the *Kathāvatt
+[292/556] ^5-258,^5-259,^5-260  (3 blk, 806 src, 4196 payload) … 16.7s  Regarding the statement, “Causing a schism and perfo
+[293/556] ^5-261,^5-262  (2 blk, 1008 src, 4657 payload) … 15.2s  Regarding the statement, “Those who are not eligible
+[294/556] ^5-263,^5-264,^5-265,^5-266  (4 blk, 909 src, 2907 payload) … 16.0s  Regarding the statement, “If the motion (*jñapti*) i
+[295/556] ^5-267,^5-268  (2 blk, 737 src, 4067 payload) … 11.5s  Regarding the statement, “For a woman, it may be don
+[296/556] ^5-269,^5-270,^5-271,^5-272  (4 blk, 1174 src, 4515 payload) … 27.0s  Regarding the statement, “From full ordination (*upa
+[297/556] ^5-273,^5-274,^5-275  (3 blk, 1180 src, 4673 payload) … 19.9s  Regarding the statement, “In phrases such as ‘Please
+[298/556] ^5-276,^5-277  (2 blk, 872 src, 3835 payload) … 19.9s  Regarding the statement, “It is not by relying on an
+[299/556] ^5-278  (1 blk, 347 src, 3632 payload) … 12.2s  Regarding the scriptural sources here, from the *Vin
+[300/556] ^6-1,^6-2,^6-3  (3 blk, 1019 src, 4704 payload) … 23.2s  It is stated: “Having recognized that the basis is n
+[301/556] ^6-4,^6-5  (2 blk, 979 src, 4030 payload) … 20.7s  Regarding the statement, “If [the person] does not g
+[302/556] ^6-6,^6-7  (2 blk, 629 src, 3646 payload) … 18.3s  Regarding the statement, “Because it is improper eve
+[303/556] ^6-8,^6-9  (2 blk, 1028 src, 4078 payload) … 15.9s  Having generally shown the causes for performing a f
+[304/556] ^6-10,^6-11,^6-12  (3 blk, 1061 src, 3107 payload) … 13.8s  Not to harbor thoughts of the *saṃgha* based on gain
+[305/556] ^6-13,^6-14,^6-15,^6-16  (4 blk, 1131 src, 4188 payload) … 13.2s  One must request forgiveness for having assumed the 
+[306/556] ^6-17,^6-18,^6-19,^6-20  (4 blk, 949 src, 4578 payload) … 13.5s  Regarding the phrase “emerging through conduct” (*bh
+[307/556] ^6-21,^6-22,^6-23  (3 blk, 870 src, 4334 payload) … 22.4s  Regarding the statement, “The bestowing of a formal 
+[308/556] ^6-24,^6-25,^6-26,^6-27  (4 blk, 961 src, 3868 payload) … 17.3s  Regarding the statement, “One who habitually commits
+[309/556] ^6-28,^6-29  (2 blk, 795 src, 3784 payload) … 12.8s  Regarding the statement, "One who treats a layperson
+[310/556] ^6-30  (1 blk, 896 src, 4064 payload) … 19.7s  Regarding the statement: "One who has committed a we
+[311/556] ^6-31  (1 blk, 550 src, 3989 payload) … 6.6s  Regarding the statement, "In this very place, rectif
+[312/556] ^6-32,^6-33,^6-34  (3 blk, 1168 src, 3922 payload) … 18.2s  "At the very least, the name itself must be made kno
+[313/556] ^6-35,^6-36,^6-37,^6-38,^6-39  (5 blk, 1027 src, 3411 payload) … 14.7s  Before whom should one confess a transgression witho
+[314/556] ^6-40,^6-41,^6-42  (3 blk, 868 src, 4312 payload) … 12.2s  Regarding the statement, “Because those who have gon
+[315/556] ^6-43,^6-44,^6-45  (3 blk, 836 src, 4527 payload) … 25.0s  Regarding the scriptural source here, from the *Upāl
+[316/556] ^6-46,^6-47,^6-48  (3 blk, 954 src, 4643 payload) … 23.2s  Regarding the statement, “Those arising from a forma
+[317/556] ^6-49,^6-50,^6-51  (3 blk, 1158 src, 3961 payload) … 18.8s  Accordingly, the scriptural text states: "Having ent
+[318/556] ^6-52,^6-53,^6-54,^6-55,^6-56  (5 blk, 1096 src, 4491 payload) … 19.5s  Regarding the phrase “that is not like a mantra”: it
+[319/556] ^6-57  (1 blk, 103 src, 2757 payload) … 2.0s  This is the remedy for physical disharmony: whatever
+[320/556] ^6-58  (1 blk, 1142 src, 3793 payload) … 18.1s  By stating, “One binds oneself to the absence of dep
+[321/556] ^6-59,^6-60,^6-61  (3 blk, 1030 src, 2324 payload) … 18.0s  Here, one should understand that independent *duṣkṛt
+[322/556] ^6-62,^6-63  (2 blk, 1073 src, 3736 payload) … 21.0s  Regarding the statement, "From a grave *sthūlātyaya*
+[323/556] ^6-64  (1 blk, 890 src, 2512 payload) … 21.2s  Regarding the scriptural source here, from the *Vina
+[324/556] ^6-65,^6-66  (2 blk, 1019 src, 4412 payload) … 12.6s  Regarding the statement, “In the end, if the conditi
+[325/556] ^6-67,^6-68,^6-69  (3 blk, 1083 src, 4106 payload) … 17.1s  It is appropriate for those who perform confession t
+[326/556] ^6-70,^6-71,^6-72  (3 blk, 1124 src, 4236 payload) … 27.1s  Regarding the phrase “possessing a class” (*jāti*): 
+[327/556] ^6-73,^6-74,^6-75,^6-76,^6-77  (5 blk, 1125 src, 3904 payload) … 19.4s  Regarding the phrase, “To be raised from that is *ni
+[328/556] ^6-78,^6-79,^6-80  (3 blk, 1155 src, 4050 payload) … 22.6s  Regarding the statement, “By means of *parivāsa* (pr
+[329/556] ^6-81,^6-82,^6-83  (3 blk, 945 src, 4465 payload) … 17.1s  Regarding the statement, “That which has been commen
+[330/556] ^6-84,^6-85,^6-86  (3 blk, 1150 src, 4328 payload) … 14.3s  Regarding the statement, “That intermediate [offense
+[331/556] ^6-87,^6-88,^6-89,^6-90,^6-91  (5 blk, 993 src, 4608 payload) … 13.5s  Furthermore, in another way: when a monk who is unde
+[332/556] ^6-92,^6-93,^6-94  (3 blk, 990 src, 3805 payload) … 20.7s  If one asks, "At what time should it be done?"
+[333/556] ^6-95,^6-96  (2 blk, 849 src, 4286 payload) … 14.3s  Regarding the phrase “one must grant forgiveness for
+[334/556] ^6-97  (1 blk, 523 src, 4019 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed ([Errno 54] Connection reset by peer); retrying in 32s
+453.2s  Regarding the statement, “One must not remain in a p
+[335/556] ^6-98  (1 blk, 749 src, 4252 payload) … 23.7s  Regarding the statement, "For all those who have bee
+[336/556] ^6-99  (1 blk, 520 src, 3609 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+244.2s  Regarding the statement, “This is established by way
+[337/556] ^6-100  (1 blk, 746 src, 3345 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+49.2s  Regarding the phrase "the side of non-Dharma": it re
+[338/556] ^6-101  (1 blk, 905 src, 4040 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+238.8s  Regarding the statement, "The two [prohibitions] sho
+[339/556] ^6-102,^6-103,^6-104,^6-105  (4 blk, 1002 src, 2296 payload) … 15.3s  Regarding the phrase “he should dwell relying upon a
+[340/556] ^6-106,^6-107,^6-108,^6-109  (4 blk, 658 src, 3704 payload) … 9.0s  Regarding the statement, “If it is not of a nature t
+[341/556] ^6-110,^6-111,^6-112  (3 blk, 1183 src, 3810 payload) … 16.2s  Regarding the statement, “If one does not desist des
+[342/556] ^6-113,^6-114  (2 blk, 667 src, 3524 payload) … 10.1s  Regarding the statement, “One who persists in provid
+[343/556] ^6-115  (1 blk, 722 src, 3651 payload) … 10.3s  Regarding the statement, "By this, the vow that a *b
+[344/556] ^6-116,^6-117,^6-118,^6-119,^6-120  (5 blk, 1141 src, 4923 payload) … 15.7s  Regarding the statement, “If one intends for another
+[345/556] ^6-121,^6-122  (2 blk, 1025 src, 3997 payload) … 19.5s  Regarding the scriptural source here, it is from the
+[346/556] ^6-123,^6-124,^6-125,^6-126  (4 blk, 1126 src, 4227 payload) … 22.3s  If, desiring to cause a schism, one causes [the comm
+[347/556] ^6-127,^6-128,^6-129  (3 blk, 405 src, 4216 payload) … 5.9s  Regarding the statement, “One should not suspect tha
+[348/556] ^6-130,^6-131  (2 blk, 1065 src, 3730 payload) … 14.9s  Regarding the statement, “One should overturn the al
+[349/556] ^6-132,^6-133,^6-134,^6-135,^6-136  (5 blk, 1013 src, 2895 payload) … 10.9s  Is it to be overturned by placing it face-down? As l
+[350/556] ^6-137,^6-138,^6-139,^6-140  (4 blk, 1064 src, 3655 payload) … 17.4s  Regarding this, the scriptural source asks: “Is ther
+[351/556] ^6-141,^6-142,^6-143,^6-144  (4 blk, 1098 src, 4702 payload) … 17.2s  "Should he be accompanied by a request for forgivene
+[352/556] ^6-145,^6-146,^6-147,^6-148  (4 blk, 1109 src, 4535 payload) … 7.9s  One who possesses a sense of shame (*hrīmat*),
+[353/556] ^6-149,^6-150,^6-151  (3 blk, 869 src, 4609 payload) … 5.6s  Regarding the text here: “Venerable One, what is cal
+[354/556] ^7-1,^7-2,^7-3,^7-4,^7-5  (5 blk, 1192 src, 4787 payload) … 10.7s  In this regard, concealment (*tirokaraṇa*) does not 
+[355/556] ^7-6,^7-7,^7-8  (3 blk, 1055 src, 4052 payload) … 18.0s  Regarding the statement, "For one who has lost the c
+[356/556] ^7-9,^7-10,^7-11  (3 blk, 992 src, 3649 payload) … 14.6s  The phrase “even in the case of lack of conviction” 
+[357/556] ^7-12,^7-13,^7-14  (3 blk, 856 src, 4311 payload) … 11.9s  Regarding the statement, “Doubting whether an act co
+[358/556] ^7-15,^7-16,^7-17,^7-18  (4 blk, 1025 src, 4784 payload) … 14.9s  Regarding the phrase, “In that case, one who excessi
+[359/556] ^7-19,^7-20,^7-21  (3 blk, 825 src, 4048 payload) … 15.9s  Regarding the phrase “as for the remainder, for as l
+[360/556] ^7-22,^7-23  (2 blk, 1159 src, 4681 payload) … 15.5s  Regarding the phrase “of the specific [period] endin
+[361/556] ^7-24,^7-25,^7-26  (3 blk, 1016 src, 4011 payload) … 10.8s  If it is asked: “Since the duration of concealment c
+[362/556] ^7-27,^7-28,^7-29,^7-30,^7-31  (5 blk, 999 src, 3643 payload) … 13.2s  The ritual for when the measure of a downfall is not
+[363/556] ^7-32  (1 blk, 359 src, 3065 payload) … 5.0s  If one asks, "Should one rely on whichever [offense]
+[364/556] ^7-33  (1 blk, 1087 src, 4113 payload) … 15.2s  Regarding this, the scriptural passage is as follows
+[365/556] ^7-34,^7-35  (2 blk, 828 src, 2122 payload) … 12.9s  Regarding the statement, “If a desire to undergo pur
+[366/556] ^7-36,^7-37,^7-38,^7-39  (4 blk, 997 src, 4557 payload) … 11.5s  “Monks, regarding that person’s second offense, gran
+[367/556] ^7-40,^7-41  (2 blk, 984 src, 3750 payload) … 8.8s  Regarding the statement, “If the constituent factors
+[368/556] ^7-42,^7-43,^7-44,^7-45  (4 blk, 1086 src, 3756 payload) … 7.4s  Not only is the failure to report [an offense] by ei
+[369/556] ^7-46,^7-47,^7-48,^7-49  (4 blk, 1073 src, 3999 payload) … 9.9s  Regarding the statement, “The very state of not havi
+[370/556] ^7-50  (1 blk, 245 src, 3556 payload) … 5.8s  Regarding the phrase "the emergence of the summary":
+[371/556] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6  (6 blk, 1166 src, 4527 payload) … 10.9s  Regarding the statement, "Those undergoing the *pari
+[372/556] ^8-7,^8-8,^8-9,^8-10,^8-11,^8-12  (6 blk, 728 src, 3126 payload) … 6.9s  Those who abide in their natural state should not en
+[373/556] ^8-13,^8-14,^8-15  (3 blk, 1102 src, 3674 payload) … 7.4s  They must not walk alongside [a regular monk] except
+[374/556] ^8-16,^8-17,^8-18,^8-19,^8-20,^8-21  (6 blk, 1139 src, 3553 payload) … 11.3s  Regarding the statement, “One should not accept [the
+[375/556] ^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28  (7 blk, 1132 src, 4164 payload) … 10.6s  It should be understood that everything from the phr
+[376/556] ^8-29,^8-30,^8-31,^8-32,^8-33,^8-34,^8-35,^8-36,^8-37,^8-38  (10 blk, 1001 src, 3673 payload) … 9.6s  Regarding the statement, “One should not act in a ma
+[377/556] ^8-39,^8-40,^8-41,^8-42,^8-43,^8-44,^8-45  (7 blk, 996 src, 3885 payload) … 9.8s  One should discard the base of the alms-bowl.
+[378/556] ^8-46,^8-47,^8-48,^8-49  (4 blk, 1108 src, 3457 payload) … 14.3s  This is the ritual appropriate for the last among th
+[379/556] ^8-50,^8-51,^8-52,^8-53  (4 blk, 904 src, 4746 payload) … 14.7s  Regarding the phrase, “In this case, the granting of
+[380/556] ^8-54,^8-55  (2 blk, 874 src, 3935 payload) … 15.5s  Rising in the morning, opening the doors, and so for
+[381/556] ^8-56,^8-57,^8-58  (3 blk, 1026 src, 4623 payload) … 13.1s  It is stated: “Others must strictly avoid [anything]
+[382/556] ^8-59,^8-60,^8-61,^8-62,^8-63  (5 blk, 1077 src, 4166 payload) … 13.0s  Regarding the statement, “The same applies to those 
+[383/556] ^8-64,^8-65,^8-66,^8-67  (4 blk, 1091 src, 4065 payload) … 13.5s  Regarding the statement, “One should strive to be wi
+[384/556] ^8-68,^8-69  (2 blk, 801 src, 4378 payload) … 10.5s  Regarding the scriptural passage here:
+[385/556] ^8-70,^8-71,^8-72,^8-73  (4 blk, 1019 src, 4482 payload) … 17.2s  Regarding the statement, "One must announce what has
+[386/556] ^8-74,^8-75  (2 blk, 725 src, 3518 payload) … 7.0s  If one hears that a quarrelsome person is coming and
+[387/556] ^8-76,^8-77,^8-78,^8-79  (4 blk, 1192 src, 4909 payload) … 10.9s  Furthermore, regarding the scriptural tradition of t
+[388/556] ^8-80,^8-81,^8-82,^8-83,^8-84,^8-85,^8-86  (7 blk, 1125 src, 3464 payload) … 13.6s  In this context, since the formal act of *parivāsa* 
+[389/556] ^8-87,^8-88,^8-89,^8-90  (4 blk, 576 src, 3175 payload) … 9.4s  Regarding the statement, “There is no fault in stayi
+[390/556] ^9-1,^9-2,^9-3,^9-4  (4 blk, 1071 src, 3581 payload) … 13.7s  Regarding the statement, “That which is not renowned
+[391/556] ^9-5,^9-6,^9-7,^9-8,^9-9,^9-10,^9-11  (7 blk, 1157 src, 4531 payload) … 19.5s  Regarding the statement, “If the proclamation of the
+[392/556] ^9-12,^9-13,^9-14,^9-15,^9-16  (5 blk, 1176 src, 3942 payload) … 15.6s  “Venerable one, the patient is unable to engage in t
+[393/556] ^9-17,^9-18,^9-19,^9-20  (4 blk, 950 src, 3931 payload) … 13.5s  ! marker split failed; retrying 4 blocks singly
+    ^9-17 … 4.1s  The phrase “one should not do what is not the limit”
+    ^9-18 … 2.2s  Regarding the statement, “one should not engage in c
+    ^9-19 … 3.6s  Regarding the statement, "The *pravāraṇā* (invitatio
+    ^9-20 … 6.6s  Regarding the statement, "If one does not remember, 
+[394/556] ^9-21,^9-22,^9-23,^9-24,^9-25,^9-26  (6 blk, 1086 src, 4483 payload) … 13.8s  "If he does not do that, he should be subject to for
+[395/556] ^9-27,^9-28  (2 blk, 824 src, 3682 payload) … 12.0s  Regarding the phrase “the *poṣadha* and *pravāraṇā* 
+[396/556] ^9-29,^9-30  (2 blk, 1122 src, 4623 payload) … 14.9s  Regarding the phrase “if, at the time of granting th
+[397/556] ^9-31,^9-32  (2 blk, 779 src, 3449 payload) … 7.7s  Regarding the statement, “One should not act if the 
+[398/556] ^9-33  (1 blk, 496 src, 3758 payload) … 7.2s  Hearing is of three kinds:
+[399/556] ^9-34,^9-35,^9-36  (3 blk, 1029 src, 4850 payload) … 14.2s  Regarding the scriptural passage here: "In this rega
+[400/556] ^9-37,^9-38,^9-39,^9-40  (4 blk, 875 src, 3115 payload) … 11.1s  Regarding the scriptural source here, the *Vinayavib
+[401/556] ^9-41,^9-42,^9-43  (3 blk, 1122 src, 4280 payload) … 13.2s  Therefore, if a woman causes the *pravāraṇā* (invita
+[402/556] ^9-44,^9-45,^9-46  (3 blk, 940 src, 3322 payload) … 12.3s  Regarding the text on "not being one and the same," 
+[403/556] ^10-1,^10-2,^10-3,^10-4  (4 blk, 608 src, 3603 payload) … 8.0s  One should not speak of a schism in the Saṃgha when 
+[404/556] ^10-5,^10-6,^10-7  (3 blk, 1137 src, 4016 payload) … 13.2s  Regarding the phrase “the same applies to the other 
+[405/556] ^10-8,^10-9,^10-10  (3 blk, 1064 src, 3255 payload) … 9.9s  “Possessing that” means possessing discordance regar
+[406/556] ^10-11,^10-12,^10-13,^10-14  (4 blk, 1137 src, 4248 payload) … 12.8s  One should not rise to meet them, nor offer them a s
+[407/556] ^10-15,^10-16,^10-17,^10-18,^10-19  (5 blk, 1172 src, 4948 payload) … 11.9s  Regarding the statement, “One should not deprive a b
+[408/556] ^10-20,^10-21  (2 blk, 374 src, 3847 payload) … 6.5s  Regarding the phrase “it is by means of a formal act
+[409/556] ^10-22,^10-23  (2 blk, 1046 src, 3839 payload) … 11.3s  Regarding the statement, “It is permissible to perfo
+[410/556] ^10-24,^10-25,^10-26,^10-27,^10-28,^10-29  (6 blk, 1094 src, 2967 payload) … 18.8s  Regarding this, the scriptural authority is as follo
+[411/556] ^10-30,^10-31,^10-32  (3 blk, 864 src, 4325 payload) … 10.7s  Regarding the statement, “In this case, the individu
+[412/556] ^10-33,^10-34  (2 blk, 1009 src, 4397 payload) … 12.3s  Regarding this, the statement “if there are neutral 
+[413/556] ^10-35,^10-36  (2 blk, 1019 src, 3627 payload) … 11.1s  Regarding the statement, “If one follows [a side], t
+[414/556] ^10-37,^10-38,^10-39,^10-40  (4 blk, 1038 src, 3334 payload) … 11.0s  Regarding the statement, “The *bhikṣuṇī* saṃgha, whe
+[415/556] ^10-41,^10-42  (2 blk, 1104 src, 4424 payload) … 13.5s  Regarding the phrase, “It is also [the case] when wh
+[416/556] ^10-43,^10-44,^10-45,^10-46  (4 blk, 714 src, 3215 payload) … 11.3s  In this regard, if there are few Dharma-preachers an
+[417/556] ^11-1  (1 blk, 872 src, 3011 payload) … 10.4s  If one asks how to accomplish a schism in the *saṅgh
+[418/556] ^11-2,^11-3  (2 blk, 1074 src, 4840 payload) … 13.1s  If the members of the Saṅgha belonging to the opposi
+[419/556] ^11-4  (1 blk, 754 src, 1992 payload) … 11.7s  There are four types of disputes (*adhikaraṇa*):
+[420/556] ^11-5,^11-6  (2 blk, 750 src, 4185 payload) … 7.1s  Regarding the suchness (*tathatā*) of entities, to a
+[421/556] ^11-7,^11-8  (2 blk, 982 src, 4224 payload) … 12.0s  “Being possessed of an offense” is the third cause o
+[422/556] ^11-9,^11-10  (2 blk, 582 src, 2521 payload) … 7.8s  Regarding the phrase “arising from the third cause i
+[423/556] ^11-11  (1 blk, 621 src, 4105 payload) … 12.6s  Now, regarding the instruction that one should pacif
+[424/556] ^11-12,^11-13,^11-14,^11-15  (4 blk, 1174 src, 4714 payload) … 14.8s  If one asks, “By what kind of assembly should they b
+[425/556] ^11-16  (1 blk, 171 src, 2893 payload) … 4.8s  Regarding the phrase "possessing a sense of shame an
+[426/556] ^11-17  (1 blk, 1115 src, 3837 payload) … 17.8s  The *Mātṛkā* states the following:
+[427/556] ^11-18,^11-19,^11-20,^11-21,^11-22,^11-23,^11-24  (7 blk, 1126 src, 2420 payload) … 14.5s  “Thoroughly certain regarding the *vinaya*” means be
+[428/556] ^11-25,^11-26,^11-27,^11-28,^11-29  (5 blk, 1154 src, 4036 payload) … 11.3s  Regarding the phrase “one who communicates”: whoever
+[429/556] ^11-30,^11-31,^11-32,^11-33,^11-34  (5 blk, 1116 src, 4636 payload) … 12.5s  It should be understood that the number [of monks] m
+[430/556] ^11-35,^11-36,^11-37,^11-38,^11-39,^11-40,^11-41  (7 blk, 1192 src, 4154 payload) … 13.8s  Regarding the statement, “When it returns, the funda
+[431/556] ^11-42,^11-43,^11-44,^11-45,^11-46,^11-47  (6 blk, 1170 src, 3833 payload) … 12.4s  Regarding the phrase "to those who possess power, na
+[432/556] ^11-48,^11-49,^11-50,^11-51  (4 blk, 795 src, 3821 payload) … 8.2s  It is a loss, not a gain. Venerable ones, do not qua
+[433/556] ^11-52,^11-53  (2 blk, 1093 src, 4043 payload) … 8.9s  Regarding the phrase “the determination of the Dharm
+[434/556] ^11-54,^11-55,^11-56,^11-57,^11-58,^11-59  (6 blk, 1163 src, 3656 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+73.9s  If that dispute is neglected, there is even the dang
+[435/556] ^11-60,^11-61,^11-62,^11-63,^11-64,^11-65,^11-66,^11-67  (8 blk, 982 src, 2977 payload) … 13.2s  The voting sticks (*śalākā*) of the Dharma are those
+[436/556] ^11-68,^11-69,^11-70,^11-71,^11-72  (5 blk, 1062 src, 3896 payload) … 11.7s  “Venerable one, your preceptor, your instructor, tho
+[437/556] ^11-73,^11-74,^11-75,^11-76  (4 blk, 1072 src, 3920 payload) … 13.3s  Regarding the statement, “One should not act contrar
+[438/556] ^11-77,^11-78  (2 blk, 1042 src, 4808 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+98.8s  Regarding the dispute for the sake of not being inst
+[439/556] ^11-79,^11-80,^11-81  (3 blk, 1117 src, 4194 payload) … 6.4s  Regarding the first three, it is said: “One grants t
+[440/556] ^11-82,^11-83,^11-84  (3 blk, 997 src, 4305 payload) … 5.9s  Regarding the first [method], "settlement by admissi
+[441/556] ^11-85,^11-86,^11-87,^11-88,^11-89  (5 blk, 1180 src, 4425 payload) … 9.4s  Regarding this, the statement "those [offenses] to b
+[442/556] ^11-90,^11-91,^11-92  (3 blk, 915 src, 4201 payload) … 14.2s  Regarding the statement, “It is appropriate to engag
+[443/556] ^11-93,^11-94,^11-95,^11-96,^11-97  (5 blk, 1164 src, 3966 payload) … 12.5s  One should show respect to a proponent who is restra
+[444/556] ^11-98,^11-99,^11-100  (3 blk, 993 src, 4107 payload) … 8.9s  Regarding the phrase “one who accuses out of ignoran
+[445/556] ^11-101,^11-102  (2 blk, 1097 src, 4750 payload) … 13.1s  If one asks, “In what circumstances is it indicated 
+[446/556] ^11-103,^11-104  (2 blk, 811 src, 3312 payload) … 12.8s  Regarding the statement, "If [the offense] is admitt
+[447/556] ^11-105,^11-106  (2 blk, 850 src, 4451 payload) … 11.0s  Regarding this, the scriptural passage from the *Kṣu
+[448/556] ^11-107  (1 blk, 664 src, 4089 payload) … 8.3s  Regarding this, the scriptural authority states: Sup
+[449/556] ^11-108  (1 blk, 528 src, 3392 payload) … 8.0s  Regarding the statement, "If one has fallen into dou
+[450/556] ^11-109,^11-110  (2 blk, 895 src, 3693 payload) … 9.5s  Verbal distortions include turbidity and so forth.
+[451/556] ^11-111,^11-112  (2 blk, 1178 src, 4756 payload) … 22.3s  The reason for this shall be explained:
+[452/556] ^11-113  (1 blk, 637 src, 2924 payload) … 8.1s  Why is it called “conducive to the search for its in
+[453/556] ^11-114  (1 blk, 974 src, 3763 payload) … 14.4s  Some maintain that this is taught as a form of *nān-
+[454/556] ^11-115  (1 blk, 906 src, 4471 payload) … 12.8s  That is incorrect because it contradicts the *Sūtra*
+[455/556] ^11-116,^11-117  (2 blk, 962 src, 4415 payload) … 10.9s  ! marker split failed; retrying 2 blocks singly
+    ^11-116 … 5.8s  Regarding the statement, “It is not intended that [t
+    ^11-117 … 5.8s  If one asks, "How is it known that he does not accep
+[456/556] ^11-118,^11-119,^11-120,^11-121  (4 blk, 1062 src, 3426 payload) … 13.8s  If one thinks, “He treats it with contempt despite k
+[457/556] ^11-122  (1 blk, 1276 src, 4057 payload) … 18.9s  Regarding the statement, “All [methods] for pacifyin
+[458/556] ^11-123,^11-124,^11-125,^11-126  (4 blk, 950 src, 2244 payload) … 14.7s  Regarding the scriptural passage: “Venerable One, co
+[459/556] ^11-127,^11-128,^11-129  (3 blk, 889 src, 3903 payload) … 15.1s  Regarding the scriptural authority here: “Is it appr
+[460/556] ^11-130  (1 blk, 1186 src, 4603 payload) … 19.8s  Furthermore, the statement, "If [the accused] has go
+[461/556] ^11-131  (1 blk, 56 src, 1156 payload) … 1.3s  This is the section concerning the formal petition r
+[462/556] ^12-1,^12-2,^12-3  (3 blk, 937 src, 2493 payload) … 14.4s  Regarding the statement, “One who has gone forth sho
+[463/556] ^12-4,^12-5  (2 blk, 923 src, 4018 payload) … 12.1s  The previous sūtra taught that one who has gone fort
+[464/556] ^12-6,^12-7  (2 blk, 1016 src, 4750 payload) … 15.9s  In order to provide specific exceptions to all those
+[465/556] ^12-8,^12-9,^12-10  (3 blk, 1063 src, 3291 payload) … 10.9s  "Lying down" means lying down on one’s side.
+[466/556] ^12-11  (1 blk, 202 src, 3308 payload) … 3.0s  In that regard, the abandonment of entering into the
+[467/556] ^12-12  (1 blk, 1242 src, 3702 payload) … 18.6s  Regarding the scriptural sources for these points, t
+[468/556] ^12-13,^12-14,^12-15,^12-16,^12-17,^12-18,^12-19  (7 blk, 983 src, 2277 payload) … 9.5s  "All should prostrate to the Buddha" means that ever
+[469/556] ^12-20,^12-21,^12-22,^12-23,^12-24  (5 blk, 966 src, 3226 payload) … 11.6s  Not knowing how to have it constructed, the Blessed 
+[470/556] ^12-25,^12-26  (2 blk, 1030 src, 3839 payload) … 10.1s  Regarding the statement, “It is permissible to const
+[471/556] ^12-27,^12-28,^12-29,^12-30  (4 blk, 1000 src, 4839 payload) … 11.6s  Regarding the instruction, “One should attend to a w
+[472/556] ^12-31,^12-32,^12-33,^12-34,^12-35  (5 blk, 1164 src, 4525 payload) … 12.4s  The meaning is that even one who has violated the su
+[473/556] ^12-36,^12-37,^12-38,^12-39,^12-40  (5 blk, 1055 src, 4444 payload) … 9.9s  Regarding the statement, “One should not covet the g
+[474/556] ^12-41,^12-42,^12-43,^12-44,^12-45,^12-46,^12-47  (7 blk, 1192 src, 4069 payload) … 10.7s  Regarding the statement, “If [a patron] is not estab
+[475/556] ^12-48,^12-49,^12-50,^12-51,^12-52,^12-53,^12-54,^12-55  (8 blk, 1063 src, 3830 payload) … 13.0s  To cause [the dog] to recognize its dwelling place, 
+[476/556] ^12-56,^12-57,^12-58,^12-59,^12-60,^12-61  (6 blk, 1190 src, 3896 payload) … 11.4s  In order for a junior to receive the transmission (*
+[477/556] ^12-62,^12-63,^12-64,^12-65,^12-66,^12-67,^12-68,^12-69,^12-70  (9 blk, 1176 src, 4320 payload) … 13.1s  In order to teach the manner in which a junior monk 
+[478/556] ^12-71,^12-72,^12-73,^12-74,^12-75,^12-76,^12-77  (7 blk, 849 src, 3140 payload) … 9.3s  In some textual traditions, the term *bar bur ’drim 
+[479/556] ^12-78,^12-79,^12-80,^12-81  (4 blk, 968 src, 3243 payload) … 14.0s  Regarding the terms *karmadāna* (assigner) and *preṣ
+[480/556] ^12-82,^12-83,^12-84,^12-85  (4 blk, 1030 src, 3824 payload) … 14.4s  Having observed that those who have gone forth are p
+[481/556] ^12-86,^12-87,^12-88,^12-89  (4 blk, 1183 src, 4261 payload) … 13.6s  Regarding the rule: “If there is permissible food, o
+[482/556] ^12-90,^12-91,^12-92,^12-93  (4 blk, 732 src, 3788 payload) … 9.0s  Regarding the questions [addressed] here:
+[483/556] ^12-94,^12-95,^12-96,^12-97,^12-98,^12-99,^12-100,^12-101  (8 blk, 1160 src, 4397 payload) … 15.7s  Regarding the statement, “It is not the case that on
+[484/556] ^12-102,^12-103,^12-104,^12-105,^12-106,^12-107,^12-108,^12-109,^12-110,^12-111  (10 blk, 773 src, 2527 payload) … 12.8s  Does one prostrate to one who is defiled?
+[485/556] ^12-112,^12-113,^12-114,^12-115,^12-116,^12-117,^12-118,^12-119,^12-120,^12-121  (10 blk, 1187 src, 3042 payload) … 7.9s  There are two types of prostration:
+[486/556] ^12-122,^12-123,^12-124,^12-125,^12-126  (5 blk, 895 src, 3280 payload) … 8.4s  Regarding the statement, “The *karmadāna* (steward) 
+[487/556] ^12-127,^12-128,^12-129,^12-130,^12-131,^12-132  (6 blk, 1051 src, 3917 payload) … 5.8s  Regarding the statement, "If the donor grants permis
+[488/556] ^12-133,^12-134,^12-135,^12-136  (4 blk, 1132 src, 3909 payload) … 6.8s  The maximum limit for the stories of monasteries (*v
+[489/556] ^12-137,^12-138  (2 blk, 562 src, 3606 payload) … 4.9s  Regarding the statement, “Because [stūpas and images
+[490/556] ^12-139,^12-140,^12-141  (3 blk, 1015 src, 4506 payload) … 5.8s  “Also for the sake of repairing a single part” means
+[491/556] ^12-142,^12-143,^12-144  (3 blk, 831 src, 4671 payload) … 4.8s  Regarding the statement, “One should not remove [the
+[492/556] ^12-145,^12-146,^12-147  (3 blk, 1096 src, 4694 payload) … 8.8s  Regarding the statement, "If half has been built for
+[493/556] ^12-148,^12-149,^12-150,^12-151,^12-152,^12-153,^12-154,^12-155,^12-156,^12-157  (10 blk, 1047 src, 4109 payload) … 8.1s  Regarding the statement, “The conclusion of that is 
+[494/556] ^12-158,^12-159,^12-160,^12-161,^12-162,^12-163,^12-164,^12-165,^12-166,^12-167  (10 blk, 1017 src, 3338 payload) … 12.7s  Regarding the statement, "The door-bolt, the ceiling
+[495/556] ^12-168,^12-169,^12-170,^12-171,^12-172,^12-173,^12-174,^12-175,^12-176,^12-177  (10 blk, 932 src, 2700 payload) … 6.8s  Regarding the phrase "a clay coating of brick powder
+[496/556] ^12-178,^12-179,^12-180,^12-181,^12-182,^12-183,^12-184,^12-185,^12-186,^12-187  (10 blk, 690 src, 3192 payload) … 4.5s  Alternatively, regarding the phrase "bricks at inter
+[497/556] ^12-188,^12-189,^12-190,^12-191,^12-192,^12-193,^12-194,^12-195,^12-196,^12-197  (10 blk, 985 src, 2808 payload) … 8.2s  “Stairways made of bricks should be constructed for 
+[498/556] ^12-198,^12-199,^12-200,^12-201,^12-202,^12-203  (6 blk, 1001 src, 3538 payload) … 9.5s  “Made of muñja grass, made of balbaja grass, made of
+[499/556] ^12-204,^12-205,^12-206,^12-207,^12-208,^12-209,^12-210,^12-211,^12-212  (9 blk, 1134 src, 3662 payload) … 9.6s  Regarding the phrase, “planks should be placed in or
+[500/556] ^12-213,^12-214,^12-215,^12-216,^12-217,^12-218  (6 blk, 973 src, 3569 payload) … 6.3s  From the *Mātṛkā*:
+[501/556] ^12-219,^12-220,^12-221,^12-222  (4 blk, 1193 src, 3644 payload) … 6.9s  Regarding the phrase “even the boring of drainage ho
+[502/556] ^12-223,^12-224,^12-225,^12-226,^12-227,^12-228,^12-229,^12-230  (8 blk, 1147 src, 4540 payload) … 8.0s  Regarding the statement, “In the entrance hall, one 
+[503/556] ^12-231,^12-232,^12-233,^12-234,^12-235,^12-236,^12-237,^12-238,^12-239,^12-240  (10 blk, 825 src, 3157 payload) … 7.1s  Regarding the statement, “The two verses beginning w
+[504/556] ^12-241,^12-242,^12-243,^12-244,^12-245,^12-246,^12-247,^12-248,^12-249  (9 blk, 1073 src, 3179 payload) … 6.9s  In the water-house, there are *nāgas* holding vases 
+[505/556] ^12-250,^12-251,^12-252,^12-253,^12-254,^12-255,^12-256,^12-257  (8 blk, 1078 src, 3760 payload) … 7.0s  The caretaker shall sweep that monastery every day. 
+[506/556] ^12-258,^12-259,^12-260,^12-261,^12-262,^12-263,^12-264  (7 blk, 949 src, 3509 payload) … 8.0s  Regarding the instruction, “On that very day, one sh
+[507/556] ^12-265,^12-266,^12-267,^12-268  (4 blk, 947 src, 3174 payload) … 6.5s  Regarding the phrase, “one should use a single cloth
+[508/556] ^12-269,^12-270,^12-271,^12-272,^12-273  (5 blk, 891 src, 4162 payload) … 7.7s  Regarding the statement, “A donor who has offered [a
+[509/556] ^12-274  (1 blk, 556 src, 2776 payload) … 3.5s  Regarding the statement, “One who is not a member of
+[510/556] ^12-275,^12-276,^12-277  (3 blk, 1111 src, 4499 payload) … 8.2s  Regarding the statement, “According to some, ‘having
+[511/556] ^12-278,^12-279,^12-280,^12-281  (4 blk, 1086 src, 3678 payload) … 6.2s  Regarding the statement, “One should not lie down si
+[512/556] ^12-282,^12-283,^12-284,^12-285,^12-286,^12-287  (6 blk, 953 src, 4561 payload) … 7.9s  Regarding the rule, “One should not sit together on 
+[513/556] ^12-288,^12-289,^12-290,^12-291,^12-292  (5 blk, 1025 src, 3775 payload) … 8.3s  Regarding the statement, “An *armōnigani* is a seat 
+[514/556] ^12-293,^12-294,^12-295,^12-296,^12-297,^12-298,^12-299,^12-300,^12-301,^12-302  (10 blk, 1143 src, 3862 payload) … 6.5s  Since it is not specified here as being exclusively 
+[515/556] ^12-303,^12-304,^12-305,^12-306,^12-307,^12-308  (6 blk, 1066 src, 4052 payload) … 8.2s  Regarding the question of how one who has been appoi
+[516/556] ^12-309,^12-310,^12-311,^12-312,^12-313  (5 blk, 952 src, 3494 payload) … 7.2s  Regarding the statement, “One must not consume acqui
+[517/556] ^12-314,^12-315,^12-316,^12-317,^12-318,^12-319,^12-320,^12-321,^12-322  (9 blk, 1159 src, 3834 payload) … 7.4s  Regarding the statement, "There is no fault in those
+[518/556] ^12-323,^12-324,^12-325,^12-326,^12-327,^12-328  (6 blk, 1158 src, 3203 payload) … 8.6s  Regarding the statement, “One should not observe sen
+[519/556] ^12-329,^12-330,^12-331,^12-332,^12-333,^12-334,^12-335  (7 blk, 1052 src, 3788 payload) … 6.6s  "At that time" refers to the time when [the object] 
+[520/556] ^12-336,^12-337,^12-338,^12-339,^12-340,^12-341,^12-342  (7 blk, 1123 src, 3521 payload) … 7.4s  The word “also” (*api*) is used to indicate that the
+[521/556] ^12-343,^12-344,^12-345,^12-346,^12-347,^12-348,^12-349,^12-350  (8 blk, 955 src, 3048 payload) … 7.0s  Regarding the phrase "its iron tripod as well," it i
+[522/556] ^12-351,^12-352,^12-353,^12-354,^12-355,^12-356  (6 blk, 1069 src, 3205 payload) … 11.2s  Regarding the statement, “One should carry a soundin
+[523/556] ^12-357,^12-358,^12-359,^12-360,^12-361,^12-362,^12-363  (7 blk, 967 src, 3548 payload) … 5.8s  Regarding the statement, "One should carry an umbrel
+[524/556] ^12-364,^12-365,^12-366,^12-367,^12-368  (5 blk, 1044 src, 3529 payload) … 7.7s  Now, the section concerning staying in other locatio
+[525/556] ^12-369,^12-370,^12-371,^12-372,^12-373,^12-374,^12-375,^12-376  (8 blk, 1102 src, 3569 payload) … 7.7s  Regarding the statement, “If one proceeds according 
+[526/556] ^12-377,^12-378,^12-379,^12-380,^12-381,^12-382,^12-383,^12-384,^12-385  (9 blk, 1015 src, 2992 payload) … 7.2s  "One should not sit where there is distraction of si
+[527/556] ^12-386,^12-387  (2 blk, 648 src, 2749 payload) … 4.9s  Regarding the statement, “One must not enter a monas
+[528/556] ^12-388,^12-389,^12-390  (3 blk, 1107 src, 4410 payload) … 6.0s  Regarding the textual sources here, from the *Kṣudra
+[529/556] ^12-391,^12-392,^12-393,^12-394,^12-395  (5 blk, 1112 src, 3871 payload) … 6.8s  Regarding the statement, “There, the Elder of the Sa
+[530/556] ^12-396,^12-397,^12-398,^12-399,^12-400  (5 blk, 1060 src, 4204 payload) … 8.2s  If one enters an empty dwelling, one should sprinkle
+[531/556] ^12-401,^12-402,^12-403,^12-404,^12-405,^12-406,^12-407,^12-408  (8 blk, 1155 src, 4646 payload) … 7.3s  Regarding the phrase “others until the fruit,” this 
+[532/556] ^12-409,^12-410,^12-411,^12-412,^12-413  (5 blk, 1124 src, 3260 payload) … 9.8s  Regarding the statement, “In order to prevent the su
+[533/556] ^12-414,^12-415,^12-416,^12-417  (4 blk, 1009 src, 4431 payload) … 8.0s  Regarding the statement, “They should go after havin
+[534/556] ^12-418,^12-419,^12-420,^12-421,^12-422  (5 blk, 1093 src, 3970 payload) … 16.5s  Regarding the statement, "It is to be not written," 
+[535/556] ^12-423,^12-424,^12-425,^12-426,^12-427  (5 blk, 1000 src, 3583 payload) … 6.7s  Here, the foundations (*vastu*) are taught by the Vi
+[536/556] ^12-428,^12-429,^12-430,^12-431,^12-432  (5 blk, 1158 src, 3945 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+84.8s  Regarding the phrase “and also for robes,” the scrip
+[537/556] ^12-433,^12-434,^12-435,^12-436,^12-437  (5 blk, 1107 src, 4410 payload) … 6.6s  Regarding the scriptural passage here: “Therefore, h
+[538/556] ^12-438,^12-439,^12-440,^12-441,^12-442,^12-443,^12-444,^12-445  (8 blk, 1179 src, 3394 payload) … 7.3s  Regarding the statement, "One should not perform har
+[539/556] ^12-446,^12-447,^12-448,^12-449  (4 blk, 1110 src, 3669 payload) … 6.4s  One should not perform crafts, nor teach others how 
+[540/556] ^12-450,^12-451,^12-452,^12-453,^12-454,^12-455  (6 blk, 1115 src, 3921 payload) … 6.2s  Regarding the instruction, “One should perform the w
+[541/556] ^12-456,^12-457,^12-458,^12-459,^12-460,^12-461,^12-462,^12-463  (8 blk, 1073 src, 4327 payload) … 6.5s  Regarding the statement, "That is to be cremated," t
+[542/556] ^12-464,^12-465,^12-466,^12-467,^12-468,^12-469  (6 blk, 1044 src, 3032 payload) … 10.5s  If one asks, "Is it for everyone?" it is therefore s
+[543/556] ^12-470,^12-471,^12-472,^12-473,^12-474  (5 blk, 1145 src, 4073 payload) … 8.8s  The phrase “of that” refers to the parasol of that [
+[544/556] ^12-475,^12-476,^12-477,^12-478,^12-479,^12-480,^12-481  (7 blk, 1176 src, 4131 payload) … 11.6s  Regarding the statement, “It is appropriate to hold 
+[545/556] ^12-482,^12-483,^12-484,^12-485,^12-486,^12-487,^12-488,^12-489,^12-490,^12-491  (10 blk, 924 src, 3696 payload) … 6.3s  It is also in accordance with the Dharma to construc
+[546/556] ^12-492,^12-493,^12-494,^12-495,^12-496,^12-497,^12-498,^12-499,^12-500,^12-501  (10 blk, 921 src, 2633 payload) … 6.0s  Regarding the phrase “it is of four kinds”:
+[547/556] ^12-502,^12-503,^12-504,^12-505,^12-506,^12-507,^12-508,^12-509,^12-510  (9 blk, 1104 src, 3415 payload) … 8.8s  Regarding the phrase “one shall not pierce”: this is
+[548/556] ^12-511,^12-512,^12-513,^12-514,^12-515,^12-516,^12-517,^12-518  (8 blk, 1039 src, 3103 payload) … 8.1s  Regarding the statement, “In order to prevent darkne
+[549/556] ^12-519,^12-520,^12-521,^12-522,^12-523,^12-524,^12-525,^12-526,^12-527,^12-528  (10 blk, 1020 src, 3397 payload) … 13.3s  Having stated, “O people, there is no fault in makin
+[550/556] ^12-529,^12-530,^12-531,^12-532,^12-533,^12-534,^12-535,^12-536  (8 blk, 841 src, 2816 payload) … 10.7s  Regarding the phrase "by means of a chariot as well,
+[551/556] ^12-537,^12-538,^12-539,^12-540  (4 blk, 1118 src, 3610 payload) … 7.1s  When the offerings are completed and the music has c
+[552/556] ^12-541  (1 blk, 73 src, 3258 payload) … 1.7s  This concludes the section on the minor rules concer
+[553/556] ^b-1,^b-2,^b-3,^b-4  (4 blk, 1030 src, 3930 payload) … 5.9s  The *Vinayamūlasūtravṛtti-svavyākhyāna*, composed by
+[554/556] ^b-5,^b-6,^b-7,^b-8  (4 blk, 1006 src, 4554 payload) … 6.4s  Through the wisdom that utterly destroys [ignorance]
+[555/556] ^b-9,^b-10,^b-11,^b-12,^b-13  (5 blk, 983 src, 3291 payload) … 12.2s  This was written in the great monastery of Śrī-Śānti
+[556/556] ^b-14,^b-15,^b-16  (3 blk, 971 src, 3581 payload) … 7.4s  Like the noble Asaṅga, who possessed excellent intel
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFW-en.md  (2438/2438 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFW-en.jsonl
+calls  556 planned for 2438 blocks; 2438 blocks translated
+note   7 batch(es) fell back to one-block calls: ^2-110,^2-111,^2-112; ^2-459,^2-460,^2-461; ^4-25,^4-26; ^4-198,^4-199,^4-200; ^5-157,^5-158 …
+note   546 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→3, ^1-2: 1→4, ^1-5: 1→13, ^1-10: 1→5, ^1-11: 1→3, ^1-12: 1→3, ^1-22: 1→4, ^1-24: 1→5, ^1-26: 1→7, ^1-27: 1→2 …
+
+===== 2026-12-21T01:52:23 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFW.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0… 5.1s  The Auto-Commentary on the Exposition of the Vinayas
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFW-en.md  (16 heading(s) translated this run)

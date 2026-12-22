@@ -1,0 +1,86 @@
+
+===== 2026-12-21T09:48:36 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE5.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 74 total, 0 already in ledger, 74 to do
+batching   : 61 calls for 74 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/61] ^I-1  (1 blk, 141 src, 1095 payload) … 3.1s  In the language of India: *Buddhānusmṛti-ṭīkā*. In t
+[2/61] ^1-1,^1-2  (2 blk, 297 src, 1986 payload) … 2.5s  Regarding the teaching on the recollection of the Bu
+[3/61] ^1-3  (1 blk, 735 src, 2983 payload) … 4.3s  First, how does the first [part] express deep faith 
+[4/61] ^1-4  (1 blk, 229 src, 3462 payload) … 2.9s  The words “Tathāgata, Arhat, Samyaksambuddha” indica
+[5/61] ^1-5  (1 blk, 181 src, 3620 payload) … 2.5s  The perfection of being an expounder is that whereby
+[6/61] ^1-6  (1 blk, 241 src, 2296 payload) … 2.5s  Actual realization consists of the perfection of aba
+[7/61] ^1-7  (1 blk, 451 src, 3117 payload) … 3.4s  By the perfection of gnosis, because he has fully an
+[8/61] ^1-8,^1-9  (2 blk, 768 src, 4081 payload) … 4.2s  By the expression "endowed with knowledge and conduc
+[9/61] ^1-10  (1 blk, 918 src, 3901 payload) … 4.7s  Alternatively, by the word "knowledge" in this conte
+[10/61] ^1-11,^1-12,^1-13,^1-14  (4 blk, 966 src, 4487 payload) … 4.7s  That which is to be practiced prior to those knowled
+[11/61] ^1-15  (1 blk, 409 src, 3092 payload) … 8.4s  In that way, completely purified concentration actua
+[12/61] ^1-16  (1 blk, 711 src, 3895 payload) … 4.2s  By the term "Sugata" (Well-Gone One), he indicates t
+[13/61] ^1-17  (1 blk, 361 src, 3057 payload) … 3.5s  In this way, the activity of the Teacher itself—of t
+[14/61] ^1-18  (1 blk, 579 src, 4151 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+72.7s  Therein, by the term "knower of the world," he obser
+[15/61] ^1-19,^1-20  (2 blk, 981 src, 4546 payload) … 7.5s  By the expression "charioteer who subdues beings," i
+[16/61] ^1-21  (1 blk, 397 src, 3823 payload) … 22.7s  He also establishes them in wealth, higher rebirths,
+[17/61] ^1-22  (1 blk, 446 src, 2791 payload) … 4.3s  By the phrase "teacher of gods and humans," it indic
+[18/61] ^1-23,^1-24  (2 blk, 747 src, 4367 payload) … 4.0s  If one asks, "After having fully expressed all the n
+[19/61] ^2-1  (1 blk, 545 src, 3312 payload) … 4.8s  In this teaching on the recollection of the Buddha b
+[20/61] ^2-2  (1 blk, 1719 src, 5132 payload) … long block, 2 parts … 10.1s  In this regard, the two phrases "that Tathāgata is t
+[21/61] ^2-3,^2-4  (2 blk, 507 src, 1771 payload) … 3.5s  By means of these six phrases—"adorned with patience
+[22/61] ^2-5  (1 blk, 352 src, 2715 payload) … 3.8s  In that regard, by "adorned with patience," the perf
+[23/61] ^2-6  (1 blk, 1112 src, 4351 payload) … 5.1s  By "the foundation of treasures of merit," the perfe
+[24/61] ^2-7  (1 blk, 350 src, 3910 payload) … 3.3s  By the two statements "adorned with the minor marks"
+[25/61] ^2-8  (1 blk, 183 src, 2156 payload) … 2.6s  By the statement "fitting and harmonious in sphere o
+[26/61] ^2-9  (1 blk, 367 src, 2815 payload) … 4.0s  By the statement "never disagreeable to behold," the
+[27/61] ^2-10  (1 blk, 459 src, 3788 payload) … 4.4s  By the three phrases "delighting those who are devot
+[28/61] ^2-11  (1 blk, 134 src, 3684 payload) … 3.8s  Thus, some, upon giving rise to the thought, "What i
+[29/61] ^2-12  (1 blk, 303 src, 3745 payload) … 3.3s  Some, having heard of his great qualities, generate 
+[30/61] ^2-13  (1 blk, 139 src, 3458 payload) … 3.1s  The intention to overpower is also twofold: the inte
+[31/61] ^2-14  (1 blk, 430 src, 2977 payload) … 3.3s  The intention to overpower through physical strength
+[32/61] ^2-15  (1 blk, 1112 src, 4274 payload) … 5.2s  These four phrases—"the teacher of all sentient bein
+[33/61] ^2-16  (1 blk, 119 src, 1189 payload) … 2.6s  The distinctions in the states of that action are tw
+[34/61] ^2-17  (1 blk, 141 src, 1552 payload) … 3.4s  The distinction of the state of having engaged is al
+[35/61] ^2-18  (1 blk, 343 src, 2155 payload) … 5.0s  In that regard, in reference to those belonging to t
+[36/61] ^2-19  (1 blk, 254 src, 2911 payload) … 3.9s  In reference to those belonging to the lineage of th
+[37/61] ^2-20  (1 blk, 327 src, 3275 payload) … 3.8s  Because the distinction of the state of engaging is 
+[38/61] ^2-21  (1 blk, 693 src, 4043 payload) … 4.9s  These six phrases—"immeasurable wisdom," "inconceiva
+[39/61] ^2-22  (1 blk, 260 src, 3737 payload) … 5.8s  Because its objects are immeasurable, wisdom is imme
+[40/61] ^2-23  (1 blk, 169 src, 3561 payload) … 5.5s  As for the activity of speech, the distinctive excel
+[41/61] ^2-24  (1 blk, 169 src, 2413 payload) … 4.4s  That which is based on words should be understood fr
+[42/61] ^2-25  (1 blk, 355 src, 3078 payload) … 3.4s  That which is based on meaning should be understood 
+[43/61] ^2-26  (1 blk, 378 src, 3264 payload) … 3.4s  Because all such faults as speaking with verbal defe
+[44/61] ^2-27  (1 blk, 374 src, 3708 payload) … 3.3s  These two phrases, "a physical form that one can nev
+[45/61] ^2-28  (1 blk, 236 src, 3241 payload) … 5.0s  The particularity of his essential nature should be 
+[46/61] ^2-29  (1 blk, 983 src, 4598 payload) … 5.6s  These three phrases—"unstained by desires," "complet
+[47/61] ^2-30  (1 blk, 809 src, 4321 payload) … 5.1s  These three phrases—"thoroughly liberated from the a
+[48/61] ^2-31  (1 blk, 450 src, 3478 payload) … 5.3s  These four phrases—"having completely severed the kn
+[49/61] ^2-32  (1 blk, 93 src, 2318 payload) … 3.2s  As for those concerning objects one has not encounte
+[50/61] ^2-33  (1 blk, 363 src, 2891 payload) … 3.2s  As for those concerning objects one has encountered,
+[51/61] ^2-34  (1 blk, 382 src, 3861 payload) … 4.1s  These four phrases—"having fully perfected wisdom," 
+[52/61] ^2-35  (1 blk, 136 src, 3340 payload) … 2.6s  Therein, as for "knowing all aspects," because his w
+[53/61] ^2-36  (1 blk, 278 src, 3544 payload) … 3.4s  As for "knowing without differentiation," because th
+[54/61] ^2-37  (1 blk, 323 src, 3329 payload) … 3.1s  As for "non-abiding knowledge," because he does not 
+[55/61] ^2-38  (1 blk, 354 src, 3264 payload) … 3.5s  As for "abiding on the level of beholding all sentie
+[56/61] ^2-39  (1 blk, 303 src, 3724 payload) … 3.4s  Thus it is stated in scripture: "That Bhagavān, thro
+[57/61] ^2-40  (1 blk, 430 src, 3878 payload) … 2.9s  The nirmāṇakāya as well is indeed connected with act
+[58/61] ^2-41  (1 blk, 319 src, 3165 payload) … 4.0s  Because that dharmakāya is the basis of both, it is 
+[59/61] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6  (6 blk, 545 src, 4372 payload) … 4.9s  Here are the summary verses:
+[60/61] ^b-1  (1 blk, 94 src, 1935 payload) … 3.6s  The *Noble Commentary on the Recollection of the Bud
+[61/61] ^b-2  (1 blk, 113 src, 1890 payload) … 6.2s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE5-en.md  (74/74 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE5-en.jsonl
+calls  61 planned for 74 blocks; 74 blocks translated
+
+===== 2026-12-21T09:54:17 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE5.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 63 total, 0 already in ledger, 63 to do
+batching   : 4 call(s) for 63 heading(s)
+[1/4] 20 heading(s) ^0… 4.1s  Extensive Commentary on the Recollection of the Budd
+[2/4] 20 heading(s) ^2-2-2-0… 3.5s  The Perfection of the Cause of Distinct Categorizati
+[3/4] 20 heading(s) ^2-5-2-1-1-0… 3.7s  Relying on the Letter
+[4/4] 3 heading(s) ^b-0… 2.5s  Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE5-en.md  (63 heading(s) translated this run)

@@ -1,0 +1,31 @@
+
+===== 2026-12-21T06:42:00 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE7.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 9 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1  (1 blk, 88 src, 1057 payload) … 3.7s  An Explanation of the *Ārya-Ṣaṇmukhī-dhāraṇī*
+[2/9] ^1-1  (1 blk, 271 src, 1593 payload) … 2.4s  It appears that this dhāraṇī was taught by way of si
+[3/9] ^2-1  (1 blk, 256 src, 2275 payload) … 4.1s  Furthermore, there is another enumeration: it is tau
+[4/9] ^3-1  (1 blk, 916 src, 3714 payload) … 8.7s  There is another enumeration of these points:
+[5/9] ^4-1  (1 blk, 323 src, 3637 payload) … 5.6s  Alternatively, in another enumeration, the complete 
+[6/9] ^5-1  (1 blk, 997 src, 2987 payload) … 11.8s  It is the fruit of the pure application of unsurpass
+[7/9] ^6-1  (1 blk, 163 src, 3739 payload) … 3.6s  In order to attain such qualities, a bodhisattva sho
+[8/9] ^7-1  (1 blk, 747 src, 2224 payload) … 5.1s  In that way, one should understand that there are si
+[9/9] ^b-1  (1 blk, 89 src, 3343 payload) … 3.1s  The Detailed Explanation of the *Ārya-Ṣaṇmukhī-dhāra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE7-en.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE7-en.jsonl
+calls  9 planned for 9 blocks; 9 blocks translated
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→7, ^3-1: 1→13, ^4-1: 1→5, ^5-1: 1→7, ^7-1: 1→3, ^b-1: 1→2
+
+===== 2026-12-21T06:42:49 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE7.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 7.7s  The Detailed Explanation of the *Ārya-Ṣaṇmukhī-dhāra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE7-en.md  (11 heading(s) translated this run)

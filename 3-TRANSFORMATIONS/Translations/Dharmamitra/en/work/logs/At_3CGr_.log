@@ -1,0 +1,60 @@
+
+===== 2026-12-20T13:10:56 blocks
+source     : 1-SOURCES/Commentaries/At_3CGr_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 117 total, 0 already in ledger, 117 to do
+batching   : 36 calls for 117 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1  (1 blk, 48 src, 989 payload) … 7.6s  Homage to the Perfection of Wisdom.
+[2/36] ^II-1,^II-2,^II-3,^II-4,^II-5,^II-6  (6 blk, 704 src, 2107 payload) … 10.3s  If all the meanings of the second turning of the Whe
+[3/36] ^1-1,^1-2  (2 blk, 166 src, 2517 payload) … 21.3s  Regarding this, masters such as Ācārya Dignāga have 
+[4/36] ^1-3,^1-4  (2 blk, 133 src, 2250 payload) … 33.9s  The distinction between these two is as follows:
+[5/36] ^1-5,^1-6  (2 blk, 153 src, 2134 payload) … 12.7s  There are two types of introductory setting (nidāna)
+[6/36] ^1-7  (1 blk, 26 src, 1899 payload) … 6.7s  There are four common [factors]:
+[7/36] ^1-8  (1 blk, 11 src, 1780 payload) … 3.7s  The Teacher and...
+[8/36] ^1-9  (1 blk, 7 src, 1621 payload) … 3.3s  Abode and
+[9/36] ^1-10  (1 blk, 10 src, 1393 payload) … 3.8s  It revolves.
+[10/36] ^1-11  (1 blk, 41 src, 1378 payload) … 6.9s  The specific introductory narrative has two parts: t
+[11/36] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (10 blk, 866 src, 2496 payload) … 29.1s  The retinue enters into meditative absorption (*samā
+[12/36] ^2-1  (1 blk, 148 src, 1791 payload) … 4.5s  Here, Vimalamitra refutes that [position] and, in or
+[13/36] ^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (6 blk, 645 src, 2750 payload) … 32.1s  Regarding that, "incapability" refers to the inabili
+[14/36] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (6 blk, 1155 src, 2862 payload) … 32.9s  Even if that second fault were granted the capacity 
+[15/36] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 805 src, 3490 payload) … 22.1s  If one asks: “What is the sūtra in which the composi
+[16/36] ^3-8,^3-9,^3-10,^3-11,^3-12  (5 blk, 487 src, 2442 payload) … 18.9s  Regarding that, the inquiry begins with the words “T
+[17/36] ^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (8 blk, 1019 src, 3318 payload) … 20.5s  The response consists of eleven [sections], as the f
+[18/36] ^3-21,^3-22  (2 blk, 465 src, 3018 payload) … 23.2s  Regarding that, first, the explanation of the indivi
+[19/36] ^3-23,^3-24,^3-25  (3 blk, 675 src, 3633 payload) … 17.9s  Regarding the ten responses intended for those of du
+[20/36] ^3-26,^3-27,^3-28,^3-29,^3-30,^3-31,^3-32  (7 blk, 798 src, 4031 payload) … 11.2s  Regarding that, it is taught by the statement: "In t
+[21/36] ^3-33,^3-34  (2 blk, 535 src, 2794 payload) … 7.4s  In this way, once the path of accumulation (*saṃbhār
+[22/36] ^3-35,^3-36,^3-37,^3-38  (4 blk, 323 src, 3397 payload) … 10.6s  Having thus explained the two types of focal objects
+[23/36] ^3-39,^3-40  (2 blk, 225 src, 2246 payload) … 22.5s  Regarding the statement, “one should repeatedly and 
+[24/36] ^3-41,^3-42  (2 blk, 220 src, 2582 payload) … 5.1s  If one asks: by what aspect (*ākāra*) does one engag
+[25/36] ^3-43  (1 blk, 23 src, 1917 payload) … 3.2s  Regarding that, the first is clear.
+[26/36] ^3-44,^3-45,^3-46,^3-47,^3-48,^3-49,^3-50  (7 blk, 941 src, 2993 payload) … 20.4s  Regarding the determination of the number: here, the
+[27/36] ^3-51,^3-52,^3-53,^3-54  (4 blk, 448 src, 2343 payload) … 22.1s  Regarding the certainty of the sequence: in all the 
+[28/36] ^3-55,^3-56,^3-57,^3-58  (4 blk, 640 src, 2855 payload) … 22.7s  Now, in order to demonstrate what kind of appearance
+[29/36] ^3-59  (1 blk, 121 src, 2262 payload) … 21.5s  Thus, once the path of seeing has arisen, the path o
+[30/36] ^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66  (7 blk, 839 src, 3342 payload) … 45.8s  Immediately following that, the vajra-like meditativ
+[31/36] ^3-67  (1 blk, 235 src, 2378 payload) … 3.8s  Having thus taught the nature of abandonment, in ord
+[32/36] ^3-68  (1 blk, 256 src, 2676 payload) … 11.9s  In this context, the term "unsurpassed" refers to th
+[33/36] ^3-69,^3-70  (2 blk, 376 src, 3453 payload) … 26.9s  By the statement, “He has attained manifest, complet
+[34/36] ^3-71,^3-72  (2 blk, 419 src, 3634 payload) … 17.0s  Now, for those of sharp faculties, the meaning of th
+[35/36] ^a-1,^a-2,^a-3  (3 blk, 367 src, 3544 payload) … 9.9s  The bhikṣu Lekpai Sherab (Kalyāṇaprajña),
+[36/36] ^a-4  (1 blk, 115 src, 2327 payload) … 6.2s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGr_-en.md  (117/117 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGr_-en.jsonl
+calls  36 planned for 117 blocks; 117 blocks translated
+note   10 block(s) where the translation's line count differs from the source's (id: source→output): ^1-3: 1→3, ^1-4: 1→4, ^1-5: 1→2, ^1-7: 1→2, ^3-21: 1→3, ^3-23: 1→5, ^3-25: 1→5, ^3-42: 1→4, ^3-55: 1→2, ^3-67: 1→3
+
+===== 2026-12-20T13:20:36 --headings
+source     : 1-SOURCES/Commentaries/At_3CGr_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 41 total, 0 already in ledger, 41 to do
+batching   : 3 call(s) for 41 heading(s)
+[1/3] 20 heading(s) ^0… 19.4s  The Commentary on the Heart of Wisdom (*Prajñāpārami
+[2/3] 20 heading(s) ^3-2-0… 15.3s  Answer:
+[3/3] 1 heading(s) ^a-2-0… 3.9s  Translator's Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGr_-en.md  (41 heading(s) translated this run)

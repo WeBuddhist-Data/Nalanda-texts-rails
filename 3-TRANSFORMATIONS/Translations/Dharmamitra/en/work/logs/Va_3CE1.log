@@ -1,0 +1,32 @@
+
+===== 2026-12-21T06:21:13 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE1.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 10 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 148 src, 1116 payload) … 2.6s  In the language of India:
+[2/10] ^1-1  (1 blk, 271 src, 1741 payload) … 3.5s  It appears that this dhāraṇī was taught based upon s
+[3/10] ^2-1  (1 blk, 258 src, 2461 payload) … 2.1s  Furthermore, there is another enumeration: [it is ta
+[4/10] ^3-1  (1 blk, 905 src, 3866 payload) … 10.8s  There is another enumeration [of the causes]: there 
+[5/10] ^4-1  (1 blk, 405 src, 3774 payload) … 3.5s  Alternatively, another enumeration explains the comp
+[6/10] ^5-1  (1 blk, 87 src, 2256 payload) … 2.4s  Purity of application consists in applying oneself t
+[7/10] ^6-1  (1 blk, 1062 src, 3505 payload) … 7.2s  The fruit of the complete purity of application is l
+[8/10] ^7-1  (1 blk, 159 src, 1243 payload) … 4.3s  In order to attain such qualities, a bodhisattva sho
+[9/10] ^8-1  (1 blk, 771 src, 2243 payload) … 4.7s  Thus, one should understand the six benefits of havi
+[10/10] ^b-1  (1 blk, 87 src, 3333 payload) … 3.5s  The Detailed Explanation of the *Ārya-Ṣaṇmukhī-dhāra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE1-en.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE1-en.jsonl
+calls  10 planned for 10 blocks; 10 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^3-1: 1→10, ^4-1: 1→6, ^6-1: 1→7, ^8-1: 1→3, ^b-1: 1→2
+
+===== 2026-12-21T06:21:57 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE1.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 3.5s  The Detailed Explanation of the *Ārya-Ṣaṇmukhī-dhāra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE1-en.md  (12 heading(s) translated this run)

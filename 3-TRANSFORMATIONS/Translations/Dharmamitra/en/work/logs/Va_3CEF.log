@@ -1,0 +1,160 @@
+
+===== 2026-12-21T08:40:26 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 413 total, 0 already in ledger, 413 to do
+batching   : 128 calls for 413 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/128] ^I-1  (1 blk, 148 src, 1098 payload) … 1.9s  In the language of India: *Madhyāntavibhāgaṭīkā*.
+[2/128] ^I-2  (1 blk, 121 src, 1642 payload) … 4.4s  To the one who composed this treatise,
+[3/128] ^I-3,^I-4,^I-5  (3 blk, 383 src, 2509 payload) … 3.7s  First of all, the body of the treatise is establishe
+[4/128] ^1-1,^1-2  (2 blk, 237 src, 2587 payload) … 2.4s  Regarding that, beginning from the definition:
+[5/128] ^1-3,^1-4  (2 blk, 563 src, 3093 payload) … 5.3s  The two are devoid of the entities of the apprehende
+[6/128] ^1-5  (1 blk, 730 src, 3591 payload) … 6.2s  “Not empty” refers to emptiness (*śūnyatā*) and unre
+[7/128] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1078 src, 4432 payload) … 8.4s  Having thus explained the characteristics of existen
+[8/128] ^1-11,^1-12,^1-13  (3 blk, 484 src, 4086 payload) … 7.0s  Having thus shown the specific characteristic (*sval
+[9/128] ^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (7 blk, 732 src, 3459 payload) … 4.8s  Now, the characteristic of the method for entering i
+[10/128] ^1-21,^1-22,^1-23  (3 blk, 214 src, 2266 payload) … 4.7s  Now, the defining characteristics of the classificat
+[11/128] ^1-24,^1-25,^1-26  (3 blk, 215 src, 2206 payload) … 2.7s  The definition of the enumerations is also taught:
+[12/128] ^1-27,^1-28,^1-29  (3 blk, 471 src, 2490 payload) … 7.0s  The characteristics of engagement are also taught:
+[13/128] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (7 blk, 1143 src, 3737 payload) … 8.2s  It also demonstrates the characteristics of thorough
+[14/128] ^1-37,^1-38,^1-39  (3 blk, 979 src, 4517 payload) … 10.4s  The three types are: the affliction of the mental de
+[15/128] ^1-40  (1 blk, 315 src, 3126 payload) … 6.5s  The summary of the meaning of unreal conceptualizati
+[16/128] ^1-41,^1-42,^1-43  (3 blk, 225 src, 3554 payload) … 2.3s  Having thus explained unreal imagination (*abhūtapar
+[17/128] ^1-44,^1-45,^1-46,^1-47  (4 blk, 865 src, 2832 payload) … 13.4s  If one asks, “How should the defining characteristic
+[18/128] ^1-48,^1-49  (2 blk, 154 src, 3920 payload) … 3.5s  How should the enumerations be understood?
+[19/128] ^1-50,^1-51,^1-52  (3 blk, 623 src, 4120 payload) … 6.9s  If one asks how the meaning of the synonyms is to be
+[20/128] ^1-53,^1-54,^1-55,^1-56,^1-57  (5 blk, 1127 src, 4199 payload) … 9.2s  If one asks how the classifications of emptiness (*ś
+[21/128] ^1-58,^1-59,^1-60,^1-61  (4 blk, 891 src, 3905 payload) … 7.0s  The eater, the food, and its body,
+[22/128] ^1-62,^1-63,^1-64,^1-65,^1-66  (5 blk, 1068 src, 4432 payload) … 7.9s  That which the bodhisattva accomplishes is also empt
+[23/128] ^1-67  (1 blk, 463 src, 2454 payload) … 7.4s  Thus it is said.
+[24/128] ^1-68,^1-69,^1-70,^1-71,^1-72,^1-73  (6 blk, 790 src, 3798 payload) … 8.1s  If one asks, “How is the practice to be understood?”
+[25/128] ^1-74  (1 blk, 677 src, 2709 payload) … 5.0s  Furthermore, the summary of the meaning of emptiness
+[26/128] ^2-1  (1 blk, 24 src, 3540 payload) … 1.6s  With reference to the obscurations:
+[27/128] ^2-2,^2-3  (2 blk, 687 src, 4527 payload) … 7.4s  Pervasive, partial, excessive,
+[28/128] ^2-4,^2-5  (2 blk, 121 src, 3346 payload) … 7.1s  ! marker split failed; retrying 2 blocks singly
+    ^2-4 … 1.2s  Furthermore:
+    ^2-5 … 1.7s  The nine fetters are the afflictive obscurations.
+[29/128] ^2-6,^2-7,^2-8  (3 blk, 272 src, 3504 payload) … 4.4s  If one asks what these obscure and in relation to wh
+[30/128] ^2-9,^2-10,^2-11  (3 blk, 1187 src, 3279 payload) … 9.1s  The remaining [fetters] are obscurations to the visi
+[31/128] ^2-12  (1 blk, 81 src, 1147 payload) … 2.7s  "Other [obscurations] regarding the ten, such as vir
+[32/128] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (7 blk, 675 src, 2269 payload) … 7.0s  What are those obscurations?
+[33/128] ^2-20,^2-21,^2-22  (3 blk, 163 src, 2274 payload) … 2.5s  What are the virtuous and so forth?
+[34/128] ^2-23,^2-24,^2-25,^2-26,^2-27  (5 blk, 1055 src, 2897 payload) … 7.9s  If one asks, "Regarding these [categories] such as v
+[35/128] ^2-28,^2-29  (2 blk, 653 src, 4436 payload) … 5.6s  The three obscurations to dedication (*pariṇāmanā*) 
+[36/128] ^2-30  (1 blk, 911 src, 3914 payload) … 11.7s  This obscuration should be understood according to t
+[37/128] ^2-31,^2-32,^2-33  (3 blk, 1079 src, 4897 payload) … 8.4s  Likewise, the obscuration to arising is an obscurati
+[38/128] ^2-34  (1 blk, 962 src, 2709 payload) … 10.5s  The sequence of virtue and so forth is as follows:
+[39/128] ^2-35  (1 blk, 54 src, 3560 payload) … 4.7s  Regarding the directions, the perfections, and the s
+[40/128] ^2-36,^2-37,^2-38  (3 blk, 827 src, 2308 payload) … 7.4s  The obscurations to the factors of enlightenment (*b
+[41/128] ^2-39,^2-40,^2-41,^2-42  (4 blk, 554 src, 4250 payload) … 6.9s  The obscurations to the *pāramitās* are as follows:
+[42/128] ^2-43  (1 blk, 925 src, 3336 payload) … 7.2s  The result of the perfection of patience is the non-
+[43/128] ^2-44,^2-45,^2-46,^2-47,^2-48  (5 blk, 609 src, 4418 payload) … 10.6s  Regarding the stages (*bhūmi*) as well, in their res
+[44/128] ^2-49,^2-50  (2 blk, 1040 src, 3571 payload) … 7.3s  It is as follows:
+[45/128] ^2-51,^2-52,^2-53,^2-54,^2-55  (5 blk, 607 src, 3026 payload) … 7.7s  On the eighth [ground], one realizes the meaning of 
+[46/128] ^2-56,^2-57  (2 blk, 190 src, 2237 payload) … 4.3s  The obscuration of afflictions (*kleśāvaraṇa*)
+[47/128] ^2-58  (1 blk, 790 src, 2599 payload) … 7.2s  This is a summary of the meaning of the obscurations
+[48/128] ^3-1,^3-2,^3-3,^3-4  (4 blk, 917 src, 4489 payload) … 15.9s  With reference to reality (*tattva*), it is said:
+[49/128] ^3-5,^3-6,^3-7,^3-8  (4 blk, 703 src, 4300 payload) … 6.8s  In that regard, the fundamental reality (*mūlatattva
+[50/128] ^3-9,^3-10,^3-11  (3 blk, 721 src, 3472 payload) … 12.2s  What is the reality of characteristics (*lakṣaṇatatt
+[51/128] ^3-12,^3-13,^3-14,^3-15,^3-16,^3-17,^3-18  (7 blk, 867 src, 4117 payload) … 9.2s  Non-erroneous reality (*aviparītatattva*) is the ant
+[52/128] ^3-19,^3-20,^3-21  (3 blk, 719 src, 3134 payload) … 8.2s  The imputed characteristic (*parikalpita-lakṣaṇa*) d
+[53/128] ^3-22  (1 blk, 546 src, 3683 payload) … 10.8s  Regarding the three aspects of the fundamental reali
+[54/128] ^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30,^3-31  (9 blk, 1113 src, 4865 payload) … 9.2s  The reality of the fruit and the cause is, within th
+[55/128] ^3-32,^3-33  (2 blk, 359 src, 2788 payload) … 6.4s  Through thorough knowledge, abandonment,
+[56/128] ^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41,^3-42,^3-43  (10 blk, 1077 src, 3627 payload) … 15.5s  Gross and subtle reality are the conventional and ul
+[57/128] ^3-44,^3-45,^3-46  (3 blk, 569 src, 2816 payload) … 7.7s  How is the cognition of renown established in relati
+[58/128] ^3-47,^3-48,^3-49  (3 blk, 357 src, 3191 payload) … 7.8s  The reality of the domain of complete purity is twof
+[59/128] ^3-50,^3-51,^3-52  (3 blk, 386 src, 2718 payload) … 6.7s  How should the reality of inclusion (*saṃgraha-tattv
+[60/128] ^3-53,^3-54,^3-55,^3-56,^3-57  (5 blk, 790 src, 3313 payload) … 7.6s  How should the reality of differentiation (*prabheda
+[61/128] ^3-58,^3-59,^3-60,^3-61,^3-62,^3-63  (6 blk, 877 src, 3072 payload) … 9.0s  The ten aspects of the reality of the learned
+[62/128] ^3-64,^3-65,^3-66,^3-67,^3-68  (5 blk, 1122 src, 3958 payload) … 10.7s  Thus it is said. Form and so forth are of three type
+[63/128] ^3-69,^3-70,^3-71,^3-72,^3-73  (5 blk, 579 src, 3293 payload) … 8.4s  What else is it? It is the *dhātus* (elements).
+[64/128] ^3-74,^3-75  (2 blk, 858 src, 3112 payload) … 7.0s  The meaning of dependent origination (*pratītyasamut
+[65/128] ^3-76,^3-77,^3-78,^3-79  (4 blk, 1065 src, 4878 payload) … 10.5s  The possible and the impossible should be understood
+[66/128] ^3-80,^3-81,^3-82,^3-83,^3-84  (5 blk, 1162 src, 3159 payload) … 11.2s  From "for the sake of grasping" up to "the two purit
+[67/128] ^3-85,^3-86,^3-87,^3-88,^3-89  (5 blk, 695 src, 3498 payload) … 11.1s  Its cause is practice.
+[68/128] ^3-90,^3-91  (2 blk, 761 src, 3512 payload) … 10.1s  Conditioned and unconditioned.
+[69/128] ^3-92,^3-93  (2 blk, 962 src, 4663 payload) … 6.0s  To summarize the meaning of reality (*tattva*), in b
+[70/128] ^4-1  (1 blk, 90 src, 3700 payload) … 2.3s  The cultivation of the remedies is the cultivation o
+[71/128] ^4-2,^4-3  (2 blk, 815 src, 2645 payload) … 7.7s  Because of dysfunctional tendencies (*dauṣṭhulya*), 
+[72/128] ^4-4,^4-5,^4-6  (3 blk, 429 src, 4072 payload) … 5.8s  Following that is the cultivation of the right aband
+[73/128] ^4-7,^4-8,^4-9  (3 blk, 511 src, 3058 payload) … 5.9s  Abiding therein, there is pliancy (*karmanya-tā*),
+[74/128] ^4-10,^4-11,^4-12  (3 blk, 325 src, 3079 payload) … 3.9s  What are those five faults?
+[75/128] ^4-13,^4-14,^4-15,^4-16,^4-17,^4-18  (6 blk, 1035 src, 3309 payload) … 10.5s  How are the eight formative factors of abandonment (
+[76/128] ^4-19,^4-20,^4-21  (3 blk, 560 src, 3430 payload) … 6.3s  Following the bases of miraculous power (*ṛddhipāda*
+[77/128] ^4-22  (1 blk, 490 src, 3116 payload) … 3.5s  When those very qualities, such as faith and the res
+[78/128] ^4-23,^4-24,^4-25  (3 blk, 359 src, 3833 payload) … 4.9s  Once the factors conducive to liberation (*mokṣabhāg
+[79/128] ^4-26,^4-27,^4-28  (3 blk, 538 src, 2984 payload) … 6.8s  Following the powers (*bala*) are the branches of en
+[80/128] ^4-29,^4-30,^4-31  (3 blk, 334 src, 3190 payload) … 3.7s  Why are the factors of the absence of affliction (*s
+[81/128] ^4-32,^4-33,^4-34,^4-35,^4-36  (5 blk, 945 src, 3198 payload) … 7.5s  Following the branches of enlightenment (*bodhyaṅga*
+[82/128] ^4-37  (1 blk, 697 src, 3883 payload) … 5.6s  The branches that serve as antidotes to the discorda
+[83/128] ^4-38,^4-39,^4-40  (3 blk, 423 src, 4163 payload) … 4.9s  In brief, the cultivation of the remedies should be 
+[84/128] ^4-41  (1 blk, 675 src, 3031 payload) … 5.6s  For the Bodhisattvas, however, it is superior by way
+[85/128] ^5-1  (1 blk, 17 src, 3559 payload) … 1.7s  What is its basis?
+[86/128] ^5-2,^5-3,^5-4  (3 blk, 1080 src, 4922 payload) … 9.9s  The causal state, the state of entry,
+[87/128] ^5-5,^5-6,^5-7  (3 blk, 320 src, 4153 payload) … 4.3s  ! marker split failed; retrying 3 blocks singly
+    ^5-5 … 1.5s  To summarize all these many types of locations:
+    ^5-6 … 1.2s  This is how it should be understood:
+    ^5-7 … 5.7s  In that regard, the impure state begins from the cau
+[88/128] ^5-8,^5-9  (2 blk, 216 src, 2472 payload) … 1.8s  From this, as is appropriate,
+[89/128] ^6-1  (1 blk, 22 src, 2245 payload) … 2.1s  What is the attainment of the fruit?
+[90/128] ^6-2,^6-3  (2 blk, 600 src, 2649 payload) … 4.7s  The description of becoming a vessel and ripening,
+[91/128] ^6-4,^6-5,^6-6,^6-7  (4 blk, 1170 src, 4152 payload) … 10.1s  The subsequent, the initial,
+[92/128] ^6-8  (1 blk, 418 src, 4058 payload) … 7.0s  Regarding that, the summary of the cultivation of th
+[93/128] ^6-9  (1 blk, 263 src, 2953 payload) … 3.8s  The summary of the meanings of these states consists
+[94/128] ^6-10  (1 blk, 533 src, 3624 payload) … 5.4s  The summary of the meaning of the results consists o
+[95/128] ^7-1,^7-2,^7-3  (3 blk, 312 src, 3896 payload) … 6.1s  Now, since the unsurpassed vehicle (*anuttarayāna*) 
+[96/128] ^7-4,^7-5,^7-6  (3 blk, 438 src, 2639 payload) … 4.4s  In that regard, the unsurpassed practice itself shou
+[97/128] ^7-7,^7-8,^7-9  (3 blk, 219 src, 2653 payload) … 3.1s  In that regard:
+[98/128] ^7-10  (1 blk, 1353 src, 3119 payload) … 10.8s  These twelve aspects are the sublime: namely, the su
+[99/128] ^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17  (7 blk, 632 src, 1892 payload) … 10.2s  Therefore, in terms of the ultimate meaning (*paramā
+[100/128] ^7-18  (1 blk, 1007 src, 2875 payload) … 12.3s  These are their respective functions in sequence:
+[101/128] ^7-19,^7-20,^7-21,^7-22,^7-23,^7-24,^7-25,^7-26,^7-27,^7-28  (10 blk, 1004 src, 2266 payload) … 13.8s  What is the accomplishment of mental engagement (*ma
+[102/128] ^7-29,^7-30,^7-31,^7-32,^7-33  (5 blk, 691 src, 2701 payload) … 6.9s  Writing the Mahāyāna scriptures,
+[103/128] ^7-34,^7-35,^7-36,^7-37,^7-38  (5 blk, 702 src, 3230 payload) … 7.8s  What is the practice of the Dharma in accordance wit
+[104/128] ^7-39,^7-40,^7-41,^7-42,^7-43,^7-44  (6 blk, 1185 src, 4103 payload) … 11.2s  Such is the definition of the six types of distracti
+[105/128] ^7-45,^7-46,^7-47,^7-48,^7-49,^7-50  (6 blk, 998 src, 3284 payload) … 9.6s  What is non-erroneousness regarding the object?
+[106/128] ^7-51,^7-52,^7-53,^7-54  (4 blk, 1108 src, 4108 payload) … 10.1s  The existence and non-existence of the object (*arth
+[107/128] ^7-55,^7-56,^7-57,^7-58,^7-59,^7-60,^7-61  (7 blk, 995 src, 3734 payload) … 11.6s  Apart from the selflessness of phenomena, no phenome
+[108/128] ^7-62,^7-63,^7-64,^7-65  (4 blk, 1026 src, 3299 payload) … 6.4s  There is also no phenomenon (*dharma*). This is beca
+[109/128] ^7-66,^7-67,^7-68,^7-69,^7-70,^7-71  (6 blk, 1068 src, 4157 payload) … 13.2s  The summarized meaning of the vajra words is that th
+[110/128] ^7-72,^7-73,^7-74,^7-75  (4 blk, 595 src, 3773 payload) … 3.7s  If immeasurable Buddhas appear and eliminate the aff
+[111/128] ^7-76,^7-77,^7-78,^7-79,^7-80,^7-81,^7-82,^7-83,^7-84  (9 blk, 1119 src, 3314 payload) … 11.7s  What is the practice of abandoning the two extremes?
+[112/128] ^7-85,^7-86,^7-87,^7-88  (4 blk, 890 src, 3458 payload) … 7.5s  “Self” is the extreme of superimposing a person (*pu
+[113/128] ^7-89,^7-90,^7-91  (3 blk, 998 src, 3924 payload) … 8.4s  To regard ignorance as an object of apprehension (*g
+[114/128] ^7-92,^7-93,^7-94,^7-95,^7-96  (5 blk, 1127 src, 3847 payload) … 8.1s  The affliction of birth (*jāti-saṃkleśa*) consists o
+[115/128] ^7-97,^7-98,^7-99,^7-100  (4 blk, 1178 src, 4575 payload) … 8.7s  Alternatively, it is because one conceives, “Even se
+[116/128] ^7-101,^7-102,^7-103  (3 blk, 1145 src, 4858 payload) … 11.1s  Conceptualizing [things] as being truly real is an e
+[117/128] ^7-104,^7-105,^7-106  (3 blk, 162 src, 2783 payload) … 2.1s  What are the distinguished and the undistinguished a
+[118/128] ^7-107  (1 blk, 94 src, 1806 payload) … 1.4s  To practice correctly in every respect and toward ev
+[119/128] ^7-108,^7-109  (2 blk, 225 src, 2266 payload) … 2.8s  What is the unsurpassed focal object (*anuttarālamba
+[120/128] ^7-110  (1 blk, 1172 src, 3296 payload) … 15.3s  The objects of observation (*ālambana*) are these tw
+[121/128] ^7-111,^7-112,^7-113  (3 blk, 987 src, 2247 payload) … 17.7s  What is perfect accomplishment (*samyak-samudāgama*)
+[122/128] ^7-114,^7-115  (2 blk, 240 src, 3675 payload) … 4.2s  Thus, this is the treatise *Distinguishing the Middl
+[123/128] ^7-116  (1 blk, 326 src, 2142 payload) … 5.6s  It is difficult to conceptualize and is the essentia
+[124/128] ^7-117,^7-118,^7-119  (3 blk, 530 src, 3498 payload) … 12.7s  To summarize the meaning of unsurpassedness (*anutta
+[125/128] ^7-120  (1 blk, 755 src, 3487 payload) … 14.0s  The summary of the meaning of the non-erroneous is a
+[126/128] ^a-1  (1 blk, 180 src, 3318 payload) … 3.1s  By whatever merit exists from having composed this e
+[127/128] ^b-1  (1 blk, 198 src, 3822 payload) … 4.6s  This is the commentary on the fifth verse, titled “T
+[128/128] ^b-2  (1 blk, 127 src, 2221 payload) … 3.0s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEF-en.md  (413/413 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEF-en.jsonl
+calls  128 planned for 413 blocks; 413 blocks translated
+note   2 batch(es) fell back to one-block calls: ^2-4,^2-5; ^5-5,^5-6,^5-7
+note   106 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-5: 1→8, ^1-3: 1→7, ^1-5: 1→9, ^1-8: 1→3, ^1-9: 3→2, ^1-10: 1→4, ^1-12: 4→5, ^1-29: 1→2, ^1-47: 1→10 …
+
+===== 2026-12-21T08:56:08 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 93 total, 0 already in ledger, 93 to do
+batching   : 5 call(s) for 93 heading(s)
+[1/5] 20 heading(s) ^0… 15.1s  The Commentary on the *Madhyāntavibhāga* (Distinguis
+[2/5] 20 heading(s) ^1-2-5-0… 10.6s  Accomplishment (*pratipatti*)
+[3/5] 20 heading(s) ^3-1-0… 14.9s  Fundamental Reality (*mūlatattva*)
+[4/5] 20 heading(s) ^4-7-0… 15.0s  The Factors of Enlightenment (*bodhyaṅga*)
+[5/5] 13 heading(s) ^7-1-4-0… 7.4s  The Practice of Abandoning the Two Extremes
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEF-en.md  (93 heading(s) translated this run)

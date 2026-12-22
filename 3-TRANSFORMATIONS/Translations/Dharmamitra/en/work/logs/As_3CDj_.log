@@ -1,0 +1,238 @@
+
+===== 2026-12-20T13:09:24 blocks
+source     : 1-SOURCES/Commentaries/As_3CDj_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1048 total, 0 already in ledger, 1048 to do
+batching   : 184 calls for 1048 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/184] ^I-1  (1 blk, 170 src, 1131 payload) … 3.6s  In the language of India:
+[2/184] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1133 src, 2839 payload) … 35.6s  The Buddha, the Dharma, the Saṅgha, the element, awa
+[3/184] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1143 src, 3803 payload) … 40.0s  That cannot be seen with the eye. Ānanda, the Dharma
+[4/184] ^1-19,^1-20,^1-21,^1-22,^1-23  (5 blk, 1144 src, 3472 payload) … 29.0s  This fifth vajra point—that what is called the “expa
+[5/184] ^1-24,^1-25,^1-26  (3 blk, 858 src, 3790 payload) … 25.4s  Regarding these seven vajra points, the presentation
+[6/184] ^1-27,^1-28  (2 blk, 602 src, 4094 payload) … 43.9s  Because one who dwells on the ninth bodhisattva grou
+[7/184] ^1-29,^1-30,^1-31  (3 blk, 1119 src, 4564 payload) … 37.4s  This is shown by the passage beginning with, “And th
+[8/184] ^1-32,^1-33,^1-34  (3 blk, 1191 src, 3571 payload) … 46.7s  Following that, by means of the empowerment conferre
+[9/184] ^1-35,^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42  (8 blk, 1160 src, 4189 payload) … 25.5s  Yet, he does not abandon his exertion with just that
+[10/184] ^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52  (10 blk, 1170 src, 3600 payload) … 32.4s  Just as pure gold is not seen
+[11/184] ^1-53,^1-54  (2 blk, 207 src, 2322 payload) … 9.7s  Now, the meaning of these verses shall be explained:
+[12/184] ^1-55,^1-56  (2 blk, 492 src, 2571 payload) … 8.1s  Therefore, since that [Buddha] is the very first, wi
+[13/184] ^1-57,^1-58,^1-59,^1-60,^1-61  (5 blk, 642 src, 3567 payload) … 6.4s  To summarize this:
+[14/184] ^1-62,^1-63  (2 blk, 300 src, 2746 payload) … 16.7s  The latter three pertain to the welfare of others.
+[15/184] ^1-64  (1 blk, 71 src, 2467 payload) … 5.6s  Because all conceptual elaborations and discursive t
+[16/184] ^1-65,^1-66,^1-67  (3 blk, 370 src, 2828 payload) … 8.9s  Because it is to be realized by means of self-arisen
+[17/184] ^1-68,^1-69  (2 blk, 486 src, 2834 payload) … 11.0s  Thus, having become a Buddha—the utterly marvelous a
+[18/184] ^1-70,^1-71,^1-72,^1-73,^1-74,^1-75  (6 blk, 1100 src, 4106 payload) … 10.7s  By means of the analogies of the sword and the vajra
+[19/184] ^1-76,^1-77,^1-78,^1-79  (4 blk, 1175 src, 4270 payload) … 18.5s  As it is said therein:
+[20/184] ^1-80,^1-81,^1-82,^1-83,^1-84,^1-85,^1-86,^1-87,^1-88  (9 blk, 1188 src, 4746 payload) … 10.9s  Having thus taught the sixteen aspects of the *tathā
+[21/184] ^1-89,^1-90,^1-91  (3 blk, 464 src, 2510 payload) … 9.1s  Compassion (*anukampā*) is so called because it enga
+[22/184] ^1-92,^1-93  (2 blk, 488 src, 3104 payload) … 22.5s  Regarding that, among those very six qualities of th
+[23/184] ^1-94,^1-95,^1-96,^1-97,^1-98  (5 blk, 863 src, 4108 payload) … 23.5s  Because the Jewel of the Dharma arises from the Jewe
+[24/184] ^1-99,^1-100,^1-101,^1-102,^1-103  (5 blk, 1147 src, 3421 payload) … 25.9s  They should be understood by means of three qualitie
+[25/184] ^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111,^1-112  (9 blk, 1185 src, 3942 payload) … 14.1s  In that regard, how should the truth of cessation be
+[26/184] ^1-113,^1-114,^1-115,^1-116  (4 blk, 1077 src, 3079 payload) … 14.6s  Blessed One, that which is called the cessation of s
+[27/184] ^1-117,^1-118,^1-119,^1-120,^1-121,^1-122,^1-123  (7 blk, 1137 src, 3782 payload) … 13.3s  Obstacles also arise when, preceded by mental engage
+[28/184] ^1-124,^1-125,^1-126,^1-127,^1-128  (5 blk, 956 src, 3448 payload) … 19.2s  All these forms of the afflictions of the childish—t
+[29/184] ^1-129,^1-130,^1-131,^1-132,^1-133  (5 blk, 1016 src, 4214 payload) … 42.9s  Since the precious assembly of irreversible bodhisat
+[30/184] ^1-134,^1-135,^1-136,^1-137,^1-138,^1-139  (6 blk, 1156 src, 3817 payload) … 29.6s  The realization that persons and phenomena are, by t
+[31/184] ^1-140,^1-141,^1-142,^1-143,^1-144,^1-145,^1-146  (7 blk, 1029 src, 3734 payload) … 31.0s  Through the intellect that realizes the ultimate lim
+[32/184] ^1-147,^1-148,^1-149,^1-150  (4 blk, 847 src, 3251 payload) … 20.7s  In that regard, because it takes as its object the n
+[33/184] ^1-151,^1-152,^1-153  (3 blk, 1022 src, 3924 payload) … 14.4s  The wise Bodhisattva, who understands the distinctio
+[34/184] ^1-154,^1-155,^1-156,^1-157,^1-158,^1-159  (6 blk, 974 src, 3586 payload) … 8.8s  One who, having generated supreme compassion for oth
+[35/184] ^1-160,^1-161,^1-162,^1-163  (4 blk, 731 src, 3821 payload) … 8.9s  In order to demonstrate the qualities of the discipl
+[36/184] ^1-164,^1-165  (2 blk, 184 src, 2764 payload) … 5.1s  The Dharma of the teaching thus presented consists o
+[37/184] ^1-166,^1-167  (2 blk, 374 src, 2531 payload) … 4.3s  The Dharma of realization is divided into two types:
+[38/184] ^1-168  (1 blk, 194 src, 2628 payload) … 1.9s  Furthermore, the cessation realized through that pat
+[39/184] ^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175  (7 blk, 1191 src, 4094 payload) … 21.7s  The term “Saṅgha” is a designation for the assembly 
+[40/184] ^1-176,^1-177,^1-178,^1-179,^1-180,^1-181  (6 blk, 1031 src, 3505 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.4s  Therefore, since those two are also merely partial r
+[41/184] ^1-182,^1-183,^1-184,^1-185,^1-186,^1-187  (6 blk, 750 src, 3993 payload) … 71.8s  In brief, through six points of similarity, these th
+[42/184] ^1-188,^1-189,^1-190,^1-191,^1-192,^1-193,^1-194,^1-195  (8 blk, 1150 src, 3287 payload) … 81.5s  Immediately following the teaching on the Three Jewe
+[43/184] ^1-196,^1-197,^1-198,^1-199,^1-200,^1-201,^1-202  (7 blk, 1140 src, 3885 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.2s  Moreover, these four points are said to be the domai
+[44/184] ^1-203,^1-204,^1-205  (3 blk, 512 src, 2874 payload) … 13.5s  Therefore, it is said that one attains manifest, com
+[45/184] ^1-206  (1 blk, 1197 src, 3704 payload) … 19.6s  From being free from the grasping of conceptual perc
+[46/184] ^1-207,^1-208,^1-209,^1-210  (4 blk, 1095 src, 2366 payload) … 14.2s  Furthermore, that great bolt of silk became equal in
+[47/184] ^1-211,^1-212,^1-213  (3 blk, 1098 src, 4693 payload) … 12.6s  O Sons of the Victorious One, in the same way, the i
+[48/184] ^1-214  (1 blk, 140 src, 3166 payload) … 7.9s  It is said: "For those who have reversed all the bon
+[49/184] ^1-215  (1 blk, 1067 src, 4487 payload) … 25.3s  In this regard, the enlightened activity of the Vict
+[50/184] ^1-216,^1-217,^1-218,^1-219,^1-220,^1-221,^1-222,^1-223,^1-224  (9 blk, 1039 src, 4858 payload) … 21.4s  The body of the Tathāgata, which has entered into th
+[51/184] ^1-225,^1-226,^1-227,^1-228,^1-229  (5 blk, 1096 src, 3324 payload) … 19.2s  Regarding these four points, the first is the seed o
+[52/184] ^1-230,^1-231,^1-232,^1-233,^1-234,^1-235,^1-236  (7 blk, 872 src, 3229 payload) … 12.3s  Because the primordial wisdom of the Buddha has ente
+[53/184] ^1-237  (1 blk, 246 src, 2296 payload) … 13.5s  What are the ten aspects of meaning? They are as fol
+[54/184] ^1-238,^1-239,^1-240,^1-241,^1-242,^1-243,^1-244,^1-245  (8 blk, 1051 src, 4123 payload) … 22.5s  Regarding this, there is a verse concerning the mean
+[55/184] ^1-246  (1 blk, 218 src, 2556 payload) … 3.3s  Here, starting from the general characteristic that 
+[56/184] ^1-247,^1-248,^1-249,^1-250,^1-251,^1-252,^1-253  (7 blk, 997 src, 3613 payload) … 16.9s  Regarding that, what is shown by the latter half-ver
+[57/184] ^1-254,^1-255  (2 blk, 831 src, 3696 payload) … 12.2s  Regarding that, there are also three types of those 
+[58/184] ^1-256,^1-257,^1-258,^1-259  (4 blk, 960 src, 4789 payload) … 14.5s  Those who desire neither of these two are sentient b
+[59/184] ^1-260,^1-261  (2 blk, 1166 src, 3706 payload) … 30.0s  Apart from the unobstructed realization of those sen
+[60/184] ^1-262,^1-263  (2 blk, 287 src, 3531 payload) … 23.1s  Those who possess these four causes for accomplishin
+[61/184] ^1-264,^1-265,^1-266,^1-267,^1-268,^1-269,^1-270  (7 blk, 1112 src, 3227 payload) … 15.0s  Regarding this, there is a verse concerning the mean
+[62/184] ^1-271,^1-272,^1-273,^1-274,^1-275  (5 blk, 987 src, 4220 payload) … 12.7s  Furthermore, regarding the characteristics of perman
+[63/184] ^1-276,^1-277,^1-278,^1-279,^1-280  (5 blk, 1042 src, 3953 payload) … 25.9s  “Blessed One, those sentient beings are not inverted
+[64/184] ^1-281,^1-282,^1-283,^1-284,^1-285  (5 blk, 1136 src, 4179 payload) … 25.8s  In this regard, all other non-Buddhists (*tīrthika*)
+[65/184] ^1-286,^1-287,^1-288,^1-289,^1-290  (5 blk, 965 src, 4029 payload) … 15.4s  Thus, the results of the bodhisattvas’ cultivation o
+[66/184] ^1-291,^1-292,^1-293,^1-294,^1-295  (5 blk, 938 src, 3808 payload) … 20.1s  For arhats, pratyekabuddhas, and even bodhisattvas w
+[67/184] ^1-296,^1-297,^1-298  (3 blk, 1091 src, 3924 payload) … 15.5s  In this regard, because Arhats, Pratyekabuddhas, and
+[68/184] ^1-299,^1-300,^1-301  (3 blk, 1135 src, 2885 payload) … 19.0s  The manifestation of the three types of mental-natur
+[69/184] ^1-302,^1-303,^1-304,^1-305,^1-306,^1-307,^1-308  (7 blk, 1109 src, 4702 payload) … 19.5s  Because the aggregates of a mental nature
+[70/184] ^1-309,^1-310,^1-311,^1-312,^1-313,^1-314  (6 blk, 1148 src, 3453 payload) … 20.8s  Blessed One, if one regards *nirvāṇa* as being perma
+[71/184] ^1-315,^1-316  (2 blk, 239 src, 3347 payload) … 12.4s  Thus, these two dharmas are taught as the fundamenta
+[72/184] ^1-317,^1-318,^1-319,^1-320,^1-321,^1-322,^1-323,^1-324,^1-325  (9 blk, 1120 src, 4271 payload) … 13.6s  Regarding that, what is shown by the latter half-ver
+[73/184] ^1-326,^1-327,^1-328  (3 blk, 1122 src, 3242 payload) … 48.3s  That a person endowed with virtuous qualities (*śukl
+[74/184] ^1-329,^1-330,^1-331  (3 blk, 384 src, 2997 payload) … 22.5s  Because the naturally pure *gotra* exists, it is not
+[75/184] ^1-332,^1-333,^1-334,^1-335,^1-336,^1-337,^1-338,^1-339,^1-340  (9 blk, 942 src, 3291 payload) … 20.2s  Regarding the meaning of possession (*pratisaṃyoga*)
+[76/184] ^1-341,^1-342,^1-343,^1-344,^1-345,^1-346,^1-347,^1-348  (8 blk, 1167 src, 3305 payload) … 18.0s  In that regard, the cultivation of devotion to the M
+[77/184] ^1-349,^1-350,^1-351,^1-352,^1-353,^1-354,^1-355,^1-356  (8 blk, 1169 src, 3688 payload) … 13.7s  Uncontaminated primordial wisdom (*anāsrava-jñāna*) 
+[78/184] ^1-357,^1-358,^1-359,^1-360,^1-361,^1-362,^1-363,^1-364  (8 blk, 1178 src, 4445 payload) … 19.9s  Regarding the meaning of engagement, there is this v
+[79/184] ^1-365  (1 blk, 102 src, 2211 payload) … 1.6s  From this point onward, based specifically on the me
+[80/184] ^1-366,^1-367,^1-368,^1-369,^1-370,^1-371  (6 blk, 1083 src, 3450 payload) … 17.6s  Regarding this, a verse is spoken concerning the dis
+[81/184] ^1-372,^1-373  (2 blk, 748 src, 4183 payload) … 12.7s  Śāriputra, when that very *dharmakāya* becomes weary
+[82/184] ^1-374,^1-375,^1-376,^1-377,^1-378,^1-379  (6 blk, 1036 src, 4783 payload) … 13.7s  Regarding the meaning of the *tathāgatadhātu* (the e
+[83/184] ^1-380,^1-381,^1-382,^1-383,^1-384,^1-385,^1-386  (7 blk, 1142 src, 4352 payload) … 12.6s  Although the *tathāgatadhātu* (the element of the Ta
+[84/184] ^1-387,^1-388,^1-389,^1-390,^1-391,^1-392,^1-393,^1-394,^1-395  (9 blk, 1062 src, 3274 payload) … 13.4s  Just as space has never before
+[85/184] ^1-396,^1-397,^1-398,^1-399,^1-400  (5 blk, 1107 src, 3467 payload) … 21.4s  The nature of the mind, which is luminosity,
+[86/184] ^1-401,^1-402,^1-403,^1-404,^1-405,^1-406,^1-407,^1-408,^1-409  (9 blk, 1009 src, 4392 payload) … 23.2s  Concerning the gateway of the appearance of phenomen
+[87/184] ^1-410,^1-411,^1-412,^1-413,^1-414,^1-415,^1-416  (7 blk, 940 src, 3396 payload) … 16.1s  Karma and the afflictions (*kleśa*) are based upon i
+[88/184] ^1-417,^1-418,^1-419,^1-420,^1-421,^1-422  (6 blk, 1126 src, 3258 payload) … 44.0s  In the impure state, beginning with the characterist
+[89/184] ^1-423,^1-424,^1-425,^1-426,^1-427,^1-428,^1-429,^1-430  (8 blk, 1165 src, 3796 payload) … 49.0s  “Bhagavān, what is called ‘birth’ is the acquisition
+[90/184] ^1-431,^1-432,^1-433,^1-434  (4 blk, 1051 src, 3972 payload) … 25.5s  Bodhisattvas possess the fetters of existence (*bhav
+[91/184] ^1-435,^1-436,^1-437,^1-438,^1-439  (5 blk, 957 src, 4447 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.6s  It is further said:
+[92/184] ^1-440,^1-441,^1-442,^1-443,^1-444,^1-445  (6 blk, 1059 src, 3607 payload) … 33.6s  Then the boy’s father went to that place and saw his
+[93/184] ^1-446,^1-447,^1-448  (3 blk, 1085 src, 3856 payload) … 55.9s  Sāgaramati, although they are completely liberated f
+[94/184] ^1-449,^1-450,^1-451,^1-452,^1-453,^1-454  (6 blk, 1089 src, 4263 payload) … 30.6s  Sāgaramati, a bodhisattva who has faith in this unch
+[95/184] ^1-455,^1-456,^1-457,^1-458,^1-459,^1-460,^1-461,^1-462  (8 blk, 1108 src, 4255 payload) … 27.3s  Thinking, “I am able to teach the Dharma in order to
+[96/184] ^1-463,^1-464,^1-465,^1-466,^1-467,^1-468  (6 blk, 1193 src, 3848 payload) … 41.3s  In this context, *saṃsāra* is asserted to be the thr
+[97/184] ^1-469,^1-470,^1-471,^1-472,^1-473  (5 blk, 1136 src, 4110 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+142.5s  Having generated the mind of great compassion for th
+[98/184] ^1-474,^1-475,^1-476,^1-477,^1-478,^1-479,^1-480,^1-481,^1-482  (9 blk, 1098 src, 4766 payload) … 32.7s  ! marker split failed; retrying 9 blocks singly
+    ^1-474 … 9.8s  Whatever is seen is disparaged;
+    ^1-475 … 4.1s  Through the supreme skillful means and compassion of
+    ^1-476 … 2.9s  Acting without being stained by the defilements of t
+    ^1-477 … 13.3s  Though born, one is unstained by worldly dharmas;
+    ^1-478 … 13.8s  It is perpetually in a state of meditative equipoise
+    ^1-479 … 2.7s  In truth, no effort is being made.
+    ^1-480 … 7.7s  He knows it exactly as it is.
+    ^1-481 … 18.0s  They engage perfectly in the welfare of sentient bei
+    ^1-482 … 2.6s  In the world, they are indeed equal;
+[99/184] ^1-483,^1-484,^1-485,^1-486,^1-487  (5 blk, 1117 src, 3566 payload) … 38.2s  That very distinction of the bodhisattva:
+[100/184] ^1-488,^1-489,^1-490,^1-491,^1-492,^1-493,^1-494,^1-495  (8 blk, 1144 src, 4183 payload) … 40.2s  By the sixth, seventh, and eighth verses, the charac
+[101/184] ^1-496,^1-497,^1-498,^1-499,^1-500,^1-501,^1-502,^1-503  (8 blk, 1167 src, 3504 payload) … 32.6s  That *tathāgatadhātu*, which is utterly stainless, c
+[102/184] ^1-504,^1-505,^1-506,^1-507,^1-508,^1-509,^1-510,^1-511,^1-512,^1-513  (10 blk, 1029 src, 3630 payload) … 36.1s  As it is said:
+[103/184] ^1-514,^1-515,^1-516,^1-517,^1-518  (5 blk, 998 src, 3126 payload) … 12.6s  The inseparability of the Buddha and the *dharmas*,
+[104/184] ^1-519,^1-520,^1-521  (3 blk, 854 src, 3743 payload) … 15.4s  Regarding these four points, there are four synonymo
+[105/184] ^1-522,^1-523,^1-524  (3 blk, 987 src, 4279 payload) … 11.4s  Because these four synonyms of the untainted realm (
+[106/184] ^1-525,^1-526,^1-527,^1-528,^1-529,^1-530  (6 blk, 1132 src, 4807 payload) … 32.7s  The Blessed Ones, the Tathāgatas, Arhats, and perfec
+[107/184] ^1-531,^1-532,^1-533,^1-534  (4 blk, 440 src, 2736 payload) … 5.4s  What are those things that perform the drawing?
+[108/184] ^1-535  (1 blk, 1094 src, 3140 payload) … 15.0s  In that regard, by cultivating the gateway of the me
+[109/184] ^1-536,^1-537,^1-538,^1-539,^1-540,^1-541  (6 blk, 1055 src, 2326 payload) … 20.0s  Wisdom (*prajñā*), primordial gnosis (*jñāna*), and 
+[110/184] ^1-542,^1-543,^1-544,^1-545,^1-546,^1-547,^1-548,^1-549  (8 blk, 1157 src, 3422 payload) … 19.0s  Because this element, which has been endowed with vi
+[111/184] ^1-550,^1-551,^1-552,^1-553,^1-554,^1-555  (6 blk, 1089 src, 3371 payload) … 26.5s  With respect to the sheaths of the afflictions (*kle
+[112/184] ^1-556,^1-557,^1-558,^1-559,^1-560,^1-561  (6 blk, 1146 src, 4180 payload) … 31.0s  Likewise, even toward those in the Avīci hell,
+[113/184] ^1-562,^1-563,^1-564,^1-565,^1-566,^1-567  (6 blk, 1125 src, 3803 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+111.1s  Just as the kernel of a grain within its husk
+[114/184] ^1-568,^1-569,^1-570,^1-571,^1-572,^1-573  (6 blk, 1181 src, 3786 payload) … 88.0s  Just as a god, having seen gold fallen into putrid f
+[115/184] ^1-574,^1-575,^1-576,^1-577,^1-578,^1-579  (6 blk, 1192 src, 4247 payload) … 39.8s  Just as the virtuous *dharmadhātu*, though enclosed 
+[116/184] ^1-580,^1-581,^1-582,^1-583,^1-584,^1-585  (6 blk, 1187 src, 3954 payload) … 54.3s  Just as a certain woman of ugly form and without a p
+[117/184] ^1-586,^1-587,^1-588,^1-589,^1-590,^1-591,^1-592,^1-593  (8 blk, 1136 src, 3944 payload) … 29.5s  ! marker split failed; retrying 8 blocks singly
+    ^1-586 … 10.8s  The summarized meaning of these examples is as follo
+    ^1-587 … 4.6s  Even within the womb or the hollow of the earth,
+    ^1-588 … 5.6s  Like a statue made of gold,
+    ^1-589 … 6.6s  It is described as being without beginning.
+    ^1-590 … 5.3s  Therefore, it is said: "Sentient beings are thorough
+    ^1-591 … 2.3s  In that regard, with reference to what were the nine
+    ^1-592 … 4.7s  Attachment, aversion, and delusion, along with
+    ^1-593 … 7.9s  The nine types of stains are clearly illustrated
+[118/184] ^1-594,^1-595,^1-596,^1-597  (4 blk, 1130 src, 3507 payload) … 31.1s  In brief, these nine afflictions exist adventitiousl
+[119/184] ^1-598,^1-599,^1-600,^1-601,^1-602,^1-603,^1-604  (7 blk, 1156 src, 4068 payload) … 29.5s  The cause for entering the untainted (*anāsrava*) pa
+[120/184] ^1-605,^1-606,^1-607,^1-608,^1-609,^1-610,^1-611  (7 blk, 1138 src, 4047 payload) … 17.3s  Why is it said that the *tathāgatagarbha* is "envelo
+[121/184] ^1-612,^1-613,^1-614,^1-615,^1-616,^1-617,^1-618,^1-619,^1-620  (9 blk, 1175 src, 3638 payload) … 41.6s  Just as the essence of rice and the like
+[122/184] ^1-621,^1-622,^1-623,^1-624,^1-625,^1-626,^1-627,^1-628,^1-629,^1-630  (10 blk, 884 src, 3352 payload) … 38.6s  What are the three natures?
+[123/184] ^1-631,^1-632,^1-633,^1-634,^1-635  (5 blk, 1065 src, 3080 payload) … 26.8s  The cause for attaining that—the natural outflow (*n
+[124/184] ^1-636,^1-637,^1-638,^1-639,^1-640,^1-641,^1-642  (7 blk, 1041 src, 3653 payload) … 18.4s  There is not a single sentient being in the realm of
+[125/184] ^1-643,^1-644,^1-645,^1-646,^1-647,^1-648,^1-649,^1-650,^1-651  (9 blk, 1047 src, 4058 payload) … 42.3s  Taking as his basis the non-dual *dharmatā* of the u
+[126/184] ^1-652,^1-653,^1-654,^1-655,^1-656,^1-657,^1-658,^1-659  (8 blk, 1087 src, 3482 payload) … 45.4s  Therefore, by means of these five remaining similes—
+[127/184] ^1-660,^1-661,^1-662,^1-663  (4 blk, 784 src, 3045 payload) … 23.3s  "It is the locus of all phenomena" means, as it is s
+[128/184] ^1-664,^1-665,^1-666  (3 blk, 863 src, 3282 payload) … 45.5s  Up to the point where it is said, “The *tathāgatagar
+[129/184] ^1-667,^1-668,^1-669,^1-670,^1-671,^1-672  (6 blk, 1170 src, 4545 payload) … 21.1s  In brief, these four types of individuals are establ
+[130/184] ^1-673,^1-674,^1-675,^1-676,^1-677,^1-678,^1-679  (7 blk, 1046 src, 3074 payload) … 19.9s  Furthermore, turning away from meditating on that [T
+[131/184] ^1-680,^1-681,^1-682,^1-683,^1-684  (5 blk, 869 src, 3981 payload) … 8.9s  Then, suppose someone were to place a noble *vaiḍūry
+[132/184] ^1-685,^1-686,^1-687,^1-688,^1-689  (5 blk, 1167 src, 3864 payload) … 20.6s  “Monks, therefore, you must become skilled in means 
+[133/184] ^1-690,^1-691,^1-692,^1-693,^1-694,^1-695  (6 blk, 1035 src, 3662 payload) … 25.0s  That which is characterized by being separable,
+[134/184] ^1-696,^1-697,^1-698,^1-699,^1-700,^1-701,^1-702,^1-703  (8 blk, 1144 src, 3919 payload) … 25.4s  In this regard, those whose minds are distracted and
+[135/184] ^1-704,^1-705,^1-706  (3 blk, 732 src, 3060 payload) … 16.4s  This is because these qualities, when purified, are 
+[136/184] ^1-707,^1-708,^1-709,^1-710,^1-711,^1-712,^1-713,^1-714  (8 blk, 1171 src, 4350 payload) … 17.0s  It is asked:
+[137/184] ^1-715,^1-716,^1-717,^1-718,^1-719,^1-720,^1-721,^1-722,^1-723  (9 blk, 931 src, 3268 payload) … 20.0s  When, having generated the mind of awakening,
+[138/184] ^1-724,^1-725  (2 blk, 231 src, 2174 payload) … 28.5s  Now, the stainless *tathatā* (suchness) shall be exp
+[139/184] ^1-726,^1-727,^1-728,^1-729,^1-730,^1-731,^1-732  (7 blk, 1086 src, 3206 payload) … 25.2s  Furthermore, in brief, this should be understood by 
+[140/184] ^1-733,^1-734,^1-735,^1-736,^1-737,^1-738,^1-739,^1-740,^1-741  (9 blk, 1171 src, 4160 payload) … 54.8s  Its fruit is twofold: the freedom from the obscurati
+[141/184] ^1-742,^1-743,^1-744,^1-745,^1-746,^1-747,^1-748  (7 blk, 1189 src, 4296 payload) … 33.5s  Because they are not established by way of their own
+[142/184] ^1-749,^1-750,^1-751,^1-752,^1-753,^1-754,^1-755,^1-756,^1-757  (9 blk, 1086 src, 3930 payload) … 30.7s  To summarize the meaning of these two verses,
+[143/184] ^1-758,^1-759,^1-760,^1-761,^1-762  (5 blk, 1105 src, 3525 payload) … 29.7s  The supramundane transformation of the basis (*āśray
+[144/184] ^1-763,^1-764,^1-765,^1-766,^1-767,^1-768,^1-769,^1-770,^1-771  (9 blk, 1063 src, 3765 payload) … 25.0s  To summarize the meaning of these three verses,
+[145/184] ^1-772,^1-773,^1-774,^1-775,^1-776,^1-777,^1-778,^1-779  (8 blk, 1132 src, 3492 payload) … 16.1s  As it is said:
+[146/184] ^1-780,^1-781,^1-782,^1-783,^1-784,^1-785  (6 blk, 1033 src, 3529 payload) … 13.0s  Free from birth, it is eternal;
+[147/184] ^1-786,^1-787,^1-788,^1-789,^1-790,^1-791,^1-792,^1-793  (8 blk, 1066 src, 4022 payload) … 27.4s  Without beginning, middle, or end, and indivisible,
+[148/184] ^1-794,^1-795,^1-796,^1-797,^1-798,^1-799,^1-800,^1-801,^1-802  (9 blk, 1165 src, 3489 payload) … 35.8s  Unconditioned and indivisible,
+[149/184] ^1-803,^1-804,^1-805,^1-806,^1-807,^1-808,^1-809,^1-810,^1-811  (9 blk, 1087 src, 3459 payload) … 29.2s  Manifesting the act of taking birth,
+[150/184] ^1-812,^1-813,^1-814,^1-815,^1-816,^1-817,^1-818,^1-819,^1-820  (9 blk, 1153 src, 3468 payload) … 16.7s  Because the causes are infinite and sentient beings 
+[151/184] ^1-821,^1-822,^1-823,^1-824,^1-825,^1-826,^1-827,^1-828,^1-829  (9 blk, 958 src, 3490 payload) … 11.0s  Because it is not an object of speech, because it is
+[152/184] ^1-830,^1-831,^1-832,^1-833,^1-834,^1-835,^1-836,^1-837,^1-838,^1-839  (10 blk, 1088 src, 3014 payload) … 26.5s  Now, those qualities that are utterly stainless by v
+[153/184] ^1-840,^1-841,^1-842,^1-843,^1-844,^1-845,^1-846  (7 blk, 1153 src, 3439 payload) … 16.2s  The absence of the stains of affliction,
+[154/184] ^1-847,^1-848,^1-849,^1-850,^1-851  (5 blk, 1192 src, 3560 payload) … 25.4s  He possesses no equanimity that is unexamined;
+[155/184] ^1-852,^1-853,^1-854,^1-855,^1-856,^1-857,^1-858,^1-859,^1-860  (9 blk, 1102 src, 4885 payload) … 30.4s  His skin is smooth, youthful, and exquisite.
+[156/184] ^1-861,^1-862,^1-863,^1-864,^1-865,^1-866,^1-867  (7 blk, 1079 src, 3368 payload) … 18.0s  Just as the form of the moon in a cloudless sky
+[157/184] ^1-868,^1-869,^1-870,^1-871,^1-872,^1-873,^1-874,^1-875,^1-876  (9 blk, 1134 src, 3602 payload) … 12.1s  Like armor, a wall, or wood,
+[158/184] ^1-877,^1-878,^1-879,^1-880  (4 blk, 289 src, 2673 payload) … 5.3s  From those who are far and near to purity,
+[159/184] ^1-881,^1-882,^1-883,^1-884,^1-885,^1-886,^1-887  (7 blk, 1153 src, 3079 payload) … 24.5s  Now, the activities of the Victor—the deeds performe
+[160/184] ^1-888,^1-889,^1-890,^1-891,^1-892,^1-893,^1-894  (7 blk, 855 src, 3246 payload) … 24.8s  ! marker split failed; retrying 7 blocks singly
+    ^1-888 … 4.4s  The ten stages are that which lead to definitive eme
+    ^1-889 … 7.5s  Those are the limitless obscurations of the afflicti
+    ^1-890 … 4.9s  These six locations should be understood, in their p
+    ^1-891 … 3.1s  Because they possess [these qualities], the stages a
+    ^1-892 … 12.7s  Enlightenment is like the element of space.
+    ^1-893 … 3.1s  Their afflictions are like a mass of clouds;
+    ^1-894 … 2.8s  Because you perceive yourself and sentient beings as
+[161/184] ^1-895,^1-896,^1-897,^1-898,^1-899,^1-900,^1-901  (7 blk, 1084 src, 3541 payload) … 27.0s  Regarding that which is called “Buddhahood,” charact
+[162/184] ^1-902,^1-903,^1-904,^1-905,^1-906,^1-907,^1-908,^1-909,^1-910,^1-911  (10 blk, 1190 src, 3456 payload) … 13.8s  Thinking, "May I become like this Lord of Gods,"
+[163/184] ^1-912,^1-913,^1-914,^1-915,^1-916,^1-917  (6 blk, 1082 src, 3372 payload) … 24.9s  Just as when the entire earth is free from other inf
+[164/184] ^1-918,^1-919,^1-920,^1-921,^1-922,^1-923  (6 blk, 1168 src, 3275 payload) … 13.5s  Likewise, although the Pervasive Lord is free from e
+[165/184] ^1-924,^1-925,^1-926,^1-927,^1-928,^1-929,^1-930,^1-931  (8 blk, 1133 src, 4496 payload) … 8.9s  Because it provides complete protection from the fea
+[166/184] ^1-932,^1-933,^1-934,^1-935,^1-936,^1-937,^1-938  (7 blk, 1097 src, 3569 payload) … 29.4s  The sounds of celestial cymbals, beautiful and encha
+[167/184] ^1-939,^1-940,^1-941,^1-942,^1-943,^1-944,^1-945,^1-946,^1-947,^1-948  (10 blk, 1094 src, 3814 payload) … 22.6s  Likewise, the most subtle and supreme Dharma,
+[168/184] ^1-949,^1-950,^1-951  (3 blk, 1098 src, 3363 payload) … 42.3s  Those who have faith in the Supreme Vehicle,
+[169/184] ^1-952,^1-953,^1-954,^1-955,^1-956,^1-957,^1-958,^1-959,^1-960  (9 blk, 1049 src, 3726 payload) … 11.7s  Just as an illness is to be known and the cause of t
+[170/184] ^1-961,^1-962,^1-963,^1-964,^1-965,^1-966,^1-967,^1-968,^1-969  (9 blk, 1062 src, 3170 payload) … 17.5s  Just as at the very same moment the sun scorches,
+[171/184] ^1-970,^1-971,^1-972,^1-973,^1-974,^1-975,^1-976,^1-977,^1-978  (9 blk, 1175 src, 3566 payload) … 14.9s  Just as the sun, possessing vast and radiant beams o
+[172/184] ^1-979,^1-980,^1-981,^1-982,^1-983,^1-984,^1-985,^1-986,^1-987,^1-988  (10 blk, 1161 src, 3460 payload) … 24.0s  Because it dwells beneath the surface of the ocean,
+[173/184] ^1-989,^1-990,^1-991,^1-992,^1-993,^1-994,^1-995,^1-996,^1-997  (9 blk, 1036 src, 3348 payload) … 13.6s  By the very title of this sūtra,
+[174/184] ^1-998,^1-999,^1-1000,^1-1001,^1-1002,^1-1003,^1-1004  (7 blk, 1104 src, 3277 payload) … 22.2s  Like the reflection of the Precious Teacher, the Lor
+[175/184] ^1-1005,^1-1006,^1-1007,^1-1008,^1-1009,^1-1010,^1-1011,^1-1012,^1-1013,^1-1014  (10 blk, 1068 src, 3398 payload) … 28.0s  The meaning subsumed by these examples
+[176/184] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1158 src, 3155 payload) … 26.3s  From this point onward are six verses concerning the
+[177/184] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (9 blk, 1145 src, 4747 payload) … 17.9s  Generosity accomplishes wealth,
+[178/184] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (9 blk, 999 src, 3429 payload) … 25.1s  Any conceptualization of the three spheres
+[179/184] ^2-23,^2-24  (2 blk, 483 src, 2870 payload) … 14.1s  Verses concerning the means of protecting oneself:
+[180/184] ^2-25  (1 blk, 1158 src, 4042 payload) … 25.1s  Verses concerning the causes of decline:
+[181/184] ^2-26,^2-27,^2-28,^2-29,^2-30  (5 blk, 527 src, 1798 payload) … 15.9s  From what, for what reason,
+[182/184] ^a-1  (1 blk, 150 src, 2092 payload) … 2.9s  Through whatever inconceivable merit I have gained
+[183/184] ^b-1  (1 blk, 126 src, 2170 payload) … 6.2s  Composed by the noble protector Maitreya.
+[184/184] ^b-2  (1 blk, 201 src, 2270 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+118.5s  The nephew of the great scholar, the Brahmin Ratnava
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDj_-en.md  (1048/1048 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDj_-en.jsonl
+calls  184 planned for 1048 blocks; 1048 blocks translated
+note   3 batch(es) fell back to one-block calls: ^1-474,^1-475,^1-476,^1-477,^1-478,^1-479,^1-480,^1-481,^1-482; ^1-586,^1-587,^1-588,^1-589,^1-590,^1-591,^1-592,^1-593; ^1-888,^1-889,^1-890,^1-891,^1-892,^1-893,^1-894
+note   169 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-2: 1→2, ^1-7: 1→10, ^1-9: 1→2, ^1-10: 3→1, ^1-25: 1→3, ^1-29: 1→3, ^1-34: 1→3, ^1-53: 1→2, ^1-55: 1→8 …
+
+===== 2026-12-20T14:32:08 --headings
+source     : 1-SOURCES/Commentaries/As_3CDj_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 38 total, 0 already in ledger, 38 to do
+batching   : 2 call(s) for 38 heading(s)
+[1/2] 20 heading(s) ^0… 9.2s  An Exposition of the Treatise on the Supreme Continu
+[2/2] 18 heading(s) ^1-4-1-2-0… 38.4s  The meaning of the cause (*hetvartha*).
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDj_-en.md  (38 heading(s) translated this run)

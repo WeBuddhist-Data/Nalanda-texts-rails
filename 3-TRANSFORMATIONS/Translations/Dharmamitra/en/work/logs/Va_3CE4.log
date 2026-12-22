@@ -1,0 +1,163 @@
+
+===== 2026-12-21T06:22:01 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 265 total, 0 already in ledger, 265 to do
+batching   : 134 calls for 265 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/134] ^I-1,^I-2,^I-3,^I-4,^I-5  (5 blk, 719 src, 1924 payload) … 9.0s  In the language of India:
+[2/134] ^1-1  (1 blk, 523 src, 2939 payload) … 5.0s  This *Prajñāpāramitā* is established by way of the p
+[3/134] ^1-2  (1 blk, 705 src, 3882 payload) … 11.3s  This *Prajñāpāramitā* also begins with the theme of 
+[4/134] ^1-3  (1 blk, 651 src, 3472 payload) … 12.5s  The definition of thorough application (*prayoga*) c
+[5/134] ^1-4  (1 blk, 1481 src, 4285 payload) … 20.6s  Its basis is the very characteristic of thorough app
+[6/134] ^1-5  (1 blk, 127 src, 1254 payload) … 5.4s  In that regard, concerning the generation of the min
+[7/134] ^1-6  (1 blk, 126 src, 1618 payload) … 2.6s  With respect to the application of the *pāramitās*, 
+[8/134] ^1-7  (1 blk, 160 src, 1983 payload) … 2.8s  With respect to the aspiration to attain the rūpakāy
+[9/134] ^1-8  (1 blk, 177 src, 2422 payload) … 3.8s  The dharmakāya is also of two kinds:
+[10/134] ^1-9  (1 blk, 332 src, 2738 payload) … 3.7s  In this regard, with reference to the aspiration to 
+[11/134] ^1-10  (1 blk, 208 src, 3120 payload) … 4.3s  With the aspiration to attain the *dharmakāya*, whic
+[12/134] ^1-11  (1 blk, 162 src, 3208 payload) … 22.2s  With the aspiration to attain the dharmakāya, which 
+[13/134] ^1-12  (1 blk, 130 src, 3048 payload) … 2.9s  With reference to the absence of overweening pride r
+[14/134] ^1-13  (1 blk, 210 src, 2665 payload) … 2.9s  With reference to the very act of pleasing the appea
+[15/134] ^1-14  (1 blk, 166 src, 2577 payload) … 4.1s  With reference to the aspiration for the complete pu
+[16/134] ^1-15  (1 blk, 124 src, 2566 payload) … 2.1s  With reference to the complete maturation of sentien
+[17/134] ^1-16  (1 blk, 208 src, 2641 payload) … 4.5s  With the aim of distancing [beings] from attachment 
+[18/134] ^1-17  (1 blk, 241 src, 2695 payload) … 1.9s  With reference to the application of being free from
+[19/134] ^1-18  (1 blk, 229 src, 2845 payload) … 4.9s  With reference to making offerings and rendering ser
+[20/134] ^1-19  (1 blk, 208 src, 3022 payload) … 4.8s  Having turned away from the exertion of weariness an
+[21/134] ^1-20  (1 blk, 226 src, 3119 payload) … 2.7s  In that regard, exhaustion pertains to the body, whi
+[22/134] ^1-21  (1 blk, 157 src, 3098 payload) … 4.3s  With respect to being free from the relishing of the
+[23/134] ^1-22  (1 blk, 157 src, 3001 payload) … 3.4s  With reference to being free from the grasping that 
+[24/134] ^1-23  (1 blk, 214 src, 2878 payload) … 6.8s  With respect to the thorough seeking of oral instruc
+[25/134] ^1-24  (1 blk, 285 src, 2869 payload) … 4.3s  With reference to the clear realizations (*abhisamay
+[26/134] ^1-25  (1 blk, 981 src, 3918 payload) … 13.2s  Beyond that, one should understand that the stage of
+[27/134] ^1-26  (1 blk, 180 src, 1307 payload) … 2.3s  Regarding that, with respect to the excellence of th
+[28/134] ^1-27,^1-28  (2 blk, 341 src, 2117 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+96.2s  With reference to the excellence of the unsurpassed,
+[29/134] ^1-29  (1 blk, 158 src, 2643 payload) … 3.8s  With reference to mastery over the mass of merit, [t
+[30/134] ^1-30,^1-31  (2 blk, 327 src, 2944 payload) … 6.0s  With reference to the perfection of the body of mino
+[31/134] ^1-32  (1 blk, 146 src, 2604 payload) … 1.6s  With respect to the excellence of his speech, he sai
+[32/134] ^1-33  (1 blk, 152 src, 2602 payload) … 4.4s  With respect to the excellence of the mind, namely t
+[33/134] ^1-34  (1 blk, 219 src, 2612 payload) … 2.9s  With reference to the attainment of manifest, comple
+[34/134] ^1-35  (1 blk, 175 src, 2669 payload) … 1.9s  With reference to the designation of the Dharma of g
+[35/134] ^1-36  (1 blk, 166 src, 2730 payload) … 4.6s  With reference to the designation of the instruction
+[36/134] ^1-37  (1 blk, 452 src, 3025 payload) … 5.8s  With reference to the complete inclusion of the *dha
+[37/134] ^1-38,^1-39  (2 blk, 520 src, 3851 payload) … 7.0s  With reference to not abiding in *nirvāṇa*, [the Bud
+[38/134] ^1-40  (1 blk, 154 src, 3661 payload) … 3.5s  With reference to the perfectly pure movement and ab
+[39/134] ^1-41  (1 blk, 232 src, 3007 payload) … 4.3s  Having gained mastery over the thorough cultivation 
+[40/134] ^1-42  (1 blk, 226 src, 3072 payload) … 3.5s  Regarding the Teacher’s mastery over the absence of 
+[41/134] ^1-43,^1-44,^1-45  (3 blk, 406 src, 3261 payload) … 8.7s  With reference to the absence of the afflictions (*s
+[42/134] ^1-46  (1 blk, 482 src, 2904 payload) … 6.2s  In that regard, the characteristic of the essential 
+[43/134] ^1-47  (1 blk, 182 src, 3624 payload) … 2.0s  In that regard, the characteristic of relishing that
+[44/134] ^1-48  (1 blk, 729 src, 4324 payload) … 11.1s  In that regard, the characteristic of following afte
+[45/134] ^1-49  (1 blk, 705 src, 4242 payload) … 12.7s  Regarding that, the characteristic of following afte
+[46/134] ^1-50  (1 blk, 282 src, 3199 payload) … 8.0s  The supports for each of those are the supports that
+[47/134] ^1-51  (1 blk, 43 src, 1906 payload) … 1.3s  The basis for thorough apprehension is the generatio
+[48/134] ^1-52  (1 blk, 67 src, 2137 payload) … 1.2s  The basis for the complete purity of the perfections
+[49/134] ^1-53  (1 blk, 52 src, 2353 payload) … 4.6s  The basis for aspiration is that which brings about 
+[50/134] ^1-54  (1 blk, 47 src, 1837 payload) … 1.6s  The supports free from obstacles are the remaining t
+[51/134] ^1-55  (1 blk, 48 src, 1809 payload) … 1.2s  The basis for the complete purity of intention is cl
+[52/134] ^1-56  (1 blk, 66 src, 1800 payload) … 1.8s  The ultimate support is the thorough seeking of the 
+[53/134] ^1-57  (1 blk, 624 src, 2354 payload) … 7.7s  The bases of the vast and the profound are all [of t
+[54/134] ^1-58,^1-59,^1-60  (3 blk, 1056 src, 4313 payload) … 13.2s  What is the antidote?
+[55/134] ^1-61,^1-62  (2 blk, 847 src, 4198 payload) … 6.0s  What is non-decline? It is the complete abandonment 
+[56/134] ^1-63  (1 blk, 1103 src, 4301 payload) … 13.0s  In the same way, Subhūti, when it is said, "The *bud
+[57/134] ^1-64  (1 blk, 308 src, 1435 payload) … 6.6s  What are the stages (*bhūmi*)?
+[58/134] ^1-65,^1-66  (2 blk, 904 src, 3230 payload) … 20.1s  What is the reason for the title?
+[59/134] ^2-1  (1 blk, 217 src, 3705 payload) … 5.5s  Now, the meaning of the words shall be explained.
+[60/134] ^2-2  (1 blk, 960 src, 3203 payload) … 19.5s  Regarding the phrase “benefited by the supreme benef
+[61/134] ^2-3,^2-4  (2 blk, 1002 src, 4784 payload) … 20.4s  The Noble One entrusts [the teaching].
+[62/134] ^2-5  (1 blk, 847 src, 2966 payload) … 15.4s  In that regard, how is it that these [teachings] ens
+[63/134] ^2-6  (1 blk, 447 src, 3825 payload) … 7.9s  Bodhisattvas are called "sattvas" and "mahāsattvas" 
+[64/134] ^2-7,^2-8,^2-9,^2-10  (4 blk, 841 src, 3312 payload) … 15.5s  Having granted his approval, the statement, “As many
+[65/134] ^2-11  (1 blk, 519 src, 3669 payload) … 5.0s  Likewise, in order to encompass those born from eggs
+[66/134] ^2-12,^2-13,^2-14  (3 blk, 1113 src, 4830 payload) … 7.9s  The Bhagavān has also spoken of *nirvāṇa* by way of 
+[67/134] ^2-15,^2-16,^2-17  (3 blk, 1001 src, 3413 payload) … 8.1s  If one asks what the underlying intention is: if a b
+[68/134] ^2-18,^2-19,^2-20  (3 blk, 753 src, 2944 payload) … 7.8s  If one engages in the perception of a sentient being
+[69/134] ^2-21  (1 blk, 501 src, 3653 payload) … 8.6s  Regarding these, one should understand how the afore
+[70/134] ^2-22,^2-23  (2 blk, 917 src, 4296 payload) … 5.6s  Regarding the basis for the purity of the *pāramitās
+[71/134] ^2-24,^2-25,^2-26  (3 blk, 1158 src, 4859 payload) … 8.9s  These *pāramitās* also have two types of results: th
+[72/134] ^2-27,^2-28,^2-29,^2-30,^2-31  (5 blk, 980 src, 3701 payload) … 6.4s  Alternatively, if one gives while seeking to master 
+[73/134] ^2-32  (1 blk, 425 src, 3154 payload) … 7.3s  Thus, regarding certain bodhisattvas who are engaged
+[74/134] ^2-33,^2-34,^2-35  (3 blk, 839 src, 4582 payload) … 8.0s  Furthermore, regarding the basis for the aspiration 
+[75/134] ^2-36,^2-37,^2-38,^2-39  (4 blk, 1149 src, 4691 payload) … 10.2s  Regarding the basis for aspiring to attain the *dhar
+[76/134] ^2-40,^2-41,^2-42  (3 blk, 776 src, 4192 payload) … 6.2s  It is proclaimed extensively regarding the origin of
+[77/134] ^2-43,^2-44  (2 blk, 909 src, 4092 payload) … 6.0s  The statement, “Those bodhisattvas do not engage in 
+[78/134] ^2-45,^2-46,^2-47,^2-48  (4 blk, 1137 src, 4738 payload) … 8.4s  Why is that? As it is said, whatever is grasped erro
+[79/134] ^2-49,^2-50,^2-51  (3 blk, 736 src, 3845 payload) … 4.5s  By the statement, “They will not engage in the perce
+[80/134] ^2-52,^2-53,^2-54,^2-55,^2-56  (5 blk, 1188 src, 4464 payload) … 7.0s  “Subhūti, what do you think? The basis for the aspir
+[81/134] ^2-57,^2-58,^2-59,^2-60  (4 blk, 963 src, 3452 payload) … 6.1s  That which is inexpressible is the non-existence of 
+[82/134] ^2-61,^2-62,^2-63  (3 blk, 938 src, 4088 payload) … 4.9s  If one asks, “What is fully demonstrated as the basi
+[83/134] ^2-64,^2-65,^2-66  (3 blk, 955 src, 4611 payload) … 4.7s  Therefore, Subhūti, when it is said, “the qualities 
+[84/134] ^2-67  (1 blk, 499 src, 3905 payload) … 4.3s  This further demonstrates the subduing of distractio
+[85/134] ^2-68  (1 blk, 789 src, 4152 payload) … 4.8s  The basis for being free from hindrances should be u
+[86/134] ^2-69,^2-70,^2-71  (3 blk, 962 src, 4460 payload) … 5.2s  In this regard, with reference to being free from ov
+[87/134] ^2-72  (1 blk, 334 src, 2812 payload) … 2.9s  With regard to those who are secluded due to having 
+[88/134] ^2-73  (1 blk, 431 src, 3816 payload) … 2.8s  With reference to the cultivation of the minor menta
+[89/134] ^2-74  (1 blk, 609 src, 3767 payload) … 3.8s  With respect to being free from neglecting sentient 
+[90/134] ^2-75  (1 blk, 1388 src, 4159 payload) … 6.9s  With regard to being free from attachment to essence
+[91/134] ^2-76  (1 blk, 1216 src, 2343 payload) … 5.5s  With reference to those who are unskilled in overpow
+[92/134] ^2-77  (1 blk, 426 src, 1553 payload) … 4.0s  With reference to being devoid of having accumulated
+[93/134] ^2-78,^2-79,^2-80,^2-81  (4 blk, 1061 src, 3392 payload) … 5.7s  With reference to being secluded from the singular r
+[94/134] ^2-82,^2-83,^2-84  (3 blk, 1157 src, 4262 payload) … 6.2s  “Blessed One, it is not surprising to me,” and so fo
+[95/134] ^2-85,^2-86,^2-87,^2-88,^2-89,^2-90  (6 blk, 1140 src, 3892 payload) … 9.4s  With reference to being free from the failure to app
+[96/134] ^2-91,^2-92  (2 blk, 1090 src, 3711 payload) … 6.8s  With reference to being secluded from the very state
+[97/134] ^2-93,^2-94,^2-95,^2-96  (4 blk, 953 src, 3057 payload) … 7.1s  Furthermore, when I recall that in the past, during 
+[98/134] ^2-97,^2-98  (2 blk, 855 src, 3935 payload) … 6.9s  Likewise, it is said that one should not abide in ph
+[99/134] ^2-99,^2-100  (2 blk, 938 src, 4559 payload) … 13.3s  Subhūti, if one asks what is shown by the extensive 
+[100/134] ^2-101  (1 blk, 832 src, 4213 payload) … 5.4s  Subhūti, it is like this: for example, the passage b
+[101/134] ^2-102,^2-103,^2-104,^2-105  (4 blk, 1064 src, 4409 payload) … 11.8s  With reference to those who are devoid of the accumu
+[102/134] ^2-106,^2-107,^2-108,^2-109  (4 blk, 1165 src, 4022 payload) … 10.0s  How is it that this Dharma is praised in terms of it
+[103/134] ^2-110,^2-111,^2-112  (3 blk, 1126 src, 4622 payload) … 13.3s  What is meant by being honored by gods and others?
+[104/134] ^2-113,^2-114,^2-115  (3 blk, 672 src, 3880 payload) … 6.2s  In that regard, it should be understood that [the pe
+[105/134] ^2-116,^2-117,^2-118,^2-119  (4 blk, 1108 src, 4170 payload) … 14.1s  With reference to being secluded from the grasping a
+[106/134] ^2-120,^2-121,^2-122,^2-123  (4 blk, 1127 src, 4027 payload) … 8.4s  With reference to those who lack the oral instructio
+[107/134] ^2-124,^2-125,^2-126,^2-127  (4 blk, 1058 src, 4299 payload) … 7.6s  If one were to think, “The Tathāgata did not manifes
+[108/134] ^2-128,^2-129,^2-130  (3 blk, 1077 src, 4311 payload) … 15.8s  With reference to clear realization (*abhisamaya*):
+[109/134] ^2-131,^2-132,^2-133  (3 blk, 794 src, 3958 payload) … 8.9s  Therefore, as for that which the Tathāgata described
+[110/134] ^2-134,^2-135,^2-136,^2-137  (4 blk, 1042 src, 4395 payload) … 9.8s  Regarding the subsequent thorough seeking of the sta
+[111/134] ^2-138,^2-139,^2-140,^2-141  (4 blk, 1029 src, 4282 payload) … 13.2s  With reference to the excellence of unsurpassed visi
+[112/134] ^2-142,^2-143,^2-144,^2-145,^2-146,^2-147  (6 blk, 1061 src, 4174 payload) … 16.3s  Regarding the statement, “I fully know the mental co
+[113/134] ^2-148,^2-149  (2 blk, 269 src, 3539 payload) … 3.7s  With reference to the excellence of mastery over the
+[114/134] ^2-150,^2-151  (2 blk, 343 src, 2997 payload) … 3.9s  With reference to the perfection of the body and the
+[115/134] ^2-152  (1 blk, 131 src, 2516 payload) … 1.6s  With respect to the excellence of his speech, [the B
+[116/134] ^2-153,^2-154  (2 blk, 479 src, 3092 payload) … 8.9s  With respect to the perfection of the enlightened mi
+[117/134] ^2-155,^2-156,^2-157,^2-158  (4 blk, 1177 src, 4252 payload) … 15.0s  With reference to the excellence of the mind—the man
+[118/134] ^2-159,^2-160  (2 blk, 248 src, 3714 payload) … 7.4s  Regarding the teaching of awakening through the gene
+[119/134] ^2-161  (1 blk, 152 src, 3183 payload) … 2.9s  With respect to the establishment of the great purpo
+[120/134] ^2-162,^2-163,^2-164,^2-165  (4 blk, 725 src, 3186 payload) … 12.2s  With respect to the presentation of the instructions
+[121/134] ^2-166,^2-167,^2-168  (3 blk, 812 src, 3683 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.1s  With reference to the perfect mind, which fully embr
+[122/134] ^2-169,^2-170,^2-171,^2-172  (4 blk, 1055 src, 4676 payload) … 16.3s  For what reason is it known?
+[123/134] ^2-173  (1 blk, 502 src, 3174 payload) … 10.1s  Regarding the excellence of the enlightened mind (*c
+[124/134] ^2-174,^2-175,^2-176  (3 blk, 1122 src, 4610 payload) … 7.6s  Then, in order to avoid abiding in *nirvāṇa* and to 
+[125/134] ^2-177  (1 blk, 211 src, 2273 payload) … 2.0s  The Blessed One said:
+[126/134] ^2-178  (1 blk, 211 src, 2847 payload) … 3.0s  With respect to the excellence of the mind in terms 
+[127/134] ^2-179,^2-180,^2-181  (3 blk, 844 src, 3809 payload) … 6.9s  With respect to the movement and abiding of one who 
+[128/134] ^2-182,^2-183  (2 blk, 869 src, 4412 payload) … 8.5s  If one asks: why is it stated once again that even f
+[129/134] ^2-184,^2-185,^2-186  (3 blk, 1150 src, 4842 payload) … 11.1s  Here, the term "grasping" (*grāha*) is also establis
+[130/134] ^2-187,^2-188,^2-189  (3 blk, 970 src, 4319 payload) … 7.9s  Subhūti, this expression “one who has correctly ente
+[131/134] ^2-190  (1 blk, 735 src, 4153 payload) … 6.9s  With respect to the Teacher’s perfect state of mind,
+[132/134] ^2-191,^2-192  (2 blk, 429 src, 3656 payload) … 4.2s  With reference to the perfection of the mind, which 
+[133/134] ^b-1  (1 blk, 141 src, 2377 payload) … 4.1s  The Extensive Commentary on the Seven Points of the 
+[134/134] ^b-2  (1 blk, 978 src, 3575 payload) … 10.0s  This [work] is a small portion remaining unfinished 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE4-en.md  (265/265 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE4-en.jsonl
+calls  134 planned for 265 blocks; 265 blocks translated
+note   90 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-2: 1→5, ^1-3: 1→11, ^1-4: 1→22, ^1-8: 1→6, ^1-24: 1→3, ^1-25: 1→25, ^1-32: 1→2, ^1-36: 1→2, ^1-37: 1→5 …
+
+===== 2026-12-21T06:41:16 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 109 total, 0 already in ledger, 109 to do
+batching   : 6 call(s) for 109 heading(s)
+[1/6] 20 heading(s) ^0… 6.5s  The Extensive Commentary on the Seven Points of the 
+[2/6] 20 heading(s) ^1-3-1-10-0… 6.5s  The application of being free from grasping at the b
+[3/6] 20 heading(s) ^1-3-1-18-6-6-0… 10.2s  Non-abiding in either *nirvāṇa* or *saṃsāra*.
+[4/6] 20 heading(s) ^1-5-0… 4.9s  Non-decline
+[5/6] 20 heading(s) ^2-6-7-0… 13.6s  Being secluded because the accumulation of merit has
+[6/6] 9 heading(s) ^2-8-6-7-0… 2.1s  Movement and Abiding
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE4-en.md  (109 heading(s) translated this run)

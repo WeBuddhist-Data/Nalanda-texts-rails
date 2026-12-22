@@ -1,0 +1,237 @@
+
+===== 2026-12-21T12:25:31 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEZ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 529 total, 0 already in ledger, 529 to do
+batching   : 177 calls for 529 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/177] ^I-1  (1 blk, 163 src, 1128 payload) … 2.5s  In the language of India:
+[2/177] ^1-1  (1 blk, 283 src, 1791 payload) … 3.3s  "O Bull among Men, there is no other great śramaṇa l
+[3/177] ^1-2  (1 blk, 2074 src, 4358 payload) … long block, 2 parts … 19.9s  This verse is intended to distinguish the Blessed On
+[4/177] ^1-3,^1-4,^1-5,^1-6  (4 blk, 1046 src, 2321 payload) … 9.0s  Since your Buddha-qualities are peerless,
+[5/177] ^2-1,^2-2,^2-3,^2-4  (4 blk, 570 src, 4326 payload) … 6.3s  Those who, having gone for refuge to the Buddha,
+[6/177] ^2-5,^2-6  (2 blk, 529 src, 3049 payload) … 5.6s  Those in whose continuum these four causes are prese
+[7/177] ^2-7,^2-8  (2 blk, 386 src, 3615 payload) … 5.3s  Regarding the perfection of primordial wisdom (*jñān
+[8/177] ^2-9  (1 blk, 153 src, 2852 payload) … 2.5s  The perfection of abandonment consists in having aba
+[9/177] ^2-10,^2-11,^2-12,^2-13  (4 blk, 1060 src, 3836 payload) … 7.8s  Perfect compassion means that by means of that great
+[10/177] ^2-14  (1 blk, 219 src, 3531 payload) … 2.4s  Perfection in the state of being inexhaustible means
+[11/177] ^2-15,^2-16,^2-17,^2-18  (4 blk, 789 src, 4577 payload) … 7.9s  The perfection of incomparability is due to having b
+[12/177] ^2-19,^2-20  (2 blk, 970 src, 3863 payload) … 13.7s  Regarding the phrase “those of humans,” this refers 
+[13/177] ^2-21  (1 blk, 103 src, 3746 payload) … 2.0s  Regarding the phrase "those who [engage] with the Dh
+[14/177] ^2-22  (1 blk, 745 src, 3355 payload) … 9.9s  In that regard, the phenomena that constitute the me
+[15/177] ^2-23,^2-24,^2-25,^2-26  (4 blk, 1088 src, 4535 payload) … 11.5s  The dharma of practice is the very nature of practic
+[16/177] ^2-27,^2-28,^2-29,^2-30  (4 blk, 1166 src, 4539 payload) … 13.0s  Right effort is the limb that purifies the obscurati
+[17/177] ^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38  (8 blk, 1099 src, 4687 payload) … 11.1s  This Dharma of practice brings about the attainment 
+[18/177] ^2-39,^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48  (10 blk, 900 src, 2918 payload) … 7.6s  When this Dharma that brings about diligence arises 
+[19/177] ^2-49,^2-50  (2 blk, 905 src, 2999 payload) … 12.1s  These, together with their retinues, constitute the 
+[20/177] ^2-51,^2-52  (2 blk, 586 src, 4239 payload) … 7.4s  Alternatively, the Sūtra Piṭaka is established for t
+[21/177] ^2-53  (1 blk, 166 src, 3766 payload) … 7.8s  Those known as the Saṅgha are of two types, distingu
+[22/177] ^2-54,^2-55,^2-56,^2-57,^2-58  (5 blk, 825 src, 4103 payload) … 8.0s  Regarding the phrase “having gone for refuge,” one s
+[23/177] ^2-59,^2-60  (2 blk, 805 src, 2968 payload) … 6.8s  Those who, throughout the days and nights,
+[24/177] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 1028 src, 4682 payload) … 8.0s  Having performed merit and not committed sin,
+[25/177] ^3-6,^3-7,^3-8,^3-9  (4 blk, 962 src, 4077 payload) … 13.7s  “Not having committed evil” indicates the complete t
+[26/177] ^4-1,^4-2,^4-3  (3 blk, 399 src, 3662 payload) … 3.8s  All the worlds tremble violently;
+[27/177] ^4-4,^4-5  (2 blk, 1165 src, 3485 payload) … 13.9s  Alternatively, it is for the sake of those who seek 
+[28/177] ^4-6  (1 blk, 772 src, 3773 payload) … 7.6s  The world of sentient beings consists of the various
+[29/177] ^4-7,^4-8,^4-9,^4-10  (4 blk, 1161 src, 4238 payload) … 11.9s  As far as the sun travels and illuminates the direct
+[30/177] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16  (6 blk, 967 src, 4197 payload) … 9.6s  This method of calculating *kalpas* constitutes the 
+[31/177] ^4-17  (1 blk, 281 src, 3121 payload) … 7.7s  "Perfumed by smoke" refers to the states of habitual
+[32/177] ^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (8 blk, 1071 src, 4185 payload) … 7.4s  The second verse was spoken with reference to *nirvā
+[33/177] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (8 blk, 1031 src, 3741 payload) … 9.2s  ! marker split failed; retrying 8 blocks singly
+    ^5-1 … 2.7s  Those who perform even a small service
+    ^5-2 … 3.5s  By traversing [this path], one attains the state of 
+    ^5-3 … 2.5s  Why did the Blessed One speak this verse? It was in 
+    ^5-4 … 2.2s  Alternatively, it appears to have been taught in ord
+    ^5-5 … 3.2s  Those who perform even a small service
+    ^5-6 … 2.1s  This means:
+    ^5-7 … 7.0s  The phrase "having traversed various higher realms" 
+    ^5-8 … 5.5s  The phrase “attaining the state of deathlessness” in
+[34/177] ^5-9,^5-10,^5-11,^5-12  (4 blk, 1095 src, 3960 payload) … 11.2s  Regarding the statement, “The Blessed One is a sourc
+[35/177] ^5-13,^5-14,^5-15,^5-16  (4 blk, 1035 src, 3785 payload) … 10.2s  The perfection of abandonment is also fourfold:
+[36/177] ^6-1,^6-2,^6-3,^6-4  (4 blk, 396 src, 3831 payload) … 5.1s  For those who dwell in this wilderness,
+[37/177] ^6-5,^6-6  (2 blk, 859 src, 2964 payload) … 6.2s  The Composition Requested in Verse:
+[38/177] ^6-7  (1 blk, 569 src, 4121 payload) … 4.1s  This refers to the antidote to the pleasure arising 
+[39/177] ^6-8,^6-9,^6-10  (3 blk, 1090 src, 3975 payload) … 11.7s  The verses of the reply are:
+[40/177] ^6-11,^6-12,^6-13,^6-14,^6-15  (5 blk, 568 src, 3130 payload) … 5.8s  Alternatively, the meaning of these four phrases sho
+[41/177] ^6-16,^6-17,^6-18,^6-19,^6-20  (5 blk, 1178 src, 3479 payload) … 8.6s  Those who are free from the afflictions of desiring 
+[42/177] ^6-21,^6-22,^6-23,^6-24,^6-25,^6-26,^6-27,^6-28,^6-29,^6-30  (10 blk, 1136 src, 3667 payload) … 10.4s  “To the extent that his very body remains” and “for 
+[43/177] ^6-31,^6-32,^6-33,^6-34  (4 blk, 1097 src, 3282 payload) … 9.7s  Those faults are also fivefold:
+[44/177] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6  (6 blk, 1129 src, 4961 payload) … 9.1s  Delighting in the Dharma, rejoicing in the Dharma,
+[45/177] ^7-7  (1 blk, 446 src, 3570 payload) … 11.8s  “Contemplating phenomena” refers to accomplishing th
+[46/177] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6  (6 blk, 1085 src, 4566 payload) … 13.4s  ! marker split failed; retrying 6 blocks singly
+    ^8-1 … 2.0s  Fascicle Two
+    ^8-2 … 3.2s  Why did the Blessed One speak this? It was in order 
+    ^8-3 … 2.4s  The mention of "the wise" is for the purpose of show
+    ^8-4 … 2.9s  It is not by means of wrong view.
+    ^8-5 … 10.1s  "In the world of living beings" refers to this world
+    ^8-6 … 3.6s  Others say that it is because the holy life is maint
+[47/177] ^8-7  (1 blk, 375 src, 2975 payload) … 7.3s  Faith (*śraddhā*) consists of, respectively, intense
+[48/177] ^8-8  (1 blk, 369 src, 3640 payload) … 8.9s  Faith is shown to be the cause for entering the subl
+[49/177] ^8-9  (1 blk, 340 src, 3564 payload) … 10.8s  In that regard, the four perfections of a bhikṣu are
+[50/177] ^8-10  (1 blk, 175 src, 2960 payload) … 3.5s  The phrase “in accordance with reality” refers to th
+[51/177] ^8-11  (1 blk, 166 src, 3570 payload) … 6.1s  "By means of faith" refers to the perfection of inte
+[52/177] ^8-12  (1 blk, 224 src, 3216 payload) … 2.9s  “Going forth from the home to the homeless state” re
+[53/177] ^8-13,^8-14,^8-15  (3 blk, 1032 src, 4046 payload) … 13.3s  Following that, how does wisdom demonstrate the caus
+[54/177] ^8-16,^8-17,^8-18,^8-19,^8-20,^8-21  (6 blk, 991 src, 4798 payload) … 11.4s  Furthermore, there are two types of individuals who 
+[55/177] ^9-1,^9-2,^9-3  (3 blk, 804 src, 3434 payload) … 11.5s  Abiding in the Dharma and perfect in ethical discipl
+[56/177] ^9-4,^9-5,^9-6  (3 blk, 351 src, 3722 payload) … 6.1s  "Dwelling in the Dharma" (*dharmastha*) refers to ha
+[57/177] ^9-7  (1 blk, 150 src, 2419 payload) … 3.8s  "Perfection of ethical discipline" means being unimp
+[58/177] ^9-8  (1 blk, 264 src, 2213 payload) … 4.4s  “Possessing a sense of shame” means having abandoned
+[59/177] ^9-9,^9-10,^9-11  (3 blk, 687 src, 3254 payload) … 9.5s  “Speaking the truth” (*satyavādin*) means speaking e
+[60/177] ^10-1,^10-2,^10-3  (3 blk, 319 src, 3338 payload) … 7.8s  Through hearing, one understands the distinctions of
+[61/177] ^10-4  (1 blk, 357 src, 2436 payload) … 8.5s  Regarding that:
+[62/177] ^10-5  (1 blk, 1032 src, 3682 payload) … 12.6s  Regarding how hearing leads to turning away from non
+[63/177] ^10-6  (1 blk, 1153 src, 2234 payload) … 8.8s  Regarding that, the basis of taking life is sentient
+[64/177] ^10-7  (1 blk, 957 src, 2038 payload) … 10.2s  The basis of taking what is not given (*adattādāna*)
+[65/177] ^10-8  (1 blk, 630 src, 4168 payload) … 7.9s  The basis of sexual misconduct is a sentient being w
+[66/177] ^10-9,^10-10,^10-11  (3 blk, 726 src, 3496 payload) … 9.9s  The basis for speaking falsehood consists of: sentie
+[67/177] ^10-12  (1 blk, 305 src, 3392 payload) … 7.6s  The basis of divisive speech (*paiśunya*) consists o
+[68/177] ^10-13  (1 blk, 224 src, 2967 payload) … 3.2s  The basis of harsh speech consists of those sentient
+[69/177] ^10-14  (1 blk, 272 src, 3211 payload) … 3.4s  The basis of idle speech is a subject matter that is
+[70/177] ^10-15  (1 blk, 225 src, 3669 payload) … 5.0s  The basis of covetousness is the wealth, food, and r
+[71/177] ^10-16  (1 blk, 165 src, 3241 payload) … 2.4s  The basis of malice (*vyāpāda*) consists of those se
+[72/177] ^10-17  (1 blk, 1164 src, 4077 payload) … 14.5s  The basis of wrong view (*mithyādṛṣṭi*) consists of 
+[73/177] ^10-18  (1 blk, 456 src, 1537 payload) … 11.6s  Furthermore, what is the meaning of the term "path o
+[74/177] ^10-19  (1 blk, 233 src, 2532 payload) … 5.3s  "Through hearing, one abandons what is meaningless."
+[75/177] ^10-20  (1 blk, 186 src, 3112 payload) … 4.2s  "Through hearing, one attains nirvāṇa." This means, 
+[76/177] ^10-21,^10-22  (2 blk, 303 src, 3945 payload) … 7.6s  The summarized meaning of this verse is that, by mea
+[77/177] ^10-23,^10-24,^10-25,^10-26  (4 blk, 931 src, 3626 payload) … 12.9s  Therefore, those who desire their own well-being and
+[78/177] ^10-27,^10-28,^10-29,^10-30  (4 blk, 1170 src, 4533 payload) … 11.3s  Likewise, the water of the Buddha’s speech also puri
+[79/177] ^10-31,^10-32,^10-33,^10-34  (4 blk, 1016 src, 4435 payload) … 13.2s  In the same way, the image of authentic primordial w
+[80/177] ^10-35,^10-36,^10-37,^10-38,^10-39  (5 blk, 1142 src, 3658 payload) … 19.5s  Likewise, although you have faith, your lack of desi
+[81/177] ^10-40,^10-41  (2 blk, 1028 src, 3859 payload) … 16.4s  A fox followed behind a lion because he desired the 
+[82/177] ^10-42,^10-43,^10-44  (3 blk, 851 src, 4591 payload) … 13.0s  As the sun moves through the sky, it performs five f
+[83/177] ^10-45,^10-46,^10-47,^10-48  (4 blk, 1132 src, 4364 payload) … 17.9s  In the same way, the sun of the Tathāgata’s word dis
+[84/177] ^10-49,^10-50,^10-51  (3 blk, 711 src, 3608 payload) … 10.9s  Therefore, those who seek the word of the Buddha sho
+[85/177] ^10-52,^10-53  (2 blk, 769 src, 3993 payload) … 16.8s  Similarly, there are three types of sentient beings 
+[86/177] ^10-54,^10-55,^10-56  (3 blk, 805 src, 4547 payload) … 9.0s  Just as rain falling upon a vessel that is overturne
+[87/177] ^11-1,^11-2  (2 blk, 437 src, 3797 payload) … 3.0s  Commit no evil whatsoever;
+[88/177] ^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9  (7 blk, 1054 src, 3932 payload) … 18.6s  In that regard, "not committing any evil whatsoever"
+[89/177] ^11-10,^11-11,^11-12  (3 blk, 549 src, 2945 payload) … 9.0s  ! marker split failed; retrying 3 blocks singly
+    ^11-10 … 6.0s  Thus it is said, and so forth; likewise, it is not a
+    ^11-11 … 2.6s  The Bhagavān teaches that one should not commit any 
+    ^11-12 … 3.7s  What is this phenomenon called "not doing"?
+[90/177] ^11-13,^11-14,^11-15,^11-16,^11-17,^11-18,^11-19,^11-20,^11-21,^11-22  (10 blk, 1131 src, 3953 payload) … 18.8s  What is called “virtue” (*kuśala*) is virtue by way 
+[91/177] ^11-23,^11-24,^11-25,^11-26,^11-27  (5 blk, 862 src, 3669 payload) … 11.5s  By way of "placing before one": it is by placing bef
+[92/177] ^11-28  (1 blk, 172 src, 2706 payload) … 4.6s  "Completely subdue your own mind." This is stated so
+[93/177] ^11-29  (1 blk, 247 src, 2651 payload) … 3.6s  "This is the teaching of the Buddha."
+[94/177] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7  (7 blk, 1168 src, 4037 payload) … 10.9s  One should perform meritorious deeds;
+[95/177] ^12-8,^12-9,^12-10  (3 blk, 390 src, 3249 payload) … 5.2s  Alternatively, the merit that is the intrinsic natur
+[96/177] ^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17  (7 blk, 1074 src, 3474 payload) … 13.0s  If one asks, “What is this so-called ‘generosity’ (*
+[97/177] ^12-18,^12-19,^12-20,^12-21  (4 blk, 1075 src, 3395 payload) … 17.6s  Furthermore, for what purpose is that gift given?
+[98/177] ^12-22,^12-23,^12-24,^12-25  (4 blk, 579 src, 3819 payload) … 11.1s  When one who is free from afflictions (*kleśa*) give
+[99/177] ^12-26  (1 blk, 185 src, 2504 payload) … 5.4s  Regarding the field: if there is a field of merit th
+[100/177] ^12-27  (1 blk, 230 src, 2808 payload) … 5.7s  If the fields of two [actions] are equal, how should
+[101/177] ^12-28  (1 blk, 230 src, 3196 payload) … 3.2s  If both the object and the field are equal, how shou
+[102/177] ^12-29  (1 blk, 408 src, 3351 payload) … 5.0s  If those two are equal, how should one understand wh
+[103/177] ^12-30  (1 blk, 428 src, 3908 payload) … 6.8s  If both of these possess the intention for *nirvāṇa*
+[104/177] ^12-31  (1 blk, 390 src, 3707 payload) … 5.0s  If both the gift here is embraced by ethical discipl
+[105/177] ^12-32  (1 blk, 295 src, 3602 payload) … 5.4s  If both have likewise become free from the attachmen
+[106/177] ^12-33  (1 blk, 377 src, 3337 payload) … 5.9s  If the frequency of performance by both is equal, an
+[107/177] ^12-34,^12-35,^12-36,^12-37,^12-38  (5 blk, 1159 src, 4290 payload) … 12.6s  Next, that which arises from ethical discipline (*śī
+[108/177] ^12-39,^12-40,^12-41  (3 blk, 942 src, 3783 payload) … 11.5s  Perfection in ritual (*vidhi*) and sphere of activit
+[109/177] ^12-42,^12-43  (2 blk, 828 src, 3317 payload) … 10.5s  That which arises from meditation is that which aris
+[110/177] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8  (8 blk, 1000 src, 4507 payload) … 9.7s  One should speak the truth and not be angry;
+[111/177] ^13-9,^13-10,^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18  (10 blk, 936 src, 3103 payload) … 11.7s  Alternatively, this verse teaches four kinds of comp
+[112/177] ^13-19,^13-20,^13-21,^13-22,^13-23,^13-24,^13-25  (7 blk, 1060 src, 2932 payload) … 16.0s  This refers to right view (*samyagdṛṣṭi*).
+[113/177] ^13-26,^13-27,^13-28  (3 blk, 652 src, 2833 payload) … 14.0s  Furthermore, in order to demonstrate the three types
+[114/177] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9,^14-10  (10 blk, 955 src, 4017 payload) … 18.1s  ! marker split failed; retrying 10 blocks singly
+    ^14-1 … 3.6s  Fascicle Three, the Final One.
+    ^14-2 … 1.8s  "One will attain nirvāṇa."
+    ^14-3 … 3.8s  Why did the Blessed One say this?
+    ^14-4 … 4.3s  "One who sees that there is no agent,
+    ^14-5 … 1.9s  Thus it is said, and likewise:
+    ^14-6 … 2.7s  If these qualities arise from their very nature,
+    ^14-7 … 2.0s  Thus it is said, and likewise:
+    ^14-8 … 1.5s  These very people who lack understanding
+    ^14-9 … 3.6s  "It is explained that the person (puruṣa) is the cau
+    ^14-10 … 3.1s  Even by means of Īśvara, one will go either to the h
+[115/177] ^14-11,^14-12,^14-13,^14-14,^14-15  (5 blk, 849 src, 2827 payload) … 9.7s  ! marker split failed; retrying 5 blocks singly
+    ^14-11 … 2.1s  It is just as it was said.
+    ^14-12 … 3.2s  Alternatively, the meaning should be understood by w
+    ^14-13 … 5.7s  "And one's intentions will be perfectly fulfilled"—t
+    ^14-14 … 1.7s  One will swiftly attain sublime enlightenment
+    ^14-15 … 5.0s  This refers to that which arises from meditation (*b
+[116/177] ^14-16,^14-17  (2 blk, 870 src, 3846 payload) … 18.3s  Furthermore, what is the meaning of the "basis of me
+[117/177] ^14-18  (1 blk, 844 src, 4317 payload) … 9.3s  Furthermore, what are the specific characteristics o
+[118/177] ^14-19  (1 blk, 735 src, 4353 payload) … 10.9s  The excellence of the material object refers to its 
+[119/177] ^14-20,^14-21,^14-22  (3 blk, 1176 src, 4267 payload) … 11.1s  The field [of merit] is distinguished by the qualiti
+[120/177] ^14-23,^14-24  (2 blk, 232 src, 3514 payload) … 5.5s  Regarding the distinction of qualities: it is as sta
+[121/177] ^14-25,^14-26,^14-27,^14-28  (4 blk, 1177 src, 3724 payload) … 15.6s  The fruits arising from ethical discipline (*śīla*) 
+[122/177] ^14-29,^14-30  (2 blk, 206 src, 3998 payload) … 4.0s  As the remedy for the affliction of lack of diligenc
+[123/177] ^14-31  (1 blk, 81 src, 2761 payload) … 1.4s  To summarize, that which arises from meditation cons
+[124/177] ^14-32  (1 blk, 147 src, 2155 payload) … 3.0s  In that regard, the mundane path consists of the med
+[125/177] ^14-33,^14-34,^14-35,^14-36  (4 blk, 665 src, 2997 payload) … 10.7s  How is it [afflicted] by thorough affliction (*saṃkl
+[126/177] ^14-37  (1 blk, 166 src, 2538 payload) … 2.4s  What is meant by "complete purification"?
+[127/177] ^14-38,^14-39,^14-40,^14-41,^14-42,^14-43  (6 blk, 1116 src, 3705 payload) … 16.4s  What is the presentation [of the branches]?
+[128/177] ^14-44,^14-45,^14-46  (3 blk, 791 src, 4185 payload) … 10.2s  In the second *dhyāna*, internal clarity (*adhyātmas
+[129/177] ^14-47  (1 blk, 133 src, 3416 payload) … 3.3s  If one asks what constitutes complete purity: it is 
+[130/177] ^14-48  (1 blk, 60 src, 3165 payload) … 1.7s  The supramundane path consists of the path of seeing
+[131/177] ^14-49  (1 blk, 655 src, 3045 payload) … 9.1s  The path of seeing consists of: the acceptance of th
+[132/177] ^14-50,^14-51  (2 blk, 776 src, 4279 payload) … 11.7s  Immediately after the supreme mundane dharma (*lauki
+[133/177] ^14-52,^14-53,^14-54  (3 blk, 1173 src, 4712 payload) … 14.3s  Following the *dharmajñāna* of suffering, there aris
+[134/177] ^14-55,^14-56,^14-57,^14-58,^14-59,^14-60  (6 blk, 1097 src, 4141 payload) … 16.7s  Then, the *dharmajñānakṣānti* (receptivity to the kn
+[135/177] ^14-61  (1 blk, 1758 src, 4138 payload) … long block, 2 parts … 26.4s  In order that those who have not seen the truths may
+[136/177] ^14-62,^14-63,^14-64  (3 blk, 1035 src, 2310 payload) … 13.9s  Cultivating the supramundane path is for the purpose
+[137/177] ^14-65  (1 blk, 171 src, 2192 payload) … 5.5s  By this, it is shown that the result arising from th
+[138/177] ^15-1,^15-2  (2 blk, 1102 src, 3839 payload) … 9.1s  Through generosity, merit greatly increases;
+[139/177] ^15-3  (1 blk, 357 src, 3831 payload) … 8.1s  Regarding the phrase “starting from the three types 
+[140/177] ^15-4,^15-5  (2 blk, 1127 src, 3410 payload) … 14.1s  Alternatively, it appears that this was taught in or
+[141/177] ^15-6,^15-7,^15-8  (3 blk, 303 src, 2146 payload) … 6.6s  “By means of perfect restraint, one does not accumul
+[142/177] ^16-1,^16-2,^16-3,^16-4  (4 blk, 563 src, 2863 payload) … 10.9s  Though adorned with ornaments, one practices the Dha
+[143/177] ^16-5  (1 blk, 460 src, 2985 payload) … 13.9s  Based on meditation, there are four ways of accompli
+[144/177] ^16-6,^16-7  (2 blk, 521 src, 4199 payload) … 8.7s  One should understand that the abandonment of the fo
+[145/177] ^17-1,^17-2,^17-3,^17-4,^17-5  (5 blk, 1017 src, 3776 payload) … 18.9s  Faith, a sense of shame, ethical discipline, and gen
+[146/177] ^17-6,^17-7,^17-8,^17-9  (4 blk, 1184 src, 3905 payload) … 13.5s  In this context, faith is the clarity of the mind.
+[147/177] ^17-10,^17-11,^17-12,^17-13,^17-14,^17-15  (6 blk, 1056 src, 4752 payload) … 20.1s  The basis (*āśraya*) is the substance to be given (*
+[148/177] ^18-1,^18-2,^18-3,^18-4,^18-5,^18-6,^18-7,^18-8,^18-9,^18-10  (10 blk, 1162 src, 3754 payload) … 15.8s  "What are these discarded things,
+[149/177] ^18-11,^18-12  (2 blk, 516 src, 2727 payload) … 9.7s  “Seeing that” refers to the aspect of impermanence t
+[150/177] ^19-1,^19-2,^19-3,^19-4,^19-5  (5 blk, 1168 src, 4189 payload) … 15.8s  Alas! Conditioned phenomena are impermanent;
+[151/177] ^19-6  (1 blk, 291 src, 3509 payload) … 11.2s  Its systematic presentation should also be understoo
+[152/177] ^19-7,^19-8,^19-9  (3 blk, 526 src, 3126 payload) … 8.3s  In this regard, according to their characteristics, 
+[153/177] ^19-10  (1 blk, 850 src, 3520 payload) … 9.2s  Regarding profundity: cessation is the pacification 
+[154/177] ^19-11  (1 blk, 263 src, 3640 payload) … 7.6s  Through thorough affliction (*saṃkleśa*), its branch
+[155/177] ^19-12  (1 blk, 50 src, 1867 payload) … 2.1s  In the ultimate sense, it is the destruction of the 
+[156/177] ^19-13  (1 blk, 145 src, 2171 payload) … 2.3s  The incomplete [attainments] are those subsumed by t
+[157/177] ^19-14  (1 blk, 96 src, 2535 payload) … 3.7s  "Complete" refers to that which is subsumed within t
+[158/177] ^19-15  (1 blk, 49 src, 2046 payload) … 2.0s  Those who are without ornaments are those liberated 
+[159/177] ^19-16  (1 blk, 92 src, 2066 payload) … 5.1s  Those who possess the ornaments are those liberated 
+[160/177] ^19-17  (1 blk, 88 src, 1926 payload) … 4.5s  Because there is a distinction, [they are] those lib
+[161/177] ^19-18  (1 blk, 89 src, 1927 payload) … 5.7s  They are particularly exalted because the perfectly 
+[162/177] ^19-19  (1 blk, 72 src, 2014 payload) … 2.4s  That which is with remainder refers to the sphere of
+[163/177] ^19-20  (1 blk, 66 src, 2003 payload) … 2.3s  By "without remainder" is meant the sphere of nirvan
+[164/177] ^19-21,^19-22,^19-23,^19-24  (4 blk, 1044 src, 3140 payload) … 13.5s  In terms of its synonyms, as it has been said:
+[165/177] ^19-25,^19-26,^19-27,^19-28,^19-29,^19-30,^19-31,^19-32,^19-33,^19-34  (10 blk, 1069 src, 4024 payload) … 18.6s  If those two types of separation exist, suffering wi
+[166/177] ^19-35,^19-36,^19-37,^19-38,^19-39,^19-40  (6 blk, 751 src, 2825 payload) … 9.8s  “Protector” (*trāṇa*) is so called because it averts
+[167/177] ^19-41  (1 blk, 549 src, 2524 payload) … 10.3s  It is blissful because it is free from the fears of 
+[168/177] ^19-42  (1 blk, 407 src, 3569 payload) … 6.6s  What is the meaning of the word *khe ma* (alas)?
+[169/177] ^19-43,^19-44,^19-45,^19-46  (4 blk, 1068 src, 4778 payload) … 15.0s  Regarding the term “formations” (*saṃskāra*): this w
+[170/177] ^19-47,^19-48,^19-49  (3 blk, 1155 src, 3068 payload) … 19.6s  “Having arisen, they are subject to destruction” ref
+[171/177] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6,^20-7  (7 blk, 1104 src, 3887 payload) … 19.7s  The end of all accumulation is exhaustion;
+[172/177] ^20-8,^20-9,^20-10,^20-11,^20-12,^20-13  (6 blk, 1117 src, 3444 payload) … 17.2s  If these four types of entities are themselves imper
+[173/177] ^20-14  (1 blk, 198 src, 2647 payload) … 4.2s  The statement "the end of life is death" demonstrate
+[174/177] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6,^21-7  (7 blk, 931 src, 3565 payload) … 15.2s  May the world be peaceful and the harvests be bounti
+[175/177] ^21-8,^21-9,^21-10,^21-11  (4 blk, 992 src, 2892 payload) … 14.1s  Alternatively, it appears that this was taught with 
+[176/177] ^b-1  (1 blk, 96 src, 2736 payload) … 9.7s  The Summary of the Meaning of the Verses of the Trea
+[177/177] ^b-2  (1 blk, 122 src, 2137 payload) … 6.7s  Translated by the Indian preceptor Dharmakara and th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEZ-en.md  (529/529 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEZ-en.jsonl
+calls  177 planned for 529 blocks; 529 blocks translated
+note   5 batch(es) fell back to one-block calls: ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8; ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6; ^11-10,^11-11,^11-12; ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9,^14-10; ^14-11,^14-12,^14-13,^14-14,^14-15
+note   164 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→9, ^1-1: 1→5, ^1-2: 1→7, ^1-5: 1→7, ^2-7: 1→3, ^2-8: 1→2, ^2-9: 1→6, ^2-11: 4→5, ^2-13: 1→18, ^2-16: 1→2 …
+
+===== 2026-12-21T12:55:29 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEZ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 117 total, 0 already in ledger, 117 to do
+batching   : 6 call(s) for 117 heading(s)
+[1/6] 20 heading(s) ^0… 11.3s  A Treatise Entitled *A Summary of the Meaning of the
+[2/6] 20 heading(s) ^4-1-0… 9.8s  The Faults of Saṃsāra
+[3/6] 20 heading(s) ^10-1-0… 8.7s  Through hearing, one understands the distinctions of
+[4/6] 20 heading(s) ^11-4-0… 11.0s  This is the teaching of the Buddha.
+[5/6] 20 heading(s) ^14-3-0… 8.0s  Arisen from Meditation (*bhāvanāmaya*)
+[6/6] 17 heading(s) ^19-1-4-0… 8.4s  The Ultimate (*paramārtha*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEZ-en.md  (117 heading(s) translated this run)

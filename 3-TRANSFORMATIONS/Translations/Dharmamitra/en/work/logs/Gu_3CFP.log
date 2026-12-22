@@ -1,0 +1,227 @@
+
+===== 2026-12-20T19:34:31 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 514 total, 0 already in ledger, 514 to do
+batching   : 141 calls for 514 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/141] ^I-1  (1 blk, 142 src, 1088 payload) … 38.8s  In the language of India: *Bodhisattvabhūmivṛtti*
+[2/141] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 815 src, 2481 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.2s  ! marker split failed; retrying 6 blocks singly
+    ^1-1 … 6.0s  Homage to the Noble Mañjuśrī, the Youthful.
+    ^1-2 … 12.2s  Out of a desire to benefit all sentient beings,
+    ^1-3 … 4.4s  What is the purpose for composing this verse?
+    ^1-4 … 3.0s  Having seen the great significance of the treatise,
+    ^1-5 … 4.8s  Thus it was said. Because the great significance of 
+    ^1-6 … 7.5s  Alternatively, it means "realization," because it pr
+[3/141] ^1-7,^1-8,^1-9  (3 blk, 1154 src, 4012 payload) … 22.0s  “Going” (*gati*) refers to that which has gone, that
+[4/141] ^1-10,^1-11  (2 blk, 258 src, 2101 payload) … 6.3s  The summarized meaning of this section on the *Bodhi
+[5/141] ^1-12  (1 blk, 1094 src, 3208 payload) … 15.2s  The concluding sections of the *Yogasthāna* consist 
+[6/141] ^1-13,^1-14,^1-15,^1-16  (4 blk, 1187 src, 2443 payload) … 30.9s  Why is it said that “perfectly complete awakening is
+[7/141] ^1-17,^1-18,^1-19,^1-20  (4 blk, 878 src, 4352 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+99.5s  Regarding the phrase "engaged for the sake of one’s 
+[8/141] ^1-21,^1-22  (2 blk, 1084 src, 3340 payload) … 12.9s  In brief, the signs of the lineage of the perfection
+[9/141] ^1-23,^1-24,^1-25,^1-26  (4 blk, 1193 src, 3606 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+112.6s  Regarding the teaching beginning with the phrase “su
+[10/141] ^1-27,^1-28,^1-29  (3 blk, 995 src, 4156 payload) … 14.1s  Regarding the discussion in terms of enjoyment (*bho
+[11/141] ^1-30,^1-31,^1-32,^1-33  (4 blk, 1147 src, 4222 payload) … 18.4s  Regarding the term "non-virtuous" (*akuśala*), it re
+[12/141] ^1-34,^1-35,^1-36  (3 blk, 987 src, 4098 payload) … 14.3s  Regarding the phrase, “Even when harmed, one does no
+[13/141] ^1-37,^1-38,^1-39  (3 blk, 708 src, 4475 payload) … 10.1s  One who possesses the concordant result (*niṣyanda*)
+[14/141] ^1-40,^1-41  (2 blk, 733 src, 3891 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+79.1s  Regarding the specific meaning of insatiable diligen
+[15/141] ^1-42  (1 blk, 869 src, 3862 payload) … 19.6s  The summarized meaning of the signs of the *dhyāna-p
+[16/141] ^1-43  (1 blk, 775 src, 4040 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.1s  In this regard, the distinction is as follows:
+[17/141] ^1-44  (1 blk, 898 src, 3833 payload) … 8.2s  Regarding the phrase "naturally endowed with such qu
+[18/141] ^1-45  (1 blk, 656 src, 4025 payload) … 6.1s  The summarized meaning of the four secondary afflict
+[19/141] ^1-46  (1 blk, 922 src, 3712 payload) … 11.1s  The summarized meaning of the Chapter on the Spiritu
+[20/141] ^1-47  (1 blk, 698 src, 4089 payload) … 10.6s  There are four specific distinctions regarding the c
+[21/141] ^1-48,^1-49,^1-50,^1-51,^1-52  (5 blk, 1084 src, 4296 payload) … 7.8s  Regarding the objection concerning factors incompati
+[22/141] ^1-53,^1-54,^1-55  (3 blk, 939 src, 3116 payload) … 10.1s  Regarding the phrase "establishing all sentient bein
+[23/141] ^1-56,^1-57,^1-58  (3 blk, 1161 src, 4985 payload) … 13.5s  Alternatively, it is "virtuous" (*kuśala*) by virtue
+[24/141] ^1-59,^1-60,^1-61,^1-62,^1-63,^1-64,^1-65  (7 blk, 1150 src, 4967 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+117.8s  That which is called "abiding" refers to the *tathāg
+[25/141] ^1-66,^1-67,^1-68  (3 blk, 1117 src, 4682 payload) … 16.8s  Heedlessness, laziness, and a predominance of lack o
+[26/141] ^1-69,^1-70  (2 blk, 937 src, 4443 payload) … 10.6s  It should be understood that the statement, “The exc
+[27/141] ^1-71,^1-72  (2 blk, 904 src, 4653 payload) … 8.3s  Through four causes, a bodhisattva becomes preeminen
+[28/141] ^1-73,^1-74,^1-75,^1-76,^1-77  (5 blk, 1116 src, 4686 payload) … 15.8s  Regarding the summarized meaning of the ground and t
+[29/141] ^1-78,^1-79,^1-80  (3 blk, 1025 src, 3393 payload) … 11.9s  Next are the benefits in this life and in future liv
+[30/141] ^1-81  (1 blk, 1276 src, 4667 payload) … 14.7s  The summarized meaning of the benefits of a bodhisat
+[31/141] ^1-82,^1-83  (2 blk, 761 src, 2017 payload) … 7.3s  Regarding the phrase “thus generating the mind”: thi
+[32/141] ^1-84  (1 blk, 561 src, 3634 payload) … 4.7s  Regarding the phrase “all of those”:
+[33/141] ^1-85,^1-86  (2 blk, 918 src, 3613 payload) … 13.0s  In that regard, "exclusive" is of two kinds: 
+[34/141] ^1-87,^1-88,^1-89  (3 blk, 1133 src, 4815 payload) … 10.8s  Regarding the title “An Explanation of the Buddhas a
+[35/141] ^1-90,^1-91,^1-92  (3 blk, 944 src, 3712 payload) … 9.5s  “Desiring gain” means desiring to obtain superior ac
+[36/141] ^1-93,^1-94,^1-95  (3 blk, 1034 src, 4722 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+73.4s  Furthermore, regarding what is called "patience": it
+[37/141] ^1-96,^1-97,^1-98,^1-99  (4 blk, 1109 src, 4032 payload) … 11.1s  “Deterioration of ethical discipline” (*śīla-vipatti
+[38/141] ^1-100,^1-101,^1-102,^1-103,^1-104  (5 blk, 1128 src, 4460 payload) … 10.0s  The summarized meaning of the four causes is as foll
+[39/141] ^1-105,^1-106,^1-107,^1-108,^1-109  (5 blk, 1066 src, 4430 payload) … 12.4s  The bliss of pacification (*upaśama-sukha*).
+[40/141] ^1-110,^1-111,^1-112,^1-113,^1-114  (5 blk, 1103 src, 4355 payload) … 9.6s  Alternatively, the causes comprised of the sense fac
+[41/141] ^1-115,^1-116,^1-117,^1-118,^1-119,^1-120  (6 blk, 1129 src, 4322 payload) … 12.0s  What is meant by “abiding for a long time”?
+[42/141] ^1-121,^1-122,^1-123,^1-124,^1-125,^1-126,^1-127,^1-128  (8 blk, 1161 src, 3600 payload) … 29.8s  Regarding the phrase “having great roots”: it means 
+[43/141] ^1-129,^1-130  (2 blk, 822 src, 3036 payload) … 16.2s  Regarding the "male entity": it is that by possessin
+[44/141] ^1-131,^1-132  (2 blk, 499 src, 4334 payload) … 14.3s  Regarding "thoroughly conquering pride":
+[45/141] ^1-133  (1 blk, 847 src, 3885 payload) … 13.3s  Regarding the phrase “by two causes”:
+[46/141] ^1-134,^1-135,^1-136,^1-137  (4 blk, 1193 src, 4979 payload) … 20.5s  The essence of engaging in activity is to provide se
+[47/141] ^1-138,^1-139,^1-140,^1-141,^1-142,^1-143,^1-144,^1-145  (8 blk, 1170 src, 4133 payload) … 18.8s  Regarding the phrase “and also for those who have co
+[48/141] ^1-146,^1-147,^1-148,^1-149,^1-150  (5 blk, 1129 src, 3634 payload) … 23.4s  Regarding the phrase “the great multitude of people 
+[49/141] ^1-151,^1-152,^1-153,^1-154,^1-155,^1-156  (6 blk, 1040 src, 4312 payload) … 13.4s  Regarding the phrase “when a bodhisattva has become 
+[50/141] ^1-157,^1-158,^1-159,^1-160,^1-161,^1-162,^1-163  (7 blk, 1155 src, 3547 payload) … 18.6s  Regarding the phrase "having cultivated the immeasur
+[51/141] ^1-164,^1-165,^1-166,^1-167,^1-168,^1-169,^1-170  (7 blk, 1026 src, 3528 payload) … 14.0s  Regarding the phrase "arisen from primordial wisdom"
+[52/141] ^1-171,^1-172,^1-173,^1-174,^1-175,^1-176  (6 blk, 1147 src, 3852 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+23.7s  Regarding the phrase "conditioned phenomena":
+[53/141] ^1-177,^1-178,^1-179,^1-180,^1-181,^1-182  (6 blk, 1108 src, 3526 payload) … 22.2s  Regarding the phrase “accompanied by suffering and m
+[54/141] ^1-183,^1-184,^1-185,^1-186  (4 blk, 900 src, 3699 payload) … 26.8s  Regarding the phrase "the mundane purity of ordinary
+[55/141] ^1-187,^1-188,^1-189,^1-190,^1-191  (5 blk, 978 src, 4064 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+106.4s  The summarized meaning of the ten aspects of the wel
+[56/141] ^1-192,^1-193,^1-194  (3 blk, 1151 src, 3410 payload) … 29.9s  Regarding the phrase, “by a cognition that functions
+[57/141] ^1-195,^1-196,^1-197  (3 blk, 1131 src, 4297 payload) … 25.8s  To demonstrate that, the phrase "by way of the name 
+[58/141] ^1-198,^1-199,^1-200,^1-201,^1-202,^1-203,^1-204,^1-205  (8 blk, 880 src, 4259 payload) … 20.2s  One should understand that dialectical reasoning (*t
+[59/141] ^1-206,^1-207,^1-208  (3 blk, 1178 src, 3842 payload) … 24.2s  If one asks why it is said to be "the objective doma
+[60/141] ^1-209,^1-210,^1-211,^1-212,^1-213  (5 blk, 1049 src, 2936 payload) … 30.3s  Regarding the term "knowledge that leads to clear re
+[61/141] ^1-214,^1-215,^1-216,^1-217,^1-218,^1-219,^1-220,^1-221,^1-222  (9 blk, 1133 src, 3373 payload) … 21.3s  Proliferation (*prapañca*) refers to the five aggreg
+[62/141] ^1-223,^1-224,^1-225,^1-226,^1-227  (5 blk, 1185 src, 3665 payload) … 18.3s  Regarding the statement, “one does not conceptualize
+[63/141] ^1-228,^1-229,^1-230,^1-231,^1-232,^1-233,^1-234,^1-235,^1-236,^1-237  (10 blk, 1164 src, 4209 payload) … 12.4s  Regarding the phrase "which phenomena and which enti
+[64/141] ^1-238,^1-239,^1-240,^1-241,^1-242  (5 blk, 1060 src, 3215 payload) … 21.2s  As for the statement, "All the faults of superimposi
+[65/141] ^1-243,^1-244,^1-245,^1-246  (4 blk, 1040 src, 3815 payload) … 16.0s  Regarding the phrase “that by which it is empty”: it
+[66/141] ^1-247,^1-248,^1-249,^1-250  (4 blk, 1064 src, 4310 payload) … 9.8s  Regarding the phrase “a bodhisattva who has attained
+[67/141] ^1-251  (1 blk, 265 src, 3133 payload) … 4.5s  First, the summarized meaning, which is comprised so
+[68/141] ^1-252  (1 blk, 1762 src, 4491 payload) … long block, 2 parts … 36.4s  If one asks how those various distinctions of aspect
+[69/141] ^1-253  (1 blk, 356 src, 1418 payload) … 2.5s  Regarding the phrase, “the unsurpassable middle way 
+[70/141] ^1-254  (1 blk, 842 src, 2829 payload) … 12.3s  Regarding the statement, "It should be understood th
+[71/141] ^1-255  (1 blk, 847 src, 3979 payload) … 12.2s  The benefits of that method are thoroughly demonstra
+[72/141] ^1-256  (1 blk, 1074 src, 4240 payload) … 21.0s  Having correctly demonstrated the authentic applicat
+[73/141] ^1-257  (1 blk, 1321 src, 2383 payload) … 19.0s  For those followers of this Dharma, the *Bhavasamkrā
+[74/141] ^1-258,^1-259,^1-260  (3 blk, 1110 src, 2366 payload) … 21.0s  The first and second are inferior, because they cons
+[75/141] ^1-261,^1-262  (2 blk, 804 src, 4124 payload) … 9.2s  Regarding the phrase "other than that": it also refe
+[76/141] ^1-263  (1 blk, 708 src, 3890 payload) … 16.9s  In that regard, the transformation of the wind eleme
+[77/141] ^1-264  (1 blk, 897 src, 3785 payload) … 13.6s  As for going and coming: when the wind element abidi
+[78/141] ^1-265,^1-266  (2 blk, 643 src, 4126 payload) … 16.5s  By what activity does one become invisible and, havi
+[79/141] ^1-267  (1 blk, 911 src, 3749 payload) … 12.9s  Regarding that, what is the primary manner in which 
+[80/141] ^1-268  (1 blk, 1039 src, 4452 payload) … 20.0s  If one asks how that speech is the emanation of perf
+[81/141] ^1-269  (1 blk, 1296 src, 2358 payload) … 17.9s  The summarized meaning of the recollection of former
+[82/141] ^1-270  (1 blk, 767 src, 1829 payload) … 26.9s  The summarized meaning of the knowledge of the divin
+[83/141] ^1-271  (1 blk, 1228 src, 4099 payload) … 19.9s  Regarding the knowledge of death and rebirth mention
+[84/141] ^1-272  (1 blk, 1649 src, 2711 payload) … long block, 2 parts … 24.2s  The summarized meaning of this is as follows:
+[85/141] ^1-273,^1-274,^1-275  (3 blk, 1144 src, 2400 payload) … 15.0s  He also thoroughly knows the immeasurable mind. He k
+[86/141] ^1-276,^1-277,^1-278,^1-279  (4 blk, 1137 src, 4816 payload) … 18.9s  Regarding the meaning of the seventh [power], the kn
+[87/141] ^1-280,^1-281,^1-282,^1-283,^1-284,^1-285,^1-286,^1-287,^1-288,^1-289  (10 blk, 1111 src, 4466 payload) … 15.8s  Regarding the phrase, "It also becomes a collection 
+[88/141] ^1-290,^1-291,^1-292,^1-293,^1-294,^1-295  (6 blk, 1071 src, 3855 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+106.2s  The ripened fruit of being born as a deity in the sp
+[89/141] ^1-296,^1-297,^1-298,^1-299,^1-300  (5 blk, 729 src, 4086 payload) … 17.7s  Regarding the phrase "from the time of being about t
+[90/141] ^1-301,^1-302  (2 blk, 749 src, 2964 payload) … 23.6s  In this regard, if one wonders what the essential na
+[91/141] ^1-303  (1 blk, 734 src, 3850 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+45.3s  Vases,
+[92/141] ^1-304,^1-305,^1-306  (3 blk, 1178 src, 4921 payload) … 19.8s  Regarding what is called “maturation” (*vipāka*):
+[93/141] ^1-307,^1-308,^1-309,^1-310  (4 blk, 1092 src, 4216 payload) … 47.0s  The summarized meaning of the twenty-seven methods f
+[94/141] ^1-311,^1-312,^1-313,^1-314  (4 blk, 1121 src, 4745 payload) … 19.0s  Regarding the phrase “based upon the patience of cor
+[95/141] ^1-315,^1-316  (2 blk, 775 src, 3833 payload) … 11.7s  Inspiring interest through miraculous powers (*ṛddhi
+[96/141] ^1-317,^1-318,^1-319  (3 blk, 1175 src, 4527 payload) … 23.1s  Bringing to full maturity is twofold:
+[97/141] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1178 src, 3861 payload) … 23.7s  In brief, regarding the statement, “Awakening (*bodh
+[98/141] ^2-5  (1 blk, 513 src, 3625 payload) … 17.0s  The summarized meaning of the seven excellences is a
+[99/141] ^2-6  (1 blk, 760 src, 3706 payload) … 11.6s  Regarding the statement, "Because he speaks without 
+[100/141] ^2-7,^2-8  (2 blk, 966 src, 3934 payload) … 18.3s  Regarding the so-called "three types of clear knowle
+[101/141] ^2-9,^2-10,^2-11,^2-12,^2-13  (5 blk, 1134 src, 4939 payload) … 21.9s  ! marker split failed; retrying 5 blocks singly
+    ^2-9 … 8.1s  Regarding the phrase "the Teacher of gods and humans
+    ^2-10 … 12.5s  As for the authentic teaching that definitively esta
+    ^2-11 …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+25.3s  As it is said in the *Catuḥśataka* (Four Hundred Sta
+    ^2-12 …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+
+STOPPED at ^2-12: cat-translate failed after 6 attempts: <urlopen error [Errno 54] Connection reset by peer>
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFP-en.md  (331/514 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFP-en.jsonl
+calls  141 planned for 514 blocks; 331 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6; ^2-9,^2-10,^2-11,^2-12,^2-13
+note   138 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-2: 4→3, ^1-3: 1→3, ^1-7: 1→7, ^1-8: 3→1, ^1-10: 1→5, ^1-12: 1→7, ^1-17: 1→10, ^1-18: 1→3, ^1-20: 1→3 …
+note   run stopped early at ^2-12; re-run to resume
+
+===== 2026-12-20T20:25:17 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 0 already in ledger, 7 to do
+batching   : 1 call(s) for 7 heading(s)
+[1/1] 7 heading(s) ^0…     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+347.9s  The Commentary on the *Bodhisattvabhūmi*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFP-en.md  (7 heading(s) translated this run)
+
+===== 2026-12-21T01:40:46 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFP.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 514 total, 331 already in ledger, 183 to do
+batching   : 41 calls for 183 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/41] ^2-12,^2-13,^2-14,^2-15,^2-16,^2-17  (6 blk, 937 src, 3934 payload) … 10.1s  Without relying upon your teaching,
+[2/41] ^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (6 blk, 764 src, 3034 payload) … 14.9s  ! marker split failed; retrying 6 blocks singly
+    ^2-18 … 6.1s  Thus, it has been taught; therefore, it is said that
+    ^2-19 … 1.6s  Furthermore, as it is stated in that very praise by 
+    ^2-20 … 2.0s  The ultimate reality is not perceived as reality,
+    ^2-21 … 2.2s  Although most wish to abandon what is meaningless,
+    ^2-22 … 1.9s  In dependence upon you, in whatever way is appropria
+    ^2-23 … 1.5s  Both are realized;
+[3/41] ^2-24,^2-25,^2-26,^2-27  (4 blk, 1107 src, 3164 payload) … 16.4s  Thus it is taught. Therefore, he reveals all meaning
+[4/41] ^2-28  (1 blk, 1968 src, 4109 payload) … long block, 2 parts … 21.5s  If one asks, "In what way is he the Dharma?"
+[5/41] ^2-29  (1 blk, 103 src, 1165 payload) … 4.8s  This concludes the seventh chapter, the classificati
+[6/41] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1026 src, 2612 payload) … 7.2s  The Summary:
+[7/41] ^3-8,^3-9,^3-10  (3 blk, 1033 src, 3724 payload) … 6.2s  For those who have not yet entered, there is the tra
+[8/41] ^3-11  (1 blk, 623 src, 4268 payload) … 4.1s  The eight bases of devotion are:
+[9/41] ^3-12  (1 blk, 779 src, 4006 payload) … 7.2s  Furthermore, there are seven other aspects of the te
+[10/41] ^3-13,^3-14,^3-15  (3 blk, 1025 src, 4419 payload) … 7.6s  Regarding the phrase “repeatedly cultivating familia
+[11/41] ^3-16,^3-17,^3-18,^3-19,^3-20,^3-21  (6 blk, 1053 src, 3790 payload) … 8.8s  Regarding the section titled "The Mode of Teaching t
+[12/41] ^3-22,^3-23,^3-24  (3 blk, 608 src, 3312 payload) … 5.6s  Regarding the mode of teaching the complete accompli
+[13/41] ^3-25,^3-26,^3-27,^3-28,^3-29  (5 blk, 1184 src, 4214 payload) … 7.3s  Regarding the phrases "perception preceded by a name
+[14/41] ^3-30,^3-31,^3-32,^3-33,^3-34,^3-35,^3-36,^3-37  (8 blk, 1119 src, 3494 payload) … 8.5s  That which leads is the leader (*nāyaka*); that itse
+[15/41] ^3-38,^3-39,^3-40  (3 blk, 985 src, 3455 payload) … 9.0s  Regarding "providing an occasion" (*avakāśadāna*): t
+[16/41] ^3-41,^3-42,^3-43  (3 blk, 1047 src, 4210 payload) … 9.1s  Regarding the phrase “other than that, beginning wit
+[17/41] ^3-44,^3-45,^3-46,^3-47  (4 blk, 1161 src, 4191 payload) … 12.5s  Regarding the phrase “following after the result lat
+[18/41] ^3-48,^3-49,^3-50  (3 blk, 1067 src, 4776 payload) … 8.1s  Regarding the phrase “endowed with a corresponding m
+[19/41] ^3-51,^3-52,^3-53,^3-54,^3-55  (5 blk, 1120 src, 4944 payload) … 9.4s  Those phenomena that are prohibited regarding the bo
+[20/41] ^3-56,^3-57,^3-58,^3-59,^3-60,^3-61,^3-62,^3-63  (8 blk, 1034 src, 3663 payload) … 7.4s  Regarding the phrase “from the initial engagement”: 
+[21/41] ^3-64,^3-65,^3-66,^3-67,^3-68,^3-69  (6 blk, 1144 src, 3755 payload) … 7.2s  Regarding the summarized meaning of the eight types 
+[22/41] ^3-70,^3-71,^3-72,^3-73,^3-74  (5 blk, 1049 src, 3643 payload) … 7.1s  “Thoroughly discriminating” (*pravicaya*) refers to 
+[23/41] ^3-75,^3-76,^3-77,^3-78,^3-79  (5 blk, 749 src, 3759 payload) … 5.1s  Wisdom is that which is the wisdom of thorough inves
+[24/41] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7  (7 blk, 1106 src, 3485 payload) … 6.1s  Since the summarized meaning of the summary verse be
+[25/41] ^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16  (9 blk, 1150 src, 3103 payload) … 7.2s  “Allowing to act as one pleases” means allowing [oth
+[26/41] ^4-17,^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24  (8 blk, 837 src, 2552 payload) … 6.2s  "How does one think?" means "even with the mind."
+[27/41] ^4-25,^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34  (10 blk, 920 src, 3608 payload) … 6.2s  Regarding the field of compassion, one should apply 
+[28/41] ^4-35,^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44  (10 blk, 702 src, 2501 payload) … 4.6s  "To produce" means to cause increase to be attained.
+[29/41] ^4-45,^4-46,^4-47,^4-48,^4-49,^4-50,^4-51,^4-52,^4-53,^4-54  (10 blk, 1025 src, 3113 payload) … 8.7s  That which has become superior is treated as a pheno
+[30/41] ^4-55,^4-56,^4-57,^4-58,^4-59  (5 blk, 840 src, 2924 payload) … 6.3s  Regarding the etymology: it is called *dāna* (giving
+[31/41] ^4-60,^4-61,^4-62,^4-63  (4 blk, 1180 src, 4026 payload) … 7.2s  Beginning from the phrase “purity of intention,” it 
+[32/41] ^4-64,^4-65  (2 blk, 881 src, 3690 payload) … 5.9s  In that regard, “a bodhisattva harms himself” means 
+[33/41] ^4-66,^4-67,^4-68,^4-69  (4 blk, 969 src, 4457 payload) … 5.2s  The summarized meaning of generosity from every pers
+[34/41] ^4-70,^4-71,^4-72,^4-73  (4 blk, 1076 src, 3996 payload) … 6.1s  The summarized meaning of generosity in all its aspe
+[35/41] ^4-74,^4-75  (2 blk, 1145 src, 4274 payload) … 6.4s  Those born with a body desire only these things, and
+[36/41] ^4-76,^4-77,^4-78,^4-79  (4 blk, 1007 src, 3563 payload) … 7.5s  Those who, having seen with their eyes, desire to co
+[37/41] ^4-80  (1 blk, 656 src, 3463 payload) … 5.7s  Regarding the phrase "the classification of the givi
+[38/41] ^4-81  (1 blk, 856 src, 4263 payload) … 7.2s  If one asks, "What fault is there in accumulating [w
+[39/41] ^4-82,^4-83  (2 blk, 1074 src, 4320 payload) … 6.9s  Furthermore, how is it that [merit] is accumulated?
+[40/41] ^4-84,^4-85  (2 blk, 837 src, 3290 payload) … 4.4s  Regarding the phrase “having no expectation of recei
+[41/41] ^b-1  (1 blk, 250 src, 3472 payload) … 1.9s  The detailed classification of ethical discipline ha
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFP-en.md  (514/514 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFP-en.jsonl
+calls  41 planned for 183 blocks; 183 blocks translated
+note   1 batch(es) fell back to one-block calls: ^2-18,^2-19,^2-20,^2-21,^2-22,^2-23
+note   47 block(s) where the translation's line count differs from the source's (id: source→output): ^2-18: 1→5, ^2-24: 1→11, ^2-28: 1→18, ^3-11: 1→16, ^3-12: 1→3, ^3-13: 1→9, ^3-14: 1→5, ^3-15: 1→4, ^3-16: 1→4, ^3-18: 1→2 …
+
+===== 2026-12-21T01:46:16 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFP.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 7 total, 7 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFP-en.md  (0 heading(s) translated this run)

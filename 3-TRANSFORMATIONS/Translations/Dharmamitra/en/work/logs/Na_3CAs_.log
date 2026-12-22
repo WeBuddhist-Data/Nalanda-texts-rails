@@ -1,0 +1,104 @@
+
+===== 2026-12-21T08:21:50 blocks
+source     : 1-SOURCES/Commentaries/Na_3CAs_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 232 total, 0 already in ledger, 232 to do
+batching   : 79 calls for 232 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/79] ^I-1  (1 blk, 139 src, 1085 payload) … 2.1s  In the language of India:
+[2/79] ^1-1,^1-2,^1-3  (3 blk, 498 src, 2121 payload) … 7.2s  Whether it be abiding, arising, or ceasing; existenc
+[3/79] ^1-4,^1-5,^1-6  (3 blk, 360 src, 2945 payload) … 6.7s  There is no self, nor is there non-self, nor both se
+[4/79] ^1-7,^1-8,^1-9  (3 blk, 324 src, 2661 payload) … 4.4s  Because the intrinsic nature of all things
+[5/79] ^1-10,^1-11,^1-12  (3 blk, 669 src, 2929 payload) … 8.3s  Because it already exists, that which exists does no
+[6/79] ^1-13,^1-14,^1-15  (3 blk, 1051 src, 4350 payload) … 6.6s  That which has already arisen is not to be produced.
+[7/79] ^1-16,^1-17,^1-18,^1-19  (4 blk, 889 src, 4373 payload) … 7.0s  If the effect exists, the cause is that which posses
+[8/79] ^1-20,^1-21,^1-22,^1-23  (4 blk, 518 src, 3774 payload) … 6.4s  Without one, there are no many;
+[9/79] ^1-24,^1-25  (2 blk, 752 src, 3070 payload) … 6.4s  Those twelve links of dependent origination,
+[10/79] ^1-26,^1-27  (2 blk, 279 src, 3499 payload) … 2.9s  Impermanent, not permanent, and selfless;
+[11/79] ^1-28,^1-29,^1-30  (3 blk, 254 src, 3796 payload) … 2.8s  If those do not exist, then the ignorance
+[12/79] ^1-31  (1 blk, 125 src, 2054 payload) … 2.5s  Ignorance and formative factors do not arise without
+[13/79] ^1-32,^1-33,^1-34,^1-35  (4 blk, 453 src, 2617 payload) … 4.0s  How can that which is not established by way of its 
+[14/79] ^1-36,^1-37,^1-38  (3 blk, 332 src, 2575 payload) … 3.7s  The father is not the son, and the son is not the fa
+[15/79] ^1-39,^1-40,^1-41  (3 blk, 320 src, 2653 payload) … 6.6s  Just as the pleasures and pains that depend on the o
+[16/79] ^1-42,^1-43,^1-44  (3 blk, 219 src, 2479 payload) … 2.5s  If things did not exist by way of their own intrinsi
+[17/79] ^1-45,^1-46,^1-47,^1-48  (4 blk, 679 src, 2692 payload) … 13.0s  That which is established by way of its own nature w
+[18/79] ^1-49,^1-50,^1-51  (3 blk, 403 src, 3163 payload) … 5.5s  How could that which is nonexistent
+[19/79] ^1-52,^1-53,^1-54  (3 blk, 401 src, 2891 payload) … 6.1s  If things are empty,
+[20/79] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60  (6 blk, 1072 src, 3464 payload) … 7.3s  Entity and non-entity do not exist simultaneously.
+[21/79] ^1-61,^1-62,^1-63  (3 blk, 450 src, 3344 payload) … 3.7s  Without an entity (*bhāva*), there is no non-entity 
+[22/79] ^1-64,^1-65,^1-66  (3 blk, 314 src, 2873 payload) … 6.1s  If a thing exists, it is permanent;
+[23/79] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72  (6 blk, 491 src, 2745 payload) … 5.9s  Because of the continuum, that [fault] does not exis
+[24/79] ^1-73,^1-74,^1-75,^1-76,^1-77,^1-78  (6 blk, 657 src, 2848 payload) … 6.8s  Seeing arising and ceasing, one passes beyond sorrow
+[25/79] ^1-79,^1-80,^1-81,^1-82,^1-83  (5 blk, 280 src, 2877 payload) … 4.9s  If there is neither arising nor ceasing,
+[26/79] ^1-84,^1-85,^1-86,^1-87  (4 blk, 444 src, 2212 payload) … 9.7s  Furthermore:
+[27/79] ^1-88,^1-89,^1-90,^1-91  (4 blk, 355 src, 2719 payload) … 7.0s  If cessation were to abide anywhere,
+[28/79] ^1-92,^1-93  (2 blk, 432 src, 2549 payload) … 3.6s  The characteristic is established from the basis of 
+[29/79] ^1-94,^1-95  (2 blk, 213 src, 3112 payload) … 3.1s  By this, cause and effect,
+[30/79] ^1-96,^1-97  (2 blk, 1114 src, 3906 payload) … 6.7s  Because they do not abide, because they are establis
+[31/79] ^1-98,^1-99  (2 blk, 203 src, 3976 payload) … 4.0s  Here it is said:
+[32/79] ^1-100,^1-101,^1-102  (3 blk, 419 src, 2306 payload) … 3.8s  Because arising, abiding, and ceasing—
+[33/79] ^1-103,^1-104,^1-105  (3 blk, 777 src, 3221 payload) … 7.9s  That which has not disintegrated does not disintegra
+[34/79] ^1-106,^1-107,^1-108  (3 blk, 426 src, 3956 payload) … 3.3s  Conditioned and unconditioned,
+[35/79] ^1-109,^1-110,^1-111  (3 blk, 381 src, 2918 payload) … 8.4s  The Blessed One has taught that karma abides.
+[36/79] ^1-112,^1-113,^1-114  (3 blk, 325 src, 2708 payload) … 5.5s  Because it has been taught that there is no intrinsi
+[37/79] ^1-115,^1-116,^1-117  (3 blk, 576 src, 2905 payload) … 4.2s  Furthermore:
+[38/79] ^1-118,^1-119,^1-120,^1-121  (4 blk, 366 src, 3133 payload) … 4.0s  Furthermore:
+[39/79] ^1-122,^1-123  (2 blk, 347 src, 2283 payload) … 3.1s  Karma has the afflictions as its cause;
+[40/79] ^1-124,^1-125,^1-126  (3 blk, 324 src, 2586 payload) … 4.0s  If there is no action, there is no agent.
+[41/79] ^1-127,^1-128,^1-129  (3 blk, 364 src, 2665 payload) … 3.0s  When one thoroughly understands that actions are emp
+[42/79] ^1-130  (1 blk, 129 src, 2317 payload) … 2.3s  Just as the Blessed Tathāgata
+[43/79] ^1-131  (1 blk, 119 src, 2276 payload) … 1.4s  From that, a thousand emanations of the Tathāgata ap
+[44/79] ^1-132,^1-133,^1-134  (3 blk, 478 src, 2775 payload) … 4.2s  Likewise, the agent is similar to an emanation;
+[45/79] ^1-135,^1-136,^1-137  (3 blk, 500 src, 3074 payload) … 4.2s  If karma existed by way of its own intrinsic nature 
+[46/79] ^1-138,^1-139,^1-140  (3 blk, 508 src, 3277 payload) … 4.3s  Regarding the statements “it exists” and “it does no
+[47/79] ^1-141,^1-142,^1-143,^1-144  (4 blk, 909 src, 3711 payload) … 6.7s  If form arises from the elements,
+[48/79] ^1-145,^1-146,^1-147  (3 blk, 332 src, 3767 payload) … 3.1s  Since the four are not one,
+[49/79] ^1-148,^1-149,^1-150  (3 blk, 901 src, 3166 payload) … 7.0s  If you argue that it exists because of a sign,
+[50/79] ^1-151,^1-152,^1-153,^1-154  (4 blk, 571 src, 4209 payload) … 7.1s  If form were to be apprehended,
+[51/79] ^1-155,^1-156,^1-157  (3 blk, 527 src, 3002 payload) … 4.1s  If, because the arising of cognition is momentary,
+[52/79] ^1-158,^1-159,^1-160  (3 blk, 308 src, 2990 payload) … 4.2s  Since color and shape are never
+[53/79] ^1-161,^1-162,^1-163,^1-164  (4 blk, 473 src, 2623 payload) … 4.9s  Visual consciousness does not exist in the eye,
+[54/79] ^1-165  (1 blk, 122 src, 2278 payload) … 2.1s  If the eye does not see itself,
+[55/79] ^1-166  (1 blk, 130 src, 2161 payload) … 2.0s  The eye is empty of its own self-nature;
+[56/79] ^1-167  (1 blk, 1372 src, 3261 payload) … 8.5s  Regarding the term "likewise" (*tathā*):
+[57/79] ^1-168,^1-169,^1-170,^1-171  (4 blk, 965 src, 2221 payload) … 9.2s  Because the intrinsic nature (*svabhāva*) of all thi
+[58/79] ^1-172,^1-173,^1-174,^1-175,^1-176,^1-177,^1-178  (7 blk, 1167 src, 4654 payload) … 10.2s  Here it is said:
+[59/79] ^1-179,^1-180,^1-181  (3 blk, 297 src, 3034 payload) … 2.6s  If one [sense-base] were to come into contact simult
+[60/79] ^1-182,^1-183,^1-184  (3 blk, 332 src, 2507 payload) … 4.5s  Since the three do not exist and do not abide,
+[61/79] ^1-185,^1-186  (2 blk, 365 src, 2638 payload) … 3.3s  In dependence upon the internal and external sense b
+[62/79] ^1-187,^1-188,^1-189,^1-190,^1-191  (5 blk, 421 src, 2729 payload) … 3.1s  Since consciousness arises in dependence upon the ob
+[63/79] ^1-192,^1-193,^1-194,^1-195  (4 blk, 431 src, 2588 payload) … 10.1s  Everything is impermanent, or else it is impermanent
+[64/79] ^1-196,^1-197,^1-198  (3 blk, 336 src, 2607 payload) … 5.2s  The attractive, the unattractive, and the distorted—
+[65/79] ^1-199,^1-200  (2 blk, 453 src, 2690 payload) … 5.2s  Because one is attached to that, averse to that,
+[66/79] ^1-201,^1-202  (2 blk, 351 src, 2941 payload) … 3.5s  Whatever is to be conceptually analyzed does not exi
+[67/79] ^1-203,^1-204  (2 blk, 309 src, 3412 payload) … 4.6s  Because of seeing correctly, there is no ignorance
+[68/79] ^1-205,^1-206,^1-207  (3 blk, 306 src, 3003 payload) … 3.1s  Whatever arises in dependence on something,
+[69/79] ^1-208,^1-209,^1-210,^1-211  (4 blk, 208 src, 2344 payload) … 3.1s  Whatever conceptualization regards as real
+[70/79] ^1-212,^1-213  (2 blk, 293 src, 2089 payload) … 4.2s  Because of seeing reality, one thoroughly understand
+[71/79] ^1-214,^1-215,^1-216,^1-217  (4 blk, 662 src, 2835 payload) … 4.5s  Conditioned phenomena are like a city of gandharvas,
+[72/79] ^1-218,^1-219  (2 blk, 246 src, 2986 payload) … 2.1s  Since all things are empty of intrinsic nature,
+[73/79] ^1-220,^1-221  (2 blk, 350 src, 2685 payload) … 7.1s  The ultimate truth is exhausted in that.
+[74/79] ^1-222,^1-223  (2 blk, 383 src, 2844 payload) … 4.6s  The worldly teaching is not destroyed,
+[75/79] ^1-224,^1-225,^1-226  (3 blk, 337 src, 3309 payload) … 2.5s  Regarding the statement, “Depending on this, that ar
+[76/79] ^1-227,^1-228  (2 blk, 317 src, 2562 payload) … 2.8s  The faithful, who are dedicated to seeking the authe
+[77/79] ^1-229  (1 blk, 117 src, 2548 payload) … 1.6s  Having understood this very principle of conditional
+[78/79] ^b-1  (1 blk, 81 src, 2495 payload) … 1.8s  The Explanation of the Seventy Stanzas on Emptiness.
+[79/79] ^b-2  (1 blk, 101 src, 2351 payload) … 2.5s  It was requested and finalized by the Indian precept
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAs_-en.md  (232/232 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAs_-en.jsonl
+calls  79 planned for 232 blocks; 232 blocks translated
+note   64 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-2: 1→4, ^1-3: 1→3, ^1-5: 1→3, ^1-6: 1→5, ^1-8: 1→3, ^1-12: 1→4, ^1-17: 1→3, ^1-22: 1→2, ^1-25: 1→3 …
+
+===== 2026-12-21T08:28:19 --headings
+source     : 1-SOURCES/Commentaries/Na_3CAs_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 78 total, 0 already in ledger, 78 to do
+batching   : 4 call(s) for 78 heading(s)
+[1/4] 20 heading(s) ^0… 4.6s  The Commentary on the *Seventy Stanzas on Emptiness*
+[2/4] 20 heading(s) ^1-18-0… 5.3s  Verse eighteen
+[3/4] 20 heading(s) ^1-38-0… 7.0s  Verse Thirty-Eight
+[4/4] 18 heading(s) ^1-58-0… 3.6s  Verse Fifty-Eight
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAs_-en.md  (78 heading(s) translated this run)

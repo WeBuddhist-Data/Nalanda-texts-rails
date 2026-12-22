@@ -101,6 +101,16 @@ def counts(src, track, tag):
     return len(blocks & done_b), len(blocks), len(heads & done_h), len(heads)
 
 
+def _is_corpus_run(pid):
+    """True if pid is still a dm_corpus.py driver (pids get reused after a run dies)."""
+    try:
+        out = subprocess.run(["ps", "-o", "command=", "-p", str(pid)],
+                             capture_output=True, text=True, timeout=10).stdout
+    except Exception:  # noqa: BLE001 — cannot tell: assume it is live
+        return True
+    return "dm_corpus" in out
+
+
 class Lock:
     """An O_EXCL lock file holding our pid; a lock left by a dead process is taken over."""
 
@@ -120,6 +130,8 @@ class Lock:
                 try:
                     pid = int(self.path.read_text().strip() or 0)
                     os.kill(pid, 0)
+                    if not _is_corpus_run(pid):
+                        raise ProcessLookupError  # pid reused by another program: stale
                     return False  # a live process holds it
                 except (ValueError, ProcessLookupError):
                     self.path.unlink(missing_ok=True)  # stale: its process is gone

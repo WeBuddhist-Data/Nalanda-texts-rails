@@ -1,0 +1,913 @@
+
+===== 2026-12-21T06:46:28 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDb_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3970 total, 0 already in ledger, 3970 to do
+batching   : 647 calls for 3970 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/647] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1114 src, 2259 payload) … 13.0s  In order to establish the point that "one should not
+[2/647] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19  (10 blk, 934 src, 3098 payload) … 13.4s  Whatever is the agent of an action is expressed by t
+[3/647] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 811 src, 3072 payload) … 10.3s  It is just as it has been stated.
+[4/647] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (6 blk, 1060 src, 3396 payload) … 12.8s  Furthermore, comparison (*upamāna*) is also incapabl
+[5/647] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42  (7 blk, 1072 src, 3990 payload) … 11.7s  That which is called "inciting" refers to speech tha
+[6/647] ^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49  (7 blk, 1117 src, 4061 payload) … 12.5s  By this, it is shown that because it is devoid of th
+[7/647] ^1-50,^1-51,^1-52,^1-53,^1-54  (5 blk, 1050 src, 3758 payload) … 10.7s  The formal argument (*prayoga*) is as follows: Whate
+[8/647] ^1-55,^1-56,^1-57,^1-58,^1-59,^1-60  (6 blk, 901 src, 4296 payload) … 11.6s  If one were to investigate in this way, saying, "An 
+[9/647] ^1-61,^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70  (10 blk, 950 src, 3150 payload) … 13.9s  Since this has been established as scripture (*āgama
+[10/647] ^1-71,^1-72,^1-73,^1-74,^1-75,^1-76,^1-77  (7 blk, 1131 src, 3001 payload) … 14.1s  Regarding the phrase “by means of the absence of an 
+[11/647] ^1-78,^1-79,^1-80,^1-81,^1-82,^1-83  (6 blk, 986 src, 4268 payload) … 13.2s  If one asks, “What then?”
+[12/647] ^1-84,^1-85,^1-86,^1-87  (4 blk, 1138 src, 4122 payload) … 13.5s  Likewise, in order to establish the characteristics 
+[13/647] ^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94,^1-95,^1-96  (9 blk, 1112 src, 4571 payload) … 22.9s  In that case, since it is a functional entity (*bhāv
+[14/647] ^1-97,^1-98,^1-99,^1-100,^1-101,^1-102  (6 blk, 1110 src, 3241 payload) … 16.8s  In general, once it is established that sound is imp
+[15/647] ^1-103,^1-104,^1-105,^1-106,^1-107,^1-108  (6 blk, 1023 src, 3891 payload) … 15.0s  If one asks, “In what way, then, does that invalidat
+[16/647] ^1-109,^1-110,^1-111,^1-112,^1-113,^1-114,^1-115,^1-116,^1-117,^1-118  (10 blk, 1108 src, 3670 payload) … 11.9s  If one asks, “What then?” [it is] by the power of va
+[17/647] ^1-119,^1-120,^1-121,^1-122,^1-123,^1-124,^1-125,^1-126,^1-127  (9 blk, 1092 src, 3413 payload) … 11.7s  Impermanence is established through the direct perce
+[18/647] ^1-128,^1-129,^1-130,^1-131,^1-132,^1-133,^1-134,^1-135,^1-136,^1-137  (10 blk, 1186 src, 3656 payload) … 13.9s  “By certain distinctions” refers to [distinctions su
+[19/647] ^1-138,^1-139,^1-140,^1-141,^1-142,^1-143,^1-144,^1-145,^1-146,^1-147  (10 blk, 973 src, 2897 payload) … 11.5s  The term “that” (*tat*) refers to the sound of the w
+[20/647] ^1-148,^1-149,^1-150,^1-151,^1-152,^1-153,^1-154,^1-155,^1-156,^1-157  (10 blk, 873 src, 2673 payload) … 10.3s  That which was heard yesterday is the property to be
+[21/647] ^1-158,^1-159,^1-160,^1-161,^1-162,^1-163,^1-164,^1-165,^1-166  (9 blk, 1164 src, 3616 payload) … 7.6s  Regarding the phrase "because at that time it posses
+[22/647] ^1-167,^1-168,^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175  (9 blk, 1144 src, 3354 payload) … 7.7s  Regarding the phrase “contradicted by perception,” t
+[23/647] ^1-176,^1-177,^1-178,^1-179,^1-180,^1-181  (6 blk, 1146 src, 3967 payload) … 11.4s  The phrase “therefore” (*tasmāt*) serves to conclude
+[24/647] ^1-182,^1-183,^1-184,^1-185,^1-186,^1-187,^1-188  (7 blk, 1002 src, 3782 payload) … 9.5s  ! marker split failed; retrying 7 blocks singly
+    ^1-182 … 3.0s  For example, just as objects such as vases are destr
+    ^1-183 … 1.6s  If, due to their genus, vases and so forth were to b
+    ^1-184 … 2.3s  At that time, one should state how it contradicts wh
+    ^1-185 … 2.2s  What has been stated applies equally to this case as
+    ^1-186 … 1.3s  If [the letters] ga and so forth were identical to t
+    ^1-187 … 1.3s  All such [verses] beginning with these words should 
+    ^1-188 … 6.6s  In this way, because their locations, times, and age
+[25/647] ^1-189,^1-190,^1-191,^1-192,^1-193,^1-194,^1-195,^1-196  (8 blk, 1124 src, 4205 payload) … 7.9s  But is it not established that individual manifestat
+[26/647] ^1-197,^1-198,^1-199,^1-200,^1-201,^1-202  (6 blk, 1069 src, 3391 payload) … 6.9s  To explain here that the thesis is not contradicted 
+[27/647] ^1-203,^1-204,^1-205  (3 blk, 1120 src, 3551 payload) … 11.5s  But if wind is not an object of the ear, then its co
+[28/647] ^1-206,^1-207,^1-208,^1-209  (4 blk, 722 src, 3340 payload) … 5.9s  Alternatively, by the phrase “those,” two types of c
+[29/647] ^1-210,^1-211,^1-212  (3 blk, 896 src, 3892 payload) … 6.8s  But if you argue that the apprehension of "greatness
+[30/647] ^1-213,^1-214,^1-215,^1-216,^1-217  (5 blk, 1010 src, 4763 payload) … 6.5s  If that were not the case, then because [the univers
+[31/647] ^1-218,^1-219,^1-220,^1-221  (4 blk, 1052 src, 3996 payload) … 6.4s  If that [manifestation] is the manifestation of soun
+[32/647] ^1-222,^1-223,^1-224,^1-225,^1-226  (5 blk, 1106 src, 4102 payload) … 5.9s  If it is argued: “Even if space is partless, neverth
+[33/647] ^1-227,^1-228,^1-229,^1-230,^1-231,^1-232  (6 blk, 1170 src, 3852 payload) … 15.8s  One might think: "The ear is the space delimited by 
+[34/647] ^1-233,^1-234,^1-235,^1-236,^1-237,^1-238,^1-239  (7 blk, 901 src, 3594 payload) … 6.1s  "This very [word]" refers to the apprehension of all
+[35/647] ^1-240,^1-241,^1-242,^1-243,^1-244,^1-245  (6 blk, 1158 src, 3541 payload) … 12.6s  In that regard, the *sthira* (the stable/constant el
+[36/647] ^1-246,^1-247,^1-248,^1-249,^1-250,^1-251  (6 blk, 1027 src, 3855 payload) … 5.8s  Regarding the statement, “A single woman is called b
+[37/647] ^1-252,^1-253,^1-254,^1-255,^1-256,^1-257  (6 blk, 977 src, 3987 payload) … 8.0s  The phrase “therefore” (*tasmāt*) serves as a conclu
+[38/647] ^1-258,^1-259,^1-260,^1-261,^1-262,^1-263  (6 blk, 1112 src, 3796 payload) … 8.4s  The same critique and analysis apply to sound being 
+[39/647] ^1-264,^1-265,^1-266,^1-267,^1-268,^1-269,^1-270  (7 blk, 1178 src, 3580 payload) … 7.7s  The phrase "therefore" serves as a conclusion. Conse
+[40/647] ^1-271,^1-272,^1-273,^1-274,^1-275,^1-276,^1-277,^1-278,^1-279,^1-280  (10 blk, 1008 src, 3420 payload) … 11.3s  In the same way, this should also be applied to the 
+[41/647] ^1-281,^1-282,^1-283,^1-284,^1-285  (5 blk, 1104 src, 2977 payload) … 6.2s  Furthermore, that moving wind, together with the win
+[42/647] ^1-286,^1-287,^1-288,^1-289,^1-290,^1-291,^1-292,^1-293,^1-294,^1-295  (10 blk, 1096 src, 4727 payload) … 7.6s  If it is asked, “Why is sound not perceived when it 
+[43/647] ^1-296,^1-297,^1-298,^1-299,^1-300,^1-301,^1-302,^1-303,^1-304,^1-305  (10 blk, 1099 src, 3179 payload) … 9.4s  It is also inferior because it is subject to destruc
+[44/647] ^1-306,^1-307,^1-308,^1-309,^1-310,^1-311  (6 blk, 950 src, 2947 payload) … 7.3s  Alternatively, in order to demonstrate that there is
+[45/647] ^1-312,^1-313,^1-314,^1-315  (4 blk, 980 src, 3587 payload) … 11.2s  If it is the case that the support for mere sounds,
+[46/647] ^1-316,^1-317,^1-318,^1-319,^1-320,^1-321,^1-322  (7 blk, 1140 src, 3832 payload) … 11.2s  With the words “However,” and so forth, the author a
+[47/647] ^1-323,^1-324,^1-325,^1-326,^1-327  (5 blk, 1023 src, 3568 payload) … 10.0s  Alternatively, if it is asked: "How can there be par
+[48/647] ^1-328,^1-329,^1-330,^1-331,^1-332,^1-333,^1-334  (7 blk, 1060 src, 3673 payload) … 8.0s  But since the ear, sound, and space—all three—are pa
+[49/647] ^1-335,^1-336,^1-337,^1-338,^1-339,^1-340,^1-341  (7 blk, 998 src, 2952 payload) … 8.5s  Regarding the phrase “capable of properly producing 
+[50/647] ^1-342,^1-343  (2 blk, 970 src, 3256 payload) … 8.3s  Thus, having first demonstrated that there is no fau
+[51/647] ^1-344,^1-345,^1-346,^1-347,^1-348  (5 blk, 1165 src, 5004 payload) … 8.0s  The term “goes” (*gacchati*) means that whatever has
+[52/647] ^1-349,^1-350,^1-351,^1-352,^1-353,^1-354,^1-355,^1-356,^1-357,^1-358  (10 blk, 976 src, 3382 payload) … 11.4s  If one asks, "Then what is it?"
+[53/647] ^1-359,^1-360,^1-361,^1-362,^1-363  (5 blk, 1156 src, 3426 payload) … 8.0s  Furthermore, how is it to be understood that it is t
+[54/647] ^1-364,^1-365,^1-366,^1-367  (4 blk, 914 src, 3213 payload) … 6.4s  ! marker split failed; retrying 4 blocks singly
+    ^1-364 … 3.5s  Now, if one asks how the specific capacity for perfo
+    ^1-365 … 2.2s  Regarding the aspect of having properly accomplished
+    ^1-366 … 1.5s  Regarding the statement:
+    ^1-367 … 4.7s  "The two faults of yours are reversed," it is said.
+[55/647] ^1-368,^1-369,^1-370,^1-371  (4 blk, 861 src, 3750 payload) … 6.0s  Some read: “The statement of two faults is erroneous
+[56/647] ^1-372,^1-373,^1-374,^1-375,^1-376,^1-377,^1-378,^1-379,^1-380,^1-381  (10 blk, 950 src, 3328 payload) … 6.6s  But is it not the case that for water and so forth, 
+[57/647] ^1-382,^1-383,^1-384,^1-385,^1-386,^1-387,^1-388,^1-389,^1-390  (9 blk, 1141 src, 2963 payload) … 11.0s  But even if the sun is a single entity, is it not th
+[58/647] ^1-391,^1-392,^1-393,^1-394,^1-395,^1-396,^1-397,^1-398,^1-399,^1-400  (10 blk, 1180 src, 3505 payload) … 9.9s  In the same way, we maintain that even if the sound 
+[59/647] ^1-401,^1-402,^1-403,^1-404,^1-405,^1-406,^1-407,^1-408,^1-409,^1-410  (10 blk, 867 src, 3104 payload) … 8.5s  As it is said:
+[60/647] ^1-411,^1-412,^1-413,^1-414,^1-415,^1-416,^1-417,^1-418,^1-419  (9 blk, 1095 src, 2930 payload) … 8.3s  Why is that?
+[61/647] ^1-420,^1-421,^1-422,^1-423,^1-424,^1-425  (6 blk, 1144 src, 3683 payload) … 10.6s  Why is this so?
+[62/647] ^1-426,^1-427,^1-428  (3 blk, 789 src, 3237 payload) … 6.1s  By means of the phrase “If [it is] gradual,” and so 
+[63/647] ^1-429,^1-430,^1-431  (3 blk, 1176 src, 4675 payload) … 8.9s  In order to demonstrate that the very differentiatio
+[64/647] ^1-432,^1-433,^1-434,^1-435  (4 blk, 1107 src, 3451 payload) … 6.8s  Furthermore, if one wonders, "If the object does not
+[65/647] ^1-436,^1-437,^1-438,^1-439,^1-440,^1-441,^1-442,^1-443  (8 blk, 1120 src, 4377 payload) … 8.2s  But is this not merely proving what is already estab
+[66/647] ^1-444,^1-445,^1-446,^1-447  (4 blk, 802 src, 3422 payload) … 8.7s  But how can it be said that there is no certainty? I
+[67/647] ^1-448,^1-449,^1-450,^1-451  (4 blk, 980 src, 3575 payload) … 7.8s  If it is argued: “Just as the light of a lamp and so
+[68/647] ^1-452,^1-453,^1-454,^1-455  (4 blk, 1082 src, 3858 payload) … 9.3s  Furthermore, let alone the notion of "realizing simi
+[69/647] ^1-456,^1-457,^1-458  (3 blk, 978 src, 4406 payload) … 7.7s  Furthermore, the claim that “this very [word] causes
+[70/647] ^1-459,^1-460,^1-461,^1-462,^1-463,^1-464  (6 blk, 973 src, 4224 payload) … 10.6s  If it is asked, “In that case, at the time of conven
+[71/647] ^1-465,^1-466,^1-467,^1-468,^1-469,^1-470,^1-471  (7 blk, 1109 src, 3724 payload) … 13.1s  In order to demonstrate that sound is eternal becaus
+[72/647] ^1-472,^1-473,^1-474,^1-475,^1-476,^1-477,^1-478,^1-479,^1-480  (9 blk, 1153 src, 3611 payload) … 9.1s  If it is argued, “Well then, that which is currently
+[73/647] ^1-481,^1-482,^1-483,^1-484,^1-485  (5 blk, 913 src, 3363 payload) … 7.9s  He provides the answer beginning with the words, “As
+[74/647] ^1-486,^1-487,^1-488,^1-489,^1-490,^1-491  (6 blk, 1032 src, 3669 payload) … 10.8s  Furthermore, if the connection were distinct for eac
+[75/647] ^1-492,^1-493,^1-494,^1-495,^1-496,^1-497,^1-498  (7 blk, 1022 src, 3576 payload) … 11.5s  The response is:
+[76/647] ^1-499,^1-500,^1-501,^1-502,^1-503,^1-504,^1-505,^1-506  (8 blk, 1076 src, 3091 payload) … 10.8s  Furthermore, if it is asserted that [the relationshi
+[77/647] ^1-507,^1-508,^1-509,^1-510,^1-511,^1-512  (6 blk, 1168 src, 3161 payload) … 8.7s  In this context, there is no distinct result either.
+[78/647] ^1-513,^1-514,^1-515,^1-516,^1-517,^1-518  (6 blk, 1113 src, 4168 payload) … 9.9s  It is illogical for existence and non-existence to c
+[79/647] ^1-519,^1-520,^1-521,^1-522,^1-523,^1-524  (6 blk, 1086 src, 4415 payload) … 11.4s  Apprehension and non-apprehension are not contradict
+[80/647] ^1-525,^1-526,^1-527,^1-528,^1-529,^1-530,^1-531,^1-532,^1-533,^1-534  (10 blk, 1069 src, 3122 payload) … 9.9s  Therefore, even if the object exists, because certai
+[81/647] ^1-535,^1-536,^1-537,^1-538,^1-539,^1-540,^1-541  (7 blk, 1127 src, 3191 payload) … 8.9s  That is analogous to the sense faculties. For instan
+[82/647] ^1-542,^1-543,^1-544,^1-545,^1-546,^1-547,^1-548,^1-549  (8 blk, 1166 src, 3418 payload) … 9.6s  Otherwise, the meaning is that linguistic convention
+[83/647] ^1-550,^1-551,^1-552,^1-553,^1-554,^1-555,^1-556  (7 blk, 1130 src, 3942 payload) … 8.6s  ! marker split failed; retrying 7 blocks singly
+    ^1-550 … 5.7s  Furthermore, because it depends upon the intention o
+    ^1-551 … 3.2s  To provide a detailed commentary on this very point:
+    ^1-552 … 2.6s  Thus it is said, and so forth. According to you—the 
+    ^1-553 … 1.8s  Therefore, [sound] is produced merely by the act of 
+    ^1-554 … 2.7s  The formal argument is as follows: Whatever is produ
+    ^1-555 … 2.0s  The statement that even the sequence of syllables is
+    ^1-556 … 2.3s  Whatever arises through the power of a person’s inte
+[84/647] ^1-557,^1-558,^1-559,^1-560,^1-561,^1-562,^1-563,^1-564,^1-565  (9 blk, 1189 src, 3490 payload) … 10.6s  The principle is this: the sequence of phonemes (*ak
+[85/647] ^1-566,^1-567,^1-568,^1-569,^1-570,^1-571,^1-572,^1-573  (8 blk, 1129 src, 3480 payload) … 9.3s  The response here begins with the words “For the tim
+[86/647] ^1-574,^1-575,^1-576,^1-577,^1-578,^1-579,^1-580  (7 blk, 1181 src, 3682 payload) … 8.9s  To demonstrate that the two reasons stated—"because 
+[87/647] ^1-581,^1-582,^1-583,^1-584  (4 blk, 988 src, 4405 payload) … 8.1s  In some places, the reading is “sequence and so fort
+[88/647] ^1-585,^1-586  (2 blk, 635 src, 3560 payload) … 5.4s  However, if the sequence of letters such as *ga* and
+[89/647] ^1-587,^1-588,^1-589  (3 blk, 1022 src, 4751 payload) … 7.4s  Furthermore, those things which are said to impel [a
+[90/647] ^1-590,^1-591,^1-592  (3 blk, 1026 src, 3536 payload) … 7.4s  Even if those mere sounds (*dhvani*) are impermanent
+[91/647] ^1-593,^1-594,^1-595  (3 blk, 1053 src, 4097 payload) … 11.8s  Furthermore, if one asks: "How is it that when one c
+[92/647] ^1-596,^1-597,^1-598,^1-599  (4 blk, 1065 src, 3688 payload) … 8.3s  Regarding those who read the text as *cha* (part/asp
+[93/647] ^1-600,^1-601,^1-602,^1-603,^1-604,^1-605,^1-606,^1-607  (8 blk, 1173 src, 4588 payload) … 7.8s  If one asks, "What is established by that?" it is st
+[94/647] ^1-608,^1-609,^1-610,^1-611,^1-612  (5 blk, 1162 src, 3758 payload) … 8.8s  ! marker split failed; retrying 5 blocks singly
+    ^1-608 … 5.6s  It is as explained above. Therefore, if one asks how
+    ^1-609 … 3.1s  Even if this [universal] pervades all entities, neve
+    ^1-610 … 2.7s  If that is so, one might ask: "If it is differentiat
+    ^1-611 … 5.0s  Therefore, the phrase "by means of words" and so for
+    ^1-612 … 1.3s  The phrase "even some such as these" refers to the n
+[95/647] ^1-613,^1-614,^1-615,^1-616,^1-617,^1-618  (6 blk, 1152 src, 3608 payload) … 10.3s  Now, if sequence is a property of time or a property
+[96/647] ^1-619,^1-620,^1-621,^1-622,^1-623,^1-624,^1-625,^1-626  (8 blk, 1138 src, 3980 payload) … 11.8s  However, if it does not perish, then it is logical t
+[97/647] ^1-627,^1-628,^1-629,^1-630,^1-631,^1-632,^1-633,^1-634,^1-635,^1-636  (10 blk, 1064 src, 3860 payload) … 9.5s  By those [proponents] who are capable of realizing t
+[98/647] ^1-637,^1-638,^1-639,^1-640,^1-641,^1-642,^1-643,^1-644,^1-645  (9 blk, 974 src, 3695 payload) … 13.0s  For worldly people, [sound] is of the nature of mere
+[99/647] ^1-646,^1-647,^1-648,^1-649,^1-650,^1-651  (6 blk, 1120 src, 3605 payload) … 9.3s  Furthermore, for us, because the subject—the sound c
+[100/647] ^1-652,^1-653,^1-654,^1-655  (4 blk, 1096 src, 3762 payload) … 9.1s  To demonstrate that very point:
+[101/647] ^1-656,^1-657,^1-658,^1-659  (4 blk, 975 src, 4611 payload) … 7.1s  Having thus extensively refuted the thesis that “sou
+[102/647] ^1-660,^1-661,^1-662,^1-663  (4 blk, 1074 src, 3998 payload) … 10.8s  In that case, if that which is established for both 
+[103/647] ^1-664,^1-665,^1-666,^1-667,^1-668  (5 blk, 1098 src, 4363 payload) … 9.6s  Furthermore, regarding the position of difference (*
+[104/647] ^1-669,^1-670,^1-671,^1-672,^1-673,^1-674,^1-675,^1-676  (8 blk, 1191 src, 4563 payload) … 10.9s  It is well known that the Buddhist tradition maintai
+[105/647] ^1-677,^1-678,^1-679,^1-680,^1-681,^1-682,^1-683,^1-684,^1-685,^1-686  (10 blk, 829 src, 3085 payload) … 7.9s  It is said that at this stage, it will become clear 
+[106/647] ^1-687,^1-688,^1-689,^1-690,^1-691,^1-692,^1-693,^1-694  (8 blk, 1060 src, 3383 payload) … 9.7s  "In that regard" (*tatra*) refers to sound (*śabda*)
+[107/647] ^1-695,^1-696,^1-697,^1-698  (4 blk, 1030 src, 3504 payload) … 10.1s  If, however, the position is that [the universal] is
+[108/647] ^1-699,^1-700,^1-701,^1-702,^1-703  (5 blk, 1073 src, 4658 payload) … 7.4s  Even if the term “destruction” (*vināśa*) is a gener
+[109/647] ^1-704,^1-705,^1-706,^1-707,^1-708,^1-709  (6 blk, 1108 src, 3518 payload) … 13.2s  The passage beginning with “If [it is argued that] t
+[110/647] ^1-710,^1-711,^1-712,^1-713,^1-714,^1-715,^1-716,^1-717,^1-718,^1-719  (10 blk, 1133 src, 3926 payload) … 10.6s  Furthermore, that which is composed of words is a hu
+[111/647] ^1-720,^1-721,^1-722,^1-723,^1-724,^1-725,^1-726  (7 blk, 1189 src, 3773 payload) … 9.2s  Regarding the proof [of the Veda’s authorlessness] b
+[112/647] ^1-727,^1-728,^1-729,^1-730,^1-731,^1-732,^1-733  (7 blk, 1052 src, 3629 payload) … 7.1s  Regarding the emphasis on expressing another meaning
+[113/647] ^1-734,^1-735,^1-736,^1-737,^1-738,^1-739,^1-740,^1-741  (8 blk, 1168 src, 4253 payload) … 8.3s  If one asks, “What then?”
+[114/647] ^1-742,^1-743,^1-744  (3 blk, 642 src, 3146 payload) … 4.9s  Nor is it the second [alternative]. As it has been s
+[115/647] ^1-745,^1-746,^1-747  (3 blk, 1098 src, 4025 payload) … 7.3s  If the Veda is, as it appears, common to all and is 
+[116/647] ^1-748,^1-749,^1-750,^1-751,^1-752,^1-753,^1-754,^1-755  (8 blk, 1104 src, 3450 payload) … 7.5s  Just as it has been established through positive and
+[117/647] ^1-756,^1-757  (2 blk, 764 src, 2653 payload) … 6.0s  Statements such as these are like the ravings of a m
+[118/647] ^1-758,^1-759  (2 blk, 1031 src, 4572 payload) … 8.4s  In this regard, there is also no contradiction by pe
+[119/647] ^1-760,^1-761,^1-762,^1-763,^1-764,^1-765  (6 blk, 1048 src, 2733 payload) … 5.8s  If one were to think: “If it is accepted that the Ve
+[120/647] ^1-766,^1-767,^1-768  (3 blk, 728 src, 3002 payload) … 5.0s  The claim that all cognitions caused by the Vedas ar
+[121/647] ^1-769,^1-770,^1-771,^1-772  (4 blk, 972 src, 4286 payload) … 6.0s  The response is made with the words, "It is not so,"
+[122/647] ^1-773,^1-774,^1-775,^1-776,^1-777  (5 blk, 1102 src, 3789 payload) … 11.4s  Regarding the statement, “As long as it remains a la
+[123/647] ^1-778,^1-779,^1-780,^1-781,^1-782  (5 blk, 829 src, 3410 payload) … 8.9s  Furthermore, it is not the case that we accept some 
+[124/647] ^1-783,^1-784,^1-785,^1-786,^1-787,^1-788,^1-789,^1-790  (8 blk, 990 src, 2929 payload) … 10.3s  If you think: “The Veda itself causes this person to
+[125/647] ^1-791,^1-792,^1-793,^1-794,^1-795,^1-796,^1-797,^1-798,^1-799,^1-800  (10 blk, 1016 src, 3133 payload) … 11.8s  Granted that a person, depending [on other factors],
+[126/647] ^1-801,^1-802,^1-803,^1-804,^1-805,^1-806,^1-807  (7 blk, 1182 src, 3498 payload) … 14.4s  It is explained that, just as the words of those bor
+[127/647] ^1-808,^1-809,^1-810,^1-811,^1-812,^1-813,^1-814,^1-815,^1-816,^1-817  (10 blk, 1040 src, 3916 payload) … 9.2s  The function of a relationship (*sambandha*) is prec
+[128/647] ^1-818,^1-819,^1-820,^1-821,^1-822,^1-823,^1-824  (7 blk, 1035 src, 3647 payload) … 8.2s  If it is asked, "In that case, would persons not und
+[129/647] ^1-825,^1-826,^1-827,^1-828,^1-829,^1-830  (6 blk, 1081 src, 3348 payload) … 12.3s  Regarding the statement, “One who desires the higher
+[130/647] ^1-831,^1-832,^1-833,^1-834,^1-835,^1-836  (6 blk, 1067 src, 3646 payload) … 19.2s  He provides the response beginning with “Not so” (*n
+[131/647] ^1-837,^1-838,^1-839,^1-840,^1-841,^1-842,^1-843,^1-844  (8 blk, 1144 src, 3184 payload) … 8.8s  If it is argued that the reason is not unestablished
+[132/647] ^1-845,^1-846,^1-847,^1-848,^1-849  (5 blk, 957 src, 3279 payload) … 17.2s  “Swiftly” (*kṣipram*) means quickly; it is a synonym
+[133/647] ^1-850,^1-851,^1-852,^1-853,^1-854  (5 blk, 1097 src, 4587 payload) … 10.1s  Furthermore, in order to demonstrate that the qualit
+[134/647] ^1-855,^1-856,^1-857,^1-858,^1-859  (5 blk, 1085 src, 4342 payload) … 6.5s  The response is provided by the words beginning with
+[135/647] ^1-860,^1-861,^1-862,^1-863  (4 blk, 1175 src, 4000 payload) … 11.8s  If one asks, "What then?"
+[136/647] ^1-864,^1-865,^1-866,^1-867,^1-868  (5 blk, 1061 src, 4127 payload) … 7.2s  If that were the case, the reason (*hetu*) would be 
+[137/647] ^1-869,^1-870,^1-871  (3 blk, 773 src, 4362 payload) … 5.8s  If you think: "Because we observe falsity in that wh
+[138/647] ^1-872,^1-873,^1-874,^1-875,^1-876,^1-877,^1-878,^1-879,^1-880,^1-881  (10 blk, 1085 src, 4676 payload) … 9.4s  Thus, for the time being, having demonstrated throug
+[139/647] ^1-882,^1-883,^1-884,^1-885,^1-886,^1-887,^1-888  (7 blk, 1137 src, 3365 payload) … 8.4s  Those who possess the vision of a subtle intellect a
+[140/647] ^1-889,^1-890,^1-891,^1-892,^1-893,^1-894,^1-895,^1-896  (8 blk, 1155 src, 4026 payload) … 15.3s  In order to refute that very error by demonstrating 
+[141/647] ^1-897,^1-898,^1-899,^1-900,^1-901,^1-902,^1-903  (7 blk, 921 src, 3850 payload) … 7.3s  By the words "in this way" and so forth, the author 
+[142/647] ^1-904,^1-905,^1-906,^1-907,^1-908,^1-909  (6 blk, 1145 src, 3300 payload) … 9.1s  If one asks, "In what way, then, are lamps and the l
+[143/647] ^1-910,^1-911,^1-912,^1-913,^1-914,^1-915,^1-916,^1-917  (8 blk, 959 src, 3205 payload) … 7.5s  The formal argument (*prayoga*) is as follows: Whate
+[144/647] ^1-918,^1-919,^1-920,^1-921,^1-922,^1-923,^1-924,^1-925  (8 blk, 1168 src, 3538 payload) … 9.3s  In order to demonstrate that [the reason] is also no
+[145/647] ^1-926,^1-927,^1-928,^1-929,^1-930,^1-931,^1-932  (7 blk, 996 src, 3504 payload) … 7.4s  If that were not the case, what distinction would be
+[146/647] ^1-933,^1-934,^1-935,^1-936,^1-937,^1-938,^1-939,^1-940,^1-941  (9 blk, 1037 src, 3145 payload) … 10.2s  In order to demonstrate this very point by way of an
+[147/647] ^1-942,^1-943,^1-944,^1-945,^1-946,^1-947,^1-948,^1-949,^1-950  (9 blk, 1123 src, 3090 payload) … 11.2s  Here, there are two types of conceptualization:
+[148/647] ^1-951,^1-952,^1-953,^1-954,^1-955,^1-956,^1-957  (7 blk, 1030 src, 3258 payload) … 7.0s  No one is able to alter the nature of a thing into s
+[149/647] ^1-958,^1-959,^1-960,^1-961,^1-962  (5 blk, 953 src, 3393 payload) … 12.1s  But is not the Veda also a valid means of knowledge 
+[150/647] ^1-963,^1-964,^1-965,^1-966  (4 blk, 997 src, 3420 payload) … 7.5s  Furthermore, if it is argued that although no fault 
+[151/647] ^1-967,^1-968,^1-969,^1-970,^1-971,^1-972  (6 blk, 1113 src, 4384 payload) … 11.1s  It cannot be argued that because defects depend upon
+[152/647] ^1-973,^1-974,^1-975,^1-976,^1-977,^1-978,^1-979  (7 blk, 1029 src, 4195 payload) … 10.2s  Regarding what was stated, namely, "grasping, reciti
+[153/647] ^1-980,^1-981,^1-982,^1-983,^1-984,^1-985,^1-986  (7 blk, 1144 src, 3349 payload) … 9.3s  If the causes are complete and lacking nothing, why 
+[154/647] ^1-987,^1-988,^1-989,^1-990,^1-991  (5 blk, 895 src, 3560 payload) … 9.4s  To explain this very point, [the author] says, “If i
+[155/647] ^1-992,^1-993,^1-994,^1-995,^1-996,^1-997,^1-998  (7 blk, 1160 src, 3857 payload) … 13.7s  "Because it abides through the awareness that clarif
+[156/647] ^1-999,^1-1000,^1-1001,^1-1002,^1-1003,^1-1004,^1-1005  (7 blk, 1159 src, 3429 payload) … 8.2s  ! marker split failed; retrying 7 blocks singly
+    ^1-999 … 3.5s  Regarding the passage beginning with those words:
+    ^1-1000 … 2.5s  Everything is indeed indeterminate.
+    ^1-1001 … 4.4s  In order to demonstrate that the example cited above
+    ^1-1002 … 2.1s  To show that what was stated in the passage beginnin
+    ^1-1003 … 1.6s  "The genus and so forth would become one," and so on
+    ^1-1004 … 3.7s  Regarding such formulations, if one attempts to esta
+    ^1-1005 … 9.3s  If, however, one attempts to establish that the spec
+[157/647] ^1-1006,^1-1007,^1-1008,^1-1009,^1-1010,^1-1011,^1-1012,^1-1013  (8 blk, 1146 src, 4007 payload) … 21.1s  Regarding the phrase “by Īśvara and so forth,” *indr
+[158/647] ^1-1014,^1-1015,^1-1016,^1-1017,^1-1018,^1-1019,^1-1020  (7 blk, 1131 src, 3483 payload) … 30.0s  The statement, "These cognitions that take yesterday
+[159/647] ^1-1021,^1-1022,^1-1023,^1-1024,^1-1025,^1-1026,^1-1027,^1-1028,^1-1029  (9 blk, 1140 src, 3467 payload) … 15.1s  Therefore, regarding the formulation beginning with 
+[160/647] ^1-1030,^1-1031,^1-1032,^1-1033,^1-1034,^1-1035  (6 blk, 1136 src, 3682 payload) … 25.1s  By this, it is shown that [the argument] proves what
+[161/647] ^1-1036,^1-1037,^1-1038,^1-1039,^1-1040  (5 blk, 1187 src, 4646 payload) … 14.7s  Furthermore, in order to demonstrate that the exampl
+[162/647] ^1-1041,^1-1042,^1-1043,^1-1044,^1-1045  (5 blk, 1156 src, 4038 payload) … 13.4s  ! marker split failed; retrying 5 blocks singly
+    ^1-1041 … 3.5s  Regarding what was said, such as:
+    ^1-1042 … 2.3s  For example, perceiving what is sweet as bitter,
+    ^1-1043 … 3.6s  Regarding what was stated in the passage beginning w
+    ^1-1044 … 2.8s  It is not logical for a cognition possessing the asp
+    ^1-1045 … 9.0s  Furthermore, if that auditory cognition does not hav
+[163/647] ^1-1046,^1-1047  (2 blk, 810 src, 3991 payload) … 20.6s  If one thinks: “That very sound, appearing in anothe
+[164/647] ^1-1048,^1-1049,^1-1050  (3 blk, 1095 src, 4560 payload) … 26.1s  However, if aspects such as yellow and so forth do n
+[165/647] ^1-1051,^1-1052,^1-1053,^1-1054,^1-1055,^1-1056,^1-1057,^1-1058,^1-1059  (9 blk, 1147 src, 3650 payload) … 15.6s  It is not logical for that which produces not even t
+[166/647] ^1-1060,^1-1061,^1-1062,^1-1063,^1-1064,^1-1065,^1-1066  (7 blk, 1113 src, 3298 payload) … 14.4s  If that were the case, then even in this position, t
+[167/647] ^1-1067,^1-1068,^1-1069,^1-1070,^1-1071  (5 blk, 1076 src, 4078 payload) … 22.1s  Regarding the claim that “sound is not necessary for
+[168/647] ^1-1072,^1-1073,^1-1074,^1-1075,^1-1076,^1-1077  (6 blk, 1119 src, 4635 payload) … 16.4s  Regarding the phrase, “well-performed [actions], the
+[169/647] ^1-1078,^1-1079,^1-1080,^1-1081,^1-1082,^1-1083,^1-1084,^1-1085  (8 blk, 1183 src, 3932 payload) … 15.7s  Because all sounds that are connected to a cognition
+[170/647] ^1-1086,^1-1087,^1-1088,^1-1089  (4 blk, 425 src, 2866 payload) … 5.2s  Even if we grant that [this is the case], it is none
+[171/647] ^1-1090,^1-1091  (2 blk, 1110 src, 3400 payload) … 14.5s  If one thinks: “According to those proponents of con
+[172/647] ^1-1092,^1-1093,^1-1094,^1-1095,^1-1096,^1-1097,^1-1098  (7 blk, 812 src, 2963 payload) … 12.6s  However, if external objects exist, all of this is s
+[173/647] ^1-1099,^1-1100,^1-1101,^1-1102  (4 blk, 1103 src, 3284 payload) … 14.0s  Now, in order to demonstrate that the refinement of 
+[174/647] ^1-1103,^1-1104,^1-1105,^1-1106,^1-1107,^1-1108,^1-1109,^1-1110  (8 blk, 1166 src, 3771 payload) … 16.9s  Furthermore, it is not the case that the capacity to
+[175/647] ^1-1111,^1-1112,^1-1113,^1-1114,^1-1115,^1-1116,^1-1117,^1-1118  (8 blk, 1081 src, 3957 payload) … 14.8s  To explain that if this were the case, there would a
+[176/647] ^1-1119,^1-1120,^1-1121,^1-1122,^1-1123,^1-1124,^1-1125,^1-1126  (8 blk, 1148 src, 3649 payload) … 22.7s  Regarding the third position:
+[177/647] ^1-1127,^1-1128,^1-1129,^1-1130,^1-1131,^1-1132  (6 blk, 1116 src, 3290 payload) … 14.3s  Regarding the passage beginning with:
+[178/647] ^1-1133,^1-1134,^1-1135,^1-1136,^1-1137,^1-1138,^1-1139  (7 blk, 1131 src, 3927 payload) … 18.5s  ! marker split failed; retrying 7 blocks singly
+    ^1-1133 … 4.9s  If it is argued that there is no such over-extension
+    ^1-1134 … 5.4s  In that regard, for those who dwell far or near,
+    ^1-1135 … 3.6s  Regarding what was said there:
+    ^1-1136 … 4.3s  Regarding the statement, “Nor does clarity, othernes
+    ^1-1137 … 2.7s  But is it not the case that for others, even the app
+    ^1-1138 … 6.5s  Furthermore, what is the valid cognition (*pramāṇa*)
+    ^1-1139 … 3.6s  Whoever possesses movement arrives swiftly and near,
+[179/647] ^1-1140,^1-1141,^1-1142,^1-1143,^1-1144,^1-1145  (6 blk, 1180 src, 3747 payload) … 15.9s  One observes that the branches of a tree and the moo
+[180/647] ^1-1146,^1-1147,^1-1148,^1-1149,^1-1150  (5 blk, 1068 src, 4186 payload) … 11.8s  That is not correct. Why? Because we describe the ob
+[181/647] ^1-1151,^1-1152,^1-1153,^1-1154,^1-1155,^1-1156  (6 blk, 1089 src, 3815 payload) … 12.9s  If the object is not distinct [for the senses], ther
+[182/647] ^1-1157,^1-1158,^1-1159,^1-1160  (4 blk, 1012 src, 3862 payload) … 14.6s  Furthermore, for those who assert that external obje
+[183/647] ^1-1161,^1-1162,^1-1163,^1-1164,^1-1165,^1-1166,^1-1167,^1-1168,^1-1169  (9 blk, 1157 src, 4525 payload) … 16.0s  Therefore, having thus stated the valid cognition (*
+[184/647] ^1-1170,^1-1171,^1-1172,^1-1173  (4 blk, 766 src, 3139 payload) … 6.0s  Regarding the explanation of the refutation here, it
+[185/647] ^1-1174,^1-1175,^1-1176  (3 blk, 648 src, 3882 payload) … 8.8s  Furthermore, if you think that because two conscious
+[186/647] ^1-1177,^1-1178,^1-1179,^1-1180,^1-1181  (5 blk, 1081 src, 4247 payload) … 7.9s  Even if they arise sequentially, it is granted that 
+[187/647] ^1-1182,^1-1183,^1-1184,^1-1185,^1-1186,^1-1187  (6 blk, 1113 src, 3546 payload) … 13.6s  This is what is being taught:
+[188/647] ^1-1188,^1-1189,^1-1190,^1-1191,^1-1192,^1-1193  (6 blk, 1182 src, 3427 payload) … 12.3s  For example, it is like the wind of a blizzard assoc
+[189/647] ^1-1194,^1-1195,^1-1196,^1-1197,^1-1198,^1-1199,^1-1200  (7 blk, 1121 src, 4131 payload) … 13.8s  In the case of conceptual distinctions (*parikalpita
+[190/647] ^1-1201,^1-1202,^1-1203  (3 blk, 545 src, 2974 payload) … 7.2s  Alternatively, one might ask: "Even if it is indepen
+[191/647] ^1-1204,^1-1205,^1-1206,^1-1207,^1-1208  (5 blk, 1158 src, 4054 payload) … 13.7s  But is it not seen that even that which cannot be be
+[192/647] ^1-1209,^1-1210,^1-1211,^1-1212,^1-1213,^1-1214,^1-1215,^1-1216,^1-1217  (9 blk, 1096 src, 3157 payload) … 12.3s  ! marker split failed; retrying 9 blocks singly
+    ^1-1209 … 5.3s  Regarding what was stated in the passage beginning w
+    ^1-1210 … 2.4s  "Even though space possesses parts," and so forth.
+    ^1-1211 … 3.1s  Regarding what was stated [in the passage] beginning
+    ^1-1212 … 5.0s  Regarding what was stated, beginning with “of the wi
+    ^1-1213 … 4.5s  Thus, because there can be no modification of that w
+    ^1-1214 … 1.8s  Therefore, it is not tenable for a definite capacity
+    ^1-1215 … 2.0s  This is connected to what will be explained [below].
+    ^1-1216 … 3.5s  In order to demonstrate in detail, for the time bein
+    ^1-1217 … 4.1s  In the first case, it would follow that the ears and
+[193/647] ^1-1218,^1-1219,^1-1220,^1-1221,^1-1222,^1-1223,^1-1224,^1-1225,^1-1226  (9 blk, 1168 src, 3566 payload) … 17.2s  When a pot is being made, a cloth is not being well-
+[194/647] ^1-1227,^1-1228,^1-1229,^1-1230,^1-1231,^1-1232,^1-1233,^1-1234,^1-1235  (9 blk, 1174 src, 3419 payload) … 19.2s  The statement, “Auditory cognition is also occasiona
+[195/647] ^1-1236,^1-1237,^1-1238,^1-1239,^1-1240,^1-1241,^1-1242  (7 blk, 1094 src, 3311 payload) … 12.5s  To demonstrate that very determination of capacity:
+[196/647] ^1-1243,^1-1244,^1-1245,^1-1246,^1-1247,^1-1248,^1-1249  (7 blk, 940 src, 4125 payload) … 13.5s  If it is possible for [sound] to be produced through
+[197/647] ^1-1250,^1-1251,^1-1252,^1-1253,^1-1254  (5 blk, 1088 src, 3377 payload) … 12.6s  Furthermore, if you think: “Just as sound arises acc
+[198/647] ^1-1255,^1-1256,^1-1257,^1-1258,^1-1259,^1-1260,^1-1261,^1-1262  (8 blk, 1132 src, 3671 payload) … 20.3s  Regarding the phrase "heard by all": "heard by all" 
+[199/647] ^1-1263,^1-1264,^1-1265,^1-1266,^1-1267  (5 blk, 1122 src, 3063 payload) … 15.2s  The phrase “those also” refers to both the previous 
+[200/647] ^1-1268,^1-1269,^1-1270,^1-1271,^1-1272,^1-1273,^1-1274  (7 blk, 815 src, 4250 payload) … 11.9s  That by which it appears in such a way is not the su
+[201/647] ^1-1275,^1-1276,^1-1277  (3 blk, 1026 src, 3294 payload) … 15.9s  Because it exists in the homologous class (*sapakṣa*
+[202/647] ^1-1278,^1-1279,^1-1280,^1-1281,^1-1282,^1-1283,^1-1284,^1-1285,^1-1286,^1-1287  (10 blk, 1044 src, 4055 payload) … 12.8s  Furthermore, this cognition of a reflection does not
+[203/647] ^1-1288,^1-1289,^1-1290,^1-1291,^1-1292,^1-1293,^1-1294  (7 blk, 1112 src, 3071 payload) … 20.2s  ! marker split failed; retrying 7 blocks singly
+    ^1-1288 … 4.6s  The formal argument (*prayoga*) is as follows:
+    ^1-1289 … 3.1s  The statement that cognitions of reflections appear 
+    ^1-1290 … 5.0s  In order to further refute the claim that this [refl
+    ^1-1291 … 6.2s  Likewise, when a face is reflected [in a mirror] or 
+    ^1-1292 … 3.8s  In that case, unlike the case of cognition, it is no
+    ^1-1293 … 2.0s  Furthermore, in order to abandon uncertainty,
+    ^1-1294 … 6.0s  Thus it is said, and so forth. The consequence that 
+[204/647] ^1-1295,^1-1296,^1-1297,^1-1298,^1-1299  (5 blk, 1156 src, 3513 payload) … 16.3s  ! marker split failed; retrying 5 blocks singly
+    ^1-1295 … 8.1s  Regarding what was stated, beginning with the words,
+    ^1-1296 … 6.4s  To demonstrate that even if one were to grant that a
+    ^1-1297 … 7.4s  Furthermore, if things were ultimately one and the s
+    ^1-1298 … 2.8s  Since all diverse phenomena would be of the nature o
+    ^1-1299 … 2.1s  Furthermore, regarding what has been explained in th
+[205/647] ^1-1300,^1-1301,^1-1302,^1-1303,^1-1304,^1-1305,^1-1306  (7 blk, 1171 src, 3768 payload) … 14.1s  If you think, “Furthermore, if it were a single enti
+[206/647] ^1-1307,^1-1308,^1-1309,^1-1310,^1-1311,^1-1312  (6 blk, 1004 src, 3537 payload) … 10.5s  In order to demonstrate [the point] even through a g
+[207/647] ^1-1313,^1-1314,^1-1315,^1-1316,^1-1317  (5 blk, 1108 src, 4376 payload) … 11.0s  If, when establishing a negation, one were to negate
+[208/647] ^1-1318,^1-1319,^1-1320,^1-1321,^1-1322,^1-1323,^1-1324,^1-1325  (8 blk, 1175 src, 4109 payload) … 11.4s  Even if there were specific intrinsic natures (*svar
+[209/647] ^1-1326,^1-1327,^1-1328,^1-1329,^1-1330,^1-1331,^1-1332,^1-1333,^1-1334  (9 blk, 1036 src, 3169 payload) … 11.3s  In order to demonstrate that all of this is stated w
+[210/647] ^1-1335,^1-1336,^1-1337,^1-1338,^1-1339  (5 blk, 905 src, 3272 payload) … 15.6s  According to those for whom space is a functional en
+[211/647] ^1-1340,^1-1341,^1-1342  (3 blk, 1010 src, 3887 payload) … 9.8s  If it were even conventionally so, then it would be 
+[212/647] ^1-1343,^1-1344,^1-1345,^1-1346,^1-1347,^1-1348,^1-1349,^1-1350  (8 blk, 964 src, 4068 payload) … 12.6s  If one wonders: “Even if [the word] is ultimately a 
+[213/647] ^1-1351,^1-1352,^1-1353,^1-1354,^1-1355  (5 blk, 1052 src, 3282 payload) … 11.2s  ! marker split failed; retrying 5 blocks singly
+    ^1-1351 … 5.4s  Regarding what was thus stated, it says: “These word
+    ^1-1352 … 2.6s  If one were to demonstrate [something] even when the
+    ^1-1353 … 2.6s  If one asks, "In that case, what is it that is being
+    ^1-1354 … 3.6s  If one asks, "What then?"
+    ^1-1355 … 5.1s  In this way, from the utterance of a word, a concept
+[214/647] ^1-1356  (1 blk, 397 src, 3377 payload) … 5.5s  If one objects: “In that case, conventional signs wo
+[215/647] ^1-1357,^1-1358  (2 blk, 1075 src, 4895 payload) … 16.4s  However, how can this be determined even by means of
+[216/647] ^1-1359,^1-1360,^1-1361,^1-1362,^1-1363  (5 blk, 1166 src, 2769 payload) … 15.2s  How can it be logical for a signifier and a signifie
+[217/647] ^1-1364,^1-1365,^1-1366,^1-1367,^1-1368  (5 blk, 749 src, 3761 payload) … 9.5s  Because [the subject] is the self and so forth, the 
+[218/647] ^1-1369,^1-1370,^1-1371,^1-1372,^1-1373,^1-1374  (6 blk, 1081 src, 3747 payload) … 18.9s  Even so, since the person and the application [of th
+[219/647] ^1-1375,^1-1376,^1-1377,^1-1378,^1-1379,^1-1380,^1-1381,^1-1382  (8 blk, 1144 src, 3784 payload) … 15.7s  Regarding the refutation [of the opponent’s position
+[220/647] ^1-1383,^1-1384,^1-1385,^1-1386,^1-1387,^1-1388,^1-1389,^1-1390,^1-1391  (9 blk, 1001 src, 3567 payload) … 21.8s  One might ask: “Since the destruction of things in a
+[221/647] ^1-1392,^1-1393,^1-1394,^1-1395,^1-1396  (5 blk, 1066 src, 3033 payload) … 15.8s  Furthermore, in order to summarize and refute this v
+[222/647] ^1-1397,^1-1398,^1-1399,^1-1400,^1-1401,^1-1402,^1-1403,^1-1404  (8 blk, 1140 src, 3749 payload) … 22.3s  It should also be stated that regarding the position
+[223/647] ^1-1405,^1-1406,^1-1407,^1-1408,^1-1409  (5 blk, 1056 src, 3236 payload) … 14.2s  If, in that case, the realization of the object is c
+[224/647] ^1-1410,^1-1411,^1-1412,^1-1413,^1-1414  (5 blk, 1110 src, 4541 payload) … 13.5s  If you think that the faults explained above would c
+[225/647] ^1-1415,^1-1416,^1-1417,^1-1418,^1-1419,^1-1420  (6 blk, 1177 src, 4212 payload) … 17.3s  Regarding the so-called "three means of valid cognit
+[226/647] ^1-1421,^1-1422,^1-1423,^1-1424,^1-1425,^1-1426,^1-1427,^1-1428  (8 blk, 1117 src, 3844 payload) … 11.6s  If that were the case, then at all times, the compre
+[227/647] ^1-1429,^1-1430,^1-1431  (3 blk, 1008 src, 3135 payload) … 9.9s  Even while accepting that [words] depend upon conven
+[228/647] ^1-1432,^1-1433,^1-1434,^1-1435,^1-1436,^1-1437  (6 blk, 1126 src, 4915 payload) … 12.2s  If that were the case, how could one find justificat
+[229/647] ^1-1438,^1-1439,^1-1440,^1-1441,^1-1442,^1-1443  (6 blk, 1114 src, 3578 payload) … 12.8s  "The sequence is pointless" means that if one concei
+[230/647] ^1-1444,^1-1445,^1-1446,^1-1447,^1-1448,^1-1449  (6 blk, 950 src, 3854 payload) … 14.8s  One might think: “It is said that everything is not 
+[231/647] ^1-1450,^1-1451,^1-1452,^1-1453,^1-1454,^1-1455,^1-1456,^1-1457,^1-1458  (9 blk, 1113 src, 3290 payload) … 16.3s  In this way, since a permanent relationship is not o
+[232/647] ^1-1459,^1-1460,^1-1461,^1-1462,^1-1463,^1-1464,^1-1465,^1-1466,^1-1467,^1-1468  (10 blk, 967 src, 3213 payload) … 15.0s  If one asks, “What then?”
+[233/647] ^1-1469,^1-1470,^1-1471,^1-1472,^1-1473  (5 blk, 1183 src, 3121 payload) … 15.7s  By the word "and so forth" (*ādi*), the barbarians (
+[234/647] ^1-1474,^1-1475,^1-1476  (3 blk, 1047 src, 4159 payload) … 8.7s  “Similarity itself appears...” means that as long as
+[235/647] ^1-1477,^1-1478,^1-1479,^1-1480,^1-1481,^1-1482,^1-1483,^1-1484,^1-1485,^1-1486  (10 blk, 949 src, 4770 payload) … 10.3s  Regarding the response beginning with, “Awareness (*
+[236/647] ^1-1487,^1-1488,^1-1489,^1-1490,^1-1491,^1-1492,^1-1493,^1-1494,^1-1495,^1-1496  (10 blk, 1097 src, 3029 payload) … 17.3s  The phrase “thus” (*iti*) has the sense of the seven
+[237/647] ^1-1497,^1-1498,^1-1499,^1-1500,^1-1501,^1-1502,^1-1503,^1-1504  (8 blk, 1049 src, 3270 payload) … 23.7s  "Therefore, the universals (*jāti*) of the palate an
+[238/647] ^1-1505,^1-1506,^1-1507,^1-1508,^1-1509,^1-1510,^1-1511,^1-1512,^1-1513  (9 blk, 1188 src, 3785 payload) … 16.8s  If the universals (*jāti*) associated with those [pa
+[239/647] ^1-1514,^1-1515,^1-1516,^1-1517,^1-1518,^1-1519,^1-1520,^1-1521,^1-1522  (9 blk, 1141 src, 3146 payload) … 16.6s  ! marker split failed; retrying 9 blocks singly
+    ^1-1514 … 3.5s  Regarding the statement, "The Dharma of others, too,
+    ^1-1515 … 2.2s  Therefore, it is said: “The phenomena of others are 
+    ^1-1516 … 1.5s  Thus, the understanding of the meaning has been clea
+    ^1-1517 … 7.7s  This is because [the passage] beginning with "In thi
+    ^1-1518 … 2.1s  Regarding the statement, "The very cause for the rea
+    ^1-1519 … 4.1s  This is indicated by the phrase "extremely distinct"
+    ^1-1520 … 4.5s  In this way, because the individual words are distin
+    ^1-1521 … 5.5s  In order to demonstrate that the sequence among thes
+    ^1-1522 … 8.0s  Regarding the statement, “That which is intended to 
+[240/647] ^1-1523,^1-1524,^1-1525,^1-1526,^1-1527  (5 blk, 1010 src, 4259 payload) … 17.2s  Following that, it produces [the cognition] through 
+[241/647] ^1-1528,^1-1529,^1-1530,^1-1531,^1-1532,^1-1533,^1-1534,^1-1535,^1-1536  (9 blk, 1113 src, 3863 payload) … 18.3s  This is what is being taught:
+[242/647] ^1-1537,^1-1538,^1-1539,^1-1540,^1-1541,^1-1542  (6 blk, 1148 src, 3220 payload) … 26.0s  Regarding the compound *saṃskāra-udgrahaṇam* (motiva
+[243/647] ^1-1543,^1-1544,^1-1545,^1-1546,^1-1547,^1-1548,^1-1549,^1-1550  (8 blk, 1116 src, 4774 payload) … 18.1s  If it is the second position, one must analyze wheth
+[244/647] ^1-1551,^1-1552,^1-1553,^1-1554,^1-1555,^1-1556,^1-1557  (7 blk, 1181 src, 3772 payload) … 10.2s  Alternatively, one might think: "Just as auditory an
+[245/647] ^1-1558,^1-1559,^1-1560,^1-1561,^1-1562,^1-1563,^1-1564,^1-1565,^1-1566  (9 blk, 896 src, 3592 payload) … 14.3s  Regarding this, the justification is stated as follo
+[246/647] ^1-1567,^1-1568,^1-1569,^1-1570,^1-1571,^1-1572,^1-1573  (7 blk, 928 src, 3079 payload) … 10.7s  In this way, after the cognition of the phoneme (*ak
+[247/647] ^1-1574,^1-1575,^1-1576,^1-1577,^1-1578,^1-1579,^1-1580  (7 blk, 1150 src, 3349 payload) … 11.9s  Regarding the position that [speech] possesses parts
+[248/647] ^1-1581,^1-1582,^1-1583,^1-1584,^1-1585,^1-1586,^1-1587  (7 blk, 1088 src, 3064 payload) … 6.5s  ! marker split failed; retrying 7 blocks singly
+    ^1-1581 … 3.9s  Regarding what was stated above, the following antic
+    ^1-1582 … 3.5s  In this way, when even a single verse is recited aga
+    ^1-1583 … 1.7s  Furthermore, although repetition does not produce an
+    ^1-1584 … 2.6s  To demonstrate this very point:
+    ^1-1585 … 5.5s  "Difficult to realize" means that it cannot be defin
+    ^1-1586 … 5.3s  The response is given with the words “O, in that way
+    ^1-1587 … 5.3s  Since it is possible to perform the recitation repea
+[249/647] ^1-1588,^1-1589,^1-1590,^1-1591,^1-1592,^1-1593,^1-1594  (7 blk, 1090 src, 3759 payload) … 8.5s  Nor is it the case that each subsequent letter [is d
+[250/647] ^1-1595,^1-1596,^1-1597,^1-1598,^1-1599,^1-1600  (6 blk, 1172 src, 3606 payload) … 8.6s  The conclusion is drawn with the words "Therefore," 
+[251/647] ^1-1601,^1-1602,^1-1603,^1-1604,^1-1605,^1-1606  (6 blk, 1165 src, 3672 payload) … 9.2s  Furthermore, conceptualizations such as "hundred" an
+[252/647] ^1-1607,^1-1608,^1-1609,^1-1610,^1-1611,^1-1612  (6 blk, 998 src, 4165 payload) … 7.1s  If one asks, “What then?”
+[253/647] ^1-1613,^1-1614,^1-1615,^1-1616,^1-1617,^1-1618,^1-1619,^1-1620  (8 blk, 889 src, 3616 payload) … 10.2s  Here, the grammarians (*śabdika*) raise an objection
+[254/647] ^1-1621,^1-1622,^1-1623,^1-1624,^1-1625,^1-1626,^1-1627  (7 blk, 1035 src, 3076 payload) … 6.2s  Because words such as “Devadatta” consist of individ
+[255/647] ^1-1628,^1-1629,^1-1630,^1-1631,^1-1632,^1-1633  (6 blk, 1028 src, 3009 payload) … 11.0s  To demonstrate that [the reason] is also not inconcl
+[256/647] ^1-1634,^1-1635,^1-1636,^1-1637,^1-1638,^1-1639  (6 blk, 1118 src, 3411 payload) … 9.4s  Regarding the phrase "sequence and so forth," the wo
+[257/647] ^1-1640,^1-1641,^1-1642,^1-1643,^1-1644,^1-1645,^1-1646  (7 blk, 1175 src, 3924 payload) … 8.5s  If the cognition produced by that [cause] were the *
+[258/647] ^1-1647,^1-1648,^1-1649,^1-1650,^1-1651  (5 blk, 1007 src, 4327 payload) … 9.4s  Otherwise, it would also be possible to conceptualiz
+[259/647] ^1-1652,^1-1653,^1-1654,^1-1655,^1-1656,^1-1657,^1-1658  (7 blk, 1160 src, 3697 payload) … 7.9s  To demonstrate that even the errors in the system of
+[260/647] ^1-1659,^1-1660,^1-1661,^1-1662,^1-1663  (5 blk, 773 src, 2815 payload) … 8.3s  Granted that [destruction] is of the nature of peris
+[261/647] ^1-1664  (1 blk, 839 src, 2595 payload) … 6.7s  Regarding the passage beginning with “In that way, i
+[262/647] ^1-1665,^1-1666,^1-1667,^1-1668,^1-1669  (5 blk, 1141 src, 4799 payload) … 12.9s  This is answered by the passage beginning with “mere
+[263/647] ^1-1670,^1-1671,^1-1672,^1-1673,^1-1674,^1-1675  (6 blk, 1116 src, 4217 payload) … 12.4s  Regarding the explanation of the faults in the first
+[264/647] ^1-1676,^1-1677,^1-1678,^1-1679,^1-1680,^1-1681  (6 blk, 928 src, 3528 payload) … 11.7s  Furthermore, if one thinks, "In that case, the seque
+[265/647] ^1-1682,^1-1683,^1-1684,^1-1685,^1-1686  (5 blk, 1087 src, 3957 payload) … 7.7s  Regarding the phrase “Furthermore, in that case” and
+[266/647] ^1-1687,^1-1688,^1-1689,^1-1690,^1-1691  (5 blk, 999 src, 4009 payload) … 9.3s  Therefore, it is shown that this [understanding] is 
+[267/647] ^1-1692,^1-1693,^1-1694,^1-1695  (4 blk, 1054 src, 4442 payload) … 8.9s  Regarding the phrase “due to doubt concerning the me
+[268/647] ^1-1696,^1-1697,^1-1698,^1-1699  (4 blk, 682 src, 4262 payload) … 9.3s  If it is argued that, in that case, this same reason
+[269/647] ^1-1700,^1-1701,^1-1702,^1-1703  (4 blk, 1175 src, 3921 payload) … 8.1s  Likewise, there is the assertion that universals (*s
+[270/647] ^1-1704,^1-1705,^1-1706,^1-1707,^1-1708,^1-1709,^1-1710,^1-1711,^1-1712,^1-1713  (10 blk, 1092 src, 3335 payload) … 7.8s  Likewise, because there is no means to establish a c
+[271/647] ^1-1714,^1-1715,^1-1716,^1-1717,^1-1718,^1-1719,^1-1720,^1-1721  (8 blk, 1147 src, 2977 payload) … 8.0s  The refutation is explained by the passage beginning
+[272/647] ^1-1722,^1-1723,^1-1724,^1-1725,^1-1726,^1-1727,^1-1728,^1-1729  (8 blk, 1128 src, 3381 payload) … 9.3s  "If it were like the proof, it should be stated."
+[273/647] ^1-1730,^1-1731,^1-1732,^1-1733,^1-1734  (5 blk, 1139 src, 3410 payload) … 9.4s  It is not that there is doubt regarding the opposite
+[274/647] ^1-1735,^1-1736,^1-1737,^1-1738,^1-1739,^1-1740,^1-1741,^1-1742,^1-1743,^1-1744  (10 blk, 667 src, 4303 payload) … 8.7s  Regarding its instruction:
+[275/647] ^1-1745,^1-1746,^1-1747,^1-1748,^1-1749,^1-1750,^1-1751,^1-1752,^1-1753,^1-1754  (10 blk, 773 src, 2672 payload) … 11.1s  It is taught that one does not incur a downfall thro
+[276/647] ^1-1755,^1-1756,^1-1757,^1-1758,^1-1759  (5 blk, 763 src, 3045 payload) … 8.3s  By the word “and so forth” (*ādi*), one should inclu
+[277/647] ^1-1760,^1-1761,^1-1762  (3 blk, 1067 src, 3812 payload) … 5.4s  Furthermore, that which is the recollection of the S
+[278/647] ^1-1763,^1-1764,^1-1765,^1-1766,^1-1767,^1-1768,^1-1769,^1-1770  (8 blk, 1151 src, 3604 payload) … 11.0s  In this way, it is logical that for you, [qualities]
+[279/647] ^1-1771,^1-1772,^1-1773,^1-1774,^1-1775,^1-1776,^1-1777,^1-1778,^1-1779  (9 blk, 1107 src, 3283 payload) … 9.6s  In this regard, first of all, even those who hold ph
+[280/647] ^1-1780,^1-1781,^1-1782,^1-1783,^1-1784,^1-1785,^1-1786,^1-1787,^1-1788  (9 blk, 1190 src, 3439 payload) … 11.9s  Regarding what was stated:
+[281/647] ^1-1789,^1-1790,^1-1791,^1-1792,^1-1793,^1-1794,^1-1795  (7 blk, 1186 src, 3317 payload) … 11.6s  In order to demonstrate that the statement “because 
+[282/647] ^1-1796,^1-1797,^1-1798,^1-1799,^1-1800,^1-1801,^1-1802  (7 blk, 1125 src, 4603 payload) … 7.4s  Furthermore, another point besides what has been exp
+[283/647] ^1-1803,^1-1804,^1-1805,^1-1806,^1-1807,^1-1808,^1-1809,^1-1810  (8 blk, 988 src, 3532 payload) … 9.2s  The *artha* (meaning) is that which is to be express
+[284/647] ^1-1811,^1-1812,^1-1813,^1-1814,^1-1815  (5 blk, 850 src, 3617 payload) … 9.0s  If that is so, then what is the basis for the presen
+[285/647] ^1-1816,^1-1817  (2 blk, 422 src, 2852 payload) … 6.9s  This too is taught in the following manner:
+[286/647] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1147 src, 4194 payload) … 11.1s  With the words "In that way," and so forth, the stat
+[287/647] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20  (10 blk, 939 src, 3066 payload) … 7.1s  Because both are obscured by identical conceptualiza
+[288/647] ^2-21,^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28  (8 blk, 836 src, 3045 payload) … 9.2s  Nor is it from that which has become a valid cogniti
+[289/647] ^2-29,^2-30,^2-31,^2-32,^2-33,^2-34,^2-35  (7 blk, 1139 src, 3083 payload) … 9.9s  Here, with the words “by all valid cognitions” (*pra
+[290/647] ^2-36,^2-37,^2-38,^2-39  (4 blk, 1154 src, 3605 payload) … 8.4s  In this way, independence (*anapekṣatva*) pervades t
+[291/647] ^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46,^2-47  (8 blk, 1104 src, 4342 payload) … 9.7s  To begin with, the first alternative is not tenable.
+[292/647] ^2-48,^2-49,^2-50,^2-51,^2-52  (5 blk, 1122 src, 3102 payload) … 8.5s  In order to demonstrate that, just like the nature o
+[293/647] ^2-53,^2-54,^2-55,^2-56,^2-57,^2-58,^2-59,^2-60,^2-61  (9 blk, 1091 src, 4405 payload) … 11.3s  Since it is accepted that a cause initiates an effec
+[294/647] ^2-62,^2-63,^2-64,^2-65,^2-66  (5 blk, 1027 src, 3168 payload) … 9.0s  The mention of the nature of both is illustrative; o
+[295/647] ^2-67,^2-68,^2-69,^2-70,^2-71,^2-72  (6 blk, 1066 src, 4479 payload) … 18.4s  In this regard, because the natures of the stable an
+[296/647] ^2-73,^2-74,^2-75,^2-76,^2-77,^2-78,^2-79,^2-80,^2-81  (9 blk, 1174 src, 3750 payload) … 13.5s  One might think: "Since capacity (*śakti*) is not di
+[297/647] ^2-82,^2-83,^2-84,^2-85,^2-86,^2-87,^2-88,^2-89,^2-90,^2-91  (10 blk, 1090 src, 2884 payload) … 9.8s  It is logical that [a cause] depends on other causes
+[298/647] ^2-92,^2-93,^2-94,^2-95,^2-96,^2-97,^2-98  (7 blk, 1182 src, 3518 payload) … 8.6s  "It would necessarily be subject to destruction."
+[299/647] ^2-99,^2-100,^2-101,^2-102,^2-103  (5 blk, 936 src, 2988 payload) … 11.1s  If one asks, “What then?”
+[300/647] ^2-104,^2-105,^2-106  (3 blk, 1142 src, 4438 payload) … 8.5s  Furthermore, if causes that do not possess an intrin
+[301/647] ^2-107,^2-108,^2-109,^2-110,^2-111,^2-112,^2-113  (7 blk, 1183 src, 4558 payload) … 11.8s  Others, relying on the view that the effect pre-exis
+[302/647] ^2-114,^2-115,^2-116,^2-117,^2-118,^2-119,^2-120,^2-121  (8 blk, 1188 src, 3143 payload) … 8.4s  Furthermore, does it manifest something that is a se
+[303/647] ^2-122,^2-123,^2-124,^2-125,^2-126,^2-127  (6 blk, 1050 src, 3322 payload) … 9.0s  Furthermore, because [the manifestation] is insepara
+[304/647] ^2-128,^2-129,^2-130,^2-131,^2-132,^2-133  (6 blk, 1119 src, 3584 payload) … 13.1s  Furthermore, that which is called "validity" (*prāmā
+[305/647] ^2-134,^2-135,^2-136,^2-137,^2-138,^2-139  (6 blk, 1042 src, 4190 payload) … 9.9s  Furthermore, the claim that because something is dep
+[306/647] ^2-140,^2-141,^2-142,^2-143,^2-144  (5 blk, 1062 src, 3776 payload) … 11.2s  If it is argued that it causes [the entity] to abide
+[307/647] ^2-145,^2-146,^2-147,^2-148,^2-149  (5 blk, 984 src, 4164 payload) … 14.0s  In this regard, one must consider whether the cause 
+[308/647] ^2-150,^2-151,^2-152  (3 blk, 1172 src, 3899 payload) … 13.7s  Nor is the position that "non-existence is the suppo
+[309/647] ^2-153,^2-154,^2-155,^2-156,^2-157  (5 blk, 947 src, 3639 payload) … 14.6s  Regarding the claim that "these [valid cognitions] b
+[310/647] ^2-158,^2-159,^2-160,^2-161,^2-162,^2-163,^2-164  (7 blk, 1019 src, 3797 payload) … 10.7s  If one asks, “In dependence upon what, then, do thos
+[311/647] ^2-165,^2-166,^2-167,^2-168,^2-169,^2-170,^2-171  (7 blk, 1139 src, 3239 payload) … 7.7s  Having thus established that the meaning of the thes
+[312/647] ^2-172,^2-173,^2-174,^2-175,^2-176,^2-177,^2-178,^2-179  (8 blk, 1016 src, 4049 payload) … 6.6s  Regarding the phrase “in that case as well,” it refe
+[313/647] ^2-180,^2-181,^2-182,^2-183  (4 blk, 1165 src, 4050 payload) … 10.8s  One might think: "Non-deceptiveness and the cognitio
+[314/647] ^2-184,^2-185,^2-186,^2-187,^2-188,^2-189  (6 blk, 1175 src, 4646 payload) … 7.8s  This should also be connected with the phrase:
+[315/647] ^2-190,^2-191,^2-192,^2-193,^2-194,^2-195,^2-196,^2-197  (8 blk, 1149 src, 4580 payload) … 11.6s  The phrase “with little” is an ellipsis for “with ef
+[316/647] ^2-198,^2-199,^2-200,^2-201,^2-202  (5 blk, 1127 src, 3026 payload) … 8.8s  In that case, if one were to suspect that even the i
+[317/647] ^2-203,^2-204,^2-205,^2-206,^2-207,^2-208,^2-209,^2-210  (8 blk, 1145 src, 3929 payload) … 11.8s  Regarding the explanation of the illustrative exampl
+[318/647] ^2-211,^2-212,^2-213  (3 blk, 944 src, 3612 payload) … 8.8s  Furthermore, even if it were the case that perceptio
+[319/647] ^2-214,^2-215,^2-216,^2-217,^2-218,^2-219,^2-220,^2-221,^2-222  (9 blk, 1017 src, 4857 payload) … 12.0s  Furthermore, in order to demonstrate that the eterna
+[320/647] ^2-223,^2-224,^2-225,^2-226,^2-227,^2-228  (6 blk, 1181 src, 3122 payload) … 10.4s  However, to anticipate the following objection—that 
+[321/647] ^2-229,^2-230,^2-231,^2-232,^2-233  (5 blk, 1184 src, 3777 payload) … 12.3s  If that is the case, how is it that the mere existen
+[322/647] ^2-234,^2-235,^2-236,^2-237,^2-238,^2-239,^2-240,^2-241,^2-242  (9 blk, 1128 src, 3671 payload) … 19.4s  “By another means of valid cognition” (*pramāṇāntare
+[323/647] ^2-243,^2-244,^2-245  (3 blk, 873 src, 3332 payload) … 12.2s  Now, one might raise the following objection: "Is it
+[324/647] ^2-246,^2-247,^2-248,^2-249,^2-250  (5 blk, 940 src, 4675 payload) … 17.5s  With the words “This is [known] by the ear,” and so 
+[325/647] ^2-251,^2-252,^2-253,^2-254,^2-255  (5 blk, 961 src, 3615 payload) … 11.4s  Suppose one thinks: “Even if another means of valid 
+[326/647] ^2-256,^2-257,^2-258,^2-259,^2-260  (5 blk, 1147 src, 3008 payload) … 13.4s  If one thinks, “Direct perception (*pratyakṣa*) itse
+[327/647] ^2-261,^2-262,^2-263,^2-264,^2-265,^2-266,^2-267,^2-268  (8 blk, 1142 src, 4412 payload) … 11.7s  The meaning of the individual components will now be
+[328/647] ^2-269,^2-270,^2-271,^2-272,^2-273,^2-274,^2-275,^2-276  (8 blk, 1163 src, 3984 payload) … 17.9s  But is this not the same for valid cognition (*pramā
+[329/647] ^2-277,^2-278,^2-279,^2-280  (4 blk, 1132 src, 3793 payload) … 13.8s  Therefore, in order to demonstrate that the proofs f
+[330/647] ^2-281,^2-282,^2-283,^2-284,^2-285,^2-286,^2-287,^2-288,^2-289  (9 blk, 1120 src, 4638 payload) … 16.8s  It can be argued as follows: "The words of the Vedas
+[331/647] ^2-290,^2-291,^2-292,^2-293,^2-294,^2-295,^2-296  (7 blk, 829 src, 3297 payload) … 10.8s  Even if [cognition] exists, since all entities are d
+[332/647] ^2-297,^2-298,^2-299,^2-300,^2-301,^2-302,^2-303  (7 blk, 1158 src, 3779 payload) … 14.3s  That very point is shown by the two verses beginning
+[333/647] ^2-304,^2-305,^2-306,^2-307  (4 blk, 967 src, 3352 payload) … 13.9s  To demonstrate that it is illogical for that which i
+[334/647] ^2-308,^2-309,^2-310,^2-311,^2-312,^2-313,^2-314  (7 blk, 1146 src, 4614 payload) … 16.2s  Regarding the passage beginning with, “Because that 
+[335/647] ^2-315,^2-316,^2-317,^2-318,^2-319,^2-320,^2-321,^2-322,^2-323,^2-324  (10 blk, 1083 src, 3273 payload) … 22.4s  Since it has been refuted by stating [it] thus, the 
+[336/647] ^2-325,^2-326,^2-327,^2-328,^2-329,^2-330,^2-331,^2-332  (8 blk, 1126 src, 3519 payload) … 25.8s  The term "doubt regarding the opposite" (*viparyaya-
+[337/647] ^2-333,^2-334,^2-335,^2-336,^2-337,^2-338,^2-339,^2-340,^2-341,^2-342  (10 blk, 782 src, 3176 payload) … 15.3s  It is so called because it consists of defects such 
+[338/647] ^2-343,^2-344,^2-345,^2-346  (4 blk, 1018 src, 3041 payload) … 16.6s  Now, even if we grant that a proof-formulation (*sād
+[339/647] ^2-347,^2-348,^2-349,^2-350,^2-351,^2-352,^2-353  (7 blk, 1114 src, 4072 payload) … 18.1s  A small portion [of valid cognition] belongs to othe
+[340/647] ^2-354,^2-355,^2-356,^2-357,^2-358,^2-359  (6 blk, 1177 src, 4126 payload) … 14.7s  For that very reason, the masters provide a definiti
+[341/647] ^2-360,^2-361,^2-362,^2-363,^2-364,^2-365  (6 blk, 927 src, 3527 payload) … 16.7s  ! marker split failed; retrying 6 blocks singly
+    ^2-360 … 2.6s  It is just as it has been explained.
+    ^2-361 … 4.5s  Therefore, just as the Sāṃkhya, though certain that 
+    ^2-362 … 4.8s  If one thinks: “Although these are indeed distinct c
+    ^2-363 … 7.8s  Furthermore, to demonstrate the observation of the r
+    ^2-364 … 1.5s  What is called "perversion" (viparyāsa) is based upo
+    ^2-365 … 6.5s  The phrase "However," and so forth, represents the o
+[342/647] ^2-366,^2-367,^2-368,^2-369  (4 blk, 889 src, 3571 payload) … 10.5s  Whatever engages with that which is not a valid cogn
+[343/647] ^2-370,^2-371,^2-372,^2-373,^2-374  (5 blk, 1100 src, 3844 payload) … 12.8s  If that were the case, then immediately upon its ari
+[344/647] ^2-375,^2-376,^2-377,^2-378  (4 blk, 759 src, 3803 payload) … 9.2s  This is what is being taught: At a later time, when 
+[345/647] ^2-379,^2-380,^2-381,^2-382  (4 blk, 1106 src, 3988 payload) … 16.0s  Furthermore, that performance of a function (*arthak
+[346/647] ^2-383,^2-384,^2-385,^2-386  (4 blk, 1139 src, 3994 payload) … 14.4s  Regarding the statement, “First, the subject [that e
+[347/647] ^2-387,^2-388  (2 blk, 988 src, 4684 payload) … 10.6s  In order to demonstrate that even the first cognitio
+[348/647] ^2-389,^2-390,^2-391  (3 blk, 736 src, 3019 payload) … 11.4s  If you say, “It is due to habituation,”
+[349/647] ^2-392,^2-393,^2-394,^2-395  (4 blk, 1057 src, 4266 payload) … 10.3s  Furthermore, if you think that [the validity of a co
+[350/647] ^2-396,^2-397,^2-398  (3 blk, 842 src, 3797 payload) … 9.0s  If that is so, then when the Master, addressing the 
+[351/647] ^2-399,^2-400,^2-401  (3 blk, 927 src, 4397 payload) … 12.2s  ! marker split failed; retrying 3 blocks singly
+    ^2-399 … 7.2s  Regarding what was stated, namely, "How is it that t
+    ^2-400 … 2.5s  It is not something to be depended upon.
+    ^2-401 … 7.9s  Thus it is said, and so forth.
+[352/647] ^2-402,^2-403,^2-404,^2-405,^2-406,^2-407,^2-408  (7 blk, 1131 src, 3992 payload) … 13.0s  If one asks, “Then what is it?”
+[353/647] ^2-409,^2-410,^2-411,^2-412,^2-413,^2-414,^2-415,^2-416  (8 blk, 1018 src, 3736 payload) … 16.4s  This is because, in reality, there is neither an app
+[354/647] ^2-417,^2-418,^2-419,^2-420,^2-421  (5 blk, 1157 src, 3648 payload) … 17.2s  Regarding the passage beginning with “However, that 
+[355/647] ^2-422,^2-423,^2-424,^2-425,^2-426,^2-427  (6 blk, 1157 src, 4176 payload) … 19.0s  In that case, since there is no doubt regarding the 
+[356/647] ^2-428,^2-429,^2-430,^2-431,^2-432  (5 blk, 1065 src, 4053 payload) … 11.7s  ! marker split failed; retrying 5 blocks singly
+    ^2-428 … 7.2s  Furthermore, because the waking state is the opposit
+    ^2-429 … 2.4s  Because in that very state, all worldly conventions 
+    ^2-430 … 3.2s  That being the case, since the other [party] relies 
+    ^2-431 … 2.1s  One might think: "Even though appearances are identi
+    ^2-432 … 3.1s  If one wonders how this distinct certainty—that "thi
+[357/647] ^2-433,^2-434,^2-435,^2-436,^2-437  (5 blk, 945 src, 3209 payload) … 13.6s  The phrase “perhaps” (*yadi vā*) and so forth antici
+[358/647] ^2-438,^2-439,^2-440  (3 blk, 1166 src, 4248 payload) … 13.4s  Furthermore:
+[359/647] ^2-441,^2-442,^2-443,^2-444,^2-445,^2-446  (6 blk, 1143 src, 3441 payload) … 17.0s  If one asks, "What then?"
+[360/647] ^2-447,^2-448  (2 blk, 920 src, 3440 payload) … 10.2s  Even if one considers non-deceptiveness regarding th
+[361/647] ^2-449,^2-450,^2-451,^2-452  (4 blk, 1023 src, 4635 payload) … 12.0s  If one asks, “Then what is it?”
+[362/647] ^2-453,^2-454,^2-455,^2-456,^2-457,^2-458,^2-459,^2-460,^2-461  (9 blk, 1167 src, 4070 payload) … 18.3s  If one asks, "How is it that [a cognition] is realiz
+[363/647] ^2-462,^2-463,^2-464,^2-465,^2-466,^2-467,^2-468  (7 blk, 1158 src, 3161 payload) … 14.7s  ! marker split failed; retrying 7 blocks singly
+    ^2-462 … 6.6s  Regarding the passage beginning with "Thus it is sai
+    ^2-463 … 4.5s  If that were the case, it would follow that validity
+    ^2-464 … 8.9s  In our position, because that which is designated as
+    ^2-465 … 4.3s  Furthermore, because the objects of general rules (*
+    ^2-466 … 2.6s  To demonstrate that, by means of the reasoning you h
+    ^2-467 … 7.8s  By means of this very same reasoning,
+    ^2-468 … 1.8s  By one who has realized in such a manner,
+[364/647] ^2-469,^2-470,^2-471,^2-472,^2-473,^2-474,^2-475,^2-476,^2-477  (9 blk, 942 src, 2988 payload) … 24.2s  Cognition attains the status of being non-valid,
+[365/647] ^2-478,^2-479,^2-480,^2-481,^2-482,^2-483  (6 blk, 1005 src, 3398 payload) … 17.8s  By the words “Furthermore,” and so forth, the author
+[366/647] ^2-484,^2-485,^2-486,^2-487,^2-488,^2-489  (6 blk, 1009 src, 3194 payload) … 22.3s  Regarding the passage beginning with, “However, thro
+[367/647] ^2-490,^2-491,^2-492,^2-493,^2-494  (5 blk, 1062 src, 3745 payload) … 11.7s  As long as the cognition of the result has not arise
+[368/647] ^2-495,^2-496,^2-497,^2-498,^2-499,^2-500  (6 blk, 1103 src, 4333 payload) … 17.9s  Regarding the passage beginning with, “Whoever reali
+[369/647] ^2-501,^2-502,^2-503  (3 blk, 1025 src, 3636 payload) … 16.0s  Because objects, time, and so forth are ascertained 
+[370/647] ^2-504,^2-505,^2-506,^2-507,^2-508,^2-509,^2-510,^2-511,^2-512  (9 blk, 851 src, 3699 payload) … 13.3s  ! marker split failed; retrying 9 blocks singly
+    ^2-504 … 6.3s  Thus it is said, and so forth.
+    ^2-505 … 2.3s  To demonstrate this very point:
+    ^2-506 … 2.3s  "Disbelief" refers to when there is no certainty.
+    ^2-507 … 2.1s  The phrase "other than that" means that there are tw
+    ^2-508 … 6.2s  In this way, if someone speaks falsely regarding one
+    ^2-509 … 2.7s  Therefore, [valid cognition] is not [established] by
+    ^2-510 … 1.5s  Thus it is said, and so forth.
+    ^2-511 … 2.9s  The reasoning explained previously
+    ^2-512 … 2.8s  This is taught by the passage beginning with, “Becau
+[371/647] ^2-513,^2-514,^2-515  (3 blk, 1186 src, 3258 payload) … 15.1s  ! marker split failed; retrying 3 blocks singly
+    ^2-513 … 11.3s  Regarding the phrase “because of being permanent or 
+    ^2-514 … 5.6s  Furthermore, even if we grant that there is someone 
+    ^2-515 … 2.1s  Therefore, the object definitively apprehended by th
+[372/647] ^2-516,^2-517,^2-518,^2-519,^2-520,^2-521,^2-522,^2-523  (8 blk, 1132 src, 3916 payload) … 12.3s  Furthermore, because an ordinary person who perceive
+[373/647] ^2-524,^2-525,^2-526,^2-527,^2-528,^2-529,^2-530,^2-531  (8 blk, 1173 src, 3538 payload) … 20.3s  The statement that words characterized by the absenc
+[374/647] ^2-532,^2-533,^2-534,^2-535,^2-536,^2-537,^2-538,^2-539  (8 blk, 1162 src, 3432 payload) … 24.3s  If those [faults] exist, the person’s faults
+[375/647] ^2-540,^2-541,^2-542,^2-543,^2-544  (5 blk, 800 src, 3396 payload) … 10.1s  As long as certainty regarding the possession of qua
+[376/647] ^2-545,^2-546,^2-547,^2-548,^2-549  (5 blk, 1116 src, 3512 payload) … 12.0s  "Therefore, the general rule is not excluded," and s
+[377/647] ^2-550,^2-551,^2-552,^2-553,^2-554,^2-555,^2-556,^2-557,^2-558,^2-559  (10 blk, 1062 src, 3946 payload) … 10.3s  Even if it must indeed be accepted, what follows fro
+[378/647] ^2-560,^2-561,^2-562,^2-563,^2-564,^2-565  (6 blk, 1088 src, 3164 payload) … 8.1s  To demonstrate that:
+[379/647] ^2-566,^2-567,^2-568,^2-569,^2-570,^2-571  (6 blk, 1128 src, 4099 payload) … 10.5s  To begin with, it is illogical for it to be establis
+[380/647] ^2-572,^2-573,^2-574,^2-575,^2-576,^2-577,^2-578,^2-579  (8 blk, 983 src, 3584 payload) … 10.8s  Nor is it from another, because that would lead to t
+[381/647] ^2-580,^2-581,^2-582,^2-583,^2-584,^2-585,^2-586  (7 blk, 1146 src, 3801 payload) … 9.5s  Furthermore, because the sign (*liṅga*) and the bear
+[382/647] ^2-587,^2-588,^2-589,^2-590,^2-591,^2-592,^2-593,^2-594,^2-595  (9 blk, 1083 src, 3387 payload) … 9.5s  ! marker split failed; retrying 9 blocks singly
+    ^2-587 … 5.3s  Nevertheless, it certainly exists.
+    ^2-588 … 2.0s  Regarding this passage beginning with “...and so for
+    ^2-589 … 1.8s  Regarding the passage beginning with, “By means of o
+    ^2-590 … 2.5s  Thus it is said, and so forth. If these two—cognitio
+    ^2-591 … 2.3s  Regarding the statement, "There is likewise a connec
+    ^2-592 … 1.8s  Furthermore, the fault of infinite regress has alrea
+    ^2-593 … 3.2s  The claim that "whatever is a valid cognition (*pram
+    ^2-594 … 1.9s  To demonstrate this very point:
+    ^2-595 … 1.5s  Even that which is to be definitively determined by 
+[383/647] ^2-596,^2-597,^2-598,^2-599,^2-600  (5 blk, 1102 src, 3261 payload) … 6.6s  ! marker split failed; retrying 5 blocks singly
+    ^2-596 … 2.4s  This and other such points have also been refuted. W
+    ^2-597 … 1.5s  That which perishes after having arisen but once
+    ^2-598 … 5.2s  Regarding this statement:
+    ^2-599 … 3.3s  In order to demonstrate the very sequence of the exp
+    ^2-600 … 5.0s  But if [it is argued]: "Since the cognition that per
+[384/647] ^2-601,^2-602,^2-603,^2-604  (4 blk, 882 src, 4601 payload) … 10.0s  In that regard, because the previous cognition of a 
+[385/647] ^2-605,^2-606,^2-607,^2-608,^2-609,^2-610  (6 blk, 1144 src, 4533 payload) … 8.9s  ! marker split failed; retrying 6 blocks singly
+    ^2-605 … 7.0s  Regarding what was stated [in the passage] beginning
+    ^2-606 … 2.8s  Even though this depends upon a continuous engagemen
+    ^2-607 … 3.9s  That being the case, the consciousness that apprehen
+    ^2-608 … 5.4s  Therefore, for that reason, the auditory cognition i
+    ^2-609 … 2.8s  In this way, when a person hears the sound of a lute
+    ^2-610 … 6.8s  In a place where one engages upon hearing pleasant s
+[386/647] ^2-611,^2-612,^2-613,^2-614,^2-615,^2-616,^2-617  (7 blk, 914 src, 3797 payload) … 7.3s  "A cognition produced by another means of establishm
+[387/647] ^2-618,^2-619,^2-620,^2-621,^2-622,^2-623  (6 blk, 1132 src, 3847 payload) … 8.3s  To demonstrate that nowhere is an "other person" fou
+[388/647] ^2-624,^2-625,^2-626,^2-627,^2-628,^2-629,^2-630,^2-631  (8 blk, 1107 src, 3393 payload) … 10.4s  "The cognition arising from an instigation..."
+[389/647] ^2-632,^2-633,^2-634,^2-635,^2-636,^2-637,^2-638,^2-639,^2-640  (9 blk, 1169 src, 3400 payload) … 8.4s  That which possesses certainty free from error is so
+[390/647] ^2-641,^2-642,^2-643,^2-644,^2-645,^2-646,^2-647  (7 blk, 1017 src, 3670 payload) … 8.8s  Regarding the claim that “the cognition of some [obj
+[391/647] ^2-648,^2-649,^2-650,^2-651,^2-652,^2-653,^2-654,^2-655  (8 blk, 978 src, 3299 payload) … 11.4s  It is also not logical for something to act upon its
+[392/647] ^2-656,^2-657,^2-658,^2-659,^2-660,^2-661,^2-662,^2-663,^2-664  (9 blk, 1067 src, 3067 payload) … 11.3s  ! marker split failed; retrying 9 blocks singly
+    ^2-656 … 3.7s  Thus it is said, and so forth.
+    ^2-657 … 2.7s  Therefore, even if one desires to attain the object 
+    ^2-658 … 2.6s  There is no contradiction in stating that validity i
+    ^2-659 … 7.2s  As it is said:
+    ^2-660 … 1.6s  One realizes one's own essence through oneself;
+    ^2-661 … 1.4s  It is just as it has been explained.
+    ^2-662 … 3.4s  Likewise, the phrase "for the sake of the object" me
+    ^2-663 … 1.6s  Regarding the passage beginning with, “Even that whi
+    ^2-664 … 1.9s  Thus it is said, and so forth. That which exists thr
+[393/647] ^2-665,^2-666,^2-667,^2-668,^2-669,^2-670,^2-671,^2-672,^2-673,^2-674  (10 blk, 1019 src, 3341 payload) … 10.6s  Furthermore, it is observed that even in cases such 
+[394/647] ^2-675,^2-676,^2-677,^2-678,^2-679,^2-680,^2-681  (7 blk, 1062 src, 3518 payload) … 12.4s  Nor is it [established] by another cognition arising
+[395/647] ^2-682,^2-683,^2-684,^2-685,^2-686,^2-687,^2-688,^2-689  (8 blk, 1007 src, 3569 payload) … 11.4s  It is stated: “Regarding whatever speech is attribut
+[396/647] ^2-690,^2-691,^2-692,^2-693,^2-694,^2-695  (6 blk, 1106 src, 3155 payload) … 7.9s  Who is it that, upon the *sāman* chants, diminishes 
+[397/647] ^2-696,^2-697,^2-698,^2-699,^2-700,^2-701,^2-702,^2-703,^2-704  (9 blk, 1087 src, 4009 payload) … 9.9s  With the words “Thus it is said,” and so forth, [the
+[398/647] ^2-705,^2-706,^2-707,^2-708,^2-709,^2-710,^2-711,^2-712  (8 blk, 1145 src, 3259 payload) … 15.1s  "...it becomes like a deep sleep."
+[399/647] ^2-713,^2-714,^2-715,^2-716,^2-717,^2-718,^2-719,^2-720,^2-721  (9 blk, 1079 src, 2872 payload) … 16.8s  Therefore, he concludes with the words “beyond the s
+[400/647] ^2-722,^2-723,^2-724,^2-725,^2-726,^2-727,^2-728  (7 blk, 1162 src, 3666 payload) … 9.9s  Others state the meaning of the thesis differently: 
+[401/647] ^2-729,^2-730,^2-731,^2-732,^2-733,^2-734  (6 blk, 1100 src, 3528 payload) … 10.2s  If one asks, “What then?”
+[402/647] ^2-735,^2-736,^2-737,^2-738,^2-739,^2-740,^2-741,^2-742,^2-743  (9 blk, 1037 src, 4124 payload) … 10.9s  That which, although lacking the nature of conceptua
+[403/647] ^2-744,^2-745,^2-746,^2-747  (4 blk, 760 src, 3135 payload) … 7.2s  If you think: “In the case of verbal testimony (*śab
+[404/647] ^2-748,^2-749,^2-750  (3 blk, 1185 src, 4001 payload) … 9.1s  One might wonder: why is the counter-example (*vipak
+[405/647] ^2-751,^2-752,^2-753,^2-754,^2-755,^2-756,^2-757,^2-758,^2-759,^2-760  (10 blk, 1110 src, 4402 payload) … 7.8s  In this way, although smoke and so forth are non-err
+[406/647] ^2-761,^2-762,^2-763,^2-764,^2-765,^2-766,^2-767,^2-768  (8 blk, 961 src, 3050 payload) … 6.8s  The potencies of all things
+[407/647] ^2-769,^2-770,^2-771,^2-772,^2-773  (5 blk, 993 src, 4198 payload) … 6.6s  If it is argued that even in the absence of an activ
+[408/647] ^2-774,^2-775,^2-776,^2-777,^2-778,^2-779,^2-780  (7 blk, 1064 src, 3894 payload) … 6.3s  Just as the cognitive nature of cognitions is connec
+[409/647] ^2-781,^2-782,^2-783,^2-784,^2-785,^2-786,^2-787,^2-788  (8 blk, 1167 src, 3783 payload) … 10.5s  Furthermore, if you maintain that validity (*prāmāṇy
+[410/647] ^2-789,^2-790,^2-791,^2-792,^2-793,^2-794,^2-795  (7 blk, 1086 src, 3059 payload) … 9.8s  Therefore, you should accept that the validity
+[411/647] ^2-796,^2-797,^2-798,^2-799  (4 blk, 1085 src, 3898 payload) … 11.7s  If one asks what it is then, it is also the qualitie
+[412/647] ^2-800,^2-801  (2 blk, 333 src, 3430 payload) … 3.3s  Since this is the case, those who wish to demonstrat
+[413/647] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1059 src, 3959 payload) … 7.6s  Desiring to act for the benefit of wandering beings,
+[414/647] ^3-11,^3-12,^3-13,^3-14,^3-15  (5 blk, 1170 src, 3009 payload) … 12.3s  This is what is being shown: if you must necessarily
+[415/647] ^3-16,^3-17,^3-18,^3-19,^3-20,^3-21  (6 blk, 960 src, 4004 payload) … 8.4s  In this way, all persons are corrupted because, due 
+[416/647] ^3-22,^3-23,^3-24  (3 blk, 861 src, 3142 payload) … 6.4s  Furthermore, since these [qualities] are extremely w
+[417/647] ^3-25,^3-26  (2 blk, 1006 src, 4562 payload) … 6.2s  If one asks, “What is this ‘all’ that is mentioned i
+[418/647] ^3-27,^3-28,^3-29  (3 blk, 917 src, 4718 payload) … 9.2s  Furthermore, do you assert that one is omniscient (*
+[419/647] ^3-30,^3-31,^3-32  (3 blk, 1082 src, 3067 payload) … 8.7s  Furthermore, suppose those who, in their respective 
+[420/647] ^3-33,^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40,^3-41  (9 blk, 1168 src, 4309 payload) … 9.0s  Even if all that arises from words has a hidden obje
+[421/647] ^3-42,^3-43,^3-44  (3 blk, 920 src, 3328 payload) … 9.7s  Now, in order to explain the fault involved in attem
+[422/647] ^3-45,^3-46,^3-47,^3-48,^3-49  (5 blk, 1192 src, 4841 payload) … 13.5s  Regarding the statement, "In order to extensively un
+[423/647] ^3-50,^3-51,^3-52,^3-53  (4 blk, 1015 src, 4244 payload) … 8.6s  Furthermore, since the intention directed toward the
+[424/647] ^3-54,^3-55,^3-56,^3-57  (4 blk, 1043 src, 3669 payload) … 10.3s  If this position of the Mīmāṃsakas—that the object i
+[425/647] ^3-58,^3-59,^3-60,^3-61,^3-62,^3-63,^3-64  (7 blk, 1068 src, 4265 payload) … 9.4s  Not only is the desired result not achieved by these
+[426/647] ^3-65,^3-66,^3-67,^3-68,^3-69,^3-70  (6 blk, 1097 src, 3348 payload) … 10.0s  We do not observe anyone who composes a treatise tha
+[427/647] ^3-71,^3-72,^3-73  (3 blk, 844 src, 3181 payload) … 11.2s  ! marker split failed; retrying 3 blocks singly
+    ^3-71 … 4.2s  Therefore, anticipating the doubt that poets might t
+    ^3-72 … 2.2s  Furthermore, it is not reasonable to hold the certai
+    ^3-73 … 2.3s  Those who teach mutually contradictory meanings cann
+[428/647] ^3-74,^3-75,^3-76,^3-77  (4 blk, 855 src, 4363 payload) … 9.9s  ! marker split failed; retrying 4 blocks singly
+    ^3-74 … 8.5s  If it is argued that the Sugata alone must be defini
+    ^3-75 … 2.5s  Among the many things spoken by a person,
+    ^3-76 … 1.8s  It is just as has been explained.
+    ^3-77 … 4.0s  If that were the case, since no distinction could be
+[429/647] ^3-78,^3-79,^3-80  (3 blk, 1101 src, 3253 payload) … 12.9s  Now, if you think that whoever’s words cannot be com
+[430/647] ^3-81,^3-82,^3-83  (3 blk, 999 src, 3384 payload) … 11.4s  How is it that through these non-abiding proofs and 
+[431/647] ^3-84,^3-85,^3-86,^3-87,^3-88  (5 blk, 1110 src, 4941 payload) … 9.3s  Furthermore, regarding that thorough knowledge of al
+[432/647] ^3-89,^3-90,^3-91,^3-92,^3-93  (5 blk, 1181 src, 3970 payload) … 8.8s  Even if we grant that possibility, it is not the cas
+[433/647] ^3-94,^3-95,^3-96,^3-97,^3-98  (5 blk, 895 src, 3742 payload) … 4.9s  Even that which has not been made an object of senso
+[434/647] ^3-99,^3-100,^3-101,^3-102,^3-103,^3-104,^3-105  (7 blk, 988 src, 4211 payload) … 7.4s  Granted that all cognitions may become distinguished
+[435/647] ^3-106,^3-107,^3-108,^3-109,^3-110,^3-111,^3-112  (7 blk, 1054 src, 3601 payload) … 7.0s  Furthermore, in order to demonstrate that even witho
+[436/647] ^3-113,^3-114,^3-115,^3-116,^3-117,^3-118,^3-119  (7 blk, 1112 src, 3045 payload) … 7.4s  Because he did not know the methods of casting dice,
+[437/647] ^3-120,^3-121,^3-122,^3-123,^3-124,^3-125,^3-126,^3-127,^3-128,^3-129  (10 blk, 1070 src, 3137 payload) … 10.1s  Then, Kālāpaka spoke these words, beginning with:
+[438/647] ^3-130,^3-131,^3-132,^3-133,^3-134,^3-135,^3-136  (7 blk, 1151 src, 3301 payload) … 7.7s  For that very reason, the pervasion (*vyāpti*) of th
+[439/647] ^3-137,^3-138,^3-139,^3-140,^3-141  (5 blk, 1130 src, 3994 payload) … 10.0s  But if the lineage of the Buddha is beginningless, a
+[440/647] ^3-142,^3-143  (2 blk, 1019 src, 4046 payload) … 13.9s  In order to clarify this very point by means of an e
+[441/647] ^3-144,^3-145,^3-146,^3-147,^3-148,^3-149,^3-150  (7 blk, 1182 src, 4759 payload) … 9.3s  For the time being, we and other ordinary persons (*
+[442/647] ^3-151,^3-152,^3-153,^3-154,^3-155,^3-156,^3-157  (7 blk, 1135 src, 3967 payload) … 9.1s  Nor is it an effect. This is because the relationshi
+[443/647] ^3-158,^3-159,^3-160,^3-161,^3-162,^3-163  (6 blk, 1175 src, 3810 payload) … 10.8s  Furthermore, a property of non-existence (*abhāvadha
+[444/647] ^3-164,^3-165,^3-166  (3 blk, 973 src, 3428 payload) … 11.9s  Furthermore, the statement made by a person—that the
+[445/647] ^3-167  (1 blk, 957 src, 4483 payload) … 9.5s  Furthermore, if you think that omniscience is ascert
+[446/647] ^3-168,^3-169,^3-170,^3-171,^3-172,^3-173  (6 blk, 1132 src, 4897 payload) … 8.9s  Furthermore, let alone the claim that those for whom
+[447/647] ^3-174,^3-175,^3-176,^3-177,^3-178  (5 blk, 1175 src, 4354 payload) … 9.6s  Regarding the claim that even for those of limited v
+[448/647] ^3-179,^3-180,^3-181  (3 blk, 754 src, 3743 payload) … 9.1s  At that time, it is also impossible for him to be no
+[449/647] ^3-182,^3-183,^3-184  (3 blk, 1145 src, 4436 payload) … 8.3s  If you think: “If he lacked the capacity to know the
+[450/647] ^3-185,^3-186,^3-187,^3-188  (4 blk, 686 src, 2854 payload) … 5.2s  If one asks, "How is it that omniscience is not esta
+[451/647] ^3-189,^3-190,^3-191,^3-192,^3-193,^3-194,^3-195,^3-196  (8 blk, 1190 src, 3770 payload) … 7.5s  In that case, if it is said that [Brahmā] is "unimpe
+[452/647] ^3-197,^3-198,^3-199,^3-200,^3-201,^3-202,^3-203,^3-204,^3-205,^3-206  (10 blk, 887 src, 3220 payload) … 7.2s  Mastery (*aiśvarya*) is of eight kinds:
+[453/647] ^3-207,^3-208,^3-209,^3-210,^3-211,^3-212,^3-213  (7 blk, 861 src, 2978 payload) … 7.7s  Abiding in delight refers to Brahmā,
+[454/647] ^3-214,^3-215,^3-216,^3-217,^3-218,^3-219,^3-220  (7 blk, 1111 src, 3075 payload) … 10.7s  If it is asserted that through the cultivation of me
+[455/647] ^3-221,^3-222,^3-223,^3-224,^3-225,^3-226,^3-227  (7 blk, 1179 src, 3509 payload) … 10.7s  One might think: “If Brahman and the others are held
+[456/647] ^3-228,^3-229,^3-230,^3-231,^3-232,^3-233,^3-234  (7 blk, 1142 src, 4017 payload) … 10.2s  All phenomena realized by the Vedas are obscured phe
+[457/647] ^3-235,^3-236,^3-237,^3-238,^3-239  (5 blk, 1082 src, 3563 payload) … 7.4s  Wishing to demonstrate that omniscience is not estab
+[458/647] ^3-240,^3-241,^3-242,^3-243,^3-244,^3-245,^3-246  (7 blk, 1110 src, 3993 payload) … 7.7s  In this regard, the general demonstration is as foll
+[459/647] ^3-247,^3-248,^3-249,^3-250,^3-251,^3-252  (6 blk, 1098 src, 3078 payload) … 8.0s  It is said that those who do not understand the Veda
+[460/647] ^3-253,^3-254,^3-255,^3-256,^3-257,^3-258,^3-259  (7 blk, 1119 src, 3647 payload) … 12.7s  Those scriptures, such as the treatises and so forth
+[461/647] ^3-260,^3-261,^3-262,^3-263,^3-264,^3-265,^3-266,^3-267,^3-268  (9 blk, 1078 src, 3785 payload) … 11.9s  If, when wishing to establish another [person], one 
+[462/647] ^3-269,^3-270,^3-271,^3-272,^3-273,^3-274,^3-275  (7 blk, 1143 src, 3549 payload) … 10.2s  If one asks, "Why is it not found?" the text states,
+[463/647] ^3-276,^3-277,^3-278,^3-279  (4 blk, 1116 src, 4053 payload) … 7.9s  In this regard, as before, one should state that the
+[464/647] ^3-280,^3-281,^3-282,^3-283  (4 blk, 931 src, 4287 payload) … 8.6s  If that were the case, since there would be no disti
+[465/647] ^3-284  (1 blk, 553 src, 3703 payload) … 4.3s  The summarized meaning here is as follows:
+[466/647] ^3-285,^3-286  (2 blk, 1089 src, 4691 payload) … 8.3s  Up to this point, the arguments put forward by Kumār
+[467/647] ^3-287,^3-288,^3-289,^3-290,^3-291,^3-292,^3-293,^3-294  (8 blk, 1079 src, 2912 payload) … 11.0s  It is not the case that multiple distinct cognitions
+[468/647] ^3-295,^3-296,^3-297,^3-298,^3-299  (5 blk, 1173 src, 3849 payload) … 10.8s  Furthermore, is that cognition which apprehends a si
+[469/647] ^3-300,^3-301,^3-302,^3-303  (4 blk, 571 src, 2960 payload) … 8.5s  If one asks, "What is the fault in that?" it is stat
+[470/647] ^3-304,^3-305,^3-306,^3-307,^3-308  (5 blk, 1143 src, 3574 payload) … 6.1s  It is impossible to realize the nature of the primar
+[471/647] ^3-309,^3-310,^3-311,^3-312,^3-313,^3-314,^3-315  (7 blk, 1191 src, 3323 payload) … 6.8s  Therefore, the capacity to thoroughly cognize all th
+[472/647] ^3-316,^3-317,^3-318,^3-319,^3-320,^3-321,^3-322,^3-323  (8 blk, 1179 src, 4244 payload) … 9.5s  Furthermore, even if that [consciousness] is undiffe
+[473/647] ^3-324,^3-325,^3-326,^3-327,^3-328  (5 blk, 1150 src, 3278 payload) … 7.2s  Since it was previously established in the *Examinat
+[474/647] ^3-329,^3-330,^3-331,^3-332,^3-333,^3-334  (6 blk, 1083 src, 4373 payload) … 9.1s  Therefore, while the performance of a function is pe
+[475/647] ^3-335,^3-336,^3-337,^3-338,^3-339,^3-340,^3-341  (7 blk, 1065 src, 3575 payload) … 7.9s  Therefore, the reason for fully knowing objects that
+[476/647] ^3-342,^3-343,^3-344,^3-345,^3-346,^3-347,^3-348,^3-349,^3-350,^3-351  (10 blk, 1071 src, 3547 payload) … 8.4s  ! marker split failed; retrying 10 blocks singly
+    ^3-342 … 2.8s  If one asks, "What then?" [the answer is:] If you in
+    ^3-343 … 1.2s  Whatever it may be.
+    ^3-344 … 2.6s  However many atoms there may be
+    ^3-345 … 2.7s  Such statements as these are merely the articulation
+    ^3-346 … 3.9s  It is also impossible for a mere thesis devoid of lo
+    ^3-347 … 1.3s  It is stainless because it is free from the stains o
+    ^3-348 … 3.1s  It is unmoved by the winds because it withstands the
+    ^3-349 … 1.8s  That which is primordial wisdom itself is the lamp, 
+    ^3-350 … 3.6s  Therefore, that which clarifies—that is, takes as it
+    ^3-351 … 1.6s  Even though it is indeed dependent, it should be inc
+[477/647] ^3-352,^3-353,^3-354,^3-355,^3-356,^3-357,^3-358,^3-359  (8 blk, 1100 src, 3169 payload) … 7.3s  Regarding the statement, “No subverting [evidence] h
+[478/647] ^3-360,^3-361,^3-362,^3-363,^3-364,^3-365,^3-366,^3-367,^3-368  (9 blk, 1160 src, 3521 payload) … 8.2s  If you think, “Since there is no engagement whatsoev
+[479/647] ^3-369,^3-370,^3-371,^3-372  (4 blk, 957 src, 3409 payload) … 8.1s  Therefore, whatever is the producer or the manifeste
+[480/647] ^3-373,^3-374,^3-375,^3-376,^3-377,^3-378,^3-379,^3-380  (8 blk, 1128 src, 4464 payload) … 8.9s  Therefore, the non-existence of anything is not esta
+[481/647] ^3-381,^3-382,^3-383,^3-384,^3-385,^3-386  (6 blk, 1008 src, 3252 payload) … 13.5s  Furthermore, we do not establish the non-existence o
+[482/647] ^3-387,^3-388,^3-389,^3-390,^3-391,^3-392  (6 blk, 1125 src, 3946 payload) … 12.8s  ! marker split failed; retrying 6 blocks singly
+    ^3-387 … 5.3s  Inference by analogy (*upamāna*) is also incapable [
+    ^3-388 … 1.9s  Therefore, whatever mindfulness is produced by simil
+    ^3-389 … 2.2s  It is just as it was explained regarding the object 
+    ^3-390 … 2.2s  Therefore, the very phenomenon that is to be remembe
+    ^3-391 … 4.2s  There is no one who is not omniscient who, by means 
+    ^3-392 … 3.6s  Furthermore, whatever is seen by someone who is not 
+[483/647] ^3-393,^3-394,^3-395,^3-396,^3-397,^3-398,^3-399,^3-400,^3-401,^3-402  (10 blk, 1188 src, 4100 payload) … 7.4s  One does not infer that a vase and so forth are simi
+[484/647] ^3-403,^3-404,^3-405,^3-406,^3-407,^3-408,^3-409  (7 blk, 1048 src, 3367 payload) … 8.4s  It will be explained later that in another discourse
+[485/647] ^3-410,^3-411  (2 blk, 1068 src, 3486 payload) … 9.4s  Because when the five types of valid cognition—which
+[486/647] ^3-412,^3-413,^3-414,^3-415,^3-416,^3-417,^3-418,^3-419,^3-420  (9 blk, 1178 src, 4582 payload) … 9.2s  The phrase “nor is it certain that [the Omniscient O
+[487/647] ^3-421,^3-422,^3-423,^3-424,^3-425,^3-426,^3-427,^3-428,^3-429,^3-430  (10 blk, 1134 src, 3765 payload) … 12.7s  In this context, it is said that they are "one" beca
+[488/647] ^3-431,^3-432,^3-433,^3-434  (4 blk, 951 src, 2840 payload) … 8.8s  Furthermore, to demonstrate that if one asserts that
+[489/647] ^3-435,^3-436,^3-437,^3-438,^3-439,^3-440  (6 blk, 1022 src, 3752 payload) … 8.5s  Regarding the statement, “Because that which has bec
+[490/647] ^3-441,^3-442  (2 blk, 373 src, 2760 payload) … 2.5s  For example, just as the direct contradiction “there
+[491/647] ^3-443,^3-444  (2 blk, 1183 src, 3911 payload) … 9.3s  Alternatively, for example, just as the presence of 
+[492/647] ^3-445,^3-446  (2 blk, 958 src, 2703 payload) … 6.0s  You must not assert that the Omniscient One (*sarvaj
+[493/647] ^3-447,^3-448,^3-449,^3-450,^3-451,^3-452,^3-453  (7 blk, 1076 src, 4702 payload) … 12.4s  If it is argued: "In that case, even if other partic
+[494/647] ^3-454,^3-455,^3-456,^3-457  (4 blk, 1129 src, 3369 payload) … 10.8s  Regarding that, through the [cognition of] non-reali
+[495/647] ^3-458,^3-459,^3-460,^3-461,^3-462  (5 blk, 1109 src, 3164 payload) … 10.9s  Since its cause and its pervader possess the charact
+[496/647] ^3-463,^3-464,^3-465,^3-466,^3-467  (5 blk, 960 src, 3887 payload) … 11.3s  Contradiction characterized by mutual exclusion (*pa
+[497/647] ^3-468,^3-469,^3-470,^3-471,^3-472  (5 blk, 1138 src, 3815 payload) … 9.9s  If one asks, “How is it that what is not fully delim
+[498/647] ^3-473,^3-474,^3-475,^3-476,^3-477,^3-478,^3-479,^3-480,^3-481  (9 blk, 1096 src, 3756 payload) … 12.7s  “Whose nature is endowed with qualifications,”
+[499/647] ^3-482,^3-483,^3-484,^3-485,^3-486,^3-487,^3-488,^3-489,^3-490  (9 blk, 1168 src, 4158 payload) … 11.5s  Here, the response of another is raised as a point o
+[500/647] ^3-491,^3-492,^3-493,^3-494,^3-495,^3-496,^3-497,^3-498  (8 blk, 1173 src, 3076 payload) … 10.7s  Regarding the statement, “Because it is based upon t
+[501/647] ^3-499,^3-500,^3-501,^3-502,^3-503,^3-504,^3-505,^3-506  (8 blk, 1188 src, 3572 payload) … 7.7s  If it is argued, “All sentient beings certainly perc
+[502/647] ^3-507,^3-508,^3-509,^3-510,^3-511,^3-512,^3-513,^3-514,^3-515  (9 blk, 913 src, 3387 payload) … 6.4s  The teaching of the term “itself” (*svayam*) refers 
+[503/647] ^3-516,^3-517  (2 blk, 893 src, 3682 payload) … 7.8s  Now, in order to demonstrate that the reason—"becaus
+[504/647] ^3-518,^3-519,^3-520,^3-521,^3-522,^3-523  (6 blk, 1118 src, 4792 payload) … 10.7s  Furthermore, even if we grant that there is no infer
+[505/647] ^3-524,^3-525,^3-526,^3-527,^3-528,^3-529,^3-530,^3-531  (8 blk, 1189 src, 3753 payload) … 6.9s  It is reasonable to entertain doubt regarding an obj
+[506/647] ^3-532,^3-533,^3-534,^3-535,^3-536,^3-537,^3-538  (7 blk, 856 src, 3296 payload) … 11.1s  If you think, “It is not observed that valid cogniti
+[507/647] ^3-539,^3-540,^3-541,^3-542,^3-543  (5 blk, 1168 src, 3399 payload) … 8.3s  If it is asked, "What valid cognition (*pramāṇa*) is
+[508/647] ^3-544,^3-545,^3-546,^3-547,^3-548  (5 blk, 849 src, 3666 payload) … 8.5s  For example, attachment arising from the conceptuali
+[509/647] ^3-549,^3-550,^3-551,^3-552  (4 blk, 918 src, 3351 payload) … 7.7s  Furthermore, it is impossible to assert that “when t
+[510/647] ^3-553,^3-554,^3-555,^3-556  (4 blk, 943 src, 3687 payload) … 5.1s  If one asks, "What is this [that is being proven]?"
+[511/647] ^3-557,^3-558,^3-559,^3-560,^3-561,^3-562  (6 blk, 1129 src, 3976 payload) … 12.9s  If you think, “We are refuting only the notion that 
+[512/647] ^3-563,^3-564,^3-565,^3-566,^3-567,^3-568,^3-569,^3-570,^3-571  (9 blk, 1094 src, 3520 payload) … 13.3s  If one asks, "What then?"
+[513/647] ^3-572,^3-573,^3-574,^3-575,^3-576,^3-577,^3-578  (7 blk, 857 src, 2828 payload) … 9.9s  Regarding the statement, “Because it is seen directl
+[514/647] ^3-579,^3-580,^3-581,^3-582,^3-583  (5 blk, 1054 src, 3235 payload) … 10.4s  If one thinks: “Just as others who taste liquor and 
+[515/647] ^3-584,^3-585,^3-586,^3-587,^3-588,^3-589  (6 blk, 1151 src, 3814 payload) … 8.1s  All these objections apply only when external object
+[516/647] ^3-590,^3-591,^3-592,^3-593,^3-594,^3-595,^3-596,^3-597,^3-598  (9 blk, 1093 src, 3974 payload) … 11.5s  Just as when he teaches reality exactly as it is, on
+[517/647] ^3-599,^3-600,^3-601,^3-602,^3-603,^3-604,^3-605  (7 blk, 1127 src, 3019 payload) … 7.4s  "I do not exist, nor will I exist;
+[518/647] ^3-606,^3-607,^3-608  (3 blk, 926 src, 3814 payload) … 5.9s  Such [a consequence] does not apply to poets; theref
+[519/647] ^3-609,^3-610,^3-611,^3-612  (4 blk, 870 src, 4476 payload) … 6.7s  The statement that even the *stambhaka* (the pillar-
+[520/647] ^3-613,^3-614,^3-615,^3-616,^3-617,^3-618,^3-619  (7 blk, 1154 src, 3671 payload) … 8.3s  Anticipating the concern that the reason might be un
+[521/647] ^3-620,^3-621,^3-622,^3-623,^3-624,^3-625,^3-626,^3-627,^3-628  (9 blk, 1171 src, 3098 payload) … 9.2s  If Kaṇāda and the others were to admit that they und
+[522/647] ^3-629,^3-630,^3-631,^3-632,^3-633,^3-634,^3-635  (7 blk, 1156 src, 2955 payload) … 7.0s  Because he has gone (*gata*) by having abandoned the
+[523/647] ^3-636,^3-637,^3-638,^3-639,^3-640,^3-641,^3-642  (7 blk, 1114 src, 3458 payload) … 11.8s  "Because the means and its cause are hidden,
+[524/647] ^3-643,^3-644,^3-645,^3-646,^3-647,^3-648,^3-649,^3-650  (8 blk, 1168 src, 4184 payload) … 8.9s  That which does not follow the presence or absence o
+[525/647] ^3-651,^3-652,^3-653,^3-654,^3-655,^3-656,^3-657,^3-658  (8 blk, 1079 src, 3711 payload) … 7.3s  Therefore, the view of a self—produced by the repeat
+[526/647] ^3-659,^3-660,^3-661,^3-662,^3-663  (5 blk, 775 src, 3186 payload) … 8.2s  The statement, “Even in a person who has directly re
+[527/647] ^3-664,^3-665  (2 blk, 991 src, 3478 payload) … 8.0s  If one thinks: "Even though the reality (*tattva*) o
+[528/647] ^3-666  (1 blk, 1127 src, 3570 payload) … 12.5s  For what reason is it impossible? Since the engageme
+[529/647] ^3-667  (1 blk, 1230 src, 2297 payload) … 10.3s  Even if a method exists, if one does not fully under
+[530/647] ^3-668,^3-669,^3-670,^3-671  (4 blk, 734 src, 1995 payload) … 7.2s  If one asks, "What purpose is there for a rational p
+[531/647] ^3-672,^3-673,^3-674,^3-675,^3-676  (5 blk, 1147 src, 4080 payload) … 7.6s  Furthermore, just as those who are utterly habituate
+[532/647] ^3-677,^3-678,^3-679,^3-680,^3-681,^3-682  (6 blk, 1108 src, 3605 payload) … 8.7s  The cause of these [afflictions], impermanence, is a
+[533/647] ^3-683,^3-684,^3-685,^3-686,^3-687,^3-688,^3-689,^3-690,^3-691  (9 blk, 1108 src, 4324 payload) … 9.4s  In this regard, consciousness does not take an objec
+[534/647] ^3-692,^3-693,^3-694,^3-695,^3-696,^3-697,^3-698,^3-699  (8 blk, 1151 src, 4085 payload) … 10.8s  According to the system of those who hold the positi
+[535/647] ^3-700,^3-701,^3-702,^3-703,^3-704,^3-705  (6 blk, 1140 src, 3499 payload) … 8.4s  Nor is it the case that these are not fully understo
+[536/647] ^3-706,^3-707,^3-708,^3-709,^3-710,^3-711,^3-712  (7 blk, 1149 src, 3692 payload) … 12.0s  Alternatively, since the consequence is rendered inc
+[537/647] ^3-713,^3-714,^3-715,^3-716,^3-717,^3-718  (6 blk, 994 src, 3404 payload) … 7.0s  There is no affliction consisting of the total torme
+[538/647] ^3-719,^3-720,^3-721,^3-722,^3-723,^3-724,^3-725  (7 blk, 1136 src, 3620 payload) … 11.7s  Therefore, the reason is neither unestablished (*asi
+[539/647] ^3-726,^3-727,^3-728,^3-729,^3-730,^3-731,^3-732  (7 blk, 1164 src, 3819 payload) … 10.1s  Pleasure and suffering are also not mutually contrad
+[540/647] ^3-733,^3-734,^3-735,^3-736,^3-737,^3-738  (6 blk, 1099 src, 3522 payload) … 9.3s  Therefore, there is no error.
+[541/647] ^3-739,^3-740,^3-741,^3-742,^3-743,^3-744,^3-745  (7 blk, 1072 src, 4070 payload) … 12.6s  Even though these are incompatible with the vision o
+[542/647] ^3-746,^3-747,^3-748,^3-749  (4 blk, 875 src, 3757 payload) … 7.5s  The formal argument (*prayoga*) is as follows: That 
+[543/647] ^3-750,^3-751,^3-752  (3 blk, 1186 src, 4268 payload) … 8.7s  If that is the case, it is established by implicatio
+[544/647] ^3-753,^3-754  (2 blk, 628 src, 3763 payload) … 3.8s  It has been taught in this way: In order to demonstr
+[545/647] ^3-755,^3-756,^3-757,^3-758  (4 blk, 977 src, 4561 payload) … 9.2s  Nevertheless, while it must be established that his 
+[546/647] ^3-759,^3-760,^3-761,^3-762  (4 blk, 1119 src, 3460 payload) … 11.0s  For that very reason, in order to demonstrate that t
+[547/647] ^3-763,^3-764,^3-765,^3-766,^3-767,^3-768  (6 blk, 1137 src, 3637 payload) … 10.4s  If it is asked, "But are not all of these [criteria]
+[548/647] ^3-769,^3-770,^3-771,^3-772  (4 blk, 1171 src, 3234 payload) … 11.3s  Having thus shown that desire and so forth are non-v
+[549/647] ^3-773,^3-774,^3-775,^3-776,^3-777  (5 blk, 893 src, 4429 payload) … 8.4s  “By the wicked” means by those who lack merit.
+[550/647] ^3-778,^3-779,^3-780,^3-781,^3-782,^3-783,^3-784  (7 blk, 1065 src, 4177 payload) … 9.6s  “Because its logical reason (*hetu*) is non-existent
+[551/647] ^3-785,^3-786,^3-787,^3-788,^3-789  (5 blk, 1083 src, 3323 payload) … 8.6s  Regarding the passage beginning with “That which is 
+[552/647] ^3-790,^3-791,^3-792  (3 blk, 1167 src, 3675 payload) … 9.6s  This is in order to demonstrate that a second contra
+[553/647] ^3-793,^3-794,^3-795,^3-796,^3-797,^3-798  (6 blk, 1033 src, 2771 payload) … 12.5s  Therefore, it is not logical to abandon that [omnisc
+[554/647] ^3-799,^3-800,^3-801  (3 blk, 918 src, 4047 payload) … 7.6s  Regarding this reason stated in the argument:
+[555/647] ^3-802,^3-803,^3-804,^3-805,^3-806,^3-807  (6 blk, 838 src, 4535 payload) … 8.4s  ! marker split failed; retrying 6 blocks singly
+    ^3-802 … 3.3s  Anticipating the objection, "If it is asserted that 
+    ^3-803 … 3.1s  For that very reason, because it is motivated by a c
+    ^3-804 … 2.3s  To explain an illustrative example of this very poin
+    ^3-805 … 2.3s  "If some experience warmth," and so forth, is stated
+    ^3-806 … 1.5s  This means that conceptualization arises through a s
+    ^3-807 … 1.5s  The phrase "from that" refers to the expression of e
+[556/647] ^3-808,^3-809,^3-810  (3 blk, 1094 src, 3111 payload) … 9.5s  One might think: "If the Omniscient One possesses co
+[557/647] ^3-811,^3-812,^3-813,^3-814,^3-815,^3-816,^3-817  (7 blk, 1083 src, 3512 payload) … 10.4s  Furthermore, having refuted the opponent, one shall 
+[558/647] ^3-818,^3-819,^3-820,^3-821  (4 blk, 1063 src, 3934 payload) … 9.1s  If you think: “If [the thesis] is established merely
+[559/647] ^3-822,^3-823,^3-824,^3-825,^3-826  (5 blk, 1172 src, 3932 payload) … 11.6s  One might think: since in this treatise everything i
+[560/647] ^3-827,^3-828,^3-829,^3-830,^3-831,^3-832,^3-833  (7 blk, 1111 src, 4354 payload) … 11.1s  If one asks, "What then?"
+[561/647] ^3-834,^3-835,^3-836,^3-837,^3-838,^3-839  (6 blk, 1169 src, 3776 payload) … 10.8s  The conclusion, beginning with the words “Thus,” is 
+[562/647] ^3-840,^3-841,^3-842  (3 blk, 1008 src, 4555 payload) … 10.7s  If that were the case, since there would be no dissi
+[563/647] ^3-843,^3-844,^3-845,^3-846,^3-847  (5 blk, 626 src, 3395 payload) … 11.7s  It is not reasonable to claim that the mental consci
+[564/647] ^3-848,^3-849,^3-850  (3 blk, 1017 src, 3331 payload) … 7.0s  If one thinks: "The cause for the ascertainment of c
+[565/647] ^3-851,^3-852,^3-853,^3-854,^3-855  (5 blk, 1103 src, 3395 payload) … 8.3s  If one asks, “What then?”
+[566/647] ^3-856,^3-857,^3-858,^3-859,^3-860,^3-861,^3-862  (7 blk, 1020 src, 4005 payload) … 7.9s  Regarding the passage beginning with “A person of wi
+[567/647] ^3-863,^3-864,^3-865,^3-866,^3-867  (5 blk, 866 src, 3858 payload) … 6.2s  Who could possibly negate the fact that even the god
+[568/647] ^3-868,^3-869,^3-870,^3-871,^3-872,^3-873  (6 blk, 1129 src, 3428 payload) … 6.2s  When we say this, we are not asserting that by knowi
+[569/647] ^3-874,^3-875,^3-876,^3-877,^3-878,^3-879,^3-880,^3-881,^3-882  (9 blk, 1177 src, 3531 payload) … 8.5s  The statement that compassion, wisdom, and so forth 
+[570/647] ^3-883,^3-884,^3-885,^3-886,^3-887,^3-888,^3-889,^3-890  (8 blk, 1156 src, 3816 payload) … 13.3s  Alternatively, those things which are subject to dim
+[571/647] ^3-891,^3-892,^3-893,^3-894,^3-895,^3-896,^3-897,^3-898  (8 blk, 1127 src, 3698 payload) … 6.1s  By jumping and the heat of water,
+[572/647] ^3-899,^3-900,^3-901  (3 blk, 753 src, 3379 payload) … 6.2s  One should understand that this is undoubtedly so. I
+[573/647] ^3-902,^3-903,^3-904,^3-905  (4 blk, 1154 src, 4349 payload) … 9.0s  Furthermore, it is observed that through the distinc
+[574/647] ^3-906,^3-907,^3-908,^3-909,^3-910,^3-911,^3-912,^3-913  (8 blk, 1109 src, 4235 payload) … 7.7s  Any application (*prayoga*) that is possible through
+[575/647] ^3-914,^3-915,^3-916,^3-917,^3-918,^3-919,^3-920  (7 blk, 1049 src, 3505 payload) … 8.8s  Furthermore, that which resides within the mental co
+[576/647] ^3-921,^3-922,^3-923,^3-924  (4 blk, 989 src, 3711 payload) … 9.4s  Therefore, the luminous essence of the mind itself i
+[577/647] ^3-925,^3-926,^3-927,^3-928,^3-929  (5 blk, 1160 src, 4456 payload) … 8.5s  Alternatively, if one intends to demonstrate that th
+[578/647] ^3-930,^3-931,^3-932,^3-933,^3-934,^3-935,^3-936  (7 blk, 1056 src, 3729 payload) … 13.3s  ! marker split failed; retrying 7 blocks singly
+    ^3-930 … 9.4s  If one asks how the suchness of this essence—emptine
+    ^3-931 … 5.8s  Thus it is said, and so forth. 
+    ^3-932 … 4.6s  That being the case, since it is established that th
+    ^3-933 … 4.4s  The formal argument is as follows: Whatever things h
+    ^3-934 … 2.5s  The statement that "all phenomena are also to be med
+    ^3-935 … 4.5s  In order to demonstrate that one should not even con
+    ^3-936 … 1.9s  Because it has already been shown in detail that suc
+[579/647] ^3-937,^3-938,^3-939,^3-940,^3-941  (5 blk, 1001 src, 3140 payload) … 9.3s  Having thus established the pervasion by demonstrati
+[580/647] ^3-942,^3-943,^3-944,^3-945,^3-946  (5 blk, 937 src, 3533 payload) … 8.0s  Now, if you think: “Because it is possible that some
+[581/647] ^3-947,^3-948,^3-949,^3-950,^3-951  (5 blk, 964 src, 3636 payload) … 6.4s  If it is argued that he too knows it from another, t
+[582/647] ^3-952,^3-953,^3-954,^3-955,^3-956,^3-957,^3-958,^3-959  (8 blk, 1190 src, 3602 payload) … 8.2s  If it is argued that [the reason] is inconclusive be
+[583/647] ^3-960,^3-961,^3-962,^3-963,^3-964,^3-965,^3-966,^3-967,^3-968  (9 blk, 1155 src, 3386 payload) … 9.4s  Regarding what was stated, “Therefore, having gone a
+[584/647] ^3-969,^3-970,^3-971,^3-972,^3-973  (5 blk, 1169 src, 3279 payload) … 9.3s  ! marker split failed; retrying 5 blocks singly
+    ^3-969 … 1.7s  As spoken by King Kālāmbuda:
+    ^3-970 … 4.7s  In order to demonstrate that the statement beginning
+    ^3-971 … 4.2s  Regarding the phrase, “Through direct perception of 
+    ^3-972 … 3.0s  If one wonders how this very point—that "this is the
+    ^3-973 … 1.5s  In that regard, higher rebirth is happiness.
+[585/647] ^3-974,^3-975,^3-976,^3-977,^3-978,^3-979  (6 blk, 1103 src, 4292 payload) … 14.0s  Definite excellence (*niḥśreyasa*) is liberation (*m
+[586/647] ^3-980,^3-981,^3-982,^3-983,^3-984,^3-985,^3-986,^3-987,^3-988,^3-989  (10 blk, 959 src, 3925 payload) … 12.1s  Therefore, because the speech of the Blessed One its
+[587/647] ^3-990,^3-991,^3-992,^3-993,^3-994,^3-995,^3-996  (7 blk, 1022 src, 2850 payload) … 8.4s  "In their absence" refers to the aggregates of the a
+[588/647] ^3-997,^3-998,^3-999,^3-1000,^3-1001  (5 blk, 1102 src, 4087 payload) … 10.5s  In that case, as long as one dwells in the grasping 
+[589/647] ^3-1002,^3-1003,^3-1004,^3-1005,^3-1006,^3-1007  (6 blk, 1038 src, 3930 payload) … 9.4s  It is also not the case that they refute [the self] 
+[590/647] ^3-1008,^3-1009,^3-1010,^3-1011,^3-1012,^3-1013,^3-1014,^3-1015,^3-1016  (9 blk, 1078 src, 3631 payload) … 10.3s  Alternatively, it is recited that the ten non-virtue
+[591/647] ^3-1017,^3-1018,^3-1019,^3-1020,^3-1021,^3-1022,^3-1023,^3-1024,^3-1025  (9 blk, 1077 src, 3048 payload) … 7.7s  ! marker split failed; retrying 9 blocks singly
+    ^3-1017 … 4.8s  Regarding what was said, beginning with those words:
+    ^3-1018 … 2.2s  If the Vedas were established as being eternal, then
+    ^3-1019 … 2.3s  When one recalls that very same valid cognition whic
+    ^3-1020 … 0.9s  Whatever it may be.
+    ^3-1021 … 3.8s  Now, for the time being, humans and others
+    ^3-1022 … 2.1s  Regarding what was said, beginning with those words:
+    ^3-1023 … 6.8s  Regarding the statement, "The Omniscient One of the 
+    ^3-1024 … 2.5s  "It is impossible to investigate," thus said this ot
+    ^3-1025 … 3.7s  The word "also" (yang) indicates that the times of h
+[592/647] ^3-1026,^3-1027,^3-1028,^3-1029,^3-1030  (5 blk, 1152 src, 4000 payload) … 8.8s  The passage beginning with “One might think...” and 
+[593/647] ^3-1031,^3-1032,^3-1033,^3-1034,^3-1035,^3-1036,^3-1037,^3-1038,^3-1039  (9 blk, 1178 src, 4767 payload) … 12.9s  Therefore, whatever faults there may be in establish
+[594/647] ^3-1040,^3-1041,^3-1042,^3-1043,^3-1044,^3-1045,^3-1046,^3-1047,^3-1048  (9 blk, 1122 src, 4215 payload) … 12.4s  Having thus demonstrated the Blessed One’s own perfe
+[595/647] ^3-1049,^3-1050,^3-1051,^3-1052,^3-1053,^3-1054,^3-1055,^3-1056  (8 blk, 1176 src, 3829 payload) … 10.3s  Even if this were thoroughly established,
+[596/647] ^3-1057,^3-1058,^3-1059,^3-1060,^3-1061,^3-1062,^3-1063,^3-1064,^3-1065  (9 blk, 1068 src, 3967 payload) … 9.5s  By the words "If it were thus," and so forth, [the a
+[597/647] ^3-1066  (1 blk, 176 src, 2292 payload) … 4.4s  If only the universal (*jāti*) were expressed by the
+[598/647] ^3-1067  (1 blk, 1143 src, 3461 payload) … 9.6s  If, fearing that this fault of an unwanted consequen
+[599/647] ^3-1068,^3-1069,^3-1070,^3-1071,^3-1072,^3-1073,^3-1074  (7 blk, 883 src, 2144 payload) … 8.6s  Therefore, from statements such as “one should offer
+[600/647] ^3-1075,^3-1076,^3-1077,^3-1078,^3-1079,^3-1080,^3-1081  (7 blk, 1090 src, 4108 payload) … 10.0s  If one asks, “In what way is he a Victor (*jina*)?” 
+[601/647] ^3-1082,^3-1083,^3-1084,^3-1085,^3-1086,^3-1087,^3-1088,^3-1089  (8 blk, 955 src, 3296 payload) … 8.1s  If one asks, "How is it established that there is on
+[602/647] ^3-1090,^3-1091,^3-1092,^3-1093  (4 blk, 1178 src, 3157 payload) … 13.2s  Therefore, in order to demonstrate the system assert
+[603/647] ^3-1094,^3-1095,^3-1096,^3-1097,^3-1098  (5 blk, 984 src, 4303 payload) … 9.2s  ! marker split failed; retrying 5 blocks singly
+    ^3-1094 … 4.6s  Thus it is said, and so forth. Following the inferen
+    ^3-1095 … 4.4s  Furthermore, regarding what was said, such as:
+    ^3-1096 … 6.4s  This is because it is uncertain whether it will enga
+    ^3-1097 … 1.7s  Therefore, what you have stated is a refutation base
+    ^3-1098 … 5.2s  Furthermore, in order to establish the Vedas as vali
+[604/647] ^3-1099,^3-1100,^3-1101,^3-1102,^3-1103,^3-1104  (6 blk, 992 src, 3464 payload) … 9.7s  Regarding that, if one asks: “How is the authority (
+[605/647] ^3-1105,^3-1106,^3-1107,^3-1108,^3-1109,^3-1110,^3-1111,^3-1112  (8 blk, 1179 src, 3492 payload) … 10.7s  Furthermore, when we claim that the Vedas and their 
+[606/647] ^3-1113,^3-1114,^3-1115,^3-1116,^3-1117,^3-1118,^3-1119,^3-1120,^3-1121  (9 blk, 1121 src, 3568 payload) … 6.7s  Since the permanent self has already been refuted, t
+[607/647] ^3-1122,^3-1123,^3-1124,^3-1125,^3-1126,^3-1127  (6 blk, 1191 src, 4032 payload) … 9.5s  If you assert that these [Vedas] are the subjects [o
+[608/647] ^3-1128,^3-1129,^3-1130,^3-1131,^3-1132,^3-1133,^3-1134,^3-1135,^3-1136  (9 blk, 1037 src, 3024 payload) … 9.4s  If one asks, "What then is it?"
+[609/647] ^3-1137,^3-1138,^3-1139,^3-1140,^3-1141,^3-1142  (6 blk, 1143 src, 3420 payload) … 17.5s  If you say, "This is not established for us,"
+[610/647] ^3-1143,^3-1144,^3-1145,^3-1146,^3-1147,^3-1148  (6 blk, 1075 src, 3529 payload) … 11.0s  Regarding the statement:
+[611/647] ^3-1149,^3-1150,^3-1151,^3-1152  (4 blk, 971 src, 3209 payload) … 9.4s  ! marker split failed; retrying 4 blocks singly
+    ^3-1149 … 6.6s  Thus it is said, and so forth. If you claim to see a
+    ^3-1150 … 2.1s  It is impossible for one who is not omniscient to po
+    ^3-1151 … 3.7s  To refute that: since you also accept a proof, that 
+    ^3-1152 … 4.0s  In order to demonstrate that the logical reason (*he
+[612/647] ^3-1153,^3-1154,^3-1155,^3-1156,^3-1157,^3-1158  (6 blk, 1166 src, 4086 payload) … 10.1s  If, fearing that the reason (*hetu*) might be unesta
+[613/647] ^3-1159,^3-1160,^3-1161,^3-1162,^3-1163,^3-1164,^3-1165,^3-1166,^3-1167,^3-1168  (10 blk, 849 src, 3110 payload) … 7.7s  “By all the deluded” refers to the *Kumārilas*.
+[614/647] ^3-1169,^3-1170,^3-1171,^3-1172,^3-1173,^3-1174  (6 blk, 951 src, 3165 payload) … 7.2s  ! marker split failed; retrying 6 blocks singly
+    ^3-1169 … 1.7s  Thus it is said, and so forth. For it is illogical t
+    ^3-1170 … 5.4s  Regarding the statement, "Because he taught it to th
+    ^3-1171 … 8.6s  To demonstrate that those [teachings] concerning the
+    ^3-1172 … 2.9s  If one asks what that statement is: it is expressed 
+    ^3-1173 … 3.6s  Furthermore,
+    ^3-1174 … 2.1s  You, who are truly unreal,
+[615/647] ^3-1175,^3-1176,^3-1177  (3 blk, 875 src, 2775 payload) … 7.5s  By saying “to the deluded,” you have most clearly re
+[616/647] ^3-1178,^3-1179  (2 blk, 906 src, 4399 payload) … 5.8s  In this regard, since Brahmins are not observed to b
+[617/647] ^3-1180,^3-1181,^3-1182,^3-1183  (4 blk, 1169 src, 4955 payload) … 8.4s  Arrogance is also unreasonable regarding the third p
+[618/647] ^3-1184,^3-1185,^3-1186,^3-1187,^3-1188,^3-1189,^3-1190,^3-1191,^3-1192,^3-1193  (10 blk, 967 src, 3977 payload) … 6.8s  “Because that is uncertain” means that those two typ
+[619/647] ^3-1194,^3-1195,^3-1196,^3-1197,^3-1198,^3-1199  (6 blk, 1097 src, 3028 payload) … 8.2s  The meaning is that these [views], such as those of 
+[620/647] ^3-1200,^3-1201,^3-1202,^3-1203,^3-1204,^3-1205,^3-1206  (7 blk, 1085 src, 3715 payload) … 6.9s  For that very reason, the Blessed One said: "Only he
+[621/647] ^3-1207,^3-1208,^3-1209,^3-1210,^3-1211,^3-1212,^3-1213,^3-1214,^3-1215,^3-1216  (10 blk, 978 src, 3725 payload) … 10.0s  If one asks, “What then?”
+[622/647] ^3-1217,^3-1218,^3-1219,^3-1220,^3-1221,^3-1222  (6 blk, 998 src, 3074 payload) … 10.7s  To clarify this very point, [the text] says, “all th
+[623/647] ^3-1223,^3-1224  (2 blk, 792 src, 3872 payload) … 6.2s  Since whatever is virtuous is not incompatible even 
+[624/647] ^3-1225,^3-1226,^3-1227,^3-1228,^3-1229  (5 blk, 1122 src, 4780 payload) … 9.2s  ! marker split failed; retrying 5 blocks singly
+    ^3-1225 … 10.7s  Regarding the statement beginning with these words:
+    ^3-1226 … 2.3s  Even if it were stated here that such [a position] w
+    ^3-1227 … 1.2s  When asked thus, the response to be given is: "By yo
+    ^3-1228 … 2.0s  It is not the case that one, having perceived that v
+    ^3-1229 … 1.7s  If one asks, "What then?" [the answer is:] It is you
+[625/647] ^3-1230,^3-1231,^3-1232,^3-1233,^3-1234,^3-1235  (6 blk, 981 src, 3029 payload) … 7.1s  Furthermore, if you do not accept that he is the spe
+[626/647] ^3-1236  (1 blk, 907 src, 2825 payload) … 7.3s  Thus it is said, and so forth.
+[627/647] ^3-1237,^3-1238,^3-1239,^3-1240,^3-1241,^3-1242,^3-1243,^3-1244,^3-1245,^3-1246  (10 blk, 1079 src, 4892 payload) … 7.7s  Therefore, how could such things as behaving like a 
+[628/647] ^3-1247,^3-1248,^3-1249,^3-1250,^3-1251,^3-1252,^3-1253,^3-1254  (8 blk, 1094 src, 3342 payload) … 8.9s  By knowing that which is to be known,
+[629/647] ^3-1255,^3-1256,^3-1257,^3-1258,^3-1259,^3-1260  (6 blk, 1069 src, 3231 payload) … 10.3s  One does not observe contradictory things residing i
+[630/647] ^3-1261,^3-1262,^3-1263,^3-1264,^3-1265  (5 blk, 1151 src, 3556 payload) … 13.5s  The distinction of intrinsic nature (*svabhāva*) ref
+[631/647] ^3-1266,^3-1267,^3-1268  (3 blk, 665 src, 3421 payload) … 4.4s  But one might object: “Are not other objects, such a
+[632/647] ^3-1269,^3-1270  (2 blk, 897 src, 3820 payload) … 6.3s  It is held in this way: because the world of sentien
+[633/647] ^3-1271,^3-1272,^3-1273,^3-1274  (4 blk, 981 src, 4567 payload) … 6.1s  Furthermore, the argument that “there is nothing oth
+[634/647] ^3-1275,^3-1276,^3-1277,^3-1278  (4 blk, 1190 src, 4233 payload) … 14.1s  In this regard, that which exists is apprehended as 
+[635/647] ^3-1279,^3-1280  (2 blk, 1097 src, 4246 payload) … 9.4s  Since the Omniscient One desires that very [state], 
+[636/647] ^3-1281,^3-1282,^3-1283,^3-1284,^3-1285  (5 blk, 1162 src, 4734 payload) … 8.6s  If one argues against the position that cognition po
+[637/647] ^3-1286,^3-1287,^3-1288,^3-1289  (4 blk, 933 src, 3926 payload) … 8.3s  If, as a means of apprehension, one were to abandon 
+[638/647] ^3-1290,^3-1291,^3-1292,^3-1293  (4 blk, 965 src, 4460 payload) … 7.2s  Therefore, since the omniscient primordial wisdom (*
+[639/647] ^3-1294,^3-1295,^3-1296,^3-1297,^3-1298,^3-1299,^3-1300,^3-1301  (8 blk, 1031 src, 3294 payload) … 9.7s  Furthermore, all the cognitions of a yogin are witho
+[640/647] ^3-1302,^3-1303,^3-1304  (3 blk, 830 src, 2602 payload) … 8.6s  But is it not the case that the uncontaminated (*anā
+[641/647] ^3-1305,^3-1306,^3-1307  (3 blk, 1055 src, 4591 payload) … 11.0s  ! marker split failed; retrying 3 blocks singly
+    ^3-1305 … 10.5s  In order to demonstrate that the universal of conven
+    ^3-1306 … 4.6s  Alternatively, because they are the objects of both,
+    ^3-1307 … 1.5s  Thus, it has already been shown that because they ta
+[642/647] ^3-1308,^3-1309,^3-1310,^3-1311,^3-1312,^3-1313,^3-1314,^3-1315,^3-1316,^3-1317  (10 blk, 1062 src, 2910 payload) … 7.1s  Furthermore, in order to demonstrate that apprehendi
+[643/647] ^3-1318,^3-1319,^3-1320,^3-1321,^3-1322,^3-1323,^3-1324,^3-1325,^3-1326,^3-1327  (10 blk, 866 src, 3329 payload) … 8.0s  ! marker split failed; retrying 10 blocks singly
+    ^3-1318 … 2.6s  Regarding what was stated in the passage beginning w
+    ^3-1319 … 3.4s  Regarding the passage beginning with, “Whether gradu
+    ^3-1320 … 2.6s  Regarding the passage beginning with “Having found t
+    ^3-1321 … 2.3s  Thus it is said, and so forth.
+    ^3-1322 … 3.0s  "One who knows what is unfit for saṃsāra" means that
+    ^3-1323 … 2.0s  That teaching in which such a cognition exists is ca
+    ^3-1324 … 6.2s  "Viṣṇu, Īśvara, and so forth are not the objects [of
+    ^3-1325 … 2.0s  That which destroys the entire host
+    ^3-1326 … 2.8s  This means that the afflictions themselves are the e
+    ^3-1327 … 2.1s  The phrase should be analyzed as: "that which posses
+[644/647] ^3-1328,^3-1329,^3-1330,^3-1331,^3-1332,^3-1333  (6 blk, 659 src, 2623 payload) … 8.7s  The cause for perfecting the various forms of higher
+[645/647] ^3-1334,^3-1335,^3-1336,^3-1337  (4 blk, 996 src, 3036 payload) … 11.6s  ! marker split failed; retrying 4 blocks singly
+    ^3-1334 … 11.1s  Has this not been stated?
+    ^3-1335 … 5.9s  That being the case, since you must accept that the 
+    ^3-1336 … 2.3s  Through having ascertained my own peerless glory as 
+    ^3-1337 … 2.9s  May I become the Sugata Padmaṅgalācāra, possessing a
+[646/647] ^b-1,^b-2,^b-3,^b-4,^b-5,^b-6,^b-7,^b-8,^b-9,^b-10  (10 blk, 996 src, 3414 payload) … 9.9s  ! marker split failed; retrying 10 blocks singly
+    ^b-1 … 3.0s  The *Tattvasaṃgraha-pañjikā*, composed by the great 
+    ^b-2 … 3.0s  Translated by the great learned Indian preceptor Dev
+    ^b-3 … 2.5s  The word of the compassionate Sugata,
+    ^b-4 … 2.1s  Of the ocean-like scriptural traditions of myself an
+    ^b-5 … 2.9s  The scholar Devendrabuddhi, having reached the ultim
+    ^b-6 … 3.6s  That which could not be seen even by striving
+    ^b-7 … 3.0s  Although there is no superior wisdom,
+    ^b-8 … 2.6s  It is certain that [this] was cultivated in other li
+    ^b-9 … 2.8s  Abandon faults and adopt excellence.
+    ^b-10 … 2.6s  The Tantra of the Glorious Lords of the Three Famili
+[647/647] ^b-11,^b-12,^b-13,^b-14,^b-15  (5 blk, 454 src, 2527 payload) … 6.3s  Delighting in the sublime path of profound intention
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDb_-en.md  (3970/3970 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDb_-en.jsonl
+calls  647 planned for 3970 blocks; 3970 blocks translated
+note   39 batch(es) fell back to one-block calls: ^1-182,^1-183,^1-184,^1-185,^1-186,^1-187,^1-188; ^1-364,^1-365,^1-366,^1-367; ^1-550,^1-551,^1-552,^1-553,^1-554,^1-555,^1-556; ^1-608,^1-609,^1-610,^1-611,^1-612; ^1-999,^1-1000,^1-1001,^1-1002,^1-1003,^1-1004,^1-1005 …
+note   729 block(s) where the translation's line count differs from the source's (id: source→output): ^1-25: 2→3, ^1-78: 1→2, ^1-79: 1→2, ^1-80: 1→2, ^1-81: 1→2, ^1-82: 1→3, ^1-83: 1→2, ^1-85: 1→3, ^1-87: 1→3, ^1-95: 1→2 …
+
+===== 2026-12-21T08:56:49 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDb_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 6.1s  The Commentary on the *Tattvasaṃgraha*, Part Two
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDb_-en.md  (5 heading(s) translated this run)

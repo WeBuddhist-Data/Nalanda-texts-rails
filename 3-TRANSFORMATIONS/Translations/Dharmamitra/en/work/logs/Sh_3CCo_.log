@@ -1,0 +1,66 @@
+
+===== 2026-12-21T05:16:51 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCo_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 72 total, 0 already in ledger, 72 to do
+batching   : 20 calls for 72 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2,^I-3  (3 blk, 344 src, 1509 payload) … 2.7s  In the language of India:
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1069 src, 3407 payload) … 11.6s  “Thus have I heard at one time,” and so forth, is sp
+[3/20] ^1-11,^1-12  (2 blk, 339 src, 2704 payload) … 5.3s  Furthermore, in order to show the individual who ser
+[4/20] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 992 src, 3440 payload) … 11.8s  Regarding the words of the inquiry: it is stated, “V
+[5/20] ^3-1,^3-2,^3-3  (3 blk, 621 src, 3902 payload) … 9.8s  ! marker split failed; retrying 3 blocks singly
+    ^3-1 … 2.8s  The Bhagavān replied:
+    ^3-2 … 2.6s  In accomplishing what is to be done,
+    ^3-3 … 1.5s  Having thus spoken, he taught by means of the actual
+[6/20] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 941 src, 3974 payload) … 5.6s  Desiring to explain their essential nature along wit
+[7/20] ^4-6,^4-7,^4-8,^4-9,^4-10  (5 blk, 1178 src, 3483 payload) … 6.9s  ! marker split failed; retrying 5 blocks singly
+    ^4-6 … 4.8s  Having explained how things abide in the ultimate ch
+    ^4-7 … 1.5s  Emptiness and the like are not distant;
+    ^4-8 … 1.5s  Thus it was said; and from the *Madhyamaka-tattva*:
+    ^4-9 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+64.6s  Sentient beings are the objects of compassion;
+    ^4-10 … 2.2s  Thus, there is no contradiction. Furthermore, the *Ś
+[8/20] ^4-11,^4-12,^4-13  (3 blk, 1077 src, 3530 payload) … 7.9s  ! marker split failed; retrying 3 blocks singly
+    ^4-11 … 7.7s  Having thus refuted the view of nihilism and so fort
+    ^4-12 … 5.1s  Regarding this, some may say: "Your example is under
+    ^4-13 … 1.7s  Regarding the timing, the magnitude, and the clarity
+[9/20] ^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21  (8 blk, 1172 src, 4509 payload) … 11.0s  ! marker split failed; retrying 8 blocks singly
+    ^4-14 … 2.4s  Thus it is said.
+    ^4-15 … 4.0s  If one asks, "Well then, is it only at the time of d
+    ^4-16 … 1.7s  There is no occasion for such an objection; for what
+    ^4-17 … 2.5s  From the *Mahāmādhyamakopadeśa*:
+    ^4-18 … 1.5s  As the master Nāgārjuna said: "One remains within th
+    ^4-19 … 1.8s  At some point, apart from the Buddha,
+    ^4-20 … 6.3s  Thus it is said. Furthermore, Master Nāgārjuna state
+    ^4-21 … 2.1s  Some, out of a desire to challenge [the opponent], e
+[10/20] ^4-22,^4-23  (2 blk, 149 src, 3153 payload) … 2.5s  As long as one accomplishes one’s tasks while alive,
+[11/20] ^4-24,^4-25,^4-26  (3 blk, 837 src, 3416 payload) … 7.2s  ! marker split failed; retrying 3 blocks singly
+    ^4-24 … 6.3s  "Self" is empty of intrinsic nature (*svabhāva*). Ha
+    ^4-25 … 1.1s  Because that will lead to bondage,
+    ^4-26 … 7.0s  Since it has been explained thus:
+[12/20] ^4-27,^4-28,^4-29,^4-30  (4 blk, 832 src, 4626 payload) … 12.8s  Furthermore, according to the distinctions between s
+[13/20] ^4-31,^4-32,^4-33,^4-34  (4 blk, 988 src, 3736 payload) … 10.8s  One might wonder: "Since results arise through the g
+[14/20] ^4-35,^4-36,^4-37,^4-38  (4 blk, 1191 src, 3563 payload) … 10.6s  Furthermore, it is taught: “The very mind by which o
+[15/20] ^4-39,^4-40  (2 blk, 179 src, 3891 payload) … 3.0s  To whomever the *dharmatā* abides,
+[16/20] ^5-1  (1 blk, 413 src, 3956 payload) … 2.6s  Therefore, the summary verse for these [points] is a
+[17/20] ^6-1  (1 blk, 205 src, 2922 payload) … 1.7s  The assembly was filled with joy—namely, the Bodhisa
+[18/20] ^a-1,^a-2,^a-3,^a-4  (4 blk, 283 src, 3380 payload) … 2.9s  Although one such as I does not possess clarity in p
+[19/20] ^b-1  (1 blk, 88 src, 2005 payload) … 2.9s  The Clarification of the Meaning of the Noble Sūtra 
+[20/20] ^b-2  (1 blk, 81 src, 1967 payload) … 1.1s  Translated by the Indian preceptor Dharmarāja and th
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCo_-en.md  (72/72 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCo_-en.jsonl
+calls  20 planned for 72 blocks; 72 blocks translated
+note   5 batch(es) fell back to one-block calls: ^3-1,^3-2,^3-3; ^4-6,^4-7,^4-8,^4-9,^4-10; ^4-11,^4-12,^4-13; ^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21; ^4-24,^4-25,^4-26
+note   18 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^I-2: 1→2, ^3-1: 1→6, ^4-1: 1→5, ^4-6: 1→12, ^4-10: 1→5, ^4-11: 1→3, ^4-12: 1→7, ^4-14: 1→5, ^4-17: 4→3 …
+
+===== 2026-12-21T05:21:15 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCo_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 5.5s  The Commentary on the Noble Mahāyāna Sūtra Entitled 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCo_-en.md  (17 heading(s) translated this run)

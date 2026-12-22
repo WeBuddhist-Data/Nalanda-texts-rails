@@ -1,0 +1,53 @@
+
+===== 2026-12-21T05:19:40 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 63 total, 0 already in ledger, 63 to do
+batching   : 22 calls for 63 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1,^I-2  (2 blk, 359 src, 1539 payload) … 6.7s  In the language of India:
+[2/22] ^1-1  (1 blk, 1406 src, 3501 payload) … 7.3s  "Peerless, unwavering, possessing the supreme Dharma
+[3/22] ^1-2,^1-3,^1-4,^1-5  (4 blk, 934 src, 2230 payload) … 8.2s  Regarding the analysis of the terms:
+[4/22] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1103 src, 3983 payload) … 9.7s  Because this is both supreme and *dharma*, it is the
+[5/22] ^1-11,^1-12,^1-13,^1-14  (4 blk, 810 src, 3868 payload) … 7.4s  “Equal” (*samatā*) refers to a state of similarity.
+[6/22] ^1-15,^1-16,^1-17  (3 blk, 994 src, 3303 payload) … 9.2s  The phrases beginning with “stainless and immovable”
+[7/22] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (6 blk, 1109 src, 3576 payload) … 11.3s  The three verses following this are for the purpose 
+[8/22] ^1-24,^1-25,^1-26,^1-27,^1-28  (5 blk, 1148 src, 4032 payload) … 10.6s  If one asks what space is like:
+[9/22] ^1-29,^1-30,^1-31,^1-32,^1-33  (5 blk, 1142 src, 4191 payload) … 8.6s  ! marker split failed; retrying 5 blocks singly
+    ^1-29 … 2.5s  If one asks why they are such, it is because they po
+    ^1-30 … 3.8s  Because they possess their own fully perfected quali
+    ^1-31 … 1.4s  If, regarding place, time, and action,
+    ^1-32 … 4.5s  It is as explained in such passages. This is intende
+    ^1-33 … 3.0s  In that regard, that which serves as the singular an
+[10/22] ^1-34  (1 blk, 57 src, 3223 payload) … 1.1s  Thus, from this point onward, it is merely spoken of
+[11/22] ^1-35,^1-36,^1-37,^1-38  (4 blk, 1049 src, 4240 payload) … 10.4s  Furthermore, regarding other base objections: if the
+[12/22] ^1-39  (1 blk, 957 src, 3593 payload) … 8.9s  If one asks what the fruit of accomplishing that asp
+[13/22] ^1-40,^1-41  (2 blk, 1186 src, 4881 payload) … 9.0s  The reality of the summarized meaning is as follows:
+[14/22] ^1-42  (1 blk, 2166 src, 5233 payload) … long block, 2 parts … 13.4s  Regarding this, how can one raise a base objection? 
+[15/22] ^1-43,^1-44,^1-45  (3 blk, 236 src, 1532 payload) … 2.7s  ! marker split failed; retrying 3 blocks singly
+    ^1-43 … 5.0s  Alternatively, because [these] are not fixed, one sh
+    ^1-44 … 1.4s  Designation arises from the familiarity of conventio
+    ^1-45 … 0.8s  It is as has been explained.
+[16/22] ^1-46,^1-47  (2 blk, 1069 src, 3181 payload) … 9.7s  Regarding this, it is said: “The one who grants the 
+[17/22] ^1-48,^1-49  (2 blk, 714 src, 4048 payload) … 10.4s  Alternatively, because he bestows the supreme gift (
+[18/22] ^1-50,^1-51,^1-52  (3 blk, 1076 src, 4361 payload) … 7.8s  The Sugata is so called because he has gone complete
+[19/22] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (6 blk, 693 src, 2932 payload) … 10.5s  In order to accomplish all aims,
+[20/22] ^a-1  (1 blk, 186 src, 2328 payload) … 1.9s  Through whatever vast merit is obtained from this de
+[21/22] ^b-1  (1 blk, 173 src, 2709 payload) … 2.2s  This extensive commentary on the *Glorious Melody of
+[22/22] ^b-2  (1 blk, 110 src, 2822 payload) … 1.6s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCw_-en.md  (63/63 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCw_-en.jsonl
+calls  22 planned for 63 blocks; 63 blocks translated
+note   2 batch(es) fell back to one-block calls: ^1-29,^1-30,^1-31,^1-32,^1-33; ^1-43,^1-44,^1-45
+note   22 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^I-2: 1→4, ^1-1: 1→25, ^1-2: 1→3, ^1-11: 1→7, ^1-12: 1→2, ^1-13: 1→2, ^1-15: 1→3, ^1-22: 1→3, ^1-24: 1→8 …
+
+===== 2026-12-21T05:22:50 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 4.0s  An Extensive Explanation of the Melodious Praise to 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCw_-en.md  (12 heading(s) translated this run)

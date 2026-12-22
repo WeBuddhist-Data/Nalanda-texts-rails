@@ -1,0 +1,197 @@
+
+===== 2026-12-20T19:17:03 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 429 total, 0 already in ledger, 429 to do
+batching   : 104 calls for 429 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/104] ^I-1  (1 blk, 256 src, 1223 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^I-1: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (0/429 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEm_-en.jsonl
+calls  104 planned for 429 blocks; 0 blocks translated
+note   run stopped early at ^I-1; re-run to resume
+
+===== 2026-12-20T19:29:27 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 74 total, 0 already in ledger, 74 to do
+batching   : 4 call(s) for 74 heading(s)
+[1/4] 20 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (Remote end closed connection without response); retrying in 16s
+276.3s  An Explanation of the King of Prayers for the Conduc
+[2/4] 20 heading(s) ^1-8-8-0… 10.8s  The Manifestation of the Tathāgata
+[3/4] 20 heading(s) ^2-2-1-0… 9.0s  Surpassable Offerings
+[4/4] 14 heading(s) ^2-8-10-0… 7.3s  Attaining the Inexhaustible Treasury
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (74 heading(s) translated this run)
+
+===== 2026-12-21T00:42:40 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 429 total, 0 already in ledger, 429 to do
+batching   : 104 calls for 429 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/104] ^I-1  (1 blk, 256 src, 1223 payload) … 3.9s  In the language of India:
+[2/104] ^1-1,^1-2  (2 blk, 359 src, 2248 payload) … 8.0s  The *Prayer of the Conduct of Samantabhadra* contain
+[3/104] ^1-3,^1-4,^1-5,^1-6  (4 blk, 333 src, 3101 payload) … 8.9s  Regarding that, beginning with the prostration by me
+[4/104] ^1-7  (1 blk, 56 src, 1748 payload) … 3.0s  Offerings are of two kinds:
+[5/104] ^1-8  (1 blk, 82 src, 1803 payload) … 5.0s  Regarding that which is surpassable:
+[6/104] ^1-9  (1 blk, 60 src, 1848 payload) … 2.8s  "Unsurpassed" refers to those offerings which are ca
+[7/104] ^1-10  (1 blk, 106 src, 1903 payload) … 3.8s  Beginning with the confession of the faults of natur
+[8/104] ^1-11  (1 blk, 88 src, 1995 payload) … 2.1s  Regarding the topic of rejoicing in merit, it is sai
+[9/104] ^1-12  (1 blk, 145 src, 2021 payload) … 3.2s  Beginning with the exhortation for all the Tathāgata
+[10/104] ^1-13  (1 blk, 81 src, 2141 payload) … 7.9s  The supplication for the Tathāgata to remain is expr
+[11/104] ^1-14  (1 blk, 88 src, 2125 payload) … 3.4s  Regarding the dedication of the thoroughly accumulat
+[12/104] ^1-15,^1-16  (2 blk, 450 src, 2701 payload) … 10.0s  The detailed classification of the *Samantabhadra-pr
+[13/104] ^1-17,^1-18,^1-19  (3 blk, 327 src, 3085 payload) … 5.9s  In that regard, there are three types of intention:
+[14/104] ^1-20  (1 blk, 156 src, 2224 payload) … 5.7s  The teaching on abandoning the discordant factors to
+[15/104] ^1-21  (1 blk, 112 src, 2195 payload) … 3.1s  In order to demonstrate the application of non-attac
+[16/104] ^1-22  (1 blk, 115 src, 2291 payload) … 4.5s  This was spoken with the aim of benefiting sentient 
+[17/104] ^1-23  (1 blk, 200 src, 2414 payload) … 3.7s  There are three types of armor: conforming to the co
+[18/104] ^1-24  (1 blk, 155 src, 2477 payload) … 9.5s  Associating with bodhisattvas who are equal in fortu
+[19/104] ^1-25  (1 blk, 138 src, 2516 payload) … 3.9s  Regarding the teaching on the altruistic intention a
+[20/104] ^1-26  (1 blk, 158 src, 2637 payload) … 3.2s  By never becoming weary of the time, the retinue, an
+[21/104] ^1-27  (1 blk, 133 src, 2518 payload) … 2.0s  It is taught that the sublime Dharma is to be fully 
+[22/104] ^1-28  (1 blk, 138 src, 2519 payload) … 5.7s  Regarding what was taught concerning the attainment 
+[23/104] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (7 blk, 787 src, 3349 payload) … 7.5s  There are eight modes of engagement. The engagement 
+[24/104] ^1-36,^1-37  (2 blk, 130 src, 2399 payload) … 7.9s  The powers are of ten kinds:
+[25/104] ^1-38  (1 blk, 173 src, 2118 payload) … 2.6s  As for the remedies, those which were taught in thre
+[26/104] ^1-39  (1 blk, 165 src, 2218 payload) … 2.9s  Regarding the thorough purification of oceans of bud
+[27/104] ^1-40,^1-41  (2 blk, 423 src, 2819 payload) … 8.2s  The dedication of training in emulation of the Buddh
+[28/104] ^1-42  (1 blk, 136 src, 2796 payload) … 4.0s  The summary is taught through the distinctions of me
+[29/104] ^1-43  (1 blk, 102 src, 2726 payload) … 6.1s  Regarding that, four analogies for the boundlessness
+[30/104] ^1-44  (1 blk, 66 src, 2485 payload) … 2.0s  The excellence of aspirational prayers consists of t
+[31/104] ^1-45,^1-46,^1-47,^1-48,^1-49  (5 blk, 863 src, 3140 payload) … 16.7s  In that regard, the four aspects of this life are as
+[32/104] ^1-50,^1-51,^1-52,^1-53,^1-54  (5 blk, 627 src, 3144 payload) … 19.8s  The latter also has two aspects:
+[33/104] ^1-55,^1-56  (2 blk, 398 src, 2827 payload) … 8.3s  The three dedications from this point onward are tau
+[34/104] ^2-1,^2-2,^2-3  (3 blk, 407 src, 2978 payload) … 14.8s  Homage to all buddhas and bodhisattvas.
+[35/104] ^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (9 blk, 1092 src, 3438 payload) … 19.5s  Regarding that, in order to prostrate with body, spe
+[36/104] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (10 blk, 963 src, 3212 payload) … 14.8s  Regarding the prostration of the body:
+[37/104] ^2-23,^2-24  (2 blk, 226 src, 2329 payload) … 7.6s  Because it is an aspiration that is directed toward 
+[38/104] ^2-25,^2-26,^2-27,^2-28,^2-29,^2-30  (6 blk, 854 src, 3160 payload) … 13.9s  Now follows the prostration performed by the mind, b
+[39/104] ^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39  (9 blk, 731 src, 3242 payload) … 19.7s  Now, as for the prostration by means of speech:
+[40/104] ^2-41,^2-42,^2-43,^2-44  (4 blk, 696 src, 2995 payload) … 23.3s  Now, regarding the two types of offerings—surpassabl
+[41/104] ^2-45,^2-46,^2-47,^2-48  (4 blk, 654 src, 3430 payload) … 11.1s  Now, the unsurpassed offering will be explained. Reg
+[42/104] ^2-49  (1 blk, 112 src, 2286 payload) … 4.3s  It is explained that the confession of misdeeds cons
+[43/104] ^2-50  (1 blk, 144 src, 2385 payload) … 4.4s  Regarding its nature:
+[44/104] ^2-51  (1 blk, 55 src, 2450 payload) … 2.2s  If one asks by what cause: it is through the power o
+[45/104] ^2-52,^2-53  (2 blk, 208 src, 2537 payload) … 15.8s  What is the basis? It is by abiding in body, speech,
+[46/104] ^2-54,^2-55,^2-56,^2-57  (4 blk, 1092 src, 3162 payload) … 16.4s  Now, the rejoicing in merit will be explained, begin
+[47/104] ^2-58,^2-59,^2-60,^2-61,^2-62,^2-63  (6 blk, 947 src, 3073 payload) … 39.4s  Now, the exhortation to turn the wheel of Dharma is 
+[48/104] ^2-64,^2-65,^2-66,^2-67  (4 blk, 707 src, 3863 payload) … 10.0s  Now, as for the supplication requesting the Tathāgat
+[49/104] ^2-68  (1 blk, 367 src, 2861 payload) … 8.3s  Now, one should perform the complete dedication of a
+[50/104] ^2-69,^2-70,^2-71  (3 blk, 541 src, 3229 payload) … 18.7s  Now follows the eighth [section], the detailed class
+[51/104] ^2-72,^2-73,^2-74,^2-75,^2-76,^2-77,^2-78,^2-79,^2-80,^2-81  (10 blk, 866 src, 3692 payload) … 9.3s  Regarding that, the first aspect is the *āśaya* (int
+[52/104] ^2-82,^2-83,^2-84,^2-85,^2-86,^2-87  (6 blk, 802 src, 2878 payload) … 9.8s  Just as in the world-system of Sukhāvatī, may all th
+[53/104] ^2-88,^2-89,^2-90,^2-91,^2-92,^2-93,^2-94,^2-95,^2-96,^2-97  (10 blk, 1004 src, 3016 payload) … 42.8s  Regarding the non-forgetfulness of the *bodhicitta*,
+[54/104] ^2-98,^2-99,^2-100,^2-101,^2-102,^2-103,^2-104  (7 blk, 1149 src, 3182 payload) … 16.6s  Because all stains of tarnish have been removed, it 
+[55/104] ^2-105,^2-106,^2-107,^2-108,^2-109,^2-110,^2-111,^2-112,^2-113,^2-114  (10 blk, 900 src, 3660 payload) … 14.5s  Thus, practicing constantly until the attainment of 
+[56/104] ^2-115,^2-116  (2 blk, 248 src, 2466 payload) … 12.3s  Now, with half a verse, he shows the complete abando
+[57/104] ^2-117,^2-118,^2-119,^2-120  (4 blk, 1086 src, 3433 payload) … 14.7s  Now, the third application is that of non-attachment
+[58/104] ^2-121,^2-122  (2 blk, 232 src, 3790 payload) … 4.9s  In this regard, that which is called "Māra" creates 
+[59/104] ^2-123,^2-124,^2-125,^2-126,^2-127,^2-128  (6 blk, 881 src, 3972 payload) … 12.7s  This is the fourth aspect: bringing benefit to all s
+[60/104] ^2-129,^2-130,^2-131,^2-132,^2-133,^2-134  (6 blk, 831 src, 3439 payload) … 21.2s  There are five aspects to donning the armor, and the
+[61/104] ^2-135,^2-136  (2 blk, 412 src, 3044 payload) … 7.6s  The conduct of body, speech, and mind, and the teach
+[62/104] ^2-137,^2-138,^2-139  (3 blk, 434 src, 3137 payload) … 6.6s  To practice the pith instructions intended for one’s
+[63/104] ^2-140,^2-141,^2-142,^2-143,^2-144,^2-145  (6 blk, 730 src, 3227 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (Remote end closed connection without response); retrying in 16s
+367.6s  To be untiring regarding the time, the assembly, and
+[64/104] ^2-146,^2-147,^2-148,^2-149,^2-150,^2-151  (6 blk, 686 src, 2989 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+48.6s  Upholding, explaining, and thoroughly purifying—thes
+[65/104] ^2-152,^2-153  (2 blk, 661 src, 2494 payload) … 8.7s  By attaining the accumulations, such as the accumula
+[66/104] ^2-154,^2-155,^2-156,^2-157,^2-158,^2-159,^2-160,^2-161,^2-162  (9 blk, 994 src, 4182 payload) … 21.3s  Engagement is of eleven kinds, and these consist of 
+[67/104] ^2-163,^2-164,^2-165,^2-166,^2-167  (5 blk, 1175 src, 3045 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed ([Errno 54] Connection reset by peer); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+
+STOPPED at ^2-163: cat-translate failed after 6 attempts: <urlopen error [Errno 54] Connection reset by peer>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (218/429 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEm_-en.jsonl
+calls  104 planned for 429 blocks; 218 blocks translated
+note   61 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^1-2: 1→11, ^1-3: 1→2, ^1-7: 1→3, ^1-8: 1→3, ^1-10: 1→2, ^1-11: 1→2, ^1-12: 1→2, ^1-16: 1→17, ^1-17: 1→3 …
+note   run stopped early at ^2-163; re-run to resume
+
+===== 2026-12-21T01:04:10 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 74 total, 74 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (0 heading(s) translated this run)
+
+===== 2026-12-22T09:06:46 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 429 total, 218 already in ledger, 211 to do
+batching   : 38 calls for 211 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/38] ^2-163,^2-164,^2-165,^2-166,^2-167  (5 blk, 1175 src, 3045 payload) … 13.0s  If a Bodhisattva were to make an impossible aspirati
+[2/38] ^2-168,^2-169,^2-170,^2-171,^2-172,^2-173,^2-174,^2-175,^2-176  (9 blk, 1129 src, 3504 payload) … 9.7s  All phenomena are like reflections,
+[3/38] ^2-177,^2-178,^2-179,^2-180,^2-181,^2-182,^2-183,^2-184,^2-185,^2-186  (10 blk, 885 src, 3657 payload) … 8.9s  To the many who wander in saṃsāra,
+[4/38] ^2-187,^2-188,^2-189,^2-190,^2-191,^2-192,^2-193,^2-194,^2-195  (9 blk, 1095 src, 2948 payload) … 10.0s  Regarding the phrase "by the power of the intellect,
+[5/38] ^2-196,^2-197,^2-198  (3 blk, 456 src, 2613 payload) … 4.2s  Engaging in the actualization of the buddha-fields.
+[6/38] ^2-199,^2-200  (2 blk, 1104 src, 3674 payload) … 7.7s  If the intrinsic natures, dimensions, colors, and sh
+[7/38] ^2-201,^2-202,^2-203,^2-204  (4 blk, 1104 src, 2842 payload) … 8.4s  "Lamps of the World" refers to the Buddhas, the Bhag
+[8/38] ^2-205  (1 blk, 372 src, 3236 payload) … 3.8s  Furthermore, just like the reflection of the moon in
+[9/38] ^2-206,^2-207,^2-208,^2-209,^2-210,^2-211,^2-212,^2-213,^2-214,^2-215  (10 blk, 1017 src, 3865 payload) … 7.7s  Those powers are of twelve types.
+[10/38] ^2-216,^2-217,^2-218,^2-219,^2-220,^2-221,^2-222,^2-223,^2-224,^2-225  (10 blk, 902 src, 3142 payload) … 8.3s  Regarding the term “gate of all” (*sarvatomukha*): i
+[11/38] ^2-226,^2-227,^2-228,^2-229,^2-230,^2-231,^2-232,^2-233,^2-234  (9 blk, 998 src, 2967 payload) … 8.8s  Therefore, the power of merit belongs to those who u
+[12/38] ^2-235,^2-236,^2-237,^2-238,^2-239  (5 blk, 904 src, 3183 payload) … 8.1s  This is the thirteenth aspect: the power of the reme
+[13/38] ^2-240,^2-241,^2-242,^2-243  (4 blk, 1043 src, 4092 payload) … 10.2s  In that regard, how are the aspiration and the gener
+[14/38] ^2-244,^2-245,^2-246,^2-247,^2-248,^2-249,^2-250,^2-251,^2-252  (9 blk, 1160 src, 4323 payload) … 10.9s  "I am ruined!" he cried out again and again. Althoug
+[15/38] ^2-253,^2-254,^2-255,^2-256,^2-257  (5 blk, 1003 src, 2943 payload) … 9.9s  The supreme form of attachment is this: the intentio
+[16/38] ^2-258,^2-259,^2-260,^2-261  (4 blk, 819 src, 4179 payload) … 5.5s  Blessed One, just as the generation of the mind [of 
+[17/38] ^2-262,^2-263,^2-264,^2-265  (4 blk, 1114 src, 3915 payload) … 10.5s  As stated in the *Three Hundred Stanzas*:
+[18/38] ^2-266,^2-267,^2-268,^2-269,^2-270,^2-271,^2-272  (7 blk, 1038 src, 4235 payload) … 7.5s  Even in as many as a hundred eons,
+[19/38] ^2-273,^2-274,^2-275,^2-276,^2-277,^2-278  (6 blk, 1065 src, 3876 payload) … 12.8s  The very power of the cause—the meditative absorptio
+[20/38] ^2-279  (1 blk, 128 src, 2632 payload) … 5.1s  To bring all of these to complete perfection without
+[21/38] ^2-280,^2-281,^2-282,^2-283,^2-284,^2-285,^2-286  (7 blk, 1178 src, 4023 payload) … 9.2s  Furthermore, the activities of a bodhisattva are of 
+[22/38] ^2-287,^2-288,^2-289,^2-290,^2-291  (5 blk, 541 src, 2836 payload) … 3.3s  Although both the *Bhadracaryā* and the conduct of a
+[23/38] ^2-292,^2-293,^2-294,^2-295,^2-296,^2-297  (6 blk, 1172 src, 3385 payload) … 7.9s  The fifteenth dedication is the dedication to traini
+[24/38] ^2-298,^2-299,^2-300,^2-301,^2-302,^2-303,^2-304,^2-305,^2-306,^2-307  (10 blk, 754 src, 3832 payload) … 7.0s  “Skilled in that” means being skilled in that very t
+[25/38] ^2-308,^2-309  (2 blk, 418 src, 2222 payload) … 6.4s  When the noble Mañjuśrī became the king named Ākāśa,
+[26/38] ^2-310,^2-311,^2-312  (3 blk, 448 src, 2892 payload) … 4.0s  The summary of the distinctions of application, qual
+[27/38] ^2-313,^2-314,^2-315,^2-316,^2-317  (5 blk, 550 src, 3010 payload) … 5.9s  Now follows its conclusion, the ninth section.
+[28/38] ^2-318  (1 blk, 75 src, 2222 payload) … 1.0s  The qualities of aspiration are tenfold, consisting 
+[29/38] ^2-319,^2-320,^2-321,^2-322  (4 blk, 1046 src, 3378 payload) … 8.8s  In this regard, there are four aspects pertaining to
+[30/38] ^2-323,^2-324,^2-325,^2-326,^2-327,^2-328,^2-329,^2-330,^2-331  (9 blk, 1164 src, 4724 payload) … 7.8s  This is stated as follows:
+[31/38] ^2-332,^2-333,^2-334,^2-335,^2-336  (5 blk, 628 src, 2833 payload) … 5.9s  This means that, in such a way, it will happen befor
+[32/38] ^2-337,^2-338,^2-339,^2-340,^2-341,^2-342,^2-343,^2-344,^2-345,^2-346  (10 blk, 943 src, 3505 payload) … 19.7s  The future life is also of two kinds: that which is 
+[33/38] ^2-347,^2-348,^2-349,^2-350,^2-351  (5 blk, 1162 src, 3444 payload) … 10.3s  That which is subsumed under the result consists of:
+[34/38] ^2-352,^2-353  (2 blk, 223 src, 3362 payload) … 2.3s  It should be understood that all the qualities of wo
+[35/38] ^2-354,^2-355,^2-356,^2-357,^2-358,^2-359,^2-360,^2-361,^2-362  (9 blk, 1043 src, 3840 payload) … 6.0s  Now follows the teaching on dedication, beginning wi
+[36/38] ^2-363,^2-364,^2-365,^2-366,^2-367,^2-368,^2-369,^2-370,^2-371  (9 blk, 1009 src, 3036 payload) … 6.3s  “Having gone there” means having gone to that buddha
+[37/38] ^2-372  (1 blk, 360 src, 2412 payload) … 3.6s  Regarding the phrase "therein": having fully receive
+[38/38] ^a-1  (1 blk, 98 src, 2839 payload) … 2.1s  The Explanation of the Noble King of Prayers for Exc
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (429/429 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEm_-en.jsonl
+calls  38 planned for 211 blocks; 211 blocks translated
+note   24 block(s) where the translation's line count differs from the source's (id: source→output): ^2-163: 1→5, ^2-165: 4→5, ^2-179: 1→2, ^2-183: 1→2, ^2-196: 1→3, ^2-197: 1→2, ^2-199: 1→5, ^2-216: 1→3, ^2-240: 1→3, ^2-243: 1→2 …
+
+===== 2026-12-22T09:11:35 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEm_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 74 total, 74 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEm_-en.md  (0 heading(s) translated this run)

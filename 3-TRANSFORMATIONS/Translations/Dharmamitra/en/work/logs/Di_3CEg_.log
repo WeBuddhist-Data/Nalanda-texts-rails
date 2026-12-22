@@ -1,0 +1,65 @@
+
+===== 2026-12-20T19:16:57 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 9 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2,^I-3,^I-4  (4 blk, 287 src, 1445 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^I-1: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEg_-en.md  (0/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEg_-en.jsonl
+calls  9 planned for 19 blocks; 0 blocks translated
+note   run stopped early at ^I-1; re-run to resume
+
+===== 2026-12-20T19:29:25 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+362.9s  The Verses on the Meaning of the Praise to Infinite 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEg_-en.md  (11 heading(s) translated this run)
+
+===== 2026-12-21T00:41:43 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 9 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2,^I-3,^I-4  (4 blk, 287 src, 1445 payload) … 6.2s  In the language of India:
+[2/9] ^1-1,^1-2  (2 blk, 196 src, 2051 payload) … 2.5s  By means of the cause, the fruit, and the welfare of
+[3/9] ^1-3,^1-4,^1-5  (3 blk, 286 src, 2423 payload) … 13.2s  The nature of the aspirational prayer for enlightenm
+[4/9] ^1-6,^1-7,^1-8  (3 blk, 335 src, 2513 payload) … 6.1s  Here, two types of application are presented:
+[5/9] ^1-9,^1-10  (2 blk, 125 src, 2410 payload) … 9.8s  Regarding the five sovereign powers together with th
+[6/9] ^2-1  (1 blk, 62 src, 1901 payload) … 2.3s  There are three results: awakening,
+[7/9] ^3-1,^3-2  (2 blk, 125 src, 2123 payload) … 4.0s  The benefit for others is threefold: teaching the Dh
+[8/9] ^a-1  (1 blk, 105 src, 1859 payload) … 2.6s  The Verses on the Meaning of the Praise of Infinite 
+[9/9] ^a-2  (1 blk, 138 src, 1960 payload) … 10.1s  Translated by the Indian preceptor Sarvajñadeva and 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEg_-en.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEg_-en.jsonl
+calls  9 planned for 19 blocks; 19 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-2: 2→1, ^I-3: 1→2, ^2-1: 1→2
+
+===== 2026-12-21T00:42:40 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 11 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEg_-en.md  (0 heading(s) translated this run)

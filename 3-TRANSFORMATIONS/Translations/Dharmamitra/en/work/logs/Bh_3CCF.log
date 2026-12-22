@@ -1,0 +1,71 @@
+
+===== 2026-12-20T13:24:22 blocks
+source     : 1-SOURCES/Commentaries/Bh_3CCF.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 374 total, 0 already in ledger, 374 to do
+batching   : 47 calls for 374 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/47] ^I-1  (1 blk, 153 src, 1115 payload) … 3.0s  In the language of India:
+[2/47] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 917 src, 2627 payload) … 15.0s  Regarding the phrase “the two stages,” this refers t
+[3/47] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20  (10 blk, 898 src, 2935 payload) … 23.8s  “Not opening the mind” refers to the heart being emp
+[4/47] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30  (10 blk, 485 src, 2877 payload) … 16.6s  The second part is the long letter ĀḤ.
+[5/47] ^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (10 blk, 802 src, 2678 payload) … 21.6s  Furthermore, by reversing those [processes], one sho
+[6/47] ^1-41,^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50  (10 blk, 747 src, 3108 payload) … 19.0s  Regarding the phrase “The glorious Vajrasattva resid
+[7/47] ^1-51,^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59,^1-60  (10 blk, 1006 src, 2983 payload) … 32.0s  Entering the Vajra Seat (*vajrāsana*) by means of th
+[8/47] ^1-61,^1-62,^1-63,^1-64,^1-65,^1-66  (6 blk, 1108 src, 3044 payload) … 24.8s  That which performs the benefit of migratory beings 
+[9/47] ^1-67,^1-68,^1-69,^1-70  (4 blk, 512 src, 3541 payload) … 7.3s  By the words “Then,” and so forth, it is shown that 
+[10/47] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 962 src, 3351 payload) … 21.2s  That which is the bodhicitta—the indivisible essenti
+[11/47] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20  (10 blk, 924 src, 3222 payload) … 32.4s  By the very manner of saying “meditate on whatever e
+[12/47] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9  (9 blk, 768 src, 2932 payload) … 13.8s  “According to their respective locations” refers to 
+[13/47] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (10 blk, 967 src, 2963 payload) … 11.9s  Regarding the phrase “ritual” (*vidhi*) and so forth
+[14/47] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 566 src, 2455 payload) … 6.5s  Regarding the phrase "arisen from śamatha," it means
+[15/47] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9,^6-10  (10 blk, 904 src, 3252 payload) … 28.1s  Regarding the phrase "by teaching the mantras," this
+[16/47] ^6-11,^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18,^6-19,^6-20  (10 blk, 917 src, 3202 payload) … 20.9s  Second, abiding in the completion stage (*niṣpannakr
+[17/47] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 980 src, 2896 payload) … 19.6s  The so-called “six branches” refers to abiding in th
+[18/47] ^7-11,^7-12,^7-13  (3 blk, 184 src, 2753 payload) … 5.3s  "Those endowed with the eighty innate natures" refer
+[19/47] ^8-1,^8-2,^8-3  (3 blk, 224 src, 2206 payload) … 8.7s  Regarding the phrase "the twenty-five deities," this
+[20/47] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (10 blk, 1018 src, 3080 payload) … 28.7s  The four spaces are the nature of the four emptiness
+[21/47] ^9-11,^9-12,^9-13,^9-14,^9-15,^9-16,^9-17,^9-18,^9-19  (9 blk, 735 src, 2809 payload) … 16.7s  “Sequence” refers to the five stages.
+[22/47] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8,^10-9  (9 blk, 1143 src, 3342 payload) … 22.6s  Regarding the phrase “from the first chapter,” this 
+[23/47] ^10-10,^10-11,^10-12,^10-13,^10-14,^10-15  (6 blk, 682 src, 3063 payload) … 20.2s  First, regarding the phrase “the cavity of the eye”:
+[24/47] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9  (9 blk, 1086 src, 3249 payload) … 20.8s  Thus, what is called the “path” is the purification,
+[25/47] ^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16,^11-17,^11-18,^11-19  (10 blk, 866 src, 3024 payload) … 26.3s  Regarding the phrase “of body, speech, and mind”: ha
+[26/47] ^11-20,^11-21,^11-22,^11-23,^11-24,^11-25,^11-26,^11-27,^11-28  (9 blk, 719 src, 2606 payload) … 10.6s  "One part of the result" refers to the common accomp
+[27/47] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9,^12-10  (10 blk, 1070 src, 3010 payload) … 27.8s  The two stages refer to training in the incomplete s
+[28/47] ^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18,^12-19,^12-20  (10 blk, 914 src, 3112 payload) … 11.7s  “By way of the distinction of primordial wisdom” mea
+[29/47] ^12-21,^12-22,^12-23,^12-24,^12-25,^12-26,^12-27  (7 blk, 762 src, 2881 payload) … 18.7s  Regarding the phrase “the body of the object of acco
+[30/47] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9,^13-10  (10 blk, 1118 src, 3483 payload) … 28.1s  Regarding the phrase “of the four types of mantras,”
+[31/47] ^13-11,^13-12,^13-13,^13-14  (4 blk, 205 src, 2007 payload) … 5.3s  To fall from one’s state is to abandon that state.
+[32/47] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9,^14-10  (10 blk, 1093 src, 3026 payload) … 25.1s  "In the center of the maṇḍala" means that the yogin 
+[33/47] ^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17,^14-18,^14-19,^14-20  (10 blk, 953 src, 3270 payload) … 19.2s  *Idaṃ divya* means “give gold and so forth”; *hrīḥ s
+[34/47] ^14-21,^14-22,^14-23,^14-24,^14-25,^14-26,^14-27,^14-28,^14-29,^14-30  (10 blk, 1182 src, 3461 payload) … 23.7s  Regarding the phrase “the lotus at one’s own heart, 
+[35/47] ^14-31,^14-32,^14-33,^14-34,^14-35,^14-36,^14-37  (7 blk, 1073 src, 3418 payload) … 18.6s  Regarding the phrase “having first visualized the ob
+[36/47] ^14-38,^14-39,^14-40,^14-41,^14-42  (5 blk, 553 src, 2919 payload) … 13.1s  Regarding the phrase “having meditated on HRĪḤ”: by 
+[37/47] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6,^15-7  (7 blk, 1139 src, 3413 payload) … 20.4s  Regarding the instruction "to be drawn and placed ex
+[38/47] ^15-8,^15-9,^15-10,^15-11,^15-12,^15-13,^15-14,^15-15,^15-16,^15-17  (10 blk, 1073 src, 3191 payload) … 19.1s  “White mustard seed” (*sarsapa*) refers to the descr
+[39/47] ^15-18,^15-19,^15-20,^15-21,^15-22  (5 blk, 534 src, 2639 payload) … 11.8s  As for the meditation: from its melting arises the s
+[40/47] ^16-1,^16-2,^16-3,^16-4,^16-5,^16-6,^16-7  (7 blk, 1158 src, 3274 payload) … 11.4s  Regarding the phrase "miraculous displays" (*prātihā
+[41/47] ^16-8,^16-9,^16-10,^16-11,^16-12,^16-13,^16-14,^16-15,^16-16,^16-17  (10 blk, 875 src, 3610 payload) … 15.3s  Dharma is the abandonment of the ten non-virtuous ac
+[42/47] ^16-18,^16-19,^16-20,^16-21,^16-22,^16-23,^16-24,^16-25,^16-26,^16-27  (10 blk, 851 src, 3106 payload) … 11.5s  "To fall into doubt" means that, having become uncer
+[43/47] ^16-28,^16-29,^16-30,^16-31,^16-32,^16-33,^16-34,^16-35,^16-36  (9 blk, 1178 src, 3033 payload) … 27.9s  The "neck of the tortoise" refers to that which resi
+[44/47] ^16-37,^16-38,^16-39,^16-40,^16-41,^16-42,^16-43,^16-44,^16-45,^16-46  (10 blk, 850 src, 2947 payload) … 8.3s  Regarding “one’s own body”: first, the yogin should 
+[45/47] ^16-47,^16-48,^16-49,^16-50,^16-51,^16-52,^16-53  (7 blk, 737 src, 2966 payload) … 16.2s  The nature of the sixth is the Vajradhara.
+[46/47] ^a-1  (1 blk, 118 src, 1909 payload) … 3.5s  This concludes the *Commentary on the Collection of 
+[47/47] ^a-2  (1 blk, 139 src, 1975 payload) … 20.1s  From the presence of the Indian preceptor Jinaśrī, a
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCF-en.md  (374/374 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Bh_3CCF-en.jsonl
+calls  47 planned for 374 blocks; 374 blocks translated
+note   3 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^1-7: 1→2, ^2-10: 1→2
+
+===== 2026-12-20T13:38:16 --headings
+source     : 1-SOURCES/Commentaries/Bh_3CCF.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 21 total, 0 already in ledger, 21 to do
+batching   : 2 call(s) for 21 heading(s)
+[1/2] 20 heading(s) ^0… 3.7s  The Commentary on the Compendium of Difficult Points
+[2/2] 1 heading(s) ^a-2-0…     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+92.7s  Translator's Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCF-en.md  (21 heading(s) translated this run)

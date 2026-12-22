@@ -1,0 +1,58 @@
+
+===== 2026-12-21T08:40:38 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CD0.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 74 total, 0 already in ledger, 74 to do
+batching   : 35 calls for 74 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/35] ^I-1,^I-2,^I-3  (3 blk, 291 src, 1453 payload) … 5.1s  In the language of India:
+[2/35] ^1-1,^1-2  (2 blk, 647 src, 2844 payload) … 7.2s  In this regard, those who wish to explain this sūtra
+[3/35] ^1-3,^1-4,^1-5  (3 blk, 1010 src, 4379 payload) … 10.2s  In that regard, what is the meaning of the sūtra?
+[4/35] ^1-6,^1-7  (2 blk, 632 src, 3050 payload) … 5.4s  Now, in order to inspire reverence, the compiler sta
+[5/35] ^1-8  (1 blk, 103 src, 3204 payload) … 2.5s  Because those words are not like a mere oral transmi
+[6/35] ^1-9  (1 blk, 115 src, 3155 payload) … 1.6s  It is not that he was residing in places such as Vai
+[7/35] ^1-10,^1-11  (2 blk, 110 src, 2447 payload) … 5.2s  Regarding the term “Bhagavān” (Blessed One): it refe
+[8/35] ^1-12,^1-13  (2 blk, 244 src, 2329 payload) … 2.7s  Regarding the phrase “seated upon the vajra”: at the
+[9/35] ^2-1  (1 blk, 108 src, 2129 payload) … 4.1s  Herein begins the second general topic.
+[10/35] ^2-2  (1 blk, 910 src, 3097 payload) … 8.9s  Then, it is taught by the statement: “Through the po
+[11/35] ^2-3  (1 blk, 162 src, 3614 payload) … 1.9s  "In order to rest in one-pointed meditative equipois
+[12/35] ^2-4  (1 blk, 579 src, 2091 payload) … 8.0s  Now, regarding the second general topic, the actual 
+[13/35] ^2-5  (1 blk, 789 src, 3622 payload) … 4.9s  Then, through the power of the Buddha, the blessings
+[14/35] ^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (7 blk, 1034 src, 4231 payload) … 6.7s  Because that *jñāna* is the essence, it is indivisib
+[15/35] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20  (8 blk, 1085 src, 3472 payload) … 13.3s  Question: Since a bodhisattva acts for the benefit o
+[16/35] ^2-21,^2-22,^2-23,^2-24  (4 blk, 945 src, 3407 payload) … 5.9s  Some say, “It protects those of the Mahāyāna lineage
+[17/35] ^2-25,^2-26  (2 blk, 598 src, 4180 payload) … 5.5s  Regarding the section from “uncuttable” up to “causi
+[18/35] ^2-27  (1 blk, 319 src, 3113 payload) … 3.9s  Now, we arrive at the actual core of the nature of t
+[19/35] ^2-28,^2-29,^2-30,^2-31,^2-32  (5 blk, 584 src, 4401 payload) … 5.6s  In this regard, *namo ratnatrayāya* means “homage to
+[20/35] ^2-33,^2-34,^2-35,^2-36  (4 blk, 537 src, 2914 payload) … 4.6s  *He phullu*,
+[21/35] ^2-37  (1 blk, 205 src, 2221 payload) … 3.4s  From *matiṣṭhira* up to *amukaṃ māraya phaṭ*, these 
+[22/35] ^2-38  (1 blk, 189 src, 2323 payload) … 2.9s  *Namaḥ samantavajrāṇām*
+[23/35] ^2-39  (1 blk, 544 src, 3004 payload) … 7.5s  From “Namo ratnatrayāya” up to “amṛte hūṃ phaṭ,” the
+[24/35] ^2-40  (1 blk, 200 src, 3268 payload) … 2.8s  Now, regarding the second of the two general topics,
+[25/35] ^2-41,^2-42,^2-43  (3 blk, 593 src, 4410 payload) … 4.9s  If one practices by constructing this dhāraṇī maṇḍal
+[26/35] ^2-44  (1 blk, 122 src, 2853 payload) … 2.1s  Therefore, by practicing this dhāraṇī in this manner
+[27/35] ^2-45,^2-46  (2 blk, 869 src, 3469 payload) … 7.7s  Now, regarding the second of the two general topics,
+[28/35] ^2-47,^2-48,^2-49,^2-50  (4 blk, 526 src, 4148 payload) … 6.4s  In that regard, there are five aspects concerning th
+[29/35] ^2-51  (1 blk, 529 src, 2208 payload) … 4.6s  “Deterioration of the faculties” (*indriya-vipatti*)
+[30/35] ^2-52  (1 blk, 187 src, 3289 payload) … 3.4s  "Even if one sees sinful dreams,"
+[31/35] ^2-53  (1 blk, 213 src, 3739 payload) … 2.4s  "Those whose minds are virtuous and whose hearts are
+[32/35] ^2-54,^2-55  (2 blk, 488 src, 3034 payload) … 10.2s  "Profound, the domain of the Buddhas" means that thi
+[33/35] ^2-56  (1 blk, 138 src, 3254 payload) … 1.7s  Regarding the phrase, “O King, always perform the ri
+[34/35] ^b-1  (1 blk, 58 src, 2910 payload) … 2.0s  The latter commentary composed by the master Bodhisa
+[35/35] ^b-2  (1 blk, 48 src, 2273 payload) … 2.7s  Translated and finalized by the translator Dpal-brts
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD0-en.md  (74/74 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CD0-en.jsonl
+calls  35 planned for 74 blocks; 74 blocks translated
+note   27 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-1: 1→3, ^1-3: 1→7, ^1-4: 1→2, ^1-5: 1→4, ^1-8: 1→3, ^2-1: 1→4, ^2-2: 1→9, ^2-4: 1→3, ^2-5: 1→7 …
+
+===== 2026-12-21T08:43:36 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CD0.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 34 total, 0 already in ledger, 34 to do
+batching   : 2 call(s) for 34 heading(s)
+[1/2] 20 heading(s) ^0… 7.1s  The Explanation of the Dhāraṇī Known as the Vajravid
+[2/2] 14 heading(s) ^2-2-3-5-0… 3.4s  The Root Mantras of the Individual Deities of the Dh
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CD0-en.md  (34 heading(s) translated this run)

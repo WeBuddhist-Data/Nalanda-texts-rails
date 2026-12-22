@@ -1,0 +1,82 @@
+
+===== 2026-12-21T08:34:18 blocks
+source     : 1-SOURCES/Commentaries/Na_3CB8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 132 total, 0 already in ledger, 132 to do
+batching   : 51 calls for 132 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/51] ^I-1,^I-2,^I-3,^I-4  (4 blk, 805 src, 1950 payload) … 12.1s  In the language of India: *Bodhipattideśanāvṛtti*
+[2/51] ^1-1,^1-2  (2 blk, 485 src, 3735 payload) … 4.0s  Regarding the historical background (*pūrvayoga*): t
+[3/51] ^2-1  (1 blk, 60 src, 3615 payload) … 2.2s  That very [explanation] should be understood in term
+[4/51] ^2-2  (1 blk, 107 src, 2742 payload) … 2.1s  What are they?
+[5/51] ^2-3  (1 blk, 29 src, 2189 payload) … 1.3s  The expressive [words] are those very treatises.
+[6/51] ^2-4  (1 blk, 37 src, 1836 payload) … 1.2s  The purpose is to purify those downfalls.
+[7/51] ^2-5  (1 blk, 51 src, 1750 payload) … 6.2s  The ultimate purpose of the purpose is:
+[8/51] ^2-6  (1 blk, 57 src, 1631 payload) … 1.7s  The relationship is that of the means and that which
+[9/51] ^2-7  (1 blk, 119 src, 1780 payload) … 7.1s  The summarized meaning consists of either the three 
+[10/51] ^2-8  (1 blk, 365 src, 2271 payload) … 4.9s  The pith instruction is the clear realization (*abhi
+[11/51] ^2-9,^2-10,^2-11,^2-12,^2-13,^2-14,^2-15,^2-16  (8 blk, 1091 src, 4176 payload) … 10.4s  Now, if it is argued that this is not the Word of th
+[12/51] ^2-17  (1 blk, 472 src, 3185 payload) … 5.8s  Regarding that, if one asks what this Dharma is: it 
+[13/51] ^3-1,^3-2,^3-3  (3 blk, 629 src, 4191 payload) … 8.9s  Regarding the title *Bodhyāpattideśanā* (The Confess
+[14/51] ^3-4,^3-5,^3-6  (3 blk, 251 src, 3580 payload) … 2.6s  Furthermore, there are two [types]. The ultimate con
+[15/51] ^3-7  (1 blk, 795 src, 2703 payload) … 9.1s  Regarding the conventional confession: performing al
+[16/51] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1061 src, 4730 payload) … 6.3s  Regarding the actual method of confession:
+[17/51] ^4-7  (1 blk, 192 src, 3028 payload) … 3.5s  Regarding the Saṅgha:
+[18/51] ^4-8  (1 blk, 153 src, 2701 payload) … 2.5s  Having thus explained the power of the support, now,
+[19/51] ^4-9,^4-10  (2 blk, 831 src, 3446 payload) … 9.5s  Furthermore, as a branch of the confession of sinful
+[20/51] ^4-11  (1 blk, 1227 src, 4508 payload) … 11.7s  Regarding that, first, the qualities of the Buddha w
+[21/51] ^4-12,^4-13,^4-14,^4-15,^4-16  (5 blk, 1163 src, 2424 payload) … 10.4s  In the realm of Ākāśagarbha above, there resides the
+[22/51] ^4-17,^4-18,^4-19,^4-20,^4-21,^4-22  (6 blk, 1177 src, 4147 payload) … 10.8s  ! marker split failed; retrying 6 blocks singly
+    ^4-17 … 3.1s  The glorious *Gye* (Joy) resides in the southwestern
+    ^4-18 … 2.8s  In the western realm of Luminosity, he is red in col
+    ^4-19 … 3.0s  Alternatively, "quality" (*guṇa*) refers to "jewel,"
+    ^4-20 … 7.4s  Ratnacandrābha is white in the realm of Suprabha in 
+    ^4-21 … 2.8s  In the northern realm of Drum-Sound (Duṇḍubhisvara),
+    ^4-22 … 3.1s  Alternatively, "vision" refers to the qualities: thr
+[23/51] ^4-23,^4-24  (2 blk, 510 src, 3572 payload) … 7.9s  Ratnacandra (Jewel Moon):
+[24/51] ^4-25,^4-26,^4-27,^4-28,^4-29  (5 blk, 1107 src, 4514 payload) … 10.9s  Furthermore, the second set of ten begins with the o
+[25/51] ^4-30,^4-31,^4-32,^4-33,^4-34,^4-35  (6 blk, 1093 src, 3814 payload) … 10.7s  Varuṇa resides in the southern pure land of Vimalā, 
+[26/51] ^4-36,^4-37,^4-38,^4-39  (4 blk, 1002 src, 3961 payload) … 7.9s  Anantatejas (Infinite Splendor) resides in the north
+[27/51] ^4-40,^4-41,^4-42  (3 blk, 1159 src, 4343 payload) … 9.9s  Furthermore, the third set of ten is as follows:
+[28/51] ^4-43,^4-44,^4-45,^4-46  (4 blk, 1029 src, 4499 payload) … 9.9s  In the southern realm of Padmavatī, there is the Tat
+[29/51] ^4-47,^4-48,^4-49  (3 blk, 886 src, 4274 payload) … 10.9s  In the northern realm of Clear Faculties (*Indrasphu
+[30/51] ^4-50,^4-51,^4-52  (3 blk, 698 src, 3538 payload) … 7.6s  Furthermore, regarding their outer bases: in the eas
+[31/51] ^4-53,^4-54  (2 blk, 853 src, 3964 payload) … 7.4s  In the northern jewel realm, the Tathāgata, Arhat, S
+[32/51] ^4-55  (1 blk, 846 src, 4252 payload) … 7.4s  Having thus explained the prostrations, one confesse
+[33/51] ^4-56,^4-57  (2 blk, 595 src, 4118 payload) … 4.9s  Second, the presentation of the nature of confession
+[34/51] ^4-58  (1 blk, 75 src, 2823 payload) … 1.4s  Third, the confession of misdeeds by way of their es
+[35/51] ^4-59  (1 blk, 1388 src, 4386 payload) … 11.5s  Furthermore, the meaning is that one should feel reg
+[36/51] ^4-60,^4-61,^4-62,^4-63,^4-64,^4-65,^4-66  (7 blk, 1114 src, 2375 payload) … 10.2s  To teach by way of their disadvantages is to speak o
+[37/51] ^4-67,^4-68,^4-69,^4-70,^4-71,^4-72,^4-73  (7 blk, 1190 src, 3692 payload) … 10.4s  The least of negative karmas are those such as being
+[38/51] ^4-74,^4-75  (2 blk, 514 src, 3458 payload) … 6.7s  Having thus shown its own essential nature, [the tex
+[39/51] ^4-76,^4-77  (2 blk, 257 src, 3529 payload) … 3.3s  As for the manner of confession, it consists of open
+[40/51] ^4-78  (1 blk, 419 src, 3449 payload) … 7.5s  Having thus taught the two powers: regarding the pow
+[41/51] ^4-79  (1 blk, 202 src, 3297 payload) … 3.7s  Having thus taught the third power, the power of the
+[42/51] ^4-80,^4-81,^4-82,^4-83,^4-84,^4-85  (6 blk, 1183 src, 4766 payload) … 12.0s  In that regard, all [practices] such as dedication a
+[43/51] ^4-86,^4-87,^4-88,^4-89  (4 blk, 942 src, 3851 payload) … 10.6s  The dedication that accords with the *prajñāpāramitā
+[44/51] ^4-90  (1 blk, 276 src, 3603 payload) … 10.6s  The dedication of the unsurpassed Buddhahood itself 
+[45/51] ^4-91  (1 blk, 361 src, 3987 payload) … 4.9s  Dedicating in accordance with the *Sūtra of the Thre
+[46/51] ^4-92  (1 blk, 93 src, 2793 payload) … 2.2s  In connection with those [practices], making aspirat
+[47/51] ^4-93  (1 blk, 508 src, 3561 payload) … 6.1s  Since taking refuge is the supreme antidote to all m
+[48/51] ^5-1,^5-2,^5-3,^5-4  (4 blk, 363 src, 3357 payload) … 2.7s  Thus, by possessing the four powers,
+[49/51] ^a-1,^a-2,^a-3  (3 blk, 305 src, 2639 payload) … 4.2s  Through the force of my compassion, for the sake of 
+[50/51] ^b-1  (1 blk, 95 src, 2031 payload) … 3.5s  The Commentary on the Confession of Bodhisattva Down
+[51/51] ^b-2  (1 blk, 102 src, 1826 payload) … 3.1s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB8-en.md  (132/132 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB8-en.jsonl
+calls  51 planned for 132 blocks; 132 blocks translated
+note   1 batch(es) fell back to one-block calls: ^4-17,^4-18,^4-19,^4-20,^4-21,^4-22
+note   26 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^2-2: 1→3, ^2-5: 1→2, ^2-17: 1→5, ^3-1: 1→3, ^3-3: 1→3, ^3-7: 1→5, ^4-1: 1→2, ^4-7: 1→2, ^4-9: 1→3 …
+
+===== 2026-12-21T08:40:25 --headings
+source     : 1-SOURCES/Commentaries/Na_3CB8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 43 total, 0 already in ledger, 43 to do
+batching   : 3 call(s) for 43 heading(s)
+[1/3] 20 heading(s) ^0… 3.9s  A Commentary on the Confession of Bodhisattva Downfa
+[2/3] 20 heading(s) ^4-2-1-1-0… 6.6s  The First Decade
+[3/3] 3 heading(s) ^b-0… 1.8s  Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB8-en.md  (43 heading(s) translated this run)

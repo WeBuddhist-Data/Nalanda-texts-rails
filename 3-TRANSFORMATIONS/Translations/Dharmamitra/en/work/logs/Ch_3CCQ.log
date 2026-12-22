@@ -1,0 +1,41 @@
+
+===== 2026-12-20T14:46:11 blocks
+source     : 1-SOURCES/Commentaries/Ch_3CCQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 12 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 135 src, 1094 payload) … 3.6s  In the language of India: *Ṣaḍaṅgayoganāmāṭīkā*. In 
+[2/12] ^1-1,^1-2,^1-3  (3 blk, 505 src, 2125 payload) … 5.8s  The faculties and the objects of the faculties are b
+[3/12] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1013 src, 3772 payload) … 15.5s  In order to teach the second limb for the purpose of
+[4/12] ^2-5  (1 blk, 474 src, 3117 payload) … 9.9s  Because one has reached the ultimate limit of traini
+[5/12] ^3-1,^3-2,^3-3  (3 blk, 706 src, 4440 payload) … 8.3s  Regarding the phrase “of the five primordial wisdoms
+[6/12] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1166 src, 4459 payload) … 36.6s  ! marker split failed; retrying 6 blocks singly
+    ^4-1 … 15.3s  One’s own form and so forth.
+    ^4-2 … 4.9s  The mind becomes the vajra of cessation,
+    ^4-3 … 16.3s  Regarding the phrase:
+    ^4-4 … 2.7s  The elements of signs are of five kinds;
+    ^4-5 … 11.1s  This means that when earth dissolves into water, the
+    ^4-6 … 3.0s  Furthermore, as it is said in the *Karmāntavibhaṅga*
+[7/12] ^4-7,^4-8,^4-9,^4-10  (4 blk, 442 src, 3296 payload) … 16.2s  First, earth dissolves into water;
+[8/12] ^5-1  (1 blk, 434 src, 2515 payload) … 8.1s  Having thus meditated upon and directly realized one
+[9/12] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1107 src, 4301 payload) … 23.8s  Regarding the phrase “method and so forth”:
+[10/12] ^6-7,^6-8,^6-9,^6-10  (4 blk, 685 src, 3110 payload) … 16.0s  And as it is said in the *Vairocanābhisambodhi*:
+[11/12] ^a-1  (1 blk, 89 src, 1926 payload) … 4.1s  The commentary on the *Ṣaḍaṅgayoga* (The Six-Limbed 
+[12/12] ^a-2  (1 blk, 123 src, 1860 payload) … 5.0s  It was translated, revised, and finalized by the Ind
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCQ-en.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ch_3CCQ-en.jsonl
+calls  12 planned for 35 blocks; 35 blocks translated
+note   1 batch(es) fell back to one-block calls: ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6
+note   7 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 2→1, ^4-1: 1→6, ^4-3: 1→5, ^4-5: 1→6, ^5-1: 1→3, ^6-1: 1→7, ^6-7: 1→2
+
+===== 2026-12-20T14:49:37 --headings
+source     : 1-SOURCES/Commentaries/Ch_3CCQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 10.6s  The Commentary on the Six-Limbed Yoga
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ch_3CCQ-en.md  (11 heading(s) translated this run)

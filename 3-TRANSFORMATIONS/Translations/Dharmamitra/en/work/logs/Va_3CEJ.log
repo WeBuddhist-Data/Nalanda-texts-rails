@@ -1,0 +1,809 @@
+
+===== 2026-12-21T08:54:37 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEJ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1813 total, 0 already in ledger, 1813 to do
+batching   : 670 calls for 1813 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/670] ^I-1,^I-1x1,^I-2,^I-3,^I-4  (5 blk, 1133 src, 2268 payload) … 7.8s  ! marker split failed; retrying 5 blocks singly
+    ^I-1 … 1.6s  In the language of India:
+    ^I-1x1 … 1.6s  Homage to Mañjuśrī, the Youthful.
+    ^I-2 … 5.2s  To him who has forever destroyed the darkness regard
+    ^I-3 … 2.9s  I shall provide a thorough explanation of the treati
+    ^I-4 … 13.3s  Regarding the phrase "whoever": this is stated with 
+[2/670] ^I-5,^I-6  (2 blk, 961 src, 4745 payload) … 14.4s  Having thus offered perfect praise for the Blessed O
+[3/670] ^I-7,^I-8,^I-9  (3 blk, 1106 src, 4834 payload) … 19.0s  What is this so-called *abhidharma*?
+[4/670] ^I-10,^I-11,^I-12,^I-13,^I-14  (5 blk, 1061 src, 4427 payload) … 15.0s  Alternatively, because this [treatise] was extracted
+[5/670] ^1-1  (1 blk, 169 src, 3124 payload) … 3.1s  Furthermore, what are those phenomena that are to be
+[6/670] ^1-2  (1 blk, 491 src, 3408 payload) … 8.7s  In that regard, what are the phenomena that are with
+[7/670] ^1-3,^1-4,^1-5  (3 blk, 388 src, 3872 payload) … 13.8s  What are the uncontaminated (*anāsrava*) phenomena?
+[8/670] ^1-6  (1 blk, 130 src, 2367 payload) … 3.5s  Regarding the teaching on the three types of uncondi
+[9/670] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1029 src, 3719 payload) … 10.6s  It is the cessation through analytical discernment (
+[10/670] ^1-11,^1-12,^1-13,^1-14  (4 blk, 1175 src, 4163 payload) … 12.8s  That which permanently obstructs arising,
+[11/670] ^1-15,^1-16,^1-17  (3 blk, 477 src, 4125 payload) … 10.7s  “Conditioned phenomena, excluding the Path, are cont
+[12/670] ^1-18,^1-19  (2 blk, 715 src, 3421 payload) … 12.8s  These very [phenomena] are the times (*adhvan*), the
+[13/670] ^1-20,^1-21,^1-22,^1-23,^1-24  (5 blk, 1100 src, 4293 payload) … 15.8s  Furthermore, those very same conditioned phenomena (
+[14/670] ^1-25  (1 blk, 43 src, 2682 payload) … 2.6s  Regarding what was said: "The five aggregates, such 
+[15/670] ^1-26,^1-27  (2 blk, 314 src, 2776 payload) … 4.7s  Form consists of the five faculties, the five object
+[16/670] ^1-28,^1-29,^1-30,^1-31,^1-32,^1-33  (6 blk, 822 src, 3111 payload) … 12.5s  Regarding those things mentioned here, such as form 
+[17/670] ^1-34,^1-35,^1-36,^1-37  (4 blk, 866 src, 3224 payload) … 14.8s  The five objects will now be explained.
+[18/670] ^1-38,^1-39,^1-40,^1-41  (4 blk, 718 src, 3460 payload) … 16.7s  The remainder is not analyzed here, as it is easy to
+[19/670] ^1-42,^1-43  (2 blk, 767 src, 3114 payload) … 8.7s  Sound is of eight types. There are four types based 
+[20/670] ^1-44  (1 blk, 96 src, 3527 payload) … 3.9s  Taste is of six types: by way of the distinctions of
+[21/670] ^1-45  (1 blk, 167 src, 3537 payload) … 4.1s  There are four types of odor:
+[22/670] ^1-46,^1-47,^1-48,^1-49  (4 blk, 839 src, 3523 payload) … 14.2s  Tangibility consists of eleven factors.
+[23/670] ^1-50,^1-51,^1-52,^1-53,^1-54  (5 blk, 1093 src, 3511 payload) … 12.9s  Regarding these many types of forms that have been e
+[24/670] ^1-55,^1-56,^1-57,^1-58,^1-59  (5 blk, 1137 src, 4125 payload) … 19.5s  Now, that which is to be described—the non-informati
+[25/670] ^1-60,^1-61,^1-62  (3 blk, 1013 src, 3659 payload) … 15.6s  Regarding the statement, “Having the great elements 
+[26/670] ^1-63,^1-64,^1-65,^1-66  (4 blk, 760 src, 3803 payload) … 11.0s  In the *Prakaraṇas* and the *Sūtras*, it is asked: “
+[27/670] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72  (6 blk, 1024 src, 3675 payload) … 15.9s  Why is everything up to and including non-informativ
+[28/670] ^1-73,^1-74,^1-75  (3 blk, 495 src, 2979 payload) … 7.8s  In that case, the non-informative (*avijñapti*) woul
+[29/670] ^1-76  (1 blk, 1057 src, 3415 payload) … 15.1s  This analogy is inconsistent. This non-informative f
+[30/670] ^1-77,^1-78,^1-79  (3 blk, 453 src, 4228 payload) … 6.7s  Regarding those which have been shown to be the esse
+[31/670] ^1-80  (1 blk, 290 src, 2861 payload) … 5.9s  Now, the aggregate of feeling (*vedanā-skandha*) sha
+[32/670] ^1-81  (1 blk, 299 src, 3422 payload) … 6.1s  Perception (*saṃjñā*) is, by nature, the grasping of
+[33/670] ^1-82  (1 blk, 830 src, 4461 payload) … 11.9s  The aggregate of formations (*saṃskāra-skandha*) is 
+[34/670] ^1-83,^1-84,^1-85  (3 blk, 264 src, 3661 payload) … 6.0s  Those three:
+[35/670] ^1-86,^1-87,^1-88,^1-89,^1-90  (5 blk, 1099 src, 3315 payload) … 15.3s  Consciousness is the individual cognition [of object
+[36/670] ^1-91,^1-92,^1-93,^1-94,^1-95  (5 blk, 952 src, 2969 payload) … 14.1s  Whichever consciousness has just ceased is itself ca
+[37/670] ^1-96,^1-97  (2 blk, 1011 src, 3850 payload) … 14.9s  In that regard, all conditioned phenomena (*saṃskṛta
+[38/670] ^1-98,^1-99,^1-100,^1-101  (4 blk, 752 src, 3752 payload) … 9.7s  If one asks, “Since there are two eyes, two ears, an
+[39/670] ^1-102,^1-103  (2 blk, 138 src, 3223 payload) … 3.5s  The meaning of the aggregates (*skandha*), elements 
+[40/670] ^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110  (7 blk, 1081 src, 3588 payload) … 18.5s  From the Sūtra:
+[41/670] ^1-111  (1 blk, 383 src, 2234 payload) … 9.8s  The Venerable [Vasumitra] says: "Coarse form is that
+[42/670] ^1-112  (1 blk, 194 src, 2756 payload) … 2.3s  The meaning of *āyatana* (source/sphere) is the sens
+[43/670] ^1-113,^1-114,^1-115,^1-116  (4 blk, 591 src, 3605 payload) … 10.5s  The meaning of *gotra* (lineage/source) is the meani
+[44/670] ^1-117,^1-118  (2 blk, 1167 src, 3619 payload) … 13.7s  If the meaning of “aggregate” (*skandha*) were the m
+[45/670] ^1-119  (1 blk, 412 src, 3617 payload) … 8.8s  In the *Mahāvibhāṣā*, it is stated:
+[46/670] ^1-120,^1-121,^1-122  (3 blk, 643 src, 2958 payload) … 13.6s  ! marker split failed; retrying 3 blocks singly
+    ^1-120 … 2.8s  Furthermore, why did the Blessed One compose the thr
+    ^1-121 … 3.3s  For the sake of those with three types of delusion, 
+    ^1-122 … 8.4s  The delusions of sentient beings are of three types:
+[47/670] ^1-123,^1-124,^1-125  (3 blk, 791 src, 3868 payload) … 13.2s  Furthermore, why are the other mental factors subsum
+[48/670] ^1-126,^1-127,^1-128,^1-129  (4 blk, 1061 src, 4512 payload) … 19.8s  If one asks: Why are unconditioned phenomena (*asaṃs
+[49/670] ^1-130  (1 blk, 61 src, 3607 payload) … 2.3s  The sequence is according to coarseness, affliction,
+[50/670] ^1-131  (1 blk, 289 src, 2194 payload) … 4.9s  Form is the coarsest of all because it possesses res
+[51/670] ^1-132  (1 blk, 324 src, 2985 payload) … 5.3s  Alternatively, in beginningless saṃsāra, males and f
+[52/670] ^1-133  (1 blk, 111 src, 3013 payload) … 2.1s  Alternatively, it is by way of the meaning of the ve
+[53/670] ^1-134  (1 blk, 646 src, 3649 payload) … 11.1s  Alternatively, in terms of the realms (*dhātu*): the
+[54/670] ^1-135,^1-136,^1-137,^1-138,^1-139,^1-140  (6 blk, 1094 src, 4421 payload) … 16.3s  The sequence of the six elements (*dhātu*) and sense
+[55/670] ^1-141  (1 blk, 279 src, 3307 payload) … 6.8s  Alternatively, the order is according to how they ar
+[56/670] ^1-142,^1-143,^1-144,^1-145  (4 blk, 1033 src, 4573 payload) … 10.7s  Furthermore, why is it that among the ten *āyatanas*
+[57/670] ^1-146,^1-147  (2 blk, 340 src, 3785 payload) … 5.1s  Furthermore, many phenomena such as feeling (*vedanā
+[58/670] ^1-148  (1 blk, 207 src, 3217 payload) … 2.3s  Since other aggregates (*skandha*), sense bases (*āy
+[59/670] ^1-149,^1-150,^1-151,^1-152  (4 blk, 996 src, 3804 payload) … 16.8s  The eighty thousand aggregates of Dharma
+[60/670] ^1-153  (1 blk, 208 src, 3802 payload) … 3.8s  It is said:
+[61/670] ^1-154,^1-155  (2 blk, 196 src, 3988 payload) … 5.5s  Just as these eighty thousand aggregates of Dharma (
+[62/670] ^1-156  (1 blk, 1330 src, 3645 payload) … 17.2s  Whatever other aggregates (*skandha*), sense bases (
+[63/670] ^1-157,^1-158,^1-159  (3 blk, 885 src, 2136 payload) … 12.8s  In that context, regarding the teaching of the six e
+[64/670] ^1-160  (1 blk, 432 src, 3889 payload) … 6.3s  Contaminated consciousness is the consciousness elem
+[65/670] ^1-161  (1 blk, 239 src, 2800 payload) … 5.8s  Among those eighteen elements that have been taught,
+[66/670] ^1-162  (1 blk, 260 src, 3487 payload) … 5.5s  How many are those with resistance?
+[67/670] ^1-163  (1 blk, 153 src, 2688 payload) … 3.0s  In that regard, obstruction as resistance (*sapratig
+[68/670] ^1-164  (1 blk, 717 src, 3763 payload) … 9.5s  Obstruction regarding the object (*viṣayapratighāta*
+[69/670] ^1-165,^1-166,^1-167  (3 blk, 1067 src, 4729 payload) … 12.8s  Obstruction with respect to the object of observatio
+[70/670] ^1-168  (1 blk, 202 src, 3075 payload) … 4.1s  The Venerable Kumāralāta says: "That which others ar
+[71/670] ^1-169,^1-170,^1-171,^1-172  (4 blk, 971 src, 4629 payload) … 14.7s  Among those eighteen *dhātus*, how many are virtuous
+[72/670] ^1-173  (1 blk, 222 src, 3035 payload) … 3.7s  The elements of form and sound, when comprised of bo
+[73/670] ^1-174  (1 blk, 196 src, 3228 payload) … 5.8s  Among those eighteen elements (*dhātu*), how many be
+[74/670] ^1-175,^1-176,^1-177,^1-178  (4 blk, 1016 src, 4176 payload) … 13.0s  There are fourteen constituents (*dhātu*) in the for
+[75/670] ^1-179,^1-180,^1-181  (3 blk, 1191 src, 4930 payload) … 12.1s  If that were the case, then it would follow that the
+[76/670] ^1-182,^1-183  (2 blk, 539 src, 2612 payload) … 11.2s  If it is argued that this contradicts the sūtra whic
+[77/670] ^1-184,^1-185  (2 blk, 226 src, 3265 payload) … 10.4s  Those belonging to the formless realm consist of the
+[78/670] ^1-186,^1-187  (2 blk, 336 src, 3129 payload) … 4.3s  How many are with outflows (*sāsrava*)?
+[79/670] ^1-188,^1-189,^1-190,^1-191  (4 blk, 1041 src, 3801 payload) … 14.2s  How many are with *vitarka* (conceptual thought) and
+[80/670] ^1-192,^1-193,^1-194  (3 blk, 711 src, 4339 payload) … 8.7s  If the investigation (*vicāra*) of the desire realm 
+[81/670] ^1-195,^1-196,^1-197  (3 blk, 458 src, 3772 payload) … 9.6s  If the five collections of consciousness are accompa
+[82/670] ^1-198  (1 blk, 101 src, 2621 payload) … 6.9s  In that regard, conceptualization by way of intrinsi
+[83/670] ^1-199,^1-200,^1-201  (3 blk, 260 src, 2905 payload) … 7.1s  What is the nature of the others?
+[84/670] ^1-202  (1 blk, 104 src, 1962 payload) … 8.2s  All instances of mental mindfulness, whether in a st
+[85/670] ^1-203  (1 blk, 458 src, 2461 payload) … 4.9s  How many have an object of observation (*sālambana*)
+[86/670] ^1-204,^1-205,^1-206  (3 blk, 981 src, 4280 payload) … 17.1s  How many are appropriated (*upātta*)?
+[87/670] ^1-207,^1-208,^1-209,^1-210,^1-211  (5 blk, 897 src, 4651 payload) … 13.7s  How many elements are of the nature of the primary e
+[88/670] ^1-212,^1-213,^1-214  (3 blk, 1116 src, 4067 payload) … 17.5s  In the Sūtra it is also said: “Bhikṣus, the eye is a
+[89/670] ^1-215  (1 blk, 311 src, 2458 payload) … 6.1s  It is also not reasonable to assert that the nature 
+[90/670] ^1-216  (1 blk, 156 src, 3192 payload) … 6.4s  How many are accumulated?
+[91/670] ^1-217,^1-218,^1-219,^1-220,^1-221,^1-222,^1-223  (7 blk, 1147 src, 4408 payload) … 14.9s  Among the eighteen elements (*dhātu*), what is that 
+[92/670] ^1-224  (1 blk, 165 src, 2010 payload) … 7.3s  How many elements are born of maturation (*vipākaja*
+[93/670] ^1-225,^1-226,^1-227,^1-228,^1-229,^1-230  (6 blk, 997 src, 3323 payload) … 12.8s  Those born of maturation (*vipākaja*) and
+[94/670] ^1-231,^1-232,^1-233,^1-234,^1-235  (5 blk, 898 src, 3297 payload) … 9.0s  The continuum of augmentation (*aupacayika*) thoroug
+[95/670] ^1-236,^1-237  (2 blk, 552 src, 3294 payload) … 9.3s  Arising from concordant causes and born of maturatio
+[96/670] ^1-238  (1 blk, 132 src, 3177 payload) … 2.0s  Substantiality and concomitance: the unconditioned i
+[97/670] ^1-239,^1-240  (2 blk, 521 src, 3705 payload) … 10.7s  The last three are momentary.
+[98/670] ^1-241,^1-242,^1-243  (3 blk, 811 src, 4030 payload) … 12.2s  This should be analyzed:
+[99/670] ^1-244,^1-245  (2 blk, 589 src, 4186 payload) … 9.9s  If one asks: Is whoever possesses the eye element (*
+[100/670] ^1-246,^1-247,^1-248,^1-249,^1-250,^1-251  (6 blk, 742 src, 3677 payload) … 10.6s  How many of the *dhātus* are internal? How many are 
+[101/670] ^1-252  (1 blk, 566 src, 2533 payload) … 6.9s  If that were the case, then the six consciousness el
+[102/670] ^1-253,^1-254  (2 blk, 1110 src, 4565 payload) … 15.5s  How many elements (*dhātu*) are "functioning" (*sabh
+[103/670] ^1-255,^1-256,^1-257  (3 blk, 846 src, 3076 payload) … 15.6s  According to the Kashmiris, the "non-functioning" (*
+[104/670] ^1-258,^1-259  (2 blk, 1129 src, 4644 payload) … 19.1s  Visible form is "with-support" (*sabhāga*) for one w
+[105/670] ^1-260  (1 blk, 328 src, 3026 payload) … 7.7s  What is the meaning of the term "possessing a basis"
+[106/670] ^1-261,^1-262,^1-263,^1-264  (4 blk, 862 src, 3065 payload) … 16.6s  How many elements (*dhātu*) are to be abandoned by s
+[107/670] ^1-265,^1-266  (2 blk, 651 src, 3785 payload) … 9.4s  There is nothing that is non-afflicted (*akliṣṭa*) w
+[108/670] ^1-267,^1-268  (2 blk, 945 src, 4415 payload) … 19.7s  Among the eighteen *dhātus*, how many are views (*dṛ
+[109/670] ^1-269  (1 blk, 250 src, 3850 payload) … 7.3s  That which performs conceptualization is a view (*dṛ
+[110/670] ^1-270,^1-271,^1-272,^1-273  (4 blk, 585 src, 2815 payload) … 6.2s  If that is so, and the eye itself lacks the capacity
+[111/670] ^1-274,^1-275,^1-276,^1-277,^1-278  (5 blk, 1148 src, 3372 payload) … 10.6s  It is commonly said that forms obstructed by walls a
+[112/670] ^1-279,^1-280,^1-281,^1-282,^1-283  (5 blk, 1190 src, 3107 payload) … 16.6s  Because the mind (*manas*) is past,
+[113/670] ^1-284  (1 blk, 724 src, 3801 payload) … 9.4s  Others say that seeing is the eye-consciousness (*ca
+[114/670] ^1-285,^1-286  (2 blk, 689 src, 4270 payload) … 7.8s  The Sautrāntikas say: “What is the use of this obses
+[115/670] ^1-287  (1 blk, 55 src, 2719 payload) … 2.7s  Is it that forms are seen by one eye, or rather by b
+[116/670] ^1-288,^1-289  (2 blk, 390 src, 3434 payload) … 6.7s  In this regard, there is no fixed rule.
+[117/670] ^1-290,^1-291,^1-292,^1-293,^1-294,^1-295  (6 blk, 1153 src, 3618 payload) … 17.3s  If it is the case that [perception occurs] from seei
+[118/670] ^1-296,^1-297,^1-298  (3 blk, 958 src, 3061 payload) … 18.4s  What is this so-called “contact” (*saṃnipāta*)?
+[119/670] ^1-299,^1-300,^1-301  (3 blk, 1140 src, 4877 payload) … 17.4s  In that case, the *Mahāvibhāṣā* asks: “Does a state 
+[120/670] ^1-302  (1 blk, 734 src, 3497 payload) … 10.8s  Furthermore, do these [faculties], such as the eye a
+[121/670] ^1-303,^1-304,^1-305,^1-306,^1-307,^1-308,^1-309  (7 blk, 757 src, 3853 payload) … 10.7s  Furthermore, how do the atoms (*paramāṇu*) of these 
+[122/670] ^1-310  (1 blk, 774 src, 2658 payload) … 16.4s  The subtle particles (*paramāṇu*) of the male facult
+[123/670] ^1-311,^1-312  (2 blk, 609 src, 4107 payload) … 10.3s  Regarding the six elements explained, from the eye-c
+[124/670] ^1-313  (1 blk, 642 src, 3307 payload) … 6.4s  For those two reasons, if one asks: is that which se
+[125/670] ^1-314,^1-315,^1-316  (3 blk, 546 src, 3567 payload) … 9.0s  Furthermore, since visual consciousness arises in de
+[126/670] ^1-317,^1-318,^1-319  (3 blk, 754 src, 3590 payload) … 10.7s  Furthermore, if these [consciousnesses] cognize form
+[127/670] ^1-320,^1-321,^1-322,^1-323,^1-324  (5 blk, 668 src, 3734 payload) … 8.5s  Furthermore, when one dwells in a body and views for
+[128/670] ^1-325  (1 blk, 1859 src, 3719 payload) … long block, 2 parts … 32.2s  When viewing those belonging to the level of the fir
+[129/670] ^1-326,^1-327  (2 blk, 1134 src, 2385 payload) … 20.0s  The ear is of a lower level than the body.
+[130/670] ^1-328  (1 blk, 565 src, 1622 payload) … 6.6s  Now, this shall be examined: among the eighteen elem
+[131/670] ^1-329  (1 blk, 190 src, 2569 payload) … 4.0s  How many are permanent?
+[132/670] ^1-330,^1-331,^1-332  (3 blk, 817 src, 3943 payload) … 14.0s  How many are the faculties (*indriya*)?
+[133/670] ^1-333  (1 blk, 473 src, 3825 payload) … 8.6s  In that regard, half of the *dharmas* consists of th
+[134/670] ^2-1,^2-2  (2 blk, 913 src, 3527 payload) … 11.9s  Regarding the explanation of the faculties (*indriya
+[135/670] ^2-3,^2-4,^2-5,^2-6,^2-7  (5 blk, 1163 src, 4970 payload) … 17.0s  Each of the male, female, life, and mental faculties
+[136/670] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13,^2-14  (7 blk, 1191 src, 4025 payload) … 17.3s  Those five and eight [faculties]
+[137/670] ^2-15,^2-16,^2-17,^2-17x1,^2-18  (5 blk, 982 src, 3052 payload) … 14.7s  If it is asked, “Do not objects also exercise contro
+[138/670] ^2-19,^2-20,^2-21  (3 blk, 985 src, 3760 payload) … 11.9s  The five faculties, beginning with faith, are assert
+[139/670] ^2-22  (1 blk, 396 src, 2859 payload) … 8.5s  The word “and so forth” (*ādi*) is used in order to 
+[140/670] ^2-23,^2-24,^2-25,^2-26  (4 blk, 1064 src, 4854 payload) … 14.9s  If being a faculty (*indriya*) consists in exercisin
+[141/670] ^2-27  (1 blk, 645 src, 3443 payload) … 8.8s  The phrase “or” is used to indicate a different syst
+[142/670] ^2-28  (1 blk, 1031 src, 3901 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+633.2s  The vocal organ is not a faculty with respect to the
+[143/670] ^2-29,^2-30,^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37  (9 blk, 1044 src, 4847 payload) … 15.7s  The faculties of pleasure and so forth, as well as t
+[144/670] ^2-38  (1 blk, 644 src, 3129 payload) … 7.0s  Is it of the body, or is it of the mind?
+[145/670] ^2-39  (1 blk, 863 src, 4137 payload) … 13.6s  On the paths of seeing, meditation, and no-more-lear
+[146/670] ^2-40,^2-41,^2-42,^2-43  (4 blk, 1135 src, 4775 payload) … 18.1s  Having shown their essential nature, one must explai
+[147/670] ^2-44,^2-45,^2-46  (3 blk, 776 src, 4234 payload) … 11.6s  Alternatively, ordinary beings (*pṛthagjana*) are of
+[148/670] ^2-47,^2-48,^2-49  (3 blk, 935 src, 4408 payload) … 22.8s  How many faculties (*indriya*) are maturations (*vip
+[149/670] ^2-50,^2-51,^2-52  (3 blk, 1183 src, 4817 payload) … 21.2s  If one asks, “How are the formative forces (*saṃskār
+[150/670] ^2-53,^2-54,^2-55,^2-56  (4 blk, 1143 src, 3383 payload) … 17.9s  ! marker split failed; retrying 4 blocks singly
+    ^2-53 … 2.6s  If one has practiced this holy life well
+    ^2-54 … 8.0s  Thus it has been said.
+    ^2-55 … 4.7s  In the sūtras, the Bhagavān stated: “Having sustaine
+    ^2-56 … 11.2s  Some say that the results of past karma are the form
+[151/670] ^2-57,^2-58,^2-59,^2-60  (4 blk, 833 src, 3879 payload) … 11.2s  Some say: “This is to demonstrate that there is no s
+[152/670] ^2-61  (1 blk, 1128 src, 4202 payload) … 13.4s  Now, let us return to the main subject.
+[153/670] ^2-62,^2-63,^2-64,^2-65  (4 blk, 1157 src, 2408 payload) … 16.5s  If it is asked, “In that case, would karma to be exp
+[154/670] ^2-66  (1 blk, 459 src, 3838 payload) … 4.5s  Regarding that, the eighth is the life faculty (*jīv
+[155/670] ^2-67,^2-68,^2-69,^2-70  (4 blk, 1175 src, 4581 payload) … 17.3s  This must be explained:
+[156/670] ^2-71  (1 blk, 386 src, 3281 payload) … 5.0s  How many are virtuous?
+[157/670] ^2-72  (1 blk, 762 src, 3601 payload) … 16.6s  Among these faculties, which faculty belongs to whic
+[158/670] ^2-73  (1 blk, 448 src, 3550 payload) … 8.7s  Because the body is pure, and because non-virtue is 
+[159/670] ^2-74,^2-75  (2 blk, 813 src, 3415 payload) … 12.4s  How many faculties (*indriya*) are to be abandoned b
+[160/670] ^2-76,^2-77,^2-78  (3 blk, 910 src, 4435 payload) … 11.6s  Now, the acquisition [of faculties] shall be examine
+[161/670] ^2-79  (1 blk, 709 src, 4335 payload) … 10.8s  If one asks, "Then what is the case regarding the fo
+[162/670] ^2-80,^2-81,^2-82,^2-83,^2-84  (5 blk, 1143 src, 4667 payload) … 19.8s  Now, the relinquishing [of the faculties] shall be e
+[163/670] ^2-85  (1 blk, 876 src, 4399 payload) … 15.2s  In the section on the faculties (*indriya*), all phe
+[164/670] ^2-86,^2-87,^2-88  (3 blk, 1067 src, 4691 payload) … 13.5s  Two are attained by seven, eight, or nine.
+[165/670] ^2-89  (1 blk, 421 src, 2748 payload) … 6.5s  When this is a gradualist (*ānupūrvika*), and at the
+[166/670] ^2-90,^2-91,^2-92  (3 blk, 713 src, 4463 payload) … 11.1s  Now, if one asks: “According to the Abhidharma, thro
+[167/670] ^2-93,^2-94  (2 blk, 964 src, 4306 payload) … 16.0s  It must be examined which faculties, when possessed,
+[168/670] ^2-95,^2-96,^2-97,^2-98  (4 blk, 997 src, 4658 payload) … 20.0s  Those born in the form and formless realms are not e
+[169/670] ^2-99,^2-100,^2-101,^2-102  (4 blk, 854 src, 3625 payload) … 11.6s  Even regarding one who possesses mental ease (*sauma
+[170/670] ^2-103,^2-104,^2-105  (3 blk, 606 src, 3596 payload) … 11.5s  One who possesses the faculty of *ājñātāvī* (one who
+[171/670] ^2-106,^2-107,^2-108,^2-109  (4 blk, 898 src, 3983 payload) … 13.0s  Furthermore, if one asks: how many faculties does on
+[172/670] ^2-110,^2-111,^2-112  (3 blk, 564 src, 4221 payload) … 5.6s  Furthermore, as for those who possess the greatest n
+[173/670] ^2-113  (1 blk, 339 src, 3151 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+    ! attempt 3/6 failed (The read operation timed out); retrying in 8s
+    ! attempt 4/6 failed (The read operation timed out); retrying in 16s
+    ! attempt 5/6 failed (The read operation timed out); retrying in 32s
+
+STOPPED at ^2-113: cat-translate failed after 6 attempts: The read operation timed out
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEJ-en.md  (461/1813 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEJ-en.jsonl
+calls  670 planned for 1813 blocks; 461 blocks translated
+note   3 batch(es) fell back to one-block calls: ^I-1,^I-1x1,^I-2,^I-3,^I-4; ^1-120,^1-121,^1-122; ^2-53,^2-54,^2-55,^2-56
+note   237 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-4: 1→5, ^I-5: 1→9, ^I-6: 1→3, ^I-7: 1→5, ^I-8: 1→6, ^I-9: 1→3, ^I-12: 4→5, ^1-1: 1→3, ^1-2: 1→9 …
+note   run stopped early at ^2-113; re-run to resume
+
+===== 2026-12-21T09:48:00 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEJ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 371 total, 0 already in ledger, 371 to do
+batching   : 19 call(s) for 371 heading(s)
+[1/19] 20 heading(s) ^0… 3.6s  Explanation of the Treasury of Abhidharma
+[2/19] 20 heading(s) ^1-1-3-1-2-4-0… 3.6s  Odors
+[3/19] 20 heading(s) ^1-2-4-2-0… 4.6s  Teaching the Three: Aggregates and the Rest
+[4/19] 20 heading(s) ^1-3-4-0… 3.8s  Pertaining to the Realms of Desire, Form, and Formle
+[5/19] 20 heading(s) ^1-3-15-0… 4.7s  Internal and External
+[6/19] 20 heading(s) ^2-1-1-0… 4.3s  The Meaning of Faculty
+[7/19] 20 heading(s) ^2-1-8-2-0… 3.0s  Possessing the Minimum Number of Internal Faculties
+[8/19] 20 heading(s) ^2-2-2-3-0… 3.9s  Distinctions Among Certain Mental Factors
+[9/19] 20 heading(s) ^2-4-1-0… 4.1s  Causes
+[10/19] 20 heading(s) ^2-5-0… 3.1s  Conditions
+[11/19] 20 heading(s) ^3-0… 3.6s  Exposition of the World
+[12/19] 20 heading(s) ^3-1-7-4-0… 3.6s  Going to the realm of rebirth
+[13/19] 20 heading(s) ^3-1-11-9-0… 3.2s  Connection Between Formations Conditioned by Ignoran
+[14/19] 20 heading(s) ^3-1-12-3-0… 3.3s  Seeking Existence
+[15/19] 20 heading(s) ^3-2-1-6-3-0… 3.2s  The Continent of Godānīya
+[16/19] 20 heading(s) ^3-2-1-19-1-0… 3.3s  First-Order Thousandfold World System
+[17/19] 20 heading(s) ^3-2-5-1-2-0… 3.0s  Destruction of the Vessel World
+[18/19] 20 heading(s) ^4-2-1-1-0… 3.3s  Bodily intimation
+[19/19] 11 heading(s) ^4-2-2-2-1-2-0… 2.8s  Possession of Which Vows by Whom
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEJ-en.md  (371 heading(s) translated this run)
+
+===== 2026-12-21T10:22:58 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEJ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1813 total, 461 already in ledger, 1352 to do
+batching   : 498 calls for 1352 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/498] ^2-113  (1 blk, 339 src, 3151 payload) … 4.8s  Now, this should be examined: Are these conditioned 
+[2/498] ^2-114,^2-115,^2-116,^2-117,^2-118  (5 blk, 1060 src, 4729 payload) … 9.8s  This is the definitive rule regarding material pheno
+[3/498] ^2-119,^2-120,^2-121,^2-122  (4 blk, 1126 src, 4785 payload) … 13.1s  If the primary elements (*bhūta*) are inseparable, w
+[4/498] ^2-123,^2-124  (2 blk, 1172 src, 4205 payload) … 9.9s  Furthermore, in this context, is "substance" (dravya
+[5/498] ^2-125,^2-126  (2 blk, 476 src, 3722 payload) … 5.0s  The remaining [points] shall now be explained. To be
+[6/498] ^2-127  (1 blk, 381 src, 2830 payload) … 4.5s  Regarding the expression “mental factors” (*caitta*)
+[7/498] ^2-128,^2-129,^2-130  (3 blk, 1135 src, 4891 payload) … 7.5s  In this context, because these possess the universal
+[8/498] ^2-131,^2-132,^2-133,^2-134,^2-135,^2-136  (6 blk, 634 src, 4218 payload) … 8.8s  Because these possess the many grounds of virtue, th
+[9/498] ^2-137  (1 blk, 986 src, 3107 payload) … 8.0s  Pliancy (*praśrabdhi*) is the serviceability of the 
+[10/498] ^2-138,^2-139,^2-140,^2-141  (4 blk, 1027 src, 4738 payload) … 9.1s  Equanimity (*upekṣā*) is the evenness of mind and th
+[11/498] ^2-142,^2-143,^2-144,^2-145  (4 blk, 945 src, 3344 payload) … 7.7s  Because these possess the universal ground of afflic
+[12/498] ^2-146,^2-147  (2 blk, 1154 src, 4450 payload) … 14.5s  From the *Abhidharma*:
+[13/498] ^2-148  (1 blk, 794 src, 2836 payload) … 4.8s  Some maintain that mental distraction is something o
+[14/498] ^2-149,^2-150  (2 blk, 201 src, 3489 payload) … 2.5s  In the unwholesome, there are lack of dread and lack
+[15/498] ^2-151,^2-152,^2-153  (3 blk, 411 src, 2266 payload) … 7.1s  Anger (*krodha*),
+[16/498] ^2-154,^2-155  (2 blk, 485 src, 3134 payload) … 7.2s  Since there are also other indeterminate factors, su
+[17/498] ^2-156,^2-157,^2-158,^2-159  (4 blk, 1178 src, 4549 payload) … 9.9s  In a virtuous mind of the desire realm,
+[18/498] ^2-160,^2-161  (2 blk, 694 src, 3170 payload) … 6.9s  In the unmixed non-virtuous [mind],
+[19/498] ^2-162,^2-163  (2 blk, 673 src, 3971 payload) … 5.1s  With the four afflictions (*kleśa*), anger and so fo
+[20/498] ^2-164  (1 blk, 297 src, 3091 payload) … 4.5s  There are eighteen [mental factors] in the obscured 
+[21/498] ^2-165,^2-166  (2 blk, 401 src, 4117 payload) … 3.4s  Regarding other neutral states, twelve [mental facto
+[22/498] ^2-167,^2-168,^2-169  (3 blk, 362 src, 3716 payload) … 4.8s  Because sleep is not incompatible with any [type of 
+[23/498] ^2-170,^2-171,^2-172,^2-173,^2-174,^2-175,^2-176  (7 blk, 1160 src, 3436 payload) … 19.0s  Thus, the mental factors of the desire realm (*kāmad
+[24/498] ^2-177,^2-178,^2-179  (3 blk, 906 src, 4082 payload) … 7.9s  Now, regarding the text, I shall explain the distinc
+[25/498] ^2-180,^2-181  (2 blk, 703 src, 4406 payload) … 6.8s  Others say that lack of shame (*āhrīkya*) is the fai
+[26/498] ^2-182,^2-183,^2-184,^2-185,^2-186,^2-187,^2-188  (7 blk, 1066 src, 4530 payload) … 8.2s  If one asks what the distinction is between *prīti* 
+[27/498] ^2-189,^2-190  (2 blk, 529 src, 3136 payload) … 7.4s  Others say that what is called "reverence" (*gaurava
+[28/498] ^2-191,^2-192,^2-193  (3 blk, 1142 src, 4185 payload) … 10.1s  If one asks, “What is the distinction between *vitar
+[29/498] ^2-194,^2-195  (2 blk, 630 src, 4308 payload) … 8.4s  If, within a single state of one-pointedness of mind
+[30/498] ^2-196,^2-197,^2-198,^2-199,^2-200  (5 blk, 491 src, 4198 payload) … 5.4s  If one asks what the distinction is between pride (*
+[31/498] ^2-201,^2-202  (2 blk, 332 src, 2581 payload) … 9.5s  Because these are designated as conventional terms i
+[32/498] ^2-203  (1 blk, 718 src, 3081 payload) … 5.1s  Just as "mind" (*citta*), "intellect" (*manas*), and
+[33/498] ^2-204,^2-205  (2 blk, 272 src, 3815 payload) … 6.0s  The formations dissociated from mind
+[34/498] ^2-206,^2-207  (2 blk, 1002 src, 3060 payload) … 10.8s  In this regard, "acquisition" (*prāpti*) consists of
+[35/498] ^2-208  (1 blk, 227 src, 2375 payload) … 5.8s  From what source is it asserted that there exists a 
+[36/498] ^2-209  (1 blk, 1203 src, 4039 payload) … 14.4s  If that were the case, then one would also possess t
+[37/498] ^2-210  (1 blk, 925 src, 1982 payload) … 7.7s  Who says that *prāpti* (possession) is the cause of 
+[38/498] ^2-211  (1 blk, 703 src, 4140 payload) … 8.8s  Virtuous phenomena are also of two types: those that
+[39/498] ^2-212,^2-213,^2-214  (3 blk, 1112 src, 4343 payload) … 9.3s  What is this so-called "seed"?
+[40/498] ^2-215,^2-216,^2-217  (3 blk, 679 src, 3156 payload) … 7.8s  Those belonging to a realm belong to their own realm
+[41/498] ^2-218,^2-219,^2-220  (3 blk, 1021 src, 4280 payload) … 11.0s  Since there are distinctions among those that are ne
+[42/498] ^2-221,^2-222,^2-223  (3 blk, 1012 src, 3662 payload) … 8.5s  Regarding the general teaching that “those belonging
+[43/498] ^2-224  (1 blk, 313 src, 3125 payload) … 5.6s  If one asks: "Just as there are these distinctions r
+[44/498] ^2-225,^2-226,^2-227,^2-228,^2-229  (5 blk, 1081 src, 3957 payload) … 9.7s  Does non-attainment (*aprāpti*) also have distinctio
+[45/498] ^2-230,^2-231,^2-232,^2-233,^2-234  (5 blk, 1075 src, 4516 payload) … 9.1s  If that is the case, then the word “only” (*eva*) mu
+[46/498] ^2-235  (1 blk, 1312 src, 4426 payload) … 10.6s  Is there also an acquisition (*prāpti*) and a non-ac
+[47/498] ^2-236,^2-237  (2 blk, 1185 src, 2436 payload) … 11.0s  Furthermore, what is this so-called "homogeneity" (*
+[48/498] ^2-238  (1 blk, 925 src, 3503 payload) … 8.8s  If there were a substantial entity called the "homog
+[49/498] ^2-239  (1 blk, 449 src, 3712 payload) … 3.9s  The Vaibhāṣikas say: “Whether it is made manifest or
+[50/498] ^2-240,^2-241,^2-242,^2-243  (4 blk, 489 src, 2842 payload) … 4.6s  Furthermore, what is this so-called "non-perception"
+[51/498] ^2-244  (1 blk, 859 src, 3219 payload) … 7.0s  Who are those sentient beings in whom the non-percip
+[52/498] ^2-245  (1 blk, 135 src, 3676 payload) … 2.2s  Furthermore:
+[53/498] ^2-246,^2-247,^2-248  (3 blk, 757 src, 4561 payload) … 5.7s  What is this meditative attainment of non-perception
+[54/498] ^2-249,^2-250  (2 blk, 1165 src, 4491 payload) … 11.1s  Its maturation (*vipāka*) is the formation of the fi
+[55/498] ^2-251,^2-252,^2-253,^2-254,^2-255  (5 blk, 1172 src, 3675 payload) … 11.4s  Now, what is the meditative attainment of cessation 
+[56/498] ^2-256,^2-257,^2-258,^2-259  (4 blk, 1172 src, 4208 payload) … 9.2s  Furthermore, this [attainment] of the Noble Ones is 
+[57/498] ^2-260,^2-261,^2-262  (3 blk, 1126 src, 4909 payload) … 13.2s  It is not at the beginning.
+[58/498] ^2-263,^2-264  (2 blk, 940 src, 3166 payload) … 10.1s  Although there is no difference in the aspect (*ākār
+[59/498] ^2-265  (1 blk, 1344 src, 4936 payload) … 12.0s  Otherwise, it would contradict the *Udāyin-sūtra*, w
+[60/498] ^2-266  (1 blk, 500 src, 1557 payload) … 7.3s  Thus, these two meditative attainments (*samāpatti*)
+[61/498] ^2-267,^2-268  (2 blk, 995 src, 3865 payload) … 12.9s  Furthermore, if these two are by nature the cessatio
+[62/498] ^2-269,^2-270  (2 blk, 873 src, 4655 payload) … 11.1s  The Venerable Ghoṣaka says: That is untenable. For t
+[63/498] ^2-271,^2-272  (2 blk, 769 src, 4331 payload) … 7.7s  Furthermore, are these meditative attainments (*samā
+[64/498] ^2-273,^2-274,^2-275,^2-276,^2-277  (5 blk, 712 src, 4144 payload) … 6.2s  What is vitality (*jīvita*)?
+[65/498] ^2-278  (1 blk, 825 src, 3017 payload) … 6.4s  If you argue that it is karma which serves as the su
+[66/498] ^2-279  (1 blk, 779 src, 4356 payload) … 6.7s  If one asks, "Then what is it?"
+[67/498] ^2-280,^2-281  (2 blk, 1094 src, 4378 payload) … 12.2s  Furthermore, does death occur solely through the exh
+[68/498] ^2-282  (1 blk, 137 src, 2848 payload) … 2.5s  The Kashmiris say that the first [type] is accompani
+[69/498] ^2-283  (1 blk, 1116 src, 4202 payload) … 8.9s  According to the sūtras, there are four ways of obta
+[70/498] ^2-284,^2-285  (2 blk, 775 src, 2026 payload) … 7.5s  Furthermore, why is it that the Sūtra says:
+[71/498] ^2-286  (1 blk, 513 src, 3671 payload) … 3.7s  In this context, since the expression “*tadyathā*” (
+[72/498] ^2-287,^2-288,^2-289,^2-290  (4 blk, 664 src, 4305 payload) … 22.5s  The characteristics are arising,
+[73/498] ^2-291,^2-292  (2 blk, 979 src, 3796 payload) … 14.2s  In the sūtras, in order to induce world-weariness, t
+[74/498] ^2-293,^2-294  (2 blk, 1162 src, 4908 payload) … 15.3s  If it is argued that since arising and the others ar
+[75/498] ^2-295,^2-296  (2 blk, 1060 src, 3772 payload) … 10.3s  The Sautrāntikas say: “This is like moving one’s arm
+[76/498] ^2-297,^2-298,^2-299,^2-300,^2-301,^2-302  (6 blk, 1012 src, 4136 payload) … 16.9s  Furthermore, the mention of “conditioned” (*saṃskṛta
+[77/498] ^2-303,^2-304,^2-305  (3 blk, 1120 src, 3281 payload) … 19.2s  Therefore, duration (*sthiti*) is simply the continu
+[78/498] ^2-306  (1 blk, 382 src, 3984 payload) … 5.3s  If that were the case, then because the final moment
+[79/498] ^2-307  (1 blk, 992 src, 4210 payload) … 14.5s  In brief, in this sutra the Blessed One stated that 
+[80/498] ^2-308  (1 blk, 1154 src, 2211 payload) … 13.2s  If, however, arising and so forth were to be separat
+[81/498] ^2-309  (1 blk, 651 src, 1708 payload) … 9.1s  However, if it is argued: “Our ‘moment’ is that dura
+[82/498] ^2-310,^2-311,^2-312  (3 blk, 775 src, 3753 payload) … 18.2s  Furthermore, what is it that acts as an obstacle her
+[83/498] ^2-313,^2-314,^2-315,^2-316,^2-317  (5 blk, 1008 src, 4409 payload) … 10.9s  Furthermore, as for the claim of other schools that 
+[84/498] ^2-318  (1 blk, 287 src, 2321 payload) … 6.8s  O, are all existing things perceived? Even though th
+[85/498] ^2-319  (1 blk, 961 src, 3526 payload) … 10.1s  Well then, in order to establish the cognition of se
+[86/498] ^2-320,^2-321,^2-322  (3 blk, 806 src, 4482 payload) … 8.0s  If things were to arise without [the factor of] aris
+[87/498] ^2-323,^2-324,^2-325,^2-326  (4 blk, 1116 src, 4571 payload) … 19.6s  What are the collections of names and so forth?
+[88/498] ^2-327,^2-328,^2-329,^2-330  (4 blk, 683 src, 2610 payload) … 13.0s  Since these are of the nature of speech, they consis
+[89/498] ^2-331  (1 blk, 1843 src, 3528 payload) … long block, 2 parts … 22.0s  Furthermore, whoever thinks that a name expresses it
+[90/498] ^2-332,^2-333,^2-334,^2-335,^2-336,^2-337,^2-338  (7 blk, 1113 src, 2364 payload) … 17.0s  Furthermore, the Blessed One said:
+[91/498] ^2-339,^2-340,^2-341,^2-342  (4 blk, 1128 src, 3739 payload) … 14.8s  These are indicators of sentient beings (*sattvākhya
+[92/498] ^2-343  (1 blk, 64 src, 3082 payload) … 4.4s  Without causes and conditions,
+[93/498] ^2-344  (1 blk, 54 src, 2853 payload) … 2.5s  As it has been said:
+[94/498] ^2-345,^2-346  (2 blk, 306 src, 2740 payload) … 9.4s  The efficient cause, the co-emergent cause,
+[95/498] ^2-347  (1 blk, 1604 src, 3756 payload) … long block, 2 parts … 19.7s  Regarding that, the efficient cause (*kāraṇahetu*) i
+[96/498] ^2-348  (1 blk, 436 src, 1493 payload) … 5.6s  Others say that all productive causes (*kāraṇahetu*)
+[97/498] ^2-349,^2-350,^2-351,^2-352,^2-353,^2-354  (6 blk, 814 src, 3296 payload) … 6.1s  Those that arise together are mutual effects.
+[98/498] ^2-355  (1 blk, 972 src, 3614 payload) … 10.1s  All factors associated with the mind, the dhyāna vow
+[99/498] ^2-356,^2-357  (2 blk, 723 src, 4555 payload) … 8.5s  Others say there are fourteen: the ten universal men
+[100/498] ^2-358,^2-359  (2 blk, 1047 src, 4269 payload) … 14.4s  First, whatever is a cause by way of being a coexist
+[101/498] ^2-360,^2-361  (2 blk, 1017 src, 2825 payload) … 16.4s  If that is so, then whether [the effect] exists or d
+[102/498] ^2-362,^2-363,^2-364,^2-365  (4 blk, 955 src, 3278 payload) … 12.0s  What is the homogeneous cause (*sabhāga-hetu*)?
+[103/498] ^2-366  (1 blk, 890 src, 3769 payload) … 12.7s  If one asks, "Is everything that is similar a homoge
+[104/498] ^2-367  (1 blk, 1510 src, 5130 payload) … long block, 2 parts … 21.6s  Regarding the statement, "Only the future is not a h
+[105/498] ^2-368,^2-369  (2 blk, 863 src, 2114 payload) … 16.6s  Now, if it is asked: “As for the statement: ‘Except 
+[106/498] ^2-370  (1 blk, 1382 src, 4706 payload) … 24.9s  If that were the case, would it not follow that some
+[107/498] ^2-371,^2-372,^2-373,^2-374,^2-375  (5 blk, 604 src, 1855 payload) … 12.9s  Regarding the statement that “a homogeneous cause (*
+[108/498] ^2-376  (1 blk, 1198 src, 3564 payload) … 18.1s  It is as follows:
+[109/498] ^2-377  (1 blk, 2246 src, 3303 payload) … long block, 2 parts … 35.8s  To provide an illustration, it is said:
+[110/498] ^2-378,^2-379,^2-380  (3 blk, 506 src, 1757 payload) … 12.4s  The associated cause consists of the primary minds a
+[111/498] ^2-381  (1 blk, 814 src, 3271 payload) … 9.7s  “Similar” (*sabhāga*) means non-different. For examp
+[112/498] ^2-382,^2-383,^2-384  (3 blk, 505 src, 3702 payload) … 10.3s  What is the pervasive cause (*sarvatraga-hetu*)?
+[113/498] ^2-385  (1 blk, 1208 src, 3675 payload) … 15.4s  One might ask: Are the afflicted phenomena (*kliṣṭad
+[114/498] ^2-386,^2-387,^2-388  (3 blk, 454 src, 1705 payload) … 6.5s  What is the ripening cause (*vipāka-hetu*)?
+[115/498] ^2-389  (1 blk, 812 src, 3126 payload) … 7.9s  What kind of ripening (*vipāka*) will be actualized 
+[116/498] ^2-390  (1 blk, 921 src, 3873 payload) … 14.6s  Furthermore, what is the meaning of "ripening" (*vip
+[117/498] ^2-391,^2-392  (2 blk, 988 src, 2239 payload) … 14.4s  There is also karma whose maturation results in the 
+[118/498] ^2-393  (1 blk, 476 src, 3869 payload) … 6.7s  It is not the case that the maturation of an action 
+[119/498] ^2-394,^2-395  (2 blk, 479 src, 3483 payload) … 13.7s  Furthermore, what is the determination of the time o
+[120/498] ^2-396  (1 blk, 47 src, 2465 payload) … 1.8s  What are those fruits that belong to those causes?
+[121/498] ^2-397,^2-398,^2-399  (3 blk, 1051 src, 3835 payload) … 20.0s  Conditioned phenomena and disjunction (*visamyoga*) 
+[122/498] ^2-400  (1 blk, 235 src, 3737 payload) … 9.5s  Furthermore, if even the dominant fruit (*adhipatiph
+[123/498] ^2-401  (1 blk, 970 src, 3936 payload) … 19.3s  The Sautrāntikas say: “The Blessed One did not state
+[124/498] ^2-402,^2-403,^2-404  (3 blk, 1111 src, 4934 payload) … 24.9s  Even though most of the sūtras have disappeared, how
+[125/498] ^2-405,^2-406,^2-407  (3 blk, 1092 src, 4371 payload) … 20.9s  Other schools maintain that wisdom possesses the pow
+[126/498] ^2-408  (1 blk, 813 src, 3761 payload) … 10.3s  If non-arising alone were *nirvāṇa*, then how should
+[127/498] ^2-409  (1 blk, 720 src, 3661 payload) … 9.6s  Alternatively, the intended meaning is that past aff
+[128/498] ^2-410,^2-411  (2 blk, 1139 src, 4280 payload) … 18.0s  If the unconditioned (*asaṃskṛta*) were merely non-e
+[129/498] ^2-412,^2-413  (2 blk, 844 src, 3448 payload) … 16.8s  If the unconditioned (*asaṃskṛta*) were merely the a
+[130/498] ^2-414,^2-415,^2-416,^2-417  (4 blk, 1157 src, 4817 payload) … 17.6s  Well then, what is the cause for desiring to attain 
+[131/498] ^2-418,^2-419  (2 blk, 1147 src, 3758 payload) … 16.1s  This example cited is also well-applied: “Just as a 
+[132/498] ^2-420,^2-421,^2-422  (3 blk, 844 src, 4188 payload) … 12.7s  Furthermore, among these results, which result belon
+[133/498] ^2-423,^2-424  (2 blk, 781 src, 4324 payload) … 5.9s  The result of human effort (*puruṣakāra-phala*) belo
+[134/498] ^2-425,^2-426,^2-427  (3 blk, 909 src, 4524 payload) … 9.0s  Furthermore, what is this so-called "fruition of mat
+[135/498] ^2-428,^2-429,^2-430,^2-431,^2-432,^2-433  (6 blk, 740 src, 4391 payload) … 6.5s  A result that accords with its cause is similar to i
+[136/498] ^2-434  (1 blk, 138 src, 1760 payload) … 3.6s  Disjunction is the exhaustion [of defilements] by me
+[137/498] ^2-435,^2-436  (2 blk, 310 src, 2406 payload) … 2.9s  That result which arises through the power of someth
+[138/498] ^2-437,^2-438  (2 blk, 473 src, 3194 payload) … 5.3s  Conditioned phenomena that are not prior
+[139/498] ^2-439,^2-440,^2-441,^2-442,^2-443,^2-444,^2-445  (7 blk, 1134 src, 4406 payload) … 9.2s  Furthermore, among these causes, which cause grasps 
+[140/498] ^2-446,^2-447,^2-448,^2-449,^2-450,^2-451,^2-452,^2-453,^2-454,^2-455  (10 blk, 1022 src, 3332 payload) … 12.0s  The third [alternative] refers to the remaining stat
+[141/498] ^2-456,^2-457,^2-458,^2-459,^2-460,^2-461  (6 blk, 938 src, 3805 payload) … 8.1s  The second is the reverse.
+[142/498] ^2-462,^2-463,^2-464,^2-465,^2-466  (5 blk, 1032 src, 4500 payload) … 7.1s  If one asks, “By how many causes is which phenomenon
+[143/498] ^2-467  (1 blk, 447 src, 3126 payload) … 3.4s  Well then, what are those phenomena that are non-ass
+[144/498] ^2-468  (1 blk, 50 src, 3561 payload) … 1.6s  What are the conditions?
+[145/498] ^2-469  (1 blk, 190 src, 2982 payload) … 3.2s  If one asks where this was taught:
+[146/498] ^2-470  (1 blk, 92 src, 3211 payload) … 2.8s  In that regard, what is called "cause" consists of f
+[147/498] ^2-471,^2-472,^2-473,^2-474  (4 blk, 1002 src, 3423 payload) … 7.0s  Minds and mental factors that have arisen,
+[148/498] ^2-475,^2-476  (2 blk, 1153 src, 4909 payload) … 7.1s  Regarding the mind and mental factors (*citta-caitta
+[149/498] ^2-477,^2-478  (2 blk, 1113 src, 2880 payload) … 6.8s  Why is the future not asserted to be an equal-and-im
+[150/498] ^2-479,^2-480  (2 blk, 646 src, 2535 payload) … 5.5s  The Sautrāntikas say: "If that were the case, the Bl
+[151/498] ^2-481,^2-482,^2-483,^2-484,^2-485  (5 blk, 1099 src, 4794 payload) … 7.6s  Why are the final minds and mental factors of an *ar
+[152/498] ^2-486,^2-487  (2 blk, 429 src, 2599 payload) … 5.3s  If one asks: Are those phenomena that have a mind as
+[153/498] ^2-488,^2-489,^2-490,^2-491,^2-492  (5 blk, 880 src, 3763 payload) … 9.0s  The objects of observation are all phenomena (*dharm
+[154/498] ^2-493,^2-494,^2-495,^2-496  (4 blk, 649 src, 3714 payload) … 5.6s  The "acting cause" (*kāraṇa-hetu*) is explained as t
+[155/498] ^2-497,^2-498,^2-499,^2-500  (4 blk, 1048 src, 3918 payload) … 10.1s  Furthermore, when these conditions perform their fun
+[156/498] ^2-501,^2-502,^2-503,^2-504,^2-505,^2-506,^2-507,^2-508,^2-509,^2-510  (10 blk, 1091 src, 4339 payload) … 10.9s  Furthermore, by how many conditions are which phenom
+[157/498] ^2-511,^2-512,^2-513,^2-514  (4 blk, 1145 src, 3662 payload) … 11.3s  ! marker split failed; retrying 4 blocks singly
+    ^2-511 … 8.9s  All things arise solely from the causes and conditio
+    ^2-512 … 1.4s  Furthermore, it is observed that entities arise sequ
+    ^2-513 … 4.1s  "This shall cease! This shall arise later!"—it is by
+    ^2-514 … 5.8s  However, if [the world] depends upon other causes, t
+[158/498] ^2-515,^2-516,^2-517,^2-518,^2-519  (5 blk, 824 src, 3854 payload) … 6.0s  If it is argued: “Even if the desires of Īśvara are 
+[159/498] ^2-520,^2-521  (2 blk, 710 src, 2853 payload) … 9.8s  Those who conceive of Īśvara as being accompanied by
+[160/498] ^2-522,^2-523,^2-524,^2-525  (4 blk, 911 src, 4290 payload) … 12.8s  ! marker split failed; retrying 4 blocks singly
+    ^2-522 … 4.0s  Furthermore:
+    ^2-523 … 2.3s  The five ways in which [the primary elements] produc
+    ^2-524 … 2.1s  For the sake of production, for the sake of reliance
+    ^2-525 … 7.4s  Furthermore, the *kāraṇahetu* (efficient cause) alon
+[161/498] ^2-526  (1 blk, 624 src, 3668 payload) … 4.0s  The three types of derivative matter are mutual caus
+[162/498] ^2-527  (1 blk, 165 src, 2819 payload) … 3.0s  It has been explained that the mind and mental facto
+[163/498] ^2-528,^2-529,^2-530  (3 blk, 518 src, 3904 payload) … 6.9s  To begin with, in brief, there are twelve types of m
+[164/498] ^2-531  (1 blk, 1016 src, 3606 payload) … 8.2s  Regarding that:
+[165/498] ^2-532,^2-533,^2-534,^2-535  (4 blk, 911 src, 2162 payload) … 14.3s  [The minds of] those in training (*śaikṣa*) and thos
+[166/498] ^2-536,^2-537,^2-538,^2-539,^2-540  (5 blk, 1031 src, 4034 payload) … 7.8s  Seven minds follow immediately after that.
+[167/498] ^2-541,^2-542,^2-543,^2-544,^2-545,^2-546  (6 blk, 1191 src, 3899 payload) … 10.6s  The unobscured arises from three.
+[168/498] ^2-547,^2-548,^2-549  (3 blk, 264 src, 2562 payload) … 3.4s  From that, five [arise]:
+[169/498] ^2-550,^2-551,^2-552,^2-553,^2-554,^2-555,^2-556,^2-557  (8 blk, 1160 src, 3266 payload) … 11.5s  Furthermore, those twelve are also explained as twen
+[170/498] ^2-558  (1 blk, 1744 src, 4586 payload) … long block, 2 parts … 21.1s  Furthermore, if one asks which of these twenty menta
+[171/498] ^2-559  (1 blk, 1663 src, 2720 payload) … long block, 2 parts … 15.7s  Now, the six [minds] belonging to the form realm (*r
+[172/498] ^2-560  (1 blk, 955 src, 2012 payload) … 7.0s  Now, the four [minds] belonging to the formless real
+[173/498] ^2-561  (1 blk, 375 src, 3958 payload) … 6.5s  Immediately following a mind of one in training (*śa
+[174/498] ^2-562  (1 blk, 1128 src, 3422 payload) … 8.0s  Why is it that immediately after a mind arisen from 
+[175/498] ^2-563,^2-564,^2-565,^2-566  (4 blk, 980 src, 2231 payload) … 7.7s  There are three types of mental engagement (*manasik
+[176/498] ^2-567,^2-568,^2-569  (3 blk, 949 src, 4042 payload) … 7.4s  If one enters into certainty (*niyāma*) by relying o
+[177/498] ^2-570  (1 blk, 595 src, 2884 payload) … 5.1s  In the desire realm (*kāmadhātu*), there are three t
+[178/498] ^2-571,^2-572,^2-573,^2-574  (4 blk, 1023 src, 4653 payload) … 11.1s  Regarding those twelve types of mind that have been 
+[179/498] ^2-575,^2-576,^2-577,^2-578,^2-579,^2-580,^2-581,^2-582  (8 blk, 1137 src, 4940 payload) … 11.5s  There are four [types of acquisition] for those in t
+[180/498] ^3-1,^3-2,^3-3,^3-4  (4 blk, 1136 src, 3282 payload) … 9.5s  Now, regarding the presentation of the minds and so 
+[181/498] ^3-5,^3-6,^3-7,^3-8,^3-9,^3-10,^3-11  (7 blk, 1143 src, 4839 payload) … 12.1s  Above this desire realm,
+[182/498] ^3-12,^3-13,^3-14,^3-15,^3-16,^3-17  (6 blk, 960 src, 3974 payload) … 21.9s  Furthermore:
+[183/498] ^3-18,^3-19,^3-20,^3-21  (4 blk, 896 src, 3393 payload) … 12.4s  If that is the case, then because they are powerful,
+[184/498] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (7 blk, 1031 src, 3919 payload) … 14.0s  Furthermore, why are these called the *kāmadhātu* (d
+[185/498] ^3-29,^3-30,^3-31,^3-32,^3-33,^3-34  (6 blk, 539 src, 2782 payload) … 6.5s  ! marker split failed; retrying 6 blocks singly
+    ^3-29 … 5.0s  If you claim that the various phenomena of the world
+    ^3-30 … 2.1s  When he had spoken thus, the noble Śāriputra said:
+    ^3-31 … 2.1s  If the various things of the world were desire,
+    ^3-32 … 3.3s  If [conceptualization] were not desire, then upon se
+    ^3-33 … 1.5s  Thus he spoke.
+    ^3-34 … 2.5s  Furthermore, one might ask: Are all those phenomena 
+[186/498] ^3-35,^3-36,^3-37,^3-38,^3-39  (5 blk, 1165 src, 3208 payload) … 9.3s  If one asks, “What then?”
+[187/498] ^3-40,^3-41,^3-42,^3-43  (4 blk, 1154 src, 3385 payload) … 10.8s  Furthermore, if one asks: "Are the three realms only
+[188/498] ^3-44,^3-45,^3-46  (3 blk, 1179 src, 4567 payload) … 11.2s  Regarding the explanation of the three realms:
+[189/498] ^3-47,^3-48  (2 blk, 1001 src, 3475 payload) … 8.9s  In the sūtras as well, the intermediate state (*anta
+[190/498] ^3-49,^3-50,^3-51  (3 blk, 1150 src, 4907 payload) … 10.4s  If it is asked, “In that case, one must provide an a
+[191/498] ^3-52,^3-53,^3-54,^3-55  (4 blk, 651 src, 4320 payload) … 6.8s  If so, how should one interpret what the Elder Śārip
+[192/498] ^3-56,^3-57,^3-58  (3 blk, 205 src, 2187 payload) … 3.4s  Within these very three realms of the five classes o
+[193/498] ^3-59  (1 blk, 522 src, 2330 payload) … 5.9s  The Sūtra states: “There are also sentient beings wh
+[194/498] ^3-60  (1 blk, 530 src, 3604 payload) … 5.7s  There are also material sentient beings who are dive
+[195/498] ^3-61  (1 blk, 980 src, 3294 payload) … 14.2s  As it is said in the Sūtra: “They think to themselve
+[196/498] ^3-62  (1 blk, 1093 src, 4520 payload) … 13.6s  There are also material sentient beings who are unif
+[197/498] ^3-63  (1 blk, 860 src, 1917 payload) … 12.2s  The Sautrāntikas maintain that, according to the sūt
+[198/498] ^3-64  (1 blk, 413 src, 3534 payload) … 8.5s  There are also sentient beings who are material, hav
+[199/498] ^3-65  (1 blk, 197 src, 2317 payload) … 6.0s  The three formless [realms] are as they appear in th
+[200/498] ^3-66,^3-67  (2 blk, 974 src, 3877 payload) … 15.0s  Why are the remaining [realms] not stations of consc
+[201/498] ^3-68,^3-69,^3-70,^3-71  (4 blk, 426 src, 4212 payload) … 10.7s  Those seven stations of consciousness (*vijñānasthit
+[202/498] ^3-72,^3-73,^3-74,^3-75,^3-76,^3-77  (6 blk, 979 src, 3306 payload) … 15.9s  In another sutra, it is taught that there are “seven
+[203/498] ^3-78,^3-79  (2 blk, 1011 src, 3807 payload) … 14.4s  Now, as for what is stated in the Sūtra:
+[204/498] ^3-80  (1 blk, 494 src, 4020 payload) … 10.1s  Furthermore, are the four [stations of consciousness
+[205/498] ^3-81,^3-82,^3-83  (3 blk, 407 src, 4067 payload) … 12.1s  Regarding the explanation of the three realms, which
+[206/498] ^3-84  (1 blk, 796 src, 3182 payload) … 16.1s  What is the birth-place of those born from eggs (*aṇ
+[207/498] ^3-85,^3-86,^3-87,^3-88,^3-89,^3-90,^3-91  (7 blk, 1104 src, 4322 payload) … 20.8s  Furthermore, in which realms of existence (*gati*) a
+[208/498] ^3-92,^3-93  (2 blk, 1040 src, 2953 payload) … 10.9s  If one asks: Why does a bodhisattva in his final exi
+[209/498] ^3-94,^3-95,^3-96  (3 blk, 477 src, 2695 payload) … 6.9s  From one question, another question arises:
+[210/498] ^3-97,^3-98,^3-99,^3-100  (4 blk, 569 src, 3204 payload) … 10.5s  What is this so-called “intermediate state” (*antarā
+[211/498] ^3-101  (1 blk, 168 src, 2198 payload) … 3.0s  Other schools assert: "The existence of birth arises
+[212/498] ^3-102,^3-103,^3-104,^3-105,^3-106  (5 blk, 625 src, 3127 payload) … 5.3s  Because it is analogous to the continuity of a seed,
+[213/498] ^3-107  (1 blk, 601 src, 2735 payload) … 8.2s  For the time being, if you ask how it is not establi
+[214/498] ^3-108  (1 blk, 777 src, 4039 payload) … 11.1s  Alternatively:
+[215/498] ^3-109  (1 blk, 557 src, 3681 payload) … 11.5s  As for the reflected image:
+[216/498] ^3-110,^3-111,^3-112,^3-113,^3-114,^3-115  (6 blk, 900 src, 3641 payload) … 20.5s  It exists because it was spoken in a *mgur* (song).
+[217/498] ^3-116,^3-117  (2 blk, 1113 src, 4167 payload) … 20.2s  Well then, it is from what was previously stated:
+[218/498] ^3-118,^3-119,^3-120,^3-121,^3-122,^3-123  (6 blk, 1141 src, 3765 payload) … 22.9s  Others say: Whoever abandons the afflictions (*kleśa
+[219/498] ^3-124,^3-125  (2 blk, 925 src, 3384 payload) … 24.2s  If it is argued that they do not even recite those s
+[220/498] ^3-126,^3-127,^3-128,^3-129,^3-130,^3-131  (6 blk, 1044 src, 4692 payload) … 21.3s  However, if one examines the literal meaning, it wou
+[221/498] ^3-132,^3-133,^3-134,^3-135,^3-136  (5 blk, 1120 src, 3831 payload) … 18.9s  Furthermore, what kind of physical form (*saṃsthāna*
+[222/498] ^3-137,^3-138,^3-139,^3-140,^3-141,^3-142  (6 blk, 1125 src, 4409 payload) … 15.1s  If one asks: “How is it that the Bodhisattva’s mothe
+[223/498] ^3-143,^3-144,^3-145,^3-146  (4 blk, 846 src, 3513 payload) … 10.9s  The intermediate state (*antarābhava*) of those who 
+[224/498] ^3-147,^3-148,^3-149,^3-150,^3-151  (5 blk, 926 src, 3734 payload) … 15.6s  Furthermore, that intermediate state (*antarābhava*)
+[225/498] ^3-152,^3-153,^3-154  (3 blk, 611 src, 3203 payload) … 10.0s  Thus, it is said that when a glowing iron ball is sp
+[226/498] ^3-155,^3-156  (2 blk, 1110 src, 4061 payload) … 6.8s  For how long does it remain?
+[227/498] ^3-157,^3-158,^3-159,^3-160,^3-161  (5 blk, 1183 src, 4485 payload) … 7.5s  The Venerable Vasumitra says: “It remains for seven 
+[228/498] ^3-162,^3-163,^3-164,^3-165,^3-166,^3-167,^3-168  (7 blk, 901 src, 4559 payload) … 19.5s  Furthermore, that intermediate state (*antarābhava*)
+[229/498] ^3-169,^3-170  (2 blk, 917 src, 2953 payload) … 8.8s  If it is a female, she leans toward the left side of
+[230/498] ^3-171,^3-172,^3-173  (3 blk, 1129 src, 4738 payload) … 9.7s  Others say that [the intermediate state] consists of
+[231/498] ^3-174,^3-175,^3-176  (3 blk, 261 src, 2291 payload) … 2.1s  ! marker split failed; retrying 3 blocks singly
+    ^3-174 … 4.6s  For those in the hells, it is headfirst.
+    ^3-175 … 2.1s  "One will fall into the hells alone," so it is said 
+    ^3-176 … 1.7s  Because the mind has become inverted,
+[232/498] ^3-177,^3-178,^3-179,^3-180  (4 blk, 1009 src, 3036 payload) … 6.5s  ! marker split failed; retrying 4 blocks singly
+    ^3-177 … 4.8s  Thus it was said:
+    ^3-178 … 3.7s  For the others, the phrase “also dwelling with clear
+    ^3-179 … 3.6s  Those born from eggs are always [so].
+    ^3-180 … 6.5s  Alternatively, it is designated by the name of what 
+[233/498] ^3-181,^3-182  (2 blk, 1012 src, 4326 payload) … 12.5s  ! marker split failed; retrying 2 blocks singly
+    ^3-181 … 8.6s  Furthermore, in what way does one enter the mother’s
+    ^3-182 … 1.5s  There are three ways of entering the womb:
+[234/498] ^3-183,^3-184,^3-185  (3 blk, 722 src, 2202 payload) … 7.3s  The universal monarch (*cakravartin*),
+[235/498] ^3-186,^3-187  (2 blk, 781 src, 4039 payload) … 11.0s  Now, here the outsiders, having adopted the doctrine
+[236/498] ^3-188  (1 blk, 624 src, 3713 payload) … 9.7s  If that is so, one might ask: "In that case, does th
+[237/498] ^3-189,^3-190,^3-191,^3-192,^3-193,^3-194,^3-195  (7 blk, 1100 src, 4286 payload) … 9.0s  Just as it was projected, the continuum proceeds gra
+[238/498] ^3-196,^3-197  (2 blk, 1172 src, 4064 payload) … 8.7s  Then, a woman skilled in this matter, or a pediatric
+[239/498] ^3-198  (1 blk, 692 src, 2967 payload) … 16.5s  The wheel of existence is beginningless. In that reg
+[240/498] ^3-199  (1 blk, 63 src, 2888 payload) … 6.2s  Thus, whatever has been taught regarding the third s
+[241/498] ^3-200,^3-201,^3-202,^3-203,^3-204  (5 blk, 1092 src, 4356 payload) … 14.6s  This is the twelvefold limb
+[242/498] ^3-205,^3-206,^3-207,^3-208,^3-209,^3-210,^3-211  (7 blk, 1153 src, 4314 payload) … 7.4s  When dependent origination is described in two ways—
+[243/498] ^3-212,^3-213,^3-214,^3-215,^3-216,^3-217,^3-217x1,^3-218  (8 blk, 909 src, 3246 payload) … 6.9s  That [stage] lasts until the convergence of the thre
+[244/498] ^3-219  (1 blk, 510 src, 2243 payload) … 5.4s  When one runs about in order to obtain those objects
+[245/498] ^3-220  (1 blk, 117 src, 2828 payload) … 1.4s  That dependent origination is described in four ways
+[246/498] ^3-221  (1 blk, 657 src, 3527 payload) … 10.6s  What is the instantaneous [dependent origination]?
+[247/498] ^3-222  (1 blk, 278 src, 3370 payload) … 2.7s  Furthermore, it is said:
+[248/498] ^3-223,^3-224,^3-225  (3 blk, 884 src, 4578 payload) … 11.6s  The "situational" (*āvasthika*) [dependent originati
+[249/498] ^3-226,^3-227,^3-228  (3 blk, 1097 src, 4536 payload) … 9.6s  Furthermore, why does the *sūtra* teach [dependent o
+[250/498] ^3-229  (1 blk, 140 src, 3697 payload) … 2.3s  Others say that craving (*tṛṣṇā*), grasping (*upādān
+[251/498] ^3-230  (1 blk, 228 src, 1715 payload) … 6.7s  Furthermore, those twelve links of dependent origina
+[252/498] ^3-231  (1 blk, 75 src, 2139 payload) … 1.8s  There are two [links] that are karma.
+[253/498] ^3-232,^3-233  (2 blk, 816 src, 3362 payload) … 12.6s  The Seven Bases.
+[254/498] ^3-234,^3-235,^3-236  (3 blk, 410 src, 4018 payload) … 4.6s  If dependent origination consists of only twelve lin
+[255/498] ^3-237,^3-238,^3-239  (3 blk, 936 src, 3376 payload) … 10.2s  "From that, the basis and the afflictions arise; thi
+[256/498] ^3-240  (1 blk, 581 src, 4080 payload) … 4.3s  It is said: "Improper mental engagement (*ayoniśoman
+[257/498] ^3-241  (1 blk, 737 src, 3777 payload) … 8.7s  Others say that in another sutra, the cause of ignor
+[258/498] ^3-242,^3-243,^3-244,^3-245  (4 blk, 979 src, 4091 payload) … 9.1s  If it is argued, “Since that was taught elsewhere, i
+[259/498] ^3-246,^3-247,^3-248  (3 blk, 843 src, 3445 payload) … 9.9s  The Blessed One said, “Monks, I shall teach you depe
+[260/498] ^3-249,^3-250,^3-251,^3-252  (4 blk, 819 src, 4509 payload) … 5.3s  ! marker split failed; retrying 4 blocks singly
+    ^3-249 … 5.4s  This is what is meant:
+    ^3-250 … 3.9s  The Elder Saṃpannacintin said:
+    ^3-251 … 2.3s  The third consists of other phenomena, namely those 
+    ^3-252 … 1.8s  The fourth is said to be the unconditioned phenomena
+[261/498] ^3-253  (1 blk, 629 src, 2728 payload) … 6.3s  Here, the Sautrāntikas raise an objection: “Is this 
+[262/498] ^3-254,^3-255  (2 blk, 1185 src, 4564 payload) … 11.1s  For example, in the *Hastipadopama-sūtra* (The Simil
+[263/498] ^3-256,^3-257,^3-258  (3 blk, 923 src, 3334 payload) … 8.9s  Regarding that which was explained in terms of the f
+[264/498] ^3-259  (1 blk, 521 src, 4016 payload) … 8.4s  If, however, the intended meaning is that there exis
+[265/498] ^3-260,^3-261,^3-262,^3-263  (4 blk, 837 src, 3339 payload) … 6.4s  Furthermore, what is the meaning of the term *pratīt
+[266/498] ^3-264,^3-265,^3-266,^3-267,^3-268  (5 blk, 1083 src, 3589 payload) … 8.5s  This is not a fault.
+[267/498] ^3-269,^3-270  (2 blk, 599 src, 2777 payload) … 13.9s  This [simultaneity] also exists in the case of the g
+[268/498] ^3-271,^3-272,^3-273,^3-274,^3-275  (5 blk, 988 src, 4296 payload) … 12.1s  Furthermore, for what reason did the Blessed One spe
+[269/498] ^3-276,^3-277,^3-278  (3 blk, 1035 src, 4079 payload) … 5.6s  If that is so, then what is it? [Some might argue:] 
+[270/498] ^3-279  (1 blk, 540 src, 3207 payload) … 4.7s  In that case, one might think that an effect arises 
+[271/498] ^3-280,^3-281,^3-282,^3-283  (4 blk, 1114 src, 4782 payload) … 7.8s  Furthermore, how is it that from “conditioned by ign
+[272/498] ^3-284,^3-285,^3-286,^3-287,^3-288,^3-289,^3-290,^3-291,^3-292  (9 blk, 997 src, 3281 payload) … 11.6s  Following that, when there is contact with an object
+[273/498] ^3-293,^3-294,^3-295,^3-296,^3-297,^3-298  (6 blk, 1139 src, 3598 payload) … 12.3s  Others say that it is the view of a self (*ātma-dṛṣṭ
+[274/498] ^3-299  (1 blk, 63 src, 2160 payload) … 2.1s  The system of the Vaibhāṣikas is exactly as previous
+[275/498] ^3-300,^3-301,^3-302,^3-303,^3-304,^3-305,^3-306  (7 blk, 1011 src, 3184 payload) … 9.9s  Furthermore, what is the meaning of “ignorance” (*av
+[276/498] ^3-307,^3-308,^3-309  (3 blk, 894 src, 3109 payload) … 10.8s  Well then, just as, for example, a bad wife is calle
+[277/498] ^3-310,^3-311,^3-312,^3-313  (4 blk, 1118 src, 4648 payload) … 8.6s  Furthermore, why is it that if defiled wisdom (*kliṣ
+[278/498] ^3-314,^3-315  (2 blk, 1156 src, 4223 payload) … 11.3s  If ignorance (*avidyā*) is a distinct phenomenon, wh
+[279/498] ^3-316,^3-317,^3-318,^3-319,^3-320  (5 blk, 580 src, 3989 payload) … 5.9s  Furthermore, what is the meaning of this term “name-
+[280/498] ^3-321,^3-322,^3-323  (3 blk, 778 src, 3335 payload) … 13.8s  Now, contact (*sparśa*) shall be explained. It range
+[281/498] ^3-324  (1 blk, 965 src, 4099 payload) … 10.0s  Some say that *sparśa* (contact) is exclusively anot
+[282/498] ^3-325,^3-326,^3-327,^3-328,^3-329,^3-330  (6 blk, 866 src, 4646 payload) … 9.6s  Some say: Not all eyes and forms are the causes of a
+[283/498] ^3-331,^3-332  (2 blk, 799 src, 2922 payload) … 7.1s  The sixth, the contact of the mental faculty (*manas
+[284/498] ^3-333,^3-334,^3-335  (3 blk, 976 src, 4546 payload) … 9.3s  Furthermore, those same six contacts are categorized
+[285/498] ^3-336,^3-337  (2 blk, 363 src, 2775 payload) … 7.8s  ! marker split failed; retrying 2 blocks singly
+    ^3-336 … 6.3s  Alternatively, it is called "that which is to be exp
+    ^3-337 … 5.5s  Contact has been explained.
+[286/498] ^3-338,^3-339,^3-340  (3 blk, 1016 src, 4048 payload) … 7.4s  Feeling (*vedanā*) shall now be explained.
+[287/498] ^3-341,^3-342  (2 blk, 742 src, 4030 payload) … 6.3s  If that were the case, it would follow that they are
+[288/498] ^3-343  (1 blk, 474 src, 3460 payload) … 4.4s  It is not the case that cause and effect are not est
+[289/498] ^3-344  (1 blk, 1255 src, 4368 payload) … 9.3s  Others say that feeling arises after contact. They c
+[290/498] ^3-345,^3-346  (2 blk, 760 src, 2011 payload) … 7.4s  ! marker split failed; retrying 2 blocks singly
+    ^3-345 … 6.2s  Alternatively, the statement that [these factors] ex
+    ^3-346 … 8.1s  Others say that these occur according to their respe
+[291/498] ^3-347,^3-348  (2 blk, 765 src, 4176 payload) … 8.8s  If it is argued that feeling arises after contact, t
+[292/498] ^3-349  (1 blk, 778 src, 4318 payload) … 8.1s  First, let us investigate the meaning of "mingled" (
+[293/498] ^3-350,^3-351,^3-352,^3-353  (4 blk, 1095 src, 4375 payload) … 9.4s  From those mental explorations (*manopavicāra*),
+[294/498] ^3-354  (1 blk, 386 src, 2172 payload) … 7.6s  Why are bodily sensations not considered mental expl
+[295/498] ^3-355  (1 blk, 1117 src, 3901 payload) … 14.9s  If these were exclusively of the mental level (*mano
+[296/498] ^3-356  (1 blk, 637 src, 1694 payload) … 10.2s  Furthermore, among these mental explorations (*manop
+[297/498] ^3-357,^3-358  (2 blk, 980 src, 3995 payload) …     ! HTTP 530 (attempt 1/6); retrying in 2s
+    ! HTTP 530 (attempt 2/6); retrying in 4s
+16.0s  That which is associated with the form realm (*rūpad
+[298/498] ^3-359  (1 blk, 800 src, 2972 payload) … 8.9s  Now, the possession of the formless [attainments] wi
+[299/498] ^3-360  (1 blk, 980 src, 4222 payload) … 7.8s  Regarding those mental explorations (*manopavicāra*)
+[300/498] ^3-361  (1 blk, 917 src, 1974 payload) … 7.5s  Others say: "While this definition of the mental exp
+[301/498] ^3-362  (1 blk, 377 src, 3645 payload) … 8.1s  Furthermore, those very states, such as mental ease 
+[302/498] ^3-363  (1 blk, 477 src, 2533 payload) … 8.4s  The remaining members will not be discussed further.
+[303/498] ^3-364  (1 blk, 95 src, 3618 payload) … 3.7s  Previously, it was taught that dependent origination
+[304/498] ^3-365,^3-366  (2 blk, 953 src, 3956 payload) … 7.1s  In this context, the afflictions (*kleśa*) are like 
+[305/498] ^3-367,^3-368  (2 blk, 476 src, 4111 payload) … 5.3s  Karma is like a grain with its husk,
+[306/498] ^3-369  (1 blk, 306 src, 2615 payload) … 2.6s  The basis is like prepared food and drink.
+[307/498] ^3-370,^3-371,^3-372  (3 blk, 945 src, 4209 payload) … 12.3s  Furthermore, when the continuum of life arises in th
+[308/498] ^3-373  (1 blk, 393 src, 4037 payload) … 4.6s  Furthermore, among these states of existence (*bhava
+[309/498] ^3-374  (1 blk, 231 src, 2381 payload) … 2.3s  Furthermore, if one asks how sentient beings abide:
+[310/498] ^3-375,^3-376,^3-377,^3-378  (4 blk, 1117 src, 4036 payload) … 8.8s  What, then, are the foods?
+[311/498] ^3-379  (1 blk, 472 src, 3555 payload) … 4.0s  That which is called "food" is that which benefits t
+[312/498] ^3-380,^3-381  (2 blk, 556 src, 3317 payload) … 6.3s  Contact, volition, and consciousness—
+[313/498] ^3-382,^3-383,^3-384,^3-385,^3-386  (5 blk, 1010 src, 3783 payload) … 9.9s  ! marker split failed; retrying 5 blocks singly
+    ^3-382 … 5.2s  If, for a time, it is understood that "those who hav
+    ^3-383 … 1.8s  Mind-born, seeking existence,
+    ^3-384 … 6.4s  It is accomplished.
+    ^3-385 … 5.3s  Likewise, it is stated in the sūtras:
+    ^3-386 … 1.3s  Alternatively, "those who have come forth" refers to
+[314/498] ^3-387,^3-388  (2 blk, 819 src, 4428 payload) … 6.5s  Furthermore, how many kinds of sustenance (*āhāra*) 
+[315/498] ^3-389  (1 blk, 570 src, 3980 payload) … 4.9s  Furthermore, according to the *Gati-paryāya*, large 
+[316/498] ^3-390,^3-391,^3-392,^3-393,^3-394,^3-395,^3-396  (7 blk, 1068 src, 4905 payload) … 8.5s  Furthermore, why are there only four types of susten
+[317/498] ^3-397,^3-398,^3-399  (3 blk, 783 src, 3138 payload) … 8.4s  The second alternative consists of the other three t
+[318/498] ^3-400  (1 blk, 574 src, 3854 payload) … 4.7s  If that which causes harm were also considered food,
+[319/498] ^3-401,^3-402  (2 blk, 820 src, 4321 payload) … 5.8s  The Blessed One said:
+[320/498] ^3-403  (1 blk, 824 src, 3822 payload) … 9.0s  Even the name of this [person] does not accord with 
+[321/498] ^3-404,^3-405,^3-406,^3-407  (4 blk, 801 src, 4266 payload) … 6.8s  Now, this shall be explained: the state of mind in w
+[322/498] ^3-408,^3-409  (2 blk, 966 src, 4162 payload) … 10.3s  Regarding that mental consciousness (*manovijñāna*) 
+[323/498] ^3-410,^3-411,^3-412,^3-413,^3-414,^3-415,^3-416  (7 blk, 815 src, 4630 payload) … 11.8s  Furthermore, at the time of death, in which part of 
+[324/498] ^3-417,^3-418,^3-419  (3 blk, 707 src, 3172 payload) … 7.9s  Living beings afflicted by the sensation of the vita
+[325/498] ^3-420  (1 blk, 577 src, 3556 payload) … 5.8s  Among the gods, although there is no severing of the
+[326/498] ^3-421  (1 blk, 203 src, 3594 payload) … 2.3s  As this world of sentient beings is thus born, abide
+[327/498] ^3-422  (1 blk, 726 src, 4031 payload) … 6.8s  In this regard, the Noble Ones (*ārya*) and those wh
+[328/498] ^3-423  (1 blk, 172 src, 3371 payload) … 6.1s  What is wrongness? It refers to the hells, animals, 
+[329/498] ^3-424  (1 blk, 174 src, 1721 payload) … 2.6s  It is established that those other than the definite
+[330/498] ^3-425  (1 blk, 38 src, 2068 payload) … 1.2s  Now, the vessel-like world (bhājanaloka) shall be ex
+[331/498] ^3-426,^3-427  (2 blk, 445 src, 2842 payload) … 4.6s  Regarding that, as for the receptacle world,
+[332/498] ^3-428,^3-429,^3-430,^3-431,^3-432,^3-433,^3-434  (7 blk, 1189 src, 3756 payload) … 9.9s  Above that,
+[333/498] ^3-435,^3-436,^3-437,^3-438,^3-439  (5 blk, 1070 src, 4033 payload) … 15.8s  That which is the mandala of the golden foundation r
+[334/498] ^3-440,^3-441  (2 blk, 1157 src, 4608 payload) … 19.4s  Furthermore, if one asks how those [mountains] arise
+[335/498] ^3-442  (1 blk, 481 src, 2073 payload) … 5.3s  Thus, Mount Meru is one hundred and sixty thousand *
+[336/498] ^3-443,^3-444,^3-445,^3-446  (4 blk, 1002 src, 4060 payload) … 17.2s  Between them are the seven seas of enjoyment (*līlā-
+[337/498] ^3-447  (1 blk, 203 src, 3159 payload) … 7.8s  The remainder is the great outer ocean.
+[338/498] ^3-448,^3-449  (2 blk, 539 src, 3882 payload) … 7.1s  Regarding that, the four sides of Mount Meru are the
+[339/498] ^3-450  (1 blk, 314 src, 3292 payload) … 11.0s  Pūrvavideha in the east is shaped like a half-moon.
+[340/498] ^3-451,^3-452  (2 blk, 293 src, 3761 payload) … 7.3s  The continent of Godānīya is circular;
+[341/498] ^3-453  (1 blk, 363 src, 3110 payload) … 4.4s  "Kuru is eight [thousand] and equal in its four side
+[342/498] ^3-454,^3-455,^3-456,^3-457  (4 blk, 544 src, 3577 payload) … 8.9s  Furthermore, what are those intermediate islands tha
+[343/498] ^3-458,^3-459,^3-460,^3-461,^3-462,^3-463  (6 blk, 816 src, 3190 payload) … 7.6s  To the north of here, beyond nine black mountains,
+[344/498] ^3-464  (1 blk, 46 src, 2588 payload) … 1.2s  Where are the hells located?
+[345/498] ^3-465,^3-466,^3-467,^3-468,^3-469,^3-470  (6 blk, 640 src, 3331 payload) … 8.7s  Twenty thousand [yojanas] below this,
+[346/498] ^3-471,^3-472  (2 blk, 243 src, 2720 payload) … 6.3s  Above that are the seven hells.
+[347/498] ^3-473,^3-474,^3-475,^3-476,^3-477,^3-478,^3-479  (7 blk, 537 src, 3030 payload) … 4.1s  Furthermore, regarding those:
+[348/498] ^3-480  (1 blk, 1549 src, 3178 payload) … long block, 2 parts … 11.1s  At each of their gates, there are four additional [h
+[349/498] ^3-481,^3-482,^3-483,^3-484,^3-485,^3-486,^3-487  (7 blk, 1068 src, 2319 payload) … 8.0s  Others say: “Because these beings are submerged bene
+[350/498] ^3-488,^3-489  (2 blk, 699 src, 3528 payload) … 6.7s  Furthermore, there are the eight cold hells, such as
+[351/498] ^3-490  (1 blk, 293 src, 3581 payload) … 5.9s  The ephemeral hells (*prādeśika-naraka*) are manifes
+[352/498] ^3-491  (1 blk, 466 src, 3418 payload) … 6.5s  Animals are those whose domains are the land, the wa
+[353/498] ^3-492,^3-493,^3-494,^3-495  (4 blk, 1167 src, 4269 payload) … 8.6s  Furthermore, if one asks upon what these—the sun and
+[354/498] ^3-496,^3-497,^3-498,^3-499,^3-500,^3-501,^3-502,^3-503,^3-504  (9 blk, 1164 src, 2987 payload) … 13.1s  When it is midnight in the northern continent of Utt
+[355/498] ^3-505  (1 blk, 320 src, 1945 payload) … 5.5s  It is said that when the celestial palace of the moo
+[356/498] ^3-506,^3-507,^3-508,^3-509,^3-510  (5 blk, 760 src, 3116 payload) … 8.3s  Furthermore, what kinds of sentient beings dwell in 
+[357/498] ^3-511  (1 blk, 533 src, 2450 payload) … 5.9s  On the first tier dwell the yakṣas known as the Karo
+[358/498] ^3-512,^3-513,^3-514,^3-515,^3-516  (5 blk, 668 src, 3881 payload) … 7.5s  The Thirty-three [gods] dwell upon the summit of Mer
+[359/498] ^3-517,^3-518,^3-519,^3-520  (4 blk, 1059 src, 3411 payload) … 8.1s  In the center of the base of Mount Sumeru is the roy
+[360/498] ^3-521,^3-522,^3-523  (3 blk, 241 src, 2492 payload) … 2.9s  At a distance of twenty *yojana*s in each of the fou
+[361/498] ^3-524,^3-525,^3-526  (3 blk, 1143 src, 3185 payload) … 11.6s  There is a tree called the *Pārijātaka*, a place of 
+[362/498] ^3-527,^3-528,^3-529  (3 blk, 450 src, 2276 payload) … 4.6s  ! marker split failed; retrying 3 blocks singly
+    ^3-527 … 1.7s  If one asks how that which was thus spoken is to be 
+    ^3-528 … 1.3s  The Mahīśāsaka schools recite: "In the direction of 
+    ^3-529 … 5.1s  In the southwestern direction, there is the divine a
+[363/498] ^3-530  (1 blk, 338 src, 2702 payload) … 4.7s  Above that are the celestial palaces of the gods.
+[364/498] ^3-531,^3-532,^3-533,^3-534,^3-535,^3-536,^3-537,^3-538,^3-539,^3-540  (10 blk, 1172 src, 4343 payload) … 8.9s  There are six classes of those who enjoy sensual ple
+[365/498] ^3-541  (1 blk, 156 src, 1831 payload) … 1.9s  Those with form
+[366/498] ^3-542,^3-543,^3-544,^3-545  (4 blk, 809 src, 3016 payload) … 6.6s  Regarding that, the three ways in which desire arise
+[367/498] ^3-546,^3-547,^3-548  (3 blk, 496 src, 3883 payload) … 6.8s  The Form Realm (*rūpadhātu*).
+[368/498] ^3-549,^3-550,^3-551,^3-552  (4 blk, 1156 src, 3837 payload) … 10.9s  Regarding those twenty-two abodes of the gods that h
+[369/498] ^3-553,^3-554,^3-555,^3-556,^3-557,^3-558,^3-559,^3-560  (8 blk, 1031 src, 4673 payload) … 12.8s  Except by means of miraculous power or by relying on
+[370/498] ^3-561  (1 blk, 82 src, 1997 payload) … 3.7s  Furthermore, what is this small chiliocosm? What are
+[371/498] ^3-562,^3-563  (2 blk, 394 src, 2295 payload) … 7.2s  The four continents, the sun and moon,
+[372/498] ^3-564,^3-565  (2 blk, 157 src, 2814 payload) … 4.3s  ! marker split failed; retrying 2 blocks singly
+    ^3-564 … 1.1s  A thousand of those is a second-order intermediate w
+    ^3-565 … 3.5s  A thousand of those small thousandfold world systems
+[373/498] ^3-566,^3-567  (2 blk, 263 src, 2762 payload) … 3.2s  A thousand of those is a trichiliocosm.
+[374/498] ^3-568,^3-569,^3-570,^3-571,^3-572,^3-573,^3-573x1,^3-574,^3-575,^3-576  (10 blk, 1084 src, 3320 payload) … 11.8s  Furthermore, just as there are specific differences 
+[375/498] ^3-577,^3-578,^3-579  (3 blk, 661 src, 3379 payload) … 6.3s  Above that, each [level] increases by half [a *yojan
+[376/498] ^3-580,^3-581  (2 blk, 631 src, 3620 payload) … 5.2s  If one asks, "Is there likewise a distinction in the
+[377/498] ^3-582  (1 blk, 141 src, 2853 payload) … 2.3s  The [lifespan] of the gods shall now be explained. S
+[378/498] ^3-583,^3-584,^3-585  (3 blk, 1108 src, 4507 payload) … 9.5s  Among the gods of the desire realm (*kāmadhātu*),
+[379/498] ^3-586  (1 blk, 320 src, 2284 payload) … 5.2s  For those with form, there is no day or night; their
+[380/498] ^3-587,^3-588,^3-589,^3-590,^3-591,^3-592,^3-593  (7 blk, 1118 src, 4184 payload) … 9.3s  In the formless realms, the kalpas
+[381/498] ^3-594,^3-595,^3-596,^3-597,^3-598,^3-599  (6 blk, 1114 src, 3918 payload) … 15.6s  Now, the miserable destinies will be described. Rega
+[382/498] ^3-600,^3-601,^3-602,^3-603  (4 blk, 595 src, 3917 payload) … 6.5s  For animals, there is no fixed [lifespan].
+[383/498] ^3-604  (1 blk, 615 src, 2665 payload) … 3.5s  "The lifespans of the others increase twentyfold."
+[384/498] ^3-605  (1 blk, 569 src, 3541 payload) … 6.3s  Thus, do those venerable sentient beings die prematu
+[385/498] ^3-606  (1 blk, 242 src, 2723 payload) … 5.5s  Having explained the abodes by means of the measure 
+[386/498] ^3-607,^3-608  (2 blk, 445 src, 3842 payload) … 4.5s  The limits of form, name, and time are the atom, the
+[387/498] ^3-609,^3-610,^3-611,^3-612,^3-613,^3-614,^3-615,^3-616  (8 blk, 1072 src, 4273 payload) … 10.7s  In that regard, the subtle particle (*paramāṇu*),
+[388/498] ^3-617,^3-618,^3-619,^3-620,^3-621,^3-622  (6 blk, 821 src, 2999 payload) … 7.3s  Now, the measurement of the year shall be explained.
+[389/498] ^3-623,^3-624  (2 blk, 152 src, 2046 payload) … 3.4s  Now, the eons (kalpa) will be explained.
+[390/498] ^3-625,^3-626  (2 blk, 239 src, 2120 payload) … 17.7s  The eon of destruction lasts
+[391/498] ^3-627  (1 blk, 2537 src, 4611 payload) … long block, 3 parts … 25.3s  There comes a time when sentient beings pass away fr
+[392/498] ^3-628  (1 blk, 657 src, 1714 payload) … 6.4s  Following that, once the karma of sentient beings th
+[393/498] ^3-629,^3-630  (2 blk, 920 src, 3899 payload) … 6.8s  The initial wind of formation extends as far as the 
+[394/498] ^3-631  (1 blk, 699 src, 3926 payload) … 5.1s  Then, a certain sentient being, having passed away f
+[395/498] ^3-632,^3-633,^3-634,^3-635,^3-636  (5 blk, 1128 src, 3959 payload) … 6.6s  From an immeasurable intermediate aeon (*antarakalpa
+[396/498] ^3-637,^3-638,^3-639,^3-640  (4 blk, 535 src, 3950 payload) … 4.6s  In this manner, according to the system of intermedi
+[397/498] ^3-641  (1 blk, 173 src, 2503 payload) … 5.1s  Those four sets of twenty intermediate eons (antarak
+[398/498] ^3-642  (1 blk, 294 src, 2941 payload) … 4.8s  Regarding the statement that buddhahood is attained 
+[399/498] ^3-643  (1 blk, 2307 src, 5580 payload) … long block, 2 parts … 42.0s  If one asks, "What then?"
+[400/498] ^3-644  (1 blk, 120 src, 1177 payload) … 2.6s  Then, counting once again in reverse:
+[401/498] ^3-645  (1 blk, 1561 src, 2962 payload) … long block, 2 parts … 17.0s  One might ask: "In that case, do those bodhisattvas 
+[402/498] ^3-646  (1 blk, 318 src, 1375 payload) … 5.8s  Here it is said:
+[403/498] ^3-647  (1 blk, 1016 src, 2919 payload) … 10.3s  Furthermore, do the Buddha-Bhagavāns appear during t
+[404/498] ^3-648  (1 blk, 204 src, 1261 payload) … 3.0s  Furthermore, at what time do the *pratyekabuddhas* a
+[405/498] ^3-649,^3-650  (2 blk, 622 src, 2493 payload) … 8.5s  In that regard, those who practice in groups are cal
+[406/498] ^3-651,^3-652  (2 blk, 979 src, 4442 payload) … 6.7s  Those who are like the rhinoceros are those who dwel
+[407/498] ^3-653,^3-654,^3-655,^3-656  (4 blk, 654 src, 4416 payload) … 6.7s  When do the universal monarchs (*cakravartin*) appea
+[408/498] ^3-657,^3-658  (2 blk, 1060 src, 3992 payload) … 8.9s  He who possesses an iron wheel is the sovereign of a
+[409/498] ^3-659,^3-660  (2 blk, 1130 src, 3251 payload) … 9.6s  Here, this should be examined: Is the "world" (*loka
+[410/498] ^3-661,^3-662  (2 blk, 1066 src, 4869 payload) … 6.8s  Now, as for that which the Blessed One said in the *
+[411/498] ^3-663,^3-664  (2 blk, 699 src, 3807 payload) … 5.1s  ! marker split failed; retrying 2 blocks singly
+    ^3-663 … 3.8s  Regarding this, one should investigate whether the s
+    ^3-664 … 3.4s  However, if you can tolerate it, then since the appe
+[412/498] ^3-665  (1 blk, 554 src, 3353 payload) … 3.6s  However, why is it that two Tathāgatas do not appear
+[413/498] ^3-666  (1 blk, 960 src, 4030 payload) … 13.0s  Furthermore, when those universal monarchs (*cakrava
+[414/498] ^3-667,^3-668,^3-669,^3-670,^3-671  (5 blk, 903 src, 4587 payload) … 6.6s  From the Sūtra:
+[415/498] ^3-672,^3-673,^3-674,^3-675  (4 blk, 714 src, 2621 payload) … 8.7s  Furthermore, if one asks: “Did the humans of the fir
+[416/498] ^3-676  (1 blk, 930 src, 3668 payload) … 8.3s  Then other sentient beings also began to act in the 
+[417/498] ^3-677,^3-678,^3-679,^3-680  (4 blk, 1130 src, 4712 payload) … 8.1s  Furthermore, those *śāli* rice grains were gathered 
+[418/498] ^3-681  (1 blk, 210 src, 3371 payload) … 1.8s  Thus, as the paths of action increase in this way, t
+[419/498] ^3-682,^3-683,^3-684,^3-685  (4 blk, 709 src, 2990 payload) … 5.5s  When the human lifespan is ten years, the intermedia
+[420/498] ^3-686  (1 blk, 198 src, 2891 payload) … 2.4s  Furthermore, when the intermediate kalpa reaches its
+[421/498] ^3-687  (1 blk, 1252 src, 4267 payload) … 12.5s  Furthermore, for those with a lifespan of ten years,
+[422/498] ^3-688,^3-689,^3-690  (3 blk, 454 src, 1705 payload) … 3.9s  Furthermore, for how long do the killing of those se
+[423/498] ^3-691,^3-692,^3-693,^3-694,^3-695  (5 blk, 928 src, 3369 payload) … 6.5s  Regarding what was stated—that the same should be ap
+[424/498] ^3-696,^3-697  (2 blk, 690 src, 4005 payload) … 6.1s  If one asks, “Then how is it?”
+[425/498] ^3-698,^3-699  (2 blk, 953 src, 4639 payload) … 6.2s  ! marker split failed; retrying 2 blocks singly
+    ^3-698 … 5.4s  This is not logical. If you ask what is illogical ab
+    ^3-699 … 7.1s  Alternatively, it would never be perceived at all, b
+[426/498] ^3-700  (1 blk, 402 src, 4020 payload) … 3.1s  Furthermore, because the color and so forth of a clo
+[427/498] ^3-701,^3-702,^3-703,^3-704  (4 blk, 1155 src, 4266 payload) … 20.3s  Although individual atoms are not within the range o
+[428/498] ^3-705,^3-706,^3-707,^3-708,^3-709  (5 blk, 1142 src, 3120 payload) … 12.1s  Regarding the three limits of destruction: the limit
+[429/498] ^3-710,^3-711,^3-712,^3-713,^3-714,^3-715  (6 blk, 672 src, 3229 payload) … 14.3s  Because it is immovable, it does not exist in the fo
+[430/498] ^3-716  (1 blk, 811 src, 2784 payload) … 12.6s  Furthermore, if one asks in what sequence those dest
+[431/498] ^4-1,^4-2,^4-3  (3 blk, 748 src, 4533 payload) … 9.5s  Furthermore, if one asks who created the many variou
+[432/498] ^4-4  (1 blk, 497 src, 3528 payload) … 6.0s  Those two types of karma are threefold: namely, the 
+[433/498] ^4-5  (1 blk, 85 src, 2849 payload) … 1.9s  In that regard:
+[434/498] ^4-6  (1 blk, 120 src, 3154 payload) … 1.8s  The actions of body and speech produced by that [vol
+[435/498] ^4-7  (1 blk, 135 src, 3085 payload) … 2.5s  These are informative and non-informative.
+[436/498] ^4-8,^4-9,^4-10,^4-11  (4 blk, 750 src, 3057 payload) … 9.0s  Furthermore, in this regard:
+[437/498] ^4-12  (1 blk, 1050 src, 3767 payload) … 9.8s  The disintegration of entities arises without a caus
+[438/498] ^4-13  (1 blk, 970 src, 2027 payload) … 10.9s  Alternatively:
+[439/498] ^4-14  (1 blk, 1374 src, 4825 payload) … 12.8s  If the destruction of things such as wood were to ar
+[440/498] ^4-15  (1 blk, 701 src, 1758 payload) … 6.7s  The Sautrāntikas say that shape does not exist as a 
+[441/498] ^4-16  (1 blk, 809 src, 3757 payload) … 11.7s  Alternatively, just as one perceives length and so f
+[442/498] ^4-17  (1 blk, 1178 src, 4383 payload) … 27.0s  Whatever slight amount of obstructive form exists mu
+[443/498] ^4-18  (1 blk, 428 src, 1485 payload) … 4.0s  Furthermore, according to your system, O Sautrāntika
+[444/498] ^4-19,^4-20  (2 blk, 904 src, 3270 payload) … 7.8s  If it is asked, “What then are ‘volition’ (*cetanā*)
+[445/498] ^4-21  (1 blk, 99 src, 3495 payload) … 3.7s  Vocal intimation is the sound of speech. Whatever so
+[446/498] ^4-22,^4-23,^4-24,^4-25  (4 blk, 419 src, 2303 payload) … 10.2s  Non-informative form (*avijñapti*) is exactly as pre
+[447/498] ^4-26  (1 blk, 1230 src, 3473 payload) … 13.0s  From the *Sūtra*:
+[448/498] ^4-27,^4-28,^4-29  (3 blk, 1190 src, 2441 payload) … 19.0s  The Blessed One also said: "Monks, the *dharmāyatana
+[449/498] ^4-30,^4-31,^4-32  (3 blk, 1017 src, 4078 payload) … 14.3s  Regarding this, the Sautrāntikas say: “Although this
+[450/498] ^4-33,^4-34  (2 blk, 1058 src, 4840 payload) … 13.2s  If that is the case, then by way of alternative form
+[451/498] ^4-35,^4-36,^4-37  (3 blk, 1134 src, 4976 payload) … 18.8s  If you wonder, "How then can the transformation of o
+[452/498] ^4-38  (1 blk, 595 src, 3521 payload) … 8.9s  Regarding the question of how an action performed by
+[453/498] ^4-39  (1 blk, 1116 src, 3768 payload) … 14.5s  The Venerable [Vasumitra] says: "When one thinks, 'I
+[454/498] ^4-40,^4-41,^4-42  (3 blk, 714 src, 1965 payload) … 11.3s  As for the statement, “In this way, the *dharmāyatan
+[455/498] ^4-43,^4-44  (2 blk, 1076 src, 4253 payload) … 18.0s  If that is the case, then in this instance as well, 
+[456/498] ^4-45,^4-46,^4-47  (3 blk, 1142 src, 3051 payload) … 14.5s  It also functions as a dam: because, through a sense
+[457/498] ^4-48,^4-49,^4-50,^4-51,^4-52,^4-53  (6 blk, 1070 src, 4218 payload) … 14.4s  Non-informative form (*avijñapti*) belonging to the 
+[458/498] ^4-54,^4-55,^4-56  (3 blk, 821 src, 3753 payload) … 8.3s  Furthermore:
+[459/498] ^4-57  (1 blk, 732 src, 4054 payload) … 10.8s  Furthermore, when this informative intimation (*vijñ
+[460/498] ^4-58,^4-59,^4-60,^4-61,^4-62,^4-63  (6 blk, 893 src, 4044 payload) … 12.7s  Furthermore, that karma is explained through its enu
+[461/498] ^4-64,^4-65,^4-66  (3 blk, 816 src, 3768 payload) … 12.9s  If it is argued that [non-informative form] must exi
+[462/498] ^4-67,^4-68,^4-69  (3 blk, 1178 src, 4751 payload) … 14.5s  If there is no obscured [informative action] even in
+[463/498] ^4-70,^4-71  (2 blk, 223 src, 3489 payload) … 5.8s  Furthermore, should the virtue or non-virtue of phen
+[464/498] ^4-72  (1 blk, 159 src, 3076 payload) … 2.8s  In that regard, for the time being: "Liberation is v
+[465/498] ^4-73  (1 blk, 192 src, 2453 payload) … 6.1s  Roots: By way of their own nature, shame and conside
+[466/498] ^4-74  (1 blk, 236 src, 2755 payload) … 5.3s  Through association with those,
+[467/498] ^4-75,^4-76  (2 blk, 387 src, 3369 payload) … 6.0s  Through the motivation of activity and so forth:
+[468/498] ^4-77  (1 blk, 28 src, 2795 payload) … 1.8s  From among the virtues as they have been explained:
+[469/498] ^4-78  (1 blk, 139 src, 2422 payload) … 3.0s  The opposite is non-virtuous. If one asks how that i
+[470/498] ^4-79  (1 blk, 72 src, 1988 payload) … 2.6s  The roots of non-virtue, lack of shame, and lack of 
+[471/498] ^4-80  (1 blk, 59 src, 1925 payload) … 4.5s  The phenomena associated with those are so called be
+[472/498] ^4-81  (1 blk, 147 src, 2072 payload) … 2.9s  The physical and verbal actions motivated by those [
+[473/498] ^4-82  (1 blk, 438 src, 2445 payload) … 12.1s  If that is the case, then since they are included wi
+[474/498] ^4-83,^4-84,^4-85,^4-86,^4-87  (5 blk, 999 src, 4265 payload) … 18.3s  Now, this should be examined:
+[475/498] ^4-88,^4-89,^4-90,^4-91,^4-92  (5 blk, 1090 src, 3262 payload) … 17.1s  Because the causal motivation (*hetu-samutthāna*) is
+[476/498] ^4-93,^4-94,^4-95,^4-96,^4-97,^4-98,^4-99  (7 blk, 1123 src, 4296 payload) … 18.0s  Alternatively, it might be argued that [it is simply
+[477/498] ^4-100,^4-101,^4-102,^4-103,^4-104,^4-105,^4-106  (7 blk, 1151 src, 3241 payload) … 9.8s  Regarding the Sage’s similarity:
+[478/498] ^4-107,^4-108  (2 blk, 600 src, 3380 payload) … 4.5s  Neither is born of maturation.
+[479/498] ^4-109  (1 blk, 678 src, 4150 payload) … 6.6s  If it is argued that [the nature of the *vijñapti*] 
+[480/498] ^4-110,^4-111  (2 blk, 238 src, 3605 payload) … 4.8s  Regarding what was explained previously:
+[481/498] ^4-112,^4-113  (2 blk, 227 src, 4032 payload) … 3.3s  It is called the *prātimokṣa* vow;
+[482/498] ^4-114,^4-115,^4-116  (3 blk, 919 src, 3044 payload) … 10.1s  The untainted vow (*anāsrava-saṃvara*) is untainted 
+[483/498] ^4-117  (1 blk, 489 src, 4012 payload) … 5.1s  Due to a change of gender, the designations of *bhik
+[484/498] ^4-118  (1 blk, 1019 src, 4443 payload) … 9.9s  If one correctly receives the *śrāmaṇera* vows based
+[485/498] ^4-119,^4-120  (2 blk, 407 src, 4214 payload) … 5.0s  These are not contradictory. All three of them can c
+[486/498] ^4-121,^4-122,^4-123,^4-124,^4-125,^4-126  (6 blk, 1096 src, 3513 payload) … 7.7s  These should be understood as taught in their respec
+[487/498] ^4-127,^4-128,^4-129,^4-130,^4-131,^4-132,^4-133  (7 blk, 1024 src, 2938 payload) … 11.5s  ! marker split failed; retrying 7 blocks singly
+    ^4-127 … 1.5s  This is because it is so stated.
+    ^4-128 … 3.0s  One might ask: "Is it not said that non-informative 
+    ^4-129 … 2.0s  Others say it is because it is the cause of activity
+    ^4-130 … 2.4s  Because it restrains the body and speech, it is also
+    ^4-131 … 1.5s  Furthermore,
+    ^4-132 … 1.6s  The first consists of informative and non-informativ
+    ^4-133 … 7.0s  The informative (*vijñapti*) and initial non-informa
+[488/498] ^4-134,^4-135  (2 blk, 387 src, 3012 payload) … 4.5s  Furthermore, among these vows, who possesses which?
+[489/498] ^4-136  (1 blk, 307 src, 3469 payload) … 3.2s  Born of meditative concentration (*dhyāna*) and poss
+[490/498] ^4-137  (1 blk, 125 src, 3227 payload) … 2.8s  The untainted [vows] belong to noble beings;
+[491/498] ^4-138,^4-139,^4-140  (3 blk, 331 src, 3568 payload) … 4.9s  Regarding the explanation of the co-emergent conditi
+[492/498] ^4-141,^4-142,^4-143  (3 blk, 939 src, 3308 payload) … 6.1s  The dhyāna vows and the uncontaminated (*anāsrava*) 
+[493/498] ^4-144,^4-145,^4-146,^4-147,^4-148,^4-149  (6 blk, 639 src, 4365 payload) … 5.7s  Now, the Blessed One said:
+[494/498] ^4-150  (1 blk, 118 src, 2125 payload) … 2.5s  One should investigate this: who possesses which—whe
+[495/498] ^4-151,^4-152,^4-153,^4-154,^4-155,^4-156,^4-157,^4-158  (8 blk, 1191 src, 3641 payload) … 8.7s  As long as one abides in the *prātimokṣa*,
+[496/498] ^4-159  (1 blk, 192 src, 2739 payload) … 2.3s  Those who have entered into meditative equipoise upo
+[497/498] ^4-160  (1 blk, 522 src, 3106 payload) … 7.0s  Now, the state of abiding in the intermediate [categ
+[498/498] ^4-161,^4-162,^4-163,^4-164  (4 blk, 881 src, 4598 payload) … 7.7s  Is it possible that at some time one who abides in n
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEJ-en.md  (1813/1813 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEJ-en.jsonl
+calls  498 planned for 1352 blocks; 1352 blocks translated
+note   15 batch(es) fell back to one-block calls: ^2-511,^2-512,^2-513,^2-514; ^2-522,^2-523,^2-524,^2-525; ^3-29,^3-30,^3-31,^3-32,^3-33,^3-34; ^3-174,^3-175,^3-176; ^3-177,^3-178,^3-179,^3-180 …
+note   644 block(s) where the translation's line count differs from the source's (id: source→output): ^2-113: 1→3, ^2-115: 2→1, ^2-119: 1→5, ^2-121: 1→3, ^2-123: 1→3, ^2-124: 1→5, ^2-126: 1→3, ^2-127: 1→13, ^2-130: 1→3, ^2-131: 1→2 …
+
+===== 2026-12-21T11:42:58 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEJ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 371 total, 371 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEJ-en.md  (0 heading(s) translated this run)

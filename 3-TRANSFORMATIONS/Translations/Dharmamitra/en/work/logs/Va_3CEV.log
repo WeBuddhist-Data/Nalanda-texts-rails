@@ -1,0 +1,255 @@
+
+===== 2026-12-21T09:51:18 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEV.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1380 total, 0 already in ledger, 1380 to do
+batching   : 228 calls for 1380 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/228] ^I-1  (1 blk, 158 src, 1109 payload) … 3.8s  In the language of India: *Vivṛti-guhyārtha-piṇḍa-vy
+[2/228] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1098 src, 2764 payload) … 5.7s  The *Yogācārabhūmi* was composed with reference to b
+[3/228] ^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (7 blk, 1068 src, 2997 payload) … 6.6s  In that case, the expression "thoroughly entered" is
+[4/228] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (6 blk, 918 src, 3568 payload) … 5.1s  The phrase "in the presence of the Blessed One" indi
+[5/228] ^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (6 blk, 1047 src, 3837 payload) … 5.5s  Thus, because the fruit of the Mahāyāna is something
+[6/228] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36  (7 blk, 1091 src, 3608 payload) … 4.6s  Alternatively, because the Abhidharma is untainted w
+[7/228] ^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (9 blk, 1106 src, 3489 payload) … 5.5s  Therefore, the meaning is: this analysis is connecte
+[8/228] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52,^1-53  (8 blk, 1137 src, 3431 payload) … 4.2s  That which is authentic pristine wisdom depends upon
+[9/228] ^1-54,^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61  (8 blk, 1089 src, 3873 payload) … 6.0s  The basis of whichever mental factors are associated
+[10/228] ^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68,^1-69  (8 blk, 1062 src, 3315 payload) … 4.2s  Therefore, herein are taught the focal objects of th
+[11/228] ^1-70,^1-71,^1-72,^1-73,^1-74,^1-75  (6 blk, 1075 src, 3311 payload) … 6.1s  As for the statement, "The imputed is not the object
+[12/228] ^1-76,^1-77,^1-78,^1-79,^1-80,^1-81,^1-82,^1-83,^1-84,^1-85  (10 blk, 1058 src, 3533 payload) … 5.2s  In terms of the stages of a person's state, there ar
+[13/228] ^1-86,^1-87,^1-88,^1-89,^1-90,^1-91,^1-92,^1-93,^1-94,^1-95  (10 blk, 958 src, 2890 payload) … 4.7s  As for the statement, "The meditation on its causes 
+[14/228] ^1-96,^1-97,^1-98,^1-99,^1-100,^1-101,^1-102,^1-103,^1-104  (9 blk, 1119 src, 3120 payload) … 4.9s  Regarding the phrase "the distinction of abandonment
+[15/228] ^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111  (7 blk, 1192 src, 3383 payload) … 4.6s  Because all the wisdom of the Tathāgata is intended 
+[16/228] ^1-112,^1-113,^1-114,^1-115,^1-116,^1-117  (6 blk, 1186 src, 3553 payload) … 6.5s  As for "distinguished from the Śrāvaka vehicle," it 
+[17/228] ^1-118,^1-119,^1-120,^1-121,^1-122,^1-123,^1-124  (7 blk, 1113 src, 3998 payload) … 8.3s  The teaching of the *Saddharmapuṇḍarīka* and so fort
+[18/228] ^1-125,^1-126,^1-127,^1-128,^1-129,^1-130,^1-131  (7 blk, 1139 src, 3435 payload) … 5.8s  The cause and fruit of that are also taught, because
+[19/228] ^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138,^1-139  (8 blk, 1167 src, 4688 payload) … 5.1s  Because that is absent, the perfections purified of 
+[20/228] ^1-140,^1-141,^1-142,^1-143,^1-144,^1-145  (6 blk, 1040 src, 3554 payload) … 4.9s  "Completely accomplishing that" means actualizing it
+[21/228] ^1-146,^1-147,^1-148,^1-149,^1-150,^1-151,^1-152,^1-153,^1-154,^1-155  (10 blk, 826 src, 3443 payload) … 4.5s  Alternatively, because the ten aspects are subsumed 
+[22/228] ^1-156,^1-157,^1-158,^1-159,^1-160,^1-161,^1-162,^1-163,^1-164,^1-165  (10 blk, 831 src, 2807 payload) … 3.8s  It is "concordant" in reference to ultimate truth.
+[23/228] ^1-166,^1-167,^1-168,^1-169,^1-170,^1-171,^1-172,^1-173,^1-174,^1-175  (10 blk, 984 src, 3128 payload) … 4.5s  Because the distinctions of abandonment and primordi
+[24/228] ^1-176,^1-177,^1-178,^1-179,^1-180,^1-181,^1-182  (7 blk, 1144 src, 3360 payload) … 5.6s  Likewise, because the continuous connection of the s
+[25/228] ^1-183,^1-184,^1-185,^1-186,^1-187,^1-188,^1-189,^1-190  (8 blk, 1115 src, 3872 payload) … 4.6s  The phrase "skilled in dependent origination" is sta
+[26/228] ^1-191,^1-192,^1-193,^1-194,^1-195,^1-196,^1-197,^1-198  (8 blk, 1175 src, 3306 payload) … 5.7s  Nor is it an imputed existent like impermanence and 
+[27/228] ^1-199,^1-200,^1-201,^1-202,^1-203,^1-204,^1-205,^1-206  (8 blk, 1185 src, 3834 payload) … 5.1s  Deprecation should be applied as before.
+[28/228] ^1-207,^1-208,^1-209,^1-210,^1-211,^1-212,^1-213  (7 blk, 1058 src, 3487 payload) … 4.1s  In that regard, in worldly conventional truth, one n
+[29/228] ^1-214,^1-215,^1-216,^1-217,^1-218  (5 blk, 1186 src, 3568 payload) … 4.9s  If it is asked, "Is not the second also expert in ab
+[30/228] ^1-219,^1-220,^1-221,^1-222,^1-223,^1-224,^1-225,^1-226,^1-227,^1-228  (10 blk, 1166 src, 4105 payload) … 4.9s  The vajra-like meditative absorption simultaneously 
+[31/228] ^2-1,^2-2,^2-3,^2-4  (4 blk, 392 src, 2408 payload) … 3.3s  There, four aspects are to be explained: synonyms, i
+[32/228] ^2-5,^2-6  (2 blk, 337 src, 2286 payload) … 3.8s  As for synonyms, there are four distinctions: that w
+[33/228] ^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (7 blk, 1123 src, 3514 payload) … 6.4s  In that regard, first, with reference to the first s
+[34/228] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (10 blk, 1050 src, 3780 payload) … 6.0s  Nor can one say, "What relevance does the actual top
+[35/228] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31  (8 blk, 995 src, 3266 payload) … 4.6s  In order to examine that "all" of which the storehou
+[36/228] ^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38  (7 blk, 1099 src, 3552 payload) … 6.4s  Here too, one should understand that both phrases, "
+[37/228] ^2-39,^2-40,^2-41,^2-42,^2-43,^2-44,^2-45  (7 blk, 1189 src, 3219 payload) … 5.9s  it occurs that "in relation to the seed of purificat
+[38/228] ^2-46,^2-47,^2-48,^2-49,^2-50,^2-51,^2-52  (7 blk, 1147 src, 3144 payload) … 4.3s  In another way, in order to refute a permanent cause
+[39/228] ^2-53,^2-54,^2-55,^2-56,^2-57,^2-58,^2-59  (7 blk, 1169 src, 3845 payload) … 5.0s  Alternatively, it is explained that by examining the
+[40/228] ^2-60,^2-61,^2-62,^2-63,^2-64,^2-65,^2-66,^2-67  (8 blk, 887 src, 3916 payload) … 4.4s  "All phenomena" means of all afflictions.
+[41/228] ^2-68,^2-69,^2-70,^2-71  (4 blk, 970 src, 3169 payload) … 4.2s  If it is asked, "Furthermore, how do they become rip
+[42/228] ^2-72,^2-73,^2-74,^2-75  (4 blk, 1107 src, 4086 payload) … 5.3s  As for the eye-consciousness, from that specific lat
+[43/228] ^2-76,^2-77,^2-78,^2-79,^2-80  (5 blk, 1128 src, 4620 payload) … 6.6s  "Well then, if the eye and so forth included within 
+[44/228] ^2-81,^2-82,^2-83,^2-84,^2-85  (5 blk, 1180 src, 3786 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+89.3s  That is not correct, because there is no human activ
+[45/228] ^2-86,^2-87,^2-88,^2-89,^2-90,^2-91,^2-92,^2-93  (8 blk, 1056 src, 4565 payload) … 6.4s  Perception arises from the full maturation of predis
+[46/228] ^2-94,^2-95,^2-96,^2-97,^2-98,^2-99,^2-100,^2-101  (8 blk, 1076 src, 3312 payload) … 5.7s  Furthermore, if it is asked why those other universa
+[47/228] ^2-102,^2-103,^2-104,^2-105,^2-106,^2-107,^2-108,^2-109  (8 blk, 1124 src, 3300 payload) … 6.3s  Others consider that meditative concentration is the
+[48/228] ^2-110,^2-111,^2-112,^2-113,^2-114,^2-115,^2-116,^2-117  (8 blk, 1151 src, 3317 payload) … 5.1s  The statement that there are seven factors of awaken
+[49/228] ^2-118,^2-119,^2-120,^2-121,^2-122  (5 blk, 935 src, 3241 payload) … 4.8s  Whichever other four indeterminate [mental factors] 
+[50/228] ^2-123,^2-124,^2-125,^2-126,^2-127,^2-128,^2-129  (7 blk, 1151 src, 3865 payload) … 5.4s  Setting aside proliferation, the regular [text] itse
+[51/228] ^2-130,^2-131,^2-132,^2-133,^2-134,^2-135  (6 blk, 1110 src, 3771 payload) … 4.8s  Furthermore, although the naturally abiding spiritua
+[52/228] ^2-136,^2-137,^2-138,^2-139,^2-140,^2-141  (6 blk, 1162 src, 3451 payload) … 5.1s  The other active consciousnesses are not metaphorica
+[53/228] ^2-142,^2-143,^2-144,^2-145,^2-146,^2-147,^2-148,^2-149,^2-150,^2-151  (10 blk, 1137 src, 4543 payload) … 5.0s  Nor can one say: "The eye and so forth are not of th
+[54/228] ^2-152,^2-153,^2-154,^2-155,^2-156,^2-157  (6 blk, 1104 src, 3276 payload) … 6.3s  It is "subtle" because it is difficult to be known b
+[55/228] ^2-158,^2-159,^2-160,^2-161,^2-162  (5 blk, 1113 src, 4266 payload) … 4.6s  Regarding the phrase "to fools": here, "fools" refer
+[56/228] ^2-163,^2-164,^2-165,^2-166,^2-167,^2-168,^2-169  (7 blk, 1142 src, 3967 payload) … 6.4s  Furthermore, if one asks how the eyes and so forth a
+[57/228] ^2-170,^2-171,^2-172,^2-173,^2-174,^2-175,^2-176  (7 blk, 1010 src, 3404 payload) … 6.3s  How both of these are impossible will be shown start
+[58/228] ^2-177,^2-178  (2 blk, 284 src, 2643 payload) … 2.9s  When linking to rebirth is conjoined, being the locu
+[59/228] ^2-179,^2-180,^2-181,^2-182,^2-183,^2-184,^2-185,^2-186,^2-187,^2-188  (10 blk, 894 src, 3421 payload) … 5.1s  With reference to the common [usage], it is stated: 
+[60/228] ^2-189,^2-190,^2-191,^2-192,^2-193,^2-194,^2-195,^2-196,^2-197,^2-198  (10 blk, 973 src, 2852 payload) … 4.5s  By distinction of the function of linking rebirth, i
+[61/228] ^2-199,^2-200,^2-201,^2-202,^2-203,^2-204,^2-205,^2-206,^2-207  (9 blk, 1148 src, 3362 payload) … 5.3s  It is simply accepted that it is called "consciousne
+[62/228] ^2-208,^2-209,^2-210,^2-211,^2-212,^2-213,^2-214,^2-215,^2-216  (9 blk, 1168 src, 3343 payload) … 5.6s  Likewise, in the explanation of the aggregates, it i
+[63/228] ^2-217,^2-218,^2-219,^2-220,^2-221  (5 blk, 655 src, 3030 payload) … 3.8s  Because it constantly conceives clearly, the afflict
+[64/228] ^2-222  (1 blk, 77 src, 1927 payload) … 3.3s  In order to demonstrate mentality in particular, it 
+[65/228] ^2-223,^2-224  (2 blk, 247 src, 2322 payload) … 3.3s  The phrase "because it becomes the basis by acting a
+[66/228] ^2-225,^2-226,^2-227,^2-228,^2-229,^2-230,^2-231  (7 blk, 882 src, 3140 payload) … 4.6s  The second, "afflicted mentality," is stated.
+[67/228] ^2-232,^2-233,^2-234,^2-235,^2-236,^2-237  (6 blk, 1190 src, 3845 payload) … 5.6s  Now, if it is asked, "How is the afflicted mind the 
+[68/228] ^2-238,^2-239,^2-240,^2-241,^2-242,^2-243  (6 blk, 1080 src, 3359 payload) … 4.9s  Nor is it the aspiration of encounter, because it ap
+[69/228] ^2-244,^2-245,^2-246,^2-247,^2-248,^2-249  (6 blk, 1113 src, 3921 payload) … 4.6s  Alternatively, if being associated with meditative c
+[70/228] ^2-250,^2-251,^2-252,^2-253,^2-254,^2-255,^2-256,^2-257,^2-258,^2-259  (10 blk, 1075 src, 3439 payload) … 4.9s  Because the afflicted mind is of a single nature, it
+[71/228] ^2-260,^2-261,^2-262,^2-263,^2-264,^2-265,^2-266,^2-267  (8 blk, 1127 src, 3376 payload) … 5.2s  If it is asked: "Since it is of a single type of asp
+[72/228] ^2-268,^2-269,^2-270,^2-271,^2-272,^2-273  (6 blk, 591 src, 2603 payload) … 3.8s  Lack of faith, laziness, and lethargy [are associate
+[73/228] ^2-274  (1 blk, 244 src, 2001 payload) … 4.9s  This mind is established through such passages occur
+[74/228] ^2-275,^2-276,^2-277,^2-278,^2-279,^2-280,^2-281  (7 blk, 1172 src, 3531 payload) … 5.3s  "Unmixed" means that ignorance is independent; it do
+[75/228] ^2-282,^2-283,^2-284,^2-285,^2-286,^2-287,^2-288  (7 blk, 1027 src, 3480 payload) … 4.2s  If it is asked, "Does it not absurdly follow that [i
+[76/228] ^2-289,^2-290,^2-291,^2-292,^2-293,^2-294  (6 blk, 1070 src, 3309 payload) … 5.0s  Connecting this also with the occasion: on whichever
+[77/228] ^2-295,^2-296,^2-297,^2-298,^2-299,^2-300,^2-301,^2-302,^2-303,^2-304  (10 blk, 849 src, 3374 payload) … 4.2s  As for the statement, "there would also be the fault
+[78/228] ^2-305,^2-306,^2-307,^2-308,^2-309,^2-310,^2-311,^2-312,^2-313,^2-314  (10 blk, 815 src, 2852 payload) … 4.0s  The immediately preceding condition is as before.
+[79/228] ^2-315,^2-316,^2-317,^2-318,^2-319,^2-320,^2-321,^2-322  (8 blk, 1132 src, 3178 payload) … 4.8s  Here, the supports and the objects of observation of
+[80/228] ^2-323,^2-324,^2-325,^2-326,^2-327,^2-328  (6 blk, 1110 src, 4452 payload) … 4.5s  It is also contradicted by inference: The support of
+[81/228] ^2-329,^2-330,^2-331,^2-332,^2-333,^2-334,^2-335  (7 blk, 1076 src, 3708 payload) … 5.0s  The mention of "uncommon" is in order to exclude the
+[82/228] ^2-336,^2-337,^2-338,^2-339,^2-340,^2-341,^2-342,^2-343  (8 blk, 1110 src, 3723 payload) … 6.7s  Nor is it indeterminate on account of the mental con
+[83/228] ^2-344,^2-345,^2-346  (3 blk, 961 src, 3207 payload) … 8.0s  Furthermore, while it is reasonable to say that the 
+[84/228] ^2-347,^2-348,^2-349,^2-350,^2-351  (5 blk, 1150 src, 4927 payload) … 5.6s  Based on that ignorance which acts as an obstacle to
+[85/228] ^2-352,^2-353,^2-354  (3 blk, 546 src, 2676 payload) … 5.5s  However, if a bodhisattva is one who has dedicated t
+[86/228] ^2-355,^2-356  (2 blk, 247 src, 2964 payload) … 2.9s  The statement, "There would also be the fault of lac
+[87/228] ^2-357,^2-358,^2-359,^2-360,^2-361,^2-362,^2-363,^2-364  (8 blk, 989 src, 3356 payload) … 5.7s  The phrase "the meditative attainments of non-percep
+[88/228] ^2-365,^2-366  (2 blk, 452 src, 2936 payload) … 4.2s  Since there is no difference between both meditative
+[89/228] ^2-367,^2-368  (2 blk, 428 src, 3279 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+91.3s  As for the phrase "among those without perception" a
+[90/228] ^2-369,^2-370,^2-371,^2-372,^2-373,^2-374,^2-375,^2-376,^2-377,^2-378  (10 blk, 1002 src, 3737 payload) … 6.5s  As for the phrase "at all times" and so forth, [it r
+[91/228] ^2-379,^2-380,^2-381,^2-382,^2-383,^2-384  (6 blk, 1180 src, 3193 payload) … 6.9s  Nor is it merely through being connected with the se
+[92/228] ^2-385,^2-386,^2-387,^2-388,^2-389,^2-390,^2-391,^2-392,^2-393,^2-394  (10 blk, 1147 src, 3831 payload) … 8.7s  Others maintain that it should read "in not manifest
+[93/228] ^2-395,^2-396,^2-397,^2-398,^2-399,^2-400,^2-401  (7 blk, 1094 src, 3264 payload) … 5.3s  Now, this is demonstrated by means of a verse spoken
+[94/228] ^2-402,^2-403,^2-404,^2-405,^2-406  (5 blk, 968 src, 3939 payload) … 4.6s  For that very reason, because one in training has an
+[95/228] ^2-407,^2-408,^2-409,^2-410,^2-411,^2-412,^2-413,^2-414  (8 blk, 1137 src, 3860 payload) … 4.8s  Just as forms are seen during the day when it is clo
+[96/228] ^2-415,^2-416  (2 blk, 179 src, 2368 payload) … 2.8s  Because it does not conflict with virtue, it is inde
+[97/228] ^2-417,^2-418,^2-419,^2-420,^2-421,^2-422,^2-423,^2-424  (8 blk, 1176 src, 3250 payload) … 4.1s  With reference to the main text itself, it speaks of
+[98/228] ^2-425,^2-426,^2-427,^2-428,^2-429,^2-430,^2-431  (7 blk, 1059 src, 3611 payload) … 4.6s  The subtle [object of knowledge] is the selflessness
+[99/228] ^2-432,^2-433  (2 blk, 355 src, 2419 payload) … 3.3s  Therefore, having directly perceived both the coarse
+[100/228] ^2-434,^2-435,^2-436,^2-437,^2-438,^2-439,^2-440,^2-441,^2-442  (9 blk, 1096 src, 3598 payload) … 4.4s  Referring to what is not shared with the vehicle of 
+[101/228] ^2-443,^2-444,^2-445,^2-446,^2-447,^2-448,^2-449,^2-450,^2-451,^2-452  (10 blk, 716 src, 3089 payload) … 3.8s  Alternatively, they are taught with reference to [cr
+[102/228] ^2-453,^2-454,^2-455,^2-456,^2-457,^2-458,^2-459,^2-460,^2-461,^2-462  (10 blk, 926 src, 2719 payload) … 4.0s  In another way, "Dharma" is ultimate nirvāṇa.
+[103/228] ^2-463,^2-464,^2-465,^2-466  (4 blk, 901 src, 3018 payload) … 4.5s  In this regard, if they understand that a particular
+[104/228] ^2-467  (1 blk, 334 src, 3348 payload) … 4.0s  As for the phrase "is simply the abandonment of the 
+[105/228] ^2-468,^2-469,^2-470,^2-471,^2-472,^2-473,^2-474,^2-475,^2-476,^2-477  (10 blk, 1106 src, 4414 payload) … 5.2s  With reference to debate, it is stated here: "The ph
+[106/228] ^2-478,^2-479,^2-480,^2-481,^2-482  (5 blk, 600 src, 2805 payload) … 4.2s  The phrase "others" refers to the venerable Ghoṣaka;
+[107/228] ^2-483,^2-484,^2-485,^2-486,^2-487,^2-488,^2-489,^2-490  (8 blk, 1189 src, 3583 payload) … 5.2s  Moreover, it is established by being impossible acco
+[108/228] ^2-491,^2-492,^2-493,^2-494,^2-495,^2-496  (6 blk, 784 src, 2924 payload) … 4.5s  As for the phrase "above the fourth dhyāna" and so f
+[109/228] ^2-497,^2-498,^2-499,^2-500,^2-501,^2-502,^2-503,^2-504,^2-505  (9 blk, 1081 src, 3365 payload) … 4.3s  With reference to craving for one's own view, it is 
+[110/228] ^2-506,^2-507  (2 blk, 325 src, 2354 payload) … 2.7s  Now the occasion has arrived for the presentation of
+[111/228] ^2-508,^2-509,^2-510,^2-511,^2-512,^2-513,^2-514,^2-515  (8 blk, 1167 src, 3418 payload) … 4.9s  With reference to the first topic, it is stated: "Th
+[112/228] ^2-516,^2-517,^2-518,^2-519,^2-520,^2-521,^2-522,^2-523,^2-524,^2-525  (10 blk, 1102 src, 3669 payload) … 4.4s  As for "based on latent propensities," here the word
+[113/228] ^2-526,^2-527  (2 blk, 217 src, 2360 payload) … 2.4s  Having differentiated that very aspect of the seed, 
+[114/228] ^2-528,^2-529,^2-530,^2-531  (4 blk, 1100 src, 3217 payload) … 5.4s  With reference to predispositions, it states: "What 
+[115/228] ^2-532,^2-533,^2-534,^2-535,^2-536  (5 blk, 1068 src, 4782 payload) … 5.7s  By stating that it is a predisposition in that it ac
+[116/228] ^2-537,^2-538,^2-539,^2-540,^2-541  (5 blk, 1177 src, 4503 payload) … 5.5s  The lineage of the noble path is also not of the nat
+[117/228] ^2-542,^2-543,^2-544,^2-545,^2-546  (5 blk, 1024 src, 4167 payload) … 5.8s  If one asks, "Then what condition is it called with 
+[118/228] ^2-547,^2-548,^2-549,^2-550,^2-551  (5 blk, 934 src, 3890 payload) … 5.2s  Regarding the second point as well, some argue: "Bec
+[119/228] ^2-552,^2-553,^2-554,^2-555,^2-556  (5 blk, 999 src, 3727 payload) … 5.5s  Therefore, if one thinks, "How could focusing on a s
+[120/228] ^2-557,^2-558,^2-559,^2-560,^2-561,^2-562,^2-563,^2-564  (8 blk, 1126 src, 3739 payload) … 4.4s  Taking into account the text of the chapter on samen
+[121/228] ^2-565,^2-566,^2-567,^2-568,^2-569  (5 blk, 1053 src, 3594 payload) … 4.2s  If it is asked, "Is this not like many minds and men
+[122/228] ^2-570,^2-571,^2-572,^2-573,^2-574,^2-575,^2-576,^2-577,^2-578  (9 blk, 1170 src, 4130 payload) … 6.4s  If it is asked, "Is there another well-known example
+[123/228] ^2-579  (1 blk, 98 src, 2278 payload) … 2.7s  By the phrase "possessing all seeds," he demonstrate
+[124/228] ^2-580,^2-581,^2-582,^2-583,^2-584,^2-585,^2-586,^2-587,^2-588,^2-589  (10 blk, 1118 src, 3473 payload) … 4.8s  Having in mind the chapter on mutual conditions, he 
+[125/228] ^2-590,^2-591,^2-592,^2-593,^2-594,^2-595,^2-596  (7 blk, 1099 src, 3271 payload) … 4.3s  In that regard, at the very moment when an evolving 
+[126/228] ^2-597,^2-598,^2-599,^2-600,^2-601,^2-602  (6 blk, 1107 src, 3399 payload) … 5.1s  As for the textual statement that "they are thus est
+[127/228] ^2-603,^2-604,^2-605,^2-606,^2-607  (5 blk, 1157 src, 3923 payload) … 6.0s  That which is stated as "each becomes the cause of t
+[128/228] ^2-608,^2-609,^2-610,^2-611,^2-612,^2-613,^2-614,^2-615,^2-616  (9 blk, 1092 src, 3729 payload) … 5.7s  It is also not an immediately antecedent condition, 
+[129/228] ^2-617,^2-618,^2-619,^2-620,^2-621  (5 blk, 1054 src, 3512 payload) … 5.0s  Because both entities and non-entities possess that 
+[130/228] ^2-622,^2-623,^2-624,^2-625,^2-626,^2-627,^2-628  (7 blk, 1114 src, 4578 payload) … 5.2s  Therefore, primarily, it is mind and mental factors 
+[131/228] ^2-629,^2-630,^2-631,^2-632,^2-633,^2-634  (6 blk, 1177 src, 3572 payload) … 4.6s  Others do not accept that coexistent and associated 
+[132/228] ^2-635,^2-636,^2-637,^2-638,^2-639,^2-640  (6 blk, 1173 src, 3627 payload) … 5.0s  Even by way of seeds, because it is of a discordant 
+[133/228] ^2-641  (1 blk, 159 src, 2527 payload) … 2.6s  If one objects, "In that case, would this not contra
+[134/228] ^2-642,^2-643,^2-644,^2-645,^2-646,^2-647,^2-648  (7 blk, 997 src, 3735 payload) … 4.4s  With reference to the chapter on the variegated and 
+[135/228] ^2-649,^2-650,^2-651,^2-652,^2-653,^2-654,^2-655,^2-656,^2-657,^2-658  (10 blk, 1047 src, 3239 payload) … 4.7s  With reference to the chapter on dependent originati
+[136/228] ^2-659  (1 blk, 196 src, 2294 payload) … 2.7s  As for the statement, "because it serves as the enti
+[137/228] ^2-660,^2-661,^2-662,^2-663,^2-664,^2-665,^2-666  (7 blk, 1060 src, 3593 payload) … 5.1s  Regarding the phrase "in higher and lower destinies"
+[138/228] ^2-667  (1 blk, 146 src, 2432 payload) … 2.7s  Regarding the words "some say": for example, this is
+[139/228] ^2-668,^2-669,^2-670,^2-671,^2-672,^2-673,^2-674,^2-675,^2-676,^2-677  (10 blk, 1091 src, 3688 payload) … 4.3s  Here, regarding the phrase "possessing all seeds," b
+[140/228] ^2-678,^2-679,^2-680,^2-681,^2-682,^2-683,^2-684,^2-685,^2-686  (9 blk, 1148 src, 3331 payload) … 5.3s  The phrase "momentary and" and so forth teaches six 
+[141/228] ^2-687,^2-688,^2-689,^2-690,^2-691,^2-692,^2-693  (7 blk, 1083 src, 3281 payload) … 4.5s  Moreover, the seeds of the latencies of virtuous and
+[142/228] ^2-694,^2-695,^2-696,^2-697,^2-698,^2-699,^2-700,^2-701,^2-702  (9 blk, 1130 src, 3623 payload) … 5.4s  In that regard, "stable" means unchanging; it arises
+[143/228] ^2-703,^2-704,^2-705,^2-706  (4 blk, 1064 src, 3597 payload) … 4.4s  Likewise, because it is indeterminate, only the fund
+[144/228] ^2-707,^2-708,^2-709,^2-710,^2-711,^2-712  (6 blk, 977 src, 4305 payload) … 5.5s  Likewise, because it is impermanent, it is suitable 
+[145/228] ^2-713,^2-714,^2-715,^2-716,^2-717,^2-718,^2-719  (7 blk, 1145 src, 3605 payload) … 5.0s  Although the refutation of those who consider only t
+[146/228] ^2-720,^2-721,^2-722,^2-723,^2-724,^2-725,^2-726  (7 blk, 1162 src, 3319 payload) … 6.0s  Nor do they have a connection created by a single im
+[147/228] ^2-727,^2-728,^2-729,^2-730,^2-731,^2-732,^2-733,^2-734  (8 blk, 1002 src, 3598 payload) … 4.7s  These are not the imbued and the imbuing cause, beca
+[148/228] ^2-735,^2-736,^2-737,^2-738,^2-739,^2-740,^2-741  (7 blk, 1154 src, 3073 payload) … 6.2s  If it is asked, "Granting that it produces, how is i
+[149/228] ^2-742,^2-743,^2-744,^2-745,^2-746,^2-747,^2-748,^2-749  (8 blk, 1124 src, 4177 payload) … 7.0s  Seeds that are unperfumed are barley seeds and the l
+[150/228] ^2-750,^2-751,^2-752,^2-753,^2-754  (5 blk, 892 src, 3268 payload) … 5.1s  Furthermore, if, without being perfumed, results wer
+[151/228] ^2-755,^2-756,^2-757,^2-758,^2-759,^2-760,^2-761,^2-762,^2-763  (9 blk, 1167 src, 3818 payload) … 4.6s  In order to explain dependent origination characteri
+[152/228] ^2-764,^2-765,^2-766,^2-767,^2-768,^2-769,^2-770,^2-771  (8 blk, 1022 src, 3421 payload) … 5.9s  Experience is primarily feeling alone, which is asso
+[153/228] ^2-772,^2-773,^2-774,^2-775  (4 blk, 933 src, 3587 payload) … 4.4s  In that regard, by way of providing support, the fiv
+[154/228] ^2-776,^2-777,^2-778  (3 blk, 1135 src, 3965 payload) … 4.4s  With reference to the chapter on conditions, it is s
+[155/228] ^2-779,^2-780,^2-781,^2-782  (4 blk, 567 src, 3480 payload) … 3.4s  Nor should it be stated to be an objective condition
+[156/228] ^2-783,^2-784,^2-785,^2-786,^2-787,^2-788  (6 blk, 967 src, 3360 payload) … 4.8s  As for the phrase "in the second dependent originati
+[157/228] ^2-789,^2-790,^2-791,^2-792,^2-793,^2-794  (6 blk, 1143 src, 3736 payload) … 4.3s  When that is also established in this manner, that w
+[158/228] ^2-795,^2-796,^2-797  (3 blk, 1116 src, 3681 payload) … 5.2s  When that exists, the phase of transforming into the
+[159/228] ^2-798  (1 blk, 313 src, 3447 payload) … 2.9s  In that regard, here, ignorance and so forth are not
+[160/228] ^2-799,^2-800,^2-801,^2-802,^2-803  (5 blk, 885 src, 3883 payload) … 4.6s  Furthermore, the phrase "the six consciousnesses" re
+[161/228] ^2-804,^2-805,^2-806,^2-807  (4 blk, 1122 src, 4070 payload) … 4.7s  If it is thought: "The consumer depends on what is t
+[162/228] ^2-808,^2-809,^2-810,^2-811  (4 blk, 1082 src, 3958 payload) … 6.3s  Now, it is said that without relying on the primary 
+[163/228] ^2-812,^2-813  (2 blk, 336 src, 4091 payload) … 3.1s  Likewise, ignorance and the other [links] should als
+[164/228] ^2-814,^2-815,^2-816,^2-817,^2-818,^2-819,^2-820  (7 blk, 946 src, 3831 payload) … 5.3s  "Enumeration" is a name for uncommon [features] and 
+[165/228] ^2-821,^2-822  (2 blk, 336 src, 2536 payload) … 2.6s  The repeated arising of afflictions is the thorough 
+[166/228] ^2-823,^2-824,^2-825  (3 blk, 992 src, 3367 payload) … 4.6s  If that is connected with the habitual tendencies pr
+[167/228] ^2-826,^2-827,^2-828  (3 blk, 1104 src, 4916 payload) … 5.5s  The phrase "there are no habitual tendencies, nor ca
+[168/228] ^2-829,^2-830,^2-831,^2-832,^2-833,^2-834,^2-835,^2-836,^2-837  (9 blk, 1160 src, 4740 payload) … 5.0s  Moreover, here, if the Vaibhāṣikas were to say, "Aff
+[169/228] ^2-838,^2-839,^2-840,^2-841,^2-842,^2-843  (6 blk, 1041 src, 3502 payload) … 5.6s  Regarding the phrase "because it depends on it," her
+[170/228] ^2-844,^2-845,^2-846,^2-847,^2-848,^2-849,^2-850,^2-851  (8 blk, 1149 src, 3618 payload) … 5.8s  "Therefore, visual consciousness does not perfume au
+[171/228] ^2-852,^2-853,^2-854,^2-855,^2-856  (5 blk, 631 src, 3067 payload) … 3.7s  Otherwise, attachment and so forth would arise const
+[172/228] ^2-857,^2-858,^2-859,^2-860,^2-861,^2-862  (6 blk, 978 src, 3338 payload) … 4.2s  With reference to refuting the second affliction—the
+[173/228] ^2-863  (1 blk, 229 src, 2485 payload) … 3.1s  Although it is indeed untenable for an afflicted min
+[174/228] ^2-864,^2-865,^2-866,^2-867,^2-868,^2-869,^2-870  (7 blk, 1042 src, 3690 payload) … 5.3s  With reference to refuting the third thorough afflic
+[175/228] ^2-871,^2-872,^2-873,^2-874,^2-875,^2-876,^2-877,^2-878,^2-879,^2-880  (10 blk, 1188 src, 3447 payload) … 4.0s  Therefore, the uncontaminated mind of a learner does
+[176/228] ^2-881,^2-882,^2-883,^2-884,^2-885,^2-886,^2-887  (7 blk, 1080 src, 3328 payload) … 4.5s  Regarding the phrase "consciousness conditioned by f
+[177/228] ^2-888,^2-889,^2-890  (3 blk, 853 src, 3459 payload) … 5.1s  Now, however, because this is the occasion of karmic
+[178/228] ^2-891,^2-892,^2-893,^2-894  (4 blk, 348 src, 3777 payload) … 2.5s  The affliction of birth has the characteristic of ma
+[179/228] ^2-895,^2-896,^2-897,^2-898,^2-899,^2-900  (6 blk, 1038 src, 3109 payload) … 4.6s  None of those is possible without the storehouse con
+[180/228] ^2-901,^2-902,^2-903,^2-904  (4 blk, 1143 src, 3844 payload) … 5.4s  Regarding that, the Venerable Śrīlāta stated: "That 
+[181/228] ^2-905,^2-906,^2-907,^2-908,^2-909,^2-910,^2-911  (7 blk, 1086 src, 4746 payload) … 4.5s  It is stated thus because a particular state also de
+[182/228] ^2-912,^2-913,^2-914,^2-915,^2-916,^2-917,^2-918  (7 blk, 1183 src, 3675 payload) … 4.8s  What apprehends an object of observation is never re
+[183/228] ^2-919,^2-920,^2-921,^2-922  (4 blk, 929 src, 3675 payload) … 4.2s  If one thinks that it has already been established, 
+[184/228] ^2-923,^2-924,^2-925,^2-926  (4 blk, 1006 src, 4088 payload) … 3.7s  If so, then only the final mind of the intermediate 
+[185/228] ^2-927,^2-928,^2-929,^2-930,^2-931,^2-932  (6 blk, 1150 src, 4204 payload) … 4.9s  Others set forth the phrase "always in the body" sep
+[186/228] ^2-933,^2-934,^2-935,^2-936,^2-937,^2-938,^2-939,^2-940,^2-941  (9 blk, 1139 src, 3846 payload) … 6.2s  To begin with, that reconnecting mind does not obser
+[187/228] ^2-942,^2-943  (2 blk, 996 src, 3652 payload) … 4.5s  In this regard, what is the point of our disputing o
+[188/228] ^2-944  (1 blk, 212 src, 3766 payload) … 2.7s  Why is that? This is shown because the consciousness
+[189/228] ^2-945  (1 blk, 200 src, 2599 payload) … 6.1s  The states of the affliction of birth that occur sub
+[190/228] ^2-946,^2-947,^2-948,^2-949,^2-950,^2-951,^2-952,^2-953  (8 blk, 1120 src, 4238 payload) … 12.8s  In that regard, with reference to the first aspect, 
+[191/228] ^2-954,^2-955,^2-956,^2-957,^2-958  (5 blk, 1160 src, 3497 payload) … 5.3s  From one's own perspective, the active consciousness
+[192/228] ^2-959,^2-960,^2-961  (3 blk, 954 src, 4175 payload) … 5.0s  Even if one accepts that the consciousness of anothe
+[193/228] ^2-962,^2-963,^2-964,^2-965  (4 blk, 1034 src, 4795 payload) … 5.2s  Alternatively, the statement that "physical facultie
+[194/228] ^2-966,^2-967,^2-968,^2-969  (4 blk, 1006 src, 4299 payload) … 4.7s  In order to show that without the storehouse conscio
+[195/228] ^2-970,^2-971,^2-972,^2-973,^2-974,^2-975,^2-976,^2-977  (8 blk, 1044 src, 4470 payload) … 4.6s  In order to show that the third state, the occurrenc
+[196/228] ^2-978,^2-979,^2-980  (3 blk, 1115 src, 3711 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+79.0s  If they say: "Granted that the first volition is imp
+[197/228] ^2-981,^2-982,^2-983,^2-984  (4 blk, 763 src, 4232 payload) … 6.5s  If one says, "It is nutriment merely because it dete
+[198/228] ^2-985,^2-986,^2-987,^2-988,^2-989,^2-990,^2-991,^2-992,^2-993  (9 blk, 1079 src, 4025 payload) … 6.7s  Having in mind the affliction of birth as linking to
+[199/228] ^2-994,^2-995,^2-996,^2-997,^2-998  (5 blk, 1192 src, 3966 payload) … 6.0s  Just as here, due to the absence of a seed, an affli
+[200/228] ^2-999,^2-1000,^2-1001  (3 blk, 1095 src, 4332 payload) … 5.1s  If reconnection is effected solely by an affliction 
+[201/228] ^2-1002,^2-1003,^2-1004,^2-1005  (4 blk, 1176 src, 3748 payload) … 7.2s  In that case, having in mind an interrupted cause, i
+[202/228] ^2-1006  (1 blk, 60 src, 2117 payload) … 2.2s  Following that, rebirth-linking in the form realm is
+[203/228] ^2-1007,^2-1008,^2-1009,^2-1010,^2-1011,^2-1012  (6 blk, 1062 src, 3510 payload) … 6.1s  Now, in order to teach the stage of the abiding affl
+[204/228] ^2-1013,^2-1014,^2-1015,^2-1016,^2-1017,^2-1018,^2-1019  (7 blk, 1181 src, 3626 payload) … 6.3s  That indeterminate mental consciousness is not conti
+[205/228] ^2-1020,^2-1021,^2-1022,^2-1023,^2-1024  (5 blk, 1123 src, 4098 payload) … 6.0s  By the words "In that very realm" and so forth, this
+[206/228] ^2-1025,^2-1026,^2-1027,^2-1028,^2-1029,^2-1030,^2-1031,^2-1032,^2-1033,^2-1034  (10 blk, 1056 src, 3823 payload) … 6.3s  The peak of existence is also not the support of the
+[207/228] ^2-1035,^2-1036,^2-1037,^2-1038,^2-1039,^2-1040  (6 blk, 1111 src, 3359 payload) … 5.5s  With reference to the affliction of birth at the tim
+[208/228] ^2-1041,^2-1042,^2-1043,^2-1044  (4 blk, 696 src, 2873 payload) … 5.6s  If one thinks that it does not abandon it by its mer
+[209/228] ^2-1045,^2-1046,^2-1047,^2-1048,^2-1049  (5 blk, 1102 src, 3583 payload) … 8.1s  Now, if you think that because the projection of kar
+[210/228] ^2-1050,^2-1051  (2 blk, 683 src, 3194 payload) … 4.9s  In this manner, by completely relinquishing the sens
+[211/228] ^2-1052,^2-1053,^2-1054,^2-1055,^2-1056,^2-1057  (6 blk, 869 src, 4518 payload) … 4.9s  Furthermore, since this should be explained through 
+[212/228] ^2-1058,^2-1059,^2-1060  (3 blk, 980 src, 3680 payload) … 4.9s  According to the position of the ālaya-consciousness
+[213/228] ^2-1061,^2-1062,^2-1063,^2-1064,^2-1065  (5 blk, 1133 src, 4849 payload) … 5.8s  Referring to the initial supramundane purification, 
+[214/228] ^2-1066,^2-1067,^2-1068,^2-1069,^2-1070,^2-1071,^2-1072  (7 blk, 1143 src, 4163 payload) … 4.9s  First of all, ear-consciousness does not infuse [lat
+[215/228] ^2-1073,^2-1074,^2-1075,^2-1076  (4 blk, 929 src, 3280 payload) … 8.3s  Therefore, how could the dominant condition be tenab
+[216/228] ^2-1077,^2-1078,^2-1079,^2-1080  (4 blk, 1020 src, 4261 payload) … 5.8s  Therefore, regarding the position of the ālayavijñān
+[217/228] ^2-1081,^2-1082,^2-1083,^2-1084,^2-1085,^2-1086  (6 blk, 1139 src, 4150 payload) … 8.1s  Therefore, [the objection is]: "How could an unfamil
+[218/228] ^2-1087,^2-1088,^2-1089,^2-1090,^2-1091,^2-1092,^2-1093,^2-1094  (8 blk, 1172 src, 4204 payload) … 9.3s  Whatever latency is deposited by that in the storeho
+[219/228] ^2-1095,^2-1096,^2-1097,^2-1098,^2-1099,^2-1100,^2-1101  (7 blk, 1190 src, 3366 payload) … 4.9s  They say: What is mentioned as "having seeds from th
+[220/228] ^2-1102,^2-1103,^2-1104,^2-1105,^2-1106,^2-1107  (6 blk, 1188 src, 4020 payload) … 5.1s  In that regard, according to the first position, it 
+[221/228] ^2-1108,^2-1109,^2-1110,^2-1111,^2-1112,^2-1113  (6 blk, 1038 src, 3818 payload) … 5.1s  If it is asked: "If it is not of that nature, then a
+[222/228] ^2-1114,^2-1115,^2-1116,^2-1117,^2-1118,^2-1119,^2-1120  (7 blk, 1152 src, 3796 payload) … 9.7s  If one asks: since the seeds that are conducive to m
+[223/228] ^2-1121,^2-1122,^2-1123,^2-1124,^2-1125  (5 blk, 1190 src, 3676 payload) … 5.0s  The continuum of latencies such as desire is entirel
+[224/228] ^2-1126,^2-1127,^2-1128,^2-1129,^2-1130,^2-1131,^2-1132,^2-1133  (8 blk, 1157 src, 4178 payload) … 7.9s  Because that seed induces the antidote when producin
+[225/228] ^2-1134,^2-1135,^2-1136,^2-1137,^2-1138,^2-1139  (6 blk, 1164 src, 2942 payload) … 9.8s  In that regard, the statement "an antidote that caus
+[226/228] ^2-1140,^2-1141,^2-1142,^2-1143,^2-1144,^2-1145,^2-1146  (7 blk, 1136 src, 4317 payload) … 5.4s  If one asks, "Within what body are even those of beg
+[227/228] ^2-1147,^2-1148,^2-1149,^2-1150  (4 blk, 973 src, 3491 payload) … 5.0s  The phrase "like a swan drinking milk from water" is
+[228/228] ^b-1  (1 blk, 24 src, 3220 payload) … 2.1s  [The section on] what undergoes transformation is co
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEV-en.md  (1380/1380 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEV-en.jsonl
+calls  228 planned for 1380 blocks; 1380 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^1-189: 3→1, ^2-735: 1→3, ^2-739: 1→3, ^2-749: 1→3, ^2-750: 1→3, ^2-752: 1→3
+
+===== 2026-12-21T10:14:41 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEV.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 58 total, 0 already in ledger, 58 to do
+batching   : 3 call(s) for 58 heading(s)
+[1/3] 20 heading(s) ^0… 3.9s  A Condensed Explanation Disclosing the Secret Meanin
+[2/3] 20 heading(s) ^2-1-4-0… 3.4s  Objections
+[3/3] 18 heading(s) ^2-3-1-1-0… 3.3s  Affliction of the Defilements
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEV-en.md  (58 heading(s) translated this run)

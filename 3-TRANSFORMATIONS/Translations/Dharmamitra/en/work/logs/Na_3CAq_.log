@@ -1,0 +1,64 @@
+
+===== 2026-12-21T04:42:34 blocks
+source     : 1-SOURCES/Commentaries/Na_3CAq_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 106 total, 0 already in ledger, 106 to do
+batching   : 42 calls for 106 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/42] ^I-1,^I-2  (2 blk, 265 src, 1418 payload) … 2.0s  In the language of India:
+[2/42] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6  (6 blk, 1189 src, 3173 payload) … 7.7s  Others here argue that all disputants necessarily ac
+[3/42] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1074 src, 3344 payload) … 5.8s  Furthermore, if something were to be established dep
+[4/42] ^1-11,^1-12,^1-13  (3 blk, 652 src, 4071 payload) … 3.7s  Just as a lamp is seen to illuminate both itself and
+[5/42] ^1-14,^1-15  (2 blk, 914 src, 3854 payload) … 4.9s  If it is argued that this [lamp] is also like the af
+[6/42] ^1-16,^1-17,^1-18  (3 blk, 1181 src, 4773 payload) … 6.1s  In the treatise, that worldly agent is also asserted
+[7/42] ^1-19,^1-20,^1-21,^1-22  (4 blk, 1179 src, 3153 payload) … 7.2s  Furthermore, because it would follow that [darkness]
+[8/42] ^1-23,^1-24  (2 blk, 723 src, 3933 payload) … 5.8s  Objection: Since the means of valid cognition (*pram
+[9/42] ^1-25,^1-26  (2 blk, 970 src, 4407 payload) … 7.3s  Regarding the statement, “Valid cognition (*pramāṇa*
+[10/42] ^1-27,^1-28,^1-29  (3 blk, 673 src, 2286 payload) … 5.2s  For example, suppose there is water that is not very
+[11/42] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1163 src, 4254 payload) … 7.2s  If it is argued, “Therefore, valid cognition (*pramā
+[12/42] ^2-5,^2-6  (2 blk, 360 src, 2597 payload) … 4.7s  Furthermore, the intellect is not the means of valid
+[13/42] ^3-1,^3-2  (2 blk, 579 src, 3299 payload) … 6.2s  It is said:
+[14/42] ^3-3  (1 blk, 651 src, 4169 payload) … 7.9s  Objection: Doubt does not exist, because it does not
+[15/42] ^3-4,^3-5  (2 blk, 1128 src, 4811 payload) … 7.6s  The claim that "there is no doubt because of the pre
+[16/42] ^4-1,^4-2  (2 blk, 848 src, 3186 payload) … 4.8s  Objection: If you say, “Doubt exists regarding that 
+[17/42] ^5-1,^5-2,^5-3  (3 blk, 1190 src, 4586 payload) … 9.2s  Objection: That object upon which worldly people and
+[18/42] ^6-1  (1 blk, 211 src, 2858 payload) … 2.1s  Objection: You are asserting that [the self] is simp
+[19/42] ^7-1,^7-2,^7-3,^7-4  (4 blk, 1122 src, 4601 payload) … 6.8s  Objection: That which is devoid of parts is not a pr
+[20/42] ^7-5  (1 blk, 628 src, 3590 payload) … 11.1s  [Opponent:] But it is established just like *balbaja
+[21/42] ^7-6,^7-7  (2 blk, 1121 src, 4673 payload) … 9.8s  However, if you think that the examples of the barre
+[22/42] ^7-8,^7-9,^7-10,^7-11,^7-12  (5 blk, 1055 src, 3562 payload) … 6.4s  Furthermore:
+[23/42] ^7-13,^7-14,^7-15  (3 blk, 848 src, 3340 payload) … 10.0s  Furthermore, if establishment were produced by a log
+[24/42] ^7-16  (1 blk, 565 src, 3827 payload) … 3.9s  Here it is said:
+[25/42] ^8-1  (1 blk, 421 src, 2976 payload) … 3.4s  It is said:
+[26/42] ^9-1  (1 blk, 895 src, 3095 payload) … 5.1s  It is said:
+[27/42] ^10-1  (1 blk, 924 src, 4231 payload) … 8.4s  It is said:
+[28/42] ^10-2,^10-3,^10-4,^10-5,^10-6  (5 blk, 1183 src, 4881 payload) … 12.7s  "In this way, you who have fallen toward the subtle 
+[29/42] ^10-7,^10-8,^10-9,^10-10,^10-11  (5 blk, 1042 src, 3877 payload) … 9.0s  Just as Viṣṇu is known as the lion, the elephant, th
+[30/42] ^11-1  (1 blk, 194 src, 3413 payload) … 2.0s  Furthermore, verbal expression and frivolous cavilin
+[31/42] ^12-1,^12-2,^12-3  (3 blk, 811 src, 4463 payload) … 10.5s  Objection: If you claim that everything is a fallaci
+[32/42] ^12-4,^12-5  (2 blk, 1163 src, 4443 payload) … 10.9s  That which is called a "pseudo-reason" (*hetvābhāsa*
+[33/42] ^12-6  (1 blk, 1269 src, 4147 payload) … 10.6s  Objection: There exists a reason (*hetu*) that is ch
+[34/42] ^12-7,^12-8  (2 blk, 1092 src, 2361 payload) … 6.5s  Furthermore:
+[35/42] ^12-9  (1 blk, 987 src, 3856 payload) … 8.1s  It is said:
+[36/42] ^12-10  (1 blk, 471 src, 4012 payload) … 3.5s  Furthermore:
+[37/42] ^13-1,^13-2  (2 blk, 431 src, 2854 payload) … 8.2s  Objection: If you say, “Everything you have stated i
+[38/42] ^14-1,^14-2,^14-3,^14-4  (4 blk, 529 src, 4210 payload) … 3.3s  Objection: If one argues that there is a real refere
+[39/42] ^15-1,^15-2,^15-3  (3 blk, 1092 src, 3316 payload) … 6.3s  Objection: You perceive repetition in your speech; f
+[40/42] ^15-4,^15-5,^15-6,^15-7,^15-8,^15-9,^15-10  (7 blk, 804 src, 4056 payload) … 8.1s  Furthermore:
+[41/42] ^b-1  (1 blk, 136 src, 2043 payload) … 2.2s  The *Vaidalyaprakaraṇa* (The Thoroughly Grinding of 
+[42/42] ^b-2  (1 blk, 177 src, 2363 payload) … 3.1s  By the command of the great universal spiritual frie
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAq_-en.md  (106/106 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAq_-en.jsonl
+calls  42 planned for 106 blocks; 106 blocks translated
+note   38 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-12: 1→2, ^1-14: 1→5, ^1-23: 1→6, ^1-24: 1→3, ^1-25: 1→5, ^2-1: 1→3, ^2-2: 1→5, ^2-3: 1→3, ^3-1: 1→3 …
+
+===== 2026-12-21T04:47:09 --headings
+source     : 1-SOURCES/Commentaries/Na_3CAq_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 4.6s  The Treatise Known as *The Finely Woven Analysis* (*
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAq_-en.md  (20 heading(s) translated this run)

@@ -1,0 +1,100 @@
+
+===== 2026-12-21T10:28:50 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEG.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 118 total, 0 already in ledger, 118 to do
+batching   : 68 calls for 118 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/68] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6  (6 blk, 978 src, 2128 payload) … 9.1s  ! marker split failed; retrying 6 blocks singly
+    ^I-1 … 1.6s  In the language of India:
+    ^I-2 … 3.6s  Homage to the Bhagavat Ajita!
+    ^I-3 … 3.2s  Having bowed deeply with palms joined to that guru,
+    ^I-4 … 2.3s  I shall strive to analyze [these] through my own cap
+    ^I-5 … 3.3s  Desiring to provide a detailed classification, I hav
+    ^I-6 … 6.2s  This means that [the teaching] was spoken in accorda
+[2/68] ^1-1,^1-2,^1-3  (3 blk, 742 src, 3686 payload) … 10.8s  It is said:
+[3/68] ^2-1,^2-2  (2 blk, 296 src, 3675 payload) … 5.9s  Having thus spoken of them without distinction, one 
+[4/68] ^2-3,^2-4  (2 blk, 414 src, 3399 payload) … 7.0s  As for the other:
+[5/68] ^3-1,^3-2  (2 blk, 1113 src, 3824 payload) … 7.3s  Although saṃsāra and nirvāṇa are thus distinguished 
+[6/68] ^4-1,^4-2  (2 blk, 779 src, 4098 payload) … 13.0s  The characteristic of the nature of phenomena (*dhar
+[7/68] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1122 src, 4524 payload) … 10.2s  Whatever is the characteristic of phenomena (*dharma
+[8/68] ^5-7  (1 blk, 962 src, 3404 payload) … 10.6s  If it were exclusively non-existent and did not appe
+[9/68] ^6-1,^6-2  (2 blk, 848 src, 4579 payload) … 8.5s  If that is the case, one might wonder: should phenom
+[10/68] ^7-1,^7-2  (2 blk, 605 src, 4103 payload) … 6.4s  However, if one asks: “Since they are thus without d
+[11/68] ^7-3  (1 blk, 109 src, 2835 payload) … 2.7s  The definition consists of two parts:
+[12/68] ^7-4  (1 blk, 193 src, 3281 payload) … 4.3s  Regarding establishment: if either of these—non-exis
+[13/68] ^7-5  (1 blk, 132 src, 2726 payload) … 1.8s  That they are neither identical nor distinct is beca
+[14/68] ^7-6  (1 blk, 924 src, 3285 payload) … 11.4s  That which is the abiding and that wherein one abide
+[15/68] ^7-7  (1 blk, 1096 src, 4537 payload) … 8.1s  If one asks how this is uncommon (*asādhāraṇa*):
+[16/68] ^7-8  (1 blk, 1842 src, 2914 payload) … long block, 2 parts … 20.4s  Entering into the absence of the appearance of the a
+[17/68] ^7-9,^7-10,^7-11  (3 blk, 741 src, 2007 payload) … 5.7s  Furthermore, it should be understood that this is es
+[18/68] ^8-1  (1 blk, 304 src, 3425 payload) … 5.1s  Since it is now the turn to explain the entry into t
+[19/68] ^8-2  (1 blk, 158 src, 3141 payload) … 5.6s  Regarding that, the definition is as stated in the s
+[20/68] ^8-3  (1 blk, 265 src, 3084 payload) … 6.2s  Regarding that, the "basis" refers to all phenomena 
+[21/68] ^8-4  (1 blk, 224 src, 3496 payload) … 2.6s  Regarding that, "definitive discernment" refers to a
+[22/68] ^8-5  (1 blk, 470 src, 3381 payload) … 5.3s  Regarding that, "contact" (*sparśa*) refers to the a
+[23/68] ^8-6  (1 blk, 521 src, 3527 payload) … 6.1s  Since these are the objects of contact that are to b
+[24/68] ^8-7  (1 blk, 673 src, 3144 payload) … 6.3s  Since one arrives at the identity of that very [real
+[25/68] ^9-1  (1 blk, 356 src, 3141 payload) … 5.7s  Furthermore, how should one engage with that transfo
+[26/68] ^9-2  (1 blk, 356 src, 2474 payload) … 4.3s  Regarding that, first, entering into the nature cons
+[27/68] ^9-3  (1 blk, 431 src, 3435 payload) … 3.0s  Regarding that, engagement with the actual entity co
+[28/68] ^9-4  (1 blk, 289 src, 3396 payload) … 5.1s  Regarding the application to persons: the first two 
+[29/68] ^9-5,^9-6  (2 blk, 863 src, 3982 payload) … 9.6s  Regarding the entry into the distinctions: concernin
+[30/68] ^9-7  (1 blk, 295 src, 3573 payload) … 6.4s  Regarding that, engagement for the sake of purpose i
+[31/68] ^9-8  (1 blk, 104 src, 3517 payload) … 1.9s  Regarding the three types of distinctions, the disti
+[32/68] ^9-9  (1 blk, 150 src, 2394 payload) … 2.2s  The distinction of the object of observation arises 
+[33/68] ^9-10  (1 blk, 134 src, 2825 payload) … 1.5s  The distinction of application refers to the distinc
+[34/68] ^9-11  (1 blk, 342 src, 2658 payload) … 9.8s  In that regard, the support for the complete transfo
+[35/68] ^9-12  (1 blk, 385 src, 3415 payload) … 16.3s  Regarding the statement, "Engaging with the object o
+[36/68] ^9-13,^9-14  (2 blk, 956 src, 4392 payload) … 13.8s  In that regard, there are four ways of entering into
+[37/68] ^9-15  (1 blk, 393 src, 4000 payload) … 4.6s  Furthermore, there are two ways of entering into aut
+[38/68] ^9-16  (1 blk, 160 src, 2376 payload) … 4.2s  In that regard, entering into the defining character
+[39/68] ^9-17  (1 blk, 887 src, 3633 payload) … 13.0s  From the non-appearance [of these], there are two:
+[40/68] ^9-18  (1 blk, 280 src, 3567 payload) … 3.2s  Regarding appearances: it is because all phenomena a
+[41/68] ^9-19  (1 blk, 95 src, 1928 payload) … 6.0s  Regarding that, there are four ways of engaging with
+[42/68] ^9-20  (1 blk, 105 src, 2262 payload) … 2.7s  By attaining the supreme state of abiding in bliss,
+[43/68] ^9-21  (1 blk, 75 src, 2568 payload) … 2.3s  Because the Teacher has attained mastery, he realize
+[44/68] ^9-22  (1 blk, 176 src, 2184 payload) … 5.9s  Because one has attained mastery over instruction, o
+[45/68] ^9-23  (1 blk, 152 src, 2339 payload) … 3.3s  In that regard, engagement through thorough knowledg
+[46/68] ^9-24  (1 blk, 678 src, 2979 payload) … 13.9s  Regarding that, the thorough knowledge of the antido
+[47/68] ^9-25  (1 blk, 1516 src, 4827 payload) … long block, 2 parts … 35.5s  In that regard, the thorough knowledge of characteri
+[48/68] ^9-26,^9-27,^9-28  (3 blk, 1089 src, 2355 payload) … 13.3s  In that regard, the thorough knowledge of the distin
+[49/68] ^9-29,^9-30  (2 blk, 176 src, 2029 payload) … 4.9s  It is eternal because its basis, the *dharmakāya*, i
+[50/68] ^9-31,^9-32,^9-33,^9-34,^9-35,^9-36  (6 blk, 1022 src, 3119 payload) … 8.5s  Regarding that, thorough knowledge consists of: dist
+[51/68] ^9-37,^9-38,^9-39,^9-40,^9-41,^9-42,^9-43,^9-44,^9-45,^9-46  (10 blk, 1095 src, 3433 payload) … 9.4s  Regarding the engagement in mental attention (*manas
+[52/68] ^9-47,^9-48,^9-49,^9-50,^9-51,^9-52  (6 blk, 978 src, 3267 payload) … 8.5s  Regarding the phrase “from observing in that way”: a
+[53/68] ^9-53,^9-54,^9-55  (3 blk, 581 src, 3177 payload) … 10.9s  That which is called “non-conceptual primordial wisd
+[54/68] ^9-56  (1 blk, 84 src, 2890 payload) … 1.8s  Now, as for how a bodhisattva applies themselves: th
+[55/68] ^9-57  (1 blk, 147 src, 2548 payload) … 3.2s  Furthermore, engagement in the application is of fou
+[56/68] ^9-58  (1 blk, 165 src, 2558 payload) … 2.8s  Through the application of thorough realization, one
+[57/68] ^9-59  (1 blk, 354 src, 2690 payload) … 11.4s  Regarding the phrase "by means of the application of
+[58/68] ^9-60  (1 blk, 395 src, 3404 payload) … 5.4s  Through the ultimate application (*niṣṭhāprayoga*), 
+[59/68] ^9-61  (1 blk, 413 src, 3591 payload) … 7.2s  Regarding that, entering into the disadvantages cons
+[60/68] ^9-62  (1 blk, 175 src, 3644 payload) … 4.1s  In the same way, just as contaminated consciousness 
+[61/68] ^9-63  (1 blk, 572 src, 3380 payload) … 11.8s  Furthermore, for example, just as the aggregates are
+[62/68] ^9-64  (1 blk, 69 src, 3106 payload) … 1.8s  The fourth fault is the lack of a basis for designat
+[63/68] ^9-65  (1 blk, 233 src, 3526 payload) … 3.2s  Therefore, the transformation of the basis (*āśrayap
+[64/68] ^10-1  (1 blk, 431 src, 3934 payload) … 9.4s  It has already been explained how unreal conceptuali
+[65/68] ^11-1,^11-2,^11-3  (3 blk, 915 src, 4252 payload) … 17.6s  Regarding what has already been explained—how the un
+[66/68] ^11-4,^11-5,^11-6  (3 blk, 943 src, 4675 payload) … 12.9s  In the same way, water exists only in a state of cla
+[67/68] ^b-1  (1 blk, 85 src, 2989 payload) … 3.9s  The commentary on the *Dharmadharmatāvibhaṅga* compo
+[68/68] ^b-2  (1 blk, 71 src, 3224 payload) … 2.1s  Translated by the Kashmiri Paṇḍita Mahājana and the 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEG-en.md  (118/118 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEG-en.jsonl
+calls  68 planned for 118 blocks; 118 blocks translated
+note   1 batch(es) fell back to one-block calls: ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6
+note   50 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-2: 4→3, ^I-5: 3→1, ^I-6: 1→3, ^1-1: 1→4, ^1-2: 1→4, ^1-3: 1→4, ^2-1: 1→3, ^2-3: 1→2, ^3-1: 1→3 …
+
+===== 2026-12-21T10:37:39 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEG.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 68 total, 0 already in ledger, 68 to do
+batching   : 4 call(s) for 68 heading(s)
+[1/4] 20 heading(s) ^0… 11.3s  The Commentary on the *Dharmadharmatāvibhaṅga* (Dist
+[2/4] 20 heading(s) ^8-3-0… 12.1s  Definitive Investigation (*niścaya*)
+[3/4] 20 heading(s) ^9-6-4-3-0… 9.0s  Appearance
+[4/4] 8 heading(s) ^9-9-3-0… 7.4s  The fault of having no basis for designating a perso
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEG-en.md  (68 heading(s) translated this run)

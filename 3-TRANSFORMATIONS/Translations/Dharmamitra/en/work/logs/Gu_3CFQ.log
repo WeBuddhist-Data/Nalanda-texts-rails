@@ -1,0 +1,79 @@
+
+===== 2026-12-20T19:35:28 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFQ.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 124 total, 0 already in ledger, 124 to do
+batching   : 48 calls for 124 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/48] ^I-1  (1 blk, 101 src, 1061 payload) … 3.6s  The Explanation of the Chapter on the Ethical Discip
+[2/48] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1129 src, 2682 payload) … 16.8s  Regarding the statement, “One should understand that
+[3/48] ^1-9,^1-10  (2 blk, 412 src, 3441 payload) … 6.1s  ! marker split failed; retrying 2 blocks singly
+    ^1-9 … 6.2s  Regarding the statement, "Furthermore, this should b
+    ^1-10 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+99.0s  Regarding this, from the phrase "relying upon the et
+[4/48] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1191 src, 4046 payload) … 24.8s  The eleven aspects of the ethical discipline of acti
+[5/48] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (6 blk, 1161 src, 4201 payload) … 17.0s  “Not finding delight” refers to the future. The futu
+[6/48] ^2-11,^2-12,^2-13  (3 blk, 934 src, 4083 payload) … 11.8s  What is speech that is impure together with its moti
+[7/48] ^2-14,^2-15,^2-16,^2-17,^2-18  (5 blk, 853 src, 4590 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.7s  What is meant by not restoring, in every respect, ac
+[8/48] ^2-19,^2-20,^2-21,^2-22,^2-23,^2-24  (6 blk, 995 src, 3485 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+100.1s  Regarding the purpose of acting as a companion: it i
+[9/48] ^2-25  (1 blk, 364 src, 3043 payload) … 5.4s  Regarding the essential summary for acting as a comp
+[10/48] ^2-26,^2-27,^2-28  (3 blk, 1045 src, 4588 payload) … 15.8s  “Teaching the Dharma through [words] that are well-c
+[11/48] ^2-29,^2-30,^2-31,^2-32  (4 blk, 1160 src, 3111 payload) … 22.8s  This is because it is taught in accordance with what
+[12/48] ^2-33,^2-34,^2-35  (3 blk, 790 src, 4299 payload) … 12.1s  The summary of the meaning of fears is the teaching 
+[13/48] ^2-36,^2-37,^2-38  (3 blk, 1067 src, 4222 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+103.0s  In brief, the summarized meaning of the sorrows that
+[14/48] ^2-39  (1 blk, 53 src, 3430 payload) … 6.3s  The sūtra concerning the purpose of procuring the ne
+[15/48] ^2-40,^2-41,^2-42,^2-43  (4 blk, 437 src, 4218 payload) … 9.1s  The sūtra on the meaning of providing a proper dwell
+[16/48] ^2-44,^2-45,^2-46,^2-47,^2-48  (5 blk, 925 src, 3165 payload) … 8.5s  From the *Sūtra on Acting in Accordance with the Min
+[17/48] ^2-49,^2-50,^2-51,^2-52  (4 blk, 993 src, 2839 payload) … 16.3s  Regarding the passage beginning with, “As for how on
+[18/48] ^2-53  (1 blk, 157 src, 3050 payload) … 13.5s  Furthermore, the sūtra concerning the meaning of tru
+[19/48] ^2-54  (1 blk, 276 src, 2581 payload) … 11.0s  Regarding the sūtra on the meaning of subjugation, t
+[20/48] ^2-55  (1 blk, 64 src, 2899 payload) … 2.4s  The sūtra on the purpose of miraculous powers is for
+[21/48] ^3-1  (1 blk, 75 src, 2772 payload) … 2.8s  By the phrase "the threefold aggregate of ethical di
+[22/48] ^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9  (8 blk, 1086 src, 3718 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+103.2s  By the phrase “in the training of a bodhisattva,” it
+[23/48] ^3-10  (1 blk, 112 src, 2620 payload) … 3.6s  Regarding the expression "vision of primordial wisdo
+[24/48] ^3-11,^3-12,^3-13  (3 blk, 1056 src, 3375 payload) … 11.1s  What is indicated by the expression “the four dharma
+[25/48] ^3-14,^3-15,^3-16  (3 blk, 943 src, 4281 payload) … 10.6s  Whatever fault is incurred by a fully ordained membe
+[26/48] ^3-17,^3-18,^3-19,^3-20,^3-21,^3-22,^3-23  (7 blk, 1148 src, 4902 payload) … 16.0s  Regarding the phrase “with the hand, a clod, or a st
+[27/48] ^3-24,^3-25,^3-26,^3-27  (4 blk, 820 src, 3174 payload) … 8.5s  Regarding the phrase “one who regards [them] as qual
+[28/48] ^3-28  (1 blk, 562 src, 3478 payload) … 5.9s  One should say: "Based on the grounds as they have b
+[29/48] ^3-29  (1 blk, 274 src, 3376 payload) … 5.6s  The faults of bodhisattvas should be understood as b
+[30/48] ^3-30,^3-31  (2 blk, 304 src, 4005 payload) … 3.4s  In that regard, a *pārājika* (defeat) is a major off
+[31/48] ^3-32  (1 blk, 282 src, 3065 payload) … 2.4s  In that regard, whatever is committed through ignora
+[32/48] ^3-33  (1 blk, 280 src, 3090 payload) … 3.5s  In that regard, whatever is committed through a mino
+[33/48] ^3-34  (1 blk, 587 src, 3833 payload) … 7.9s  One should understand that even when the basis is of
+[34/48] ^3-35,^3-36  (2 blk, 1167 src, 4838 payload) … 9.1s  Regarding increase: if someone commits one, two, thr
+[35/48] ^4-1  (1 blk, 146 src, 3000 payload) … 8.6s  The sūtra on the meaning of difficult ethical discip
+[36/48] ^5-1  (1 blk, 251 src, 3616 payload) … 3.0s  The sūtra on the meaning of ethical discipline (*śīl
+[37/48] ^6-1  (1 blk, 495 src, 2781 payload) … 7.5s  The essential meaning of the ethical discipline of a
+[38/48] ^7-1  (1 blk, 98 src, 3269 payload) … 2.5s  Regarding the sūtra on the meaning of ethical discip
+[39/48] ^7-2,^7-3,^7-4,^7-5,^7-6  (5 blk, 1038 src, 4726 payload) … 9.1s  If one asks, "With how many qualities is it endowed?
+[40/48] ^7-7  (1 blk, 102 src, 2194 payload) … 3.8s  If one asks, "How many aspects are there?"
+[41/48] ^7-8  (1 blk, 141 src, 2222 payload) … 2.6s  Regarding the classification of its essential nature
+[42/48] ^7-9  (1 blk, 345 src, 2507 payload) … 4.2s  The maturation of the marks of a great being (*mahāp
+[43/48] ^8-1  (1 blk, 273 src, 3065 payload) … 3.9s  The essential sūtra on the meaning of ethical discip
+[44/48] ^9-1  (1 blk, 446 src, 3718 payload) … 12.4s  The essential meaning of ethical discipline (*śīla*)
+[45/48] ^10-1,^10-2  (2 blk, 1110 src, 4414 payload) … 12.2s  The sūtra on the meaning of the ten aspects of compl
+[46/48] ^11-1,^11-2,^11-3,^11-4  (4 blk, 1125 src, 4508 payload) … 12.7s  Regarding the sūtra on the meaning of the five types
+[47/48] ^b-1  (1 blk, 88 src, 2233 payload) … 2.5s  The explanation of the chapter on the ethical discip
+[48/48] ^b-2  (1 blk, 112 src, 2251 payload) … 1.8s  It was translated, edited, and finalized by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFQ-en.md  (124/124 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFQ-en.jsonl
+calls  48 planned for 124 blocks; 124 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-9,^1-10
+note   36 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→2, ^2-1: 1→12, ^2-2: 1→11, ^2-11: 1→6, ^2-25: 1→7, ^2-26: 1→5, ^2-29: 1→9, ^2-30: 1→5, ^2-31: 1→13 …
+
+===== 2026-12-20T19:50:22 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFQ.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 40 total, 0 already in ledger, 40 to do
+batching   : 2 call(s) for 40 heading(s)
+[1/2] 20 heading(s) ^0… 20.0s  The Commentary on the Chapter on the Ethical Discipl
+[2/2] 20 heading(s) ^3-4-1-0… 26.1s  Essential Nature (*svabhāva*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFQ-en.md  (40 heading(s) translated this run)

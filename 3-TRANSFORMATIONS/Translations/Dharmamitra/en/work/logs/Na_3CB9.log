@@ -1,0 +1,141 @@
+
+===== 2026-12-21T05:02:54 blocks
+source     : 1-SOURCES/Commentaries/Na_3CB9.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 170 total, 0 already in ledger, 170 to do
+batching   : 103 calls for 170 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/103] ^I-1  (1 blk, 172 src, 1147 payload) … 1.6s  In the language of India:
+[2/103] ^1-1  (1 blk, 362 src, 1901 payload) … 3.4s  If the great king of prayers, the *Bhadracaryā-praṇi
+[3/103] ^1-2  (1 blk, 189 src, 2630 payload) … 2.0s  Regarding that, the passage beginning with "As many 
+[4/103] ^1-3  (1 blk, 1085 src, 4063 payload) … 6.4s  The term *ji snyed* means "as many as there are," re
+[5/103] ^1-4,^1-5,^1-6,^1-7  (4 blk, 660 src, 1945 payload) … 4.7s  Now, the homage performed by means of the individual
+[6/103] ^1-8  (1 blk, 787 src, 2884 payload) … 4.6s  It is just as it has been stated in such passages.
+[7/103] ^1-9,^1-10,^1-11,^1-12  (4 blk, 915 src, 4471 payload) … 5.5s  Likewise, the mental prostration is expressed by the
+[8/103] ^1-13,^1-14,^1-15  (3 blk, 922 src, 4379 payload) … 6.0s  Now, with the words beginning “To those whose praise
+[9/103] ^1-16,^1-17  (2 blk, 552 src, 4176 payload) … 4.0s  ! marker split failed; retrying 2 blocks singly
+    ^1-16 … 7.6s  Regarding the passage beginning with “Of all the Vic
+    ^1-17 … 1.7s  Alternatively, the phrase "an inexhaustible ocean of
+[10/103] ^2-1  (1 blk, 763 src, 4377 payload) … 5.1s  Now, two types of offerings—those that are surpassab
+[11/103] ^2-2,^2-3,^2-4,^2-5  (4 blk, 709 src, 4494 payload) … 5.8s  Regarding the phrase, “Whatever offerings are unsurp
+[12/103] ^3-1  (1 blk, 124 src, 2886 payload) … 5.1s  The teaching on the confession of misdeeds by way of
+[13/103] ^3-2  (1 blk, 107 src, 2669 payload) … 2.1s  In that regard, if one asks what the causes that mot
+[14/103] ^3-3  (1 blk, 50 src, 2271 payload) … 3.1s  If one asks what the basis is:
+[15/103] ^3-4  (1 blk, 323 src, 2293 payload) … 2.5s  As for the essential nature:
+[16/103] ^4-1,^4-2  (2 blk, 844 src, 3470 payload) … 7.7s  Now, with the words “And all beings of the ten direc
+[17/103] ^4-3  (1 blk, 399 src, 3599 payload) … 6.4s  If one asks: "Since the term 'beings' (*jagat*) expr
+[18/103] ^5-1,^5-2,^5-3  (3 blk, 1113 src, 3527 payload) … 5.6s  Now, the exhortation to turn the wheel of Dharma is 
+[19/103] ^6-1,^6-2  (2 blk, 718 src, 4409 payload) … 4.6s  Now, with the words, “To those who intend to demonst
+[20/103] ^7-1,^7-2  (2 blk, 461 src, 3594 payload) … 4.5s  Now, regarding the complete dedication of the immeas
+[21/103] ^8-1  (1 blk, 670 src, 2928 payload) … 5.5s  Now, for the eighth [section], the detailed classifi
+[22/103] ^8-2  (1 blk, 39 src, 3548 payload) … 1.3s  In that regard, from the perspective of intention, i
+[23/103] ^8-3,^8-4  (2 blk, 659 src, 3875 payload) … 6.1s  Furthermore, that is of three kinds:
+[24/103] ^8-5,^8-6  (2 blk, 507 src, 3688 payload) … 6.3s  Regarding the intention to completely purify the Bud
+[25/103] ^8-7  (1 blk, 459 src, 2824 payload) … 3.8s  The superior intention (*adhyāśaya*) for all sentien
+[26/103] ^8-8,^8-9,^8-10,^8-11  (4 blk, 1011 src, 4797 payload) … 8.1s  Now, by way of demonstrating the abandonment of disc
+[27/103] ^8-12  (1 blk, 1871 src, 5053 payload) … long block, 2 parts … 17.5s  Thus it is said:
+[28/103] ^8-13,^8-14,^8-15,^8-16  (4 blk, 1073 src, 2358 payload) … 8.9s  Regarding the phrase “the language of the gods” and 
+[29/103] ^8-17  (1 blk, 132 src, 3072 payload) … 4.0s  Regarding the statement, "That is the application un
+[30/103] ^8-18  (1 blk, 1231 src, 3802 payload) … 13.6s  "From [them]" means from karma, the afflictions (*kl
+[31/103] ^8-19,^8-20  (2 blk, 932 src, 2217 payload) … 4.7s  This fourth aspect, which benefits the generation of
+[32/103] ^8-21  (1 blk, 252 src, 3761 payload) … 2.1s  The fifth aspect is armor.
+[33/103] ^8-22  (1 blk, 195 src, 2005 payload) … 2.2s  Regarding the phrase, “Bringing the conduct of awake
+[34/103] ^8-23  (1 blk, 167 src, 2529 payload) … 1.5s  Having understood the mental activities of sentient 
+[35/103] ^8-24  (1 blk, 328 src, 3174 payload) … 5.9s  Regarding the phrase, “I shall perfectly demonstrate
+[36/103] ^8-25,^8-26  (2 blk, 533 src, 3698 payload) … 7.3s  The sixth aspect is associating with bodhisattvas wh
+[37/103] ^8-27,^8-28  (2 blk, 509 src, 4009 payload) … 4.6s  Regarding the seventh aspect, pleasing the spiritual
+[38/103] ^8-29,^8-30  (2 blk, 718 src, 4122 payload) … 3.9s  The eighth aspect is the manifestation of the Tathāg
+[39/103] ^8-31,^8-32  (2 blk, 747 src, 4510 payload) … 5.4s  The ninth aspect concerns the activity of upholding 
+[40/103] ^8-33  (1 blk, 691 src, 3654 payload) … 7.3s  The tenth aspect, the attainment of the inexhaustibl
+[41/103] ^8-34  (1 blk, 392 src, 3281 payload) … 3.8s  The eleventh aspect is engagement. That, moreover, c
+[42/103] ^8-35  (1 blk, 650 src, 2688 payload) … 8.2s  Regarding that, there are two ways of engaging in th
+[43/103] ^8-36,^8-37,^8-38  (3 blk, 1022 src, 4806 payload) … 10.8s  If that were the case, would it not follow that beca
+[44/103] ^8-39,^8-40,^8-41,^8-42,^8-43  (5 blk, 701 src, 4457 payload) … 6.9s  It is said, “The four inconceivables were taught.”
+[45/103] ^8-44  (1 blk, 567 src, 2574 payload) … 5.5s  Thus it was said.
+[46/103] ^8-45,^8-46,^8-47,^8-48,^8-49  (5 blk, 1120 src, 4377 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.8s  Engaging with the Speech of the Buddha:
+[47/103] ^8-50,^8-51,^8-52  (3 blk, 481 src, 2762 payload) … 3.8s  Even throughout many tens of billions of *kalpas*,
+[48/103] ^8-53  (1 blk, 609 src, 3038 payload) … 4.8s  Regarding the engagement in turning the wheel of Dha
+[49/103] ^8-54  (1 blk, 432 src, 3765 payload) … 3.3s  Regarding the entry into the progression of eons (*k
+[50/103] ^8-55  (1 blk, 465 src, 2721 payload) … 3.6s  Regarding the vision of the Tathāgatas and the entry
+[51/103] ^8-56  (1 blk, 1538 src, 5060 payload) … long block, 2 parts … 9.4s  Regarding the engagement in the actualization of bud
+[52/103] ^8-57  (1 blk, 1805 src, 2896 payload) … long block, 2 parts … 13.3s  Regarding the engagement in approaching the presence
+[53/103] ^8-58,^8-59,^8-60  (3 blk, 159 src, 1444 payload) … 4.7s  ! marker split failed; retrying 3 blocks singly
+    ^8-58 … 0.9s  As it is also said:
+    ^8-59 … 1.9s  Because immeasurable sentient beings,
+    ^8-60 … 1.3s  Thus it was said.
+[54/103] ^8-61  (1 blk, 133 src, 1775 payload) … 1.8s  The twelfth aspect is power (*bala*). Furthermore, i
+[55/103] ^8-62  (1 blk, 407 src, 2319 payload) … 4.0s  Because it is accomplished, it is "miraculous power"
+[56/103] ^8-63,^8-64  (2 blk, 768 src, 3688 payload) … 9.9s  Regarding the phrase “by the power of the vehicle” (
+[57/103] ^8-65  (1 blk, 222 src, 3448 payload) … 1.8s  Regarding the phrase "and the powers of conduct," be
+[58/103] ^8-66  (1 blk, 132 src, 2974 payload) … 2.7s  The so-called "power of loving-kindness" (*maitrībal
+[59/103] ^8-67,^8-68,^8-69,^8-70,^8-71  (5 blk, 658 src, 4146 payload) … 5.8s  That which is called the “power of merit” (*puṇyabal
+[60/103] ^8-72  (1 blk, 146 src, 2527 payload) … 5.4s  That which is called "the power of primordial wisdom
+[61/103] ^8-73  (1 blk, 55 src, 2567 payload) … 1.5s  That which is called the "power of wisdom" is so nam
+[62/103] ^8-74  (1 blk, 75 src, 2709 payload) … 1.2s  The power of skillful means (*upāya*) is so called b
+[63/103] ^8-75  (1 blk, 224 src, 2273 payload) … 2.1s  That which is called the "power of meditative concen
+[64/103] ^8-76  (1 blk, 136 src, 2408 payload) … 5.9s  Regarding the phrase "the powers of awakening" (*bod
+[65/103] ^8-77  (1 blk, 32 src, 2533 payload) … 1.1s  The thirteenth aspect is the antidote.
+[66/103] ^8-78,^8-79,^8-80,^8-81  (4 blk, 611 src, 3185 payload) … 4.0s  Regarding that, the third aspect—concerning the subd
+[67/103] ^8-82,^8-83  (2 blk, 1086 src, 3375 payload) … 8.1s  One also purifies through the power of the remedy (*
+[68/103] ^8-84  (1 blk, 821 src, 2771 payload) … 8.0s  Furthermore, by realizing that all phenomena are sel
+[69/103] ^8-85  (1 blk, 2250 src, 5321 payload) … long block, 2 parts … 17.9s  One should have faith in this way: "This exceptional
+[70/103] ^8-86,^8-87  (2 blk, 719 src, 2004 payload) … 4.8s  In the same way, by the very act of manifesting the 
+[71/103] ^8-88  (1 blk, 593 src, 3357 payload) … 4.1s  Also, from the *Three Hundred Stanzas*:
+[72/103] ^8-89,^8-90,^8-91,^8-92  (4 blk, 1040 src, 4033 payload) … 6.6s  Some might say: "While minor and middling sinful act
+[73/103] ^8-93,^8-94,^8-95,^8-96  (4 blk, 392 src, 2593 payload) … 4.0s  ! marker split failed; retrying 4 blocks singly
+    ^8-93 … 6.8s  If one asks how such statements as these are to be i
+    ^8-94 … 1.4s  As it is also said:
+    ^8-95 … 2.3s  Though the unwise commit even a slight misdeed, they
+    ^8-96 … 0.8s  Thus it was said.
+[74/103] ^8-97  (1 blk, 820 src, 2663 payload) … 7.2s  Furthermore, in order to bring about benefit and hap
+[75/103] ^8-98  (1 blk, 495 src, 3761 payload) … 4.6s  Regarding the phrase, "Completely destroys the power
+[76/103] ^8-99,^8-100  (2 blk, 630 src, 3212 payload) … 4.4s  “Render the powers of Māra utterly powerless,” it is
+[77/103] ^8-101  (1 blk, 72 src, 2803 payload) … 1.5s  Now, the fourteenth aspect, which is the activity of
+[78/103] ^8-102  (1 blk, 1691 src, 4654 payload) … long block, 2 parts … 12.0s  That activity is also taught in two verses through e
+[79/103] ^8-103  (1 blk, 104 src, 1195 payload) … 1.6s  The fifteenth aspect is the dedication that follows 
+[80/103] ^8-104  (1 blk, 405 src, 1811 payload) … 2.8s  Regarding that, the dedication of training in emulat
+[81/103] ^8-105  (1 blk, 1444 src, 3986 payload) … 10.8s  The dedication of one’s training in emulation of the
+[82/103] ^8-106,^8-107,^8-108  (3 blk, 428 src, 1713 payload) … 5.0s  What is his aspiration? It is as the noble Mañjuśrī,
+[83/103] ^8-109,^8-110,^8-111  (3 blk, 483 src, 3035 payload) … 3.3s  Regarding the sixteenth aspect, the application, the
+[84/103] ^9-1  (1 blk, 391 src, 2724 payload) … 2.7s  Now, regarding the ninth point: as for how long this
+[85/103] ^10-1  (1 blk, 108 src, 2992 payload) … 1.2s  The tenth point concerns the benefits of aspirationa
+[86/103] ^10-2  (1 blk, 206 src, 3200 payload) … 2.3s  In that regard, there are four aspects of possessing
+[87/103] ^10-3  (1 blk, 1179 src, 4129 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+67.0s  Regarding this, the merit of offering a vast and ext
+[88/103] ^10-4  (1 blk, 438 src, 1529 payload) … 3.1s  Regarding the vision of the Tathāgata through the ab
+[89/103] ^10-5  (1 blk, 496 src, 2693 payload) … 3.8s  The statement beginning with "They have obtained the
+[90/103] ^10-6  (1 blk, 609 src, 4008 payload) … 7.3s  Fourth, the benefit of exhausting karmic obscuration
+[91/103] ^10-7  (1 blk, 73 src, 2730 payload) … 3.2s  That which is endowed with the "other shore" is also
+[92/103] ^10-8  (1 blk, 920 src, 3874 payload) … 6.9s  Regarding that, the summary of the causes consists o
+[93/103] ^10-9  (1 blk, 734 src, 4134 payload) … 8.4s  As for that which is subsumed by the result: it cons
+[94/103] ^10-10  (1 blk, 778 src, 3710 payload) … 5.3s  Furthermore, regarding the benefits of attaining eve
+[95/103] ^11-1  (1 blk, 304 src, 3249 payload) … 3.1s  Now, the intermediate dedication is taught as follow
+[96/103] ^11-2  (1 blk, 358 src, 3992 payload) … 6.9s  Now, secondly, regarding the teaching on the dedicat
+[97/103] ^12-1  (1 blk, 331 src, 3015 payload) … 2.9s  Now, with the first half-verse, [the text] speaks of
+[98/103] ^13-1,^13-2  (2 blk, 458 src, 4200 payload) … 3.8s  Having seen the Bhagavān Amitābha face-to-face, one 
+[99/103] ^14-1  (1 blk, 744 src, 3868 payload) … 7.3s  Receiving the prophecy and accomplishing the welfare
+[100/103] ^15-1  (1 blk, 412 src, 3291 payload) … 3.5s  "From that" means that one receives the prophecy fro
+[101/103] ^a-1,^a-2  (2 blk, 184 src, 2482 payload) … 1.5s  Through whatever stainless, virtuous merit has been 
+[102/103] ^b-1  (1 blk, 116 src, 2826 payload) … 1.7s  The Commentary on the *Ārya-Bhadracaryā-praṇidhāna-r
+[103/103] ^b-2  (1 blk, 130 src, 2133 payload) … 3.2s  Translated, edited, and finalized by the Kashmiri pr
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB9-en.md  (170/170 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB9-en.jsonl
+calls  103 planned for 170 blocks; 170 blocks translated
+note   3 batch(es) fell back to one-block calls: ^1-16,^1-17; ^8-58,^8-59,^8-60; ^8-93,^8-94,^8-95,^8-96
+note   84 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-1: 1→13, ^1-3: 1→13, ^1-4: 1→5, ^1-5: 1→3, ^1-8: 1→11, ^1-16: 1→7, ^2-1: 1→18, ^2-5: 1→3, ^3-3: 1→2 …
+
+===== 2026-12-21T05:14:46 --headings
+source     : 1-SOURCES/Commentaries/Na_3CB9.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 86 total, 0 already in ledger, 86 to do
+batching   : 5 call(s) for 86 heading(s)
+[1/5] 20 heading(s) ^0… 4.2s  The Explanatory Commentary on the Noble Great King o
+[2/5] 20 heading(s) ^8-1-0… 7.6s  Intention (*āśaya*)
+[3/5] 20 heading(s) ^8-11-4-0… 4.9s  Entering into the engagement of the eons (*kalpa*).
+[4/5] 20 heading(s) ^8-15-0… 5.6s  Dedication following the example of the Buddhas and 
+[5/5] 6 heading(s) ^14-0… 1.3s  Receiving the Prophecy
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB9-en.md  (86 heading(s) translated this run)

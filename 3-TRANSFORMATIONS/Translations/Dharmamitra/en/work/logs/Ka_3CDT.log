@@ -1,0 +1,130 @@
+
+===== 2026-12-20T19:35:16 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDT.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 461 total, 0 already in ledger, 461 to do
+batching   : 92 calls for 461 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/92] ^I-1,^I-2,^I-3  (3 blk, 422 src, 1576 payload) … 19.5s  In the language of India: *Ārya-śālistambasya ṭīkā*
+[2/92] ^1-1  (1 blk, 222 src, 2561 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+101.6s  Regarding this, the summarized meaning of this sūtra
+[3/92] ^1-2  (1 blk, 127 src, 2814 payload) … 15.6s  In that regard, the introduction (*nidāna*) is the c
+[4/92] ^1-3  (1 blk, 176 src, 2900 payload) … 7.2s  The introduction is applied according to the specifi
+[5/92] ^1-4  (1 blk, 343 src, 3107 payload) … 14.1s  What is the entity to be thoroughly known?
+[6/92] ^1-5  (1 blk, 83 src, 3000 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+192.2s  By means of this very path, through the thorough kno
+[7/92] ^1-6  (1 blk, 73 src, 2856 payload) … 3.4s  The fruit of thorough knowledge is twofold:
+[8/92] ^1-7  (1 blk, 84 src, 2564 payload) … 2.7s  In that regard, that which is surpassable consists o
+[9/92] ^1-8  (1 blk, 95 src, 1998 payload) … 2.6s  The unsurpassed is buddhahood itself. These two [poi
+[10/92] ^1-9,^1-10  (2 blk, 239 src, 2322 payload) … 4.6s  If one asks, “How is that to be thoroughly known?”
+[11/92] ^1-11  (1 blk, 480 src, 2550 payload) … 10.0s  The purpose is to abandon the obscurations and to en
+[12/92] ^1-12  (1 blk, 108 src, 3043 payload) … 2.7s  Furthermore, since that path also enables bodhisattv
+[13/92] ^2-1  (1 blk, 151 src, 2986 payload) … 5.0s  Furthermore, the statement of the purpose is for the
+[14/92] ^3-1  (1 blk, 103 src, 3164 payload) … 6.9s  The meaning of the words, the transitions, and the r
+[15/92] ^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9  (8 blk, 1176 src, 3596 payload) … 16.4s  Regarding this, the phrase “Thus [have I heard]” (ev
+[16/92] ^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (7 blk, 858 src, 3406 payload) … 8.8s  Furthermore, that city is the foremost among all cit
+[17/92] ^3-17,^3-18,^3-19,^3-20,^3-21  (5 blk, 1058 src, 3154 payload) … 8.9s  Regarding the enumeration of the majority, it is sai
+[18/92] ^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30  (9 blk, 1099 src, 3419 payload) … 11.4s  Since the *śrāvakas* also possess the mental disposi
+[19/92] ^3-31,^3-32,^3-33,^3-34,^3-35,^3-36,^3-37,^3-38,^3-39,^3-40  (10 blk, 888 src, 3416 payload) … 8.7s  Now, the introductory narrative (*nidāna*) is explai
+[20/92] ^3-41,^3-42,^3-43,^3-44,^3-45  (5 blk, 900 src, 2990 payload) … 13.9s  The noble Śāriputra is the foremost of those endowed
+[21/92] ^3-46,^3-47,^3-48  (3 blk, 1155 src, 4309 payload) … 20.5s  The Blessed One taught the Dharma through the four t
+[22/92] ^3-49,^3-50  (2 blk, 185 src, 3537 payload) … 5.4s  ! marker split failed; retrying 2 blocks singly
+    ^3-49 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+97.1s  Since it is not asserted [that the Buddha] is like d
+    ^3-50 … 10.3s  The introduction has been explained.
+[23/92] ^3-51,^3-52,^3-53,^3-54,^3-55,^3-56,^3-57,^3-58,^3-59  (9 blk, 1161 src, 3520 payload) … 10.6s  Now, the noble Maitreya repeats the words of the Ble
+[24/92] ^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66,^3-67,^3-68,^3-69  (10 blk, 1128 src, 3217 payload) … 14.9s  The term "aggregate of suffering" (*duḥkha-skandha*)
+[25/92] ^3-70,^3-71,^3-72,^3-73,^3-74,^3-75,^3-76,^3-77  (8 blk, 1146 src, 3029 payload) … 10.2s  In that regard, the projecting members (*ākṣepāṅga*)
+[26/92] ^3-78,^3-79,^3-80,^3-81,^3-82,^3-83  (6 blk, 662 src, 3131 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+105.0s  Ignorance (*avidyā*) has no conditions of a discorda
+[27/92] ^3-84,^3-85,^3-86,^3-87  (4 blk, 260 src, 2578 payload) … 9.4s  Now, in order to teach thorough knowledge (*parijñā*
+[28/92] ^3-88  (1 blk, 75 src, 1801 payload) … 5.8s  Based on the distinction between the conditioned (*s
+[29/92] ^3-89  (1 blk, 83 src, 1964 payload) … 1.7s  In that regard, the conditioned consists of the four
+[30/92] ^3-90,^3-91,^3-92  (3 blk, 540 src, 2719 payload) … 9.3s  The unconditioned (*asaṃskṛta*) is *nirvāṇa*, charac
+[31/92] ^3-93,^3-94,^3-95,^3-96,^3-97,^3-98,^3-99,^3-100,^3-101  (9 blk, 1077 src, 3893 payload) … 14.8s  In that regard, conceptualizing reality (*tattva*) a
+[32/92] ^3-102,^3-103,^3-104,^3-105,^3-106,^3-107,^3-108,^3-109  (8 blk, 1111 src, 3890 payload) … 11.6s  Therefore, the cause is designated by the name of th
+[33/92] ^3-110,^3-111  (2 blk, 342 src, 2463 payload) … 4.4s  Right mindfulness is the limb that completely purifi
+[34/92] ^3-112,^3-113,^3-114,^3-115,^3-116,^3-117,^3-118,^3-119,^3-120  (9 blk, 1176 src, 3684 payload) … 8.0s  Now, the unsurpassed fruit of thorough knowledge is 
+[35/92] ^3-121,^3-122  (2 blk, 252 src, 2305 payload) … 2.3s  “Those in training” (*śaikṣa*) and “those beyond tra
+[36/92] ^3-123,^3-124  (2 blk, 555 src, 2898 payload) … 6.1s  Now, in order to demonstrate what the Blessed One in
+[37/92] ^3-125,^3-126,^3-127,^3-128,^3-129,^3-130,^3-131,^3-132  (8 blk, 1083 src, 4375 payload) … 8.3s  In this regard, although ignorance and the rest depe
+[38/92] ^3-133,^3-134,^3-135,^3-136,^3-137,^3-138,^3-139,^3-140,^3-141,^3-142  (10 blk, 1105 src, 3745 payload) … 8.1s  In order to demonstrate that this dependent originat
+[39/92] ^3-143,^3-144,^3-145,^3-146,^3-147,^3-148,^3-149,^3-150  (8 blk, 1114 src, 3663 payload) … 10.1s  By this, causelessness and discordant causes are ref
+[40/92] ^3-151,^3-152,^3-153,^3-154,^3-155,^3-156,^3-157,^3-158  (8 blk, 1038 src, 3483 payload) … 10.6s  Therefore, cognitions that are characterized by clin
+[41/92] ^3-159,^3-160,^3-161,^3-162  (4 blk, 1172 src, 3704 payload) … 9.6s  Clinging to entities and a self is the root of all f
+[42/92] ^3-163,^3-164,^3-165,^3-166,^3-167,^3-168,^3-169,^3-170,^3-171  (9 blk, 1108 src, 4796 payload) … 11.4s  Thus it has been said: “There is no phenomenon whats
+[43/92] ^3-172,^3-173,^3-174,^3-175,^3-176,^3-177,^3-178  (7 blk, 1033 src, 3351 payload) … 16.4s  Therefore, it is said: "Whoever sees the Dharma as i
+[44/92] ^3-179,^3-180,^3-181  (3 blk, 1102 src, 3814 payload) … 10.8s  If one wonders, “If this dependent origination (*pra
+[45/92] ^3-182,^3-183,^3-184,^3-185,^3-186,^3-187,^3-188,^3-189,^3-190,^3-191  (10 blk, 1086 src, 4249 payload) … 16.9s  Regarding the phrase "with causes and with condition
+[46/92] ^3-192,^3-193,^3-194,^3-195,^3-196,^3-197,^3-198,^3-199,^3-200,^3-201  (10 blk, 848 src, 3176 payload) … 20.4s  Regarding the term "conformity to dependent originat
+[47/92] ^3-202  (1 blk, 52 src, 1872 payload) … 10.7s  Alternatively, the preceding phrases should be under
+[48/92] ^3-203,^3-204,^3-205,^3-206  (4 blk, 328 src, 2328 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+95.2s  By the phrase “because of two” and so forth, the sec
+[49/92] ^3-207,^3-208,^3-209  (3 blk, 612 src, 2742 payload) … 6.4s  In order to demonstrate the third characteristic, it
+[50/92] ^3-210,^3-211,^3-212,^3-213  (4 blk, 465 src, 3373 payload) … 4.0s  It is as follows:
+[51/92] ^3-214,^3-215,^3-216,^3-217,^3-218,^3-219,^3-220  (7 blk, 833 src, 3061 payload) … 11.9s  Regarding that, the statement, “The seed does not th
+[52/92] ^3-221,^3-222,^3-223,^3-224  (4 blk, 538 src, 2751 payload) … 3.9s  Regarding this, the statement “the earth element per
+[53/92] ^3-225  (1 blk, 118 src, 2380 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+90.6s  The statement, "The earth element also does not thin
+[54/92] ^3-226,^3-227,^3-228,^3-229,^3-230,^3-231,^3-232,^3-233,^3-234,^3-235  (10 blk, 1011 src, 3570 payload) … 23.4s  Having thus dispelled the views of the non-Buddhists
+[55/92] ^3-236,^3-237  (2 blk, 200 src, 2135 payload) … 4.8s  These do not arise from the *prakṛti* (primordial na
+[56/92] ^3-238,^3-239,^3-240,^3-241,^3-242,^3-243,^3-244,^3-245,^3-246,^3-247  (10 blk, 909 src, 2972 payload) … 21.1s  In order to demonstrate that these five characterist
+[57/92] ^3-248,^3-249,^3-250,^3-251  (4 blk, 480 src, 2729 payload) … 7.1s  Regarding the statement, "Whatever kind of seed is s
+[58/92] ^3-252  (1 blk, 117 src, 2105 payload) … 2.5s  By the statement, "Internal dependent origination al
+[59/92] ^3-253  (1 blk, 108 src, 2196 payload) … 10.0s  The passage beginning with “conditioned by ignorance
+[60/92] ^3-254  (1 blk, 191 src, 2263 payload) … 4.7s  In this regard, the statement, "Ignorance also does 
+[61/92] ^3-255,^3-256,^3-257,^3-258,^3-259,^3-260,^3-261,^3-262,^3-263,^3-264  (10 blk, 936 src, 3436 payload) … 16.2s  “Having gathered” means that the subtle particles (*
+[62/92] ^3-265,^3-266,^3-267,^3-268,^3-269,^3-270,^3-271,^3-272,^3-273,^3-274  (10 blk, 468 src, 2871 payload) … 13.1s  The conceit of “I” and “mine” is the self (*ātman*).
+[63/92] ^3-275,^3-276,^3-277,^3-278,^3-279,^3-280  (6 blk, 510 src, 2400 payload) … 9.2s  Because it is born from karma, it is not "born of Ma
+[64/92] ^3-281,^3-282  (2 blk, 308 src, 2385 payload) … 10.9s  Having previously taught the nature of the entities 
+[65/92] ^3-283,^3-284,^3-285,^3-286,^3-287,^3-288,^3-289,^3-290,^3-291  (9 blk, 1076 src, 3754 payload) … 19.8s  That which perceives the six distinct elements as be
+[66/92] ^3-292,^3-293  (2 blk, 156 src, 2872 payload) … 3.1s  ! marker split failed; retrying 2 blocks singly
+    ^3-292 … 4.3s  The phrase "and so forth" refers to those whose bodi
+    ^3-293 … 4.5s  The remainder is not explained here, as it is easy t
+[67/92] ^3-294,^3-295,^3-296,^3-297,^3-298,^3-299,^3-300,^3-301,^3-302,^3-303  (10 blk, 1110 src, 3127 payload) … 24.5s  Regarding the statement, “Because it is a great dark
+[68/92] ^3-304,^3-305,^3-306,^3-307  (4 blk, 372 src, 2594 payload) … 16.1s  Regarding the phrase “for the sake of appropriation”
+[69/92] ^3-308,^3-309,^3-310,^3-311,^3-312  (5 blk, 1133 src, 3245 payload) … 24.9s  Now, regarding the erroneous comprehension of both t
+[70/92] ^3-313,^3-314,^3-315,^3-316,^3-317,^3-318,^3-319,^3-320,^3-321  (9 blk, 1189 src, 4410 payload) … 28.5s  Ignorance (*avidyā*) is of two kinds:
+[71/92] ^3-322,^3-323,^3-324,^3-325  (4 blk, 891 src, 3438 payload) … 30.5s  Alternatively, those formations (*saṃskāra*) that ha
+[72/92] ^3-326,^3-327,^3-328,^3-329,^3-330,^3-331,^3-332  (7 blk, 1139 src, 4282 payload) … 17.3s  Regarding the statement, “This is called ‘name-and-f
+[73/92] ^3-333,^3-334,^3-335,^3-336,^3-337,^3-338,^3-339,^3-340,^3-341,^3-342  (10 blk, 626 src, 2975 payload) … 8.9s  When experiencing suffering, to mentally aspire for 
+[74/92] ^3-343,^3-344,^3-345,^3-346,^3-347,^3-348,^3-349,^3-350,^3-351,^3-352  (10 blk, 1109 src, 3154 payload) … 16.6s  The phrase “in that way” serves as a conclusion; it 
+[75/92] ^3-353,^3-354,^3-355,^3-356,^3-357,^3-358,^3-359  (7 blk, 675 src, 2780 payload) … 13.5s  Regarding the phrase “not subject to disintegration”
+[76/92] ^3-360,^3-361,^3-362,^3-363,^3-364,^3-365,^3-366,^3-367,^3-368  (9 blk, 1121 src, 3376 payload) … 17.6s  If [the continuum] were to proceed without interrupt
+[77/92] ^3-369,^3-370,^3-371,^3-372,^3-373,^3-374,^3-375,^3-376,^3-377,^3-378  (10 blk, 1019 src, 3485 payload) … 29.5s  By the phrase “In that regard,” and so forth, the ca
+[78/92] ^3-379,^3-380,^3-381,^3-382  (4 blk, 419 src, 2420 payload) … 8.0s  These demonstrate the selflessness of the person (*p
+[79/92] ^3-383  (1 blk, 482 src, 2773 payload) … 15.5s  If the seed of consciousness—which is conditioned by
+[80/92] ^3-384  (1 blk, 73 src, 3334 payload) … 1.5s  By the analogy of a reflection, it is to be experien
+[81/92] ^3-385  (1 blk, 121 src, 2903 payload) … 5.8s  By the analogy of the lunar mandala, [this refers to
+[82/92] ^3-386,^3-387,^3-388  (3 blk, 532 src, 3667 payload) … 15.0s  By means of the analogy of fire, [the text] demonstr
+[83/92] ^3-389,^3-390,^3-391,^3-392,^3-393,^3-394,^3-395  (7 blk, 917 src, 3821 payload) … 13.8s  By the phrase “viewed in five ways,” and so forth, v
+[84/92] ^3-396,^3-397,^3-398  (3 blk, 762 src, 3414 payload) … 11.7s  “Because of dissimilarity” means being born from the
+[85/92] ^3-399  (1 blk, 604 src, 3760 payload) … 14.7s  With this in mind, the Bhagavān stated in another sū
+[86/92] ^3-400,^3-401,^3-402,^3-403,^3-404,^3-405,^3-406,^3-407,^3-408,^3-409  (10 blk, 801 src, 3873 payload) … 9.8s  The phrase “whosoever” and so forth indicates the in
+[87/92] ^3-410,^3-411,^3-412,^3-413,^3-414,^3-415,^3-416,^3-417,^3-418,^3-419  (10 blk, 950 src, 3118 payload) … 12.6s  That which is called “evil” (pāpa) is so called beca
+[88/92] ^3-420,^3-421,^3-422,^3-423,^3-424,^3-425,^3-426,^3-427,^3-428,^3-429  (10 blk, 995 src, 3473 payload) … 15.5s  “What is this like?” refers to the thought: “Is that
+[89/92] ^3-430,^3-431,^3-432,^3-433,^3-434,^3-435,^3-436,^3-437,^3-438,^3-439  (10 blk, 1181 src, 3335 payload) … 24.5s  Because one takes up rebirth again and again within 
+[90/92] ^3-440,^3-441,^3-442,^3-443  (4 blk, 513 src, 2527 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+24.0s  Because they have abandoned the view of a self, they
+[91/92] ^a-1  (1 blk, 120 src, 2381 payload) … 1.6s  Whatever explanation I have given, to the best of my
+[92/92] ^b-1  (1 blk, 84 src, 2206 payload) … 1.4s  The extensive commentary on the Noble Rice Seedling 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDT-en.md  (461/461 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDT-en.jsonl
+calls  92 planned for 461 blocks; 461 blocks translated
+note   2 batch(es) fell back to one-block calls: ^3-49,^3-50; ^3-292,^3-293
+note   25 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→2, ^1-1: 1→8, ^1-4: 1→4, ^1-6: 1→3, ^1-9: 1→3, ^3-47: 1→2, ^3-62: 1→2, ^3-123: 1→3, ^3-149: 1→3, ^3-179: 1→2 …
+
+===== 2026-12-20T20:03:43 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDT.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 62 total, 0 already in ledger, 62 to do
+batching   : 4 call(s) for 62 heading(s)
+[1/4] 20 heading(s) ^0… 15.4s  The Extensive Commentary on the Noble Rice Seedling 
+[2/4] 20 heading(s) ^3-4-1-0… 12.8s  The Phenomena of the Result (*phala-dharma*)
+[3/4] 20 heading(s) ^3-6-2-3-2-0… 12.2s  Internal Dependent Origination
+[4/4] 2 heading(s) ^b-0… 1.2s  Colophon
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDT-en.md  (62 heading(s) translated this run)

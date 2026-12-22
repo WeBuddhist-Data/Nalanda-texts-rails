@@ -1,0 +1,45 @@
+
+===== 2026-12-20T13:21:15 blocks
+source     : 1-SOURCES/Commentaries/At_3CHx_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 151 total, 0 already in ledger, 151 to do
+batching   : 22 calls for 151 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1  (1 blk, 115 src, 1058 payload) … 5.0s  In the language of India: *Mūlāpattiṭīkā*
+[2/22] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (8 blk, 1089 src, 2706 payload) … 13.7s  The fourteen downfalls are arranged in seven pairs. 
+[3/22] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (8 blk, 1072 src, 3532 payload) … 11.2s  Endowed with compassion and learned in the treatises
+[4/22] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (10 blk, 1040 src, 2780 payload) … 20.8s  "Accomplishments follow the master,"
+[5/22] ^1-27,^1-28,^1-29,^1-30,^1-31,^1-32,^1-33  (7 blk, 1169 src, 3231 payload) … 13.1s  The cause of these two downfalls is meeting gurus wh
+[6/22] ^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43  (10 blk, 928 src, 3591 payload) … 13.5s  Abandoning the bodhicitta and disparaging the philos
+[7/22] ^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51,^1-52  (9 blk, 1083 src, 2948 payload) … 10.1s  The other pertains to the Śrāvakas.
+[8/22] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61  (9 blk, 1037 src, 3604 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+144.5s  Conceptualizing phenomena—which are devoid of names 
+[9/22] ^1-62,^1-63,^1-64,^1-65,^1-66,^1-67  (6 blk, 975 src, 3178 payload) … 14.2s  If [the samaya] is impaired through the door of inte
+[10/22] ^1-68  (1 blk, 713 src, 3396 payload) … 13.6s  In order for those of middling and inferior capaciti
+[11/22] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1075 src, 4335 payload) … 24.6s  With respect to the main body of the text, for each 
+[12/22] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20  (10 blk, 951 src, 3174 payload) … 25.7s  The method for preventing [the arising of anger] is,
+[13/22] ^2-21,^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30  (10 blk, 646 src, 2584 payload) … 20.5s  One’s own tenet system consists of the two types of 
+[14/22] ^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40  (10 blk, 605 src, 2627 payload) … 14.2s  “Censuring the aggregates” refers to grasping the en
+[15/22] ^2-41,^2-42,^2-43,^2-44,^2-45,^2-46,^2-47,^2-48,^2-49,^2-50  (10 blk, 581 src, 2562 payload) … 16.3s  The condition is due to the power of misdeeds.
+[16/22] ^2-51,^2-52,^2-53,^2-54,^2-55,^2-56,^2-57,^2-58,^2-59,^2-60  (10 blk, 574 src, 2428 payload) … 9.1s  The commitments (*samaya*) refer to the commitments 
+[17/22] ^2-61,^2-62,^2-63  (3 blk, 248 src, 2234 payload) … 4.7s  Therefore, having overcome pride,
+[18/22] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8,^3-9,^3-10  (10 blk, 1175 src, 3293 payload) … 13.4s  If those fourteen are condensed, there are three: pr
+[19/22] ^3-11,^3-12,^3-13  (3 blk, 540 src, 2943 payload) … 15.8s  If they degenerate, every kind of fault will arise. 
+[20/22] ^a-1,^a-2,^a-3,^a-4  (4 blk, 513 src, 3244 payload) … 14.0s  Because I failed to meet with holy companions and gu
+[21/22] ^b-1  (1 blk, 207 src, 2462 payload) … 7.4s  This concludes the commentary on the root downfalls,
+[22/22] ^b-2  (1 blk, 67 src, 2434 payload) … 7.5s  It was translated by that very paṇḍita and the trans
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHx_-en.md  (151/151 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CHx_-en.jsonl
+calls  22 planned for 151 blocks; 151 blocks translated
+note   14 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-3: 2→1, ^1-6: 3→2, ^1-11: 4→5, ^1-18: 1→3, ^1-20: 1→3, ^1-23: 1→2, ^1-34: 1→3, ^1-39: 1→4, ^1-66: 3→1 …
+
+===== 2026-12-20T13:28:28 --headings
+source     : 1-SOURCES/Commentaries/At_3CHx_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 9 total, 0 already in ledger, 9 to do
+batching   : 1 call(s) for 9 heading(s)
+[1/1] 9 heading(s) ^0… 2.2s  The Extensive Commentary on the Root Downfalls
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CHx_-en.md  (9 heading(s) translated this run)

@@ -1,0 +1,655 @@
+
+===== 2026-12-20T18:40:07 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CEz_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1035 total, 0 already in ledger, 1035 to do
+batching   : 503 calls for 1035 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/503] ^I-1,^I-2,^I-3  (3 blk, 258 src, 1443 payload) … 3.0s  In the language of India:
+[2/503] ^1-1  (1 blk, 193 src, 2079 payload) … 9.5s  *Evaṃ mayā śrutaṃ ekasmin samaye bhagavān |
+[3/503] ^1-2  (1 blk, 109 src, 2043 payload) … 2.5s  Regarding the manner of sound, there are also three 
+[4/503] ^1-3  (1 blk, 475 src, 2653 payload) … 11.3s  Regarding the application of grammatical case ending
+[5/503] ^1-4,^1-5,^1-6  (3 blk, 1148 src, 4920 payload) … 19.0s  Regarding the power of the expressive capacity (*śak
+[6/503] ^1-7,^1-8,^1-9,^1-10,^1-11  (5 blk, 691 src, 3995 payload) … 11.5s  Glory, renown, and primordial wisdom,
+[7/503] ^1-12  (1 blk, 686 src, 3431 payload) … 9.7s  Thus it was said:
+[8/503] ^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21,^1-22  (10 blk, 943 src, 4448 payload) … 16.4s  Regarding the designation of a special name: instead
+[9/503] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (10 blk, 1133 src, 3128 payload) … 33.4s  Regarding my statement "ātman," the non-Buddhists wh
+[10/503] ^1-33,^1-34,^1-35  (3 blk, 386 src, 2498 payload) … 15.5s  Time is of three kinds:
+[11/503] ^1-36  (1 blk, 106 src, 2411 payload) … 2.0s  There are two ways of explaining according to the ac
+[12/503] ^1-37  (1 blk, 47 src, 2460 payload) … 10.7s  The application of the modes of explanation refers t
+[13/503] ^1-38  (1 blk, 82 src, 2641 payload) … 1.6s  The presentation of the introductory narrative (*nid
+[14/503] ^1-39,^1-40,^1-41,^1-42,^1-43,^1-44,^1-45  (7 blk, 1032 src, 3294 payload) … 15.0s  Regarding the introduction, the phrase “Thus have I 
+[15/503] ^1-46,^1-47,^1-48,^1-49,^1-50,^1-51  (6 blk, 1129 src, 3893 payload) … 14.0s  Thinking, "I shall attain such [a state]," one shoul
+[16/503] ^1-52,^1-53,^1-54  (3 blk, 1012 src, 3301 payload) … 9.8s  By means of these words, one emanates as the Causal 
+[17/503] ^1-55  (1 blk, 137 src, 2604 payload) … 6.0s  In this regard, the signs of meditative equipoise an
+[18/503] ^1-56,^1-57,^1-58,^1-59,^1-60  (5 blk, 843 src, 3946 payload) … 11.2s  The first is *e*, which is the emptiness of all phen
+[19/503] ^1-61,^1-62,^1-63,^1-64,^1-65,^1-66  (6 blk, 1069 src, 3173 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+101.2s  Regarding the first support, that which enters from 
+[20/503] ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74  (8 blk, 1145 src, 2935 payload) … 10.9s  ! marker split failed; retrying 8 blocks singly
+    ^1-67 … 4.2s  Thus it was said.
+    ^1-68 … 4.8s  Furthermore, through familiarity with that, there ar
+    ^1-69 … 5.0s  Immutability is the sign of the view;
+    ^1-70 …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+47.9s  These should be understood as the signs of conduct.
+    ^1-71 …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+28.5s  The second [point] is explained according to the gra
+    ^1-72 … 16.6s  The action seal (*karmamudrā*) is characterized by e
+    ^1-73 … 10.5s  One should meditate on one's own body as being endow
+    ^1-74 … 3.1s  "In order to thoroughly accomplish the natural goal,
+[21/503] ^1-75,^1-76,^1-77,^1-78  (4 blk, 1172 src, 3365 payload) … 19.8s  To summarize the meaning according to the manner of 
+[22/503] ^1-79  (1 blk, 211 src, 3154 payload) … 10.5s  There are three ways to meditate on that very [reali
+[23/503] ^1-80,^1-81,^1-82,^1-83,^1-84  (5 blk, 729 src, 3390 payload) … 11.2s  Regarding that, the concise generation stage for emp
+[24/503] ^1-85,^1-86,^1-87,^1-88  (4 blk, 805 src, 3087 payload) … 7.1s  One should meditate on the Lord of Mudrās, the *māyā
+[25/503] ^1-89  (1 blk, 406 src, 2110 payload) … 6.3s  Furthermore, by meditating in short sessions during 
+[26/503] ^1-90,^1-91  (2 blk, 896 src, 3804 payload) … 19.1s  Furthermore, the practitioner should meditate on the
+[27/503] ^1-92,^1-93  (2 blk, 1020 src, 4741 payload) … 12.6s  Regarding the indivisible Mahāmudrā:
+[28/503] ^1-94,^1-95  (2 blk, 866 src, 3090 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+82.2s  Vairocana is the teacher of Yoga Tantra.
+[29/503] ^1-96  (1 blk, 387 src, 3769 payload) … 52.5s  The *bodhisattva* is the perfection of one’s own wel
+[30/503] ^1-97  (1 blk, 280 src, 3714 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+273.6s  Having thus granted permission and expressed approva
+[31/503] ^1-98  (1 blk, 223 src, 3218 payload) … 7.6s  In this context, the object of knowledge (*jñeya*) i
+[32/503] ^1-99  (1 blk, 545 src, 3091 payload) … 5.1s  Regarding the path, "Vajrasattva" refers to the view
+[33/503] ^1-100  (1 blk, 166 src, 3379 payload) … 3.0s  The resultant Vajrasattva is the Dharmakāya.
+[34/503] ^1-101  (1 blk, 167 src, 3801 payload) … 2.5s  According to the presentation, Vajrasattva is the tw
+[35/503] ^1-102,^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111  (10 blk, 815 src, 4393 payload) … 10.6s  The detailed explanation of that meaning is presente
+[36/503] ^1-112  (1 blk, 521 src, 2446 payload) … 8.8s  The manner of applying these explanations follows th
+[37/503] ^1-113  (1 blk, 101 src, 3290 payload) … 4.7s  The completion stage consists of relying upon the wi
+[38/503] ^1-114  (1 blk, 646 src, 4058 payload) … 13.7s  Furthermore, regarding reliance upon the wisdom of a
+[39/503] ^1-115,^1-116,^1-117,^1-118  (4 blk, 746 src, 4055 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+55.9s  Furthermore, regarding the intermediate passion base
+[40/503] ^1-119,^1-120  (2 blk, 539 src, 2394 payload) … 9.1s  In this regard, Mahāmudrā is the non-dual primordial
+[41/503] ^1-121  (1 blk, 737 src, 3545 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 32s
+
+STOPPED at ^1-121: cat-translate failed after 6 attempts: <urlopen error _ssl.c:1126: The handshake operation timed out>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CEz_-en.md  (123/1035 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CEz_-en.jsonl
+calls  503 planned for 1035 blocks; 123 blocks translated
+note   1 batch(es) fell back to one-block calls: ^1-67,^1-68,^1-69,^1-70,^1-71,^1-72,^1-73,^1-74
+note   42 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-3: 1→2, ^1-1: 1→5, ^1-2: 1→4, ^1-3: 1→8, ^1-4: 1→3, ^1-5: 1→5, ^1-6: 1→4, ^1-9: 1→9, ^1-12: 1→9 …
+note   run stopped early at ^1-121; re-run to resume
+
+===== 2026-12-20T19:05:28 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CEz_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 345 total, 0 already in ledger, 345 to do
+batching   : 18 call(s) for 345 heading(s)
+[1/18] 20 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+
+STOPPED at ^0: cat-translate failed after 6 attempts: <urlopen error [Errno 54] Connection reset by peer>
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CEz_-en.md  (0 heading(s) translated this run)
+
+===== 2026-12-20T20:57:02 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CEz_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1035 total, 123 already in ledger, 912 to do
+batching   : 463 calls for 912 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/463] ^1-121  (1 blk, 737 src, 3545 payload) … 20.1s  Thus it was said.
+[2/463] ^1-122,^1-123  (2 blk, 903 src, 4559 payload) … 19.8s  What is the condensation of the names?
+[3/463] ^1-124,^1-125  (2 blk, 713 src, 4552 payload) … 22.7s  By condensing the name *Hevajra*, both the teacher a
+[4/463] ^1-126,^1-127,^1-128,^1-129  (4 blk, 902 src, 4235 payload) … 13.8s  Alternatively, the preceding [terms] are condensed i
+[5/463] ^1-130  (1 blk, 457 src, 2729 payload) … 8.3s  In this regard, the *causal continuum* (*hetutantra*
+[6/463] ^1-131  (1 blk, 189 src, 3056 payload) … 5.5s  Having thus taught the Teacher who expresses and the
+[7/463] ^1-132  (1 blk, 66 src, 3368 payload) … 5.2s  The objects of focus are also twofold: the generatio
+[8/463] ^1-133  (1 blk, 56 src, 3302 payload) … 4.0s  There are two ways of generating [the visualization]
+[9/463] ^1-134  (1 blk, 468 src, 2588 payload) … 8.7s  In general, from the phrase “the focal point is the 
+[10/463] ^1-135  (1 blk, 73 src, 3057 payload) … 9.2s  The individual focal points, such as the stiffening 
+[11/463] ^1-136,^1-137,^1-138,^1-139  (4 blk, 281 src, 3515 payload) … 13.8s  The focal points of the completion stage consist of 
+[12/463] ^1-140  (1 blk, 105 src, 1886 payload) … 4.0s  Regarding the method for practicing that, there are 
+[13/463] ^1-141  (1 blk, 67 src, 2099 payload) … 7.4s  There are two causes for generation: the generation 
+[14/463] ^1-142,^1-143,^1-144,^1-145,^1-146,^1-147,^1-148,^1-149,^1-150,^1-151  (10 blk, 1006 src, 2989 payload) … 12.8s  Regarding that, the first is the generation stage (*
+[15/463] ^1-152,^1-153,^1-154,^1-155  (4 blk, 993 src, 2850 payload) … 28.2s  By means of this, one should take entities, which ar
+[16/463] ^1-156,^1-157  (2 blk, 833 src, 3973 payload) … 25.8s  Furthermore, there are the generation stage (*utpatt
+[17/463] ^1-158  (1 blk, 175 src, 3763 payload) … 3.4s  The completion stage consists of four parts:
+[18/463] ^1-159  (1 blk, 67 src, 3322 payload) … 1.9s  To understand the nature of great primordial wisdom,
+[19/463] ^1-160  (1 blk, 52 src, 3550 payload) … 2.6s  Regarding the training to be understood, there are t
+[20/463] ^1-161  (1 blk, 93 src, 2236 payload) … 6.5s  This is the differentiation of the established categ
+[21/463] ^1-162  (1 blk, 48 src, 1990 payload) … 7.0s  "Great primordial wisdom abides in the body," which 
+[22/463] ^1-163  (1 blk, 78 src, 1972 payload) … 3.2s  "Abiding in the body, yet not born from the body"—th
+[23/463] ^1-164  (1 blk, 60 src, 2027 payload) … 2.9s  The nature of phenomena (*dharmatā*) is twofold:
+[24/463] ^1-165  (1 blk, 85 src, 1931 payload) … 9.5s  "Having completely abandoned all conceptualization" 
+[25/463] ^1-166  (1 blk, 62 src, 2025 payload) … 5.6s  There are four divisions concerning the presentation
+[26/463] ^1-167  (1 blk, 27 src, 1948 payload) … 2.0s  The second conceptualization [establishes] the defin
+[27/463] ^1-168  (1 blk, 19 src, 1850 payload) … 2.4s  By the third, the qualities;
+[28/463] ^1-169  (1 blk, 54 src, 1695 payload) … 2.4s  The fourth [point] demonstrates that the nature of s
+[29/463] ^1-170  (1 blk, 84 src, 1670 payload) … 8.5s  Regarding the practice of meditation, there are two 
+[30/463] ^1-171  (1 blk, 75 src, 1798 payload) … 2.8s  There are three ways of taking the clear realization
+[31/463] ^1-172  (1 blk, 455 src, 2352 payload) … 13.2s  In that regard, those possessed of passion rely upon
+[32/463] ^1-173  (1 blk, 672 src, 3648 payload) … 18.6s  Freedom from attachment is the *samayamudrā*, the me
+[33/463] ^1-174  (1 blk, 61 src, 3039 payload) … 2.5s  Mahāmudrā is twofold: that which is like one free fr
+[34/463] ^1-175  (1 blk, 367 src, 3599 payload) … 6.8s  Regarding that, the supreme manifestation of such a 
+[35/463] ^1-176  (1 blk, 524 src, 2890 payload) … 20.0s  In that regard, that which is like the one possessed
+[36/463] ^1-177  (1 blk, 138 src, 3777 payload) … 4.6s  Taking the fruition as the path consists of the four
+[37/463] ^1-178  (1 blk, 634 src, 3676 payload) … 11.5s  The presentation of the support, the *vajra* body, b
+[38/463] ^1-179  (1 blk, 94 src, 3439 payload) … 3.8s  Regarding that, the formal presentation consists of:
+[39/463] ^1-180  (1 blk, 69 src, 3374 payload) … 2.4s  Regarding that, the number is thirty-two, namely: Ab
+[40/463] ^1-181  (1 blk, 66 src, 3627 payload) … 3.2s  Karma is the reason for being straightforward and de
+[41/463] ^1-182  (1 blk, 63 src, 2036 payload) … 2.5s  Their respective characteristics consist in upholdin
+[42/463] ^1-183  (1 blk, 669 src, 2516 payload) … 17.7s  Their locations are the right, the left, and so fort
+[43/463] ^1-184,^1-185,^1-186,^1-187,^1-188  (5 blk, 453 src, 3967 payload) … 14.8s  The classification into primary and secondary is est
+[44/463] ^1-189,^1-190  (2 blk, 218 src, 2221 payload) … 5.1s  The nature consists in the systematic application of
+[45/463] ^1-191,^1-192  (2 blk, 374 src, 2594 payload) … 16.9s  Regarding the generation stage (*utpattikrama*):
+[46/463] ^1-193,^1-194  (2 blk, 552 src, 3240 payload) … 9.2s  Regarding that, the completion stage (*niṣpannakrama
+[47/463] ^1-195  (1 blk, 385 src, 3898 payload) … 8.6s  In that regard, "one's own body endowed with the met
+[48/463] ^1-196  (1 blk, 83 src, 3238 payload) … 5.8s  Non-dual Mahāmudrā has two aspects:
+[49/463] ^1-197  (1 blk, 488 src, 3913 payload) … 8.0s  Engaging with the supported phenomena is the insepar
+[50/463] ^1-198  (1 blk, 649 src, 3521 payload) … 12.5s  Alternatively:
+[51/463] ^1-199,^1-200,^1-201  (3 blk, 175 src, 3316 payload) … 4.0s  Their signs are threefold:
+[52/463] ^1-202  (1 blk, 83 src, 1812 payload) … 4.0s  Regarding the classification of the vows, there are 
+[53/463] ^1-203  (1 blk, 87 src, 2001 payload) … 5.4s  Regarding the application of the modes of explanatio
+[54/463] ^1-204  (1 blk, 165 src, 2046 payload) … 4.0s  There are three aspects to the etymological definiti
+[55/463] ^1-205  (1 blk, 86 src, 2390 payload) … 3.8s  In that regard, summarizing the many into the few co
+[56/463] ^1-206  (1 blk, 49 src, 2347 payload) … 2.4s  The binding of the external body is the binding with
+[57/463] ^1-207  (1 blk, 46 src, 2180 payload) … 2.1s  The supreme binding of bliss consists of joy and the
+[58/463] ^1-208  (1 blk, 25 src, 1817 payload) … 3.9s  There are two ways of classifying the methods of exp
+[59/463] ^1-209  (1 blk, 83 src, 1727 payload) … 5.9s  The application according to the generation stage an
+[60/463] ^1-210  (1 blk, 130 src, 1905 payload) … 3.9s  In that regard, the path consists of the moon and th
+[61/463] ^1-211  (1 blk, 92 src, 2171 payload) … 3.9s  The fruition consists of the three kāyas and the thr
+[62/463] ^1-212  (1 blk, 105 src, 2350 payload) … 8.1s  The completion stage has three parts: relying on the
+[63/463] ^1-213  (1 blk, 171 src, 2421 payload) … 3.5s  Furthermore, applying the body of another as wisdom 
+[64/463] ^1-214  (1 blk, 107 src, 2419 payload) … 4.8s  One’s own body endowed with skillful means consists 
+[65/463] ^1-215  (1 blk, 50 src, 2431 payload) … 9.0s  Regarding the application to suchness, there are als
+[66/463] ^1-216  (1 blk, 64 src, 2320 payload) … 2.1s  The common [teachings] consist of the Four Truths an
+[67/463] ^1-217  (1 blk, 172 src, 2136 payload) … 11.7s  The distinction is between the supreme and the non-s
+[68/463] ^1-218  (1 blk, 95 src, 2184 payload) … 2.7s  Regarding the presentation of the reasons in the man
+[69/463] ^1-219  (1 blk, 152 src, 2369 payload) … 4.3s  In that regard, the perfectly complete Buddha is est
+[70/463] ^1-220  (1 blk, 132 src, 2574 payload) … 3.3s  The Buddha is the bodhisattva of the tenth bhūmi; si
+[71/463] ^1-221  (1 blk, 28 src, 2368 payload) … 4.0s  There are two types of clear realization (abhisamaya
+[72/463] ^1-222  (1 blk, 100 src, 2262 payload) … 2.3s  Training in the winds of the upper gateway as the an
+[73/463] ^1-223  (1 blk, 45 src, 2053 payload) … 2.1s  There are two aspects to the winds:
+[74/463] ^1-224  (1 blk, 52 src, 1864 payload) … 9.4s  In that regard, "knowledge" refers to knowing outer 
+[75/463] ^1-225  (1 blk, 101 src, 1967 payload) … 4.8s  Regarding that, the "external" refers to the applica
+[76/463] ^1-226  (1 blk, 63 src, 1961 payload) … 2.8s  This refers to the correlation of the number of peta
+[77/463] ^1-227  (1 blk, 480 src, 2400 payload) … 11.7s  Having realized these to be of a completely pure nat
+[78/463] ^1-228  (1 blk, 69 src, 3049 payload) … 3.1s  Regarding the training in bodhicitta, there are two 
+[79/463] ^1-229  (1 blk, 262 src, 3172 payload) … 12.7s  Regarding the grammatical analysis of the terms:
+[80/463] ^1-230  (1 blk, 73 src, 2475 payload) … 1.5s  Regarding the application of the method of explanati
+[81/463] ^1-231  (1 blk, 375 src, 3088 payload) … 22.3s  Regarding that, in the generation stage as well, the
+[82/463] ^1-232  (1 blk, 109 src, 3528 payload) … 2.5s  The completion stage has three parts: relying on the
+[83/463] ^1-233  (1 blk, 398 src, 3137 payload) … 10.0s  In that regard, that which relies upon wisdom is the
+[84/463] ^1-234  (1 blk, 678 src, 4235 payload) … 15.2s  Regarding the meditation on one’s own body as the me
+[85/463] ^1-235,^1-236,^1-237  (3 blk, 1175 src, 4308 payload) … 15.1s  Non-dual Mahāmudrā is also *caṇḍālī*, who is fierce 
+[86/463] ^1-238,^1-239  (2 blk, 989 src, 4719 payload) … 17.5s  Furthermore, regarding the system of the tantra: sin
+[87/463] ^1-240  (1 blk, 52 src, 2295 payload) … 3.1s  The eleventh is to be understood as the result of pr
+[88/463] ^1-241,^1-242,^1-243,^1-244,^1-245,^1-246,^1-247,^1-248  (8 blk, 1092 src, 3715 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+118.7s  ! marker split failed; retrying 8 blocks singly
+    ^1-241 … 14.5s  Regarding that, the compiler provides the transition
+    ^1-242 … 1.7s  As it is said:
+    ^1-243 … 2.1s  *Ma* is said to mean "mind,"
+    ^1-244 … 1.6s  Thus it is said.
+    ^1-245 … 3.8s  Alternatively, *mama* means essence or reality (*tat
+    ^1-246 … 1.8s  Having called out with a loud and rapid sound,
+    ^1-247 … 1.4s  The chapter is as before.
+    ^1-248 … 9.0s  If one asks how these serve as the causes for the ge
+[89/463] ^1-249,^1-250,^1-251  (3 blk, 1040 src, 4187 payload) … 17.7s  Furthermore, *oṃ* is *a*; it demonstrates that all p
+[90/463] ^1-252  (1 blk, 494 src, 2908 payload) … 18.9s  It is *deva* because the thorns of the afflictions (
+[91/463] ^1-253  (1 blk, 56 src, 2751 payload) … 1.5s  "A-ka-ca-ṭa" refers to the "agitation of the city," 
+[92/463] ^1-254  (1 blk, 372 src, 3277 payload) … 10.3s  The external is the primary activity (*karma*).
+[93/463] ^1-255  (1 blk, 184 src, 2481 payload) … 1.8s  As for the internal [practice], meditate on eight *b
+[94/463] ^1-256  (1 blk, 43 src, 2907 payload) … 4.5s  That consists of two parts:
+[95/463] ^1-257  (1 blk, 131 src, 2967 payload) … 4.5s  As for the gradualist approach:
+[96/463] ^1-258,^1-259  (2 blk, 841 src, 3315 payload) … 17.7s  For the simultaneous practitioner (*yugapadika*), fr
+[97/463] ^1-260,^1-261  (2 blk, 819 src, 4423 payload) … 20.2s  Regarding the statement, “Oṃ hūṃ svāhā is for paraly
+[98/463] ^1-262  (1 blk, 619 src, 4167 payload) … 14.4s  Regarding that, once the signs have been obtained, o
+[99/463] ^1-263  (1 blk, 528 src, 3538 payload) … 10.5s  There are two ways to split a deity: externally and 
+[100/463] ^1-264  (1 blk, 719 src, 3367 payload) … 19.6s  Internally, the seed-syllable of Brahmā is the *bodh
+[101/463] ^1-265  (1 blk, 178 src, 3237 payload) … 4.8s  Regarding the statement, "Next, the chapter on the d
+[102/463] ^1-266  (1 blk, 75 src, 1802 payload) … 3.3s  The explanation also has two parts:
+[103/463] ^1-267  (1 blk, 850 src, 2823 payload) … 15.4s  Regarding the *Ekavīra* (Solitary Hero):
+[104/463] ^1-268,^1-269,^1-270,^1-271,^1-272,^1-273  (6 blk, 1032 src, 4652 payload) … 22.1s  In that regard, one makes offerings through the oute
+[105/463] ^1-274,^1-275,^1-276  (3 blk, 1152 src, 2874 payload) … 21.4s  Then, first, the accumulation is sealed by means of 
+[106/463] ^1-277,^1-278,^1-279,^1-280,^1-281  (5 blk, 1113 src, 4344 payload) … 21.2s  Regarding the passage beginning with, “In front, upo
+[107/463] ^1-282,^1-283,^1-284,^1-285,^1-286,^1-287,^1-288  (7 blk, 1124 src, 4139 payload) … 17.7s  The visualization of the various maṇḍala wheels and 
+[108/463] ^1-289,^1-290,^1-291,^1-292  (4 blk, 947 src, 3720 payload) … 21.4s  ! marker split failed; retrying 4 blocks singly
+    ^1-289 … 2.2s  In this regard, there are two traditions: either the
+    ^1-290 … 3.0s  If one asks by what these are generated:
+    ^1-291 … 9.8s  Thus it is said. Furthermore, there are two modes: h
+    ^1-292 … 7.0s  According to the latter [tradition], he is called th
+[109/463] ^1-293,^1-294  (2 blk, 635 src, 4090 payload) … 14.3s  Having also meditated slightly on the completion sta
+[110/463] ^1-295  (1 blk, 57 src, 3006 payload) … 2.4s  As for the application to others, these are the four
+[111/463] ^1-296  (1 blk, 159 src, 3365 payload) … 3.8s  The solitary hero and the maṇḍala wheel.
+[112/463] ^1-297  (1 blk, 386 src, 2892 payload) … 10.3s  The maṇḍala wheel is generated as Vajradhara through
+[113/463] ^1-298,^1-299  (2 blk, 1039 src, 4143 payload) … 16.8s  Regarding the statement, “The chapter on the empower
+[114/463] ^1-300  (1 blk, 213 src, 2670 payload) … 9.0s  "Three sessions" refers to [the divisions of] a sing
+[115/463] ^1-301  (1 blk, 276 src, 3375 payload) … 10.5s  The phrase “then” refers to the period immediately f
+[116/463] ^1-302,^1-303,^1-304  (3 blk, 659 src, 3423 payload) … 14.9s  By the statement, “In essence, form does not exist,”
+[117/463] ^1-305,^1-306  (2 blk, 1007 src, 4220 payload) … 20.2s  Now, if you say that [an effect] arises from the pas
+[118/463] ^1-307,^1-308,^1-309,^1-310,^1-311  (5 blk, 763 src, 3169 payload) … 18.5s  Since there is no single direction, there is no mult
+[119/463] ^1-312  (1 blk, 534 src, 2631 payload) … 7.1s  The uncommon view, which emphasizes method, is the k
+[120/463] ^1-313  (1 blk, 62 src, 3247 payload) … 2.5s  In that regard, there are also two types of reliance
+[121/463] ^1-314,^1-315,^1-316  (3 blk, 995 src, 4496 payload) … 25.0s  For a beginner, the term “mother” (*mātṛ*) refers to
+[122/463] ^1-317  (1 blk, 185 src, 2463 payload) … 10.1s  Through the ripening and completion of karma,
+[123/463] ^1-318,^1-319,^1-320  (3 blk, 1056 src, 4132 payload) … 16.2s  By relying on the upper gate (*ūrdhvadvāra*) of one’
+[124/463] ^1-321,^1-322  (2 blk, 783 src, 4266 payload) … 14.9s  Regarding the union of suchness with wisdom: the mot
+[125/463] ^1-323,^1-324  (2 blk, 1037 src, 4588 payload) … 29.6s  “With great effort” means that it is attained throug
+[126/463] ^1-325,^1-326,^1-327  (3 blk, 1195 src, 4081 payload) … 26.4s  Regarding the statement, “In brief, I shall speak,” 
+[127/463] ^1-328,^1-329,^1-330,^1-331,^1-332,^1-333,^1-334  (7 blk, 1084 src, 4690 payload) … 15.9s  Diversity is like a river;
+[128/463] ^1-335,^1-336  (2 blk, 1099 src, 4469 payload) … 19.4s  The path, too, is merely an illustration for others;
+[129/463] ^1-337,^1-338  (2 blk, 894 src, 3938 payload) … 10.2s  Because it seals all appearances, it is the *mudrā*.
+[130/463] ^1-339,^1-340  (2 blk, 959 src, 4624 payload) … 18.9s  Regarding the term “all,” in the context of the expl
+[131/463] ^1-341,^1-342  (2 blk, 898 src, 4720 payload) … 25.9s  However, if the view regarding all phenomena is esta
+[132/463] ^1-343,^1-344  (2 blk, 933 src, 4709 payload) … 23.2s  The practitioner who renders the three doors potent 
+[133/463] ^1-345,^1-346  (2 blk, 867 src, 4652 payload) … 12.0s  Regarding the presentation of the *bodhisattva* as *
+[134/463] ^1-347  (1 blk, 79 src, 3488 payload) … 2.2s  Generally, according to the system of Secret Mantra,
+[135/463] ^1-348  (1 blk, 58 src, 2642 payload) … 7.9s  Regarding attainment in this life, there are two typ
+[136/463] ^1-349  (1 blk, 191 src, 3025 payload) … 4.1s  In that regard, by primarily meditating on the gener
+[137/463] ^1-350  (1 blk, 144 src, 2437 payload) … 7.2s  Regarding the discarding of karmic maturation: altho
+[138/463] ^1-351  (1 blk, 346 src, 2819 payload) … 6.7s  If one is unable to do so, one shall attain enlighte
+[139/463] ^1-352  (1 blk, 257 src, 3712 payload) … 6.2s  "Then, I shall explain it correctly." This refers to
+[140/463] ^1-353,^1-354  (2 blk, 741 src, 4535 payload) … 20.1s  This conduct is also presented in the later chapter 
+[141/463] ^1-355,^1-356,^1-357  (3 blk, 1040 src, 4405 payload) … 20.0s  With two verses beginning with “the meditator,” and 
+[142/463] ^1-358,^1-359,^1-360,^1-361,^1-362,^1-363,^1-364,^1-365  (8 blk, 1015 src, 4225 payload) … 17.7s  In this context, it is like the example of the mango
+[143/463] ^1-366,^1-367  (2 blk, 756 src, 3572 payload) … 14.6s  The charnel ground is the Crow-Faced One (*Kākāsyā*)
+[144/463] ^1-368,^1-369  (2 blk, 1061 src, 4334 payload) … 14.9s  Because primordial wisdom blazes forth spontaneously
+[145/463] ^1-370  (1 blk, 289 src, 2169 payload) … 7.4s  One might ask: "Does [the practice of] staying under
+[146/463] ^1-371,^1-372  (2 blk, 1027 src, 3985 payload) … 18.8s  Now, in order to briefly demonstrate the conduct of 
+[147/463] ^1-373  (1 blk, 811 src, 3434 payload) … 11.4s  Likewise, through the view, one realizes that phenom
+[148/463] ^1-374,^1-375,^1-376  (3 blk, 815 src, 4352 payload) … 22.8s  Now, in order to teach the conduct of the madman’s a
+[149/463] ^1-377,^1-378  (2 blk, 1086 src, 4690 payload) … 16.0s  Now, the general manner in which one should understa
+[150/463] ^1-379  (1 blk, 723 src, 3261 payload) … 13.4s  Now, in order to present the general manner of the m
+[151/463] ^1-380,^1-381  (2 blk, 1046 src, 4281 payload) … 15.3s  “Then” (*tataḥ*) means subsequently, as a branch of 
+[152/463] ^1-382  (1 blk, 696 src, 3290 payload) … 22.8s  Again, shifting the position slightly:
+[153/463] ^1-383,^1-384  (2 blk, 918 src, 4225 payload) … 15.7s  This is the response concerning that which arises fr
+[154/463] ^1-385,^1-386  (2 blk, 880 src, 4635 payload) … 19.3s  Regarding the line, “To one who shows the sole of th
+[155/463] ^1-387  (1 blk, 229 src, 3641 payload) … 8.8s  The meaning of this consists of two parts: the histo
+[156/463] ^1-388,^1-389  (2 blk, 859 src, 4183 payload) … 14.1s  In the future, Vajragarbha and others, by means of s
+[157/463] ^1-390,^1-391,^1-392  (3 blk, 1134 src, 4851 payload) … 23.5s  Now, regarding the teaching on the *pīṭhas* and so f
+[158/463] ^1-393  (1 blk, 463 src, 3524 payload) … 7.8s  “Sovereigns of the ten stages” refers to the lords o
+[159/463] ^1-394  (1 blk, 132 src, 3710 payload) … 1.8s  This too shall be explained by applying various mode
+[160/463] ^1-395  (1 blk, 178 src, 2963 payload) … 3.4s  Regarding the inner explanation, these are correlate
+[161/463] ^1-396  (1 blk, 93 src, 3411 payload) … 10.2s  The explanation according to the secret [tradition] 
+[162/463] ^1-397,^1-398,^1-399,^1-400  (4 blk, 1195 src, 3802 payload) … 28.3s  Regarding the explanation according to *tattva* (rea
+[163/463] ^1-401,^1-402,^1-403,^1-404  (4 blk, 880 src, 4285 payload) … 15.2s  Thus it was said.
+[164/463] ^1-405  (1 blk, 442 src, 4018 payload) … 6.4s  Furthermore, in order to indicate the timing, the se
+[165/463] ^1-406,^1-407  (2 blk, 1050 src, 4174 payload) … 15.6s  Now, in order to teach the conduct or the substances
+[166/463] ^1-408,^1-409  (2 blk, 1122 src, 3661 payload) … 23.6s  "One’s own body" is the general term for the victory
+[167/463] ^1-410  (1 blk, 67 src, 2634 payload) … 1.7s  Now, this is for the purpose of understanding the ge
+[168/463] ^1-411  (1 blk, 428 src, 3239 payload) … 11.0s  "In this regard, the view itself is as follows": thi
+[169/463] ^1-412  (1 blk, 639 src, 3234 payload) … 12.9s  Now, in order to teach the conduct:
+[170/463] ^1-413  (1 blk, 92 src, 2908 payload) … 4.5s  Now, in order to teach the benefits of conduct along
+[171/463] ^1-414  (1 blk, 325 src, 3452 payload) … 6.1s  Now, in order to teach meditation, there is one vers
+[172/463] ^1-415,^1-416,^1-417  (3 blk, 863 src, 3414 payload) … 24.3s  Now, in order to demonstrate the result:
+[173/463] ^1-418,^1-419,^1-420  (3 blk, 1109 src, 4460 payload) … 15.6s  Application (*yoga*) is [the union] below and
+[174/463] ^1-421  (1 blk, 779 src, 3855 payload) … 14.6s  Regarding the phrase “Then”: having taught the compl
+[175/463] ^1-422  (1 blk, 898 src, 4116 payload) … 18.7s  The white color signifies being unstained by the def
+[176/463] ^1-423  (1 blk, 256 src, 3844 payload) … 3.4s  Having shown the foundational elements of space and 
+[177/463] ^1-424  (1 blk, 429 src, 2232 payload) … 8.6s  Now, in order to demonstrate the ground, which is sp
+[178/463] ^1-425  (1 blk, 307 src, 3440 payload) … 9.0s  Now, in order to explain:
+[179/463] ^1-426,^1-427,^1-428,^1-429,^1-430  (5 blk, 960 src, 4495 payload) … 24.6s  Now, in order to teach the yoga of the supported dei
+[180/463] ^1-431,^1-432,^1-433,^1-434,^1-435  (5 blk, 1178 src, 3234 payload) … 14.4s  Now, in order to present the principal goddess in de
+[181/463] ^1-436,^1-437,^1-438  (3 blk, 889 src, 3679 payload) … 15.2s  In certain contexts, it is stated that [these terms]
+[182/463] ^1-439,^1-440,^1-441,^1-442  (4 blk, 600 src, 4241 payload) … 12.0s  The two preceding textual traditions are not elegant
+[183/463] ^1-443,^1-444,^1-445  (3 blk, 1180 src, 2902 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.7s  The explanation of that very point:
+[184/463] ^1-446,^1-447,^1-448  (3 blk, 767 src, 3570 payload) … 9.7s  The resultant deities are individually established.
+[185/463] ^1-449  (1 blk, 509 src, 3699 payload) … 13.4s  "First, intensely meditate on the black," and so for
+[186/463] ^1-450  (1 blk, 644 src, 3948 payload) … 7.9s  Now, in order to explain the completion stage (*niṣp
+[187/463] ^1-451  (1 blk, 265 src, 3046 payload) … 4.0s  Having thus taught the generation stage (*utpattikra
+[188/463] ^1-452  (1 blk, 141 src, 3743 payload) … 3.1s  Regarding the divisions, there is the division by wa
+[189/463] ^1-453  (1 blk, 587 src, 2946 payload) … 8.8s  Regarding the first, there are six points:
+[190/463] ^1-454  (1 blk, 111 src, 3317 payload) … 3.9s  When that very [reality] is divided by way of its ch
+[191/463] ^1-455  (1 blk, 118 src, 3347 payload) … 5.2s  Regarding the classification by way of the support, 
+[192/463] ^1-456  (1 blk, 116 src, 3739 payload) … 1.8s  Regarding the presentation, there are four points: t
+[193/463] ^1-457,^1-458  (2 blk, 1111 src, 3645 payload) … 13.2s  As for the method of generation: through the master’
+[194/463] ^1-459,^1-460  (2 blk, 961 src, 3703 payload) … 11.7s  Self-awareness (*svasaṃvedana*), as appropriate, is 
+[195/463] ^1-461  (1 blk, 484 src, 2262 payload) … 8.4s  If one asks how Mahāmudrā functions as the signified
+[196/463] ^1-462,^1-463,^1-464,^1-465,^1-466  (5 blk, 733 src, 4074 payload) … 9.5s  Now, in order to present the systematic classificati
+[197/463] ^1-467,^1-468  (2 blk, 860 src, 3927 payload) … 25.0s  Now, in order to demonstrate the stages of meditatio
+[198/463] ^1-469,^1-470  (2 blk, 873 src, 4575 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+31.5s  If one asks, “What is the coemergent (*sahaja*)?”
+[199/463] ^1-471  (1 blk, 349 src, 3781 payload) … 7.7s  Now, in order to present the pith instructions on th
+[200/463] ^1-472  (1 blk, 141 src, 3492 payload) … 12.2s  Furthermore, one and a half verses explain the view 
+[201/463] ^1-473  (1 blk, 169 src, 2691 payload) … 8.9s  "This meaning shall be expressed" refers to what is 
+[202/463] ^1-474  (1 blk, 64 src, 3082 payload) … 6.0s  Now, in order to demonstrate the nature of his great
+[203/463] ^1-475  (1 blk, 51 src, 2233 payload) … 2.2s  One [aspect] is the innate quality of the objects of
+[204/463] ^1-476  (1 blk, 43 src, 2053 payload) … 11.1s  Furthermore, one [point] concerns the qualities of h
+[205/463] ^1-477  (1 blk, 349 src, 2073 payload) … 20.3s  Now, in order to teach the pith instructions for int
+[206/463] ^1-478  (1 blk, 509 src, 3039 payload) … 5.7s  Now, in order to demonstrate meditation: the mind do
+[207/463] ^1-479  (1 blk, 415 src, 4043 payload) … 9.2s  Now, in order to demonstrate that consciousness is s
+[208/463] ^1-480  (1 blk, 199 src, 3666 payload) … 6.6s  Now, there are three lines of verse to demonstrate t
+[209/463] ^1-481,^1-482,^1-483,^1-484,^1-485  (5 blk, 1178 src, 4180 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+27.4s  Now, in order to also demonstrate the clear realizat
+[210/463] ^1-486,^1-487,^1-488,^1-489,^1-490,^1-491,^1-492,^1-493  (8 blk, 408 src, 2794 payload) … 13.3s  As it is said:
+[211/463] ^1-494  (1 blk, 516 src, 2436 payload) … 9.0s  Now, having shown non-dual self-awareness, in order 
+[212/463] ^1-495  (1 blk, 521 src, 3543 payload) … 12.7s  Now, in order to explain that inseparability: the *d
+[213/463] ^1-496  (1 blk, 326 src, 2840 payload) … 17.2s  To conclude those points: being free from unity and 
+[214/463] ^1-497  (1 blk, 210 src, 3593 payload) … 2.4s  Furthermore, in order to also demonstrate the result
+[215/463] ^1-498  (1 blk, 561 src, 3187 payload) … 5.2s  Furthermore, if one asks, "Is one not harmed by bein
+[216/463] ^1-499  (1 blk, 178 src, 3486 payload) … 2.2s  Now, it is shown that even conceptual thought cannot
+[217/463] ^1-500  (1 blk, 628 src, 3894 payload) … 9.7s  Now, in order to demonstrate the uncommon secret of 
+[218/463] ^1-501,^1-502  (2 blk, 938 src, 4459 payload) … 11.4s  Now, in order to specifically demonstrate the Unsurp
+[219/463] ^1-503  (1 blk, 498 src, 4122 payload) … 5.6s  To "remain day and night" refers to the instructions
+[220/463] ^1-504  (1 blk, 1025 src, 4265 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+113.1s  Furthermore, first one trains in increasingly longer
+[221/463] ^1-505  (1 blk, 633 src, 1740 payload) … 12.1s  The phrase “then” refers to the period following the
+[222/463] ^1-506,^1-507  (2 blk, 1005 src, 3918 payload) … 17.3s  Furthermore, form is like a dream, like an illusion.
+[223/463] ^1-508,^1-509,^1-510  (3 blk, 1049 src, 3384 payload) … 17.0s  Now, the explanation of natural purity (*prakṛti-viś
+[224/463] ^1-511,^1-512  (2 blk, 940 src, 4211 payload) … 14.8s  Now, in order to explain the purity of illusion: the
+[225/463] ^1-513,^1-514  (2 blk, 831 src, 3975 payload) … 14.4s  "The feet themselves are the pure māras."
+[226/463] ^1-515  (1 blk, 668 src, 3979 payload) … 9.7s  If one asks, "In what way is that very [reality] pur
+[227/463] ^1-516  (1 blk, 944 src, 4089 payload) … 12.0s  Those who are not liberated from the world are those
+[228/463] ^1-517,^1-518,^1-519  (3 blk, 1169 src, 2470 payload) … 11.0s  Then, following the purification of one’s own welfar
+[229/463] ^1-520,^1-521,^1-522,^1-523  (4 blk, 1175 src, 4529 payload) … 14.6s  One hundred thousand recitations of the Lord of the 
+[230/463] ^1-524  (1 blk, 593 src, 3829 payload) … 10.8s  From *HŪṂ*, one visualizes the Vajra-holder, Hevajra
+[231/463] ^1-525  (1 blk, 189 src, 3011 payload) … 9.1s  Second, the preparatory stage (sbyor ba) should be p
+[232/463] ^1-526  (1 blk, 53 src, 3486 payload) … 1.6s  Regarding that, the examination of the site consists
+[233/463] ^1-527,^1-528,^1-529,^1-530  (4 blk, 397 src, 2545 payload) … 3.4s  Regarding the examination of the external location, 
+[234/463] ^1-531  (1 blk, 178 src, 2135 payload) … 4.5s  Regarding the internal examination: having made offe
+[235/463] ^1-532  (1 blk, 62 src, 2449 payload) … 3.6s  There are two types of solicitation:
+[236/463] ^1-533  (1 blk, 63 src, 2337 payload) … 2.1s  As for the Abhidharma, one should acquire it from th
+[237/463] ^1-534  (1 blk, 101 src, 2301 payload) … 1.6s  To request permission from the unmanifest, one shoul
+[238/463] ^1-535,^1-536,^1-537,^1-538  (4 blk, 291 src, 2469 payload) … 6.4s  Regarding the purification of the site, there is tha
+[239/463] ^1-539,^1-540,^1-541,^1-542,^1-543,^1-544  (6 blk, 738 src, 2898 payload) … 12.9s  Purification through ritual actions and activities:
+[240/463] ^1-545  (1 blk, 150 src, 2645 payload) … 2.8s  Regarding purification through mantra and mudrā: for
+[241/463] ^1-546  (1 blk, 209 src, 3026 payload) … 6.1s  Regarding meditative absorption (*samādhi*), one sho
+[242/463] ^1-547  (1 blk, 313 src, 3350 payload) … 6.1s  Then, for the consecration: visualize the ground as 
+[243/463] ^1-548,^1-549,^1-550,^1-551,^1-552,^1-553  (6 blk, 679 src, 3880 payload) … 10.7s  Regarding the complete appropriation of the site: Si
+[244/463] ^1-554,^1-555  (2 blk, 814 src, 3185 payload) … 9.1s  Regarding "right-leg-extended" (*pratyālīḍha*): this
+[245/463] ^1-556  (1 blk, 213 src, 3646 payload) … 3.5s  That is its meaning: protection is of six types—
+[246/463] ^1-557  (1 blk, 406 src, 2854 payload) … 7.1s  Regarding protection by means of the view:
+[247/463] ^1-558  (1 blk, 823 src, 4398 payload) … 6.0s  Then, to perform the expulsion and protection, go to
+[248/463] ^1-559,^1-560,^1-561  (3 blk, 307 src, 3438 payload) … 8.0s  Next, the protection through the command (*ājñā*) is
+[249/463] ^1-562  (1 blk, 134 src, 2207 payload) … 2.5s  Expelling by means of the vajra-step consists of the
+[250/463] ^1-563  (1 blk, 245 src, 2557 payload) … 4.4s  Regarding protection through ritual stances (*stang-
+[251/463] ^1-564  (1 blk, 193 src, 2862 payload) … 6.3s  Regarding protection by means of the Vajrakīla: ther
+[252/463] ^1-565  (1 blk, 40 src, 2899 payload) … 3.3s  The ritual of the preliminary preparations (sāmagrī-
+[253/463] ^1-566  (1 blk, 297 src, 2953 payload) … 2.7s  Following that, for the purpose of drawing the lines
+[254/463] ^1-567,^1-568  (2 blk, 726 src, 3794 payload) … 14.6s  Regarding the ritual for accomplishing the *sūtra* (
+[255/463] ^1-569,^1-570,^1-571,^1-572,^1-573  (5 blk, 1022 src, 4387 payload) … 12.3s  Regarding the preparation of the pigments: place the
+[256/463] ^1-574,^1-575  (2 blk, 964 src, 4394 payload) … 14.8s  The collection should be understood as being sixfold
+[257/463] ^1-576,^1-577,^1-578,^1-579,^1-580  (5 blk, 1124 src, 4069 payload) … 12.7s  Then, having arranged the vases, drawn the ornaments
+[258/463] ^1-581,^1-582  (2 blk, 572 src, 3306 payload) … 10.4s  The empowerments consist of the five common vidyā em
+[259/463] ^1-583  (1 blk, 642 src, 3506 payload) … 11.9s  That which possesses seminal fluid (*śukra*) is not 
+[260/463] ^1-584,^1-585  (2 blk, 1061 src, 4145 payload) … 13.7s  "Whatever arises from that support" refers to that v
+[261/463] ^1-586  (1 blk, 900 src, 3422 payload) … 13.1s  If one asks, "What is the result of that?"
+[262/463] ^1-587  (1 blk, 994 src, 4386 payload) … 15.8s  Alternatively, "entity" (*vastu*) refers to the five
+[263/463] ^1-588  (1 blk, 1052 src, 2159 payload) … 14.5s  Now, there is a single verse that teaches the object
+[264/463] ^1-589  (1 blk, 813 src, 1920 payload) … 24.7s  Now, in order to dispel doubts, the compiler says:
+[265/463] ^1-590  (1 blk, 778 src, 4100 payload) … 15.1s  This is now for the purpose of dispelling the doubt 
+[266/463] ^1-591  (1 blk, 894 src, 4273 payload) … 12.4s  Now, what are the signs of practicing without doubt?
+[267/463] ^1-592  (1 blk, 783 src, 4228 payload) … 11.4s  "Mudrā-yoga" refers to Mahāmudrā.
+[268/463] ^1-593  (1 blk, 912 src, 4079 payload) … 15.1s  Now, in order to teach the conventional coemergence 
+[269/463] ^1-594  (1 blk, 689 src, 4238 payload) … 19.9s  “Bestower of bliss” refers to the innate *kunda*, th
+[270/463] ^1-595  (1 blk, 911 src, 3724 payload) … 16.0s  Now, in order to demonstrate the manner of his birth
+[271/463] ^1-596  (1 blk, 820 src, 4314 payload) … 14.4s  The phrase "that very bliss is not" means that it is
+[272/463] ^1-597  (1 blk, 927 src, 4116 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+51.3s  Furthermore, if one asks how those various phenomena
+[273/463] ^1-598  (1 blk, 734 src, 4296 payload) … 26.4s  Now, in order to show the summary of the methods:
+[274/463] ^1-599,^1-600,^1-601  (3 blk, 627 src, 3939 payload) … 9.1s  Now, in order to show how the fruit is accomplished 
+[275/463] ^1-602  (1 blk, 774 src, 3650 payload) … 8.8s  To establish the analogy: it is the site for testing
+[276/463] ^1-603  (1 blk, 492 src, 4081 payload) … 7.1s  If one asks what each of these primarily relies upon
+[277/463] ^1-604  (1 blk, 727 src, 3172 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+108.6s  Now, if one asks: "Having accomplished [the goal] fo
+[278/463] ^1-605  (1 blk, 663 src, 3967 payload) … 14.1s  The accomplishment of the four is [attained] through
+[279/463] ^1-606,^1-607,^1-608,^1-609,^1-610  (5 blk, 688 src, 3892 payload) … 12.6s  The Samaya Substances:
+[280/463] ^1-611  (1 blk, 127 src, 2929 payload) … 3.6s  Regarding the inner examination:
+[281/463] ^1-612,^1-613,^1-614,^1-615,^1-616  (5 blk, 957 src, 3219 payload) … 13.0s  The external examination:
+[282/463] ^1-617  (1 blk, 455 src, 3279 payload) … 9.0s  Now, having presented the *Hevajra* sādhana of the t
+[283/463] ^1-618  (1 blk, 97 src, 3079 payload) … 2.5s  Alternatively, one should perform the approach retre
+[284/463] ^1-619,^1-620,^1-621  (3 blk, 437 src, 3951 payload) … 8.0s  For those who wish to meditate on the Sole Heroine (
+[285/463] ^1-622,^1-623  (2 blk, 923 src, 3656 payload) … 12.8s  Regarding the maṇḍala circle: perform everything fro
+[286/463] ^1-624  (1 blk, 702 src, 3059 payload) … 9.1s  Regarding the mantras, one should append the respect
+[287/463] ^2-1  (1 blk, 432 src, 3525 payload) … 5.6s  Now, in order to explain the meaning taught in the l
+[288/463] ^2-2,^2-3,^2-4,^2-5  (4 blk, 1003 src, 3451 payload) … 12.2s  For the consecration (*pratisthā*), one must first p
+[289/463] ^2-6,^2-7,^2-8,^2-9  (4 blk, 813 src, 4376 payload) … 10.4s  Regarding the preliminary consecration of the deitie
+[290/463] ^2-10  (1 blk, 62 src, 2150 payload) … 1.1s  There are two parts to the preparatory rites:
+[291/463] ^2-11,^2-12  (2 blk, 532 src, 2505 payload) … 6.4s  Regarding the purification of the support: On a pede
+[292/463] ^2-13  (1 blk, 507 src, 3457 payload) … 5.4s  Then, regarding the gathering of the Protectors: inv
+[293/463] ^2-14  (1 blk, 93 src, 3598 payload) … 1.9s  Then, there are four internal stages: the consecrati
+[294/463] ^2-15  (1 blk, 56 src, 2953 payload) … 1.3s  There are two types of consecration: the common and 
+[295/463] ^2-16  (1 blk, 582 src, 3678 payload) … 6.5s  Regarding that, the common [practice] consists of th
+[296/463] ^2-17  (1 blk, 68 src, 3308 payload) … 1.9s  As for the special consecration, one should dissolve
+[297/463] ^2-18  (1 blk, 87 src, 3289 payload) … 4.5s  There are two ways of opening the eyes:
+[298/463] ^2-19  (1 blk, 97 src, 3399 payload) … 1.6s  In particular, the eye-opening ceremony should be pe
+[299/463] ^2-20  (1 blk, 68 src, 2138 payload) … 1.4s  The consecration of authority has two parts:
+[300/463] ^2-21  (1 blk, 240 src, 2308 payload) … 3.0s  As for the offerings, one should provide immeasurabl
+[301/463] ^2-22  (1 blk, 149 src, 2595 payload) … 2.9s  Regarding the conferral of empowerment upon the disc
+[302/463] ^2-23,^2-24  (2 blk, 754 src, 3596 payload) … 9.5s  As for the warming of the face (*zhal bsro ba*), one
+[303/463] ^2-25  (1 blk, 866 src, 4144 payload) … 5.9s  The second chapter establishes, by way of the result
+[304/463] ^2-26,^2-27,^2-28  (3 blk, 1098 src, 4654 payload) … 13.8s  Now, what is the Mahāmudrā—the indivisibility of met
+[305/463] ^2-29,^2-30,^2-31,^2-32  (4 blk, 743 src, 4204 payload) … 12.6s  "One's own home" refers to the yogin’s [abode].
+[306/463] ^2-33,^2-34,^2-35  (3 blk, 1183 src, 2977 payload) … 15.8s  Then, the form of the sixteen-armed Heruka and Nairā
+[307/463] ^2-36,^2-37  (2 blk, 976 src, 3987 payload) … 14.8s  Now, in order to demonstrate the qualities of conduc
+[308/463] ^2-38  (1 blk, 783 src, 3105 payload) … 10.0s  Furthermore, regarding those of inferior birth, such
+[309/463] ^2-39,^2-40  (2 blk, 991 src, 4393 payload) … 17.1s  As for "as long as the mudrā has not been found": th
+[310/463] ^2-41,^2-42  (2 blk, 1142 src, 4963 payload) … 15.8s  Regarding the qualities of purification:
+[311/463] ^2-43,^2-44,^2-45,^2-46,^2-47,^2-48,^2-49,^2-50  (8 blk, 1122 src, 3589 payload) … 30.7s  Now, in order to negate the ordinary, the teaching o
+[312/463] ^2-51,^2-52,^2-53  (3 blk, 658 src, 2771 payload) … 22.1s  If one possesses the meaning of suchness,
+[313/463] ^2-54  (1 blk, 600 src, 3596 payload) … 9.6s  The term *mudrā* refers to *mahāmudrā*; they are ins
+[314/463] ^2-55  (1 blk, 640 src, 3259 payload) … 14.3s  Furthermore, regarding the phrase "another who has a
+[315/463] ^2-56  (1 blk, 829 src, 3692 payload) … 10.8s  The statement that “method and wisdom neither bind n
+[316/463] ^2-57,^2-58  (2 blk, 1079 src, 4632 payload) … 17.3s  Likewise, regarding the arising of the method (*upāy
+[317/463] ^2-59  (1 blk, 493 src, 2913 payload) … 6.5s  Now, in order to teach the completion stage (*niṣpan
+[318/463] ^2-60  (1 blk, 731 src, 3135 payload) … 11.9s  Furthermore, Mahāmudrā is the *bindu* or the syllabl
+[319/463] ^2-61  (1 blk, 534 src, 3498 payload) … 3.8s  Now, the instruction on self-appearance, which expla
+[320/463] ^2-62  (1 blk, 1094 src, 3499 payload) … 14.7s  Then, in order to inquire about doubts regarding *ma
+[321/463] ^2-63  (1 blk, 766 src, 1873 payload) … 10.6s  Regarding the completion stage, the absence of a sup
+[322/463] ^2-64  (1 blk, 603 src, 3720 payload) … 10.4s  Furthermore, if one asks: "Since the generation stag
+[323/463] ^2-65  (1 blk, 607 src, 3488 payload) … 10.4s  Furthermore, the Vajra Consort (*vajrayoṣit*) is end
+[324/463] ^2-66  (1 blk, 758 src, 3551 payload) … 11.9s  Furthermore, the Vajra Consort is the unsurpassed go
+[325/463] ^2-67,^2-68  (2 blk, 1147 src, 4454 payload) … 14.9s  If one asks, “How is that to be understood?”
+[326/463] ^2-69  (1 blk, 673 src, 3023 payload) … 10.6s  Then, [the text] connects to the aspect of the deity
+[327/463] ^2-70  (1 blk, 626 src, 3483 payload) … 10.9s  Ordinary habitual tendencies (*vāsanā*) are sudden, 
+[328/463] ^2-71  (1 blk, 657 src, 3501 payload) … 9.3s  Then, regarding the connection to Buddhahood, it is 
+[329/463] ^2-72  (1 blk, 794 src, 3643 payload) … 12.9s  Likewise, desire arises from examples. The subduing 
+[330/463] ^2-73  (1 blk, 706 src, 3875 payload) … 9.9s  Attachment itself is the meditation of subsequent pa
+[331/463] ^2-74,^2-75  (2 blk, 967 src, 4192 payload) … 14.5s  If one asks why: they are then connected to the form
+[332/463] ^2-76,^2-77  (2 blk, 1035 src, 3450 payload) … 20.3s  “Then” (*tataḥ*) means following that.
+[333/463] ^2-78,^2-79,^2-80  (3 blk, 1082 src, 4604 payload) … 11.5s  In order to explain that teaching, the statement "th
+[334/463] ^2-81,^2-82,^2-83  (3 blk, 967 src, 4088 payload) … 15.0s  Now, the sequence of the presentation of the method 
+[335/463] ^2-84,^2-85,^2-86  (3 blk, 1012 src, 3914 payload) … 15.0s  "Reversing that ripening..." means that by abandonin
+[336/463] ^2-87  (1 blk, 360 src, 3101 payload) … 5.0s  The passage beginning with “the authentic master” (*
+[337/463] ^2-88,^2-89,^2-90  (3 blk, 1150 src, 4237 payload) … 21.8s  Now, the summary of the etymology:
+[338/463] ^2-91,^2-92,^2-93  (3 blk, 1076 src, 3975 payload) … 12.8s  Regarding the fourth empowerment: likewise, the "fou
+[339/463] ^2-94,^2-95  (2 blk, 871 src, 3793 payload) … 12.4s  Now, in order to show the activities of the master, 
+[340/463] ^2-96,^2-97  (2 blk, 739 src, 4388 payload) … 10.0s  It is obtained prior to the joy of separation (*vira
+[341/463] ^2-98,^2-99,^2-100  (3 blk, 850 src, 4254 payload) … 10.0s  The Teacher’s speech pertains to both wisdom (*prajñ
+[342/463] ^2-101,^2-102,^2-103  (3 blk, 1133 src, 4920 payload) … 16.6s  ! marker split failed; retrying 3 blocks singly
+    ^2-101 … 7.2s  Therefore, the maṇḍala is method. The wheel is the n
+    ^2-102 … 3.3s  It is the essence of Vairocana and the others.
+    ^2-103 … 7.1s  Therefore, one becomes deluded and falls into doubt.
+[343/463] ^2-104,^2-105,^2-106  (3 blk, 1108 src, 4142 payload) … 15.1s  Regarding the term *adhyānandakāriṭa*: it means "tha
+[344/463] ^2-107,^2-108  (2 blk, 484 src, 3745 payload) … 6.9s  The union of the *bola* and *kakkola* is the seizing
+[345/463] ^2-109  (1 blk, 137 src, 3707 payload) … 17.0s  Regarding this, there are four intended meanings:
+[346/463] ^2-110  (1 blk, 385 src, 3405 payload) … 11.5s  This refers to the intentionality regarding the such
+[347/463] ^2-111,^2-112,^2-113  (3 blk, 890 src, 4045 payload) … 12.3s  Regarding the permission to commit a virtuous act of
+[348/463] ^2-114  (1 blk, 375 src, 3929 payload) … 8.5s  Permission granted by virtue of the object, the inte
+[349/463] ^2-115,^2-116,^2-117  (3 blk, 1078 src, 3821 payload) … 13.9s  Regarding the reality of equality (*samatā-tattva*),
+[350/463] ^2-118,^2-119,^2-120  (3 blk, 1052 src, 4570 payload) … 16.7s  The exertion of the hands refers to the *lalanā* and
+[351/463] ^2-121,^2-122  (2 blk, 644 src, 3977 payload) … 13.2s  The complete purity of all objects is the purity of 
+[352/463] ^2-123  (1 blk, 726 src, 3736 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+132.0s  Regarding the great samaya of the Yoginīs: although 
+[353/463] ^2-124  (1 blk, 263 src, 3424 payload) … 8.2s  “Then” refers to the subsequent [section], namely, t
+[354/463] ^2-125  (1 blk, 208 src, 2052 payload) … 9.6s  The vajra songs also consist of four parts: the hero
+[355/463] ^2-126  (1 blk, 52 src, 2495 payload) … 2.5s  The generation stage has two parts:
+[356/463] ^2-127  (1 blk, 81 src, 2729 payload) … 4.4s  There are four aspects to the feast of the heroes (*
+[357/463] ^2-128  (1 blk, 457 src, 2694 payload) … 14.5s  In that regard, the *kole īreṭṭhi* refers to the yog
+[358/463] ^2-129  (1 blk, 457 src, 3263 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (Remote end closed connection without response); retrying in 8s
+55.5s  All should generate conceptualization and meditate. 
+[359/463] ^2-130  (1 blk, 97 src, 3612 payload) … 2.0s  Then, the *samaya* is *ca-umā*, which refers to the 
+[360/463] ^2-131  (1 blk, 46 src, 2749 payload) … 2.4s  Realization should be understood as the sequential a
+[361/463] ^2-132  (1 blk, 79 src, 3007 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+106.6s  There are two types of gathering: equality of object
+[362/463] ^2-133  (1 blk, 130 src, 2130 payload) …     ! attempt 1/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 2s
+54.4s  Regarding the equality of objects: *ḍīma* indicates 
+[363/463] ^2-134  (1 blk, 120 src, 2191 payload) … 31.3s  "Equal application" (*mālaje*) refers to the physica
+[364/463] ^2-135  (1 blk, 312 src, 2574 payload) … 11.0s  Now, in order to teach the dharma of passion based u
+[365/463] ^2-136  (1 blk, 441 src, 3322 payload) … 6.8s  Regarding that, the preparatory practice for enterin
+[366/463] ^2-137  (1 blk, 362 src, 3965 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed ([Errno 54] Connection reset by peer); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 32s
+301.1s  Then, regarding the specific quality of abandoning [
+[367/463] ^2-138  (1 blk, 352 src, 3667 payload) … 5.9s  Now, regarding the distinction of attaining qualitie
+[368/463] ^2-139,^2-140  (2 blk, 575 src, 3915 payload) … 17.1s  Now, regarding the distinction of meditating on the 
+[369/463] ^2-141,^2-142  (2 blk, 885 src, 3906 payload) … 23.9s  One’s own body endowed with skillful means:
+[370/463] ^2-143  (1 blk, 127 src, 2643 payload) … 2.9s  There are six aspects to non-dual Mahāmudrā: the vie
+[371/463] ^2-144  (1 blk, 236 src, 3141 payload) … 4.5s  In that regard, the view is *kollaire*, which refers
+[372/463] ^2-145  (1 blk, 53 src, 2331 payload) … 6.1s  Regarding conduct, there are two aspects: the conduc
+[373/463] ^2-146  (1 blk, 130 src, 2631 payload) … 6.8s  Regarding "conduct" (*caryā*), it refers to *gaṇa*, 
+[374/463] ^2-147  (1 blk, 228 src, 2792 payload) … 6.1s  The rationale for the conduct is *kāruṇa*, which mea
+[375/463] ^2-148  (1 blk, 178 src, 2633 payload) … 4.9s  Furthermore, regarding the teaching on the support f
+[376/463] ^2-149  (1 blk, 384 src, 3179 payload) … 7.4s  The "self-appearance of the faculties" refers to two
+[377/463] ^2-150  (1 blk, 281 src, 3744 payload) … 11.1s  Integrating with daily activities refers to both eng
+[378/463] ^2-151,^2-152,^2-153  (3 blk, 1135 src, 4940 payload) … 14.0s  The perfection of the fruition (*phala-pariniṣpanna*
+[379/463] ^2-154  (1 blk, 196 src, 3163 payload) … 4.0s  Alternatively, there are the signs of the view, the 
+[380/463] ^2-155,^2-156  (2 blk, 733 src, 4463 payload) … 10.0s  Now, in order to demonstrate the vajra dance:
+[381/463] ^2-157,^2-158,^2-159  (3 blk, 697 src, 4483 payload) … 9.5s  Alternatively, the Buddha Vajradharma is shown as th
+[382/463] ^2-160,^2-161,^2-162,^2-163,^2-164  (5 blk, 1190 src, 4552 payload) … 14.8s  The sound of the cow-bell is the final [sound].
+[383/463] ^2-165,^2-166,^2-167  (3 blk, 860 src, 4002 payload) … 16.6s  Regarding the phrase "expressed as three," this refe
+[384/463] ^2-168,^2-169  (2 blk, 973 src, 4625 payload) … 19.5s  This means that within the body, there are two chann
+[385/463] ^2-170,^2-171  (2 blk, 803 src, 3708 payload) … 16.1s  Thus he asked, "Is it so?"
+[386/463] ^2-172,^2-173  (2 blk, 895 src, 4301 payload) … 13.2s  Method consists of summoning primordial wisdom (*jñā
+[387/463] ^2-174,^2-175  (2 blk, 607 src, 4368 payload) … 23.5s  Samsara is corruption. Nirvana is the primordial, un
+[388/463] ^2-176,^2-177  (2 blk, 992 src, 4063 payload) … 13.1s  To pass into *nirvāṇa* is to attain mastery over the
+[389/463] ^2-178,^2-179,^2-180,^2-181  (4 blk, 1017 src, 3276 payload) … 15.6s  That which is called "intellect" (*buddhi*) is the p
+[390/463] ^2-182,^2-183,^2-184  (3 blk, 1073 src, 3495 payload) … 15.5s  Likewise, the Buddhas of the world-systems in the te
+[391/463] ^2-185,^2-186  (2 blk, 767 src, 3922 payload) … 10.2s  "Path" refers to the stages of generation (*utpattik
+[392/463] ^2-187  (1 blk, 678 src, 3815 payload) … 12.4s  The method of the vajra sense bases is the experienc
+[393/463] ^2-188,^2-189,^2-190  (3 blk, 1143 src, 4188 payload) … 37.3s  Furthermore, the two lines of verse demonstrate that
+[394/463] ^2-191,^2-192,^2-193,^2-194,^2-195,^2-196  (6 blk, 1184 src, 4175 payload) … 19.3s  ! marker split failed; retrying 6 blocks singly
+    ^2-191 … 2.2s  The heart center and the dharmakāya are also such th
+    ^2-192 … 2.0s  Because it is the basis for all inconceivable qualit
+    ^2-193 … 0.9s  Thus it was said.
+    ^2-194 … 7.5s  Regarding the throat and the *saṃbhogakāya*: the six
+    ^2-195 … 5.3s  There are four fruits of the *pāramitās*, which are 
+    ^2-196 … 4.1s  As for the ripened result (*vipākaphala*), because e
+[395/463] ^2-197,^2-198,^2-199  (3 blk, 942 src, 4131 payload) … 8.5s  The stainless fruit is associated with the discordan
+[396/463] ^2-200,^2-201,^2-202,^2-203  (4 blk, 1049 src, 4027 payload) … 9.2s  The truth of origination (*samudaya-satya*) consists
+[397/463] ^2-204,^2-205  (2 blk, 747 src, 3452 payload) … 9.0s  There is no doubt that one is a Buddha, because in r
+[398/463] ^2-206,^2-207  (2 blk, 940 src, 4398 payload) … 8.2s  Where is it? At the navel is the *janma-cakra* (birt
+[399/463] ^2-208  (1 blk, 615 src, 4224 payload) … 4.8s  Now, in order to provide the second reassurance, the
+[400/463] ^2-209,^2-210,^2-211,^2-212  (4 blk, 1139 src, 4120 payload) … 9.5s  Now, in order to provide the third breath, the Bhaga
+[401/463] ^2-213,^2-214,^2-215,^2-216,^2-217,^2-218  (6 blk, 1049 src, 4483 payload) … 7.5s  In order to summarize those points, the *Vajragarbha
+[402/463] ^2-219,^2-220,^2-221  (3 blk, 997 src, 3189 payload) … 10.0s  If one asks: “Since the logic applies to the mudrā o
+[403/463] ^2-222  (1 blk, 114 src, 3294 payload) … 3.2s  The definitive abiding of *Evaṃ* consists of two par
+[404/463] ^2-223,^2-224,^2-225,^2-226,^2-227  (5 blk, 988 src, 4802 payload) … 10.3s  “Following” refers to the practitioners and the gues
+[405/463] ^2-228,^2-229,^2-230,^2-231,^2-232,^2-233  (6 blk, 1091 src, 3817 payload) … 11.4s  Now, regarding what is taught concerning the sixteen
+[406/463] ^2-234,^2-235,^2-236,^2-237,^2-238,^2-239,^2-240,^2-241,^2-242,^2-243  (10 blk, 1107 src, 3551 payload) … 12.1s  Possessing gateways of the four *dhyānas*,
+[407/463] ^2-244,^2-245,^2-246,^2-247,^2-248,^2-249,^2-250,^2-251,^2-252,^2-253  (10 blk, 981 src, 3215 payload) … 7.5s  In the delightful city, you and I,
+[408/463] ^2-254,^2-255,^2-256,^2-257,^2-258,^2-259  (6 blk, 1051 src, 2809 payload) … 9.9s  ! marker split failed; retrying 6 blocks singly
+    ^2-254 … 2.1s  Thus it was said.
+    ^2-255 … 1.6s  Having thus generated the retinue, the transformatio
+    ^2-256 … 3.4s  "Together with the consort, they will melt."
+    ^2-257 … 2.1s  Then, as for the transformation through conditions:
+    ^2-258 … 3.4s  Thus, being exhorted by the goddesses of the interme
+    ^2-259 … 6.0s  "O Venerable One"—this is the song of Pukkasī of gre
+[409/463] ^2-260,^2-261,^2-262  (3 blk, 1096 src, 4765 payload) … 12.8s  "O Hevajra!"—this is the address.
+[410/463] ^2-263,^2-264,^2-265,^2-266,^2-267,^2-268,^2-269,^2-270,^2-271,^2-272  (10 blk, 1187 src, 4877 payload) … 11.5s  Arising from that [state] is the *jñāna* of the *dha
+[411/463] ^2-273,^2-274,^2-275,^2-276,^2-277,^2-278  (6 blk, 1023 src, 3060 payload) … 10.8s  Following that, apply the passage beginning with: “T
+[412/463] ^2-279,^2-280,^2-281,^2-282,^2-283,^2-284,^2-285  (7 blk, 1136 src, 4034 payload) … 11.0s  Then, to cause what has not yet matured to mature, p
+[413/463] ^2-286,^2-287,^2-288,^2-289,^2-290  (5 blk, 1036 src, 3523 payload) … 9.1s  Contemplate that by the recitation, [the deities] ar
+[414/463] ^2-291,^2-292,^2-293  (3 blk, 631 src, 3017 payload) … 10.3s  “Give the first of the Vedas” refers to the extracti
+[415/463] ^2-294  (1 blk, 191 src, 3221 payload) … 7.8s  Regarding the passage from “The Teacher” up to “he d
+[416/463] ^2-295  (1 blk, 603 src, 3361 payload) … 4.8s  Regarding the phrase "the subsequent engagement," th
+[417/463] ^2-296  (1 blk, 117 src, 3604 payload) … 5.4s  The meaning of this is as follows: having previously
+[418/463] ^2-297  (1 blk, 51 src, 3432 payload) … 2.3s  Regarding that, the ritual for the site should be pe
+[419/463] ^2-298,^2-299  (2 blk, 988 src, 4807 payload) … 8.0s  The preparatory rites for the vases and the disciple
+[420/463] ^2-300,^2-301,^2-302,^2-303,^2-304  (5 blk, 856 src, 3938 payload) … 6.0s  Then, having remained in the secret preliminary stag
+[421/463] ^2-305,^2-306,^2-307,^2-308,^2-309  (5 blk, 964 src, 2910 payload) … 11.7s  ! marker split failed; retrying 5 blocks singly
+    ^2-305 … 8.0s  Then:
+    ^2-306 … 1.9s  Likewise, arrange all the offerings. Canopies, ornam
+    ^2-307 … 1.2s  Then, as for the accomplishment of the maṇḍala:
+    ^2-308 … 2.4s  What is the use of speaking at length?
+    ^2-309 … 4.2s  "One should perform the maṇḍala ritual accordingly" 
+[422/463] ^2-310  (1 blk, 574 src, 2766 payload) … 6.4s  There, generate the deities of the maṇḍala from mere
+[423/463] ^2-311  (1 blk, 186 src, 3673 payload) … 4.6s  Then, regarding the conferral of empowerment, one sh
+[424/463] ^2-312  (1 blk, 157 src, 3491 payload) … 4.7s  Then, regarding the special empowerment: since the s
+[425/463] ^2-313,^2-314,^2-315,^2-316,^2-317,^2-318  (6 blk, 929 src, 3350 payload) … 7.3s  First, the explanation:
+[426/463] ^2-319  (1 blk, 513 src, 3702 payload) … 4.3s  In the first, the wisdom of joy (*ānanda-jñāna*) is 
+[427/463] ^2-320  (1 blk, 142 src, 3469 payload) … 2.1s  Next, regarding the teaching on the empowerment of f
+[428/463] ^2-321,^2-322  (2 blk, 326 src, 3971 payload) … 2.5s  Therein, there is neither beginning nor end;
+[429/463] ^2-323  (1 blk, 314 src, 2832 payload) … 3.9s  First, at the beginning, the arising of entities is 
+[430/463] ^2-324  (1 blk, 275 src, 3236 payload) … 6.5s  Furthermore, the initial [joy] is *ānanda* (joy);
+[431/463] ^2-325,^2-326,^2-327,^2-328,^2-329,^2-330  (6 blk, 1050 src, 4702 payload) … 10.4s  Furthermore, regarding the phrase “no existence” (*a
+[432/463] ^2-331,^2-332  (2 blk, 497 src, 3065 payload) … 5.0s  ! marker split failed; retrying 2 blocks singly
+    ^2-331 … 2.9s  Thus, the "supreme limit" is *paramānanda* (supreme 
+    ^2-332 … 6.2s  Some say that "the center of the absence of joy" ref
+[433/463] ^2-333,^2-334,^2-335,^2-336  (4 blk, 1157 src, 4127 payload) … 11.6s  Now, although the characteristics of painted images,
+[434/463] ^2-337  (1 blk, 80 src, 3613 payload) … 1.5s  In that regard, the gaṇacakra consists of four parts
+[435/463] ^2-338  (1 blk, 110 src, 3656 payload) … 2.1s  Regarding the benefits: when partaking in a feast or
+[436/463] ^2-339  (1 blk, 29 src, 3659 payload) … 1.7s  The locations are charnel grounds and so forth.
+[437/463] ^2-340  (1 blk, 76 src, 1974 payload) … 1.4s  As for the time, it is the fourteenth day of every m
+[438/463] ^2-341  (1 blk, 41 src, 1937 payload) … 1.2s  There are two types of engagement: the common and th
+[439/463] ^2-342  (1 blk, 133 src, 1847 payload) … 2.3s  Regarding the common [practices], there are three:
+[440/463] ^2-343  (1 blk, 94 src, 2121 payload) … 2.7s  Regarding the arrangement of ornaments, there are al
+[441/463] ^2-344  (1 blk, 35 src, 2126 payload) … 1.7s  The yogi is to be arranged in the manner of the deit
+[442/463] ^2-345  (1 blk, 59 src, 2130 payload) … 2.1s  Regarding the uncommon [practice], there is the feas
+[443/463] ^2-346,^2-347,^2-348,^2-349  (4 blk, 427 src, 2458 payload) … 7.2s  There are four aspects to the Feast of Heroes (*vīrā
+[444/463] ^2-350  (1 blk, 291 src, 2141 payload) … 2.6s  Regarding the feast gathering (*gaṇacakra*), there a
+[445/463] ^2-351,^2-352,^2-353  (3 blk, 728 src, 3598 payload) … 5.6s  Regarding the *gaṇacakra*: having gathered the neces
+[446/463] ^2-354  (1 blk, 217 src, 3469 payload) … 4.3s  Then, one should act as appropriate.
+[447/463] ^2-355,^2-356,^2-357  (3 blk, 776 src, 4259 payload) … 17.8s  Then, having examined [the matter] with the words be
+[448/463] ^2-358,^2-359  (2 blk, 957 src, 4472 payload) … 12.1s  ! marker split failed; retrying 2 blocks singly
+    ^2-358 … 7.2s  This means: may I meet with such a guru—one who poss
+    ^2-359 … 10.2s  Following that, the ten points of training consist o
+[449/463] ^2-360,^2-361,^2-362,^2-363,^2-364  (5 blk, 857 src, 3477 payload) … 6.2s  "Then, the Yogācāra is taught."
+[450/463] ^2-365,^2-366,^2-367,^2-368,^2-369  (5 blk, 668 src, 2670 payload) … 4.0s  Now, for the sake of training individuals who posses
+[451/463] ^2-370,^2-371,^2-372  (3 blk, 1060 src, 4056 payload) … 7.4s  The justification for this is that the subject matte
+[452/463] ^2-373  (1 blk, 485 src, 3758 payload) … 9.1s  Nairātmyā asked:
+[453/463] ^2-374  (1 blk, 762 src, 4406 payload) … 12.7s  Ka kha ga gha ṅa |
+[454/463] ^2-375  (1 blk, 188 src, 3296 payload) … 2.5s  Then, regarding the general teaching beginning with 
+[455/463] ^2-376,^2-377,^2-378,^2-379,^2-380,^2-381,^2-382  (7 blk, 942 src, 2852 payload) … 8.5s  The drinking of the milk of *stambhana* (paralysis) 
+[456/463] ^2-383,^2-384,^2-385,^2-386,^2-387,^2-388,^2-389,^2-390,^2-391,^2-392  (10 blk, 855 src, 3026 payload) … 6.4s  “Embraced by Hevajra,” and so forth—these words desc
+[457/463] ^2-393,^2-394,^2-395  (3 blk, 539 src, 2537 payload) … 7.5s  Delighting in the assembly of the Sugatas,
+[458/463] ^2-396  (1 blk, 152 src, 2864 payload) … 1.8s  Then, regarding the passage beginning with “The Hold
+[459/463] ^2-397,^2-398,^2-399,^2-400,^2-401,^2-402,^2-403  (7 blk, 904 src, 3916 payload) … 6.2s  The vajra is the consecration, the vajra itself;
+[460/463] ^2-404,^2-405  (2 blk, 775 src, 3578 payload) … 6.0s  Now, the vajra and lotus are to be consecrated. This
+[461/463] ^2-406  (1 blk, 464 src, 3723 payload) … 3.5s  *Kalpa* (examination) refers to the detailed ritual 
+[462/463] ^a-1  (1 blk, 219 src, 2575 payload) … 2.8s  With the holy guru acting as the contributing condit
+[463/463] ^b-1  (1 blk, 134 src, 3160 payload) … 2.6s  The *Pañjika-nayanaprasādinī* (The Eye-Opening Comme
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CEz_-en.md  (1035/1035 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CEz_-en.jsonl
+calls  463 planned for 912 blocks; 912 blocks translated
+note   8 batch(es) fell back to one-block calls: ^1-241,^1-242,^1-243,^1-244,^1-245,^1-246,^1-247,^1-248; ^1-289,^1-290,^1-291,^1-292; ^2-101,^2-102,^2-103; ^2-191,^2-192,^2-193,^2-194,^2-195,^2-196; ^2-254,^2-255,^2-256,^2-257,^2-258,^2-259 …
+note   408 block(s) where the translation's line count differs from the source's (id: source→output): ^1-121: 1→11, ^1-122: 1→6, ^1-123: 1→3, ^1-124: 1→3, ^1-126: 1→7, ^1-127: 1→5, ^1-130: 1→6, ^1-134: 1→5, ^1-158: 1→5, ^1-161: 1→3 …
+
+===== 2026-12-20T22:35:54 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CEz_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 345 total, 0 already in ledger, 345 to do
+batching   : 18 call(s) for 345 heading(s)
+[1/18] 20 heading(s) ^0… 4.9s  The Opening of the Eyes: A Commentary on the Difficu
+[2/18] 20 heading(s) ^1-1-1-2-1-2-2-0… 6.0s  **Possessing one’s own body**
+[3/18] 20 heading(s) ^1-1-5-1-1-2-0… 5.7s  General Objects of Observation
+[4/18] 20 heading(s) ^1-1-5-2-1-2-1-1-2-4-0… 7.8s  **Teaching the Nature of Reality as Unarisen**
+[5/18] 20 heading(s) ^1-1-5-2-1-2-2-2-2-2-0… 8.9s  **One’s own body endowed with skillful means**
+[6/18] 20 heading(s) ^1-1-5-2-1-2-3-1-2-2-3-2-0… 4.4s  **Distinctions**
+[7/18] 20 heading(s) ^1-2-0… 7.2s  Chapter Two: The Causal Basis of the Generation Stag
+[8/18] 20 heading(s) ^1-5-2-0… 10.7s  The uncommon view, which primarily emphasizes method
+[9/18] 20 heading(s) ^1-7-1-2-0… 10.7s  The Suffixes
+[10/18] 20 heading(s) ^1-8-6-1-0… 10.2s  The Meaning of the Coemergent (*Sahaja*)
+[11/18] 20 heading(s) ^1-8-6-9-0… 8.3s  The Result of Inseparability
+[12/18] 20 heading(s) ^1-10-1-3-0… 4.6s  Purifying the Ground
+[13/18] 20 heading(s) ^1-11-1-2-0… 10.2s  The Outer Examination
+[14/18] 20 heading(s) ^2-1-3-4-0… 6.7s  Warming the Mouth (*mukha-saṃtāpana*)
+[15/18] 20 heading(s) ^2-4-1-2-0… 3.3s  Relying on the Wisdom Consort of Another’s Body
+[16/18] 20 heading(s) ^2-4-5-2-0… 8.1s  Following [the Tradition]
+[17/18] 20 heading(s) ^2-6-1-3-0… 6.7s  The Moon and the Seasons
+[18/18] 5 heading(s) ^2-11-1-0… 3.2s  Verses on the Four Empowerments
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CEz_-en.md  (345 heading(s) translated this run)

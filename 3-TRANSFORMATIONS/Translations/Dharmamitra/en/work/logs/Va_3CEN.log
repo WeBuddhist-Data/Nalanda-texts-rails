@@ -1,0 +1,53 @@
+
+===== 2026-12-21T09:49:08 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEN.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 76 total, 0 already in ledger, 76 to do
+batching   : 29 calls for 76 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/29] ^I-1  (1 blk, 106 src, 1040 payload) … 2.3s  In the language of India: *Viṃśikāvṛtti*. In the lan
+[2/29] ^1-1  (1 blk, 464 src, 1848 payload) … 3.7s  In the Mahāyāna, the three realms are posited as rep
+[3/29] ^1-2,^1-3,^1-4  (3 blk, 999 src, 3715 payload) … 5.8s  Here, an objection is raised:
+[4/29] ^1-5  (1 blk, 956 src, 4561 payload) … 6.3s  They are not untenable, because:
+[5/29] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 961 src, 4554 payload) … 5.0s  Efficacious action is like the harm in a dream.
+[6/29] ^1-12,^1-13,^1-14,^1-15  (4 blk, 903 src, 3839 payload) … 4.4s  If one asks why those hell-guardians, crows, dogs, a
+[7/29] ^1-16  (1 blk, 334 src, 2560 payload) … 3.4s  Those animals that arise in the heavens do so throug
+[8/29] ^1-17,^1-18,^1-19,^1-20  (4 blk, 700 src, 3473 payload) … 4.8s  Through the karma of those hell-beings, particular e
+[9/29] ^1-21,^1-22  (2 blk, 439 src, 2791 payload) … 4.1s  The karmic imprints are in one place,
+[10/29] ^1-23,^1-24,^1-25  (3 blk, 747 src, 3473 payload) … 4.4s  [Objection:] There is scriptural reasoning: if consc
+[11/29] ^1-26,^1-27  (2 blk, 638 src, 3815 payload) … 3.7s  If one asks, "With what intention was this said?"
+[12/29] ^1-28,^1-29  (2 blk, 596 src, 4351 payload) … 6.0s  If one asks, "What is the benefit of teaching by the
+[13/29] ^1-30  (1 blk, 743 src, 3449 payload) … 4.3s  If one objects, "If phenomena are non-existent in ev
+[14/29] ^1-31,^1-32,^1-33  (3 blk, 836 src, 3980 payload) … 4.5s  If one asks, "The Bhagavān spoke of the existence of
+[15/29] ^1-34,^1-35,^1-36,^1-37  (4 blk, 511 src, 3804 payload) … 3.3s  If one asks, "How is it not established?", it is as 
+[16/29] ^1-38,^1-39,^1-40  (3 blk, 632 src, 2993 payload) … 3.9s  The Kashmiri Vaibhāṣikas, thinking that this fault w
+[17/29] ^1-41,^1-42,^1-43  (3 blk, 1012 src, 3840 payload) … 4.9s  Whether one accepts that atoms conjoin or not:
+[18/29] ^1-44,^1-45  (2 blk, 503 src, 4259 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+89.6s  If one asks: "This conceptual examination is merely 
+[19/29] ^1-46  (1 blk, 874 src, 3330 payload) … 4.8s  If that which is the object of the eye, such as blue
+[20/29] ^1-47,^1-48,^1-49  (3 blk, 673 src, 4074 payload) … 4.9s  If it is asked: "Existence and non-existence are dis
+[21/29] ^1-50,^1-51,^1-52  (3 blk, 927 src, 3998 payload) … 5.7s  If it is objected: "Without experience, mental consc
+[22/29] ^1-53  (1 blk, 404 src, 3856 payload) … 3.4s  In that manner, the world, asleep with the slumber o
+[23/29] ^1-54,^1-55,^1-56,^1-57,^1-58,^1-59  (6 blk, 986 src, 4143 payload) … 5.1s  If representations appearing as objects arise for se
+[24/29] ^1-60,^1-61,^1-62  (3 blk, 822 src, 3047 payload) … 4.4s  If these are mere representation alone, then since n
+[25/29] ^1-63,^1-64,^1-65,^1-66  (4 blk, 848 src, 4173 payload) … 4.5s  Otherwise, how could the Daṇḍaka
+[26/29] ^1-67,^1-68,^1-69  (3 blk, 578 src, 3777 payload) … 4.7s  If all these are merely representation, does the cog
+[27/29] ^1-70,^1-71,^1-72,^1-73  (4 blk, 480 src, 3305 payload) … 3.3s  Since the definitive ascertainment of the distinctio
+[28/29] ^b-1  (1 blk, 63 src, 2217 payload) … 2.8s  The commentary on the Twenty Verses composed by Mast
+[29/29] ^b-2  (1 blk, 114 src, 2210 payload) … 3.1s  Edited and finalized by the Indian preceptors Jinami
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEN-en.md  (76/76 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEN-en.jsonl
+calls  29 planned for 76 blocks; 76 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^1-5: 1→16, ^1-28: 1→3, ^1-29: 1→3, ^1-31: 1→2
+
+===== 2026-12-21T09:52:39 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEN.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 28 total, 0 already in ledger, 28 to do
+batching   : 2 call(s) for 28 heading(s)
+[1/2] 20 heading(s) ^0… 3.0s  Commentary on the Twenty Verses
+[2/2] 8 heading(s) ^1-18-0… 4.3s  Verse 18
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEN-en.md  (28 heading(s) translated this run)

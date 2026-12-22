@@ -1,0 +1,39 @@
+
+===== 2026-12-20T13:06:10 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CC0.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 16 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1  (1 blk, 160 src, 1122 payload) … 9.9s  In the language of India:
+[2/16] ^1-1  (1 blk, 220 src, 1715 payload) … 15.1s  Because the mere conventions of the three realms are
+[3/16] ^2-1,^2-2,^2-3  (3 blk, 422 src, 2712 payload) … 16.4s  One perceives a rope as being a snake;
+[4/16] ^2-4,^2-5,^2-6,^2-7  (4 blk, 438 src, 2985 payload) … 9.5s  Even regarding the perception of its parts,
+[5/16] ^2-8,^2-9,^2-10  (3 blk, 540 src, 3016 payload) … 8.0s  When the intrinsic nature of all examined entities
+[6/16] ^2-11,^2-12,^2-13,^2-14,^2-15  (5 blk, 972 src, 3751 payload) … 30.1s  Because that which is partless cannot be analyzed,
+[7/16] ^2-16,^2-17  (2 blk, 188 src, 3210 payload) … 9.8s  Therefore, the wise should analyze [the three realms
+[8/16] ^2-18,^2-19  (2 blk, 309 src, 2534 payload) … 5.7s  If one thinks: “It is true that external entities su
+[9/16] ^2-20,^2-21,^2-22  (3 blk, 563 src, 3099 payload) … 20.5s  If it is mistaken, then because it is impure,
+[10/16] ^2-23,^2-24  (2 blk, 619 src, 3472 payload) … 13.3s  Whoever, with a discerning intellect,
+[11/16] ^2-25  (1 blk, 126 src, 3550 payload) … 9.1s  Having realized the nature of worldly affairs,
+[12/16] ^2-26,^2-27,^2-28  (3 blk, 172 src, 3418 payload) … 12.3s  Just as worldly people, through their conceptualizat
+[13/16] ^2-29  (1 blk, 249 src, 2009 payload) … 8.5s  Following that, those who wish to abandon the afflic
+[14/16] ^2-30,^2-31  (2 blk, 325 src, 2616 payload) … 5.2s  Thus, for the yogi who has fully understood the natu
+[15/16] ^a-1  (1 blk, 89 src, 2698 payload) … 2.9s  The commentary on the treatise entitled *Aṅgaprakara
+[16/16] ^a-2  (1 blk, 84 src, 2347 payload) … 3.9s  Translated by the Indian preceptor Śraddhākara-varma
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC0-en.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CC0-en.jsonl
+calls  16 planned for 35 blocks; 35 blocks translated
+note   6 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^2-1: 1→2, ^2-5: 1→3, ^2-6: 1→2, ^2-21: 1→3, ^2-22: 1→4
+
+===== 2026-12-20T13:09:10 --headings
+source     : 1-SOURCES/Commentaries/Ar_3CC0.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 22 total, 0 already in ledger, 22 to do
+batching   : 2 call(s) for 22 heading(s)
+[1/2] 20 heading(s) ^0… 33.3s  The Commentary on the Treatise entitled *The Branche
+[2/2] 2 heading(s) ^a-1-0… 2.2s  Colophon of Composition
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CC0-en.md  (22 heading(s) translated this run)

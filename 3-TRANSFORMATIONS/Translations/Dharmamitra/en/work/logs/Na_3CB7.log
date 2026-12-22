@@ -1,0 +1,198 @@
+
+===== 2026-12-21T04:57:36 blocks
+source     : 1-SOURCES/Commentaries/Na_3CB7.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 432 total, 0 already in ledger, 432 to do
+batching   : 144 calls for 432 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/144] ^I-1,^I-2,^I-3  (3 blk, 1115 src, 2285 payload) … 7.1s  In the language of India:
+[2/144] ^I-4,^I-5,^I-6  (3 blk, 1062 src, 4614 payload) … 8.7s  Alternatively, he is called a *buddha* because his i
+[3/144] ^I-7,^I-8  (2 blk, 255 src, 3683 payload) … 6.5s  "Having bowed deeply to the Rice Seedling," it is sa
+[4/144] ^I-9  (1 blk, 1015 src, 3796 payload) … 7.0s  Regarding that:
+[5/144] ^II-1,^II-2,^II-3  (3 blk, 1112 src, 4895 payload) … 10.7s  At the outset of composing a treatise (*śāstra*), mu
+[6/144] ^II-4,^II-5,^II-6,^II-7,^II-8  (5 blk, 1087 src, 3769 payload) … 8.2s  Therefore, it is explained:
+[7/144] ^II-9,^II-10  (2 blk, 727 src, 4031 payload) … 6.1s  Therefore, just like the treatises on medicine and s
+[8/144] ^II-11,^II-12,^II-13,^II-14  (4 blk, 991 src, 4367 payload) … 8.1s  Alternatively, in order to demonstrate the tradition
+[9/144] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 520 src, 3101 payload) … 6.2s  Having prostrated to my own Teacher, I shall explain
+[10/144] ^1-6  (1 blk, 1431 src, 3264 payload) … 10.0s  Regarding the term *Bhagavān* (Blessed One): he is c
+[11/144] ^1-7,^1-8,^1-9,^1-10  (4 blk, 1143 src, 2429 payload) … 14.3s  It is further said:
+[12/144] ^1-11,^1-12,^1-13  (3 blk, 624 src, 4141 payload) … 7.1s  In that regard, to the southeast of the great city o
+[13/144] ^1-14  (1 blk, 613 src, 3342 payload) … 4.0s  “With many bhikṣus” refers to a great saṅgha of bhik
+[14/144] ^1-15,^1-16,^1-17  (3 blk, 1057 src, 4086 payload) … 8.5s  Furthermore, why are the location, the time, and the
+[15/144] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8  (8 blk, 1180 src, 2919 payload) … 11.5s  Regarding the passage beginning with, “Having looked
+[16/144] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1096 src, 3645 payload) … 9.0s  "At that time," and so forth, refers to the monk Śār
+[17/144] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13  (6 blk, 835 src, 2859 payload) … 6.9s  Having addressed Maitreya with the words, “Maitreya,
+[18/144] ^4-1,^4-2,^4-3  (3 blk, 352 src, 2577 payload) … 6.4s  What kind of distinction does Maitreya possess?
+[19/144] ^4-4,^4-5  (2 blk, 874 src, 3305 payload) … 5.8s  “Monks, regarding that which is called ‘dependent or
+[20/144] ^4-6,^4-7  (2 blk, 1015 src, 4665 payload) … 8.0s  Furthermore, how should one understand the sequence 
+[21/144] ^4-8,^4-9,^4-10  (3 blk, 891 src, 4689 payload) … 8.0s  How should the external dependent origination (*prat
+[22/144] ^4-11  (1 blk, 396 src, 3930 payload) … 3.6s  Regarding the phrase:
+[23/144] ^4-12,^4-13  (2 blk, 116 src, 2581 payload) … 3.5s  The Dharma consists of the Eightfold Noble Path,
+[24/144] ^4-14  (1 blk, 191 src, 2693 payload) … 1.8s  What is called the "eightfold path" consists of: wro
+[25/144] ^4-15  (1 blk, 846 src, 2817 payload) … 8.3s  Regarding that, what is called "wrong view" (*mithyā
+[26/144] ^4-16  (1 blk, 755 src, 4036 payload) … 7.3s  In this context, "wrong conceptualization" (*mithyā-
+[27/144] ^4-17  (1 blk, 1061 src, 4134 payload) … 8.4s  What is called "wrong speech" refers to evil speech.
+[28/144] ^4-18  (1 blk, 1055 src, 4492 payload) … 5.0s  What is called "wrong action" (*mithyākarmānta*) ref
+[29/144] ^4-19  (1 blk, 862 src, 4376 payload) … 5.0s  What is called "wrong livelihood" (*mithyājīva*) is 
+[30/144] ^4-20  (1 blk, 832 src, 4008 payload) … 4.7s  Regarding what is called "wrong effort" (*mithyā-vyā
+[31/144] ^4-21  (1 blk, 758 src, 3866 payload) … 4.4s  What is called "wrong mindfulness" (mithyā-smṛti) is
+[32/144] ^4-22  (1 blk, 1132 src, 4112 payload) … 7.2s  Regarding the function of meditative concentration (
+[33/144] ^4-23,^4-24,^4-25  (3 blk, 213 src, 1499 payload) … 1.7s  Thus, whoever sees dependent origination sees the Dh
+[34/144] ^4-26,^4-27  (2 blk, 730 src, 2690 payload) … 6.6s  What is called the “fruit” is the fruit of the ascet
+[35/144] ^4-28  (1 blk, 528 src, 4036 payload) … 7.0s  That which is called "nirvāṇa" refers to both the ni
+[36/144] ^4-29,^4-30,^4-31,^4-32  (4 blk, 743 src, 3605 payload) … 5.5s  Because he has thus realized everything,
+[37/144] ^4-33,^4-34,^4-35  (3 blk, 806 src, 3909 payload) … 6.8s  In this regard, how is dependent origination (*pratī
+[38/144] ^4-36  (1 blk, 533 src, 3807 payload) … 3.2s  That which is called "lifeless" (niṣprāṇaka) means b
+[39/144] ^4-37  (1 blk, 1082 src, 4640 payload) … 6.0s  It is not as the Ājīvika Nirgranthas conventionally 
+[40/144] ^4-38,^4-39,^4-40  (3 blk, 1137 src, 2423 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.1s  Regarding "just as it is" (*yathābhūta*) and "unmist
+[41/144] ^4-41  (1 blk, 969 src, 3223 payload) … 9.0s  Regarding the phrase “having realized the noble *dha
+[42/144] ^4-42,^4-43  (2 blk, 480 src, 4180 payload) … 5.9s  In order to establish the classification of the char
+[43/144] ^4-44  (1 blk, 1554 src, 3925 payload) … long block, 2 parts … 14.7s  Because causes and conditions function in an uninter
+[44/144] ^4-45,^4-46,^4-47  (3 blk, 384 src, 1670 payload) … 3.4s  Furthermore, regarding the statement, "This so-calle
+[45/144] ^4-48  (1 blk, 151 src, 2388 payload) … 2.4s  If one asks: what is the classification of the chara
+[46/144] ^4-49,^4-50,^4-51,^4-52  (4 blk, 1171 src, 3208 payload) … 11.4s  In that regard, what is external dependent originati
+[47/144] ^4-53,^4-54,^4-55  (3 blk, 674 src, 4137 payload) … 8.2s  The conditions are earth and so forth;
+[48/144] ^4-56,^4-57,^4-58  (3 blk, 1179 src, 4241 payload) … 9.1s  Regarding that, the statement “the earth element per
+[49/144] ^4-59,^4-60  (2 blk, 448 src, 2485 payload) … 3.7s  Causes and likewise conditions
+[50/144] ^4-61,^4-62,^4-63  (3 blk, 221 src, 2965 payload) … 2.6s  Regarding the phrase "that sprout as well," when tha
+[51/144] ^4-64,^4-65,^4-66  (3 blk, 360 src, 2400 payload) … 4.1s  “From self” means that things arise from themselves,
+[52/144] ^4-67  (1 blk, 839 src, 2977 payload) … 7.0s  Therefore, in order to refute their system, it is sa
+[53/144] ^4-68  (1 blk, 1352 src, 4819 payload) … 11.4s  “From another” means from the self (*ātman*). It is 
+[54/144] ^4-69,^4-70  (2 blk, 503 src, 1789 payload) … 6.9s  If, in that way, things do not arise from themselves
+[55/144] ^4-71  (1 blk, 1459 src, 3781 payload) … 10.9s  If it is claimed that even when two [factors] meet, 
+[56/144] ^4-72,^4-73  (2 blk, 512 src, 1798 payload) … 6.2s  That which is produced from a permanent entity
+[57/144] ^4-74,^4-75,^4-76,^4-77  (4 blk, 1161 src, 3841 payload) … 10.4s  If that were the case, then one would have to accept
+[58/144] ^4-78,^4-79  (2 blk, 829 src, 4439 payload) … 9.6s  Those who propound Īśvara as the creator possess an 
+[59/144] ^4-80,^4-81,^4-82  (3 blk, 855 src, 4439 payload) … 6.6s  If one asserts that arising and abiding occur togeth
+[60/144] ^4-83,^4-84,^4-85,^4-86,^4-87,^4-88,^4-89  (7 blk, 1080 src, 4610 payload) … 8.4s  The arising, abiding, and disintegration of the happ
+[61/144] ^4-90,^4-91,^4-92,^4-93  (4 blk, 391 src, 2768 payload) … 3.0s  Just as fire burns everything,
+[62/144] ^4-94,^4-95,^4-96,^4-97,^4-98,^4-99,^4-100  (7 blk, 1118 src, 3238 payload) … 8.9s  Others maintain that everything is transformed by ti
+[63/144] ^4-101,^4-102,^4-103,^4-104,^4-105,^4-106,^4-107,^4-108,^4-109  (9 blk, 1183 src, 4237 payload) … 10.0s  Furthermore, those who propound an intrinsic nature 
+[64/144] ^4-110,^4-111,^4-112  (3 blk, 1170 src, 3285 payload) … 9.2s  In that case, the arising, abiding, and disintegrati
+[65/144] ^4-113,^4-114,^4-115  (3 blk, 606 src, 2360 payload) … 4.9s  Furthermore, the engagement through causes and condi
+[66/144] ^4-116,^4-117  (2 blk, 351 src, 3379 payload) … 2.2s  It is asserted that external
+[67/144] ^4-118,^4-119  (2 blk, 1100 src, 4118 payload) … 10.1s  ! marker split failed; retrying 2 blocks singly
+    ^4-118 … 8.7s  Thus it is said:
+    ^4-119 … 1.9s  Because the seed and the sprout are distinct,
+[68/144] ^4-120,^4-121,^4-122,^4-123,^4-124  (5 blk, 552 src, 2175 payload) … 8.4s  Because [the fruit] is established as being similar 
+[69/144] ^4-125,^4-126  (2 blk, 456 src, 2742 payload) … 2.6s  Likewise, the internal [dependent origination] is al
+[70/144] ^4-127,^4-128,^4-129,^4-130  (4 blk, 981 src, 3829 payload) … 7.1s  In that regard, how should one understand the causal
+[71/144] ^4-131,^4-132,^4-133  (3 blk, 1007 src, 4680 payload) … 8.6s  Regarding the afflictions (*kleśa*), karma, and birt
+[72/144] ^4-134,^4-135,^4-136,^4-137,^4-138,^4-139  (6 blk, 1004 src, 2682 payload) … 6.8s  ! marker split failed; retrying 6 blocks singly
+    ^4-134 … 3.1s  Regarding this:
+    ^4-135 … 1.1s  Apart from those, neither a self
+    ^4-136 … 2.8s  Regarding this:
+    ^4-137 … 1.6s  First, once ignorance has arisen,
+    ^4-138 … 3.1s  This means that because ignorance exists, the format
+    ^4-139 … 1.3s  Thus, this is the internal cause. This means that, i
+[73/144] ^4-140,^4-141,^4-142,^4-143,^4-144,^4-145,^4-146,^4-147  (8 blk, 928 src, 3208 payload) … 7.8s  How should one view internal dependent origination i
+[74/144] ^4-148,^4-149,^4-150  (3 blk, 1081 src, 3815 payload) … 10.7s  That which is called "cohesion" (*anugraha*) is conn
+[75/144] ^4-151,^4-152  (2 blk, 389 src, 3476 payload) … 5.0s  That which is called "providing space" (*avakāśa*) r
+[76/144] ^4-153,^4-154  (2 blk, 945 src, 4509 payload) … 5.7s  In that regard, that which follows after name and fo
+[77/144] ^4-155,^4-156,^4-157,^4-158,^4-159,^4-160  (6 blk, 752 src, 4424 payload) … 6.3s  Regarding the phrase "thus it is said":
+[78/144] ^4-161  (1 blk, 943 src, 2939 payload) … 9.1s  In that regard, the earth element is not the self, b
+[79/144] ^4-162,^4-163,^4-164,^4-165  (4 blk, 1193 src, 4953 payload) … 9.2s  Whoever perceives things as a single whole and so fo
+[80/144] ^4-166  (1 blk, 680 src, 3780 payload) … 7.1s  Regarding that, the abodes of the *preta*s (hungry g
+[81/144] ^4-167  (1 blk, 1024 src, 3720 payload) … 10.9s  The abode of animals is within the great ocean. Ther
+[82/144] ^4-168,^4-169  (2 blk, 692 src, 4352 payload) … 8.9s  The four abodes of the asuras are within the four te
+[83/144] ^4-170,^4-171  (2 blk, 922 src, 4079 payload) … 6.3s  The four continents are: Pūrvavideha in the east, Ja
+[84/144] ^4-172  (1 blk, 1468 src, 4978 payload) … 7.8s  Furthermore, there are the vidyādharas who have atta
+[85/144] ^4-173,^4-174,^4-175,^4-176  (4 blk, 1011 src, 2297 payload) … 10.2s  Furthermore, it is said:
+[86/144] ^4-177  (1 blk, 1042 src, 4323 payload) … 8.2s  In that regard, because the earth element consists o
+[87/144] ^4-178,^4-179,^4-180,^4-181,^4-182,^4-183,^4-184,^4-185  (8 blk, 1035 src, 2321 payload) … 8.6s  Regarding that, what is called "ignorance" (*avidyā*
+[88/144] ^4-186,^4-187,^4-188,^4-189,^4-190,^4-191,^4-192  (7 blk, 1105 src, 3063 payload) … 8.4s  The levels of the four *dhyānas*—those associated wi
+[89/144] ^4-193  (1 blk, 1434 src, 3798 payload) … 9.6s  Therefore, because the eyes are obscured by the cata
+[90/144] ^4-194  (1 blk, 298 src, 1390 payload) … 3.0s  For that very reason, it is said: “Through ignorance
+[91/144] ^4-195,^4-196  (2 blk, 266 src, 2411 payload) … 4.2s  From that, the entity of formative activity (*saṃskā
+[92/144] ^4-197,^4-198  (2 blk, 667 src, 3578 payload) … 4.8s  “Consciousness arises simultaneously with
+[93/144] ^4-199,^4-200  (2 blk, 527 src, 4182 payload) … 5.1s  In dependence upon name and form,
+[94/144] ^4-201,^4-202  (2 blk, 568 src, 3195 payload) … 3.4s  From the meeting of the object, the sense faculty, a
+[95/144] ^4-203,^4-204,^4-205  (3 blk, 654 src, 3512 payload) … 6.9s  Likewise, for one who is attached to the relish of c
+[96/144] ^4-206,^4-207  (2 blk, 604 src, 3634 payload) … 7.0s  In the same way, an entity characterized by attachme
+[97/144] ^4-208,^4-209  (2 blk, 314 src, 3170 payload) … 3.5s  In that way, the increase of craving characterized b
+[98/144] ^4-210,^4-211  (2 blk, 503 src, 3803 payload) … 3.7s  That which arises from grasping—by virtue of the pow
+[99/144] ^4-212,^4-213  (2 blk, 434 src, 3753 payload) … 6.1s  Birth is the emergence of the aggregates from existe
+[100/144] ^4-214  (1 blk, 609 src, 3943 payload) … 4.5s  When they are thus fully established, aging itself i
+[101/144] ^4-215,^4-216  (2 blk, 156 src, 3398 payload) … 1.9s  Thus, the transformation of the aggregates that have
+[102/144] ^4-217  (1 blk, 1352 src, 4460 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+99.7s  In that regard, what is called "aging" is the state 
+[103/144] ^4-218,^4-219,^4-220,^4-221,^4-222  (5 blk, 1019 src, 2305 payload) … 6.9s  “Deluded ones grieve at death” means that *śoka* (so
+[104/144] ^4-223,^4-224,^4-225  (3 blk, 922 src, 2899 payload) … 7.2s  "Arising from lamentation" means: from the act of la
+[105/144] ^4-226,^4-227,^4-228,^4-229,^4-230,^4-231,^4-232  (7 blk, 975 src, 4542 payload) … 7.9s  ! marker split failed; retrying 7 blocks singly
+    ^4-226 … 4.6s  In that regard, in order to demonstrate these very t
+    ^4-227 … 1.1s  Darkness, name-and-form,
+    ^4-228 … 6.3s  Thus it is said.
+    ^4-229 … 1.3s  Because of craving, there is proximity and renewed e
+    ^4-230 … 1.9s  Birth is so called because of arising.
+    ^4-231 … 3.2s  It is called "sorrow" (*śoka*) because it causes one
+    ^4-232 … 2.0s  It is "lamentation" because of uttering cries of gri
+[106/144] ^4-233,^4-234  (2 blk, 200 src, 2723 payload) … 3.9s  Furthermore, regarding the phrase “not knowing reali
+[107/144] ^4-235  (1 blk, 1817 src, 4044 payload) … long block, 2 parts … 12.9s  “Not knowing reality” (*tattva*) refers to non-reali
+[108/144] ^4-236,^4-237  (2 blk, 674 src, 1960 payload) … 4.8s  The twelve links proceed in three ways.
+[109/144] ^4-238,^4-239,^4-240,^4-241,^4-242,^4-243,^4-244,^4-245,^4-246  (9 blk, 1084 src, 4015 payload) … 9.6s  Although this dependent origination proceeds uninter
+[110/144] ^4-247,^4-248,^4-249,^4-250,^4-251  (5 blk, 997 src, 3218 payload) … 8.6s  ! marker split failed; retrying 5 blocks singly
+    ^4-247 … 6.0s  Regarding the phrase “it does not think,” and so for
+    ^4-248 … 2.1s  Nevertheless, the seed-consciousness,
+    ^4-249 … 3.8s  Regarding the phrase "the manure of ignorance," it i
+    ^4-250 … 1.4s  "If nurtured by the water of craving,"
+    ^4-251 … 4.4s  This means that when the assembly of causes and cond
+[111/144] ^4-252,^4-253,^4-254,^4-255,^4-256  (5 blk, 1180 src, 3604 payload) … 11.7s  ! marker split failed; retrying 5 blocks singly
+    ^4-252 … 2.0s  Regarding the phrase "the sprout of name-and-form, a
+    ^4-253 … 6.9s  The father and mother meet,
+    ^4-254 … 4.1s  Regarding the phrase “and so forth,” it refers to th
+    ^4-255 … 2.4s  That which is slightly connected to experience
+    ^4-256 … 1.5s  Nevertheless, when that father and mother meet, and 
+[112/144] ^4-257,^4-258  (2 blk, 811 src, 4505 payload) … 8.5s  Because the conditions are not incomplete,
+[113/144] ^4-259,^4-260,^4-261,^4-262,^4-263,^4-264,^4-265  (7 blk, 1159 src, 4598 payload) … 7.8s  Apart from the assembly of causes and conditions, no
+[114/144] ^4-266,^4-267,^4-268,^4-269,^4-270  (5 blk, 1173 src, 4302 payload) …     ! attempt 1/6 failed ([Errno 54] Connection reset by peer); retrying in 2s
+27.8s  "Just as the conceptualization ‘I shall produce that
+[115/144] ^4-271,^4-272  (2 blk, 799 src, 3198 payload) … 5.3s  From this world to the next,
+[116/144] ^4-273,^4-274,^4-275,^4-276,^4-277,^4-278  (6 blk, 959 src, 4621 payload) … 7.1s  Just as when a mirror is thoroughly polished,
+[117/144] ^4-279,^4-280  (2 blk, 559 src, 2967 payload) … 4.7s  Just as the moon, though remaining far away,
+[118/144] ^4-281  (1 blk, 351 src, 3282 payload) … 4.9s  Furthermore, for example, fire does not burn if its 
+[119/144] ^4-282,^4-283,^4-284,^4-285,^4-286,^4-287  (6 blk, 1161 src, 4902 payload) … 7.5s  External activities and functions are the cause;
+[120/144] ^4-288  (1 blk, 121 src, 3662 payload) … 1.9s  Arising through the possession of causes and conditi
+[121/144] ^4-289  (1 blk, 1336 src, 4850 payload) … 8.3s  For that very reason, it is said: "In that regard, i
+[122/144] ^4-290,^4-291,^4-292,^4-293,^4-294,^4-295,^4-296,^4-297  (8 blk, 1182 src, 2468 payload) … 12.4s  Whoever, by means of correct wisdom, perceives this 
+[123/144] ^4-298,^4-299,^4-300,^4-301,^4-302,^4-303,^4-304,^4-305,^4-306,^4-307  (10 blk, 680 src, 2566 payload) … 6.2s  “Without an object of observation” (*anālambana*) is
+[124/144] ^4-308,^4-309,^4-310,^4-311,^4-312,^4-313,^4-314,^4-315,^4-316  (9 blk, 827 src, 2838 payload) … 8.1s  That which is called “sickness” does not exist apart
+[125/144] ^4-317,^4-318,^4-319,^4-320  (4 blk, 1109 src, 3450 payload) … 11.9s  "It does not conceptualize the prior limit," it is s
+[126/144] ^4-321,^4-322,^4-323,^4-324,^4-325,^4-326  (6 blk, 901 src, 4040 payload) … 6.7s  Regarding this sentient being, the delusion of wonde
+[127/144] ^4-327  (1 blk, 1381 src, 3904 payload) … 10.8s  Regarding the phrase "endowed with auspicious signs 
+[128/144] ^4-328,^4-329  (2 blk, 91 src, 1377 payload) … 2.4s  For that very reason, it is said:
+[129/144] ^4-330,^4-331,^4-332,^4-333,^4-334,^4-335  (6 blk, 1004 src, 2659 payload) … 6.7s  For that very reason, an illustration is given:
+[130/144] ^4-336  (1 blk, 390 src, 2543 payload) … 3.0s  The continuum of the mind, permeated by karma and af
+[131/144] ^4-337,^4-338,^4-339,^4-340,^4-341  (5 blk, 697 src, 3366 payload) … 6.0s  For that very reason, it was said:
+[132/144] ^4-342  (1 blk, 1669 src, 4033 payload) … long block, 2 parts … 20.2s  The view of the transitory collection (*satkāyadṛṣṭi
+[133/144] ^4-343,^4-344,^4-345  (3 blk, 700 src, 1986 payload) … 5.4s  Infinite qualities, inconceivable,
+[134/144] ^4-346  (1 blk, 640 src, 3640 payload) … 6.2s  Regarding that which is called the aggregate of feel
+[135/144] ^4-347,^4-348  (2 blk, 944 src, 3930 payload) … 9.2s  Perception (*saṃjñā*) is the nature of apprehending 
+[136/144] ^4-349,^4-350,^4-351,^4-352  (4 blk, 1018 src, 4851 payload) … 7.7s  In that regard, the aggregate of consciousness (*vij
+[137/144] ^4-353  (1 blk, 1120 src, 4257 payload) … 8.4s  Therefore, this is called the sequence of the paths 
+[138/144] ^4-354,^4-355  (2 blk, 686 src, 1972 payload) … 6.1s  Likewise, regarding the truth of the origin (*samuda
+[139/144] ^4-356  (1 blk, 541 src, 3370 payload) … 5.0s  When one correctly perceives the truth of the path—w
+[140/144] ^4-357,^4-358,^4-359,^4-360  (4 blk, 580 src, 4201 payload) … 3.6s  It is further said:
+[141/144] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7  (7 blk, 956 src, 3729 payload) … 8.0s  When I, Maitreya, myself had spoken thus to Śāriputr
+[142/144] ^5-8  (1 blk, 323 src, 2969 payload) … 3.8s  When the bodhisattva mahāsattva Maitreya had spoken 
+[143/144] ^b-1,^b-2  (2 blk, 206 src, 2868 payload) … 1.8s  This excellent and extensive commentary
+[144/144] ^b-3  (1 blk, 159 src, 2673 payload) … 4.9s  Translated by the Indian preceptor Dharmashrīprabhā 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB7-en.md  (432/432 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CB7-en.jsonl
+calls  144 planned for 432 blocks; 432 blocks translated
+note   5 batch(es) fell back to one-block calls: ^4-118,^4-119; ^4-134,^4-135,^4-136,^4-137,^4-138,^4-139; ^4-226,^4-227,^4-228,^4-229,^4-230,^4-231,^4-232; ^4-247,^4-248,^4-249,^4-250,^4-251; ^4-252,^4-253,^4-254,^4-255,^4-256
+note   146 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^I-2: 1→2, ^I-3: 1→3, ^I-7: 1→2, ^I-8: 1→3, ^I-9: 1→14, ^II-1: 1→9, ^II-2: 1→7, ^II-4: 1→3, ^II-8: 1→2 …
+
+===== 2026-12-21T05:19:11 --headings
+source     : 1-SOURCES/Commentaries/Na_3CB7.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 76 total, 0 already in ledger, 76 to do
+batching   : 4 call(s) for 76 heading(s)
+[1/4] 20 heading(s) ^0… 13.1s  The Extensive Explanation of the Noble Mahāyāna Sūtr
+[2/4] 20 heading(s) ^4-3-0… 4.4s  The Buddha
+[3/4] 20 heading(s) ^4-5-2-2-2-0… 6.0s  Connection with Conditions
+[4/4] 16 heading(s) ^4-5-2-2-8-0… 4.5s  The Manifestation of the Sprout of Name and Form
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CB7-en.md  (76 heading(s) translated this run)

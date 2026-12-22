@@ -1,0 +1,67 @@
+
+===== 2026-12-20T13:06:10 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CBd_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 141 total, 0 already in ledger, 141 to do
+batching   : 36 calls for 141 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1,^I-2,^I-3  (3 blk, 288 src, 1447 payload) … 6.9s  Homage to the glorious Vajrasattva!
+[2/36] ^I-4  (1 blk, 125 src, 2089 payload) … 17.9s  Following the meaning of the scriptural transmission
+[3/36] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 801 src, 3186 payload) … 16.6s  The practitioner and the *samaya*-consort
+[4/36] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1004 src, 3170 payload) … 37.9s  Within the distance of one *krośa*,
+[5/36] ^2-11  (1 blk, 124 src, 2101 payload) … 9.6s  The yogi who abides in that
+[6/36] ^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (7 blk, 627 src, 2931 payload) … 15.5s  ! marker split failed; retrying 7 blocks singly
+    ^2-12 … 15.1s  That which is called "Father" is expressed as *sukra
+    ^2-13 … 4.3s  Know the charnel ground to be the forest of the dead
+    ^2-14 … 1.1s  Whatever has been gathered by the father,
+    ^2-15 … 11.2s  Beautiful form and complexion.
+    ^2-16 … 10.8s  It is renowned as a charnel ground;
+    ^2-17 … 5.8s  Supported by the body,
+    ^2-18 … 6.7s  Regarding the essence of the gradual arising and so 
+[7/36] ^2-19,^2-20,^2-21,^2-22,^2-23,^2-24,^2-25  (7 blk, 709 src, 2900 payload) … 34.8s  In the manner of a hunter,
+[8/36] ^2-26,^2-27,^2-28,^2-29,^2-30  (5 blk, 417 src, 2773 payload) … 18.5s  The locations of the nine gates of the sense faculti
+[9/36] ^2-31,^2-32,^2-33,^2-34  (4 blk, 450 src, 2534 payload) … 29.5s  That ravine is described in such a way.
+[10/36] ^2-35,^2-36,^2-37,^2-38  (4 blk, 488 src, 2771 payload) … 19.9s  In the vicinity of the village where beings dwell,
+[11/36] ^2-39,^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46  (8 blk, 715 src, 3075 payload) … 31.8s  Having previously arranged the divine offerings,
+[12/36] ^3-1,^3-2,^3-3,^3-4  (4 blk, 470 src, 2780 payload) … 11.4s  Thus, the single path should be understood:
+[13/36] ^3-5,^3-6,^3-7,^3-8,^3-9  (5 blk, 504 src, 2806 payload) … 14.2s  Through the kindness of the Guru’s presence,
+[14/36] ^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (7 blk, 511 src, 2888 payload) … 7.7s  One should understand the field as wisdom.
+[15/36] ^3-17  (1 blk, 112 src, 1783 payload) … 32.2s  The house called the Source of Phenomena (*dharmoday
+[16/36] ^3-18  (1 blk, 120 src, 2065 payload) … 3.3s  In order for the practitioner to attain *siddhi*,
+[17/36] ^3-19,^3-20  (2 blk, 217 src, 2434 payload) … 15.9s  From among those, by means of the causal basis,
+[18/36] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (8 blk, 723 src, 3125 payload) … 18.8s  One should know him as the Lord of the Nine Fields.
+[19/36] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (10 blk, 1087 src, 3213 payload) … 34.4s  One should understand the eighth stage.
+[20/36] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20  (10 blk, 964 src, 3334 payload) … 22.1s  The black knees, calves, and so forth—
+[21/36] ^4-21,^4-22  (2 blk, 160 src, 2346 payload) … 3.0s  The vision that subdues all obstructors.
+[22/36] ^4-23,^4-24  (2 blk, 244 src, 2267 payload) … 6.4s  Vajrasattva, the all-pervading Lord—
+[23/36] ^4-25,^4-26,^4-27,^4-28,^4-29  (5 blk, 294 src, 2673 payload) … 18.5s  The ritual procedure for its *bali* offering is expl
+[24/36] ^5-1  (1 blk, 156 src, 1752 payload) … 13.4s  Next, the lords of the fields shall be described. In
+[25/36] ^5-2  (1 blk, 93 src, 1904 payload) … 2.3s  In the direction of fire is the goddess Kṛṣṇācāriṇī,
+[26/36] ^5-3  (1 blk, 79 src, 2039 payload) … 2.2s  In the southern direction is the great deity marked 
+[27/36] ^5-4  (1 blk, 97 src, 2172 payload) … 4.9s  In the southwest is Jayanta,
+[28/36] ^5-5  (1 blk, 89 src, 2007 payload) … 3.3s  In the western direction is Upatiṣya, who possesses 
+[29/36] ^5-6  (1 blk, 112 src, 2031 payload) … 12.3s  In the direction of the wind is Vāyuvega, who perfor
+[30/36] ^5-7  (1 blk, 80 src, 2077 payload) … 2.6s  In the northern direction is Kāri, who holds a staff
+[31/36] ^5-8,^5-9  (2 blk, 177 src, 2333 payload) … 7.6s  In the direction of Ishana (the northeast), upon the
+[32/36] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17  (8 blk, 656 src, 2747 payload) … 26.3s  *Karkaṭa* and *Rohita* are above the nose.
+[33/36] ^6-1  (1 blk, 65 src, 1793 payload) … 3.8s  This sequence of the Guru’s oral instructions should
+[34/36] ^6-2,^6-3,^6-4  (3 blk, 221 src, 2225 payload) … 28.1s  In the first, one should give away wealth;
+[35/36] ^6-5,^6-6,^6-7,^6-8,^6-9  (5 blk, 477 src, 2541 payload) … 31.7s  Those who have departed do not return.
+[36/36] ^b-1  (1 blk, 73 src, 1820 payload) … 5.9s  The Commentary on the *Ekavṛkṣa* composed by the ven
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBd_-en.md  (141/141 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ar_3CBd_-en.jsonl
+calls  36 planned for 141 blocks; 141 blocks translated
+note   1 batch(es) fell back to one-block calls: ^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18
+note   13 block(s) where the translation's line count differs from the source's (id: source→output): ^I-4: 4→1, ^2-1: 1→2, ^2-5: 4→5, ^2-27: 1→2, ^3-5: 1→2, ^3-27: 1→3, ^4-25: 1→2, ^5-4: 1→3, ^5-10: 1→10, ^5-11: 1→3 …
+
+===== 2026-12-20T13:16:36 --headings
+source     : 1-SOURCES/Commentaries/Ar_3CBd_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 40 total, 0 already in ledger, 40 to do
+batching   : 2 call(s) for 40 heading(s)
+[1/2] 20 heading(s) ^0… 31.3s  The Commentary on the Difficult Points of the *Ekavṛ
+[2/2] 20 heading(s) ^3-7-0… 14.7s  Lord of the Nine Fields
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ar_3CBd_-en.md  (40 heading(s) translated this run)

@@ -1,0 +1,982 @@
+
+===== 2026-12-20T14:32:56 blocks
+source     : 1-SOURCES/Commentaries/Bh_3CCE.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 5506 total, 0 already in ledger, 5506 to do
+batching   : 650 calls for 5506 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/650] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7  (7 blk, 1161 src, 2336 payload) … 26.6s  In order to care for others by means of having perfe
+[2/650] ^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17  (10 blk, 909 src, 3210 payload) … 24.9s  “By way of Akṣobhya” is because, among the five Tath
+[3/650] ^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (8 blk, 1124 src, 3345 payload) … 12.6s  This means that the essence of the bodhicitta, which
+[4/650] ^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34,^4-35  (10 blk, 961 src, 3078 payload) … 16.8s  ! marker split failed; retrying 10 blocks singly
+    ^4-26 … 4.9s  The phrase "supreme body" means the nature of the ut
+    ^4-27 … 3.7s  This concludes the teaching on the praise of the Vaj
+    ^4-28 … 4.5s  Regarding the expression "definitive emergence into 
+    ^4-29 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+96.7s  As it is said:
+    ^4-30 … 6.2s  Just as fish swiftly leap forth
+    ^4-31 … 3.3s  It is said: "The Net of Magical Illusion arises in s
+    ^4-32 … 2.1s  The so-called "three appearances" refer to the three
+    ^4-33 … 3.1s  "Attachment and so forth" refers to the conduct that
+    ^4-34 … 4.2s  Attachment and so forth are the thirty-three phenome
+    ^4-35 … 1.8s  Furthermore, those which are called "natures" posses
+[5/650] ^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44,^4-45  (10 blk, 1142 src, 3670 payload) … 30.3s  “By meditating on manifest enlightenment” means by m
+[6/650] ^4-46,^4-47,^4-48,^4-49,^4-50,^4-51,^4-52,^4-53  (8 blk, 868 src, 3263 payload) … 28.9s  “Because of being free from the stains of attachment
+[7/650] ^4-54,^4-55,^4-56,^4-57,^4-58  (5 blk, 885 src, 2866 payload) … 22.6s  ! marker split failed; retrying 5 blocks singly
+    ^4-54 … 15.0s  Thus it is said.
+    ^4-55 … 7.5s  For that very reason, the term "Samantabhadra" means
+    ^4-56 … 10.3s  Regarding the phrase "because one has individually r
+    ^4-57 … 3.1s  The Root Tantra also states: "O son of noble family,
+    ^4-58 … 3.9s  Liberated from mental unease,
+[8/650] ^4-59,^4-60,^4-61,^4-62,^4-63,^4-64,^4-65,^4-66,^4-67,^4-68  (10 blk, 1177 src, 3624 payload) … 26.3s  Thus it is said. Likewise, from the *Mūlatantra*: “O
+[9/650] ^4-69,^4-70,^4-71,^4-72,^4-73,^4-74,^4-75  (7 blk, 1065 src, 3516 payload) … 40.9s  Thus, that which is devoid of the two types of conce
+[10/650] ^4-76,^4-77,^4-78,^4-79,^4-80,^4-81,^4-82,^4-83  (8 blk, 1094 src, 3484 payload) … 36.6s  Regarding the statement, “He is the supreme among th
+[11/650] ^4-84,^4-85,^4-86,^4-87,^4-88,^4-89,^4-90,^4-91,^4-92,^4-93  (10 blk, 1087 src, 3365 payload) … 24.7s  Regarding the statement, “The maṇḍalas of body and s
+[12/650] ^4-94,^4-95,^4-96,^4-97,^4-98,^4-99,^4-100,^4-101,^4-102,^4-103  (10 blk, 775 src, 3053 payload) … 12.3s  Neither large nor small,
+[13/650] ^4-104,^4-105,^4-106,^4-107,^4-108,^4-109,^4-110,^4-111,^4-112,^4-113  (10 blk, 1176 src, 3365 payload) … 30.4s  Auspiciousness and the empowerment itself are procla
+[14/650] ^4-114,^4-115,^4-116,^4-117,^4-118,^4-119,^4-120,^4-121  (8 blk, 1133 src, 3392 payload) … 42.1s  Through the mind, awakening is attained;
+[15/650] ^4-122,^4-123,^4-124,^4-125,^4-126,^4-127,^4-128,^4-129,^4-130  (9 blk, 1172 src, 3734 payload) … 25.3s  “By means of the body, speech, and mind being in med
+[16/650] ^4-131,^4-132,^4-133,^4-134,^4-135,^4-136,^4-137,^4-138,^4-139,^4-140  (10 blk, 826 src, 3351 payload) … 14.9s  "Not used elsewhere" means that the six-cubit measur
+[17/650] ^4-141,^4-142,^4-143,^4-144,^4-145,^4-146,^4-147,^4-148,^4-149,^4-150  (10 blk, 1020 src, 3129 payload) … 16.6s  If [the cord] is too thick, illness will arise;
+[18/650] ^4-151,^4-152,^4-153,^4-154,^4-155,^4-156  (6 blk, 663 src, 3124 payload) … 7.3s  The meaning is that it is circular within and square
+[19/650] ^4-157  (1 blk, 626 src, 2733 payload) … 21.8s  The Vajra Master is one who is learned in the way of
+[20/650] ^4-158  (1 blk, 1011 src, 4376 payload) … 26.7s  If one should say, "It is somewhat gathered, yet som
+[21/650] ^4-159,^4-160,^4-161,^4-162,^4-163,^4-164,^4-165,^4-166,^4-167  (9 blk, 1133 src, 2424 payload) … 17.3s  Then, in a location described in the *sādhana*, prec
+[22/650] ^4-168  (1 blk, 1322 src, 3262 payload) … 19.7s  If [the practice] should be deceived by dreams and t
+[23/650] ^4-169,^4-170,^4-171,^4-172,^4-173,^4-174,^4-175,^4-176  (8 blk, 1091 src, 2382 payload) … 19.7s  If one digs the earth upon a roof, in a basement, in
+[24/650] ^4-177,^4-178,^4-179,^4-180,^4-181,^4-182,^4-183  (7 blk, 581 src, 3622 payload) … 17.4s  Through the awakening mind and the single mind,
+[25/650] ^4-184,^4-185  (2 blk, 899 src, 2995 payload) … 20.7s  Then, abiding upon the central seat and possessing t
+[26/650] ^4-186,^4-187,^4-188  (3 blk, 829 src, 4413 payload) … 15.5s  Then, the master holding the vajra and bell prostrat
+[27/650] ^4-189  (1 blk, 832 src, 4078 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+120.2s  Thus it is said.
+[28/650] ^4-190,^4-191  (2 blk, 474 src, 4056 payload) … 11.7s  Then, as before, by uttering the syllable *HŪṂ*, per
+[29/650] ^4-192  (1 blk, 1302 src, 3716 payload) … 34.8s  Then, at the locations of the five lords, prepare sq
+[30/650] ^4-193,^4-194,^4-195,^4-196,^4-197,^4-198,^4-199  (7 blk, 1109 src, 2400 payload) … 39.4s  Likewise, one should perform the same for all [deiti
+[31/650] ^4-200,^4-201,^4-202,^4-203,^4-204,^4-205,^4-206,^4-207,^4-208,^4-209  (10 blk, 858 src, 3498 payload) … 22.4s  ! marker split failed; retrying 10 blocks singly
+    ^4-200 … 3.4s  Having taken me and my disciples under your compassi
+    ^4-201 … 7.9s  Please remain in the state of perfect reality.
+    ^4-202 … 12.5s  Having come here together with your heirs,
+    ^4-203 … 1.8s  Thus it is said. This is the ritual for the further 
+    ^4-204 … 4.1s  Then, the students should be prepared through the pr
+    ^4-205 … 9.3s  Great Joy, you are my teacher;
+    ^4-206 … 2.6s  Grant me the reality of the samaya;
+    ^4-207 … 1.6s  O Protector, I pray that you lead me
+    ^4-208 … 9.7s  Thus it is said.
+    ^4-209 … 2.4s  Then the master, having brought the principal discip
+[32/650] ^4-210,^4-211,^4-212,^4-213,^4-214,^4-215,^4-216,^4-217,^4-218  (9 blk, 1110 src, 3093 payload) … 23.2s  Come here, noble son! The manner of the ritual
+[33/650] ^4-219,^4-220,^4-221,^4-222,^4-223,^4-224,^4-225,^4-226,^4-227,^4-228  (10 blk, 1003 src, 4088 payload) … 19.5s  ! marker split failed; retrying 10 blocks singly
+    ^4-219 … 2.7s  Whatever merit belongs to the Buddha Protectors,
+    ^4-220 … 12.3s  By the Buddhas and Bodhisattvas,
+    ^4-221 … 3.3s  To the unsurpassed jewel of the Dharma,
+    ^4-222 … 3.4s  Never having passed into parinirvāṇa,
+    ^4-223 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.9s  Just as the Buddhas have generated it,
+    ^4-224 … 13.4s  Even from the abode of the Lord of All,
+    ^4-225 … 7.5s  Having become the All-Knowing One,
+    ^4-226 … 1.6s  May I become the cause for their attainment.
+    ^4-227 … 15.7s  By exerting effort in those means,
+    ^4-228 … 2.0s  Whatever [merit] may be performed,
+[34/650] ^4-229,^4-230,^4-231,^4-232,^4-233,^4-234,^4-235  (7 blk, 1189 src, 3467 payload) … 35.9s  Having caused them to recite thus, visualize a *vajr
+[35/650] ^4-236,^4-237,^4-238,^4-239,^4-240,^4-241  (6 blk, 1144 src, 3241 payload) … 35.4s  Then, the master, having generated himself from the 
+[36/650] ^4-242,^4-243,^4-244,^4-245  (4 blk, 606 src, 2856 payload) … 23.7s  Profound and secret, all-pervading,
+[37/650] ^4-246  (1 blk, 1100 src, 3560 payload) … 12.0s  Having performed the yoga of the second day, one sho
+[38/650] ^4-247,^4-248,^4-249,^4-250  (4 blk, 986 src, 2277 payload) … 23.2s  One should place the letters *ma* and *ṭa* upon the 
+[39/650] ^4-251,^4-252,^4-253,^4-254,^4-255,^4-256  (6 blk, 1134 src, 4442 payload) … 37.9s  Then, focusing on the equality of all directions, th
+[40/650] ^4-257,^4-258,^4-259,^4-260,^4-261,^4-262,^4-263,^4-264,^4-265,^4-266  (10 blk, 803 src, 3174 payload) … 21.5s  Adorned with supreme vajra pillars,
+[41/650] ^4-267,^4-268,^4-269  (3 blk, 1143 src, 3297 payload) … 35.7s  Having struck [the ground] with the ritual stake (*k
+[42/650] ^4-270,^4-271,^4-272,^4-273,^4-274,^4-275,^4-276,^4-277,^4-278  (9 blk, 926 src, 4260 payload) … 15.7s  Even, without gaps, and without curvature,
+[43/650] ^4-279,^4-280,^4-281,^4-282,^4-283  (5 blk, 1166 src, 3390 payload) … 11.4s  *Namo vajrakrodhāya mahādaṃṣṭrotkaṭabhairavāya asimu
+[44/650] ^4-284,^4-285,^4-286,^4-287  (4 blk, 1172 src, 4112 payload) … 23.5s  In the place of Vairocana, one should place a white 
+[45/650] ^4-288,^4-289,^4-290,^4-291,^4-292  (5 blk, 1173 src, 3786 payload) … 34.0s  If, in this context, one wishes to accomplish the sā
+[46/650] ^4-293,^4-294,^4-295,^4-296  (4 blk, 793 src, 3743 payload) … 21.6s  Then, at the time of the boundary-rite, assuming the
+[47/650] ^4-297,^4-298,^4-299,^4-300,^4-301  (5 blk, 1032 src, 3449 payload) … 26.6s  Reciting the mantra *vajradhṛk* one hundred and eigh
+[48/650] ^4-302,^4-303,^4-304  (3 blk, 667 src, 3043 payload) … 19.2s  Then, having worshipped the maṇḍala with the feast o
+[49/650] ^4-305  (1 blk, 1365 src, 4340 payload) … 17.9s  Then, by radiating and reabsorbing one’s own *bodhic
+[50/650] ^4-306,^4-307,^4-308,^4-309,^4-310,^4-311,^4-312  (7 blk, 1096 src, 2387 payload) … 17.1s  *Oṃ sarvatathāgata-pūjā-megha-samudra-spharaṇa-samay
+[51/650] ^4-313,^4-314,^4-315,^4-316,^4-317,^4-318,^4-319,^4-320,^4-321  (9 blk, 1186 src, 3731 payload) … 21.8s  Furthermore, one should perform worship with the uns
+[52/650] ^4-322,^4-323,^4-324,^4-325,^4-326,^4-327  (6 blk, 658 src, 3007 payload) … 9.4s  You are faultless and eternal;
+[53/650] ^4-328,^4-329,^4-330,^4-331,^4-332,^4-333  (6 blk, 1184 src, 3343 payload) … 35.8s  This is the ritual for the entrance of the disciples
+[54/650] ^4-334,^4-335,^4-336,^4-337,^4-338,^4-339,^4-340,^4-341,^4-342  (9 blk, 1119 src, 3223 payload) … 35.2s  ! marker split failed; retrying 9 blocks singly
+    ^4-334 … 5.3s  Then, with the mantra *āḥ khaṃ vīra hūṃ*, one should
+    ^4-335 … 2.4s  Therefore, one should say, "I am the fortunate one o
+    ^4-336 … 6.2s  Then, purify with the water from the Vajrasattva vas
+    ^4-337 … 8.5s  O Vajrasattva, today for you—
+    ^4-338 … 11.9s  Abides perfectly within the heart.
+    ^4-339 … 3.5s  Pervaded by the light of blazing primordial wisdom,
+    ^4-340 … 3.4s  It should be given to the disciple to drink:
+    ^4-341 … 1.3s  "Partake of this water of Vajrāmṛta."
+    ^4-342 … 17.4s  From this day forward, I am Vajrapāṇi in your hand.
+[55/650] ^4-343,^4-344,^4-345,^4-346,^4-347  (5 blk, 879 src, 2969 payload) … 15.1s  Therefore, whatever verbal instruction you have give
+[56/650] ^4-348,^4-349,^4-350,^4-351,^4-352,^4-353,^4-354,^4-355  (8 blk, 1189 src, 4278 payload) … 31.7s  Upon the mandalas of the great earth and so forth as
+[57/650] ^4-356,^4-357,^4-358,^4-359,^4-360,^4-361,^4-362,^4-363,^4-364,^4-365  (10 blk, 1048 src, 3224 payload) … 17.5s  Possessing all manner of diverse ornaments,
+[58/650] ^4-366,^4-367,^4-368,^4-369,^4-370,^4-371,^4-372,^4-373,^4-374  (9 blk, 1134 src, 3303 payload) … 23.9s  "Because it takes up the essence of the maṇḍala."
+[59/650] ^4-375,^4-376,^4-377,^4-378,^4-379,^4-380,^4-381,^4-382,^4-383,^4-384  (10 blk, 894 src, 2808 payload) … 20.1s  The nature of the purification of the three types of
+[60/650] ^4-385,^4-386,^4-387,^4-388,^4-389,^4-390,^4-391,^4-392,^4-393,^4-394  (10 blk, 1122 src, 3446 payload) … 20.0s  By the mere act of entering,
+[61/650] ^4-395,^4-396,^4-397,^4-398,^4-399,^4-400,^4-401,^4-402,^4-403,^4-404  (10 blk, 997 src, 3354 payload) … 15.4s  I bestow the three secrets of all the Buddhas,
+[62/650] ^4-405,^4-406,^4-407,^4-408,^4-409,^4-410,^4-411,^4-412,^4-413,^4-414  (10 blk, 1167 src, 3189 payload) … 14.8s  While enjoying all the pleasures of desire
+[63/650] ^4-415,^4-416,^4-417,^4-418,^4-419,^4-420,^4-421,^4-422  (8 blk, 1179 src, 3432 payload) … 19.0s  ! marker split failed; retrying 8 blocks singly
+    ^4-415 … 4.4s  This is because it was stated thus in the eighteenth
+    ^4-416 … 7.8s  Then, in a location secluded from people, [the stude
+    ^4-417 … 5.5s  Then, to the Guru who dwells together with him on th
+    ^4-418 … 2.8s  I supplicate the Great Master:
+    ^4-419 … 10.0s  O Protector, please take me under your care.
+    ^4-420 … 4.7s  O Protector, grant it to me likewise!
+    ^4-421 … 11.8s  Look with compassion upon those who are without a pr
+    ^4-422 … 2.7s  Hero, Great Sage, treasury of kindness!
+[64/650] ^4-423,^4-424,^4-425,^4-426  (4 blk, 471 src, 2887 payload) … 4.1s  The glorious guru, an ocean of qualities,
+[65/650] ^4-427,^4-428,^4-429,^4-430  (4 blk, 1179 src, 3517 payload) … 13.5s  This is the wondrous and great *samaya*.
+[66/650] ^4-431,^4-432,^4-433,^4-434,^4-435,^4-436  (6 blk, 684 src, 3091 payload) … 8.9s  Place it in a human conch-shell vessel.
+[67/650] ^4-437,^4-438,^4-439,^4-440,^4-441,^4-442  (6 blk, 1192 src, 3556 payload) … 26.2s  In that regard, the Vajrācārya, possessing the yoga 
+[68/650] ^4-443,^4-444,^4-445,^4-446,^4-447,^4-448,^4-449,^4-450,^4-451,^4-452  (10 blk, 803 src, 3208 payload) … 14.6s  ! marker split failed; retrying 10 blocks singly
+    ^4-443 … 14.6s  By means of these [verses], one should understand th
+    ^4-444 … 4.2s  That is the conferral of the wisdom-gnosis empowerme
+    ^4-445 … 7.2s  Then, having placed the consort’s hand into the hand
+    ^4-446 … 3.0s  From this moment forth, I shall bestow upon this per
+    ^4-447 … 14.3s  Then, one should speak to the disciple:
+    ^4-448 … 8.6s  You should always rely [upon him].
+    ^4-449 … 4.4s  Therefore, this very vidyā is supreme;
+    ^4-450 … 1.5s  Dualistic appearance is conceptual construction.
+    ^4-451 … 2.6s  Therefore, you should never
+    ^4-452 … 1.9s  Whosoever is deluded regarding the past,
+[69/650] ^4-453,^4-454,^4-455,^4-456,^4-457,^4-458  (6 blk, 1166 src, 3080 payload) … 16.8s  ! marker split failed; retrying 6 blocks singly
+    ^4-453 … 4.5s  One will not attain its siddhis.
+    ^4-454 … 19.5s  It is explained that [the teachings] are concealed, 
+    ^4-455 … 2.4s  For the sake of benefiting all sentient beings,
+    ^4-456 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+85.4s  Likewise, having granted the authorization with the 
+    ^4-457 … 7.1s  Vajrasattva, the Tathāgata,
+    ^4-458 … 11.8s  *Hevajranāmatathāgatasiddhyasamayas tvaṃ bhūr bhuvaḥ
+[70/650] ^4-459,^4-460,^4-461,^4-462,^4-463,^4-464,^4-465,^4-466,^4-467,^4-468  (10 blk, 1085 src, 4452 payload) … 20.2s  ! marker split failed; retrying 10 blocks singly
+    ^4-459 … 10.4s  Furthermore, having told the disciple, "One should d
+    ^4-460 … 2.6s  There is no sin equal to being free from attachment
+    ^4-461 … 6.1s  OṂ MAHĀSAMAYĀ HANA PHAṬ.
+    ^4-462 … 2.3s  Holding it with the left hand,
+    ^4-463 … 8.7s  Offer one hundred and eight full libations.
+    ^4-464 … 2.5s  With the awareness that is the heart-essence of all,
+    ^4-465 … 3.3s  Having offered a parasol over the crown of the head,
+    ^4-466 … 2.2s  I offer this disciple.
+    ^4-467 … 18.4s  They will become holders of the tantras.
+    ^4-468 … 2.2s  You are the holder of the mantras and tantras;
+[71/650] ^4-469,^4-470,^4-471,^4-472,^4-473,^4-474,^4-475,^4-476,^4-477,^4-478  (10 blk, 807 src, 2953 payload) … 11.5s  ! marker split failed; retrying 10 blocks singly
+    ^4-469 … 6.7s  By means of the maṇḍala ritual, you...
+    ^4-470 … 2.9s  Exert yourself in writing [this],
+    ^4-471 … 3.0s  Then, having bestowed the pith instructions exactly 
+    ^4-472 … 2.9s  Then, regarding how to enter [the practice], all the
+    ^4-473 … 3.8s  Having seen and entered this supreme secret maṇḍala,
+    ^4-474 … 3.0s  For you, there is no further death.
+    ^4-475 … 10.1s  Unassailable and slaying [all foes],
+    ^4-476 … 2.9s  This accomplishment of the samaya vows—
+    ^4-477 … 2.6s  This sacred and eternal oral instruction.
+    ^4-478 … 2.9s  All the Buddhas have spoken in unison:
+[72/650] ^4-479,^4-480,^4-481,^4-482,^4-483,^4-484,^4-485,^4-486,^4-487,^4-488  (10 blk, 1024 src, 3013 payload) … 27.9s  You will undoubtedly attain Buddhahood itself.
+[73/650] ^4-489,^4-490,^4-491,^4-492,^4-493,^4-494,^4-495,^4-496,^4-497  (9 blk, 1107 src, 3268 payload) … 13.1s  ! marker split failed; retrying 9 blocks singly
+    ^4-489 … 3.2s  One should offer what is appropriate to the Guru.
+    ^4-490 … 2.7s  One should serve [the teacher] even at the cost of o
+    ^4-491 … 2.9s  Because that which is always difficult to find—
+    ^4-492 … 6.2s  One will be perpetually impoverished.
+    ^4-493 … 2.3s  Always make offerings to the Tathāgatas,
+    ^4-494 … 8.8s  Because you abide here as the fruition,
+    ^4-495 … 1.4s  Today, I shall confer empowerment upon you all.
+    ^4-496 … 10.9s  You have entered the sublime city.
+    ^4-497 … 2.7s  Thus, with a mind made into the vajra of clarity,
+[74/650] ^4-498,^4-499,^4-500,^4-501,^4-502,^4-503,^4-504,^4-505,^4-506,^4-507  (10 blk, 827 src, 3157 payload) … 12.8s  A disciple endowed with faith,
+[75/650] ^4-508,^4-509  (2 blk, 672 src, 3007 payload) … 10.4s  I shall now explain that *sādhana*. Then, having wor
+[76/650] ^4-510,^4-511,^4-512,^4-513,^4-514,^4-515  (6 blk, 1178 src, 4629 payload) … 16.4s  Furthermore, one should not speak of this to anyone 
+[77/650] ^4-516,^4-517,^4-518,^4-519,^4-520,^4-521,^4-522,^4-523,^4-524,^4-525  (10 blk, 1043 src, 3147 payload) … 13.1s  By the master, the Vajra Master.
+[78/650] ^4-526,^4-527,^4-528,^4-529,^4-530,^4-531,^4-532,^4-533,^4-534,^4-535  (10 blk, 1116 src, 3248 payload) … 9.6s  Because it is both a sign (*nimitta*) and a seal (*m
+[79/650] ^4-536,^4-537,^4-538,^4-539,^4-540,^4-541,^4-542,^4-543,^4-544,^4-545  (10 blk, 1031 src, 3083 payload) … 12.7s  This is what is being explained: if the yogin belong
+[80/650] ^4-546,^4-547,^4-548,^4-549,^4-550,^4-551,^4-552,^4-553,^4-554,^4-555  (10 blk, 1184 src, 3233 payload) … 19.2s  The five things to be abandoned and the five vidyās
+[81/650] ^4-556,^4-557,^4-558,^4-559,^4-560,^4-561,^4-562,^4-563,^4-564,^4-565  (10 blk, 1140 src, 3467 payload) … 20.9s  Regarding the phrase "in the eastern direction," it 
+[82/650] ^4-566,^4-567,^4-568,^4-569,^4-570,^4-571,^4-572  (7 blk, 1111 src, 3530 payload) … 17.2s  If the five Tathāgatas are also the nature of the fi
+[83/650] ^4-573,^4-574,^4-575,^4-576,^4-577,^4-578,^4-579,^4-580,^4-581,^4-582  (10 blk, 1097 src, 3628 payload) … 18.3s  By the phrase "blue and so forth," the hand-symbols 
+[84/650] ^4-583,^4-584,^4-585,^4-586,^4-587,^4-588  (6 blk, 1165 src, 3386 payload) … 9.7s  The three types of offerings are as follows: once th
+[85/650] ^4-589,^4-590,^4-591,^4-592,^4-593,^4-594,^4-595,^4-596,^4-597  (9 blk, 1180 src, 3569 payload) … 10.1s  In that regard, the natural (*prakṛta*) consists of 
+[86/650] ^4-598,^4-599,^4-600,^4-601,^4-602,^4-603,^4-604,^4-605,^4-606,^4-607  (10 blk, 1175 src, 4416 payload) … 17.1s  Furthermore, this should be followed according to th
+[87/650] ^4-608,^4-609,^4-610,^4-611,^4-612,^4-613  (6 blk, 1130 src, 3518 payload) … 10.1s  That very [state] is what yogins should take up as s
+[88/650] ^4-614,^4-615,^4-616,^4-617,^4-618,^4-619,^4-620,^4-621,^4-622  (9 blk, 1142 src, 4865 payload) … 11.4s  Regarding the phrase “adorned throughout the entire 
+[89/650] ^4-623,^4-624,^4-625,^4-626,^4-627  (5 blk, 694 src, 2631 payload) … 5.0s  Regarding urine, one should take about three drops f
+[90/650] ^4-628,^4-629  (2 blk, 1170 src, 3161 payload) … 9.2s  Furthermore, the "great flesh" (*mahāmāṃsa*) should 
+[91/650] ^4-630,^4-631,^4-632,^4-633,^4-634,^4-635,^4-636,^4-637,^4-638,^4-639  (10 blk, 957 src, 3022 payload) … 16.5s  When he says, “Accomplish it for you,” and gives it,
+[92/650] ^4-640,^4-641,^4-642,^4-643,^4-644,^4-645,^4-646,^4-647,^4-648  (9 blk, 1103 src, 3518 payload) … 32.3s  ! marker split failed; retrying 9 blocks singly
+    ^4-640 … 3.5s  Scatter white mustard seeds upon the face.
+    ^4-641 … 3.0s  It has the shape of a drawn bow,
+    ^4-642 … 3.3s  All of them likewise hold a khaṭvāṅga;
+    ^4-643 … 2.4s  The directional guardians are to be arranged.
+    ^4-644 … 12.4s  The terrifying Bhairava,
+    ^4-645 … 6.7s  One should draw it upon the mandala for the purpose 
+    ^4-646 … 3.7s  One should wear crowns and skull-ornaments.
+    ^4-647 … 6.2s  In that regard, one should utter the outer sounds.
+    ^4-648 … 8.4s  The practitioner should recite the great mantra.
+[93/650] ^4-649,^4-650,^4-651,^4-652,^4-653,^4-654  (6 blk, 1149 src, 3556 payload) … 24.8s  Recalling Vajra Heruka correctly,
+[94/650] ^4-655,^4-656,^4-657,^4-658,^4-659,^4-660,^4-661,^4-662,^4-663,^4-664  (10 blk, 1133 src, 4400 payload) … 27.4s  Then, the Blessed One, having performed the purifica
+[95/650] ^4-665,^4-666,^4-667,^4-668,^4-669,^4-670,^4-671,^4-672,^4-673,^4-674  (10 blk, 735 src, 2765 payload) … 5.7s  "The vajra sense bases themselves
+[96/650] ^4-675,^4-676,^4-677,^4-678,^4-679,^4-680,^4-681,^4-682,^4-683,^4-684  (10 blk, 1188 src, 3007 payload) … 30.5s  Regarding the phrase “it is of interpretable meaning
+[97/650] ^4-685,^4-686,^4-687,^4-688,^4-689,^4-690,^4-691,^4-692,^4-693,^4-694  (10 blk, 935 src, 2891 payload) … 12.0s  In that regard, the mind is one; however, by the pow
+[98/650] ^4-695,^4-696,^4-697,^4-698,^4-699,^4-700,^4-701,^4-702,^4-703,^4-704  (10 blk, 1095 src, 3045 payload) … 14.2s  Form is emptiness, and emptiness is also form.
+[99/650] ^4-705,^4-706,^4-707,^4-708,^4-709,^4-710,^4-711,^4-712,^4-713,^4-714  (10 blk, 1153 src, 3499 payload) … 18.5s  In order to abandon the extreme of nihilism, it is s
+[100/650] ^4-715,^4-716,^4-717,^4-718,^4-719,^4-720,^4-721,^4-722,^4-723,^4-724  (10 blk, 885 src, 2672 payload) … 9.6s  Through these three, the twelve links are subsumed, 
+[101/650] ^4-725,^4-726,^4-727,^4-728,^4-729,^4-730,^4-731,^4-732,^4-733,^4-734  (10 blk, 989 src, 2952 payload) … 35.6s  In that regard, the thought, "May all sentient being
+[102/650] ^4-735,^4-736,^4-737,^4-738,^4-739,^4-740,^4-741,^4-742,^4-743,^4-744  (10 blk, 930 src, 3010 payload) … 14.9s  For those possessed of pride and those possessed of 
+[103/650] ^4-745,^4-746,^4-747,^4-748,^4-749,^4-750,^4-751,^4-752,^4-753  (9 blk, 1033 src, 3488 payload) … 19.5s  “Vajra Indranila Seal.”
+[104/650] ^4-754,^4-755,^4-756,^4-757,^4-758,^4-759,^4-760,^4-761  (8 blk, 1111 src, 3513 payload) … 10.8s  Likewise, regarding the phrase "in the south" and so
+[105/650] ^4-762,^4-763,^4-764,^4-765  (4 blk, 1035 src, 3348 payload) … 14.4s  "...the teachings as they are arise." So it is said.
+[106/650] ^4-766,^4-767,^4-768,^4-769,^4-770,^4-771,^4-772,^4-773,^4-774,^4-775  (10 blk, 960 src, 4397 payload) … 15.9s  Likewise, those previously explained as the four mea
+[107/650] ^4-776,^4-777,^4-778,^4-779,^4-780,^4-781,^4-782,^4-783,^4-784,^4-785  (10 blk, 942 src, 2889 payload) … 26.6s  Its ascetic observances will not be explained;
+[108/650] ^4-786,^4-787,^4-788,^4-789,^4-790,^4-791,^4-792,^4-793,^4-794,^4-795  (10 blk, 1113 src, 3231 payload) … 14.4s  Thus it is said.
+[109/650] ^4-796,^4-797,^4-798,^4-799,^4-800,^4-801,^4-802,^4-803,^4-804,^4-805  (10 blk, 921 src, 3211 payload) … 11.7s  Just as fish leap swiftly [from the water],
+[110/650] ^4-806,^4-807,^4-808,^4-809,^4-810,^4-811,^4-812,^4-813,^4-814,^4-815  (10 blk, 761 src, 3045 payload) … 17.5s  By abandoning those three types of conceptualization
+[111/650] ^4-816,^4-817,^4-818,^4-819,^4-820,^4-821,^4-822,^4-823,^4-824,^4-825  (10 blk, 898 src, 2800 payload) … 16.5s  Thus it is said.
+[112/650] ^4-826,^4-827,^4-828,^4-829,^4-830,^4-831,^4-832,^4-833,^4-834,^4-835  (10 blk, 1034 src, 3237 payload) … 29.4s  Regarding the phrase “those very deities,” it is bec
+[113/650] ^4-836,^4-837,^4-838,^4-839,^4-840,^4-841,^4-842,^4-843,^4-844,^4-845  (10 blk, 1070 src, 3553 payload) … 26.7s  “Mind-vajra” (cittavajra) is a term for the mandala 
+[114/650] ^4-846,^4-847,^4-848,^4-849,^4-850,^4-851,^4-852,^4-853,^4-854,^4-855  (10 blk, 701 src, 2914 payload) … 12.7s  That which transcends this is said to be “free from 
+[115/650] ^4-856  (1 blk, 51 src, 1999 payload) … 7.1s  This is the fourth chapter from the *Pradīpodyotana-
+[116/650] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (10 blk, 886 src, 2868 payload) … 37.9s  The explanation of the fifth chapter shall now begin
+[117/650] ^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18,^5-19,^5-20  (10 blk, 962 src, 2986 payload) … 18.4s  ! marker split failed; retrying 10 blocks singly
+    ^5-11 … 3.0s  What is the use of the practice of cultivation?
+    ^5-12 … 10.1s  Having abandoned the stages of primordial wisdom,
+    ^5-13 … 1.9s  For the sake of leading those who are beginners in t
+    ^5-14 … 10.5s  This is because it has been so explained.
+    ^5-15 … 2.0s  The phrase "of all the Tathāgatas" refers to those s
+    ^5-16 … 2.2s  "The one whose nature is body, speech, and mind" ref
+    ^5-17 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+87.3s  In that regard:
+    ^5-18 … 1.5s  In brief, there are five aspects;
+    ^5-19 … 5.8s  Thus it is said. For that very reason, because he is
+    ^5-20 … 5.8s  Regarding the phrase "because he provides instructio
+[118/650] ^5-21,^5-22,^5-23,^5-24,^5-25,^5-26,^5-27,^5-28,^5-29,^5-30  (10 blk, 911 src, 3298 payload) … 15.6s  ! marker split failed; retrying 10 blocks singly
+    ^5-21 … 7.4s  This is because the worldly deities, such as Viṣṇu a
+    ^5-22 … 3.8s  Regarding the phrase "the śrāvakas and so forth": it
+    ^5-23 … 6.8s  "Transcending the world" refers to the attainment of
+    ^5-24 … 9.7s  Alternatively, because the views of the positions of
+    ^5-25 … 1.9s  Alternatively, it is due to being accompanied by har
+    ^5-26 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.0s  Regarding the phrase "because he overwhelms [others]
+    ^5-27 … 5.5s  As it is said:
+    ^5-28 … 3.9s  The depths of the ocean cannot be found;
+    ^5-29 … 2.4s  When one sees that there is neither depth nor furthe
+    ^5-30 … 3.3s  Through the manifestation of your teaching,
+[119/650] ^5-31,^5-32,^5-33,^5-34,^5-35,^5-36,^5-37,^5-38,^5-39,^5-40  (10 blk, 718 src, 2788 payload) … 7.0s  ! marker split failed; retrying 10 blocks singly
+    ^5-31 … 2.6s  Thus it is stated. Regarding the phrase "the assembl
+    ^5-32 … 17.4s  The "other schools" refers to the Sāṃkhya and so for
+    ^5-33 … 6.7s  Their conduct consists of the conduct of the selfles
+    ^5-34 … 2.6s  Knowing the supreme Dharma is to be endowed with sup
+    ^5-35 … 1.8s  It is the "object" (artha) because it is that which 
+    ^5-36 … 8.5s  Then, the apprehension of karma.
+    ^5-37 … 1.5s  Thus, the meaning is the Bhagavān Mahāvajradhara, wh
+    ^5-38 … 8.7s  In that regard, being exhorted by the wheels of ligh
+    ^5-39 … 2.2s  Having accumulated the collection of merit,
+    ^5-40 … 2.8s  This is because it has been so explained.
+[120/650] ^5-41,^5-42,^5-43,^5-44,^5-45,^5-46,^5-47,^5-48,^5-49  (9 blk, 873 src, 2882 payload) … 21.4s  Furthermore, because all who desire liberation must 
+[121/650] ^5-50,^5-51,^5-52,^5-53,^5-54,^5-55,^5-56  (7 blk, 1157 src, 3328 payload) … 29.3s  In order to demonstrate the specific distinctions of
+[122/650] ^5-57,^5-58,^5-59,^5-60  (4 blk, 702 src, 3021 payload) … 17.6s  In that regard, the vehicle of the Śrāvakas is calle
+[123/650] ^5-61,^5-62,^5-63,^5-64,^5-65,^5-66,^5-67  (7 blk, 1170 src, 4241 payload) … 28.0s  The Vajrayāna is unerring regarding both method and 
+[124/650] ^5-68,^5-69,^5-70,^5-71,^5-72,^5-73,^5-74,^5-75,^5-76,^5-77  (10 blk, 835 src, 2819 payload) … 20.9s  The phrase “remaining words” (*śeṣapada*) refers to 
+[125/650] ^5-78,^5-79,^5-80,^5-81,^5-82,^5-83,^5-84,^5-85,^5-86,^5-87  (10 blk, 745 src, 2677 payload) … 18.3s  “Deceit” (*māyā*) refers to wrong livelihood, such a
+[126/650] ^5-88,^5-89,^5-90,^5-91,^5-92,^5-93,^5-94,^5-95,^5-96,^5-97  (10 blk, 821 src, 2889 payload) … 15.2s  Regarding the term “precious individual” (*ratnapudg
+[127/650] ^5-98,^5-99,^5-100,^5-101,^5-102,^5-103,^5-104,^5-105,^5-106,^5-107  (10 blk, 968 src, 3165 payload) … 19.2s  Regarding the phrase "engaging in that [action]," it
+[128/650] ^5-108,^5-109,^5-110,^5-111,^5-112,^5-113,^5-114,^5-115,^5-116,^5-117  (10 blk, 1011 src, 3068 payload) … 18.5s  Regarding the phrase "if the completion stage is att
+[129/650] ^5-118,^5-119,^5-120,^5-121,^5-122,^5-123,^5-124,^5-125,^5-126,^5-127  (10 blk, 1137 src, 3557 payload) … 14.9s  The phrase "clearly demonstrating the nature of the 
+[130/650] ^5-128,^5-129,^5-130,^5-131,^5-132,^5-133,^5-134,^5-135,^5-136,^5-137  (10 blk, 775 src, 2798 payload) … 8.9s  To cause universal delight is to engage in playful s
+[131/650] ^5-138,^5-139,^5-140,^5-141,^5-142,^5-143,^5-144,^5-145,^5-146  (9 blk, 1171 src, 3483 payload) … 14.9s  By the phrase “As it is said,” and so forth, the aut
+[132/650] ^5-147,^5-148,^5-149,^5-150,^5-151,^5-152,^5-153,^5-154,^5-155,^5-156  (10 blk, 1164 src, 3324 payload) … 15.9s  “May one not enter [the path] without a master” is a
+[133/650] ^5-157,^5-158,^5-159,^5-160,^5-161,^5-162,^5-163,^5-164,^5-165,^5-166  (10 blk, 1151 src, 3761 payload) … 21.1s  “Whatever is the primordial wisdom (*jñāna*) of the 
+[134/650] ^5-167,^5-168,^5-169,^5-170,^5-171,^5-172,^5-173,^5-174,^5-175,^5-176  (10 blk, 1092 src, 3431 payload) … 27.5s  Regarding the phrase “the emptiness of that [is] del
+[135/650] ^5-177,^5-178,^5-179,^5-180,^5-181,^5-182,^5-183,^5-184  (8 blk, 1127 src, 3276 payload) … 16.3s  Regarding the phrase “women of one’s own caste,” thi
+[136/650] ^5-185,^5-186,^5-187,^5-188,^5-189,^5-190,^5-191,^5-192,^5-193,^5-194  (10 blk, 1113 src, 3892 payload) … 14.7s  It has already been explained above that, within the
+[137/650] ^5-195,^5-196,^5-197,^5-198,^5-199,^5-200,^5-201,^5-202  (8 blk, 1132 src, 3499 payload) … 17.7s  Regarding the phrase "the Mother of the Buddhas, the
+[138/650] ^5-203,^5-204,^5-205,^5-206,^5-207,^5-208,^5-209,^5-210,^5-211,^5-212  (10 blk, 1139 src, 3142 payload) … 24.3s  For that very reason, she who is the Mother of all B
+[139/650] ^5-213,^5-214,^5-215,^5-216,^5-217,^5-218,^5-219,^5-220  (8 blk, 1137 src, 3471 payload) … 18.0s  By the phrase "attachment and so forth," it is shown
+[140/650] ^5-221,^5-222,^5-223,^5-224,^5-225,^5-226,^5-227,^5-228,^5-229,^5-230  (10 blk, 862 src, 3900 payload) … 23.6s  That which is called the *Prajñāpāramitā* (Perfectio
+[141/650] ^5-231,^5-232,^5-233,^5-234,^5-235,^5-236,^5-237,^5-238,^5-239,^5-240  (10 blk, 771 src, 2918 payload) … 12.1s  That very sister is closely illustrated by the twelv
+[142/650] ^5-241,^5-242,^5-243,^5-244,^5-245,^5-246,^5-247,^5-248  (8 blk, 1146 src, 3093 payload) … 18.1s  The Manifest Enlightenment of the Source of Phenomen
+[143/650] ^5-249,^5-250,^5-251,^5-252,^5-253,^5-254,^5-255,^5-256,^5-257,^5-258  (10 blk, 924 src, 3453 payload) … 12.8s  The Principal One, known as Mahāsukha (Great Bliss),
+[144/650] ^5-259,^5-260,^5-261,^5-262,^5-263,^5-264,^5-265,^5-266,^5-267  (9 blk, 1111 src, 3501 payload) … 12.8s  In order to certainly generate [realization] in othe
+[145/650] ^5-268,^5-269,^5-270,^5-271,^5-272,^5-273,^5-274,^5-275  (8 blk, 1125 src, 3412 payload) … 32.6s  Otherwise, if the Great Vajradhara were the speaker,
+[146/650] ^5-276,^5-277,^5-278,^5-279,^5-280,^5-281,^5-282,^5-283,^5-284,^5-285  (10 blk, 793 src, 2930 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+116.9s  In this context, “wisdom” (*jñāna*) is defined as “r
+[147/650] ^5-286,^5-287,^5-288,^5-289,^5-290,^5-291,^5-292  (7 blk, 1130 src, 3137 payload) … 23.1s  Regarding the phrase “because its maturation is hot,
+[148/650] ^5-293,^5-294,^5-295,^5-296,^5-297,^5-298,^5-299,^5-300,^5-301,^5-302  (10 blk, 724 src, 3894 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+39.8s  “With his mind one-pointed” means that he possesses 
+[149/650] ^5-303,^5-304,^5-305,^5-306,^5-307,^5-308,^5-309,^5-310,^5-311  (9 blk, 1044 src, 2965 payload) … 18.5s  Furthermore, by the statement, “The yogi shall reali
+[150/650] ^5-312,^5-313,^5-314,^5-315,^5-316,^5-317,^5-318,^5-319,^5-320,^5-321  (10 blk, 1105 src, 3375 payload) … 24.6s  Regarding the exhortation: it is taught that for the
+[151/650] ^5-322,^5-323,^5-324,^5-325,^5-326,^5-327,^5-328,^5-329,^5-330,^5-331  (10 blk, 1038 src, 3382 payload) … 7.7s  In order to demonstrate that very point, it is taugh
+[152/650] ^5-332,^5-333,^5-334,^5-335,^5-336,^5-337,^5-338  (7 blk, 740 src, 2989 payload) … 6.1s  "...just like the odor of impurity," and so forth, a
+[153/650] ^5-339,^5-340,^5-341,^5-342,^5-343,^5-344,^5-345,^5-346  (8 blk, 1115 src, 3099 payload) … 10.6s  Therefore, the intention behind the statement, “by t
+[154/650] ^5-347,^5-348,^5-349,^5-350,^5-351,^5-352,^5-353,^5-354,^5-355,^5-356  (10 blk, 982 src, 3081 payload) … 6.6s  “Delighted” (*raṅs te*) refers to a particular state
+[155/650] ^5-357,^5-358,^5-359,^5-360,^5-361,^5-362,^5-363,^5-364,^5-365,^5-366  (10 blk, 918 src, 3226 payload) … 6.9s  "Dharma characterized by the teaching" refers to the
+[156/650] ^5-367,^5-368,^5-369,^5-370,^5-371,^5-372,^5-373,^5-374,^5-375,^5-376  (10 blk, 866 src, 3254 payload) … 8.3s  By this, the praise of Vajradhara—the single *dharma
+[157/650] ^5-377,^5-378,^5-379,^5-380,^5-381,^5-382,^5-383,^5-384,^5-385,^5-386  (10 blk, 912 src, 2962 payload) … 15.3s  This is a praise of the Bhagavān by way of the stage
+[158/650] ^5-387,^5-388,^5-389,^5-390,^5-391,^5-392,^5-393,^5-394,^5-395,^5-396  (10 blk, 984 src, 3160 payload) … 12.3s  “Having attained the power of the *māyājāla*” means 
+[159/650] ^5-397,^5-398,^5-399,^5-400,^5-401,^5-402,^5-403,^5-404  (8 blk, 980 src, 3351 payload) … 10.8s  ! marker split failed; retrying 8 blocks singly
+    ^5-397 … 9.8s  Regarding the phrase "the Lotus family," it is becau
+    ^5-398 … 2.4s  Regarding the phrase "the supreme among these," it r
+    ^5-399 … 16.3s  Regarding the phrase "the benefit of all beings with
+    ^5-400 … 2.0s  The phrase "of the nature of the five families" mean
+    ^5-401 … 1.3s  As it is said:
+    ^5-402 … 2.1s  In brief, there are five aspects;
+    ^5-403 … 11.9s  "It is the unique, supreme deity," so it is said. Re
+    ^5-404 … 2.2s  Regarding the phrase "because it has become particul
+[160/650] ^5-405,^5-406,^5-407,^5-408  (4 blk, 489 src, 3055 payload) … 6.8s  Because it is neither pleasurable in nature nor long
+[161/650] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8,^6-9,^6-10  (10 blk, 1154 src, 3343 payload) … 16.2s  With the words “the pride of self-consecration” (*sv
+[162/650] ^6-11,^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18,^6-19,^6-20  (10 blk, 970 src, 3461 payload) … 17.8s  Regarding the phrase “because it protects the mind”:
+[163/650] ^6-21,^6-22,^6-23,^6-24,^6-25,^6-26,^6-27,^6-28,^6-29,^6-30  (10 blk, 1092 src, 3284 payload) … 15.6s  Regarding the phrase “from what are the immeasurable
+[164/650] ^6-31,^6-32,^6-33,^6-34,^6-35,^6-36,^6-37,^6-38,^6-39  (9 blk, 1152 src, 3324 payload) … 12.3s  Having abandoned ordinary speech, that which perform
+[165/650] ^6-40,^6-41,^6-42,^6-43,^6-44,^6-45,^6-46,^6-47,^6-48  (9 blk, 1102 src, 3342 payload) … 17.8s  Regarding the statement, “because it serves as the b
+[166/650] ^6-49,^6-50,^6-51  (3 blk, 387 src, 2596 payload) … 7.0s  Regarding the phrase “in the regions of the head, th
+[167/650] ^6-52  (1 blk, 1241 src, 3414 payload) … 26.8s  The summarized meaning here is as follows: Having pe
+[168/650] ^6-53,^6-54,^6-55,^6-56,^6-57,^6-58,^6-59,^6-60,^6-61,^6-62  (10 blk, 876 src, 2169 payload) … 14.1s  Regarding the phrase "it is of provisional meaning (
+[169/650] ^6-63,^6-64,^6-65,^6-66,^6-67,^6-68,^6-69,^6-70,^6-71,^6-72  (10 blk, 872 src, 2940 payload) … 12.2s  Therefore, he is Akṣobhya, because he is the nature 
+[170/650] ^6-73,^6-74,^6-75,^6-76,^6-77,^6-78,^6-79,^6-80,^6-81,^6-82  (10 blk, 898 src, 2957 payload) … 10.0s  *Vajra* is the Mind-Vajra; it is the fourth.
+[171/650] ^6-83,^6-84,^6-85,^6-86,^6-87,^6-88,^6-89,^6-90,^6-91,^6-92  (10 blk, 688 src, 2545 payload) … 16.7s  *Vāk* is the nature of speech; it is the third, Amit
+[172/650] ^6-93,^6-94,^6-95,^6-96,^6-97,^6-98,^6-99  (7 blk, 1085 src, 3202 payload) … 21.1s  In order to present a summary, the words “in that wa
+[173/650] ^6-100,^6-101,^6-102,^6-103,^6-104,^6-105,^6-106,^6-107,^6-108,^6-109  (10 blk, 1046 src, 3558 payload) … 13.6s  Regarding the purpose of meditating on the three sam
+[174/650] ^6-110,^6-111,^6-112,^6-113,^6-114,^6-115,^6-116,^6-117  (8 blk, 1084 src, 3372 payload) … 17.4s  If that is so, how can a non-dual nature become diff
+[175/650] ^6-118,^6-119,^6-120,^6-121,^6-122,^6-123,^6-124,^6-125,^6-126,^6-127  (10 blk, 912 src, 3120 payload) … 10.6s  He teaches others to the wise.
+[176/650] ^6-128,^6-129,^6-130,^6-131,^6-132,^6-133,^6-134,^6-135,^6-136,^6-137  (10 blk, 972 src, 2926 payload) … 22.5s  The phrase “definitive meaning” (*nītārtha*) is used
+[177/650] ^6-138,^6-139,^6-140,^6-141,^6-142,^6-143,^6-144,^6-145,^6-146,^6-147  (10 blk, 933 src, 2962 payload) … 31.7s  In order to demonstrate that very point, the phrase 
+[178/650] ^6-148,^6-149,^6-150,^6-151,^6-152,^6-153,^6-154,^6-155,^6-156,^6-157  (10 blk, 892 src, 3282 payload) … 14.4s  The meaning changes from the verbal root.
+[179/650] ^6-158,^6-159,^6-160,^6-161,^6-162,^6-163,^6-164  (7 blk, 1034 src, 3791 payload) … 15.5s  Furthermore, through the stage of manifest enlighten
+[180/650] ^6-165,^6-166,^6-167,^6-168,^6-169,^6-170,^6-171,^6-172,^6-173  (9 blk, 1070 src, 3485 payload) … 7.6s  By means of the cause of samādhi, which is the indiv
+[181/650] ^6-174,^6-175,^6-176,^6-177,^6-178,^6-179,^6-180,^6-181,^6-182  (9 blk, 1113 src, 3353 payload) … 19.3s  “Having rendered those without entity” means that th
+[182/650] ^6-183,^6-184,^6-185,^6-186,^6-187,^6-188,^6-189,^6-190,^6-191,^6-192  (10 blk, 1151 src, 3201 payload) … 23.0s  By the passage beginning with “the Great Vajradhara,
+[183/650] ^6-193,^6-194,^6-195,^6-196,^6-197,^6-198,^6-199,^6-200,^6-201,^6-202  (10 blk, 748 src, 2748 payload) … 14.7s  The nature of the male is the syllable *HŪṂ*, becaus
+[184/650] ^6-203,^6-204,^6-205,^6-206,^6-207,^6-208,^6-209,^6-210,^6-211,^6-212  (10 blk, 1158 src, 3126 payload) … 16.1s  In that regard, the recitation of the three syllable
+[185/650] ^6-213,^6-214,^6-215,^6-216,^6-217,^6-218  (6 blk, 1088 src, 3411 payload) … 23.1s  “Because of the complete purity of Mahāmudrā” means 
+[186/650] ^6-219,^6-220,^6-221,^6-222,^6-223,^6-224,^6-225,^6-226,^6-227,^6-228  (10 blk, 821 src, 3294 payload) … 17.9s  Regarding the statement, “Because it is superior to 
+[187/650] ^6-229,^6-230,^6-231,^6-232,^6-233,^6-234,^6-235,^6-236,^6-237  (9 blk, 978 src, 2949 payload) … 10.8s  Mantra, mind, and then body,
+[188/650] ^6-238,^6-239,^6-240,^6-241,^6-242,^6-243,^6-244,^6-245  (8 blk, 1168 src, 3430 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+108.7s  Regarding the phrase “the characteristics of body, s
+[189/650] ^6-246,^6-247,^6-248,^6-249,^6-250,^6-251,^6-252,^6-253,^6-254,^6-255  (10 blk, 1105 src, 3336 payload) … 10.4s  Regarding the statement, "the nature of the conventi
+[190/650] ^6-256,^6-257,^6-258,^6-259,^6-260,^6-261,^6-262,^6-263,^6-264,^6-265  (10 blk, 696 src, 2835 payload) … 13.0s  ! marker split failed; retrying 10 blocks singly
+    ^6-256 … 15.9s  The phrase "in order to reverse that" means in order
+    ^6-257 … 2.8s  Oṃ and so forth are spoken while remaining concealed
+    ^6-258 … 4.0s  The phrase "having made it into a body" means that i
+    ^6-259 … 2.5s  Regarding the "four vajras":
+    ^6-260 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+91.7s  The fourth is the arrangement of the syllables.
+    ^6-261 …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+68.5s  These four refer to the meaning of what are known as
+    ^6-262 … 4.0s  This is by means of the four vajras.
+    ^6-263 … 5.2s  As for the so-called "state of buddhahood," one will
+    ^6-264 … 19.1s  By the words "Why is that?" and so forth, it is demo
+    ^6-265 … 2.1s  Regarding the term "mantra-syllable" (*mantrākṣara*)
+[191/650] ^6-266,^6-267,^6-268,^6-269,^6-270,^6-271,^6-272,^6-273,^6-274,^6-275  (10 blk, 782 src, 2876 payload) … 9.1s  It is called *mantra* because it is to be concealed 
+[192/650] ^6-276,^6-277,^6-278,^6-279,^6-280,^6-281,^6-282,^6-283,^6-284  (9 blk, 1152 src, 3371 payload) … 15.4s  Therefore, since both the object of meditation and t
+[193/650] ^6-285,^6-286,^6-287,^6-288,^6-289,^6-290,^6-291,^6-292,^6-293,^6-294  (10 blk, 872 src, 3519 payload) … 9.9s  Regarding the "three emptinesses," these are the thr
+[194/650] ^6-295,^6-296,^6-297,^6-298,^6-299,^6-300,^6-301,^6-302,^6-303,^6-304  (10 blk, 1079 src, 3003 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.4s  Regarding the phrase “explained through intentional 
+[195/650] ^6-305,^6-306,^6-307,^6-308,^6-309,^6-310,^6-311,^6-312,^6-313,^6-314  (10 blk, 811 src, 2901 payload) … 11.1s  Regarding the phrase "the literal meaning": this is 
+[196/650] ^6-315,^6-316,^6-317,^6-318,^6-319,^6-320,^6-321,^6-322,^6-323,^6-324  (10 blk, 1121 src, 3184 payload) … 19.7s  “Supreme” (*parama*) refers to the fact that he brin
+[197/650] ^6-325,^6-326,^6-327,^6-328,^6-329,^6-330,^6-331,^6-332,^6-333,^6-334  (10 blk, 1062 src, 3455 payload) … 18.3s  Regarding the statement, “One should undertake the s
+[198/650] ^6-335,^6-336,^6-337,^6-338,^6-339,^6-340,^6-341,^6-342,^6-343,^6-344  (10 blk, 962 src, 3169 payload) … 13.0s  Complete purity is achieved through the stage of sel
+[199/650] ^6-345,^6-346,^6-347,^6-348,^6-349,^6-350,^6-351,^6-352,^6-353,^6-354  (10 blk, 906 src, 3028 payload) … 9.3s  "In the form of the *bindu* of bodhicitta" refers to
+[200/650] ^6-355,^6-356,^6-357,^6-358,^6-359,^6-360,^6-361,^6-362  (8 blk, 1132 src, 3385 payload) … 12.6s  At that time, all natures
+[201/650] ^6-363,^6-364,^6-365,^6-366,^6-367,^6-368,^6-369,^6-370,^6-371,^6-372  (10 blk, 983 src, 3174 payload) … 16.0s  That which is its ultimate *dharmatā* is the primord
+[202/650] ^6-373,^6-374,^6-375,^6-376,^6-377,^6-378,^6-379,^6-380,^6-381,^6-382  (10 blk, 903 src, 3474 payload) … 9.9s  Alternatively, it is called "jewel" (*ratna*) becaus
+[203/650] ^6-383,^6-384,^6-385,^6-386,^6-387,^6-388,^6-389,^6-390,^6-391,^6-392  (10 blk, 753 src, 3151 payload) … 8.4s  Because it serves as the foundation for the primordi
+[204/650] ^6-393,^6-394,^6-395,^6-396,^6-397,^6-398,^6-399  (7 blk, 1132 src, 3236 payload) … 16.1s  Regarding the passage beginning with “the heart,” th
+[205/650] ^6-400,^6-401,^6-402,^6-403,^6-404,^6-405,^6-406,^6-407,^6-408,^6-409  (10 blk, 853 src, 2877 payload) … 15.0s  Following after all the activities of the winds,
+[206/650] ^6-410,^6-411,^6-412,^6-413,^6-414,^6-415,^6-416,^6-417,^6-418,^6-419  (10 blk, 957 src, 2856 payload) … 14.4s  This is the examination of *prāṇa* and *āyāma*. This
+[207/650] ^6-420,^6-421,^6-422,^6-423,^6-424,^6-425,^6-426,^6-427,^6-428,^6-429  (10 blk, 767 src, 2709 payload) … 14.1s  A *prahara* (session) is a period of time consisting
+[208/650] ^6-430,^6-431,^6-432,^6-433,^6-434,^6-435,^6-436,^6-437,^6-438,^6-439  (10 blk, 1042 src, 3193 payload) … 17.4s  In order to demonstrate the reality (*tattva*) of pr
+[209/650] ^6-440,^6-441,^6-442,^6-443,^6-444,^6-445,^6-446  (7 blk, 1051 src, 3238 payload) … 31.5s  This has demonstrated the reality (*tattva*) of the 
+[210/650] ^6-447,^6-448,^6-449,^6-450,^6-451,^6-452,^6-453,^6-454,^6-455,^6-456  (10 blk, 1044 src, 4069 payload) … 6.7s  In that case, regarding the phrase “recitation with 
+[211/650] ^6-457,^6-458,^6-459,^6-460,^6-461,^6-462,^6-463,^6-464,^6-465,^6-466  (10 blk, 581 src, 3084 payload) … 8.5s  Regarding the phrase “the water maṇḍala,” it is beca
+[212/650] ^6-467,^6-468,^6-469,^6-470,^6-471,^6-472,^6-473,^6-474,^6-475,^6-476  (10 blk, 669 src, 2530 payload) … 5.3s  The syllable *Āḥ* is the seed syllable of the Lotus 
+[213/650] ^6-477,^6-478,^6-479,^6-480,^6-481,^6-482,^6-483,^6-484,^6-485,^6-486  (10 blk, 1136 src, 3067 payload) … 15.3s  Regarding the phrase "short *śī*": it is a specific 
+[214/650] ^6-487,^6-488,^6-489,^6-490,^6-491,^6-492,^6-493,^6-494,^6-495,^6-496  (10 blk, 1026 src, 3414 payload) … 23.7s  “Into one’s own vajra aperture” refers to the apertu
+[215/650] ^6-497,^6-498,^6-499,^6-500,^6-501,^6-502,^6-503,^6-504,^6-505,^6-506  (10 blk, 853 src, 3127 payload) … 30.8s  Because it has been stated thus.
+[216/650] ^6-507,^6-508,^6-509,^6-510,^6-511,^6-512,^6-513  (7 blk, 1037 src, 3308 payload) … 40.2s  “Abiding through the union of the three primordial w
+[217/650] ^6-514,^6-515,^6-516,^6-517,^6-518,^6-519,^6-520,^6-521  (8 blk, 1178 src, 4057 payload) … 20.2s  This is what is being explained: By meditating on th
+[218/650] ^6-522,^6-523,^6-524,^6-525,^6-526,^6-527,^6-528,^6-529,^6-530,^6-531  (10 blk, 987 src, 3172 payload) … 29.4s  Clarified by generosity, ethical discipline, and pat
+[219/650] ^6-532,^6-533,^6-534,^6-535,^6-536,^6-537,^6-538,^6-539  (8 blk, 1046 src, 3193 payload) … 20.8s  Regarding the statement, “The supreme among these is
+[220/650] ^6-540,^6-541,^6-542,^6-543,^6-544,^6-545,^6-546,^6-547,^6-548,^6-549  (10 blk, 1152 src, 3657 payload) … 19.3s  Regarding the passage beginning with “using urine as
+[221/650] ^6-550,^6-551,^6-552,^6-553,^6-554,^6-555  (6 blk, 1094 src, 3389 payload) … 22.2s  In order to explain those [attainments] exactly as t
+[222/650] ^6-556,^6-557,^6-558,^6-559  (4 blk, 905 src, 3600 payload) … 24.1s  “By the host of wrathful deities of the Tathāgata fa
+[223/650] ^6-560,^6-561,^6-562,^6-563,^6-564,^6-565  (6 blk, 1055 src, 4332 payload) … 28.3s  Regarding the phrase “connected with that family” an
+[224/650] ^6-566,^6-567,^6-568,^6-569,^6-570,^6-571,^6-572,^6-573,^6-574,^6-575  (10 blk, 904 src, 3101 payload) … 16.4s  By offering divine food while recollecting purity, o
+[225/650] ^6-576,^6-577,^6-578,^6-579,^6-580,^6-581,^6-582,^6-583,^6-584,^6-585  (10 blk, 1112 src, 3315 payload) … 19.1s  The "ground of karma" refers to the five classes of 
+[226/650] ^6-586,^6-587,^6-588,^6-589,^6-590,^6-591,^6-592,^6-593,^6-594,^6-595  (10 blk, 797 src, 2852 payload) … 13.8s  By attaining the state of union (*yuganaddha*), worl
+[227/650] ^6-596,^6-597,^6-598,^6-599,^6-600,^6-601,^6-602,^6-603,^6-604,^6-605  (10 blk, 822 src, 2794 payload) … 35.3s  Here, “merely seeing” means having seen, heard, and 
+[228/650] ^6-606,^6-607,^6-608,^6-609,^6-610,^6-611,^6-612,^6-613,^6-614,^6-615  (10 blk, 1069 src, 2920 payload) … 33.4s  When, in the ultimate sense, one sees the single rea
+[229/650] ^6-616,^6-617,^6-618,^6-619,^6-620,^6-621,^6-622,^6-623,^6-624,^6-625  (10 blk, 1110 src, 3343 payload) … 47.0s  By abiding in the samādhi of union,
+[230/650] ^6-626,^6-627,^6-628,^6-629,^6-630,^6-631,^6-632,^6-633,^6-634,^6-635  (10 blk, 881 src, 3504 payload) … 16.2s  “By way of metaphorical designation” means that the 
+[231/650] ^6-636,^6-637,^6-638,^6-639,^6-640,^6-641,^6-642,^6-643,^6-644,^6-645  (10 blk, 838 src, 2831 payload) … 19.5s  Regarding the phrase “thus it is said,” the words “f
+[232/650] ^6-646,^6-647,^6-648,^6-649,^6-650,^6-651,^6-652,^6-653,^6-654,^6-655  (10 blk, 858 src, 2717 payload) … 29.4s  A *muhūrta* is a single breath.
+[233/650] ^6-656,^6-657,^6-658,^6-659,^6-660,^6-661,^6-662,^6-663,^6-664  (9 blk, 1071 src, 3586 payload) … 29.6s  "It is intended to be beyond the three times" means 
+[234/650] ^6-665,^6-666,^6-667,^6-668,^6-669,^6-670,^6-671,^6-672,^6-673,^6-674  (10 blk, 1066 src, 3272 payload) … 29.3s  Regarding the statement, “It arises from the single 
+[235/650] ^6-675,^6-676,^6-677,^6-678,^6-679,^6-680,^6-681,^6-682,^6-683,^6-684  (10 blk, 1160 src, 3257 payload) … 25.2s  Thus it is said. That *tathatā* (suchness) is infini
+[236/650] ^6-685,^6-686,^6-687,^6-688,^6-689,^6-690,^6-691,^6-692,^6-693,^6-694  (10 blk, 995 src, 3597 payload) … 22.3s  To demonstrate the benefits of attaining reality (*t
+[237/650] ^6-695,^6-696,^6-697,^6-698,^6-699,^6-700,^6-701,^6-702,^6-703,^6-704  (10 blk, 956 src, 3040 payload) … 10.9s  “Sovereign of the desire realm” (*kāmadhātviśvara*) 
+[238/650] ^6-705,^6-706,^6-707,^6-708,^6-709,^6-710,^6-711,^6-712,^6-713,^6-714  (10 blk, 949 src, 3052 payload) … 27.3s  "The supreme secret of awakening" means the reality 
+[239/650] ^6-715,^6-716  (2 blk, 249 src, 2179 payload) … 12.0s  Regarding the phrase “blessing and generating,” it r
+[240/650] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 1179 src, 3447 payload) … 23.2s  With the words “In that way,” and so forth, the expl
+[241/650] ^7-11,^7-12,^7-13,^7-14,^7-15,^7-16,^7-17,^7-18,^7-19,^7-20  (10 blk, 925 src, 3368 payload) … 9.0s  “By experiencing and relying upon” means that, havin
+[242/650] ^7-21,^7-22,^7-23,^7-24,^7-25,^7-26,^7-27,^7-28,^7-29  (9 blk, 945 src, 3035 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+119.9s  Because whatever conceptualization acts as a grasper
+[243/650] ^7-30,^7-31,^7-32,^7-33  (4 blk, 1191 src, 3414 payload) … 18.8s  The intended meaning here is as follows: First, a be
+[244/650] ^7-34,^7-35,^7-36,^7-37,^7-38,^7-39,^7-40,^7-41  (8 blk, 1133 src, 3312 payload) … 32.3s  “By means of the five qualities of sensory desire, o
+[245/650] ^7-42,^7-43,^7-44,^7-45,^7-46,^7-47,^7-48,^7-49  (8 blk, 930 src, 4454 payload) … 15.9s  Similarly, one should understand other wrong views a
+[246/650] ^7-50,^7-51,^7-52,^7-53,^7-54,^7-55,^7-56,^7-57,^7-58  (9 blk, 1098 src, 3177 payload) … 33.2s  The summarized meaning here is as follows: First, th
+[247/650] ^7-59,^7-60,^7-61,^7-62,^7-63,^7-64,^7-65,^7-66,^7-67,^7-68  (10 blk, 1018 src, 3095 payload) … 23.7s  By the phrase “thoroughly seeking” and so forth, it 
+[248/650] ^7-69,^7-70,^7-71,^7-72,^7-73,^7-74,^7-75,^7-76,^7-77,^7-78  (10 blk, 1036 src, 3286 payload) … 21.5s  Regarding the phrase “the mantra practitioner who en
+[249/650] ^7-79,^7-80,^7-81,^7-82,^7-83,^7-84,^7-85,^7-86  (8 blk, 1127 src, 3192 payload) … 22.7s  Regarding the phrase “it is of provisional meaning,”
+[250/650] ^7-87,^7-88,^7-89,^7-90,^7-91,^7-92,^7-93,^7-94  (8 blk, 1132 src, 3405 payload) … 41.1s  The method is the syllable *HŪṂ*, because it is a co
+[251/650] ^7-95,^7-96,^7-97,^7-98,^7-99,^7-100,^7-101,^7-102,^7-103,^7-104  (10 blk, 584 src, 3573 payload) … 9.6s  By relying upon the conduct of a madman,
+[252/650] ^7-105,^7-106,^7-107,^7-108,^7-109,^7-110,^7-111,^7-112,^7-113,^7-114  (10 blk, 820 src, 2639 payload) … 38.9s  The Kriyātantras are the *Pradīpodaya* and so forth.
+[253/650] ^7-115,^7-116,^7-117,^7-118,^7-119,^7-120,^7-121,^7-122,^7-123,^7-124  (10 blk, 967 src, 3054 payload) … 12.2s  “Because it is the basis of all sovereignty” means t
+[254/650] ^7-125,^7-126,^7-127,^7-128,^7-129,^7-130,^7-131,^7-132,^7-133,^7-134  (10 blk, 967 src, 3316 payload) … 28.8s  Regarding the phrase “because it possesses the quali
+[255/650] ^7-135,^7-136,^7-137,^7-138,^7-139,^7-140,^7-141,^7-142,^7-143,^7-144  (10 blk, 844 src, 3316 payload) … 14.8s  “Vairocana and so forth” refers to the five Tathāgat
+[256/650] ^7-145,^7-146,^7-147,^7-148,^7-149,^7-150,^7-151,^7-152,^7-153,^7-154  (10 blk, 1058 src, 3215 payload) … 12.6s  Regarding the phrase “one should worship the wheel o
+[257/650] ^7-155,^7-156,^7-157,^7-158,^7-159,^7-160,^7-161,^7-162,^7-163,^7-164  (10 blk, 936 src, 3114 payload) … 9.3s  Regarding the phrase “belonging to the family of Ami
+[258/650] ^7-165,^7-166,^7-167,^7-168,^7-169,^7-170,^7-171,^7-172,^7-173,^7-174  (10 blk, 1156 src, 3235 payload) … 23.9s  Alternatively, he is called Akṣobhya because his pow
+[259/650] ^7-175,^7-176,^7-177,^7-178,^7-179,^7-180,^7-181,^7-182,^7-183,^7-184  (10 blk, 1105 src, 3463 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+114.5s  ! marker split failed; retrying 10 blocks singly
+    ^7-175 … 8.2s  This is called the *Compendium of the Essence*.
+    ^7-176 … 2.2s  "In the nature of method" means by way of the essenc
+    ^7-177 … 12.2s  Regarding the phrase "Locanā and the others as the v
+    ^7-178 … 2.8s  "Complete transformation" refers precisely to being 
+    ^7-179 … 3.6s  Here, the primordial wisdom of the dharmadhātu is on
+    ^7-180 … 5.5s  Therefore, in order to fully embrace others, it appe
+    ^7-181 … 8.1s  As it is said:
+    ^7-182 … 8.1s  Since the dharmadhātu is indivisible,
+    ^7-183 … 12.3s  Thus it is stated. Furthermore, from the *Explanator
+    ^7-184 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+135.9s  Skillful means is the defining characteristic of phe
+[260/650] ^7-185,^7-186,^7-187,^7-188,^7-189,^7-190,^7-191,^7-192,^7-193,^7-194  (10 blk, 1182 src, 3448 payload) … 18.1s  Thus it is said. The particle “*ce*” (thus), which i
+[261/650] ^7-195,^7-196,^7-197,^7-198,^7-199,^7-200,^7-201,^7-202  (8 blk, 1171 src, 3349 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+125.0s  Regarding the phrase “of the natures of attachment, 
+[262/650] ^7-203,^7-204,^7-205,^7-206,^7-207,^7-208,^7-209,^7-210,^7-211  (9 blk, 1090 src, 3654 payload) … 11.7s  Therefore, it is shown that the ground of Vairocana 
+[263/650] ^7-212,^7-213,^7-214,^7-215,^7-216,^7-217,^7-218,^7-219,^7-220,^7-221  (10 blk, 938 src, 3071 payload) … 31.2s  Regarding the statement, “One should offer *āloka* a
+[264/650] ^7-222,^7-223,^7-224,^7-225,^7-226,^7-227,^7-228,^7-229,^7-230,^7-231  (10 blk, 958 src, 2933 payload) … 9.2s  That which is past does not exist;
+[265/650] ^7-232,^7-233,^7-234,^7-235,^7-236,^7-237,^7-238,^7-239,^7-240,^7-241  (10 blk, 807 src, 3222 payload) … 18.3s  Maturation, the mind, and
+[266/650] ^7-242,^7-243,^7-244,^7-245,^7-246,^7-247,^7-248,^7-249,^7-250,^7-251  (10 blk, 952 src, 2998 payload) … 23.3s  “Having taken up and accumulated” means that one sho
+[267/650] ^7-252,^7-253,^7-254,^7-255,^7-256,^7-257,^7-258,^7-259,^7-260  (9 blk, 1170 src, 3245 payload) … 16.6s  Freedom from attachment consists of thirty-three nat
+[268/650] ^7-261,^7-262,^7-263,^7-264,^7-265,^7-266,^7-267,^7-268,^7-269,^7-270  (10 blk, 790 src, 3179 payload) … 15.5s  Regarding the phrase "knowing the nature": by means 
+[269/650] ^7-271,^7-272,^7-273,^7-274,^7-275,^7-276,^7-277,^7-278,^7-279,^7-280  (10 blk, 951 src, 2924 payload) … 25.4s  “Because it is the cause for its generation” means t
+[270/650] ^7-281,^7-282,^7-283,^7-284,^7-285,^7-286,^7-287,^7-288,^7-289,^7-290  (10 blk, 958 src, 3364 payload) … 19.4s  Second, the characteristics of the five stages shall
+[271/650] ^7-291,^7-292,^7-293,^7-294,^7-295,^7-296,^7-297,^7-298,^7-299,^7-300  (10 blk, 1033 src, 2993 payload) … 42.7s  ! marker split failed; retrying 10 blocks singly
+    ^7-291 … 0.9s  Thus it is stated.
+    ^7-292 … 28.9s  Regarding the phrase "by way of the gradual manifest
+    ^7-293 … 2.3s  Regarding the phrase "conceptualizing the mind," it 
+    ^7-294 … 15.3s  "This is the recollection of the vajra." This means 
+    ^7-295 … 11.1s  Having attained the three primordial wisdoms of appe
+    ^7-296 … 10.7s  Regarding the statement "body, speech, and mind," it
+    ^7-297 … 3.9s  Regarding the statement, “thoroughly knowing the ind
+    ^7-298 … 7.7s  "Application is the subsequent unification" means th
+    ^7-299 … 17.7s  Therefore, by means of the phrase "therefore," and s
+    ^7-300 … 3.8s  Regarding the statement, "The wrathful deity is the 
+[272/650] ^7-301,^7-302,^7-303,^7-304,^7-305,^7-306,^7-307,^7-308  (8 blk, 979 src, 3414 payload) … 16.7s  Therefore, the near-attainment of appearance (*ābhās
+[273/650] ^7-309,^7-310,^7-311,^7-312,^7-313,^7-314,^7-315,^7-316,^7-317  (9 blk, 1125 src, 3329 payload) … 39.4s  “Made one by means of the ultimate truth” means that
+[274/650] ^7-318,^7-319,^7-320,^7-321,^7-322,^7-323,^7-324,^7-325,^7-326,^7-327  (10 blk, 818 src, 3152 payload) … 20.2s  Thus it is said. “One will attain the state of the G
+[275/650] ^7-328,^7-329,^7-330,^7-331,^7-332,^7-333,^7-334,^7-335,^7-336,^7-337  (10 blk, 802 src, 2855 payload) … 25.8s  “Vajra” refers to the body and so forth, as previous
+[276/650] ^7-338,^7-339,^7-340,^7-341,^7-342,^7-343,^7-344,^7-345,^7-346,^7-347  (10 blk, 976 src, 3199 payload) … 19.9s  From that, regarding the pith instructions character
+[277/650] ^7-348,^7-349,^7-350,^7-351,^7-352,^7-353,^7-354,^7-355  (8 blk, 1191 src, 3655 payload) … 25.0s  “Sequence of meditative absorption” (*samāpatti-kram
+[278/650] ^7-356,^7-357,^7-358,^7-359,^7-360,^7-361,^7-362,^7-363,^7-364  (9 blk, 1029 src, 3619 payload) … 23.9s  By the phrase “by what means?” and so forth, the act
+[279/650] ^7-365,^7-366,^7-367,^7-368,^7-369,^7-370  (6 blk, 901 src, 2928 payload) … 12.3s  Regarding the phrase "by the other mudrās of that fa
+[280/650] ^7-371,^7-372,^7-373  (3 blk, 1162 src, 3660 payload) … 17.9s  This is the sequence known as “preceded by mutual pa
+[281/650] ^7-374,^7-375,^7-376,^7-377,^7-378,^7-379,^7-380,^7-381  (8 blk, 1154 src, 3061 payload) … 17.2s  "That which has the single characteristic of supreme
+[282/650] ^7-382,^7-383,^7-384,^7-385,^7-386,^7-387,^7-388,^7-389  (8 blk, 987 src, 3911 payload) … 9.6s  Regarding the statement, “One should cause the *bodh
+[283/650] ^7-390,^7-391,^7-392,^7-393,^7-394,^7-395,^7-396,^7-397  (8 blk, 1161 src, 3468 payload) … 7.4s  By the phrase "at the time of entering into equipois
+[284/650] ^7-398,^7-399,^7-400,^7-401,^7-402,^7-403,^7-404,^7-405,^7-406,^7-407  (10 blk, 1180 src, 3244 payload) … 11.7s  Otherwise, the brief thematic summary (*uddeśa*) and
+[285/650] ^7-408,^7-409,^7-410,^7-411,^7-412,^7-413,^7-414,^7-415,^7-416,^7-417  (10 blk, 966 src, 3165 payload) … 13.8s  *Bhaga* refers to the ultimate truth (*paramārthasat
+[286/650] ^7-418,^7-419,^7-420,^7-421,^7-422,^7-423,^7-424,^7-425,^7-426,^7-427  (10 blk, 1136 src, 3493 payload) … 25.8s  It is taught that the wise, having attained the two 
+[287/650] ^7-428,^7-429,^7-430,^7-431,^7-432,^7-433,^7-434,^7-435,^7-436,^7-437  (10 blk, 1068 src, 3346 payload) … 16.0s  Ratnasambhava is so named because he is symbolized b
+[288/650] ^7-438,^7-439,^7-440,^7-441,^7-442,^7-443,^7-444,^7-445,^7-446,^7-447  (10 blk, 857 src, 3194 payload) … 13.1s  Regarding the phrase “the *nirmāṇakāya*,” this arise
+[289/650] ^7-448,^7-449,^7-450,^7-451,^7-452,^7-453,^7-454  (7 blk, 1075 src, 3260 payload) … 17.4s  By means of the passage beginning with “the descent 
+[290/650] ^7-455,^7-456,^7-457,^7-458,^7-459,^7-460,^7-461,^7-462,^7-463  (9 blk, 1140 src, 3657 payload) … 17.6s  Regarding the phrase "in order to demonstrate the pu
+[291/650] ^7-464,^7-465,^7-466,^7-467,^7-468,^7-469,^7-470,^7-471,^7-472,^7-473  (10 blk, 1148 src, 3591 payload) … 12.3s  From the words “Then,” and so forth, the result of t
+[292/650] ^7-474,^7-475,^7-476,^7-477,^7-478  (5 blk, 502 src, 3051 payload) … 15.1s  From the complete transformation of that, the hand s
+[293/650] ^7-479,^7-480  (2 blk, 1033 src, 3238 payload) … 9.1s  Regarding the phrase “Vairocana and the others,” the
+[294/650] ^7-481,^7-482,^7-483,^7-484,^7-485,^7-486,^7-487,^7-488,^7-489,^7-490  (10 blk, 1177 src, 4937 payload) … 25.8s  By the words “the three times” and so forth, it is t
+[295/650] ^7-491,^7-492,^7-493,^7-494,^7-495,^7-496,^7-497,^7-498,^7-499,^7-500  (10 blk, 949 src, 3004 payload) … 12.2s  Because it is both *vajra* and *dharma*, it is *Vajr
+[296/650] ^7-501,^7-502,^7-503,^7-504,^7-505,^7-506,^7-507,^7-508,^7-509,^7-510  (10 blk, 1010 src, 3351 payload) … 15.6s  Through the appearance of adventitious stains, one w
+[297/650] ^7-511,^7-512,^7-513,^7-514,^7-515,^7-516,^7-517,^7-518,^7-519,^7-520  (10 blk, 1028 src, 3621 payload) … 22.3s  This is to be understood by means of the word “and s
+[298/650] ^7-521,^7-522,^7-523,^7-524,^7-525,^7-526,^7-527,^7-528,^7-529,^7-530  (10 blk, 918 src, 3090 payload) … 26.3s  "This is the mind" refers to the eightfold conscious
+[299/650] ^7-531,^7-532,^7-533,^7-534,^7-535,^7-536,^7-537,^7-538,^7-539,^7-540  (10 blk, 918 src, 3028 payload) … 8.0s  Like the orb of the moon,
+[300/650] ^7-541,^7-542,^7-543,^7-544,^7-545,^7-546,^7-547,^7-548,^7-549,^7-550  (10 blk, 783 src, 2917 payload) … 10.3s  “Limbs” (*aṅga*) refers to the meaning of speech and
+[301/650] ^7-551,^7-552,^7-553,^7-554,^7-555,^7-556,^7-557,^7-558,^7-559,^7-560  (10 blk, 953 src, 3199 payload) … 23.2s  Thus it is said. The phrase “a body similar to that”
+[302/650] ^7-561,^7-562,^7-563,^7-564,^7-565,^7-566,^7-567,^7-568  (8 blk, 1153 src, 3895 payload) … 23.2s  Regarding the statement, “The Mantradhara is the Gre
+[303/650] ^7-569,^7-570,^7-571,^7-572,^7-573  (5 blk, 1175 src, 4389 payload) … 27.5s  The meaning of “not transgressing” is luminosity (*p
+[304/650] ^7-574,^7-575,^7-576,^7-577,^7-578,^7-579,^7-580,^7-581,^7-582,^7-583  (10 blk, 800 src, 4338 payload) … 11.3s  Regarding the phrase “gradually through the stages o
+[305/650] ^7-584,^7-585,^7-586,^7-587,^7-588,^7-589  (6 blk, 1084 src, 3036 payload) … 12.5s  Then, the generation of the maṇḍala deities within t
+[306/650] ^7-590,^7-591,^7-592,^7-593,^7-594  (5 blk, 1117 src, 3855 payload) … 19.9s  Amitābha,
+[307/650] ^7-595,^7-596,^7-597,^7-598,^7-599,^7-600,^7-601,^7-602,^7-603,^7-604  (10 blk, 875 src, 4227 payload) … 16.6s  Regarding the phrase “the fifty natures,” form is of
+[308/650] ^7-605,^7-606,^7-607,^7-608,^7-609,^7-610,^7-611,^7-612,^7-613  (9 blk, 1104 src, 3414 payload) … 16.9s  Regarding the phrase “the imputed aggregates of form
+[309/650] ^7-614,^7-615,^7-616,^7-617,^7-618,^7-619,^7-620,^7-621,^7-622,^7-623  (10 blk, 1020 src, 3337 payload) … 15.8s  Regarding the statement, “One realizes [it] through 
+[310/650] ^7-624,^7-625,^7-626,^7-627,^7-628,^7-629,^7-630,^7-631,^7-632  (9 blk, 1091 src, 3230 payload) … 11.6s  This very point shall also be explained in detail fr
+[311/650] ^7-633,^7-634,^7-635,^7-636,^7-637,^7-638,^7-639  (7 blk, 1133 src, 3391 payload) … 12.7s  Furthermore, that very Blessed Mother Prajñāpāramitā
+[312/650] ^7-640,^7-641,^7-642,^7-643,^7-644,^7-645,^7-646,^7-647,^7-648,^7-649  (10 blk, 773 src, 3079 payload) … 11.7s  Regarding the phrase “In that regard,” and so forth:
+[313/650] ^7-650,^7-651,^7-652,^7-653,^7-654,^7-655,^7-656,^7-657,^7-658,^7-659  (10 blk, 993 src, 3082 payload) … 20.9s  ! marker split failed; retrying 10 blocks singly
+    ^7-650 … 2.3s  Thus it is said. Regarding the term "grasping as a w
+    ^7-651 … 11.1s  Regarding the phrase "by way of the successive stage
+    ^7-652 … 1.5s  In that very context, "uninterrupted" means again an
+    ^7-653 … 8.7s  As it is said:
+    ^7-654 … 3.1s  Just as the breath-wind dissolves into a mirror,
+    ^7-655 … 8.3s  Thus it is said. The three appearances, such as the 
+    ^7-656 … 4.0s  The phrase "together with the sixty-one innate [affl
+    ^7-657 … 2.5s  "Luminosity" refers to being stainless; if it is pur
+    ^7-658 … 3.6s  Regarding the phrase "by depending upon the emptines
+    ^7-659 … 2.0s  "One does not take up an illusory body" means that o
+[314/650] ^7-660,^7-661,^7-662,^7-663,^7-664,^7-665,^7-666,^7-667,^7-668,^7-669  (10 blk, 630 src, 2869 payload) … 7.1s  The three primordial wisdoms are the appearances; be
+[315/650] ^7-670,^7-671,^7-672,^7-673,^7-674,^7-675,^7-676,^7-677,^7-678,^7-679  (10 blk, 927 src, 2791 payload) … 19.7s  Regarding the statement, “Because those two enter in
+[316/650] ^7-680,^7-681,^7-682,^7-683,^7-684,^7-685,^7-686,^7-687,^7-688,^7-689  (10 blk, 765 src, 3288 payload) … 6.4s  “Great Vajradhara” refers to the sixth [Buddha].
+[317/650] ^7-690,^7-691,^7-692,^7-693,^7-694,^7-695,^7-696,^7-697,^7-698,^7-699  (10 blk, 810 src, 2725 payload) … 20.5s  That which is called the “rainbow residing therein” 
+[318/650] ^7-700,^7-701,^7-702,^7-703,^7-704,^7-705,^7-706,^7-707,^7-708,^7-709  (10 blk, 1099 src, 3381 payload) … 23.4s  The phrase “free from arising and ceasing,” and so f
+[319/650] ^7-710,^7-711,^7-712,^7-713,^7-714,^7-715,^7-716,^7-717,^7-718,^7-719  (10 blk, 1111 src, 3462 payload) … 26.5s  The *saṃbhogakāya* is to be attained through the thi
+[320/650] ^7-720,^7-721,^7-722,^7-723,^7-724,^7-725,^7-726,^7-727,^7-728,^7-729  (10 blk, 679 src, 2905 payload) … 21.8s  Even if she is an *asura* woman or a human woman,
+[321/650] ^7-730,^7-731,^7-732,^7-733,^7-734,^7-735,^7-736,^7-737,^7-738,^7-739  (10 blk, 885 src, 2894 payload) … 10.3s  In the same way, this should also be understood rega
+[322/650] ^7-740,^7-741,^7-742,^7-743,^7-744,^7-745,^7-746,^7-747,^7-748,^7-749  (10 blk, 1116 src, 3228 payload) … 15.7s  “By means of the essential nature of Vairocana and s
+[323/650] ^7-750,^7-751,^7-752,^7-753,^7-754,^7-755,^7-756,^7-757,^7-758,^7-759  (10 blk, 961 src, 3162 payload) … 9.4s  Regarding the phrase “this is the final existence (*
+[324/650] ^7-760,^7-761,^7-762,^7-763,^7-764,^7-765,^7-766,^7-767,^7-768,^7-769  (10 blk, 1057 src, 3339 payload) … 7.6s  “Those who are devoted to mantra” refers to the prac
+[325/650] ^7-770,^7-771,^7-772,^7-773,^7-774,^7-775,^7-776,^7-777,^7-778,^7-779  (10 blk, 1156 src, 3498 payload) … 9.6s  Even if one knows the eighty-four thousand
+[326/650] ^7-780,^7-781,^7-782,^7-783,^7-784  (5 blk, 376 src, 3115 payload) … 16.0s  Regarding the phrase “that very supreme,” it is so c
+[327/650] ^8-1,^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (9 blk, 1065 src, 3157 payload) … 14.7s  With the words "In that way," and so forth, the expl
+[328/650] ^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16,^8-17,^8-18,^8-19  (10 blk, 741 src, 3014 payload) … 21.0s  Regarding the statement, “Because it serves as the b
+[329/650] ^8-20,^8-21,^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28,^8-29  (10 blk, 1039 src, 2979 payload) … 8.6s  “Having pleased” means having made a supplication.
+[330/650] ^8-30,^8-31,^8-32,^8-33,^8-34,^8-35,^8-36,^8-37,^8-38,^8-39  (10 blk, 990 src, 3085 payload) … 17.6s  By means of that conduct, the mind is to be individu
+[331/650] ^8-40,^8-41,^8-42,^8-43,^8-44,^8-45,^8-46,^8-47,^8-48,^8-49  (10 blk, 749 src, 3052 payload) … 22.0s  Regarding the phrase “equal to the expanse of space,
+[332/650] ^8-50,^8-51,^8-52,^8-53,^8-54,^8-55,^8-56,^8-57,^8-58,^8-59  (10 blk, 936 src, 2872 payload) … 16.4s  Regarding the phrase “because he is perfectly establ
+[333/650] ^8-60,^8-61,^8-62,^8-63,^8-64,^8-65,^8-66,^8-67,^8-68,^8-69  (10 blk, 860 src, 3163 payload) … 10.9s  “Suffering is known,”
+[334/650] ^8-70,^8-71,^8-72,^8-73,^8-74,^8-75,^8-76,^8-77,^8-78,^8-79  (10 blk, 944 src, 2937 payload) … 18.8s  The supreme faculty is consciousness, for it is the 
+[335/650] ^8-80,^8-81,^8-82,^8-83,^8-84,^8-85,^8-86,^8-87,^8-88,^8-89  (10 blk, 872 src, 3079 payload) … 8.1s  Regarding the phrase “transcending gods and humans”:
+[336/650] ^8-90,^8-91,^8-92,^8-93,^8-94,^8-95,^8-96,^8-97,^8-98,^8-99  (10 blk, 778 src, 2588 payload) … 12.3s  To accomplish that is the meaning of “bringing to co
+[337/650] ^8-100,^8-101,^8-102,^8-103,^8-104,^8-105,^8-106,^8-107,^8-108,^8-109  (10 blk, 885 src, 3189 payload) … 23.1s  Regarding the statement that “the conditioned and th
+[338/650] ^8-110,^8-111,^8-112,^8-113,^8-114,^8-115,^8-116,^8-117,^8-118,^8-119  (10 blk, 1044 src, 3261 payload) … 12.7s  Regarding the phrase “by means of the *ākāśagarbha-s
+[339/650] ^8-120,^8-121,^8-122,^8-123,^8-124,^8-125  (6 blk, 1191 src, 3478 payload) … 28.6s  Well then, if at the time of the initial empowerment
+[340/650] ^8-126,^8-127,^8-128,^8-129,^8-130,^8-131,^8-132,^8-133,^8-134,^8-135  (10 blk, 1125 src, 3924 payload) … 11.1s  From the moment it was initiated, it is non-conceptu
+[341/650] ^8-136,^8-137,^8-138,^8-139,^8-140,^8-141,^8-142,^8-143,^8-144,^8-145  (10 blk, 1094 src, 3400 payload) … 28.1s  Alternatively, regarding the explanation by way of i
+[342/650] ^8-146,^8-147,^8-148,^8-149,^8-150,^8-151,^8-152,^8-153,^8-154,^8-155  (10 blk, 745 src, 2929 payload) … 8.1s  “Location” (*bhūmipradeśa*) refers to places such as
+[343/650] ^8-156,^8-157,^8-158,^8-159,^8-160,^8-161,^8-162,^8-163,^8-164,^8-165  (10 blk, 795 src, 2875 payload) … 14.4s  Their “house” refers to the shrine room (*caityagṛha
+[344/650] ^8-166,^8-167,^8-168,^8-169,^8-170,^8-171  (6 blk, 1146 src, 3212 payload) … 31.3s  "To please one’s own deity" means to fully satisfy o
+[345/650] ^8-172,^8-173,^8-174,^8-175,^8-176,^8-177,^8-178,^8-179,^8-180  (9 blk, 1133 src, 3663 payload) … 17.2s  One should place Vairocana, arisen from the syllable
+[346/650] ^8-181,^8-182,^8-183,^8-184,^8-185,^8-186  (6 blk, 1120 src, 3599 payload) … 15.8s  Regarding the phrase “the arrangement of the nature 
+[347/650] ^8-187,^8-188,^8-189,^8-190,^8-191,^8-192  (6 blk, 848 src, 4203 payload) … 22.8s  In order to demonstrate that very point:
+[348/650] ^8-193,^8-194,^8-195,^8-196,^8-197  (5 blk, 1183 src, 3945 payload) … 9.9s  Now, in order to emanate the deities of the maṇḍala,
+[349/650] ^8-198,^8-199,^8-200,^8-201,^8-202,^8-203,^8-204,^8-205,^8-206,^8-207  (10 blk, 1115 src, 3323 payload) … 20.6s  “By the wise who have arisen in the generation stage
+[350/650] ^8-208,^8-209,^8-210,^8-211,^8-212,^8-213,^8-214,^8-215,^8-216,^8-217  (10 blk, 890 src, 2982 payload) … 20.2s  *Kunda*, *mallikā*, and *mālatī*—
+[351/650] ^8-218,^8-219,^8-220,^8-221,^8-222,^8-223,^8-224,^8-225,^8-226  (9 blk, 820 src, 3136 payload) … 5.6s  The three vajras are the body and so forth.
+[352/650] ^8-227,^8-228,^8-229,^8-230,^8-231,^8-232,^8-233,^8-234  (8 blk, 1122 src, 3679 payload) … 17.7s  By the phrase "not realizing" and so forth, it is sh
+[353/650] ^8-235,^8-236,^8-237,^8-238,^8-239,^8-240,^8-241,^8-242,^8-243,^8-244  (10 blk, 916 src, 3192 payload) … 9.7s  The intention is that one should meditate on a scale
+[354/650] ^8-245,^8-246,^8-247,^8-248,^8-249,^8-250,^8-251,^8-252,^8-253,^8-254  (10 blk, 883 src, 2950 payload) … 7.1s  “Because it is of the nature of the four kinds of pr
+[355/650] ^8-255,^8-256,^8-257,^8-258,^8-259,^8-260,^8-261,^8-262,^8-263,^8-264  (10 blk, 778 src, 3082 payload) … 12.8s  Regarding the phrase “ruby and so forth,” one should
+[356/650] ^8-265,^8-266,^8-267,^8-268,^8-269,^8-270,^8-271,^8-272,^8-273,^8-274  (10 blk, 714 src, 2754 payload) … 12.0s  For an eon or even a thousand eons,
+[357/650] ^8-275,^8-276,^8-277,^8-278,^8-279,^8-280,^8-281,^8-282,^8-283,^8-284  (10 blk, 754 src, 2878 payload) … 13.2s  Regarding the phrase “the ordinary result,” this ref
+[358/650] ^8-285,^8-286,^8-287,^8-288,^8-289,^8-290,^8-291,^8-292,^8-293,^8-294  (10 blk, 631 src, 2914 payload) … 10.4s  Regarding the phrase “completely filled”: if they ex
+[359/650] ^8-295,^8-296,^8-297,^8-298,^8-299,^8-300,^8-301  (7 blk, 1110 src, 3106 payload) … 11.8s  “Possessing ultimate primordial wisdom” means realiz
+[360/650] ^8-302,^8-303,^8-304,^8-305,^8-306,^8-307,^8-308,^8-309,^8-310,^8-311  (10 blk, 1010 src, 4261 payload) … 10.4s  Regarding the phrase, “Furthermore, how is that?” it
+[361/650] ^8-312,^8-313,^8-314,^8-315,^8-316,^8-317,^8-318,^8-319,^8-320,^8-321  (10 blk, 835 src, 3034 payload) … 10.6s  Regarding the phrase “for the sake of satisfying”: i
+[362/650] ^8-322,^8-323,^8-324,^8-325,^8-326,^8-327,^8-328  (7 blk, 1168 src, 3462 payload) … 10.5s  In order to demonstrate the logical reason (*hetu*):
+[363/650] ^8-329,^8-330,^8-331,^8-332,^8-333,^8-334,^8-335,^8-336,^8-337,^8-338  (10 blk, 1153 src, 3626 payload) … 20.6s  By the words “As it is said,” and so forth, the scri
+[364/650] ^8-339,^8-340,^8-341,^8-342,^8-343,^8-344,^8-345,^8-346  (8 blk, 766 src, 2932 payload) … 4.6s  ! marker split failed; retrying 8 blocks singly
+    ^8-339 … 3.5s  Thus it is stated.
+    ^8-340 … 15.1s  Regarding the statement, "Because it is secret to th
+    ^8-341 … 1.2s  Mundane accomplishments (*laukikasiddhi*) are those 
+    ^8-342 … 1.4s  "Arising from *āli* and *kāli*" refers to training b
+    ^8-343 … 12.0s  The phrase "so-called 'snake' and so forth" refers t
+    ^8-344 … 2.3s  "Generating the accomplishments without deficiency" 
+    ^8-345 … 1.8s  The term "literal" (yathāruta) refers to the teachin
+    ^8-346 … 8.0s  This is the extensive explanation of the eighth chap
+[365/650] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (10 blk, 1011 src, 3195 payload) … 15.8s  The explanation of the ninth chapter, beginning with
+[366/650] ^9-11,^9-12,^9-13,^9-14,^9-15,^9-16,^9-17,^9-18,^9-19,^9-20  (10 blk, 790 src, 2712 payload) … 5.3s  Thus it is said.
+[367/650] ^9-21,^9-22,^9-23,^9-24,^9-25,^9-26,^9-27,^9-28,^9-29,^9-30  (10 blk, 1029 src, 3110 payload) … 8.3s  "The sixth Tathāgata" refers to the Blessed One Vajr
+[368/650] ^9-31,^9-32,^9-33,^9-34,^9-35,^9-36  (6 blk, 625 src, 2667 payload) … 13.1s  Whether virtuous or non-virtuous,
+[369/650] ^9-37  (1 blk, 1800 src, 4142 payload) … long block, 2 parts … 22.5s  The sequence for this is as follows:
+[370/650] ^9-38,^9-39,^9-40,^9-41,^9-42,^9-43,^9-44,^9-45,^9-46,^9-47  (10 blk, 848 src, 2141 payload) … 5.9s  The passage beginning with “radiating light” teaches
+[371/650] ^9-48,^9-49,^9-50,^9-51,^9-52,^9-53,^9-54,^9-55,^9-56,^9-57  (10 blk, 1119 src, 3275 payload) … 12.6s  Regarding the term “Son of the Victors” (*jinaputra*
+[372/650] ^9-58,^9-59,^9-60,^9-61,^9-62,^9-63,^9-64  (7 blk, 722 src, 3315 payload) … 8.4s  Therefore, by the power of the distinction of intent
+[373/650] ^9-65,^9-66,^9-67,^9-68,^9-69,^9-70,^9-71,^9-72,^9-73  (9 blk, 1088 src, 3324 payload) … 19.0s  Having utterly destroyed every trace of the stains o
+[374/650] ^9-74,^9-75,^9-76,^9-77,^9-78,^9-79,^9-80  (7 blk, 1113 src, 3217 payload) … 15.9s  Regarding the phrase “unstained by merit and non-mer
+[375/650] ^9-81,^9-82,^9-83,^9-84,^9-85,^9-86,^9-87,^9-88,^9-89,^9-90  (10 blk, 1138 src, 4501 payload) … 27.1s  In order to demonstrate that very point:
+[376/650] ^9-91,^9-92,^9-93,^9-94,^9-95,^9-96,^9-97,^9-98,^9-99  (9 blk, 889 src, 3595 payload) … 10.4s  With the words "In that way" and so forth, the activ
+[377/650] ^9-100,^9-101,^9-102,^9-103,^9-104,^9-105,^9-106,^9-107  (8 blk, 1006 src, 3476 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+116.0s  If the wealth of a miser, which was seized by the po
+[378/650] ^9-108,^9-109,^9-110,^9-111,^9-112,^9-113  (6 blk, 861 src, 3067 payload) … 17.2s  ! marker split failed; retrying 6 blocks singly
+    ^9-108 … 20.3s  Thus it is said.
+    ^9-109 … 2.1s  As it is said:
+    ^9-110 … 2.8s  The generation of the mind of enlightenment is the a
+    ^9-111 … 15.0s  Thus it is said. Therefore, when a bodhisattva endow
+    ^9-112 … 2.2s  Even the owners of wealth will find their gifts to b
+    ^9-113 … 3.7s  Whether seized by kings,
+[379/650] ^9-114,^9-115,^9-116,^9-117,^9-118,^9-119,^9-120  (7 blk, 948 src, 3655 payload) … 40.0s  ! marker split failed; retrying 7 blocks singly
+    ^9-114 … 7.7s  As it is stated, even when carried away by inanimate
+    ^9-115 … 4.3s  Because that has not arisen, it will be difficult to
+    ^9-116 … 4.8s  The suffering of being robbed of one's possessions f
+    ^9-117 … 3.0s  If the hands of those condemned to death were severe
+    ^9-118 … 4.0s  Thus it is said. Therefore, it is excellent to see t
+    ^9-119 … 3.2s  Alternatively, having summoned the wealth of a miser
+    ^9-120 … 2.1s  Guarding wealth for the sake of wife and children;
+[380/650] ^9-121,^9-122,^9-123,^9-124,^9-125,^9-126,^9-127,^9-128  (8 blk, 1172 src, 3395 payload) … 33.3s  “By taking what is to be given from that, one will b
+[381/650] ^9-129,^9-130,^9-131,^9-132,^9-133,^9-134,^9-135,^9-136,^9-137,^9-138  (10 blk, 1077 src, 3131 payload) … 27.4s  “Except for those who are miserly” means that one sh
+[382/650] ^9-139,^9-140,^9-141,^9-142,^9-143,^9-144,^9-145  (7 blk, 1192 src, 3201 payload) … 30.8s  Visualize the Bhagavān Amitābha, having the form of 
+[383/650] ^9-146,^9-147,^9-148,^9-149,^9-150,^9-151,^9-152,^9-153,^9-154,^9-155  (10 blk, 940 src, 3013 payload) … 20.3s  Regarding the phrase “one should emanate according t
+[384/650] ^9-156,^9-157,^9-158,^9-159,^9-160,^9-161  (6 blk, 628 src, 2783 payload) … 6.2s  Regarding the phrase “the four yogas,” these are yog
+[385/650] ^9-162,^9-163,^9-164,^9-165,^9-166,^9-167  (6 blk, 1107 src, 3452 payload) … 14.1s  Regarding the phrase “preceded by the act of pleasin
+[386/650] ^9-168,^9-169,^9-170,^9-171,^9-172,^9-173,^9-174,^9-175  (8 blk, 1157 src, 3241 payload) … 11.0s  The benefits are shown by the phrase beginning with 
+[387/650] ^9-176,^9-177,^9-178,^9-179,^9-180,^9-181,^9-182,^9-183,^9-184,^9-185  (10 blk, 932 src, 3300 payload) … 11.4s  Regarding the phrase “by the Teacher,” this refers t
+[388/650] ^9-186,^9-187,^9-188,^9-189,^9-190,^9-191,^9-192,^9-193,^9-194,^9-195  (10 blk, 1087 src, 3180 payload) … 16.6s  “Vajra” is the ultimate truth (*paramārthasatya*).
+[389/650] ^9-196,^9-197,^9-198,^9-199,^9-200,^9-201,^9-202,^9-203,^9-204,^9-205  (10 blk, 791 src, 3289 payload) … 11.2s  This is merely an illustration: all phenomena are em
+[390/650] ^9-206,^9-207,^9-208,^9-209,^9-210,^9-211,^9-212,^9-213,^9-214,^9-215  (10 blk, 816 src, 2840 payload) … 21.3s  “Because it is the *tathāgatagarbha*” means because 
+[391/650] ^9-216,^9-217,^9-218,^9-219,^9-220,^9-221,^9-222,^9-223,^9-224,^9-225  (10 blk, 901 src, 3143 payload) … 27.5s  ! marker split failed; retrying 10 blocks singly
+    ^9-216 … 3.5s  Thus it is said.
+    ^9-217 … 5.9s  Also, from the *Commentary on Bodhicitta*:
+    ^9-218 … 2.4s  The formative factors are like a plantain tree,
+    ^9-219 … 28.3s  Thus it is said. Likewise,
+    ^9-220 … 2.2s  Not from self, not from another,
+    ^9-221 … 1.3s  Thus it is said.
+    ^9-222 … 2.4s  Furthermore, by means of the passage beginning with 
+    ^9-223 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+67.0s  That which is false is devoid of intrinsic nature.
+    ^9-224 … 2.9s  Illusion is that which, though non-existent, appears
+    ^9-225 … 2.5s  The phrase "I also teach in that same way" means tha
+[392/650] ^9-226,^9-227,^9-228,^9-229,^9-230,^9-231,^9-232,^9-233,^9-234,^9-235  (10 blk, 888 src, 3078 payload) … 9.3s  Therefore, when it is said, “I am a speaker of false
+[393/650] ^9-236,^9-237,^9-238,^9-239,^9-240,^9-241,^9-242,^9-243,^9-244,^9-245  (10 blk, 1010 src, 2995 payload) … 28.8s  This teaches the previously explained meditative abs
+[394/650] ^9-246,^9-247,^9-248,^9-249,^9-250,^9-251,^9-252,^9-253,^9-254,^9-255  (10 blk, 1182 src, 3980 payload) … 16.1s  By relying upon the conduct of a madman,
+[395/650] ^9-256,^9-257,^9-258,^9-259,^9-260,^9-261,^9-262,^9-263,^9-264,^9-265  (10 blk, 899 src, 3130 payload) … 15.2s  Regarding the phrase “the Buddhas residing in the th
+[396/650] ^9-266,^9-267,^9-268,^9-269,^9-270,^9-271,^9-272,^9-273,^9-274  (9 blk, 991 src, 3143 payload) … 15.6s  “Visualize [him] as the Glory of the Jewels (*Ratnaś
+[397/650] ^9-275,^9-276,^9-277,^9-278,^9-279,^9-280,^9-281,^9-282,^9-283,^9-284  (10 blk, 1093 src, 3716 payload) … 15.7s  Regarding the statement, “one will attain non-dual p
+[398/650] ^9-285,^9-286,^9-287,^9-288,^9-289,^9-290,^9-291,^9-292,^9-293,^9-294  (10 blk, 922 src, 2990 payload) … 11.9s  Likewise, “a single entity” refers to the nature of 
+[399/650] ^9-295,^9-296,^9-297,^9-298,^9-299,^9-300,^9-301,^9-302  (8 blk, 1179 src, 3153 payload) … 22.4s  Regarding the teaching of the Dharma:
+[400/650] ^9-303,^9-304,^9-305,^9-306,^9-307,^9-308,^9-309  (7 blk, 1008 src, 3054 payload) … 17.0s  Therefore, that which manifests the luminosity (*pra
+[401/650] ^9-310,^9-311,^9-312,^9-313,^9-314,^9-315,^9-316,^9-317,^9-318,^9-319  (10 blk, 761 src, 3139 payload) … 23.7s  Regarding the statement, “The supreme is attained,” 
+[402/650] ^9-320,^9-321,^9-322,^9-323,^9-324,^9-325,^9-326,^9-327,^9-328,^9-329  (10 blk, 1104 src, 3126 payload) … 23.7s  Because he subdues all those who are difficult to su
+[403/650] ^9-330,^9-331,^9-332,^9-333,^9-334,^9-335,^9-336,^9-337,^9-338,^9-339  (10 blk, 1057 src, 3642 payload) … 11.0s  "This belongs to the families of delusion" refers to
+[404/650] ^9-340,^9-341,^9-342,^9-343,^9-344,^9-345,^9-346,^9-347,^9-348,^9-349  (10 blk, 1118 src, 3142 payload) … 11.2s  Therefore, having obtained the four pith instruction
+[405/650] ^9-350,^9-351,^9-352,^9-353,^9-354,^9-355,^9-356,^9-357,^9-358  (9 blk, 1160 src, 3426 payload) … 22.0s  “Of definitive meaning” is said because it teaches t
+[406/650] ^9-359,^9-360,^9-361,^9-362,^9-363,^9-364,^9-365,^9-366,^9-367,^9-368  (10 blk, 989 src, 3604 payload) … 28.2s  If that is so, why is it asked again?
+[407/650] ^9-369,^9-370,^9-371,^9-372,^9-373,^9-374,^9-375,^9-376,^9-377,^9-378  (10 blk, 925 src, 2907 payload) … 13.2s  The example, “like the coldness of fire,” demonstrat
+[408/650] ^9-379,^9-380,^9-381,^9-382,^9-383,^9-384,^9-385,^9-386,^9-387,^9-388  (10 blk, 856 src, 3290 payload) … 23.3s  Regarding the phrase “the Vajra family and so forth,
+[409/650] ^9-389,^9-390,^9-391,^9-392,^9-393,^9-394,^9-395,^9-396,^9-397,^9-398  (10 blk, 865 src, 3039 payload) … 26.9s  Within this teaching, there are two types of conduct
+[410/650] ^9-399,^9-400,^9-401,^9-402,^9-403,^9-404,^9-405,^9-406,^9-407,^9-408  (10 blk, 990 src, 3162 payload) … 21.6s  ! marker split failed; retrying 10 blocks singly
+    ^9-399 … 3.4s  Regarding the statement, "Because one's own essence 
+    ^9-400 … 2.9s  With the words "In that way" and so forth, the two m
+    ^9-401 … 3.0s  The phrase "in the sense of 'for example'" refers to
+    ^9-402 … 2.3s  Regarding the statement, “Space is the ultimate trut
+    ^9-403 … 19.1s  By stating that [it] "follows and pervades all pheno
+    ^9-404 … 2.4s  Phenomena that arise from causes and conditions are 
+    ^9-405 … 9.1s  Whatever arises through dependent origination is its
+    ^9-406 … 27.6s  As it is said:
+    ^9-407 … 2.0s  Without conditions, there is no abiding;
+    ^9-408 … 1.1s  It functions pervading all of space,
+[411/650] ^9-409,^9-410,^9-411,^9-412,^9-413,^9-414,^9-415,^9-416,^9-417,^9-418  (10 blk, 1072 src, 3090 payload) … 26.2s  By means of the aggregates (*skandha*) and so forth,
+[412/650] ^9-419,^9-420,^9-421,^9-422,^9-423,^9-424,^9-425,^9-426  (8 blk, 1075 src, 3073 payload) … 38.8s  By abiding in the meditative concentrations (*dhyāna
+[413/650] ^9-427,^9-428,^9-429,^9-430,^9-431,^9-432,^9-433,^9-434,^9-435,^9-436  (10 blk, 1039 src, 2976 payload) … 9.7s  In order to explain the logical reason (*hetu*):
+[414/650] ^9-437,^9-438,^9-439,^9-440,^9-441,^9-442,^9-443,^9-444,^9-445  (9 blk, 1172 src, 3354 payload) … 13.8s  Although [the Buddha] is non-conceptual, by the powe
+[415/650] ^9-446,^9-447,^9-448,^9-449,^9-450,^9-451,^9-452,^9-453,^9-454,^9-455  (10 blk, 1045 src, 3299 payload) … 16.3s  Thus it is said. “Relying on the conditions of those
+[416/650] ^9-456,^9-457,^9-458,^9-459,^9-460,^9-461,^9-462,^9-463,^9-464,^9-465  (10 blk, 1082 src, 3275 payload) … 15.8s  “Vajra is great emptiness” means that the *ālayavijñ
+[417/650] ^9-466,^9-467,^9-468,^9-469,^9-470,^9-471,^9-472,^9-473  (8 blk, 1089 src, 3387 payload) … 16.3s  ! marker split failed; retrying 8 blocks singly
+    ^9-466 … 3.4s  Thus it was taught.
+    ^9-467 … 1.3s  Regarding the phrase "in the perfection," and so for
+    ^9-468 … 3.1s  The summarized meaning here is as follows: Just as f
+    ^9-469 … 10.6s  Even though going and so forth do not exist inherent
+    ^9-470 … 18.4s  With the words "In that way," and so forth, the foll
+    ^9-471 … 2.4s  Regarding the phrase "by the arising of appearances,
+    ^9-472 …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+81.7s  Then, regarding the phrase "having realized the natu
+    ^9-473 … 3.5s  Furthermore, through the stage of self-consecration 
+[418/650] ^9-474,^9-475,^9-476,^9-477,^9-478,^9-479,^9-480,^9-481,^9-482  (9 blk, 1057 src, 3504 payload) … 16.1s  Thus, by means of the sequence of emptiness and so f
+[419/650] ^9-483,^9-484,^9-485,^9-486,^9-487,^9-488,^9-489,^9-490,^9-491,^9-492  (10 blk, 842 src, 2912 payload) … 9.6s  ! marker split failed; retrying 10 blocks singly
+    ^9-483 … 3.3s  Thus it is said. Regarding the phrase “dialecticians
+    ^9-484 … 0.9s  As it is said:
+    ^9-485 … 1.5s  Conceptualization performs other [functions];
+    ^9-486 … 1.7s  Thus it is said. Likewise,
+    ^9-487 … 11.9s  Dependent, indeterminate, and non-pervasive,
+    ^9-488 … 1.2s  Thus the Bhagavan Maitreya also spoke.
+    ^9-489 … 5.7s  That which is unknown to the logicians
+    ^9-490 … 1.9s  Thus it is stated in the *Sandhivyākaraṇa* (The Prop
+    ^9-491 … 1.8s  "Because of complete purity" means that [the object]
+    ^9-492 … 11.4s  Regarding the phrase "because it has become an objec
+[420/650] ^9-493,^9-494,^9-495,^9-496,^9-497,^9-498,^9-499,^9-500,^9-501,^9-502  (10 blk, 847 src, 3115 payload) … 15.7s  Regarding the phrase “the body of the Great Vajradha
+[421/650] ^9-503,^9-504,^9-505  (3 blk, 303 src, 2455 payload) … 10.3s  By the phrase “that which teaches this” and so forth
+[422/650] ^10-1,^10-2  (2 blk, 919 src, 3222 payload) … 21.6s  The explanation of the tenth chapter shall now begin
+[423/650] ^10-3,^10-4,^10-5,^10-6  (4 blk, 526 src, 4144 payload) … 7.7s  Because the Blessed Ones, the Tathāgatas Akṣobhya an
+[424/650] ^10-7  (1 blk, 807 src, 2686 payload) … 10.7s  Regarding that, the sequence of the "Excellent" [pra
+[425/650] ^10-8,^10-9,^10-10  (3 blk, 1100 src, 4921 payload) … 14.9s  Regarding the sequence: as before, the yogi emanates
+[426/650] ^10-11,^10-12,^10-13  (3 blk, 297 src, 3085 payload) … 19.9s  “O Vajra-holder named [so-and-so],
+[427/650] ^10-14  (1 blk, 1071 src, 3050 payload) … 8.4s  If, despite acting in that manner, success is not ac
+[428/650] ^10-15,^10-16,^10-17,^10-18,^10-19,^10-20,^10-21,^10-22,^10-23,^10-24  (10 blk, 1084 src, 2377 payload) … 13.9s  This explains the very invocation of the *hṛdaya* (e
+[429/650] ^10-25,^10-26,^10-27,^10-28,^10-29,^10-30,^10-31,^10-32,^10-33,^10-34  (10 blk, 994 src, 3215 payload) … 23.8s  Regarding the phrase “the principal ones, namely the
+[430/650] ^10-35,^10-36,^10-37,^10-38,^10-39,^10-40,^10-41,^10-42,^10-43,^10-44  (10 blk, 862 src, 3185 payload) … 5.9s  As for the subsequent classification, there are two 
+[431/650] ^10-45,^10-46,^10-47,^10-48,^10-49,^10-50,^10-51,^10-52,^10-53,^10-54  (10 blk, 952 src, 3108 payload) … 13.8s  Regarding the phrase "arisen as the nature of the wr
+[432/650] ^10-55,^10-56,^10-57,^10-58,^10-59,^10-60,^10-61,^10-62,^10-63,^10-64  (10 blk, 1073 src, 3111 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+116.6s  "That which is called 'mind' (*manas*) is conceptual
+[433/650] ^10-65,^10-66,^10-67,^10-68,^10-69,^10-70,^10-71,^10-72,^10-73,^10-74  (10 blk, 824 src, 3253 payload) … 11.9s  Regarding the phrase “Locanā and so forth,” it means
+[434/650] ^10-75,^10-76,^10-77,^10-78,^10-79,^10-80,^10-81,^10-82,^10-83  (9 blk, 885 src, 2809 payload) … 15.9s  Regarding the phrase “engaged in the activities of t
+[435/650] ^10-84,^10-85,^10-86,^10-87,^10-88,^10-89,^10-90  (7 blk, 1163 src, 3502 payload) … 11.8s  By the words "The Self" (*ātman*) and so forth, it i
+[436/650] ^10-91,^10-92,^10-93,^10-94,^10-95,^10-96,^10-97,^10-98,^10-99,^10-100  (10 blk, 796 src, 3547 payload) … 11.2s  “Delighting together with the goddesses through mani
+[437/650] ^10-101,^10-102,^10-103,^10-104,^10-105,^10-106,^10-107,^10-108,^10-109,^10-110  (10 blk, 930 src, 2845 payload) … 14.4s  The meaning of the mantra is that by means of the sy
+[438/650] ^10-111,^10-112,^10-113,^10-114,^10-115,^10-116,^10-117,^10-118,^10-119,^10-120  (10 blk, 1081 src, 3288 payload) … 15.0s  Thus it is stated.
+[439/650] ^10-121,^10-122,^10-123,^10-124,^10-125,^10-126,^10-127,^10-128,^10-129,^10-130  (10 blk, 853 src, 2910 payload) … 13.2s  ! marker split failed; retrying 10 blocks singly
+    ^10-121 … 12.5s  Since whispered recitation is to be kept secret, it 
+    ^10-122 … 11.9s  To engage with that object is to possess the mantra 
+    ^10-123 … 1.4s  The seven aspects are the brief thematic presentatio
+    ^10-124 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+93.4s  This is taught in detail by means of the passage beg
+    ^10-125 … 5.2s  The maṇḍalas are the three, such as the maṇḍala of t
+    ^10-126 … 3.0s  The definitive meaning consists of the three maṇḍala
+    ^10-127 … 2.8s  The maṇḍala of bodhicitta,
+    ^10-128 … 1.4s  Thus it is stated.
+    ^10-129 … 8.3s  Regarding the term "assembly" (tsok), it refers to t
+    ^10-130 … 3.4s  Regarding the phrase "and the methods," in dependenc
+[440/650] ^10-131,^10-132,^10-133,^10-134,^10-135,^10-136,^10-137,^10-138,^10-139,^10-140  (10 blk, 1066 src, 3310 payload) … 18.5s  Others say that the fire-hearth (*kuṇḍa*) is infinit
+[441/650] ^10-141,^10-142,^10-143,^10-144,^10-145,^10-146,^10-147,^10-148,^10-149  (9 blk, 1045 src, 3456 payload) … 13.0s  That reality (*tattva*) is of six types: the reality
+[442/650] ^10-150,^10-151,^10-152,^10-153,^10-154,^10-155,^10-156,^10-157,^10-158,^10-159  (10 blk, 1102 src, 3359 payload) … 11.9s  Because the Tathāgatas do not behold [the practition
+[443/650] ^10-160,^10-161,^10-162,^10-163,^10-164,^10-165,^10-166,^10-167,^10-168,^10-169  (10 blk, 890 src, 3014 payload) … 21.5s  “Toward those who are not suitable vessels” refers t
+[444/650] ^10-170,^10-171,^10-172,^10-173,^10-174,^10-175,^10-176,^10-177,^10-178,^10-179  (10 blk, 617 src, 2717 payload) … 19.6s  Regarding the syllable *Āḥ*: it means the seed-sylla
+[445/650] ^10-180,^10-181,^10-182,^10-183,^10-184,^10-185,^10-186,^10-187,^10-188,^10-189  (10 blk, 777 src, 2791 payload) … 32.0s  "By means of clear words" refers to the speech that 
+[446/650] ^10-190,^10-191,^10-192,^10-193,^10-194,^10-195,^10-196,^10-197,^10-198  (9 blk, 1121 src, 3465 payload) … 9.0s  Regarding the passage beginning with “the condensed 
+[447/650] ^10-199,^10-200,^10-201,^10-202,^10-203,^10-204,^10-205,^10-206  (8 blk, 925 src, 2942 payload) … 18.9s  Regarding the phrase “after recollection,” and so fo
+[448/650] ^10-207,^10-208,^10-209,^10-210,^10-211,^10-212  (6 blk, 1190 src, 3451 payload) … 11.1s  “By way of its own essence” means that one should me
+[449/650] ^10-213,^10-214,^10-215,^10-216,^10-217,^10-218,^10-219,^10-220,^10-221,^10-222  (10 blk, 1082 src, 3980 payload) … 34.4s  “Having drawn forth” means having emerged from withi
+[450/650] ^10-223,^10-224,^10-225,^10-226,^10-227,^10-228,^10-229,^10-230,^10-231  (9 blk, 1094 src, 3602 payload) … 24.8s  Regarding the phrase “this very rite of generation b
+[451/650] ^10-232,^10-233,^10-234,^10-235,^10-236,^10-237,^10-238,^10-239,^10-240,^10-241  (10 blk, 910 src, 3226 payload) … 30.2s  Regarding the phrase “by means of their union”: this
+[452/650] ^10-242,^10-243,^10-244,^10-245,^10-246,^10-247,^10-248,^10-249,^10-250,^10-251  (10 blk, 779 src, 3028 payload) … 8.6s  “Vajra” is the primordial wisdom of the *dharmadhātu
+[453/650] ^10-252,^10-253,^10-254,^10-255,^10-256,^10-257,^10-258,^10-259,^10-260,^10-261  (10 blk, 815 src, 2861 payload) … 19.2s  "One should meditate, and especially..." means that 
+[454/650] ^10-262,^10-263,^10-264,^10-265,^10-266,^10-267,^10-268,^10-269,^10-270,^10-271  (10 blk, 1086 src, 3174 payload) … 29.8s  Regarding the phrase “the *samādhisattva*,” this ref
+[455/650] ^10-272,^10-273,^10-274,^10-275,^10-276,^10-277,^10-278,^10-279,^10-280,^10-281  (10 blk, 1044 src, 3884 payload) … 13.5s  Regarding the phrase “of the deity to be accomplishe
+[456/650] ^10-282,^10-283,^10-284,^10-285,^10-286,^10-287,^10-288,^10-289,^10-290,^10-291  (10 blk, 1013 src, 3625 payload) … 18.9s  The application of the *vajrāṅkuśa* (vajra hook) and
+[457/650] ^10-292,^10-293,^10-294,^10-295,^10-296,^10-297,^10-298,^10-299,^10-300,^10-301  (10 blk, 868 src, 3223 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+15.6s  That text teaches the method of differentiation.
+[458/650] ^10-302,^10-303,^10-304,^10-305,^10-306,^10-307,^10-308,^10-309,^10-310,^10-311  (10 blk, 991 src, 3238 payload) … 9.0s  Furthermore, the Gurus have stated that this is a br
+[459/650] ^10-312,^10-313,^10-314,^10-315,^10-316,^10-317,^10-318,^10-319,^10-320,^10-321  (10 blk, 857 src, 2949 payload) … 15.0s  By the words "In that way," and so forth, it is show
+[460/650] ^10-322,^10-323,^10-324,^10-325,^10-326,^10-327,^10-328,^10-329,^10-330,^10-331  (10 blk, 911 src, 3115 payload) … 9.7s  The phrase “according to the literal meaning” is ind
+[461/650] ^10-332,^10-333,^10-334,^10-335,^10-336,^10-337,^10-338,^10-339,^10-340  (9 blk, 1070 src, 3049 payload) … 8.9s  “Definitive determination” (*niyama*) refers to a wo
+[462/650] ^10-341,^10-342,^10-343,^10-344,^10-345,^10-346,^10-347  (7 blk, 1175 src, 3551 payload) … 8.7s  By the words “conventional” and so forth, it is taug
+[463/650] ^10-348,^10-349,^10-350,^10-351,^10-352,^10-353,^10-354,^10-355,^10-356,^10-357  (10 blk, 876 src, 3902 payload) … 15.8s  Having thus expressed the invocation by means of the
+[464/650] ^10-358,^10-359,^10-360,^10-361,^10-362,^10-363,^10-364,^10-365,^10-366,^10-367  (10 blk, 1154 src, 3121 payload) … 18.0s  Regarding the phrase “the last” and so forth: as man
+[465/650] ^10-368,^10-369,^10-370,^10-371,^10-372,^10-373,^10-374,^10-375,^10-376,^10-377  (10 blk, 897 src, 3213 payload) … 20.6s  “Because it is intangible” means that one will attai
+[466/650] ^10-378,^10-379,^10-380,^10-381,^10-382,^10-383,^10-384,^10-385  (8 blk, 560 src, 2514 payload) … 7.2s  Regarding the phrase “explained through intentional 
+[467/650] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8  (8 blk, 1088 src, 3049 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+27.7s  With the words “In that way,” and so forth, the elev
+[468/650] ^11-9,^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16,^11-17  (9 blk, 1094 src, 4023 payload) … 22.8s  In that regard, the method of meditation shall be ex
+[469/650] ^11-18,^11-19,^11-20,^11-21,^11-22,^11-23,^11-24,^11-25,^11-26,^11-27  (10 blk, 968 src, 3528 payload) … 18.1s  This is merely an illustration; it demonstrates the 
+[470/650] ^11-28,^11-29,^11-30,^11-31,^11-32,^11-33,^11-34,^11-35,^11-36,^11-37  (10 blk, 625 src, 2857 payload) … 21.9s  As it is said:
+[471/650] ^11-38,^11-39,^11-40,^11-41,^11-42,^11-43,^11-44,^11-45,^11-46  (9 blk, 940 src, 2920 payload) … 16.9s  “Becoming the support” (*āśrita*) is a synonym for “
+[472/650] ^11-47  (1 blk, 630 src, 2922 payload) … 15.5s  Regarding the phrase “in the center of the vajra of 
+[473/650] ^11-48,^11-49  (2 blk, 1151 src, 4744 payload) … 11.9s  Regarding the phrase “the assembly of Tathāgatas”: w
+[474/650] ^11-50,^11-51,^11-52,^11-53,^11-54,^11-55,^11-56,^11-57,^11-58,^11-59  (10 blk, 771 src, 2317 payload) … 12.4s  Regarding the phrase "thoroughly taught by the Great
+[475/650] ^11-60,^11-61,^11-62,^11-63,^11-64,^11-65,^11-66,^11-67,^11-68,^11-69  (10 blk, 744 src, 2865 payload) … 15.3s  That which is to be consumed consists of the nectars
+[476/650] ^11-70,^11-71,^11-72,^11-73,^11-74,^11-75,^11-76,^11-77,^11-78,^11-79  (10 blk, 1126 src, 2959 payload) … 22.6s  ! marker split failed; retrying 10 blocks singly
+    ^11-70 … 4.0s  Here, "utterly pure" refers to the solar mandala, wh
+    ^11-71 … 6.5s  The moon mandala is the nature of the body, for it i
+    ^11-72 … 15.0s  The lotus is the nature of enlightened speech; since
+    ^11-73 … 1.8s  As it is said: "The first one is in the center of th
+    ^11-74 … 3.2s  Regarding the phrase "the moon mandala arising from 
+    ^11-75 … 17.9s  Regarding the phrase "upon the moon mandala" and so 
+    ^11-76 … 1.5s  By the phrase "blessed by that" and so forth, it is 
+    ^11-77 … 2.6s  By the phrase "the cause of that" and so forth, the 
+    ^11-78 … 3.6s  The "diligence of the practitioner" refers to the ce
+    ^11-79 … 3.3s  "Free from gatherings of people" refers to places su
+[477/650] ^11-80,^11-81,^11-82,^11-83,^11-84,^11-85,^11-86,^11-87,^11-88,^11-89  (10 blk, 937 src, 3109 payload) … 15.7s  By the words "flowers" and so forth, the causes of m
+[478/650] ^11-90,^11-91,^11-92,^11-93,^11-94,^11-95,^11-96  (7 blk, 1191 src, 3555 payload) … 26.9s  For those who are well-established in the generation
+[479/650] ^11-97,^11-98,^11-99,^11-100,^11-101,^11-102,^11-103,^11-104,^11-105,^11-106  (10 blk, 1111 src, 3359 payload) … 11.0s  The meditation on the ultimate maṇḍala is taught by 
+[480/650] ^11-107,^11-108,^11-109,^11-110,^11-111,^11-112,^11-113,^11-114,^11-115,^11-116  (10 blk, 959 src, 3244 payload) … 20.9s  Regarding the phrase “that in which they abide”: tha
+[481/650] ^11-117,^11-118,^11-119,^11-120,^11-121,^11-122,^11-123,^11-124,^11-125,^11-126  (10 blk, 930 src, 3209 payload) … 11.8s  By the words “likewise, generate all,” and so forth,
+[482/650] ^11-127,^11-128,^11-129,^11-130,^11-131,^11-132,^11-133,^11-134,^11-135,^11-136  (10 blk, 1045 src, 3531 payload) … 17.2s  Regarding the phrase “having arranged the three satt
+[483/650] ^11-137,^11-138,^11-139,^11-140,^11-141,^11-142,^11-143,^11-144,^11-145  (9 blk, 1090 src, 3503 payload) … 8.7s  By the phrase “In that way,” and so forth, it is tau
+[484/650] ^11-146,^11-147,^11-148,^11-149,^11-150,^11-151,^11-152  (7 blk, 1187 src, 3602 payload) … 35.2s  By the phrase “Great Vajradhara” and so forth, it is
+[485/650] ^11-153,^11-154,^11-155,^11-156,^11-157,^11-158,^11-159,^11-160,^11-161,^11-162  (10 blk, 1079 src, 4061 payload) … 10.8s  ! marker split failed; retrying 10 blocks singly
+    ^11-153 … 1.5s  The term "assembly" (tshogs) refers to the sentient 
+    ^11-154 … 1.2s  That itself is the three worlds, which are the three
+    ^11-155 … 2.8s  Regarding the phrase "one's own form of Mahāmudrā," 
+    ^11-156 … 6.7s  Regarding the phrase "to those that move and those t
+    ^11-157 … 2.0s  By means of the passage beginning with “making space
+    ^11-158 … 2.0s  The stable and the moving were first rendered lumino
+    ^11-159 … 2.2s  Thereafter, one should act in the same way toward on
+    ^11-160 … 4.6s  Thus it is said. The yogin who previously possessed 
+    ^11-161 … 4.2s  By the passage beginning with “luminosity” (*prabhās
+    ^11-162 … 3.0s  The second stage, the entry into luminosity (*prabhā
+[486/650] ^11-163,^11-164,^11-165,^11-166,^11-167,^11-168,^11-169,^11-170,^11-171,^11-172  (10 blk, 983 src, 3835 payload) … 18.5s  The three primordial wisdoms (*jñāna*) are the three
+[487/650] ^11-173,^11-174,^11-175,^11-176,^11-177,^11-178,^11-179,^11-180,^11-181,^11-182  (10 blk, 1030 src, 3134 payload) … 38.1s  By means of the passage beginning with “the meditati
+[488/650] ^11-183,^11-184,^11-185,^11-186,^11-187,^11-188,^11-189,^11-190,^11-191,^11-192  (10 blk, 916 src, 3088 payload) … 7.5s  Then, for the Lord of Yogins,
+[489/650] ^11-193,^11-194,^11-195,^11-196,^11-197,^11-198,^11-199,^11-200,^11-201,^11-202  (10 blk, 1047 src, 3326 payload) … 18.0s  In order to demonstrate that very point, the passage
+[490/650] ^11-203,^11-204,^11-205,^11-206,^11-207,^11-208,^11-209,^11-210,^11-211,^11-212  (10 blk, 1089 src, 3287 payload) … 21.2s  Regarding the phrase “ten rays,” this refers to abid
+[491/650] ^11-213,^11-214,^11-215,^11-216,^11-217,^11-218,^11-219,^11-220,^11-221,^11-222  (10 blk, 1138 src, 3639 payload) … 23.7s  The fruit is characterized by the superknowledges (*
+[492/650] ^11-223,^11-224,^11-225,^11-226,^11-227,^11-228,^11-229,^11-230,^11-231,^11-232  (10 blk, 1083 src, 3610 payload) … 22.6s  Regarding the statement, “One should meditate by mea
+[493/650] ^11-233,^11-234,^11-235,^11-236,^11-237,^11-238,^11-239,^11-240,^11-241,^11-242  (10 blk, 1181 src, 3738 payload) … 13.1s  "All accomplishments" (*sarvasiddhi*) refers to the 
+[494/650] ^11-243,^11-244,^11-245,^11-246,^11-247,^11-248,^11-249,^11-250,^11-251,^11-252  (10 blk, 1140 src, 3566 payload) … 16.6s  “Vajrapāṇi residing in the ear” refers to the insepa
+[495/650] ^11-253,^11-254,^11-255,^11-256,^11-257,^11-258,^11-259,^11-260  (8 blk, 1123 src, 3476 payload) … 15.2s  Because that very [reality] pervades the four emptin
+[496/650] ^11-261,^11-262,^11-263,^11-264,^11-265,^11-266,^11-267,^11-268,^11-269  (9 blk, 883 src, 3659 payload) … 15.3s  “Producing that” refers to the complete perfection o
+[497/650] ^11-270,^11-271,^11-272,^11-273,^11-274,^11-275,^11-276,^11-277  (8 blk, 1121 src, 3444 payload) … 19.9s  By the phrase “as before” and so forth, it is taught
+[498/650] ^11-278,^11-279,^11-280,^11-281,^11-282,^11-283,^11-284,^11-285,^11-286,^11-287  (10 blk, 990 src, 3504 payload) … 9.8s  By the words "In that way" and so forth, it is taugh
+[499/650] ^11-288,^11-289,^11-290,^11-291,^11-292,^11-293,^11-294,^11-295,^11-296,^11-297  (10 blk, 1131 src, 3512 payload) … 13.1s  Regarding the passage beginning with “*oṃ* is the th
+[500/650] ^11-298,^11-299,^11-300,^11-301,^11-302,^11-303,^11-304,^11-305,^11-306,^11-307  (10 blk, 939 src, 3358 payload) … 10.3s  That which is called a "mountain peak" is conducive 
+[501/650] ^11-308,^11-309,^11-310,^11-311,^11-312,^11-313,^11-314,^11-315,^11-316,^11-317  (10 blk, 1078 src, 3434 payload) … 18.0s  “Possessing full breasts, a broad waist, and so fort
+[502/650] ^11-318,^11-319,^11-320,^11-321,^11-322,^11-323  (6 blk, 1154 src, 3662 payload) … 15.7s  Preceded by the placement of the seed-syllables of C
+[503/650] ^11-324,^11-325,^11-326,^11-327,^11-328,^11-329,^11-330,^11-331  (8 blk, 1165 src, 4704 payload) … 11.6s  Regarding the phrase "one’s own form of Mahāmudrā" a
+[504/650] ^11-332,^11-333,^11-334,^11-335,^11-336,^11-337,^11-338,^11-339,^11-340,^11-341  (10 blk, 869 src, 3975 payload) … 10.7s  Regarding the phrase “the meditation of the generati
+[505/650] ^11-342,^11-343,^11-344,^11-345,^11-346,^11-347,^11-348,^11-349,^11-350,^11-351  (10 blk, 888 src, 3157 payload) … 19.6s  This is what is being explained: having stabilized t
+[506/650] ^11-352,^11-353,^11-354,^11-355,^11-356,^11-357,^11-358,^11-359,^11-360,^11-361  (10 blk, 860 src, 3168 payload) … 10.1s  "As long as saṃsāra exists" means until the end of c
+[507/650] ^11-362,^11-363,^11-364,^11-365,^11-366,^11-367,^11-368,^11-369,^11-370  (9 blk, 894 src, 3214 payload) … 21.7s  Since it is the seed of all the *tathāgatas*, the ma
+[508/650] ^12-1,^12-2,^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9,^12-10  (10 blk, 1079 src, 3392 payload) … 14.6s  By the words “In that way” and so forth, the explana
+[509/650] ^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18,^12-19,^12-20  (10 blk, 904 src, 2818 payload) … 12.8s  Regarding the phrase “the ultimate truth,” it is bec
+[510/650] ^12-21,^12-22,^12-23,^12-24,^12-25,^12-26,^12-27,^12-28,^12-29,^12-30  (10 blk, 816 src, 2879 payload) … 10.0s  The phrase “of interpretable meaning” is used becaus
+[511/650] ^12-31,^12-32,^12-33,^12-34,^12-35,^12-36,^12-37,^12-38,^12-39,^12-40  (10 blk, 791 src, 2955 payload) … 12.9s  Because that very [nature] is immovable.
+[512/650] ^12-41,^12-42,^12-43,^12-44,^12-45,^12-46,^12-47,^12-48,^12-49,^12-50  (10 blk, 946 src, 3003 payload) … 13.7s  “By the nature of the mind” refers to the *dharmatā*
+[513/650] ^12-51,^12-52,^12-53,^12-54,^12-55,^12-56,^12-57,^12-58,^12-59  (9 blk, 1008 src, 3175 payload) … 20.4s  “Because it is the domain of those who are irreversi
+[514/650] ^12-60,^12-61,^12-62,^12-63,^12-64,^12-65,^12-66,^12-67,^12-68  (9 blk, 1189 src, 3538 payload) … 18.5s  By means of the phrase “In that way,” and so forth, 
+[515/650] ^12-69,^12-70,^12-71,^12-72,^12-73,^12-74,^12-75,^12-76  (8 blk, 1150 src, 3292 payload) … 20.8s  The syllable *HŪṂ* is the seed-syllable of Akṣobhya.
+[516/650] ^12-77,^12-78,^12-79,^12-80,^12-81,^12-82,^12-83,^12-84,^12-85,^12-86  (10 blk, 1036 src, 3860 payload) … 13.5s  By the passage beginning with “possessing the lotus 
+[517/650] ^12-87,^12-88,^12-89,^12-90,^12-91,^12-92,^12-93,^12-94,^12-95,^12-96  (10 blk, 903 src, 2970 payload) … 31.8s  Regarding the phrase “they offer worship,” it means 
+[518/650] ^12-97,^12-98,^12-99,^12-100,^12-101  (5 blk, 964 src, 3378 payload) … 8.1s  Having thus explained the *siddhis* such as those of
+[519/650] ^12-102,^12-103,^12-104,^12-105,^12-106  (5 blk, 1004 src, 3474 payload) … 15.2s  By means of the phrase “in suchness” and so forth, i
+[520/650] ^12-107,^12-108,^12-109,^12-110,^12-111,^12-112,^12-113,^12-114,^12-115,^12-116  (10 blk, 1086 src, 4100 payload) … 16.4s  By the passage beginning with “the method for accomp
+[521/650] ^12-117,^12-118,^12-119,^12-120,^12-121,^12-122,^12-123,^12-124  (8 blk, 1121 src, 3467 payload) … 13.0s  Because they are of low caste, they will become free
+[522/650] ^12-125,^12-126,^12-127,^12-128,^12-129,^12-130,^12-131,^12-132,^12-133,^12-134  (10 blk, 1175 src, 3558 payload) … 11.2s  Regarding the phrase “their summoning,” this is a su
+[523/650] ^12-135,^12-136,^12-137,^12-138,^12-139,^12-140,^12-141,^12-142,^12-143,^12-144  (10 blk, 994 src, 2895 payload) … 20.8s  ! marker split failed; retrying 10 blocks singly
+    ^12-135 … 7.5s  "The meaning of the mantra to be recited" refers to 
+    ^12-136 … 5.5s  If one contemplates, it is contemplated by the mind.
+    ^12-137 … 2.7s  By means of the passage beginning with “the aspects”
+    ^12-138 … 4.3s  If one does not know the nature of the *kāya*, one w
+    ^12-139 … 6.1s  Regarding the phrase "having made offerings":
+    ^12-140 … 7.1s  "This is asserted to be the great offering."
+    ^12-141 … 1.5s  "Connected with all the Tathāgatas" means that it wa
+    ^12-142 … 2.2s  Regarding the phrase "to be concealed," it refers to
+    ^12-143 … 3.5s  "Supreme" refers to its distinction when compared to
+    ^12-144 … 7.3s  The phrase "having become condensed" refers to the a
+[524/650] ^12-145,^12-146,^12-147,^12-148,^12-149,^12-150,^12-151,^12-152,^12-153,^12-154  (10 blk, 998 src, 2951 payload) … 15.8s  For that very reason, the statement that “it is not 
+[525/650] ^12-155,^12-156,^12-157  (3 blk, 867 src, 3295 payload) … 22.4s  By means of the passage beginning with “elephant,” o
+[526/650] ^12-158,^12-159,^12-160,^12-161,^12-162,^12-163,^12-164,^12-165  (8 blk, 971 src, 3966 payload) … 10.5s  Regarding the phrase “in order to nourish the body” 
+[527/650] ^12-166,^12-167,^12-168,^12-169,^12-170,^12-171  (6 blk, 1161 src, 3120 payload) … 16.5s  By means of the syllable *HŪṂ* and so forth, the yog
+[528/650] ^12-172,^12-173,^12-174,^12-175,^12-176,^12-177,^12-178,^12-179,^12-180  (9 blk, 1102 src, 3380 payload) … 15.5s  By the passage beginning with “The activity of the y
+[529/650] ^12-181,^12-182,^12-183,^12-184,^12-185,^12-186,^12-187,^12-188,^12-189,^12-190  (10 blk, 1103 src, 3637 payload) … 21.0s  The phrase “In that way,” and so forth, demonstrates
+[530/650] ^12-191,^12-192,^12-193,^12-194,^12-195,^12-196  (6 blk, 1165 src, 3503 payload) … 9.4s  Because they are free from the view of a self (*ātma
+[531/650] ^12-197,^12-198,^12-199,^12-200,^12-201,^12-202,^12-203,^12-204  (8 blk, 1109 src, 4674 payload) … 30.5s  By the passage beginning with “of the Gaṅgā,” it is 
+[532/650] ^12-205,^12-206,^12-207,^12-208  (4 blk, 1119 src, 3680 payload) … 11.3s  By the phrase “by these” and so forth, the perfectio
+[533/650] ^12-209,^12-210,^12-211,^12-212  (4 blk, 1029 src, 4372 payload) … 10.3s  In this regard, the summarized meaning is as follows
+[534/650] ^12-213,^12-214,^12-215,^12-216,^12-217,^12-218,^12-219  (7 blk, 980 src, 4484 payload) … 8.7s  Having performed the subtle yoga, the ritual of reci
+[535/650] ^12-220,^12-221,^12-222,^12-223,^12-224,^12-225,^12-226,^12-227,^12-228,^12-229  (10 blk, 1170 src, 3829 payload) … 33.2s  Regarding the phrase “visualizing the sun and so for
+[536/650] ^12-230,^12-231,^12-232,^12-233,^12-234,^12-235,^12-236,^12-237,^12-238  (9 blk, 1106 src, 3476 payload) … 18.1s  Thus, the first of the four yogas—the *ādiyoga*—subs
+[537/650] ^12-239,^12-240,^12-241,^12-242,^12-243,^12-244,^12-245,^12-246,^12-247,^12-248  (10 blk, 1126 src, 3412 payload) … 12.9s  In order to demonstrate that very point, it says, “h
+[538/650] ^12-249,^12-250,^12-251  (3 blk, 1013 src, 3370 payload) … 30.0s  From the passage beginning with “the great accomplis
+[539/650] ^12-252,^12-253,^12-254,^12-255,^12-256,^12-257,^12-258,^12-259,^12-260,^12-261  (10 blk, 1048 src, 4685 payload) … 12.8s  Having thus taught the generation of the body of Mah
+[540/650] ^12-262,^12-263,^12-264,^12-265,^12-266,^12-267,^12-268,^12-269,^12-270,^12-271  (10 blk, 1110 src, 3065 payload) … 17.9s  As it is said:
+[541/650] ^12-272,^12-273,^12-274,^12-275  (4 blk, 1132 src, 3690 payload) … 18.0s  In order to provide an explanation, the twelve verse
+[542/650] ^12-276,^12-277,^12-278,^12-279,^12-280,^12-281,^12-282,^12-283,^12-284,^12-285  (10 blk, 1157 src, 3704 payload) … 15.5s  In that regard, when engaging with objects, the conc
+[543/650] ^12-286,^12-287,^12-288,^12-289,^12-290,^12-291  (6 blk, 1064 src, 3111 payload) … 20.8s  Because if one were to engage with ordinary objects,
+[544/650] ^12-292,^12-293,^12-294,^12-295,^12-296,^12-297,^12-298,^12-299,^12-300,^12-301  (10 blk, 918 src, 4558 payload) … 9.3s  If the mind engages with the apprehending [subject],
+[545/650] ^12-302,^12-303,^12-304,^12-305,^12-306,^12-307,^12-308,^12-309,^12-310,^12-311  (10 blk, 1048 src, 3424 payload) … 15.2s  This is clarified by the passage beginning with, “Fi
+[546/650] ^12-312,^12-313,^12-314,^12-315,^12-316,^12-317,^12-318,^12-319,^12-320,^12-321  (10 blk, 1128 src, 3257 payload) … 19.3s  “Blessing,” and so forth, is the brief presentation.
+[547/650] ^12-322,^12-323,^12-324,^12-325,^12-326,^12-327,^12-328,^12-329,^12-330,^12-331  (10 blk, 1107 src, 3214 payload) … 8.7s  The form of the deity is the form of Vajradhara and 
+[548/650] ^12-332,^12-333,^12-334,^12-335,^12-336,^12-337,^12-338,^12-339  (8 blk, 1156 src, 3548 payload) … 11.6s  Regarding the phrase “of interpretable meaning,” thi
+[549/650] ^12-340,^12-341,^12-342,^12-343,^12-344  (5 blk, 825 src, 3754 payload) … 18.9s  Following that, preceded by the thorough purificatio
+[550/650] ^12-345,^12-346,^12-347,^12-348,^12-349  (5 blk, 1158 src, 3629 payload) … 13.7s  Regarding the passage beginning with "the four times
+[551/650] ^12-350,^12-351,^12-352,^12-353,^12-354,^12-355,^12-356,^12-357,^12-358,^12-359  (10 blk, 1039 src, 3181 payload) … 14.1s  Any *candana* (sandalwood) of the insentient class, 
+[552/650] ^12-360,^12-361,^12-362,^12-363,^12-364,^12-365,^12-366  (7 blk, 1175 src, 3283 payload) … 14.7s  “By the sequence just explained” means by the sequen
+[553/650] ^12-367,^12-368,^12-369,^12-370,^12-371,^12-372,^12-373,^12-374,^12-375  (9 blk, 1141 src, 4713 payload) … 11.8s  Having generated pride by means of these three verse
+[554/650] ^12-376,^12-377,^12-378,^12-379,^12-380,^12-381,^12-382,^12-383,^12-384,^12-385  (10 blk, 823 src, 3557 payload) … 17.7s  By the phrase “do not entertain doubt regarding this
+[555/650] ^12-386,^12-387,^12-388,^12-389  (4 blk, 488 src, 2638 payload) … 8.4s  The collection of the text is called the "collection
+[556/650] ^13-1,^13-2,^13-3,^13-4,^13-5,^13-6,^13-7,^13-8,^13-9,^13-10  (10 blk, 939 src, 3614 payload) … 13.0s  Regarding the phrase, “Training in the two stages,” 
+[557/650] ^13-11,^13-12,^13-13,^13-14,^13-15,^13-16,^13-17,^13-18,^13-19,^13-20  (10 blk, 1048 src, 2929 payload) … 12.6s  "Akṣobhya and the others" refers to the questioners.
+[558/650] ^13-21,^13-22,^13-23,^13-24,^13-25,^13-26,^13-27,^13-28,^13-29,^13-30  (10 blk, 800 src, 2807 payload) … 14.5s  The external refers to the five types of offerings a
+[559/650] ^13-31,^13-32,^13-33,^13-34,^13-35,^13-36,^13-37,^13-38,^13-39,^13-40  (10 blk, 984 src, 3229 payload) … 15.1s  That which is preeminent is the fruition.
+[560/650] ^13-41,^13-42,^13-43,^13-44,^13-45,^13-46,^13-47,^13-48,^13-49,^13-50  (10 blk, 877 src, 3065 payload) … 13.1s  “Aggregates and so forth” refers to the aggregates (
+[561/650] ^13-51,^13-52,^13-53,^13-54,^13-55,^13-56,^13-57,^13-58,^13-59  (9 blk, 1165 src, 3290 payload) … 16.4s  With the words “In that way,” and so forth, the offe
+[562/650] ^13-60,^13-61,^13-62,^13-63,^13-64,^13-65,^13-66,^13-67,^13-68,^13-69  (10 blk, 1150 src, 4043 payload) … 25.7s  That which is called “ultimate truth” (*paramārthasa
+[563/650] ^13-70,^13-71,^13-72  (3 blk, 998 src, 3966 payload) … 11.8s  According to that sequence, the yogi of the Great Va
+[564/650] ^13-73,^13-74  (2 blk, 587 src, 3501 payload) … 12.7s  Likewise, a practitioner of Akṣobhya should visualiz
+[565/650] ^13-75,^13-76  (2 blk, 1001 src, 4672 payload) … 16.2s  Likewise, a practitioner of Amoghasiddhi should visu
+[566/650] ^13-77,^13-78,^13-79,^13-80,^13-81,^13-82,^13-83,^13-84,^13-85  (9 blk, 1156 src, 3029 payload) … 21.8s  Likewise, the practitioner of Amitābha performs ever
+[567/650] ^13-86,^13-87,^13-88,^13-89,^13-90,^13-91,^13-92,^13-93,^13-94,^13-95  (10 blk, 894 src, 2963 payload) … 14.0s  That is called "luminosity," the reality (*tattva*) 
+[568/650] ^13-96,^13-97,^13-98,^13-99,^13-100,^13-101,^13-102,^13-103,^13-104  (9 blk, 1183 src, 3232 payload) … 17.1s  Having explained one aspect with the words “only bir
+[569/650] ^13-105,^13-106,^13-107,^13-108,^13-109,^13-110,^13-111,^13-112,^13-113  (9 blk, 1176 src, 3388 payload) … 14.2s  “Of interpretable meaning” refers to the teaching of
+[570/650] ^13-114,^13-115,^13-116,^13-117,^13-118  (5 blk, 1144 src, 3273 payload) … 30.5s  By this, the stage of manifest enlightenment (*abhis
+[571/650] ^13-119,^13-120,^13-121,^13-122,^13-123  (5 blk, 599 src, 4371 payload) … 17.5s  By the words “Now,” and so forth, it is taught that 
+[572/650] ^13-124,^13-125,^13-126,^13-127,^13-128,^13-129  (6 blk, 1169 src, 3514 payload) … 15.0s  From the words “the great maṇḍala” up to “it should 
+[573/650] ^13-130,^13-131  (2 blk, 1154 src, 3270 payload) … 13.6s  The practitioner of the yoga of glorious Akṣobhya sh
+[574/650] ^13-132,^13-133,^13-134,^13-135,^13-136,^13-137,^13-138,^13-139,^13-140,^13-141  (10 blk, 743 src, 2421 payload) … 10.4s  The Vajrācārya is one who teaches the Dharma.
+[575/650] ^13-142,^13-143,^13-144,^13-145,^13-146,^13-147,^13-148,^13-149,^13-150,^13-151  (10 blk, 773 src, 2653 payload) … 42.2s  Its differentiation is called "division."
+[576/650] ^13-152,^13-153,^13-154,^13-155,^13-156,^13-157,^13-158,^13-159,^13-160,^13-161  (10 blk, 842 src, 3031 payload) … 15.8s  Regarding the phrase “by way of the distinctions of 
+[577/650] ^13-162,^13-163,^13-164,^13-165,^13-166,^13-167,^13-168,^13-169,^13-170  (9 blk, 1186 src, 3157 payload) … 15.4s  “Destroyer” means to kill.
+[578/650] ^13-171,^13-172,^13-173,^13-174,^13-175  (5 blk, 972 src, 4027 payload) … 9.9s  “Completely transformed” means that one should apply
+[579/650] ^13-176,^13-177,^13-178,^13-179,^13-180,^13-181,^13-182,^13-183  (8 blk, 1163 src, 3477 payload) … 15.8s  Thus, having explained the purpose of the wheel of c
+[580/650] ^13-184,^13-185,^13-186,^13-187,^13-188,^13-189,^13-190,^13-191  (8 blk, 1146 src, 4256 payload) … 9.8s  From the passage beginning with “to cause [water] to
+[581/650] ^13-192,^13-193,^13-194,^13-195,^13-196  (5 blk, 1095 src, 4189 payload) … 32.0s  In order to destroy the mechanical devices (*yantra*
+[582/650] ^13-197,^13-198  (2 blk, 960 src, 4142 payload) … 11.2s  From the passage beginning with “in a city” up to “t
+[583/650] ^13-199,^13-200  (2 blk, 1181 src, 4727 payload) … 10.2s  From the words “for the beginner” up to “it is also 
+[584/650] ^13-201,^13-202,^13-203,^13-204,^13-205  (5 blk, 1062 src, 2748 payload) … 18.2s  Following that, one should issue a command to Sumbha
+[585/650] ^13-206,^13-207  (2 blk, 1111 src, 3663 payload) … 12.3s  From the words “In the center of the expanse of spac
+[586/650] ^13-208,^13-209  (2 blk, 955 src, 2496 payload) … 8.2s  From the passage beginning with “the moon maṇḍala” u
+[587/650] ^13-210,^13-211,^13-212,^13-213,^13-214,^13-215,^13-216,^13-217,^13-218  (9 blk, 1190 src, 4846 payload) … 18.7s  In order to demonstrate the specific application of 
+[588/650] ^13-219,^13-220,^13-221,^13-222,^13-223,^13-224,^13-225,^13-226,^13-227,^13-228  (10 blk, 822 src, 2823 payload) … 11.2s  Likewise, by the phrase “one who possesses passion” 
+[589/650] ^13-229,^13-230,^13-231,^13-232,^13-233,^13-234,^13-235  (7 blk, 1169 src, 3319 payload) … 10.4s  These are goddesses who perform activities such as p
+[590/650] ^13-236,^13-237,^13-238,^13-239,^13-240,^13-241,^13-242,^13-243  (8 blk, 1169 src, 4499 payload) … 10.7s  These are also immeasurable due to the divisions of 
+[591/650] ^13-244,^13-245,^13-246,^13-247,^13-248,^13-249,^13-250,^13-251,^13-252  (9 blk, 865 src, 3683 payload) … 6.3s  The meaning is that by meditating on manifest enligh
+[592/650] ^13-253,^13-254,^13-255,^13-256,^13-257,^13-258,^13-259  (7 blk, 1054 src, 3061 payload) … 12.8s  From the passage beginning with “the vajra maṇḍala” 
+[593/650] ^13-260,^13-261,^13-262,^13-263,^13-264,^13-265,^13-266,^13-267,^13-268,^13-269  (10 blk, 1154 src, 3148 payload) … 18.1s  Ultimate truth is luminosity (*prabhāsvara*). “Wisdo
+[594/650] ^13-270,^13-271,^13-272,^13-273,^13-274,^13-275,^13-276,^13-277,^13-278,^13-279  (10 blk, 889 src, 3490 payload) … 13.1s  “By means of the samādhis of Yamāntaka and so forth”
+[595/650] ^13-280,^13-281,^13-282,^13-283,^13-284,^13-285,^13-286,^13-287,^13-288,^13-289  (10 blk, 869 src, 2988 payload) … 18.0s  Summoning those [deities] through the sequence of ma
+[596/650] ^13-290  (1 blk, 82 src, 2112 payload) … 5.7s  This is the extensive explanation of the thirteenth 
+[597/650] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8,^14-9,^14-10  (10 blk, 804 src, 3004 payload) … 13.5s  Now, with the words “Now” (*atha*) and so forth, the
+[598/650] ^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17,^14-18,^14-19,^14-20  (10 blk, 801 src, 2728 payload) … 9.0s  *Pauṣṭika* (enrichment) consists of increasing grain
+[599/650] ^14-21,^14-22,^14-23,^14-24,^14-25,^14-26,^14-27,^14-28,^14-29,^14-30  (10 blk, 869 src, 3062 payload) … 8.4s  The rites of magnetizing (*vaśya*) and summoning (*ā
+[600/650] ^14-31,^14-32,^14-33,^14-34,^14-35,^14-36,^14-37,^14-38,^14-39,^14-40  (10 blk, 864 src, 3310 payload) … 11.5s  For the rite of killing, one should meditate on the 
+[601/650] ^14-41,^14-42,^14-43,^14-44,^14-45,^14-46,^14-47,^14-48,^14-49  (9 blk, 1072 src, 3190 payload) … 22.6s  In the morning, at the time when all have awakened, 
+[602/650] ^14-50,^14-51,^14-52,^14-53,^14-54,^14-55,^14-56,^14-57,^14-58  (9 blk, 1109 src, 2994 payload) … 9.4s  Regarding the phrase “it is blessed by the *bodhicit
+[603/650] ^14-59,^14-60,^14-61,^14-62,^14-63,^14-64,^14-65,^14-66,^14-67,^14-68  (10 blk, 841 src, 3011 payload) … 17.5s  During the night, in two-hour intervals, by holding 
+[604/650] ^14-69,^14-70,^14-71,^14-72,^14-73,^14-74,^14-75,^14-76,^14-77,^14-78  (10 blk, 696 src, 2669 payload) … 6.2s  Regarding the phrase "because these are to be graspe
+[605/650] ^14-79,^14-80,^14-81,^14-82,^14-83,^14-84,^14-85,^14-86,^14-87,^14-88  (10 blk, 902 src, 2842 payload) … 16.0s  In that regard, the letter *A* is the Bhagavān Akṣob
+[606/650] ^14-89,^14-90,^14-91,^14-92,^14-93,^14-94,^14-95,^14-96,^14-97,^14-98  (10 blk, 1173 src, 3173 payload) … 18.4s  The intention consists of joy, attachment, anger, an
+[607/650] ^14-99  (1 blk, 640 src, 3540 payload) … 7.2s  Below that, on a blank birch bark or palm leaf, draw
+[608/650] ^14-100,^14-101,^14-102,^14-103  (4 blk, 1190 src, 4035 payload) … 16.2s  Likewise, on the day of death, one should take the c
+[609/650] ^14-104,^14-105,^14-106,^14-107,^14-108,^14-109,^14-110,^14-111,^14-112,^14-113  (10 blk, 1183 src, 3318 payload) … 19.6s  Regarding the phrase “like the supreme queen”: just 
+[610/650] ^14-114,^14-115,^14-116,^14-117,^14-118,^14-119,^14-120,^14-121,^14-122,^14-123  (10 blk, 827 src, 3430 payload) … 12.9s  The passage beginning with “Then,” and so forth, dem
+[611/650] ^14-124,^14-125,^14-126,^14-127,^14-128,^14-129,^14-130,^14-131,^14-132,^14-133  (10 blk, 1082 src, 3471 payload) … 18.1s  Regarding the application here: first, the practitio
+[612/650] ^14-134,^14-135,^14-136,^14-137,^14-138,^14-139,^14-140,^14-141,^14-142,^14-143  (10 blk, 914 src, 2823 payload) … 7.4s  “Like a servant” means like a subject.
+[613/650] ^14-144,^14-145,^14-146,^14-147,^14-148,^14-149,^14-150,^14-151,^14-152,^14-153  (10 blk, 892 src, 2934 payload) … 8.3s  Because he is inseparable from Yamāntaka, who is ind
+[614/650] ^14-154,^14-155,^14-156,^14-157,^14-158,^14-159,^14-160  (7 blk, 1158 src, 3341 payload) … 12.6s  By the phrase “endowed with the yoga of Vairocana,” 
+[615/650] ^14-161,^14-162,^14-163,^14-164,^14-165,^14-166,^14-167,^14-168  (8 blk, 1066 src, 3235 payload) … 11.9s  *Mahāgaṇajīvitantākara* means “the one who snatches 
+[616/650] ^14-169,^14-170,^14-171,^14-172,^14-173,^14-174,^14-175,^14-176,^14-177  (9 blk, 1068 src, 3158 payload) … 10.5s  Among the Tathāgatas, the Buddha is the one who poss
+[617/650] ^14-178,^14-179,^14-180,^14-181,^14-182,^14-183,^14-184,^14-185,^14-186,^14-187  (10 blk, 1190 src, 3624 payload) … 12.4s  “Opponents” refers to external adversaries and enemi
+[618/650] ^14-188,^14-189,^14-190,^14-191,^14-192,^14-193,^14-194,^14-195,^14-196,^14-197  (10 blk, 1032 src, 3900 payload) … 21.8s  Some say that one should consecrate a copper knife w
+[619/650] ^14-198,^14-199,^14-200,^14-201,^14-202  (5 blk, 993 src, 3005 payload) … 10.0s  “Bestowing all siddhis” means that it brings about t
+[620/650] ^14-203,^14-204,^14-205,^14-206,^14-207,^14-208,^14-209,^14-210,^14-211,^14-212  (10 blk, 930 src, 4342 payload) … 15.9s  Alternatively, a practitioner endowed with the yoga 
+[621/650] ^14-213,^14-214,^14-215,^14-216,^14-217,^14-218,^14-219,^14-220,^14-221,^14-222  (10 blk, 1068 src, 2998 payload) … 8.1s  *Ketreciśadi* refers to poison produced through comp
+[622/650] ^14-223,^14-224,^14-225,^14-226,^14-227,^14-228,^14-229,^14-230,^14-231,^14-232  (10 blk, 652 src, 2685 payload) … 5.9s  Regarding the phrase “the fire of the charnel ground
+[623/650] ^14-233,^14-234,^14-235,^14-236,^14-237,^14-238,^14-239,^14-240,^14-241,^14-242  (10 blk, 874 src, 2914 payload) … 14.1s  Having pacified that, the "stream of rain" refers to
+[624/650] ^14-243,^14-244,^14-245,^14-246,^14-247,^14-248,^14-249,^14-250,^14-251,^14-252  (10 blk, 594 src, 2517 payload) … 11.7s  “Should be inserted into the heart” means it should 
+[625/650] ^14-253,^14-254,^14-255,^14-256,^14-257,^14-258,^14-259,^14-260,^14-261  (9 blk, 863 src, 2742 payload) … 12.7s  Regarding the phrase “the sound of the vajra,” this 
+[626/650] ^14-262,^14-263,^14-264,^14-265,^14-266,^14-267,^14-268,^14-269,^14-270,^14-271  (10 blk, 1179 src, 3352 payload) … 16.5s  With the words "Vajrasattva" and so forth, one shoul
+[627/650] ^14-272,^14-273,^14-274,^14-275,^14-276,^14-277  (6 blk, 907 src, 3126 payload) … 7.6s  By the words "by this" and so forth, it is taught th
+[628/650] ^14-278,^14-279,^14-280,^14-281,^14-282,^14-283,^14-284,^14-285  (8 blk, 1191 src, 3270 payload) … 16.3s  The application is taught by the passage beginning w
+[629/650] ^14-286,^14-287,^14-288,^14-289  (4 blk, 896 src, 3338 payload) … 6.4s  That which is difficult to accomplish here refers to
+[630/650] ^14-290,^14-291,^14-292,^14-293,^14-294,^14-295  (6 blk, 1123 src, 4330 payload) …     ! attempt 1/6 failed (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>); retrying in 2s
+37.0s  Likewise, from the passage beginning with “Vairocana
+[631/650] ^14-296,^14-297,^14-298,^14-299,^14-300,^14-301,^14-302  (7 blk, 1137 src, 4159 payload) … 8.0s  Regarding the section from “with red ochre” up to “i
+[632/650] ^14-303,^14-304,^14-305,^14-306,^14-307,^14-308,^14-309,^14-310,^14-311,^14-312  (10 blk, 824 src, 2833 payload) … 6.4s  It is taught that if one destroys whatever is being 
+[633/650] ^14-313,^14-314,^14-315,^14-316,^14-317,^14-318,^14-319,^14-320,^14-321,^14-322  (10 blk, 1119 src, 3000 payload) … 13.5s  The Blessed One who has conquered all applications,
+[634/650] ^14-323,^14-324,^14-325,^14-326,^14-327,^14-328,^14-329,^14-330,^14-331,^14-332  (10 blk, 873 src, 3013 payload) … 6.2s  Regarding the phrase “the chief of those,” it is bec
+[635/650] ^14-333,^14-334,^14-335,^14-336,^14-337,^14-338,^14-339,^14-340,^14-341,^14-342  (10 blk, 804 src, 3035 payload) … 7.1s  “Together with the name and the interlaced [syllable
+[636/650] ^14-343,^14-344,^14-345,^14-346,^14-347,^14-348,^14-349,^14-350,^14-351,^14-352  (10 blk, 683 src, 2778 payload) … 8.9s  “Terrifying” means causing that [which is to be tame
+[637/650] ^14-353,^14-354,^14-355,^14-356,^14-357,^14-358,^14-359,^14-360,^14-361,^14-362  (10 blk, 1160 src, 3185 payload) … 20.7s  Since she is free from the fears previously describe
+[638/650] ^14-363,^14-364,^14-365,^14-366,^14-367,^14-368,^14-369,^14-370,^14-371,^14-372  (10 blk, 1062 src, 3402 payload) … 21.0s  Regarding the intended meaning: one endowed with the
+[639/650] ^14-373,^14-374,^14-375,^14-376,^14-377,^14-378  (6 blk, 879 src, 2903 payload) … 20.7s  Alternatively, "expelling" means to drive [the oppon
+[640/650] ^14-379,^14-380,^14-381,^14-382,^14-383,^14-384  (6 blk, 1176 src, 3214 payload) … 19.2s  Regarding the section from “The teaching on the appl
+[641/650] ^14-385,^14-386,^14-387,^14-388,^14-389,^14-390,^14-391,^14-392,^14-393,^14-394  (10 blk, 1123 src, 3199 payload) … 30.1s  “Brahmāṇī” and so forth refer to the seven *mātṛkā* 
+[642/650] ^14-395,^14-396,^14-397,^14-398,^14-399,^14-400,^14-401,^14-402,^14-403,^14-404  (10 blk, 970 src, 4285 payload) … 10.6s  Regarding the section from “the skull” up to “the wo
+[643/650] ^14-405,^14-406,^14-407,^14-408,^14-409,^14-410  (6 blk, 701 src, 2753 payload) … 8.9s  With the words “Thus it is said,” and so forth, the 
+[644/650] ^14-411,^14-412  (2 blk, 1051 src, 3452 payload) … 15.1s  From the passage beginning with “radiating light” up
+[645/650] ^14-413,^14-414,^14-415,^14-416  (4 blk, 928 src, 2534 payload) … 11.0s  Thereafter, acting in the essence of the central pri
+[646/650] ^14-417,^14-418,^14-419,^14-420,^14-421,^14-422  (6 blk, 1188 src, 4104 payload) … 25.1s  From the passage beginning with “the union of the va
+[647/650] ^14-423,^14-424,^14-425,^14-426,^14-427,^14-428,^14-429,^14-430,^14-431,^14-432  (10 blk, 841 src, 3154 payload) … 23.1s  Thus it is stated.
+[648/650] ^14-433,^14-434,^14-435,^14-436,^14-437,^14-438,^14-439,^14-440,^14-441,^14-442  (10 blk, 988 src, 3002 payload) … 20.3s  “Speech experienced by oneself” refers to the specif
+[649/650] ^14-443,^14-444,^14-445,^14-446,^14-447,^14-448,^14-449,^14-450,^14-451,^14-452  (10 blk, 1146 src, 3199 payload) … 26.9s  "That is most wonderful" is a praise of the Teacher,
+[650/650] ^14-453,^14-454,^14-455,^14-456,^14-457  (5 blk, 570 src, 3194 payload) … 13.4s  Furthermore, these are illustrative words; it also i
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCE-en.md  (5506/5506 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Bh_3CCE-en.jsonl
+calls  650 planned for 5506 blocks; 5506 blocks translated
+note   31 batch(es) fell back to one-block calls: ^4-26,^4-27,^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34,^4-35; ^4-54,^4-55,^4-56,^4-57,^4-58; ^4-200,^4-201,^4-202,^4-203,^4-204,^4-205,^4-206,^4-207,^4-208,^4-209; ^4-219,^4-220,^4-221,^4-222,^4-223,^4-224,^4-225,^4-226,^4-227,^4-228; ^4-334,^4-335,^4-336,^4-337,^4-338,^4-339,^4-340,^4-341,^4-342 …
+note   235 block(s) where the translation's line count differs from the source's (id: source→output): ^4-37: 3→2, ^4-54: 1→4, ^4-94: 4→5, ^4-96: 3→4, ^4-109: 4→5, ^4-133: 1→2, ^4-158: 1→11, ^4-167: 1→2, ^4-168: 1→7, ^4-170: 1→3 …
+
+===== 2026-12-20T18:39:54 --headings
+source     : 1-SOURCES/Commentaries/Bh_3CCE.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 13.3s  The Intermediate Section of the Explanatory Commenta
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Bh_3CCE-en.md  (12 heading(s) translated this run)

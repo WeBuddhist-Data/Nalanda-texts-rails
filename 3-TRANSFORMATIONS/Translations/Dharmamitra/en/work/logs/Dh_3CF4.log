@@ -1,0 +1,858 @@
+
+===== 2026-12-20T19:05:08 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CF4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3079 total, 0 already in ledger, 3079 to do
+batching   : 666 calls for 3079 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/666] ^I-1,^I-2,^I-3  (3 blk, 1049 src, 2195 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+
+STOPPED at ^I-1: cat-translate failed after 6 attempts: <urlopen error [Errno 54] Connection reset by peer>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF4-en.md  (0/3079 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF4-en.jsonl
+calls  666 planned for 3079 blocks; 0 blocks translated
+note   run stopped early at ^I-1; re-run to resume
+
+===== 2026-12-20T19:18:05 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CF4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 40 total, 0 already in ledger, 40 to do
+batching   : 2 call(s) for 40 heading(s)
+[1/2] 20 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^0: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF4-en.md  (0 heading(s) translated this run)
+
+===== 2026-12-20T22:38:01 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CF4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3079 total, 0 already in ledger, 3079 to do
+batching   : 666 calls for 3079 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/666] ^I-1,^I-2,^I-3  (3 blk, 1049 src, 2195 payload) … 6.1s  In the language of India: *Jātakamālāṭīkā*
+[2/666] ^I-4,^I-5,^I-6,^I-7,^I-8  (5 blk, 1099 src, 4893 payload) … 16.7s  Those who possess glory (*śrī*) are "glorious" (*śrī
+[3/666] ^I-9,^I-10,^I-11,^I-12,^I-13  (5 blk, 1152 src, 4645 payload) … 10.3s  Alternatively, because it is thoroughly embraced, it
+[4/666] ^I-14,^I-15,^I-16,^I-17,^I-18,^I-19,^I-20,^I-21  (8 blk, 1159 src, 4407 payload) … 8.2s  Regarding the phrase “in former lives,” this refers 
+[5/666] ^I-22,^I-23,^I-24  (3 blk, 1046 src, 4013 payload) … 10.5s  Regarding the two verses beginning with “By these wh
+[6/666] ^I-25,^I-26,^I-27,^I-28,^I-29,^I-30  (6 blk, 1001 src, 3208 payload) … 10.1s  Regarding the phrase “the path leading to the Sugata
+[7/666] ^I-31,^I-32,^I-33,^I-34,^I-35,^I-36,^I-37  (7 blk, 1074 src, 3971 payload) … 11.0s  With respect to persons endowed with faith, what is 
+[8/666] ^I-38,^I-39,^I-40,^I-41  (4 blk, 1050 src, 3602 payload) … 7.8s  That which is fit to be heard is "audible."
+[9/666] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1007 src, 4296 payload) … 12.2s  The statement, “The Blessed One is, by his very natu
+[10/666] ^1-5,^1-6,^1-7,^1-8  (4 blk, 938 src, 4400 payload) … 7.7s  The qualities of accomplishment are the qualities ac
+[11/666] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (8 blk, 1137 src, 4206 payload) … 7.4s  Furthermore, one should fully embrace the qualities 
+[12/666] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (8 blk, 1042 src, 2818 payload) … 25.3s  The rites for a male child include: carrying him in 
+[13/666] ^1-25,^1-26,^1-27,^1-28,^1-29,^1-30,^1-31  (7 blk, 1181 src, 3889 payload) … 20.0s  “Arts” (*kalā*) refers to all the various arts: poet
+[14/666] ^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40,^1-41  (10 blk, 647 src, 2609 payload) … 13.6s  The “abode” refers to those who have become suitable
+[15/666] ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51  (10 blk, 858 src, 2544 payload) … 10.7s  ! marker split failed; retrying 10 blocks singly
+    ^1-42 … 4.2s  Gain refers to wealth, gold, and so forth.
+    ^1-43 … 1.4s  Veneration is offering.
+    ^1-44 … 2.0s  "Great" means "many"; if the word "many" is applied 
+    ^1-45 … 2.7s  "Renown" means being celebrated with a good reputati
+    ^1-46 … 3.2s  The term *viśeṣa* means "distinguished" or "exalted"
+    ^1-47 … 1.7s  The mind of that bodhisattva is the *citta*.
+    ^1-48 … 4.7s  Regarding the phrase "familiarization with the Dharm
+    ^1-49 … 5.7s  Although he had become habituated to and cultivated 
+    ^1-50 … 2.3s  They are without manifest delight.
+    ^1-51 … 2.1s  This means that it was completely purified by him in
+[16/666] ^1-52,^1-53,^1-54,^1-55,^1-56,^1-57,^1-58,^1-59,^1-60,^1-61  (10 blk, 685 src, 3240 payload) … 11.7s  They are called “desires” (*kāma*) because they are 
+[17/666] ^1-62,^1-63,^1-64,^1-65,^1-66,^1-67,^1-68,^1-69,^1-70,^1-71  (10 blk, 539 src, 2682 payload) … 4.9s  “Human world” means in the human world.
+[18/666] ^1-72,^1-73,^1-74,^1-75,^1-76,^1-77,^1-78,^1-79,^1-80,^1-81  (10 blk, 612 src, 2411 payload) … 11.5s  “Harmonious in mind” means being without discord.
+[19/666] ^1-82,^1-83,^1-84,^1-85,^1-86,^1-87,^1-88,^1-89,^1-90,^1-91  (10 blk, 578 src, 2476 payload) … 10.4s  “World” (*loka*) refers to the container world (*bhā
+[20/666] ^1-92,^1-93,^1-94,^1-95,^1-96,^1-97,^1-98,^1-99,^1-100,^1-101  (10 blk, 526 src, 2292 payload) … 7.0s  "That" refers to the bodhisattva.
+[21/666] ^1-102,^1-103,^1-104,^1-105,^1-106,^1-107,^1-108,^1-109,^1-110,^1-111  (10 blk, 792 src, 2634 payload) … 13.4s  “Having completely abandoned” means having thoroughl
+[22/666] ^1-112,^1-113,^1-114,^1-115,^1-116,^1-117,^1-118,^1-119,^1-120,^1-121  (10 blk, 728 src, 2932 payload) … 12.4s  By mentioning “loving-kindness” (*maitrī*) and so fo
+[23/666] ^1-122,^1-123,^1-124,^1-125,^1-126,^1-127,^1-128,^1-129,^1-130,^1-131  (10 blk, 448 src, 2230 payload) … 9.4s  “Complete” means that activities have reached their 
+[24/666] ^1-132,^1-133,^1-134,^1-135,^1-136,^1-137,^1-138,^1-139,^1-140,^1-141  (10 blk, 642 src, 2419 payload) … 16.5s  The lower realms (*apāya*) are the hells,
+[25/666] ^1-142,^1-143,^1-144,^1-145,^1-146,^1-147,^1-148,^1-149,^1-150,^1-151  (10 blk, 501 src, 2553 payload) … 12.5s  Because he possesses the character of a student, he 
+[26/666] ^1-152,^1-153,^1-154,^1-155,^1-156,^1-157,^1-158,^1-159,^1-160,^1-161  (10 blk, 577 src, 2317 payload) … 6.0s  The suffering caused by the disease of birth is itse
+[27/666] ^1-162,^1-163,^1-164,^1-165,^1-166,^1-167,^1-168,^1-169,^1-170,^1-171  (10 blk, 489 src, 2466 payload) … 9.6s  If one asks what that is:
+[28/666] ^1-172,^1-173,^1-174,^1-175,^1-176,^1-177,^1-178,^1-179,^1-180,^1-181  (10 blk, 797 src, 2771 payload) … 9.5s  Regarding the term "of another" (*parasya*): it mean
+[29/666] ^1-182,^1-183,^1-184,^1-185,^1-186,^1-187,^1-188,^1-189,^1-190,^1-191  (10 blk, 521 src, 2411 payload) … 10.9s  "That" (*tat*) means "for that reason" (*tasmāt*).
+[30/666] ^1-192,^1-193,^1-194,^1-195,^1-196,^1-197,^1-198,^1-199,^1-200,^1-201  (10 blk, 389 src, 2179 payload) … 4.1s  The disciple is Ajita.
+[31/666] ^1-202,^1-203,^1-204,^1-205,^1-206,^1-207,^1-208,^1-209,^1-210,^1-211  (10 blk, 444 src, 2172 payload) … 9.3s  “*My son*” (*mama putro*) means one’s own son.
+[32/666] ^1-212,^1-213,^1-214,^1-215,^1-216,^1-217,^1-218,^1-219,^1-220,^1-221  (10 blk, 379 src, 2099 payload) … 12.2s  A son is a son.
+[33/666] ^1-222,^1-223,^1-224,^1-225,^1-226,^1-227,^1-228,^1-229,^1-230,^1-231  (10 blk, 513 src, 2294 payload) … 5.3s  "This" is a demonstrative pronoun used for pointing 
+[34/666] ^1-232,^1-233,^1-234,^1-235,^1-236,^1-237,^1-238,^1-239,^1-240,^1-241  (10 blk, 631 src, 2528 payload) … 10.2s  To clear away is to heal.
+[35/666] ^1-242,^1-243,^1-244,^1-245,^1-246,^1-247,^1-248,^1-249,^1-250,^1-251  (10 blk, 442 src, 2195 payload) … 13.1s  “Her food” is to be connected with the tigress.
+[36/666] ^1-252,^1-253,^1-254,^1-255,^1-256,^1-257,^1-258,^1-259,^1-260,^1-261  (10 blk, 651 src, 2401 payload) … 11.7s  “Complete” (*saṃpūrṇa*) means without exception.
+[37/666] ^1-262,^1-263,^1-264,^1-265,^1-266,^1-267,^1-268,^1-269,^1-270,^1-271  (10 blk, 585 src, 2604 payload) … 5.1s  “Destructible” means that its very nature is to peri
+[38/666] ^1-272,^1-273,^1-274,^1-275,^1-276,^1-277,^1-278,^1-279,^1-280,^1-281  (10 blk, 664 src, 2475 payload) … 10.1s  “Attachment to my own happiness” means being clingin
+[39/666] ^1-282,^1-283,^1-284,^1-285,^1-286,^1-287,^1-288,^1-289,^1-290  (9 blk, 758 src, 2573 payload) … 9.0s  The "murderous enemy" refers to an external enemy wh
+[40/666] ^1-291,^1-292  (2 blk, 1169 src, 3519 payload) … 15.3s  Alternatively, the phrase "or else" indicates that i
+[41/666] ^1-293,^1-294,^1-295,^1-296,^1-297,^1-298,^1-299  (7 blk, 1169 src, 3536 payload) … 20.5s  Joy (*prāmodya*) is delighting in virtuous qualities
+[42/666] ^1-300,^1-301,^1-302  (3 blk, 1058 src, 4612 payload) … 12.1s  Regarding the phrase “to make its result existent”: 
+[43/666] ^1-303,^1-304  (2 blk, 1042 src, 4404 payload) … 16.0s  The summarized meaning of this verse beginning with 
+[44/666] ^1-305,^1-306,^1-307,^1-308,^1-309,^1-310,^1-311  (7 blk, 1083 src, 3349 payload) … 17.8s  Therefore, by the words “I am...” and the verse begi
+[45/666] ^1-312,^1-313,^1-314  (3 blk, 1157 src, 3144 payload) … 14.3s  "To have relinquished" means to have abandoned. That
+[46/666] ^1-315,^1-316,^1-317  (3 blk, 596 src, 2622 payload) … 6.0s  By this verse beginning with “This Protector,” these
+[47/666] ^1-318  (1 blk, 692 src, 3322 payload) … 12.6s  The mention of "disciples" includes human beings, fo
+[48/666] ^1-319  (1 blk, 570 src, 3283 payload) … 11.0s  The phrase “one should develop profound faith” refer
+[49/666] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 934 src, 3671 payload) … 15.8s  "Habituation since immeasurable time" refers to havi
+[50/666] ^2-6,^2-7  (2 blk, 1125 src, 3433 payload) … 19.1s  With what qualities does he provide protection?
+[51/666] ^2-8,^2-9,^2-10,^2-11  (4 blk, 849 src, 3479 payload) … 19.1s  By this verse beginning with “the untamed and the ar
+[52/666] ^2-12  (1 blk, 931 src, 3343 payload) … 15.8s  The substance of the gift is not taken by the King o
+[53/666] ^2-13,^2-14  (2 blk, 908 src, 4577 payload) … 7.5s  ! marker split failed; retrying 2 blocks singly
+    ^2-13 … 7.4s  Regarding the mention of "abundant requisites" (*par
+    ^2-14 … 4.4s  "Pleasant through timely abundance" means that at wh
+[54/666] ^2-15,^2-16,^2-17,^2-18  (4 blk, 1038 src, 4640 payload) … 14.9s  Alternatively, “all requisites” refers to wealth, gr
+[55/666] ^2-19,^2-20,^2-21,^2-22  (4 blk, 907 src, 3839 payload) … 17.2s  "Just as elephants from the forest arrive at the sho
+[56/666] ^2-23,^2-24,^2-25,^2-26,^2-27  (5 blk, 1148 src, 4442 payload) … 19.9s  Regarding the fact that the merit of giving did not 
+[57/666] ^2-28,^2-29,^2-30,^2-31,^2-32,^2-33  (6 blk, 1179 src, 4398 payload) … 10.9s  “Like welcoming” refers to being situated at a dista
+[58/666] ^2-34,^2-35,^2-36  (3 blk, 618 src, 3370 payload) … 8.4s  “Having understood the king’s intention” means that 
+[59/666] ^2-37,^2-38,^2-39,^2-40  (4 blk, 1011 src, 3884 payload) … 14.3s  Alternatively, the meaning of this is: how is it tha
+[60/666] ^2-41,^2-42,^2-43,^2-44,^2-45,^2-46  (6 blk, 1026 src, 3424 payload) … 13.8s  This statement, "He is exceedingly fond of giving," 
+[61/666] ^2-47,^2-48  (2 blk, 1014 src, 3432 payload) … 13.4s  By the very term "wealth that generates great glory,
+[62/666] ^2-49,^2-50,^2-51  (3 blk, 1018 src, 4717 payload) … 12.9s  Even if one possesses eyes, if one lacks the excelle
+[63/666] ^2-52,^2-53,^2-54  (3 blk, 860 src, 3535 payload) … 9.4s  Regarding the three verses beginning with, “Having s
+[64/666] ^2-55,^2-56,^2-57,^2-58,^2-59,^2-60  (6 blk, 1056 src, 4578 payload) … 15.3s  "One whose mind is unsettled by avarice" means that 
+[65/666] ^2-61,^2-62,^2-63,^2-64  (4 blk, 1118 src, 3740 payload) … 13.2s  Regarding the phrase "obstructing great generosity":
+[66/666] ^2-65,^2-66,^2-67  (3 blk, 1135 src, 4790 payload) … 11.0s  To give what is not requested and what is not desire
+[67/666] ^2-68,^2-69,^2-70,^2-71,^2-72,^2-73,^2-74  (7 blk, 1114 src, 4565 payload) … 17.1s  The "many hundreds of sacrifices" refers to the vari
+[68/666] ^2-75,^2-76,^2-77,^2-78,^2-79,^2-80  (6 blk, 1095 src, 3176 payload) … 11.9s  If one desires fame and authoritative speech in this
+[69/666] ^2-81,^2-82,^2-83,^2-84  (4 blk, 1155 src, 3632 payload) … 13.7s  "Just as one is overjoyed when [something] has been 
+[70/666] ^2-85,^2-86,^2-87,^2-88,^2-89  (5 blk, 1127 src, 4678 payload) … 19.0s  “Ema! Benefiting sentient beings!”
+[71/666] ^2-90,^2-91,^2-92,^2-93,^2-94,^2-95  (6 blk, 1177 src, 4243 payload) … 11.4s  "The retinue of the queen and the people of the pala
+[72/666] ^2-96,^2-97,^2-98  (3 blk, 525 src, 3555 payload) … 6.5s  Śakra approached and asked, “Who is this?” He percei
+[73/666] ^2-99  (1 blk, 1390 src, 3835 payload) … 15.3s  In order to demonstrate the entity that is definitiv
+[74/666] ^2-100,^2-101  (2 blk, 1021 src, 2283 payload) … 24.8s  Regarding the meaning of this verse beginning with “
+[75/666] ^2-102,^2-103,^2-104,^2-105,^2-106  (5 blk, 1168 src, 2886 payload) … 16.2s  "In order that the mind may become thoroughly convin
+[76/666] ^2-107,^2-108,^2-109,^2-110,^2-111  (5 blk, 971 src, 3574 payload) … 22.9s  ! marker split failed; retrying 5 blocks singly
+    ^2-107 … 5.9s  Regarding the passage beginning with these words:
+    ^2-108 … 2.8s  For these two reasons, the application is perfect.
+    ^2-109 … 1.8s  By this, the complete transformation of the result i
+    ^2-110 … 5.4s  “Emao! My mind is not attached to my own happiness.”
+    ^2-111 … 6.1s  This passage, beginning with "With eyes wide like lo
+[77/666] ^2-112,^2-113,^2-114,^2-115,^2-116,^2-117,^2-118  (7 blk, 1173 src, 4074 payload) … 9.0s  "May the accumulation of merit be meaningful"—this i
+[78/666] ^2-119,^2-120,^2-121  (3 blk, 784 src, 3181 payload) … 9.1s  Regarding the verse beginning, “Whatever gift is giv
+[79/666] ^2-122,^2-123,^2-124  (3 blk, 1004 src, 4252 payload) … 9.4s  To demonstrate the results of generosity in this pre
+[80/666] ^2-125,^2-126,^2-127  (3 blk, 995 src, 3571 payload) … 12.1s  Here, the explanation is provided in order to thorou
+[81/666] ^3-1,^3-2  (2 blk, 779 src, 4573 payload) … 13.2s  “Arising from a thoroughly pure mind” means arising 
+[82/666] ^3-3  (1 blk, 723 src, 3937 payload) … 11.0s  If it is argued that the description of him as "Glor
+[83/666] ^3-4,^3-5  (2 blk, 923 src, 4754 payload) … 12.5s  Regarding the phrase, “my own past lives”:
+[84/666] ^3-6,^3-7,^3-8  (3 blk, 1077 src, 4816 payload) … 16.5s  Regarding the phrase “becoming the cause and basis o
+[85/666] ^3-9,^3-10,^3-11,^3-12  (4 blk, 1046 src, 4224 payload) … 20.1s  Regarding the phrase "with a pure mind, desiring to 
+[86/666] ^3-13,^3-14  (2 blk, 698 src, 4397 payload) … 8.4s  That which is called the "greatly prosperous fruit" 
+[87/666] ^3-15,^3-16,^3-17  (3 blk, 1006 src, 4053 payload) … 14.5s  Alternatively, because the internal is peerless, it 
+[88/666] ^3-18,^3-19,^3-20,^3-21  (4 blk, 1055 src, 4774 payload) … 9.4s  “Confidence in speech” (*pratibhāna*) means the capa
+[89/666] ^3-22,^3-23,^3-24,^3-25  (4 blk, 1117 src, 4384 payload) … 14.4s  Regarding the phrase “without distinguishing between
+[90/666] ^3-26,^3-27,^3-28,^3-29  (4 blk, 1114 src, 4725 payload) … 12.6s  If one asks what the characteristics are:
+[91/666] ^3-30,^3-31,^3-32  (3 blk, 849 src, 3987 payload) … 6.6s  “Even a mere portion of warm food was given with rev
+[92/666] ^3-33,^3-34  (2 blk, 1102 src, 4502 payload) … 17.2s  Regarding the phrase "by means of merit" (*puṇyena*)
+[93/666] ^3-35,^3-36,^3-37,^3-38  (4 blk, 991 src, 3436 payload) … 12.7s  By the phrase “perfection of generosity,” the *pāram
+[94/666] ^3-39,^3-40,^3-41  (3 blk, 1042 src, 4381 payload) … 15.9s  By means of the sign of attainment, one meditates on
+[95/666] ^3-42  (1 blk, 471 src, 3551 payload) … 7.2s  Now, the five verses beginning with “Even by virtue 
+[96/666] ^3-43  (1 blk, 756 src, 4323 payload) … 10.7s  To demonstrate the meaning of the phrase "it is not 
+[97/666] ^3-44  (1 blk, 575 src, 3522 payload) … 9.6s  In order to establish that very point, the verse beg
+[98/666] ^3-45  (1 blk, 820 src, 3353 payload) … 12.3s  The phrase “relying on the path of stinginess” means
+[99/666] ^3-46,^3-47,^3-48  (3 blk, 1085 src, 4435 payload) … 19.5s  Regarding the phrase “follows after”: other treasure
+[100/666] ^3-49,^3-50,^3-51  (3 blk, 1084 src, 4104 payload) … 15.7s  With respect to the elimination of suffering and the
+[101/666] ^3-52,^3-53  (2 blk, 1161 src, 4154 payload) … 13.2s  Furthermore, this is accomplished through generosity
+[102/666] ^3-54,^3-55  (2 blk, 488 src, 2847 payload) … 9.9s  “Generosity is the cause of the powerful” means that
+[103/666] ^4-1,^4-2,^4-3  (3 blk, 918 src, 4586 payload) … 14.0s  “Destruction” (*vinaṣṭi*) refers to going to the thr
+[104/666] ^4-4,^4-5,^4-6,^4-7  (4 blk, 947 src, 4050 payload) … 13.5s  “Because it is for the sake of my own happiness, I d
+[105/666] ^4-8,^4-9,^4-10  (3 blk, 970 src, 3804 payload) … 11.3s  All afflictions (*kleśa*) are those to be abandoned 
+[106/666] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17  (7 blk, 1152 src, 4913 payload) … 15.3s  The terms “immovable,” “stable,” and “peaceful” demo
+[107/666] ^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24,^4-25,^4-26,^4-27  (10 blk, 1106 src, 3587 payload) … 14.4s  Regarding the phrase “therein,” it refers to the sta
+[108/666] ^4-28,^4-29,^4-30,^4-31,^4-32,^4-33,^4-34,^4-35,^4-36  (9 blk, 1034 src, 3094 payload) … 15.8s  It is the very cause of desires.
+[109/666] ^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44,^4-45  (9 blk, 1172 src, 3468 payload) … 12.6s  Because it is the opposite of that, the first half-v
+[110/666] ^4-46,^4-47,^4-48,^4-49,^4-50,^4-51,^4-52,^4-53,^4-54,^4-55  (10 blk, 1053 src, 3192 payload) … 14.1s  In this context, "concordant" means being free from 
+[111/666] ^4-56,^4-57,^4-58,^4-59,^4-60,^4-61  (6 blk, 1114 src, 3290 payload) … 16.9s  ! marker split failed; retrying 6 blocks singly
+    ^4-56 … 2.2s  Having thus presented the analogy, in order to demon
+    ^4-57 … 12.1s  To establish that point, the half-verse beginning wi
+    ^4-58 … 2.6s  That which is called "mind" (*citta*) is the intenti
+    ^4-59 … 2.1s  That which is similar to a disease is the mind of ge
+    ^4-60 … 2.5s  It is just like the expression, "Make a sound!"
+    ^4-61 … 9.3s  This [treatise] is composed based on the words previ
+[112/666] ^4-62,^4-63,^4-64,^4-65,^4-66,^4-67,^4-68,^4-69,^4-70,^4-71  (10 blk, 1159 src, 4088 payload) … 13.7s  If it is argued that hiding as a treasure (*terma*) 
+[113/666] ^4-72,^4-73,^4-74,^4-75,^4-76  (5 blk, 1189 src, 3304 payload) … 13.0s  “Even if you have spoken falsely, understand this we
+[114/666] ^4-77,^4-78  (2 blk, 207 src, 3556 payload) … 7.3s  ! marker split failed; retrying 2 blocks singly
+    ^4-77 … 1.8s  Therefore, the term "distinguished" is mentioned.
+    ^4-78 … 2.8s  This describes the display of miraculous powers by t
+[115/666] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6  (6 blk, 1035 src, 3145 payload) … 15.9s  By these terms, such as “ethical discipline” (*śīla*
+[116/666] ^5-7,^5-8,^5-9,^5-10,^5-11  (5 blk, 1154 src, 3680 payload) … 14.9s  Regarding the phrase, “Having attained the desired o
+[117/666] ^5-12,^5-13,^5-14,^5-15,^5-16,^5-17,^5-18  (7 blk, 1082 src, 4344 payload) … 12.9s  Regarding the phrase "attaining the prosperity of on
+[118/666] ^5-19,^5-20,^5-21,^5-22,^5-23  (5 blk, 996 src, 3940 payload) … 12.1s  “Adorned with extraordinary reverence” refers to the
+[119/666] ^5-24,^5-25,^5-26,^5-27,^5-28,^5-29  (6 blk, 1155 src, 3951 payload) … 13.3s  In order to establish that, there is the verse begin
+[120/666] ^5-30,^5-31,^5-32,^5-33,^5-34,^5-35  (6 blk, 1154 src, 3895 payload) … 15.6s  "It is best to practice restraint if one desires pro
+[121/666] ^5-36,^5-37,^5-38,^5-39,^5-40,^5-41,^5-42,^5-43  (8 blk, 1088 src, 3988 payload) … 16.8s  Regarding the question, "Does one accumulate things 
+[122/666] ^5-44,^5-45,^5-46,^5-47,^5-48  (5 blk, 924 src, 3541 payload) … 10.1s  Alternatively, it is crookedness (*vaṅka*). That whi
+[123/666] ^5-49,^5-50,^5-51,^5-52,^5-53,^5-54  (6 blk, 1080 src, 3977 payload) … 12.4s  Who would demonstrate noble conduct by being miserly
+[124/666] ^5-55,^5-56,^5-57,^5-58,^5-59,^5-60,^5-61  (7 blk, 1152 src, 3408 payload) … 14.3s  It is "vast" because each [occupation] possesses man
+[125/666] ^5-62,^5-63,^5-64,^5-65,^5-66,^5-67,^5-68  (7 blk, 1084 src, 3355 payload) … 14.9s  Regarding the phrase "if one is embraced by glory (*
+[126/666] ^5-69,^5-70,^5-71,^5-72,^5-73  (5 blk, 916 src, 3945 payload) … 17.3s  The meaning of the phrase “miserliness and so forth”
+[127/666] ^5-74,^5-75,^5-76,^5-77,^5-78,^5-79  (6 blk, 1140 src, 3542 payload) … 16.0s  Regarding the phrase "where the path is led," this r
+[128/666] ^5-80,^5-81,^5-82  (3 blk, 1035 src, 3540 payload) … 12.3s  By the half-verse beginning with “because it contrad
+[129/666] ^5-83,^5-84,^5-85  (3 blk, 1100 src, 4916 payload) … 17.6s  Desiring to establish that point, he said:
+[130/666] ^5-86,^5-87,^5-88,^5-89,^5-90,^5-91  (6 blk, 1145 src, 4179 payload) … 19.5s  “Because it is universally renowned” means it is uni
+[131/666] ^5-92,^5-93  (2 blk, 385 src, 2973 payload) … 5.0s  “Having made [him] pleased” refers to the five verse
+[132/666] ^6-1,^6-2,^6-3,^6-4,^6-5  (5 blk, 1062 src, 3822 payload) … 11.9s  By the phrase “shrubs, grasses, and lovely trees,” t
+[133/666] ^6-6,^6-7,^6-8,^6-9,^6-10,^6-11  (6 blk, 1175 src, 3914 payload) … 16.1s  With respect to the capacity to bestow discipline, i
+[134/666] ^6-12,^6-13,^6-14,^6-15,^6-16,^6-17,^6-18  (7 blk, 1180 src, 3739 payload) … 14.3s  Regarding the phrase, “Qualities are concordant, and
+[135/666] ^6-19,^6-20,^6-21,^6-22,^6-23,^6-24  (6 blk, 881 src, 4275 payload) … 15.3s  "If there is prosperity, there is the limit of decli
+[136/666] ^6-25,^6-26,^6-27  (3 blk, 623 src, 3122 payload) … 5.8s  By the phrase "adorned with ethical discipline" (*śī
+[137/666] ^6-28,^6-29  (2 blk, 783 src, 3797 payload) … 11.7s  Regarding that, the verse beginning with “The splend
+[138/666] ^6-30,^6-31,^6-32  (3 blk, 1086 src, 4715 payload) … 24.4s  Regarding the phrase “followed by non-merit” (*apuṇy
+[139/666] ^6-33,^6-34,^6-35,^6-36,^6-37  (5 blk, 674 src, 3443 payload) … 9.6s  “Turning back” means turning away from the path of n
+[140/666] ^6-38,^6-39,^6-40  (3 blk, 1133 src, 3821 payload) … 16.3s  If one asks, “Why are the means of attraction (*saṃg
+[141/666] ^6-41,^6-42,^6-43,^6-44,^6-45,^6-46,^6-47,^6-48  (8 blk, 1100 src, 3675 payload) … 17.9s  Alternatively, "powerless and weak" (*anīśvara-durba
+[142/666] ^6-49,^6-50,^6-51,^6-52  (4 blk, 1082 src, 3828 payload) … 16.5s  In order to show the causes for that, there are the 
+[143/666] ^6-53,^6-54,^6-55  (3 blk, 997 src, 4487 payload) … 12.6s  “Separated from companions, I am alone.”
+[144/666] ^6-56,^6-57,^6-58,^6-59,^6-60,^6-61  (6 blk, 1177 src, 5000 payload) … 14.9s  Regarding the phrase “having gone as fast as possibl
+[145/666] ^6-62,^6-63,^6-64,^6-65,^6-66  (5 blk, 1140 src, 3331 payload) … 15.8s  This means: "By means of generosity."
+[146/666] ^6-67  (1 blk, 327 src, 2704 payload) … 6.8s  That which is exquisitely beautiful is the moon; it 
+[147/666] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8  (8 blk, 1181 src, 4620 payload) … 11.8s  Regarding the phrase, “even for those dwelling in th
+[148/666] ^7-9,^7-10,^7-11,^7-12,^7-13,^7-14,^7-15,^7-16  (8 blk, 1171 src, 3204 payload) … 14.3s  By the passage beginning with “relatives, friends, a
+[149/666] ^7-17,^7-18,^7-19,^7-20,^7-21,^7-22,^7-23,^7-24  (8 blk, 1183 src, 3861 payload) … 12.3s  “Contrary to tranquility” (*upaśama-viruddha*) refer
+[150/666] ^7-25,^7-26,^7-27,^7-28,^7-29,^7-30  (6 blk, 1088 src, 4177 payload) … 10.8s  By the phrase “even the delightful honors of the wor
+[151/666] ^7-31,^7-32,^7-33,^7-34,^7-35,^7-36,^7-37  (7 blk, 1113 src, 3919 payload) … 15.0s  Alternatively, it is the destruction of the happines
+[152/666] ^7-38,^7-39,^7-40,^7-41,^7-42,^7-43  (6 blk, 823 src, 3070 payload) … 11.8s  The phrase “there is pure water fit to drink” indica
+[153/666] ^7-44,^7-45,^7-46,^7-47,^7-48  (5 blk, 1076 src, 3606 payload) … 18.3s  Regarding the phrase "having fixed the resolve upon 
+[154/666] ^7-49,^7-50,^7-51,^7-52,^7-53,^7-54,^7-55  (7 blk, 1105 src, 3745 payload) … 13.8s  Regarding the phrase “the mind has entered meditativ
+[155/666] ^7-56,^7-57,^7-58,^7-59,^7-60,^7-61  (6 blk, 1104 src, 3659 payload) … 10.6s  The summarized meaning of this verse is that even th
+[156/666] ^7-62,^7-63,^7-64,^7-65,^7-66,^7-67,^7-68  (7 blk, 1114 src, 3135 payload) … 10.3s  “Having gladdened [them] with words that are charmin
+[157/666] ^7-69,^7-70,^7-71,^7-72,^7-73,^7-74,^7-75,^7-76  (8 blk, 1170 src, 4131 payload) … 15.1s  In order to demonstrate the reason for the inquiry, 
+[158/666] ^7-77,^7-78,^7-79,^7-80,^7-81,^7-82,^7-83,^7-84,^7-85  (9 blk, 1173 src, 3701 payload) … 11.1s  Regarding the phrase “the difficulty of attaining fr
+[159/666] ^7-86,^7-87,^7-88,^7-89,^7-90,^7-91,^7-92,^7-93  (8 blk, 1034 src, 3865 payload) … 11.2s  This verse, titled “The Pride of the Wise,” establis
+[160/666] ^7-94,^7-95,^7-96,^7-97,^7-98  (5 blk, 841 src, 3321 payload) … 12.0s  “With a beneficial intention” means acting in whatev
+[161/666] ^7-99,^7-100,^7-101  (3 blk, 829 src, 3203 payload) … 11.2s  ! marker split failed; retrying 3 blocks singly
+    ^7-99 … 8.9s  "Why is it that you do not wish to be seen?"
+    ^7-100 … 3.0s  In order to show the reason why these two are not de
+    ^7-101 … 2.2s  "Having become thoroughly serene and peaceful" is a 
+[162/666] ^7-102  (1 blk, 431 src, 3655 payload) … 6.1s  Regarding the phrase, "The teaching of that very rea
+[163/666] ^8-1,^8-2  (2 blk, 608 src, 3680 payload) … 11.5s  Regarding the phrase, “Possessing compassion through
+[164/666] ^8-3,^8-4,^8-5,^8-6,^8-7  (5 blk, 1170 src, 4102 payload) … 14.7s  Generosity,
+[165/666] ^8-8,^8-9,^8-10,^8-11,^8-12,^8-13,^8-14,^8-15,^8-16  (9 blk, 1035 src, 3381 payload) … 9.3s  The verse beginning with “The Lord of Men” is cited.
+[166/666] ^8-17,^8-18,^8-19,^8-20,^8-21  (5 blk, 1117 src, 3490 payload) … 17.6s  Through these four blessings—truth, relinquishment, 
+[167/666] ^8-22,^8-23,^8-24,^8-25,^8-26,^8-27,^8-28,^8-29,^8-30  (9 blk, 1181 src, 4353 payload) … 14.6s  Regarding the phrase “possessing supreme excellence,
+[168/666] ^8-31,^8-32,^8-33,^8-34,^8-35,^8-36,^8-37,^8-38,^8-39  (9 blk, 1111 src, 3253 payload) … 23.5s  What is called a “hermitage” (*aranyaka*) in this co
+[169/666] ^8-40,^8-41,^8-42,^8-43,^8-44,^8-45,^8-46  (7 blk, 1192 src, 3969 payload) … 17.6s  One who does not wish to hear [the teaching],
+[170/666] ^8-47,^8-48,^8-49,^8-50,^8-51,^8-52,^8-53,^8-54  (8 blk, 1123 src, 4043 payload) … 21.1s  Regarding the phrase “even though it is marvelous (*
+[171/666] ^8-55,^8-56,^8-57,^8-58,^8-59,^8-60,^8-61,^8-62  (8 blk, 928 src, 3203 payload) … 12.1s  Regarding the phrase “like a tiger or leopard having
+[172/666] ^8-63,^8-64,^8-65,^8-66,^8-67  (5 blk, 1139 src, 3324 payload) … 14.4s  Regarding the phrase “flat-nosed and unattractive”: 
+[173/666] ^8-68,^8-69,^8-70,^8-71,^8-72,^8-73,^8-74,^8-75,^8-76  (9 blk, 1118 src, 4358 payload) … 17.2s  Regarding the phrase “those who eat such food,” for 
+[174/666] ^8-77,^8-78,^8-79,^8-80,^8-81,^8-82,^8-83,^8-84  (8 blk, 1066 src, 3159 payload) … 18.8s  “Having one’s hopes thwarted, the facial expression 
+[175/666] ^8-85,^8-86,^8-87,^8-88,^8-89  (5 blk, 1076 src, 3283 payload) … 23.2s  Regarding the teaching that [the body] is "constantl
+[176/666] ^8-90,^8-91,^8-92,^8-93,^8-94,^8-95,^8-96,^8-97,^8-98  (9 blk, 1135 src, 4478 payload) … 19.2s  "This flesh of mine, together with its blood"—by the
+[177/666] ^8-99,^8-100,^8-101,^8-102,^8-103  (5 blk, 1077 src, 3186 payload) … 21.0s  Regarding the phrase, “becoming agitated, unable to 
+[178/666] ^8-104,^8-105,^8-106,^8-107  (4 blk, 1103 src, 4236 payload) … 11.6s  Now, with reference to the disregard for the sequenc
+[179/666] ^8-108,^8-109,^8-110,^8-111,^8-112  (5 blk, 1163 src, 4357 payload) … 14.4s  It is said:
+[180/666] ^8-113  (1 blk, 785 src, 2991 payload) … 7.0s  Whatever food consists of fat, grease, and so forth,
+[181/666] ^8-114,^8-115  (2 blk, 899 src, 4591 payload) … 12.1s  If that is so, why did he teach, "Cease giving me yo
+[182/666] ^8-116  (1 blk, 1166 src, 4566 payload) … 9.1s  If one asks how it is that [the Buddha] does not gra
+[183/666] ^8-117  (1 blk, 1311 src, 2379 payload) … 9.9s  “Seized by avarice” means having been robbed by avar
+[184/666] ^8-118,^8-119,^8-120,^8-121,^8-122  (5 blk, 1124 src, 2386 payload) … 7.6s  Alternatively, poverty itself is the increase of beg
+[185/666] ^8-123,^8-124,^8-125  (3 blk, 811 src, 3706 payload) … 12.0s  “Not knowing” means not having seen or become famili
+[186/666] ^8-126,^8-127  (2 blk, 1065 src, 4495 payload) … 15.8s  "Our purpose is my purpose; it is for our sake." Thi
+[187/666] ^8-128  (1 blk, 1101 src, 4657 payload) … 19.5s  Regarding the teaching on "my concordant companion":
+[188/666] ^8-129,^8-130,^8-131,^8-132  (4 blk, 1109 src, 2371 payload) … 18.1s  What need is there to mention how it would be to act
+[189/666] ^8-133  (1 blk, 942 src, 4004 payload) … 8.9s  “Even slightly” means that [this body] is subject to
+[190/666] ^8-134  (1 blk, 781 src, 4029 payload) … 13.0s  By the mention of "holding out the hollowed palms," 
+[191/666] ^8-135  (1 blk, 632 src, 3730 payload) … 5.7s  Alternatively, it refers to the specific nature of t
+[192/666] ^8-136  (1 blk, 1253 src, 3835 payload) … 22.4s  That which is blue and azure like the petal of an *u
+[193/666] ^8-137,^8-138  (2 blk, 834 src, 2096 payload) … 11.0s  Regarding the phrase "investigating whether it is tr
+[194/666] ^8-139  (1 blk, 946 src, 4222 payload) … 11.2s  The summarized meaning of this verse beginning with 
+[195/666] ^8-140  (1 blk, 1039 src, 4486 payload) … 14.8s  The summarized meaning of this verse, titled “Diffic
+[196/666] ^8-141,^8-142  (2 blk, 931 src, 2193 payload) … 9.0s  Regarding the verse beginning with, “For the mere sa
+[197/666] ^8-143  (1 blk, 1124 src, 4521 payload) … 10.4s  The latter half-verse beginning with "Old age and il
+[198/666] ^8-144  (1 blk, 374 src, 1442 payload) … 6.8s  From the Nectar of the Dharma of Complete Liberation
+[199/666] ^8-145  (1 blk, 872 src, 2983 payload) … 10.4s  With respect to the bestowal of universal knowledge,
+[200/666] ^8-146,^8-147  (2 blk, 1077 src, 4554 payload) … 16.1s  This verse, beginning with *srayam krama*, is presen
+[201/666] ^8-148,^8-149,^8-150  (3 blk, 827 src, 2275 payload) … 11.6s  Wherever a bodhisattva is habituated to virtuous qua
+[202/666] ^9-1  (1 blk, 1034 src, 4407 payload) … 14.1s  Regarding the phrase "one whose senses are subdued a
+[203/666] ^9-2,^9-3  (2 blk, 892 src, 4719 payload) … 14.1s  Regarding the so-called "Three Vedas":
+[204/666] ^9-4,^9-5  (2 blk, 977 src, 4639 payload) … 10.0s  By the phrase, “attaining the glory of victory throu
+[205/666] ^9-6  (1 blk, 852 src, 4302 payload) … 11.4s  Regarding the verse beginning with “Austerities, cas
+[206/666] ^9-7  (1 blk, 2264 src, 5499 payload) … long block, 2 parts … 27.6s  The summarized meaning of this verse, “Though young,
+[207/666] ^9-8,^9-9,^9-10  (3 blk, 1006 src, 2268 payload) … 10.9s  It is taught that his renown spread upward.
+[208/666] ^9-11,^9-12,^9-13,^9-14,^9-15,^9-16  (6 blk, 1173 src, 4775 payload) … 19.3s  By the mention of "resembling a snow mountain," the 
+[209/666] ^9-17,^9-18,^9-19  (3 blk, 939 src, 3231 payload) … 15.1s  Regarding the phrase "instigated by great desire" (*
+[210/666] ^9-20,^9-21,^9-22,^9-23  (4 blk, 995 src, 4675 payload) … 17.1s  That which is thoroughly agitated, angry, and franti
+[211/666] ^9-24,^9-25,^9-26,^9-27,^9-28  (5 blk, 1135 src, 3744 payload) … 25.3s  Regarding the phrase “by the power of necessity,” it
+[212/666] ^9-29,^9-30,^9-31,^9-32  (4 blk, 1054 src, 4290 payload) … 19.7s  That which consists in apprehending what is not a fa
+[213/666] ^9-33,^9-34,^9-35  (3 blk, 1113 src, 4810 payload) … 11.2s  Regarding the presentation of the reasons for exile 
+[214/666] ^9-36,^9-37,^9-38,^9-39,^9-40  (5 blk, 979 src, 4687 payload) … 14.9s  Regarding the phrase “unable to bear the decline of 
+[215/666] ^9-41,^9-42,^9-43,^9-44  (4 blk, 1185 src, 4343 payload) … 15.4s  "One who has attained renown is worthy of the lion t
+[216/666] ^9-45,^9-46,^9-47,^9-48  (4 blk, 1174 src, 4866 payload) … 15.2s  That which is unpleasant and lacks clarity of speech
+[217/666] ^9-49,^9-50,^9-51,^9-52,^9-53  (5 blk, 1017 src, 4330 payload) … 14.1s  Because the Bodhisattva possesses an abundance of co
+[218/666] ^9-54,^9-55,^9-56,^9-57,^9-58,^9-59  (6 blk, 1055 src, 3845 payload) … 11.9s  Regarding the statement, “In order to demonstrate th
+[219/666] ^9-60,^9-61  (2 blk, 548 src, 2830 payload) … 6.9s  This refers to the practice of the Dharma; that itse
+[220/666] ^9-62,^9-63,^9-64  (3 blk, 1139 src, 4081 payload) … 14.7s  Regarding the summary meaning of the phrase “the for
+[221/666] ^9-65,^9-66,^9-67  (3 blk, 822 src, 3201 payload) … 9.7s  “Girl” and “youth” refer to the two youths.
+[222/666] ^9-68,^9-69,^9-70,^9-71  (4 blk, 1079 src, 4439 payload) … 15.0s  The Bodhisattva is like a shady tree. This is becaus
+[223/666] ^9-72,^9-73,^9-74,^9-75,^9-76  (5 blk, 852 src, 4016 payload) … 8.8s  By mentioning "trees with sweet fruit and stainless 
+[224/666] ^9-77,^9-78,^9-79,^9-80  (4 blk, 1125 src, 3332 payload) … 16.4s  That which is a fine, delightful grove in the vicini
+[225/666] ^9-81,^9-82,^9-83  (3 blk, 1169 src, 4340 payload) … 11.0s  “Forest” refers to the forest of asceticism (*tapova
+[226/666] ^9-84,^9-85,^9-86  (3 blk, 1032 src, 3912 payload) … 12.7s  Regarding the phrase “like watching the spectacle of
+[227/666] ^9-87,^9-88,^9-89  (3 blk, 1069 src, 3679 payload) … 14.6s  Regarding the pollen of the filaments—that yellow wh
+[228/666] ^9-90,^9-91,^9-92,^9-93  (4 blk, 1121 src, 4013 payload) … 15.2s  The term *du-ma* (many) is a plural term. Their “pro
+[229/666] ^9-94,^9-95  (2 blk, 821 src, 4360 payload) … 10.6s  “Other than” (*anyatra*) means “other than you.”
+[230/666] ^9-96,^9-97,^9-98  (3 blk, 1143 src, 4536 payload) … 13.6s  Regarding the phrase “giving without hesitation,” it
+[231/666] ^9-99,^9-100  (2 blk, 567 src, 3566 payload) … 7.0s  ! marker split failed; retrying 2 blocks singly
+    ^9-99 … 7.3s  The response to what was said by the one who spoke, 
+    ^9-100 … 2.8s  “Adorned with ornaments and wearing garlands” refers
+[232/666] ^9-101,^9-102,^9-103,^9-104  (4 blk, 1006 src, 4439 payload) … 12.2s  This statement demonstrates the benefit provided to 
+[233/666] ^9-105,^9-106,^9-107,^9-108  (4 blk, 1100 src, 3131 payload) … 14.5s  If one possesses the three types of qualities descri
+[234/666] ^9-109,^9-110,^9-111,^9-112,^9-113  (5 blk, 925 src, 3865 payload) … 11.8s  “I am being led away to serve as a maidservant to a 
+[235/666] ^9-114,^9-115,^9-116,^9-117  (4 blk, 1177 src, 3686 payload) … 13.5s  Regarding the teaching that he is a *brāhmaṇa*:
+[236/666] ^9-118,^9-119,^9-120,^9-121,^9-122  (5 blk, 1028 src, 4409 payload) … 14.7s  “Walking on foot without even shoes,”
+[237/666] ^9-123,^9-124,^9-125,^9-126  (4 blk, 1154 src, 3361 payload) … 16.8s  Regarding the phrase, “How is it that one desires to
+[238/666] ^9-127,^9-128,^9-129,^9-130,^9-131  (5 blk, 999 src, 4390 payload) … 13.2s  “Alas! I am killed!”—this refers to the meaning of d
+[239/666] ^9-132,^9-133,^9-134,^9-135  (4 blk, 943 src, 3662 payload) … 12.1s  Regarding that, if one is completely tormented by gr
+[240/666] ^9-136,^9-137,^9-138,^9-139  (4 blk, 1192 src, 4361 payload) … 12.7s  If one asks what the benefits of such a faithful min
+[241/666] ^9-140,^9-141,^9-142,^9-143,^9-144  (5 blk, 998 src, 4150 payload) … 13.7s  Those who have not trained themselves
+[242/666] ^9-145,^9-146,^9-147,^9-148,^9-149,^9-150  (6 blk, 1158 src, 4673 payload) … 17.1s  Regarding the phrase, “Thus, one gives without attac
+[243/666] ^9-151,^9-152  (2 blk, 955 src, 3569 payload) … 8.1s  "Do not grieve over the loss of your kingdom." Why i
+[244/666] ^9-153,^9-154  (2 blk, 408 src, 4060 payload) … 6.7s  Regarding the phrase “inclined toward that conduct,”
+[245/666] ^10-1,^10-2  (2 blk, 653 src, 3115 payload) … 12.4s  By the phrase “having attained the power of one’s ow
+[246/666] ^10-3  (1 blk, 636 src, 3789 payload) … 9.8s  Alternatively, all things will be beneficial. Why is
+[247/666] ^10-4  (1 blk, 1141 src, 4723 payload) … 16.1s  To demonstrate both of these—the practice of the mea
+[248/666] ^10-5  (1 blk, 166 src, 1234 payload) … 4.5s  Regarding the statement, "Due to the power of neglig
+[249/666] ^10-6  (1 blk, 1109 src, 2717 payload) … 14.2s  Regarding the phrase “not practicing the Dharma well
+[250/666] ^10-7,^10-8,^10-9,^10-10,^10-11  (5 blk, 1056 src, 2318 payload) … 9.9s  “Becoming skilled in the teaching of the three spher
+[251/666] ^10-12,^10-13,^10-14,^10-15,^10-16,^10-17,^10-18  (7 blk, 1164 src, 3941 payload) … 15.2s  “Good” (*sādhu*) refers to merit (*puṇya*). Because 
+[252/666] ^10-19,^10-20,^10-21,^10-22,^10-23,^10-24,^10-25,^10-26,^10-27  (9 blk, 826 src, 2787 payload) … 7.9s  Alternatively, being led by others means relying on 
+[253/666] ^10-28  (1 blk, 507 src, 2728 payload) … 7.5s  This is presented in terms of the signs of the conde
+[254/666] ^10-29,^10-30,^10-31  (3 blk, 1154 src, 4572 payload) … 13.2s  Regarding the phrase "by the power of mantras": it i
+[255/666] ^10-32,^10-33,^10-34,^10-35,^10-36,^10-37,^10-38  (7 blk, 1149 src, 3249 payload) … 18.6s  “Not having definitely engaged in virtuous actions”
+[256/666] ^10-39,^10-40,^10-41,^10-42,^10-43,^10-44,^10-45  (7 blk, 1121 src, 3873 payload) … 7.4s  "Therefore, who would listen to their words?"
+[257/666] ^10-46,^10-47,^10-48,^10-49,^10-50,^10-51,^10-52,^10-53,^10-54,^10-55  (10 blk, 1102 src, 3723 payload) … 8.9s  Regarding the statement, “One will come to possess b
+[258/666] ^10-56,^10-57,^10-58,^10-59,^10-60,^10-61  (6 blk, 1007 src, 3308 payload) … 10.9s  Regarding the statement, “Therefore, in order to res
+[259/666] ^10-62,^10-63,^10-64,^10-65,^10-66,^10-67,^10-68,^10-69,^10-70,^10-71  (10 blk, 1171 src, 3269 payload) … 15.4s  Regarding the phrase “listening to the guru’s words 
+[260/666] ^10-72,^10-73,^10-74,^10-75,^10-76,^10-77,^10-78,^10-79  (8 blk, 1048 src, 3334 payload) … 13.4s  In order to demonstrate the cause for that ethical d
+[261/666] ^10-80,^10-81,^10-82,^10-83,^10-84,^10-85,^10-86  (7 blk, 1100 src, 3119 payload) … 16.8s  Regarding the phrase “slaying”: it is for the sake o
+[262/666] ^10-87  (1 blk, 101 src, 2660 payload) … 2.4s  This is the tenth birth story, the Story of the Sacr
+[263/666] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9  (9 blk, 1156 src, 3303 payload) … 14.6s  ! marker split failed; retrying 9 blocks singly
+    ^11-1 … 7.2s  I have understood only this much; for the remainder,
+    ^11-2 … 1.9s  The summary verse:
+    ^11-3 … 2.4s  The tigress, Śibi, and the Lord of Kosala;
+    ^11-4 … 8.4s  Regarding the cause for establishing the sequential 
+    ^11-5 … 1.5s  As for me, I perceive the manner of this sequence to
+    ^11-6 … 3.4s  The tigress, the hare, and Śibi;
+    ^11-7 … 4.9s  Agnidatta and the performer of the sacrifice.
+    ^11-8 … 2.7s  Regarding that, in terms of the gift of material thi
+    ^11-9 … 4.2s  The gift of material things also has two aspects: th
+[264/666] ^11-10,^11-11,^11-12,^11-13,^11-14,^11-15,^11-16  (7 blk, 1102 src, 3926 payload) … 11.0s  In that regard, the internal objects of generosity a
+[265/666] ^11-17,^11-18,^11-19,^11-20,^11-21,^11-22,^11-23,^11-24,^11-25,^11-26  (10 blk, 1085 src, 3269 payload) … 13.3s  ! marker split failed; retrying 10 blocks singly
+    ^11-17 … 2.7s  Second, through the Jātaka of the Hare, there is the
+    ^11-18 … 2.3s  Who?
+    ^11-19 … 2.9s  This body of mine, which has been consumed by fire—
+    ^11-20 … 1.9s  By these words, the gift of the internal body is ind
+    ^11-21 … 2.4s  "I have no wealth greater than my own body." By thes
+    ^11-22 … 1.1s  For others such as ourselves,
+    ^11-23 … 7.9s  If one does not even take a life,
+    ^11-24 … 3.0s  Having heard those words, he entered into the midst 
+    ^11-25 … 3.6s  "This body of mine, now consumed by fire—
+    ^11-26 … 3.7s  Now, through these two birth stories—the one of the 
+[266/666] ^11-27,^11-28,^11-29  (3 blk, 451 src, 3259 payload) … 12.3s  The gift of the body is also of two types: giving by
+[267/666] ^11-30  (1 blk, 1032 src, 3358 payload) … 22.4s  Thus it is said.
+[268/666] ^11-31  (1 blk, 975 src, 4623 payload) … 10.4s  Now, four further *jātaka* stories are presented con
+[269/666] ^11-32,^11-33  (2 blk, 557 src, 4005 payload) … 11.3s  Now, regarding the *Jātaka* of the Lord of Kosala, t
+[270/666] ^11-34  (1 blk, 699 src, 3231 payload) … 13.8s  This is what is meant:
+[271/666] ^11-35,^11-36,^11-37,^11-38,^11-39,^11-40  (6 blk, 1100 src, 4434 payload) … 13.1s  Now, regarding the excellence of the objects of gene
+[272/666] ^11-41,^11-42,^11-43  (3 blk, 989 src, 3074 payload) … 14.2s  Now, this is taught by way of the Jātaka of the merc
+[273/666] ^11-44,^11-45,^11-46  (3 blk, 1088 src, 4729 payload) … 13.6s  By means of all such expressions as these, [the text
+[274/666] ^12-1  (1 blk, 1202 src, 3380 payload) … 13.8s  “Perfection of sovereignty” (*aiśvarya-sampad*) refe
+[275/666] ^12-2,^12-3  (2 blk, 1065 src, 2327 payload) … 15.2s  Now, in order to establish the point that even thoug
+[276/666] ^12-4,^12-5  (2 blk, 1066 src, 2624 payload) … 14.4s  ! marker split failed; retrying 2 blocks singly
+    ^12-4 … 8.7s  Regarding the phrase "those who go," this refers to 
+    ^12-5 … 9.0s  Alternatively, since leading an army itself constitu
+[277/666] ^12-6  (1 blk, 393 src, 3080 payload) … 10.2s  Alternatively, that which possesses peerless, excell
+[278/666] ^12-7  (1 blk, 1998 src, 4137 payload) … long block, 2 parts … 27.4s  Alternatively, a precious gem that resembles a jewel
+[279/666] ^12-8  (1 blk, 1113 src, 2181 payload) … 15.8s  As for the response to the question "What then?", it
+[280/666] ^13-1  (1 blk, 1785 src, 2853 payload) … long block, 2 parts … 25.5s  “By means of shame itself” means that shame itself i
+[281/666] ^13-2,^13-3  (2 blk, 1026 src, 2288 payload) … 10.7s  "The poor have no hope for results."
+[282/666] ^13-4,^13-5  (2 blk, 888 src, 4674 payload) … 10.1s  Regarding the phrase "hunger, thirst, and food," the
+[283/666] ^13-6,^13-7,^13-8,^13-9,^13-10,^13-11,^13-12,^13-13  (8 blk, 1189 src, 4600 payload) … 14.1s  Alternatively, the summarized meaning of this is as 
+[284/666] ^13-14,^13-15,^13-16,^13-17,^13-18,^13-19,^13-20,^13-21,^13-22  (9 blk, 1125 src, 3210 payload) … 13.4s  That which is devoid of exertion is non-exertion. Si
+[285/666] ^13-23,^13-24,^13-25,^13-26,^13-27,^13-28,^13-29,^13-30,^13-31,^13-32  (10 blk, 1074 src, 3211 payload) … 11.6s  In order to establish that very same correct vision,
+[286/666] ^13-33,^13-34,^13-35,^13-36,^13-37,^13-38,^13-39  (7 blk, 1092 src, 3260 payload) … 11.6s  “Adorned with perfect tranquility” is a phrase that 
+[287/666] ^13-40,^13-41,^13-42,^13-43  (4 blk, 588 src, 3451 payload) … 11.3s  The arising of happiness is a noble arising. Therefo
+[288/666] ^14-1,^14-2,^14-3,^14-4  (4 blk, 1186 src, 3697 payload) … 13.0s  Regarding the phrase, “tormented by the inability to
+[289/666] ^14-5,^14-6,^14-7,^14-8,^14-9,^14-10,^14-11,^14-12  (8 blk, 1082 src, 4736 payload) … 13.2s  The term *pratyakṣa* (direct perception/manifest) is
+[290/666] ^14-13,^14-14,^14-15,^14-16,^14-17,^14-18,^14-19  (7 blk, 1039 src, 3456 payload) … 21.3s  With reference to the teaching that “he benefited li
+[291/666] ^14-20,^14-21,^14-22,^14-23,^14-24,^14-25,^14-26,^14-27  (8 blk, 1025 src, 3150 payload) … 16.1s  The phrase "as long as" (*yāvat*) indicates time and
+[292/666] ^14-28,^14-29,^14-30,^14-31,^14-32,^14-33,^14-34,^14-35  (8 blk, 1164 src, 3852 payload) … 19.1s  *Dharma* and *artha* are "dharma and artha." Since i
+[293/666] ^14-36,^14-37,^14-38,^14-39,^14-40,^14-41,^14-42,^14-43,^14-44  (9 blk, 1074 src, 3569 payload) … 13.7s  When the latent dispositions (*anuśaya*) have not be
+[294/666] ^14-45,^14-46,^14-47,^14-48,^14-49,^14-50,^14-51  (7 blk, 1187 src, 4031 payload) … 21.6s  It causes the loss of reputation and, through the fa
+[295/666] ^14-52,^14-53,^14-54,^14-55,^14-56,^14-57  (6 blk, 1139 src, 4387 payload) … 18.8s  Seeing an inauspicious mark is the perception of an 
+[296/666] ^14-58,^14-59,^14-60,^14-61,^14-62,^14-63,^14-64,^14-65,^14-66  (9 blk, 1050 src, 4160 payload) … 16.5s  "Not flaunting" (*anuddhata*) means being unshakable
+[297/666] ^14-67,^14-68,^14-69,^14-70,^14-71,^14-72,^14-73  (7 blk, 1155 src, 3301 payload) … 17.2s  Regarding the phrase “toward that woman,” it refers 
+[298/666] ^14-74,^14-75,^14-76,^14-77,^14-78,^14-79,^14-80,^14-81,^14-82,^14-83  (10 blk, 923 src, 3756 payload) … 11.5s  "If I wish to forget her,"
+[299/666] ^14-84,^14-85,^14-86,^14-87,^14-88,^14-89,^14-90,^14-91,^14-92  (9 blk, 1105 src, 3101 payload) … 13.3s  “Free from sleep” refers to its instability; it indi
+[300/666] ^14-93,^14-94,^14-95,^14-96,^14-97  (5 blk, 968 src, 3327 payload) … 12.1s  Because it is the defining characteristic of the sph
+[301/666] ^14-98,^14-99,^14-100,^14-101,^14-102,^14-103,^14-104,^14-105  (8 blk, 1164 src, 3655 payload) … 15.3s  Regarding the phrase “skilled in signs and marks” (*
+[302/666] ^14-106,^14-107,^14-108,^14-109,^14-110,^14-111,^14-112,^14-113,^14-114  (9 blk, 1002 src, 3011 payload) … 15.6s  Not guarding that which is to be commanded is "not c
+[303/666] ^14-115,^14-116,^14-117,^14-118,^14-119  (5 blk, 1037 src, 3491 payload) … 11.9s  This verse beginning with “In this world...” is a st
+[304/666] ^14-120,^14-121  (2 blk, 1127 src, 3821 payload) … 18.0s  Regarding the statement, "Because of being separated
+[305/666] ^14-122,^14-123,^14-124  (3 blk, 970 src, 3991 payload) … 16.4s  Regarding the response to the verse previously taugh
+[306/666] ^14-125,^14-126,^14-127,^14-128  (4 blk, 1094 src, 4802 payload) … 17.4s  Regarding the response to the three verses beginning
+[307/666] ^14-129,^14-130,^14-131,^14-132,^14-133,^14-134  (6 blk, 1110 src, 4269 payload) … 14.9s  "If one abandons a faultless wife,"
+[308/666] ^14-135,^14-136,^14-137,^14-138,^14-139  (5 blk, 1143 src, 4004 payload) … 21.4s  Regarding the response to the question, "Even if it 
+[309/666] ^14-140,^14-141,^14-142,^14-143,^14-144,^14-145,^14-146  (7 blk, 1173 src, 4796 payload) … 17.3s  Regarding that which is contrary to the Dharma, do n
+[310/666] ^14-147,^14-148,^14-149,^14-150,^14-151,^14-152  (6 blk, 961 src, 3899 payload) … 19.3s  Regarding the verse beginning with “Having rendered 
+[311/666] ^14-153,^14-154,^14-155  (3 blk, 1168 src, 3856 payload) … 12.1s  The conduct of kings depends upon their subjects; th
+[312/666] ^14-156,^14-157,^14-158  (3 blk, 451 src, 3830 payload) … 7.8s  “Great King” (Mahārāja) refers to one who is not ord
+[313/666] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6  (6 blk, 1180 src, 3693 payload) … 13.2s  Regarding the phrase “abiding in the Dharma”: that w
+[314/666] ^15-7,^15-8,^15-9  (3 blk, 903 src, 3891 payload) … 11.1s  Regarding the phrases “whatever extraordinary scienc
+[315/666] ^15-10,^15-11,^15-12,^15-13  (4 blk, 839 src, 4399 payload) … 11.6s  By the phrase “possessing mindfulness and having lit
+[316/666] ^15-14,^15-15,^15-16,^15-17  (4 blk, 1053 src, 3351 payload) … 14.4s  “By the power of old age, my vision has failed,”
+[317/666] ^15-18,^15-19,^15-20,^15-21,^15-22,^15-23  (6 blk, 1114 src, 4070 payload) … 13.9s  Regarding that, "great ill omen" refers to the arisi
+[318/666] ^15-24,^15-25,^15-26  (3 blk, 863 src, 3553 payload) … 11.9s  Regarding the phrase “to demonstrate the qualities o
+[319/666] ^15-27,^15-28,^15-29,^15-30  (4 blk, 1047 src, 4563 payload) … 11.1s  "Despair does not help one escape from misfortune" r
+[320/666] ^15-31,^15-32,^15-33,^15-34,^15-35  (5 blk, 1131 src, 3989 payload) … 16.1s  The color of silver (*rūpyavarṇa*) is the hue of sil
+[321/666] ^15-36,^15-37,^15-38  (3 blk, 822 src, 3591 payload) … 13.1s  “Face downward” means lying prone.
+[322/666] ^15-39,^15-40,^15-41,^15-42  (4 blk, 1171 src, 4422 payload) … 14.4s  That which is called “having gone before” (*abhimukh
+[323/666] ^15-43,^15-44,^15-45  (3 blk, 545 src, 3913 payload) … 8.6s  Alternatively, it is through the power of the merit 
+[324/666] ^16-1,^16-2,^16-3,^16-4  (4 blk, 1138 src, 3940 payload) … 14.2s  Regarding the phrase “possessing ethical discipline,
+[325/666] ^16-5,^16-6,^16-7,^16-8  (4 blk, 845 src, 4025 payload) … 12.8s  Skill in means is by means of wisdom (*prajñā*).
+[326/666] ^16-9,^16-10  (2 blk, 811 src, 3853 payload) … 8.4s  Therefore, the phrase “just as one drinks daily due 
+[327/666] ^16-11,^16-12  (2 blk, 1122 src, 4454 payload) … 11.9s  Regarding the fact that the enemies are powerful and
+[328/666] ^16-13,^16-14  (2 blk, 654 src, 3527 payload) … 9.9s  Regarding the arrival [of the season], although the 
+[329/666] ^17-1,^17-2,^17-3,^17-4,^17-5,^17-6  (6 blk, 1121 src, 4072 payload) … 13.0s  To apply oneself means to cultivate familiarity.
+[330/666] ^17-7,^17-8  (2 blk, 611 src, 3431 payload) … 12.0s  Regarding the phrase “both parents”: it refers to th
+[331/666] ^18-1,^18-2,^18-3,^18-4  (4 blk, 1164 src, 3982 payload) … 17.1s  “Arising of many faults” means for the sake of produ
+[332/666] ^18-5,^18-6,^18-7,^18-8,^18-9,^18-10  (6 blk, 1150 src, 4844 payload) … 15.2s  Because that which is glorious is liquor, it is call
+[333/666] ^18-11,^18-12,^18-13  (3 blk, 1031 src, 4626 payload) … 10.1s  All of these are the causes for the objects of one’s
+[334/666] ^18-14,^18-15  (2 blk, 1095 src, 4048 payload) … 13.8s  “Your body” (*kāya*) refers to your physical appeara
+[335/666] ^18-16,^18-17  (2 blk, 1156 src, 4031 payload) … 7.2s  Regarding the summary of the seven verses concerning
+[336/666] ^18-18  (1 blk, 599 src, 2965 payload) … 5.7s  Regarding the meaning of the verse previously descri
+[337/666] ^18-19,^18-20,^18-21  (3 blk, 1083 src, 3939 payload) … 7.1s  ! marker split failed; retrying 3 blocks singly
+    ^18-19 … 16.8s  "Foolish like cattle, one will even be mocked by ene
+    ^18-20 … 4.6s  By the phrase, "once fire has arisen."
+    ^18-21 … 2.7s  This verse refers to that which gives rise to hatred
+[338/666] ^18-22  (1 blk, 811 src, 2448 payload) … 7.0s  Regarding the six verses beginning with “Suddenly we
+[339/666] ^18-23  (1 blk, 807 src, 4268 payload) … 12.7s  Regarding that, it is said:
+[340/666] ^18-24,^18-25,^18-26  (3 blk, 1128 src, 4460 payload) … 15.6s  The reason for the sequence of these is as follows: 
+[341/666] ^18-27,^18-28,^18-29,^18-30  (4 blk, 928 src, 3930 payload) … 15.8s  Thus, there is a single summary verse for the meanin
+[342/666] ^18-31,^18-32,^18-33,^18-34,^18-35  (5 blk, 1177 src, 4663 payload) … 14.3s  Regarding the statement, “One will become a destitut
+[343/666] ^18-36,^18-37  (2 blk, 1088 src, 4125 payload) … 15.7s  Regarding the phrase, “Even if one is born among hum
+[344/666] ^18-38,^18-39,^18-40,^18-41,^18-42  (5 blk, 902 src, 2779 payload) … 15.5s  "One becomes shameless and one's intelligence become
+[345/666] ^18-43,^18-44,^18-45,^18-46,^18-47,^18-48  (6 blk, 1119 src, 3712 payload) … 11.2s  Regarding the title *Maitreya’s Parents*, its summar
+[346/666] ^19-1,^19-2,^19-3,^19-4  (4 blk, 1087 src, 3359 payload) … 11.5s  Regarding the phrase “that which serves as an antido
+[347/666] ^19-5,^19-6,^19-7,^19-8  (4 blk, 1123 src, 4660 payload) … 11.6s  Likewise, [these are] the characteristics of generos
+[348/666] ^19-9,^19-10,^19-11,^19-12  (4 blk, 1161 src, 4655 payload) … 14.8s  Regarding the phrase “because he had previously cult
+[349/666] ^19-13,^19-14,^19-15,^19-16  (4 blk, 1170 src, 5009 payload) … 22.0s  In another sense, the path of non-attachment toward 
+[350/666] ^19-17,^19-18,^19-19  (3 blk, 1039 src, 4755 payload) … 9.9s  By the term “not haughty,” it is shown that [the tea
+[351/666] ^19-20,^19-21,^19-22,^19-23  (4 blk, 845 src, 4058 payload) … 18.4s  Regarding the phrase “knowing him to have gone forth
+[352/666] ^19-24,^19-25  (2 blk, 957 src, 3742 payload) … 18.4s  “Dependent on others and subsisting on alms,”
+[353/666] ^19-26,^19-27,^19-28,^19-29  (4 blk, 1159 src, 4882 payload) … 13.7s  The very bliss of dwelling in solitude is the taste 
+[354/666] ^19-30,^19-31,^19-32,^19-33  (4 blk, 768 src, 4509 payload) … 15.8s  Because it destroys one's [spiritual] direction.
+[355/666] ^19-34  (1 blk, 881 src, 3971 payload) … 11.9s  Regarding the phrase, “It is improper not to speak f
+[356/666] ^19-35,^19-36,^19-37,^19-38  (4 blk, 1010 src, 4650 payload) … 15.3s  With reference to the causes for engaging in activit
+[357/666] ^19-39,^19-40,^19-41,^19-42  (4 blk, 1191 src, 4427 payload) … 18.4s  Regarding the interpretation of the verse beginning 
+[358/666] ^19-43,^19-44,^19-45,^19-46  (4 blk, 1175 src, 4799 payload) … 19.0s  If those desires were to lead to satisfaction, that 
+[359/666] ^19-47,^19-48  (2 blk, 696 src, 3581 payload) … 6.4s  "The path of the Dharma is utterly peaceful."
+[360/666] ^19-49,^19-50  (2 blk, 1045 src, 4697 payload) … 10.6s  This verse, beginning with “Arrogance and pride,” se
+[361/666] ^19-51,^19-52,^19-53,^19-54  (4 blk, 1057 src, 3581 payload) … 15.2s  The bliss of complete seclusion is the bliss of phys
+[362/666] ^20-1,^20-2,^20-3,^20-4,^20-5,^20-6  (6 blk, 1065 src, 4218 payload) … 20.0s  Regarding the phrase “a ground for derision,” it ref
+[363/666] ^20-7,^20-8,^20-9,^20-10,^20-11,^20-12,^20-13,^20-14  (8 blk, 1102 src, 3478 payload) … 19.8s  Having thus briefly shown the benefits for this life
+[364/666] ^20-15,^20-16,^20-17,^20-18  (4 blk, 939 src, 3039 payload) … 21.3s  How is it that *dhyāna* is taught by way of entering
+[365/666] ^20-19,^20-20,^20-21,^20-22,^20-23,^20-24,^20-25  (7 blk, 1119 src, 4133 payload) … 15.5s  “Pacification (*upaśama*) and complete pacification 
+[366/666] ^20-26,^20-27,^20-28,^20-29,^20-30,^20-31,^20-32,^20-33  (8 blk, 1006 src, 3790 payload) … 8.1s  “Delighting in complete seclusion” refers to coming 
+[367/666] ^20-34,^20-35,^20-36,^20-37  (4 blk, 1098 src, 3819 payload) … 11.7s  Regarding the statement, "It is better to die from t
+[368/666] ^20-38,^20-39,^20-40,^20-41,^20-42  (5 blk, 850 src, 4461 payload) … 9.6s  Regarding the phrase "how it came to be": in the ori
+[369/666] ^20-43,^20-44  (2 blk, 1005 src, 3049 payload) … 12.5s  Here, eleven verses present a special oath (*śapatha
+[370/666] ^20-45,^20-46,^20-47,^20-48  (4 blk, 1077 src, 4887 payload) … 18.6s  ! marker split failed; retrying 4 blocks singly
+    ^20-45 … 13.7s  The second half of the line, "Those who desire to ob
+    ^20-46 … 1.4s  As for the presentation according to those of interm
+    ^20-47 … 2.4s  This is the second half of the verse beginning:
+    ^20-48 … 8.1s  Regarding the phrase:
+[371/666] ^20-49,^20-50,^20-51,^20-52  (4 blk, 1078 src, 3740 payload) … 16.4s  If one asks why I have hidden the lotus root here, i
+[372/666] ^21-1,^21-2,^21-3,^21-4  (4 blk, 1186 src, 4778 payload) … 17.2s  Regarding "learning," "discipline," and "noble linea
+[373/666] ^21-5,^21-6,^21-7  (3 blk, 888 src, 4106 payload) … 10.3s  Whatever service of hospitality is performed for a g
+[374/666] ^21-8,^21-9,^21-10  (3 blk, 1077 src, 4667 payload) … 10.0s  "In the prime of youth and possessing a fine physiqu
+[375/666] ^21-11,^21-12,^21-13  (3 blk, 955 src, 3551 payload) … 12.3s  Therefore, in order to demonstrate that there is no 
+[376/666] ^21-14,^21-15  (2 blk, 1126 src, 4925 payload) … 13.0s  “Unstable and lacking compassion” means that he is u
+[377/666] ^21-16,^21-17,^21-18  (3 blk, 1132 src, 4150 payload) … 21.2s  Regarding the explanation of the term *mnyes gshin* 
+[378/666] ^21-19,^21-20,^21-21,^21-22,^21-23,^21-24  (6 blk, 1123 src, 4161 payload) … 10.0s  There are three reasons for which a woman should be 
+[379/666] ^21-25,^21-26  (2 blk, 1137 src, 3233 payload) … 13.4s  Regarding the phrase, "Having heard [this], from whe
+[380/666] ^21-27,^21-28,^21-29,^21-30,^21-31,^21-32  (6 blk, 1158 src, 4012 payload) … 20.7s  The verse beginning with “Therefore, a person who ha
+[381/666] ^21-33,^21-34  (2 blk, 714 src, 3558 payload) … 11.2s  Regarding the phrase “merely by guarding the words o
+[382/666] ^21-35  (1 blk, 1036 src, 4012 payload) … 18.0s  "To act otherwise" means to destroy all the qualitie
+[383/666] ^21-36,^21-37,^21-38,^21-39  (4 blk, 1006 src, 4734 payload) … 12.8s  The verse beginning with “The Black Snake” is the co
+[384/666] ^21-40,^21-41,^21-42,^21-43  (4 blk, 1135 src, 3867 payload) … 22.6s  In that regard, the phrase “grasping at the feet” in
+[385/666] ^21-44,^21-45,^21-46,^21-47  (4 blk, 1138 src, 4606 payload) … 18.4s  The meaning of this verse, “The forest-dweller finds
+[386/666] ^21-48,^21-49  (2 blk, 670 src, 4121 payload) … 11.9s  Regarding the phrase “why does one not act in such a
+[387/666] ^21-50  (1 blk, 583 src, 3403 payload) … 7.7s  The nature of a friend is to follow after both weepi
+[388/666] ^21-51,^21-52  (2 blk, 1019 src, 4649 payload) … 19.9s  In order to demonstrate that very point, the verse b
+[389/666] ^21-53,^21-54,^21-55  (3 blk, 1176 src, 4972 payload) … 28.2s  Even when one goes alone into the forest, a companio
+[390/666] ^21-56,^21-57  (2 blk, 928 src, 4005 payload) … 9.8s  If one asks why they reflect in such a manner, it is
+[391/666] ^21-58,^21-59  (2 blk, 503 src, 4166 payload) … 9.4s  In order to demonstrate his own practice regarding t
+[392/666] ^22-1,^22-2,^22-3,^22-4,^22-5,^22-6  (6 blk, 877 src, 3445 payload) … 12.4s  Summary Verse:
+[393/666] ^22-7  (1 blk, 642 src, 3482 payload) … 12.6s  Regarding that, in the *Jātaka* of Śakra, with respe
+[394/666] ^22-8  (1 blk, 743 src, 3981 payload) … 11.6s  There are three Jātaka tales told in terms of three 
+[395/666] ^22-9  (1 blk, 803 src, 3633 payload) … 14.0s  Regarding that, first, in the *Jātaka* of the Mercha
+[396/666] ^23-1,^23-2,^23-3  (3 blk, 987 src, 4128 payload) … 10.1s  Through the power of having cultivated excellent qua
+[397/666] ^23-4,^23-5  (2 blk, 1037 src, 4828 payload) … 13.8s  By the phrase “having been habituated to renunciatio
+[398/666] ^23-6,^23-7,^23-8  (3 blk, 1153 src, 4428 payload) … 14.9s  Regarding the phrase “having discarded the attire of
+[399/666] ^23-9,^23-10  (2 blk, 1156 src, 4334 payload) … 15.6s  By the passage beginning with “When the season of sp
+[400/666] ^23-11,^23-12  (2 blk, 956 src, 3466 payload) … 14.7s  This verse, beginning with “If you give rise to ange
+[401/666] ^23-13,^23-14  (2 blk, 1099 src, 4798 payload) … 16.6s  Regarding the phrase, “he does not even suspect that
+[402/666] ^23-15,^23-16,^23-17  (3 blk, 958 src, 2822 payload) … 11.8s  ! marker split failed; retrying 3 blocks singly
+    ^23-15 … 10.1s  Alternatively, regarding the line:
+    ^23-16 … 3.2s  The phrase "Has he died?" refers to his falling away
+    ^23-17 … 4.9s  Although [the deity] is indeed capable of providing 
+[403/666] ^23-18,^23-19  (2 blk, 936 src, 3422 payload) … 9.6s  "Not having become a vessel for compassion" indicate
+[404/666] ^23-20,^23-21,^23-22  (3 blk, 1076 src, 4813 payload) … 15.2s  Regarding the phrase “haughty and secretly praising,
+[405/666] ^23-23,^23-24,^23-25,^23-26,^23-27,^23-28,^23-29,^23-30  (8 blk, 1080 src, 4166 payload) … 13.7s  Furthermore, if one asks what it is that appears as 
+[406/666] ^23-31,^23-32,^23-33,^23-34  (4 blk, 1179 src, 3535 payload) … 15.8s  The activities of anger are taught as follows:
+[407/666] ^23-35,^23-36,^23-37,^23-38,^23-39,^23-40  (6 blk, 1179 src, 4468 payload) … 13.7s  Non-virtuous actions are the evil paths. By forgetti
+[408/666] ^23-41,^23-42,^23-43,^23-44  (4 blk, 1016 src, 3840 payload) … 13.9s  Regarding the phrase, “Its power is spreading forth,
+[409/666] ^24-1,^24-2,^24-3,^24-4,^24-5  (5 blk, 1050 src, 4589 payload) … 17.1s  Regarding the phrase “many hundreds of thousands”: w
+[410/666] ^24-6,^24-7,^24-8,^24-9,^24-10  (5 blk, 1157 src, 4081 payload) … 18.4s  “Steadfast” (*sthira*) means being forever unchangin
+[411/666] ^24-11,^24-12,^24-13,^24-14,^24-15,^24-16  (6 blk, 1031 src, 3547 payload) … 18.2s  By mentioning “the gods” and so forth, the wish-fulf
+[412/666] ^24-17,^24-18,^24-19,^24-20,^24-21  (5 blk, 1144 src, 3558 payload) … 9.3s  “Certainly others” refers to those who are distingui
+[413/666] ^24-22,^24-23,^24-24,^24-25,^24-26  (5 blk, 1110 src, 3942 payload) … 11.6s  “Ministers who belong to the command” refers to thos
+[414/666] ^24-27,^24-28,^24-29,^24-30,^24-31  (5 blk, 1190 src, 4043 payload) … 11.8s  Having completely abandoned that wish-fulfilling lak
+[415/666] ^24-32,^24-33,^24-34,^24-35,^24-36,^24-37,^24-38  (7 blk, 1150 src, 4336 payload) … 18.7s  ! marker split failed; retrying 7 blocks singly
+    ^24-32 … 4.7s  "Lotuses and *utpala* flowers in full bloom"—by this
+    ^24-33 … 3.4s  With reference to being exceptionally beautiful in e
+    ^24-34 … 2.0s  With respect to its beauty within the water itself, 
+    ^24-35 … 7.8s  With reference to the inexhaustible beauty of the oc
+    ^24-36 … 3.7s  Regarding the phrase "the absence of prohibition con
+    ^24-37 … 1.6s  It was because he had granted fearlessness.
+    ^24-38 … 4.8s  By this, the very absence of negation is demonstrate
+[416/666] ^24-39,^24-40,^24-41,^24-42,^24-43,^24-44  (6 blk, 1065 src, 3411 payload) … 18.7s  The darkness created by clouds is "cloud-darkness." 
+[417/666] ^24-45,^24-46,^24-47,^24-48,^24-49  (5 blk, 1110 src, 3690 payload) … 19.6s  That which possesses a sweet fragrance and a pervasi
+[418/666] ^24-50,^24-51,^24-52,^24-53,^24-54  (5 blk, 1179 src, 3786 payload) … 27.1s  Alternatively, this is a case of applying the name o
+[419/666] ^24-55,^24-56,^24-57,^24-58,^24-59  (5 blk, 988 src, 4123 payload) … 14.3s  “Commenced” means having begun. “Region and directio
+[420/666] ^24-60,^24-61,^24-62  (3 blk, 946 src, 3840 payload) … 19.8s  In order to demonstrate the disadvantages of going t
+[421/666] ^24-63,^24-64,^24-65,^24-66  (4 blk, 1087 src, 4895 payload) … 22.3s  The opposite of those is the manner of their reversa
+[422/666] ^24-67,^24-68,^24-69,^24-70,^24-71,^24-72,^24-73,^24-74,^24-75,^24-76  (10 blk, 1118 src, 4530 payload) … 19.4s  Regarding the phrase “a great multitude of swans,” i
+[423/666] ^24-77,^24-78,^24-79,^24-80  (4 blk, 893 src, 3228 payload) … 10.0s  A mind bound by loving-kindness (*maitrī*) does not 
+[424/666] ^24-81,^24-82,^24-83,^24-84,^24-85  (5 blk, 1185 src, 3951 payload) … 26.1s  The response to the command “Go!” is that it is not 
+[425/666] ^24-86,^24-87,^24-88,^24-89,^24-90,^24-91  (6 blk, 1017 src, 3720 payload) … 16.2s  This refers to the influence of a sense of shame (*h
+[426/666] ^24-92,^24-93,^24-94,^24-95,^24-96  (5 blk, 930 src, 3756 payload) … 14.7s  The phrase “for the sake of benefit” refers to the t
+[427/666] ^24-97,^24-98,^24-99  (3 blk, 995 src, 3826 payload) … 10.9s  Regarding the summarized meaning of the verse beginn
+[428/666] ^24-100,^24-101,^24-102  (3 blk, 972 src, 3794 payload) … 11.6s  Regarding the phrase "held fast": while an external 
+[429/666] ^24-103,^24-104,^24-105,^24-106,^24-107,^24-108  (6 blk, 966 src, 4667 payload) … 25.5s  Regarding the response to what was previously stated
+[430/666] ^24-109,^24-110,^24-111,^24-112,^24-113,^24-114,^24-115,^24-116  (8 blk, 1089 src, 4481 payload) … 12.0s  "If you do not trust me,"
+[431/666] ^24-117,^24-118,^24-119,^24-120,^24-121,^24-122,^24-123,^24-124,^24-125  (9 blk, 1190 src, 3347 payload) … 14.2s  By the phrase "adorned with the ornament of steadfas
+[432/666] ^24-126,^24-127,^24-128,^24-129,^24-130,^24-131,^24-132,^24-133  (8 blk, 1058 src, 3355 payload) … 11.4s  By the phrase “becoming delighted,” it is shown that
+[433/666] ^24-134,^24-135,^24-136,^24-137,^24-138  (5 blk, 861 src, 3340 payload) … 17.0s  “With a body of great majesty and radiant luster,” a
+[434/666] ^24-139,^24-140,^24-141,^24-142  (4 blk, 1193 src, 3564 payload) … 15.3s  By the phrase, “Have you been greatly comforted by p
+[435/666] ^24-143,^24-144,^24-145,^24-146,^24-147,^24-148,^24-149,^24-150  (8 blk, 1128 src, 3613 payload) … 13.8s  This indicates the manner in which those three [qual
+[436/666] ^24-151,^24-152,^24-153,^24-154  (4 blk, 866 src, 3420 payload) … 6.9s  “Will he sigh and revile?”
+[437/666] ^24-155,^24-156,^24-157  (3 blk, 1075 src, 4191 payload) … 14.6s  "When the birds are caught and appear," means that o
+[438/666] ^24-158,^24-159,^24-160  (3 blk, 662 src, 3116 payload) … 10.3s  That which is a new acquaintance is a "new acquainta
+[439/666] ^24-161,^24-162  (2 blk, 875 src, 3890 payload) … 14.1s  “Desiring to be very dear” means desiring to be very
+[440/666] ^24-163,^24-164,^24-165  (3 blk, 1064 src, 4405 payload) … 17.8s  “Tell me whatever you desire,” this too is a quality
+[441/666] ^24-166,^24-167,^24-168,^24-169,^24-170,^24-171  (6 blk, 1138 src, 3842 payload) … 18.3s  Two types of causes for happiness—the qualities and 
+[442/666] ^24-172,^24-173,^24-174,^24-175  (4 blk, 1031 src, 3750 payload) … 13.7s  The terms “expenditure of wealth” and “exertion” ref
+[443/666] ^24-176,^24-177,^24-178,^24-179,^24-180  (5 blk, 1124 src, 4127 payload) … 15.1s  The definition of *krodha* (anger) is a state of int
+[444/666] ^24-181,^24-182,^24-183  (3 blk, 947 src, 3941 payload) … 13.2s  To benefit the subjects is the supreme purpose of a 
+[445/666] ^25-1,^25-2,^25-3  (3 blk, 801 src, 4444 payload) … 14.1s  Noble beings do not let their compassion slacken eve
+[446/666] ^25-4,^25-5,^25-6  (3 blk, 1044 src, 4556 payload) … 10.3s  By the phrase “endowed with merit,” it is shown that
+[447/666] ^25-7,^25-8,^25-9,^25-10,^25-11  (5 blk, 987 src, 4742 payload) … 14.2s  “Qualities” (*guṇa*) refers to the qualities that ar
+[448/666] ^25-12,^25-13,^25-14,^25-15  (4 blk, 773 src, 3112 payload) … 7.3s  These qualities are shown in terms of both how long 
+[449/666] ^25-16,^25-17,^25-18  (3 blk, 1189 src, 3735 payload) … 12.8s  ! marker split failed; retrying 3 blocks singly
+    ^25-16 … 12.8s  Thus it is said:
+    ^25-17 … 3.7s  Because it is the state of the wise, it is the metho
+    ^25-18 … 2.8s  Alternatively, since the qualities themselves are th
+[450/666] ^25-19,^25-20,^25-21,^25-22,^25-23  (5 blk, 765 src, 2895 payload) … 9.8s  Because it is the distinction of one’s own qualities
+[451/666] ^25-24,^25-25,^25-26,^25-27  (4 blk, 1035 src, 3846 payload) … 18.1s  To speak with gentle words accompanied by guile for 
+[452/666] ^25-28,^25-29,^25-30,^25-31,^25-32  (5 blk, 1174 src, 4183 payload) … 18.3s  “Being intimate and familiar” (*bshes shing ’drul la
+[453/666] ^25-33,^25-34,^25-35,^25-36,^25-37  (5 blk, 898 src, 3921 payload) … 12.7s  Because it is a locus where doubt arises, it is the 
+[454/666] ^25-38,^25-39,^25-40  (3 blk, 1109 src, 3816 payload) … 16.2s  Discontent is the severing of affection. Whatever mi
+[455/666] ^25-41,^25-42,^25-43,^25-44  (4 blk, 1140 src, 4395 payload) … 17.0s  “Desiring happiness and not desiring afflictions” me
+[456/666] ^25-45,^25-46,^25-47,^25-48,^25-49,^25-50  (6 blk, 1035 src, 4274 payload) … 10.9s  “Possessing the occasion of meeting” means when the 
+[457/666] ^25-51,^25-52,^25-53,^25-54,^25-55  (5 blk, 1022 src, 3386 payload) … 14.9s  “Later, too, they are made to cease together.”
+[458/666] ^25-56,^25-57  (2 blk, 630 src, 3874 payload) … 8.9s  One who is skilled in bringing about happiness is an
+[459/666] ^25-58,^25-59,^25-60  (3 blk, 1088 src, 4509 payload) … 15.9s  It is shown that the actions (*karman*) of migratory
+[460/666] ^25-61,^25-62,^25-63,^25-64,^25-65  (5 blk, 1087 src, 3349 payload) … 18.5s  Because the trees are the substance of the shadows, 
+[461/666] ^25-66,^25-67,^25-68,^25-69,^25-70,^25-71  (6 blk, 1066 src, 4214 payload) … 11.0s  By the phrase “associating with sinful persons,” the
+[462/666] ^25-72,^25-73  (2 blk, 954 src, 4084 payload) … 17.7s  Regarding the verse: “If you say that the nature of 
+[463/666] ^25-74,^25-75  (2 blk, 1148 src, 4881 payload) … 18.4s  That which arises without a cause, that which does a
+[464/666] ^25-76,^25-77,^25-78,^25-79  (4 blk, 953 src, 3259 payload) … 11.2s  Regarding the teaching: “Because in some cases the c
+[465/666] ^25-80,^25-81,^25-82  (3 blk, 934 src, 4414 payload) … 11.8s  To demonstrate that, the verse beginning with “If th
+[466/666] ^25-83,^25-84,^25-85,^25-86,^25-87  (5 blk, 1141 src, 4776 payload) … 14.9s  Starting from the premise that if Īśvara were the cr
+[467/666] ^25-88,^25-89,^25-90  (3 blk, 841 src, 4017 payload) … 12.8s  The verse beginning with “If everything is [caused] 
+[468/666] ^25-91,^25-92,^25-93,^25-94  (4 blk, 874 src, 4367 payload) … 7.8s  ! marker split failed; retrying 4 blocks singly
+    ^25-91 … 12.6s  If that were the case, then other causes and conditi
+    ^25-92 … 7.7s  In that regard, in order to demonstrate both the hap
+    ^25-93 … 1.7s  Regarding the phrase "produced by prior karma": it r
+    ^25-94 … 1.7s  This is the meaning of "not having any other cause."
+[469/666] ^25-95,^25-96,^25-97  (3 blk, 1099 src, 3728 payload) … 14.5s  The first half of the verse serves to conclude the p
+[470/666] ^25-98,^25-99  (2 blk, 853 src, 3470 payload) … 13.9s  "What is to be abandoned?" means for what reason is 
+[471/666] ^25-100,^25-101,^25-102  (3 blk, 1148 src, 4670 payload) … 17.4s  Not only is there the fault of being ridiculed by th
+[472/666] ^25-103,^25-104,^25-105,^25-106  (4 blk, 901 src, 3940 payload) … 20.8s  Regarding the phrase "having done": this refers to t
+[473/666] ^25-107,^25-108,^25-109  (3 blk, 689 src, 3848 payload) … 10.9s  Regarding the phrase “by way of the path of the *śās
+[474/666] ^25-110,^25-111,^25-112,^25-113  (4 blk, 1099 src, 4297 payload) … 14.0s  Regarding the phrase, “While seeing that [things] ar
+[475/666] ^25-114,^25-115,^25-116,^25-117,^25-118  (5 blk, 933 src, 3461 payload) … 16.5s  One who views sin as not being sin does not commit s
+[476/666] ^25-119,^25-120  (2 blk, 1057 src, 4167 payload) … 18.8s  By relying on those who are not noble, one acquires 
+[477/666] ^25-121,^25-122,^25-123,^25-124  (4 blk, 1074 src, 4078 payload) … 17.6s  Thus, even if dissimilar persons should become highl
+[478/666] ^25-125,^25-126  (2 blk, 1050 src, 4472 payload) … 15.5s  In order to teach the abandonment of bad views and t
+[479/666] ^25-127,^25-128,^25-129,^25-130  (4 blk, 1046 src, 3116 payload) … 10.7s  Having thus demonstrated the disadvantages along wit
+[480/666] ^25-131,^25-132,^25-133  (3 blk, 815 src, 3227 payload) … 10.1s  Regarding the phrase “collecting customs duties and 
+[481/666] ^25-134,^25-135,^25-136,^25-137  (4 blk, 1160 src, 4539 payload) … 12.0s  With reference to the accomplishment of benefiting o
+[482/666] ^25-138,^25-139,^25-140  (3 blk, 1023 src, 3953 payload) … 18.7s  With reference to the accomplishment of what is call
+[483/666] ^25-141,^25-142,^25-143,^25-144,^25-145,^25-146  (6 blk, 936 src, 3807 payload) … 13.2s  “Faultless friends” refers to those who act without 
+[484/666] ^25-147,^25-148,^25-149  (3 blk, 1054 src, 3505 payload) … 13.0s  If one asks how [the king’s conduct] is consistent w
+[485/666] ^25-150,^25-151,^25-152,^25-153,^25-154,^25-155  (6 blk, 1117 src, 3996 payload) … 13.4s  By the phrase “purifying ethical discipline,” the pe
+[486/666] ^25-156,^25-157,^25-158,^25-159,^25-160  (5 blk, 1135 src, 4238 payload) … 14.9s  Thus, for the time being, having caused [the subject
+[487/666] ^25-161,^25-162,^25-163,^25-164,^25-165,^25-166,^25-167  (7 blk, 966 src, 3324 payload) … 18.4s  If one asks why engaging in trade is mentioned in th
+[488/666] ^26-1,^26-2,^26-3,^26-4,^26-5  (5 blk, 795 src, 3059 payload) … 16.0s  The source of manifold varieties is the source of ma
+[489/666] ^26-6  (1 blk, 1085 src, 3414 payload) … 17.2s  The perception of the Dharma is undiminished.
+[490/666] ^26-7,^26-8,^26-9,^26-10,^26-11,^26-12,^26-13,^26-14  (8 blk, 1162 src, 2424 payload) … 33.2s  By the term “forest,” areas both near and far are in
+[491/666] ^26-15,^26-16,^26-17,^26-18,^26-19,^26-20,^26-21  (7 blk, 1140 src, 2968 payload) … 19.5s  Regarding the phrase "a tree called *cūta*": this re
+[492/666] ^26-22,^26-23,^26-24,^26-25,^26-26  (5 blk, 1027 src, 3786 payload) … 18.5s  “Come here” means to arrive suddenly.
+[493/666] ^26-27,^26-28,^26-29,^26-30  (4 blk, 987 src, 3682 payload) … 13.5s  “With palms joined, the lowly one makes this supplic
+[494/666] ^26-31,^26-32,^26-33,^26-34  (4 blk, 1146 src, 4018 payload) … 16.5s  "Even while oppressed by an extremely heavy burden,"
+[495/666] ^26-35,^26-36,^26-37,^26-38,^26-39,^26-40,^26-41,^26-42,^26-43  (9 blk, 1168 src, 4706 payload) … 16.4s  ! marker split failed; retrying 9 blocks singly
+    ^26-35 … 3.2s  Since it brings about benefit for me, it is benefici
+    ^26-36 … 3.9s  "Therefore" means that in that forest region of univ
+    ^26-37 … 1.8s  "Guard against following examples" refers to [fear] 
+    ^26-38 … 5.5s  It is for your own benefit.
+    ^26-39 … 5.9s  The phrase "thus it is said" refers to the very exha
+    ^26-40 … 4.2s  The phrase beginning with “That one who is skilled i
+    ^26-41 … 5.8s  "Obtained through great effort" refers to [obtaining
+    ^26-42 … 1.5s  This is because its very nature is such.
+    ^26-43 … 1.9s  As for the phrase "thus it is said": therefore, [it 
+[496/666] ^26-44,^26-45,^26-46,^26-47  (4 blk, 865 src, 3310 payload) … 16.9s  Whether fierce or gentle,
+[497/666] ^26-48,^26-49,^26-50,^26-51,^26-52,^26-53,^26-54,^26-55  (8 blk, 1174 src, 4527 payload) … 19.9s  If one asks why these four are arranged in this part
+[498/666] ^26-56,^26-57,^26-58,^26-59,^26-60,^26-61,^26-62,^26-63,^26-64,^26-65  (10 blk, 966 src, 3298 payload) … 15.0s  “Terror” (*trasa*) arises because the bodhisattva cr
+[499/666] ^26-66,^26-67,^26-68,^26-69,^26-70,^26-71,^26-72,^26-73,^26-74,^26-75  (10 blk, 792 src, 3025 payload) … 15.2s  Not regarding one's own welfare is what is meant by 
+[500/666] ^26-76,^26-77,^26-78,^26-79,^26-80,^26-81,^26-82  (7 blk, 1102 src, 2946 payload) … 12.4s  First of all, one must engage in the mental process 
+[501/666] ^26-83,^26-84,^26-85,^26-86,^26-87,^26-88,^26-89,^26-90,^26-91,^26-92  (10 blk, 746 src, 2688 payload) … 11.4s  This is to demonstrate the realization of the great 
+[502/666] ^26-93,^26-94,^26-95  (3 blk, 1023 src, 2858 payload) … 12.0s  If one asks, "What is the cause of such ascetic prac
+[503/666] ^26-96,^26-97,^26-98,^26-99  (4 blk, 932 src, 4730 payload) … 10.6s  ! marker split failed; retrying 4 blocks singly
+    ^26-96 … 6.9s  The suffering of the present life experienced by one
+    ^26-97 … 1.7s  It is because of the cause for the loss of trust.
+    ^26-98 … 1.8s  This means: by performing actions that are beneficia
+    ^26-99 … 4.5s  In order to demonstrate exactly how this causes harm
+[504/666] ^26-100,^26-101,^26-102,^26-103,^26-104  (5 blk, 1160 src, 3737 payload) … 13.6s  In order to explain the phrase, “Even though you may
+[505/666] ^26-105,^26-106,^26-107,^26-108,^26-109,^26-110,^26-111,^26-112,^26-113,^26-114  (10 blk, 1184 src, 4065 payload) … 20.6s  “Decayed wounds” refers to wounds that have rotted.
+[506/666] ^26-115,^26-116,^26-117,^26-118  (4 blk, 935 src, 3262 payload) … 14.5s  In order to demonstrate how this benefits both world
+[507/666] ^26-119,^26-120,^26-121  (3 blk, 843 src, 3872 payload) … 14.1s  Being invulnerable to all enemies is the benefit of 
+[508/666] ^27-1,^27-2,^27-3,^27-4,^27-5,^27-6  (6 blk, 1144 src, 4725 payload) … 21.0s  A wilderness region devoid of people and lacking hum
+[509/666] ^27-7,^27-8,^27-9,^27-10,^27-11,^27-12,^27-13  (7 blk, 1027 src, 3878 payload) … 16.5s  It is not only that he became solitary like a wild a
+[510/666] ^27-14,^27-15  (2 blk, 1175 src, 3736 payload) … 16.9s  Regarding the phrase “looking back”: it means turnin
+[511/666] ^27-16,^27-17,^27-18,^27-19,^27-20  (5 blk, 1126 src, 4122 payload) … 19.0s  “Falling this very day into a great abyss” refers to
+[512/666] ^27-21,^27-22,^27-23,^27-24,^27-25  (5 blk, 924 src, 4001 payload) … 12.4s  That his suffering has become common means that it h
+[513/666] ^27-26,^27-27,^27-28,^27-29,^27-30,^27-31,^27-32,^27-33,^27-34  (9 blk, 1019 src, 3981 payload) … 18.2s  There are two reasons why one might not gain convict
+[514/666] ^27-35,^27-36,^27-37,^27-38  (4 blk, 1063 src, 3189 payload) … 18.8s  In order to establish this [point], the verse beginn
+[515/666] ^27-39,^27-40,^27-41,^27-42  (4 blk, 626 src, 4179 payload) … 19.2s  In order to demonstrate the cause of the fault, the 
+[516/666] ^27-43,^27-44  (2 blk, 1086 src, 3354 payload) … 25.2s  This verse is intended to show the benefits of where
+[517/666] ^27-45,^27-46,^27-47  (3 blk, 1159 src, 3080 payload) … 16.5s  Because it is the locus of happiness, one “abides in
+[518/666] ^27-48,^27-49,^27-50,^27-51,^27-52  (5 blk, 1175 src, 3691 payload) … 15.4s  By the phrase "Suffering arises from non-virtue," th
+[519/666] ^27-53  (1 blk, 1203 src, 3096 payload) … 14.4s  Regarding that which was stated:
+[520/666] ^27-54,^27-55  (2 blk, 1136 src, 2398 payload) … 11.5s  Whatever is done for an excellent friend
+[521/666] ^27-56,^27-57  (2 blk, 570 src, 3478 payload) … 9.7s  "With a mind that accomplishes the welfare of others
+[522/666] ^28-1  (1 blk, 766 src, 3398 payload) … 16.3s  The phrase “it is unbearable” refers to the sufferin
+[523/666] ^28-2  (1 blk, 900 src, 4087 payload) … 17.9s  Regarding the phrase "acting as the lord of the wild
+[524/666] ^28-3  (1 blk, 556 src, 3768 payload) … 11.4s  "By a great, surging, and exceedingly violent torren
+[525/666] ^28-4,^28-5,^28-6  (3 blk, 1061 src, 3738 payload) … 20.5s  In order to demonstrate the cause for running swiftl
+[526/666] ^28-7,^28-8  (2 blk, 909 src, 2702 payload) … 10.0s  By this, it is shown that he is without attachment t
+[527/666] ^28-9  (1 blk, 1046 src, 4659 payload) … 15.5s  Regarding the phrase “he prostrated”:
+[528/666] ^28-10,^28-11,^28-12  (3 blk, 723 src, 4481 payload) … 15.0s  In this context, regarding the demonstration of the 
+[529/666] ^28-13,^28-14  (2 blk, 953 src, 4272 payload) … 13.0s  This refers to being skilled in artificial outward d
+[530/666] ^28-15,^28-16  (2 blk, 587 src, 4405 payload) … 13.3s  This means being completely weary of the suffering o
+[531/666] ^28-17,^28-18  (2 blk, 931 src, 3989 payload) … 14.3s  ! marker split failed; retrying 2 blocks singly
+    ^28-17 … 16.0s  This indicates that it is indeed beneficial.
+    ^28-18 … 3.9s  This means "to speak after having analyzed."
+[532/666] ^28-19  (1 blk, 551 src, 4142 payload) … 23.9s  This means that here, no one at all is seen to have 
+[533/666] ^28-20,^28-21  (2 blk, 1106 src, 3980 payload) … 18.1s  With respect to the fact that [this effort] is indep
+[534/666] ^28-22,^28-23,^28-24,^28-25,^28-26,^28-27  (6 blk, 1176 src, 3356 payload) … 19.8s  Regarding the phrase “carried away by a violent torr
+[535/666] ^28-28,^28-29,^28-30,^28-31,^28-32,^28-33,^28-34  (7 blk, 1061 src, 3422 payload) … 15.2s  Regarding the phrase, “Whatever little I may require
+[536/666] ^28-35,^28-36,^28-37,^28-38,^28-39,^28-40,^28-41,^28-42,^28-43,^28-44  (10 blk, 1102 src, 3586 payload) … 23.0s  Three, four, and three are the paths of action (*kar
+[537/666] ^28-45,^28-46,^28-47,^28-48,^28-49  (5 blk, 1082 src, 3186 payload) … 20.9s  Having thus shown the manner of turning away from no
+[538/666] ^28-50,^28-51,^28-52,^28-53  (4 blk, 409 src, 2776 payload) … 4.8s  "What person is there who does not rely on affection
+[539/666] ^29-1,^29-2,^29-3,^29-4,^29-5,^29-6,^29-7  (7 blk, 824 src, 2959 payload) … 12.7s  The conduct of the sublime ones is the “sublime way”
+[540/666] ^29-8,^29-9,^29-10,^29-11,^29-12  (5 blk, 1005 src, 3160 payload) … 10.2s  By means of "giving," the perfection of generosity (
+[541/666] ^29-13,^29-14,^29-15,^29-16,^29-17,^29-18  (6 blk, 1081 src, 3390 payload) … 27.2s  Being like one who has gone abroad to a foreign land
+[542/666] ^29-19,^29-20,^29-21,^29-22,^29-23,^29-24,^29-25  (7 blk, 1143 src, 4015 payload) … 23.3s  If one has fallen into the water for a long time, it
+[543/666] ^29-26,^29-27,^29-28,^29-29,^29-30  (5 blk, 1118 src, 3274 payload) … 13.3s  This verse, which states that he possessed the prowe
+[544/666] ^29-31,^29-32,^29-33  (3 blk, 988 src, 3746 payload) … 14.4s  The body of this lord of monkeys, which was wounded 
+[545/666] ^29-34,^29-35,^29-36,^29-37  (4 blk, 1101 src, 3517 payload) … 13.2s  “Bearing that burden” refers to the state of being t
+[546/666] ^29-38,^29-39,^29-40,^29-41,^29-42,^29-43,^29-44,^29-45  (8 blk, 1098 src, 4489 payload) … 10.2s  That which is a well-examined plot of land is a plot
+[547/666] ^29-46,^29-47,^29-48,^29-49,^29-50  (5 blk, 1000 src, 3823 payload) … 17.6s  There is no suffering from the injury to the body; r
+[548/666] ^29-51,^29-52,^29-53,^29-54,^29-55,^29-56,^29-57  (7 blk, 1157 src, 3780 payload) … 21.3s  Regarding the phrase "its discordant side" (*vipakṣa
+[549/666] ^30-1,^30-2,^30-3,^30-4  (4 blk, 1146 src, 3267 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+360.5s  Regarding "habituation to patience": this indicates 
+[550/666] ^30-5,^30-6,^30-7  (3 blk, 731 src, 4559 payload) … 14.4s  By the mention of "ethical discipline" (*śīla*), the
+[551/666] ^30-8,^30-9  (2 blk, 954 src, 4286 payload) …     ! attempt 1/6 failed (Remote end closed connection without response); retrying in 2s
+53.9s  In this regard, since I have not violated my vow of 
+[552/666] ^30-10,^30-11,^30-12,^30-13,^30-14  (5 blk, 995 src, 4546 payload) … 22.8s  “Secluded” (*prāviveka*) and “delightful” (*ramaṇīya
+[553/666] ^30-15,^30-16  (2 blk, 1125 src, 3545 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+285.3s  This is because the season is warm, and because the 
+[554/666] ^30-17,^30-18,^30-19,^30-20,^30-21  (5 blk, 902 src, 4164 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+37.1s  “Unreproachable” (*anindita*) means being born into 
+[555/666] ^30-22,^30-23,^30-24,^30-25  (4 blk, 1137 src, 4269 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+237.5s  Lineage is the fruit of ethical discipline (*śīla*).
+[556/666] ^30-26,^30-27  (2 blk, 585 src, 3881 payload) … 13.6s  Regarding the phrase “happiness in future lives”: th
+[557/666] ^30-28  (1 blk, 1271 src, 4292 payload) … 15.5s  The greatness of one who has arisen in such a way,
+[558/666] ^30-29,^30-30  (2 blk, 1075 src, 2337 payload) … 14.0s  One might ask: "How is it to be known that through e
+[559/666] ^30-31,^30-32,^30-33,^30-34  (4 blk, 1156 src, 3939 payload) … 17.8s  Since these are to be understood as arising from thr
+[560/666] ^30-35,^30-36,^30-37,^30-38  (4 blk, 863 src, 4451 payload) … 12.6s  “Those” refers to those who possess hatred in their 
+[561/666] ^30-39  (1 blk, 615 src, 3606 payload) … 10.5s  Regarding the statement, “enemies will not increase”
+[562/666] ^30-40,^30-41,^30-42,^30-43,^30-44  (5 blk, 1156 src, 4967 payload) … 13.9s  Furthermore, in order to demonstrate another aspect 
+[563/666] ^30-45,^30-46,^30-47  (3 blk, 853 src, 2749 payload) … 11.7s  By this [statement], it is shown that [patience] is 
+[564/666] ^30-48,^30-49,^30-50,^30-51  (4 blk, 1187 src, 4652 payload) … 15.1s  “Acting for the benefit of the world” means to bring
+[565/666] ^30-52,^30-53,^30-54,^30-55,^30-56  (5 blk, 941 src, 4035 payload) … 12.5s  ! marker split failed; retrying 5 blocks singly
+    ^30-52 … 5.0s  Therefore, it is said:
+    ^30-53 … 2.5s  "The various qualities are perfectly complete."
+    ^30-54 … 2.8s  Because this verse serves as the cause for the flowe
+    ^30-55 … 2.4s  The discordant factors that obstruct the Dharma are 
+    ^30-56 … 2.8s  Regarding the phrase "patience becomes beneficial," 
+[566/666] ^30-57,^30-58  (2 blk, 745 src, 3786 payload) … 11.0s  That which is to be settled in a state of relaxed ea
+[567/666] ^30-59,^30-60,^30-61  (3 blk, 1179 src, 4394 payload) … 15.2s  Discipline (*dama*) and gentleness (*sauratya*) cons
+[568/666] ^30-62,^30-63,^30-64,^30-65,^30-66,^30-67  (6 blk, 1096 src, 4142 payload) … 10.3s  “Having satisfied him” means having brought the mind
+[569/666] ^30-68,^30-69,^30-70,^30-71,^30-72  (5 blk, 1084 src, 3904 payload) … 9.2s  “Action” refers to the transformations of body and s
+[570/666] ^30-73,^30-74,^30-75,^30-76,^30-77,^30-78,^30-79,^30-80  (8 blk, 1181 src, 4252 payload) … 10.6s  Improper conduct is the path of faults; it is not th
+[571/666] ^30-81,^30-82,^30-83,^30-84,^30-85,^30-86,^30-87,^30-88,^30-89,^30-90  (10 blk, 976 src, 3297 payload) … 18.1s  Regarding the phrase "having subdued": it is because
+[572/666] ^30-91,^30-92,^30-93,^30-94,^30-95,^30-96,^30-97  (7 blk, 693 src, 2625 payload) … 8.8s  By the phrase “whatever slight fault I may have,” it
+[573/666] ^30-98,^30-99,^30-100,^30-101,^30-102,^30-103,^30-104,^30-105  (8 blk, 1186 src, 3095 payload) … 11.9s  Regarding that very effort in teaching the pith inst
+[574/666] ^30-106,^30-107,^30-108,^30-109,^30-110,^30-111,^30-112,^30-113,^30-114,^30-115  (10 blk, 798 src, 2770 payload) … 11.9s  The ascetic observance of hypocrisy is the ascetic o
+[575/666] ^30-116,^30-117,^30-118,^30-119,^30-120,^30-121,^30-122,^30-123,^30-124,^30-125  (10 blk, 1118 src, 3180 payload) … 11.0s  “From within the vicinity of the forest, he finally 
+[576/666] ^30-126,^30-127,^30-128,^30-129,^30-130,^30-131,^30-132,^30-133,^30-134  (9 blk, 1041 src, 3235 payload) … 15.7s  Regarding the phrase “even if the king dies,” the me
+[577/666] ^31-1,^31-2,^31-3,^31-4,^31-5,^31-6,^31-7  (7 blk, 1022 src, 3214 payload) … 17.5s  “Fault” (*avadya*) refers to that which is to be tho
+[578/666] ^31-8,^31-9,^31-10,^31-11,^31-12,^31-13,^31-14,^31-15,^31-16,^31-17  (10 blk, 1172 src, 3768 payload) … 15.7s  Regarding the ripening of virtuous and non-virtuous 
+[579/666] ^31-18,^31-19,^31-20,^31-21,^31-22,^31-23,^31-24,^31-25,^31-26,^31-27  (10 blk, 1043 src, 3127 payload) … 11.0s  It is oneself who falls into the lower realms.
+[580/666] ^31-28,^31-29,^31-30,^31-31,^31-32,^31-33,^31-34,^31-35,^31-36,^31-37  (10 blk, 769 src, 2924 payload) … 10.5s  ! marker split failed; retrying 10 blocks singly
+    ^31-28 … 1.8s  By this [statement], it refers to the emanations of 
+    ^31-29 … 9.6s  What is called "meditative concentration" (dhyāna) i
+    ^31-30 … 1.8s  Ethical discipline is the ethical discipline of rest
+    ^31-31 … 1.2s  This means: restraining the doors of the sensory fac
+    ^31-32 … 1.8s  To have cultivated through familiarity is to have me
+    ^31-33 … 1.3s  "The accomplishment of the fruition is such as this"
+    ^31-34 … 3.6s  "How is this so?" refers to the very existence of th
+    ^31-35 … 1.8s  "This is perfectly clear" means that the next world 
+    ^31-36 … 4.4s  Whatever constitutes valid cognition, such as direct
+    ^31-37 … 1.5s  The world beyond also has two aspects: the world bey
+[581/666] ^31-38,^31-39,^31-40,^31-41,^31-42,^31-43,^31-44,^31-45,^31-46,^31-47  (10 blk, 982 src, 3438 payload) … 13.6s  Its establishment is by means of the valid cognition
+[582/666] ^31-48,^31-49,^31-50,^31-51,^31-52,^31-53,^31-54,^31-55,^31-56  (9 blk, 1116 src, 3261 payload) … 13.7s  By the mention of the word “and so forth” (*ādi*), s
+[583/666] ^31-57,^31-58,^31-59,^31-60,^31-61,^31-62  (6 blk, 1062 src, 3302 payload) … 10.8s  Furthermore, five verses are cited in order to demon
+[584/666] ^31-63,^31-64,^31-65,^31-66,^31-67,^31-68,^31-69  (7 blk, 1020 src, 3766 payload) … 10.0s  Some assert the following:
+[585/666] ^31-70,^31-71,^31-72,^31-73,^31-74,^31-75,^31-76,^31-77  (8 blk, 1079 src, 3460 payload) … 13.0s  Certain Lokāyata materialists and others assert that
+[586/666] ^31-78,^31-79,^31-80,^31-81,^31-82,^31-83  (6 blk, 1069 src, 3517 payload) … 8.7s  If it is argued that there is no engagement in activ
+[587/666] ^31-84,^31-85,^31-86,^31-87,^31-88,^31-89,^31-90,^31-91,^31-92,^31-93  (10 blk, 976 src, 3089 payload) … 8.4s  When the intention (*āśaya*) is impaired by these fo
+[588/666] ^31-94,^31-95,^31-96,^31-97,^31-98,^31-99,^31-100,^31-101,^31-102,^31-103  (10 blk, 1027 src, 3179 payload) … 9.8s  By the phrase “engaging in evil views,” both the cor
+[589/666] ^31-104,^31-105,^31-106,^31-107,^31-108,^31-109,^31-110  (7 blk, 1158 src, 3539 payload) … 9.6s  Therefore, with reference to the hell known as Black
+[590/666] ^31-111,^31-112,^31-113,^31-114,^31-115  (5 blk, 1117 src, 4173 payload) … 14.2s  "Some upon a ground that is intensely ablaze,"
+[591/666] ^31-116,^31-117,^31-118,^31-119  (4 blk, 1112 src, 4228 payload) … 13.7s  This verse, beginning with “Upon the ground, a blazi
+[592/666] ^31-120,^31-121,^31-122,^31-123,^31-124,^31-125  (6 blk, 844 src, 4269 payload) … 16.6s  They are afflicted by many harms.
+[593/666] ^31-126,^31-127,^31-128,^31-129,^31-130,^31-131  (6 blk, 1168 src, 3571 payload) … 14.7s  Therefore, by the phrase "practicing the difficult a
+[594/666] ^31-132,^31-133,^31-134  (3 blk, 1154 src, 3160 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+107.2s  By this, the perfection of ethical discipline (*śīla
+[595/666] ^31-135,^31-136,^31-137,^31-138  (4 blk, 548 src, 4201 payload) … 8.2s  Because the words themselves are base, they are “har
+[596/666] ^32-1,^32-2,^32-3,^32-4,^32-5,^32-6  (6 blk, 1169 src, 3636 payload) … 11.3s  Because it is beneficial to others, it is "benefitin
+[597/666] ^32-7,^32-8,^32-9,^32-10  (4 blk, 1181 src, 3526 payload) … 14.2s  “Afflicted and destitute” refers to physical sufferi
+[598/666] ^32-11,^32-12,^32-13,^32-14,^32-15,^32-16  (6 blk, 991 src, 4236 payload) … 14.8s  Regarding the cause of not looking toward one’s own 
+[599/666] ^32-17,^32-18,^32-19,^32-20  (4 blk, 1067 src, 4146 payload) … 10.7s  In order to demonstrate the cause of a lack of compa
+[600/666] ^32-21,^32-22,^32-23  (3 blk, 765 src, 4036 payload) … 9.6s  By the phrase “capable of attaining the bliss of hig
+[601/666] ^32-24,^32-25,^32-26,^32-27  (4 blk, 735 src, 4252 payload) … 9.4s  “Becoming destitute and wretched” refers to the stat
+[602/666] ^32-28,^32-29,^32-30,^32-31,^32-32  (5 blk, 1149 src, 3239 payload) … 17.3s  "For the sake of attaining a happy rebirth" means fo
+[603/666] ^32-33,^32-34,^32-35,^32-36,^32-37,^32-38,^32-39,^32-40,^32-41  (9 blk, 1128 src, 3640 payload) … 13.2s  By the phrases “our lineage,” “conduct,” and “what k
+[604/666] ^32-42,^32-43,^32-44,^32-45,^32-46,^32-47,^32-48,^32-49,^32-50  (9 blk, 1145 src, 3650 payload) … 12.1s  Alternatively, because his very nature (*prakṛti*) i
+[605/666] ^32-51,^32-52,^32-53,^32-54,^32-55,^32-56,^32-57,^32-58  (8 blk, 945 src, 3107 payload) … 12.9s  "It will not be an act of honoring" refers to the ve
+[606/666] ^32-59,^32-60,^32-61,^32-62,^32-63,^32-64,^32-65,^32-66  (8 blk, 1118 src, 3286 payload) … 11.4s  Regarding the phrase “having acted otherwise”: this 
+[607/666] ^32-67,^32-68,^32-69,^32-70,^32-71,^32-72,^32-73  (7 blk, 1175 src, 3195 payload) … 11.7s  "All possessions" refers to the excellence of the ma
+[608/666] ^33-1,^33-2,^33-3,^33-4,^33-5,^33-6  (6 blk, 966 src, 4068 payload) … 14.1s  Summary Verse:
+[609/666] ^33-7,^33-8,^33-9  (3 blk, 1169 src, 4379 payload) … 10.7s  Otherwise, how is it that this *jātaka* is explained
+[610/666] ^33-10,^33-11,^33-12,^33-13,^33-14  (5 blk, 1075 src, 3875 payload) … 13.1s  The seven subsequent *jātaka* stories are presented 
+[611/666] ^33-15,^33-16,^33-17,^33-18  (4 blk, 965 src, 4084 payload) … 15.1s  In the *Jātaka* of Śarabha, [the Bodhisattva] himsel
+[612/666] ^33-19,^33-20,^33-21,^33-22  (4 blk, 895 src, 4225 payload) … 8.0s  In the *Cūḍābodhi-jātaka*, the king who harmed the B
+[613/666] ^33-23,^33-24  (2 blk, 888 src, 3811 payload) … 8.4s  Among these *jātaka*s, the others—the *Ruru*, the *M
+[614/666] ^34-1,^34-2,^34-3,^34-4,^34-5,^34-6,^34-7,^34-8,^34-9  (9 blk, 1142 src, 4639 payload) … 11.0s  “Whosoever they may meet” means those who either asp
+[615/666] ^34-10,^34-11,^34-12,^34-13,^34-14,^34-15,^34-16,^34-17  (8 blk, 1162 src, 3513 payload) … 10.2s  For that very reason, this *jātaka* is intended to d
+[616/666] ^34-18,^34-19,^34-20,^34-21,^34-22,^34-23,^34-24,^34-25,^34-26  (9 blk, 1044 src, 3496 payload) … 10.2s  Because it is both utterly pure and vast, it is “pur
+[617/666] ^34-27,^34-28,^34-29,^34-30,^34-31,^34-32,^34-33  (7 blk, 1042 src, 3237 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.0s  "The arrival of the spring month" refers to the arri
+[618/666] ^34-34,^34-35,^34-36,^34-37,^34-38,^34-39  (6 blk, 1123 src, 3094 payload) … 13.0s  "Beautiful and lovely" refers to the domain of senso
+[619/666] ^34-40,^34-41,^34-42,^34-43,^34-44,^34-45,^34-46,^34-47  (8 blk, 1114 src, 3559 payload) … 14.8s  Chariots,
+[620/666] ^34-48,^34-49,^34-50,^34-51,^34-52,^34-53,^34-54,^34-55,^34-56,^34-57  (10 blk, 859 src, 3399 payload) … 11.2s  Regarding the phrase, "While remaining in a state of
+[621/666] ^34-58,^34-59,^34-60,^34-61,^34-62,^34-63,^34-64,^34-65  (8 blk, 1077 src, 3290 payload) … 14.1s  “Covered in sweat, long, and disheveled” refers to h
+[622/666] ^34-66,^34-67,^34-68,^34-69,^34-70  (5 blk, 1051 src, 3166 payload) … 10.7s  The noble ones do not forsake the truth even for the
+[623/666] ^34-71,^34-72,^34-73,^34-74,^34-75  (5 blk, 1008 src, 3778 payload) … 11.0s  Having accomplished the purpose of that brahmin, I s
+[624/666] ^34-76,^34-77,^34-78  (3 blk, 949 src, 3917 payload) … 10.3s  Regarding the teaching that "one must support a vast
+[625/666] ^34-79,^34-80,^34-81,^34-82,^34-83,^34-84  (6 blk, 1117 src, 4917 payload) … 14.5s  In response to what the king had said, he uttered th
+[626/666] ^34-85,^34-86,^34-87,^34-88,^34-89,^34-90,^34-91  (7 blk, 976 src, 3467 payload) … 7.8s  This verse beginning with “Learning is the dispeller
+[627/666] ^34-92,^34-93,^34-94  (3 blk, 1072 src, 3765 payload) … 5.4s  Regarding the phrase “and so forth”: it is for the s
+[628/666] ^34-95,^34-96,^34-97  (3 blk, 801 src, 3682 payload) … 11.3s  This verse beginning with “When meeting with the nob
+[629/666] ^34-98,^34-99,^34-100,^34-101  (4 blk, 1089 src, 4382 payload) … 13.7s  Regarding the verse:
+[630/666] ^34-102,^34-103,^34-104  (3 blk, 531 src, 3796 payload) … 11.8s  “Various *āgama* and *āptāgama*” refers to the diver
+[631/666] ^34-105,^34-106  (2 blk, 1156 src, 4004 payload) … 16.4s  With reference to becoming skilled in the words acco
+[632/666] ^34-107,^34-108,^34-109  (3 blk, 1003 src, 3596 payload) … 9.3s  "One will be liberated from the fortress of birth wi
+[633/666] ^34-110,^34-111,^34-112,^34-113  (4 blk, 1087 src, 4119 payload) … 10.1s  Regarding the phrase “contrary to the dharma of the 
+[634/666] ^34-114,^34-115,^34-116,^34-117  (4 blk, 830 src, 3958 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+70.8s  ! marker split failed; retrying 4 blocks singly
+    ^34-114 … 4.1s  Thus it is said:
+    ^34-115 … 2.2s  If one asks, "What will happen if the majesty of the
+    ^34-116 … 1.6s  This is because the majestic splendor of the Dharma 
+    ^34-117 … 3.7s  This verse summarizes the points previously explaine
+[635/666] ^34-118  (1 blk, 1038 src, 3536 payload) … 11.9s  “Skilled in discourse” refers to being learned in th
+[636/666] ^34-119,^34-120  (2 blk, 957 src, 2219 payload) … 11.3s  In order to establish that very thing called “words 
+[637/666] ^34-121,^34-122  (2 blk, 766 src, 4424 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.8s  This verse beginning with “Pervading all wandering b
+[638/666] ^34-123,^34-124,^34-125,^34-126  (4 blk, 1178 src, 4377 payload) … 9.8s  This refers to the phrase, "When one examines the na
+[639/666] ^34-127,^34-128,^34-129,^34-130  (4 blk, 1097 src, 4140 payload) … 19.3s  Alternatively, since the mind itself is that which t
+[640/666] ^34-131,^34-132,^34-133,^34-134,^34-135  (5 blk, 983 src, 4466 payload) … 12.5s  Alternatively, one rejoices for the sake of establis
+[641/666] ^34-136,^34-137,^34-138  (3 blk, 1102 src, 4305 payload) … 16.0s  "Familiarity and activity" refers to the act of beco
+[642/666] ^34-139,^34-140,^34-141,^34-142  (4 blk, 1027 src, 3913 payload) … 15.6s  "One should attend to virtue with a disciplined mann
+[643/666] ^34-143,^34-144  (2 blk, 1075 src, 4345 payload) … 12.3s  "That shall become utterly stable" is the introducto
+[644/666] ^34-145,^34-146,^34-147,^34-148,^34-149  (5 blk, 532 src, 2899 payload) … 7.1s  ! marker split failed; retrying 5 blocks singly
+    ^34-145 … 5.1s  Regarding the phrase, "Without the need for familiar
+    ^34-146 … 3.0s  If you ask from what, it is from the earth.
+    ^34-147 … 3.4s  The distance between the far shore and the near shor
+    ^34-148 … 1.6s  The distance between the mountains of the east and t
+    ^34-149 … 1.1s  This means that they are even further apart from one
+[645/666] ^34-150  (1 blk, 1136 src, 3200 payload) … 14.6s  Why is it that the distance between the sky and the 
+[646/666] ^34-151,^34-152,^34-153,^34-154  (4 blk, 1129 src, 2391 payload) … 14.9s  By hearing these four verses, the son of Sudāsa beca
+[647/666] ^34-155,^34-156,^34-157  (3 blk, 967 src, 4147 payload) … 14.2s  With reference to whom [it was] heard, what was hear
+[648/666] ^34-158,^34-159,^34-160  (3 blk, 1088 src, 4699 payload) … 15.1s  “Abandon the killing of sentient beings” means to tu
+[649/666] ^34-161,^34-162,^34-163,^34-164  (4 blk, 1085 src, 4222 payload) … 14.7s  By this verse, “Having completely renounced even my 
+[650/666] ^34-165,^34-166  (2 blk, 990 src, 4256 payload) … 12.7s  Regarding the verse beginning, “For what reason the 
+[651/666] ^34-167,^34-168,^34-169  (3 blk, 1164 src, 4859 payload) … 9.6s  Having thus briefly demonstrated that desirable and 
+[652/666] ^34-170,^34-171,^34-172,^34-173,^34-174  (5 blk, 1047 src, 4148 payload) … 16.4s  Regarding that which is not harmful to the Dharma an
+[653/666] ^35-1,^35-2  (2 blk, 827 src, 3289 payload) … 9.3s  The excellent path is the path to liberation (*mokṣa
+[654/666] ^35-3,^35-4  (2 blk, 986 src, 4728 payload) … 16.8s  This demonstrates the distinction between those thre
+[655/666] ^35-5  (1 blk, 1039 src, 4575 payload) … 10.5s  "Having received gifts, the brahmins were delighted 
+[656/666] ^35-6,^35-7,^35-8  (3 blk, 1104 src, 4785 payload) … 14.3s  Discipline (*dānta*) is the turning away from what s
+[657/666] ^35-9,^35-10,^35-11,^35-12,^35-13,^35-14  (6 blk, 1010 src, 3409 payload) … 14.6s  By this half-verse beginning with “Making oneself a 
+[658/666] ^35-15,^35-16,^35-17  (3 blk, 788 src, 3915 payload) … 12.0s  All the verses beginning with “Many men, horses, ele
+[659/666] ^35-18  (1 blk, 831 src, 3952 payload) … 8.7s  “Having triumphed over the breach of the great cliff
+[660/666] ^35-19,^35-20,^35-21  (3 blk, 1084 src, 4366 payload) … 11.2s  Regarding the phrase “asceticism, bliss, and well-be
+[661/666] ^35-22,^35-23,^35-24,^35-25  (4 blk, 935 src, 4054 payload) … 10.1s  The power of secret mantras is the efficacy of secre
+[662/666] ^35-26,^35-27,^35-28,^35-29,^35-30  (5 blk, 1151 src, 4141 payload) … 15.0s  By this verse beginning with “Heedlessness, pride, a
+[663/666] ^35-31,^35-32,^35-33  (3 blk, 1088 src, 3835 payload) … 12.8s  By this, the teaching of the Dharma is shown to be t
+[664/666] ^35-34,^35-35  (2 blk, 384 src, 3082 payload) … 7.1s  “Even royal sovereignty was cast aside like a blade 
+[665/666] ^b-1  (1 blk, 75 src, 3420 payload) … 2.2s  The Extensive Commentary on the Jātaka, composed by 
+[666/666] ^b-2  (1 blk, 109 src, 2525 payload) … 3.9s  Translated by the Indian preceptor and paṇḍita Janār
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF4-en.md  (3079/3079 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Dh_3CF4-en.jsonl
+calls  666 planned for 3079 blocks; 3079 blocks translated
+note   23 batch(es) fell back to one-block calls: ^1-42,^1-43,^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51; ^2-13,^2-14; ^2-107,^2-108,^2-109,^2-110,^2-111; ^4-56,^4-57,^4-58,^4-59,^4-60,^4-61; ^4-77,^4-78 …
+note   846 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^I-3: 1→3, ^I-5: 2→3, ^I-8: 1→5, ^I-11: 1→3, ^I-22: 1→5, ^I-38: 1→8, ^I-39: 1→4, ^I-40: 1→2, ^I-41: 1→7 …
+
+===== 2026-12-21T01:38:54 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CF4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 40 total, 0 already in ledger, 40 to do
+batching   : 2 call(s) for 40 heading(s)
+[1/2] 20 heading(s) ^0… 9.3s  An Extensive Explanation of the *Jātaka* (Birth Stor
+[2/2] 20 heading(s) ^19-0…     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+102.0s  The Birth Story of the Wealthy Kṣatriya
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Dh_3CF4-en.md  (40 heading(s) translated this run)

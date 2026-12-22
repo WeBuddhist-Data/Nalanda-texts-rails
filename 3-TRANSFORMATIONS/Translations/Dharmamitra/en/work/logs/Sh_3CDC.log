@@ -1,0 +1,100 @@
+
+===== 2026-12-21T08:56:55 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CDC.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 104 total, 0 already in ledger, 104 to do
+batching   : 67 calls for 104 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/67] ^I-1,^I-2  (2 blk, 216 src, 1353 payload) … 5.4s  In the language of India: *Saṃvaraviṃśikāvṛtti*
+[2/67] ^1-1  (1 blk, 121 src, 1841 payload) … 3.3s  To the Buddhas and their spiritual heirs,
+[3/67] ^1-2,^1-3,^1-4  (3 blk, 837 src, 3144 payload) … 9.9s  That which is the treasury of all merit,
+[4/67] ^1-5  (1 blk, 605 src, 3724 payload) … 10.4s  Then, that capable bodhisattva, having extensively d
+[5/67] ^1-6  (1 blk, 916 src, 3500 payload) … 12.2s  Then, having made that request properly, he should d
+[6/67] ^1-7  (1 blk, 1333 src, 4664 payload) … 14.2s  To a bodhisattva who has entered in such a manner, a
+[7/67] ^1-8  (1 blk, 923 src, 1982 payload) … 13.3s  In that manner, the wise bodhisattva, having correct
+[8/67] ^1-9  (1 blk, 1025 src, 4202 payload) … 11.1s  Even if someone is learned, a bodhisattva should not
+[9/67] ^1-10,^1-11  (2 blk, 1156 src, 2409 payload) … 12.8s  Even if one has memorized and mastered this ritual f
+[10/67] ^1-12,^1-13  (2 blk, 809 src, 3319 payload) … 7.3s  Once that ritual for the bodhisattva’s formal adopti
+[11/67] ^1-14,^1-15  (2 blk, 156 src, 3287 payload) … 2.9s  ! marker split failed; retrying 2 blocks singly
+    ^1-14 … 3.1s  Furthermore, there are these benefits:
+    ^1-15 … 2.6s  With virtuous minds, they will always regard me as i
+[12/67] ^1-16  (1 blk, 1122 src, 3953 payload) … 25.8s  This is the nature of reality (*dharmatā*): immediat
+[13/67] ^1-17  (1 blk, 563 src, 1622 payload) … 10.4s  A bodhisattva who abides in the correctly undertaken
+[14/67] ^1-18,^1-19,^1-20  (3 blk, 1021 src, 3588 payload) … 14.7s  Regarding that, what constitutes the portion of what
+[15/67] ^1-21,^1-22,^1-23,^1-24  (4 blk, 1069 src, 4741 payload) … 13.9s  ! marker split failed; retrying 4 blocks singly
+    ^1-21 … 2.3s  In that regard, there are four dharmas that constitu
+    ^1-22 … 1.6s  Whatever causes the vows to be destroyed—
+    ^1-23 … 7.7s  "It is intended to be similar to a defeat (pārājika)
+    ^1-24 … 5.8s  Even when these factors resembling the grounds for d
+[16/67] ^1-25,^1-26,^1-27  (3 blk, 1016 src, 4595 payload) … 15.6s  In brief, there are only two causes by which the cor
+[17/67] ^1-28,^1-29  (2 blk, 157 src, 3003 payload) … 3.1s  What are those four faults?
+[18/67] ^1-30,^1-31,^1-32,^1-33  (4 blk, 985 src, 3787 payload) … 10.2s  Not listening even when others apologize,
+[19/67] ^1-34  (1 blk, 219 src, 3446 payload) … 4.7s  To disparage the Bodhisattva Piṭaka; to take delight
+[20/67] ^1-35  (1 blk, 485 src, 4007 payload) … 3.8s  Now, this should be examined:
+[21/67] ^1-36  (1 blk, 1155 src, 4050 payload) … 16.8s  Alternatively, there is another method:
+[22/67] ^1-37  (1 blk, 960 src, 2019 payload) … 15.2s  If one asks, "What should be done regarding those [d
+[23/67] ^1-38  (1 blk, 365 src, 3819 payload) … 5.8s  If, however, one should commit an act equivalent to 
+[24/67] ^1-39  (1 blk, 1019 src, 3101 payload) … 16.0s  Then, regarding the faults that will appear below—th
+[25/67] ^1-40  (1 blk, 1075 src, 2134 payload) … 13.0s  When asked, "What are those faults that are afflicte
+[26/67] ^1-41,^1-42  (2 blk, 774 src, 4482 payload) … 12.1s  "One follows a mind of desire"—the term "fault" (āpa
+[27/67] ^1-43  (1 blk, 1454 src, 4491 payload) … 19.0s  When a bodhisattva sees a fellow practitioner who is
+[28/67] ^1-44  (1 blk, 1259 src, 2318 payload) … 23.0s  If one does not accept an invitation as one’s own, a
+[29/67] ^1-45  (1 blk, 987 src, 2046 payload) … 13.6s  One does not accept gold and so forth. If a bodhisat
+[30/67] ^1-46  (1 blk, 945 src, 4357 payload) … 15.3s  One does not give the Dharma to those who desire it.
+[31/67] ^1-47  (1 blk, 931 src, 4354 payload) … 15.1s  To neglect those whose ethical discipline has lapsed
+[32/67] ^1-48,^1-49  (2 blk, 789 src, 4260 payload) … 7.6s  One does not train for the sake of inspiring faith i
+[33/67] ^1-50  (1 blk, 1684 src, 4774 payload) … long block, 2 parts … 25.6s  Why is that?
+[34/67] ^1-51,^1-52,^1-53  (3 blk, 902 src, 2155 payload) … 13.7s  ! marker split failed; retrying 3 blocks singly
+    ^1-51 … 4.1s  This is the second and final fascicle.
+    ^1-52 … 3.0s  If a bodhisattva who possesses such skillful means e
+    ^1-53 … 11.5s  In this regard, when a bodhisattva sees robbers and 
+[35/67] ^1-54  (1 blk, 1160 src, 4520 payload) … 16.0s  In this regard, if a bodhisattva possesses the power
+[36/67] ^1-55  (1 blk, 612 src, 1671 payload) … 11.6s  In this regard, if a lay bodhisattva encounters a wo
+[37/67] ^1-56,^1-57  (2 blk, 1108 src, 3880 payload) … 13.3s  In this regard, in order to save the lives of many s
+[38/67] ^1-58,^1-59  (2 blk, 858 src, 3241 payload) … 10.1s  In this regard, when sentient beings have entered up
+[39/67] ^1-60  (1 blk, 423 src, 3566 payload) … 6.2s  Accepting wrong livelihood.
+[40/67] ^1-61  (1 blk, 896 src, 4305 payload) … 9.6s  “Being flighty, excessively laughing, and so forth”:
+[41/67] ^1-62  (1 blk, 1167 src, 4428 payload) … 17.3s  One thinks of traveling solely through *saṃsāra*.
+[42/67] ^1-63,^1-64  (2 blk, 982 src, 2235 payload) … 12.6s  Failing to Abandon Ill Repute
+[43/67] ^1-65  (1 blk, 239 src, 3684 payload) … 3.7s  "Rebuking in return when rebuked," and so forth. If 
+[44/67] ^1-66  (1 blk, 1002 src, 3538 payload) … 9.5s  To neglect those who are angry: if a bodhisattva, ha
+[45/67] ^1-67,^1-68  (2 blk, 843 src, 4544 payload) … 10.0s  Avoiding reconciliation through mediation.
+[46/67] ^1-69,^1-70,^1-71  (3 blk, 1154 src, 4469 payload) … 16.3s  Gathering a retinue out of a desire for honor and se
+[47/67] ^1-72  (1 blk, 512 src, 3642 payload) … 7.8s  One does not seek the meaning of meditative concentr
+[48/67] ^1-73,^1-74  (2 blk, 703 src, 4381 payload) … 8.0s  Failing to Abandon the Obscurations to Meditative Co
+[49/67] ^1-75,^1-76  (2 blk, 875 src, 3910 payload) … 10.4s  Rejecting the Śrāvaka Vehicle.
+[50/67] ^1-77,^1-78  (2 blk, 878 src, 4263 payload) … 13.8s  Exerting oneself in non-Buddhist treatises rather th
+[51/67] ^1-79  (1 blk, 1025 src, 4349 payload) … 16.4s  They reject the Mahāyāna. When a bodhisattva, reflec
+[52/67] ^1-80  (1 blk, 465 src, 3922 payload) … 10.9s  "Praising oneself and disparaging others": if a bodh
+[53/67] ^1-81,^1-82  (2 blk, 1120 src, 3598 payload) … 21.2s  Not going for the sake of the Dharma.
+[54/67] ^1-83  (1 blk, 1021 src, 2743 payload) … 16.2s  Failing to act as a companion when needed.
+[55/67] ^1-84  (1 blk, 821 src, 1880 payload) … 10.9s  Neglecting to attend to the sick.
+[56/67] ^1-85,^1-86  (2 blk, 895 src, 4196 payload) … 13.8s  Failing to Alleviate Suffering
+[57/67] ^1-87,^1-88  (2 blk, 919 src, 4469 payload) … 12.3s  Not Repaying Kindness in Return
+[58/67] ^1-89  (1 blk, 581 src, 3848 payload) … 10.2s  One does not give to those who desire wealth.
+[59/67] ^1-90  (1 blk, 994 src, 4516 payload) … 17.5s  One does not act for the benefit of one’s retinue. I
+[60/67] ^1-91  (1 blk, 635 src, 4134 payload) … 16.0s  Not acting in accordance with the minds of others: I
+[61/67] ^1-92  (1 blk, 907 src, 3614 payload) … 11.6s  "Not speaking in praise of virtues": 
+[62/67] ^1-93  (1 blk, 881 src, 4206 payload) … 11.7s  One does not apply corrective measures in accordance
+[63/67] ^1-94,^1-95,^1-96  (3 blk, 948 src, 4454 payload) … 10.9s  One should not use miraculous powers to intimidate a
+[64/67] ^1-97,^1-98,^1-99  (3 blk, 757 src, 4502 payload) … 10.0s  Regarding the path of a bodhisattva’s transgressions
+[65/67] ^a-1  (1 blk, 240 src, 3267 payload) … 3.0s  By whatever merit I have gained from composing this 
+[66/67] ^b-1  (1 blk, 67 src, 2149 payload) … 3.0s  The commentary on the *Twenty Verses on the Vows* co
+[67/67] ^b-2  (1 blk, 104 src, 2201 payload) … 3.3s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CDC-en.md  (104/104 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CDC-en.jsonl
+calls  67 planned for 104 blocks; 104 blocks translated
+note   3 batch(es) fell back to one-block calls: ^1-14,^1-15; ^1-21,^1-22,^1-23,^1-24; ^1-51,^1-52,^1-53
+note   71 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-3: 1→2, ^1-4: 1→2, ^1-5: 1→3, ^1-6: 1→3, ^1-7: 1→11, ^1-8: 1→5, ^1-9: 1→11, ^1-13: 1→3, ^1-14: 1→3 …
+
+===== 2026-12-21T09:10:49 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CDC.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 27 total, 0 already in ledger, 27 to do
+batching   : 2 call(s) for 27 heading(s)
+[1/2] 20 heading(s) ^0… 6.4s  The Commentary on the *Twenty Verses on the Vows* (*
+[2/2] 7 heading(s) ^1-18-0… 2.4s  Verse eighteen
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CDC-en.md  (27 heading(s) translated this run)

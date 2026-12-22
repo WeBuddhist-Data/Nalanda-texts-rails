@@ -1,0 +1,33 @@
+
+===== 2026-12-21T08:33:03 blocks
+source     : 1-SOURCES/Commentaries/Na_3CAy_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 11 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 165 src, 1325 payload) … 6.1s  In the language of India:
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1191 src, 2939 payload) … 10.7s  In this regard, a disciple who wishes to listen to t
+[3/11] ^1-6  (1 blk, 1051 src, 4449 payload) … 9.5s  Question:
+[4/11] ^1-7  (1 blk, 732 src, 1814 payload) … 7.4s  Question:
+[5/11] ^1-8,^1-9,^1-10,^1-11  (4 blk, 510 src, 3596 payload) … 3.7s  Question:
+[6/11] ^1-12,^1-13  (2 blk, 704 src, 2789 payload) … 5.7s  Regarding phenomena that are devoid of "I" and "mine
+[7/11] ^1-14,^1-15  (2 blk, 904 src, 4204 payload) … 9.5s  For example, if the words spoken from the mouth of a
+[8/11] ^1-16  (1 blk, 888 src, 4455 payload) … 11.1s  In that regard, the aggregates (*skandha*) are:
+[9/11] ^1-17,^1-18  (2 blk, 153 src, 3820 payload) … 2.1s  Regarding this, there are two verses:
+[10/11] ^1-19,^1-20  (2 blk, 109 src, 1906 payload) … 3.4s  In this, there is nothing to be clarified,
+[11/11] ^b-1  (1 blk, 93 src, 1800 payload) … 2.8s  The Explanation of the Essence of Dependent Arising,
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAy_-en.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CAy_-en.jsonl
+calls  11 planned for 23 blocks; 23 blocks translated
+note   14 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^1-1: 1→3, ^1-3: 1→3, ^1-5: 1→5, ^1-6: 1→39, ^1-7: 1→20, ^1-8: 1→8, ^1-9: 1→2, ^1-10: 1→5, ^1-12: 1→6 …
+
+===== 2026-12-21T08:34:16 --headings
+source     : 1-SOURCES/Commentaries/Na_3CAy_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 2.7s  The Explanation of the Essence of Dependent Originat
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CAy_-en.md  (12 heading(s) translated this run)

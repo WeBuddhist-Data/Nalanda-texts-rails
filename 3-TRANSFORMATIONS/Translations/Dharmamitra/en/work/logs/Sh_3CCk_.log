@@ -1,0 +1,34 @@
+
+===== 2026-12-21T05:15:38 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCk_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 12 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2,^I-3  (3 blk, 281 src, 1411 payload) … 3.2s  The Deeds of the Master Bhusuku
+[2/12] ^1-1  (1 blk, 112 src, 1941 payload) … 4.4s  Regarding this sādhana of Cakrasaṃvara, there are tw
+[3/12] ^1-2  (1 blk, 107 src, 2133 payload) … 1.5s  First:
+[4/12] ^1-3  (1 blk, 22 src, 2002 payload) … 2.0s  The detailed account should be learned from the oral
+[5/12] ^2-1  (1 blk, 113 src, 1985 payload) … 1.6s  Second, the main text has three parts:
+[6/12] ^2-2  (1 blk, 79 src, 1918 payload) … 2.1s  Regarding that, first is the sādhana of the outer ge
+[7/12] ^2-3  (1 blk, 1187 src, 3005 payload) … 11.6s  Second, the inner practice has two parts: the oral r
+[8/12] ^2-4,^2-5,^2-6,^2-7  (4 blk, 1066 src, 2312 payload) … 11.8s  Second, the actual text:
+[9/12] ^2-8,^2-9,^2-10  (3 blk, 1092 src, 4848 payload) … 11.0s  If one asks what qualities arise:
+[10/12] ^2-11,^2-12,^2-13,^2-14  (4 blk, 888 src, 4317 payload) … 10.7s  Regarding the statement, “The directional protectors
+[11/12] ^2-15  (1 blk, 990 src, 3862 payload) … 9.3s  Third, the practice according to the secret [method]
+[12/12] ^b-1  (1 blk, 66 src, 1118 payload) … 1.5s  This concludes the *Cakrasaṃvara-ṭīkā* composed by t
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCk_-en.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Sh_3CCk_-en.jsonl
+calls  12 planned for 22 blocks; 22 blocks translated
+note   10 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 1→4, ^2-1: 1→4, ^2-3: 1→10, ^2-4: 1→2, ^2-6: 1→3, ^2-7: 1→5, ^2-8: 1→5, ^2-9: 1→6, ^2-10: 1→6, ^2-15: 1→9
+
+===== 2026-12-21T05:16:48 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCk_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 2.7s  The Commentary on the Cakrasaṃvara Tantra
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Sh_3CCk_-en.md  (13 heading(s) translated this run)

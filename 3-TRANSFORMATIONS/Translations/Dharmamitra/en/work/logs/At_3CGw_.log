@@ -1,0 +1,35 @@
+
+===== 2026-12-20T13:12:37 blocks
+source     : 1-SOURCES/Commentaries/At_3CGw_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 13 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^I-1  (1 blk, 145 src, 1090 payload) … 3.1s  In the language of India:
+[2/13] ^1-1  (1 blk, 590 src, 2050 payload) … 11.6s  The meaning of the *Ratnāvadānamālā-sūtrasamuccayārt
+[3/13] ^1-2  (1 blk, 201 src, 3325 payload) … 7.4s  For example, just as all plants, flowers, shrubs, me
+[4/13] ^1-3,^1-4  (2 blk, 629 src, 4072 payload) … 36.5s  For example, just as from an unerring root or seed, 
+[5/13] ^1-5,^1-6,^1-7  (3 blk, 889 src, 4241 payload) … 15.3s  For example, even if seeds such as barley, wheat, an
+[6/13] ^1-8,^1-9  (2 blk, 307 src, 3741 payload) … 16.4s  For example, if a precious wish-fulfilling gem is no
+[7/13] ^1-10,^1-11  (2 blk, 240 src, 2724 payload) … 4.3s  For example, when one has reached a fork in the road
+[8/13] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (6 blk, 764 src, 3337 payload) … 26.2s  Just as one who desires a bountiful harvest of exter
+[9/13] ^1-18,^1-19  (2 blk, 1048 src, 3742 payload) … 32.8s  By stating, “It is difficult to find faith in the te
+[10/13] ^1-20,^1-21,^1-22  (3 blk, 887 src, 2430 payload) … 36.6s  Furthermore, first, through the seed, the number of 
+[11/13] ^1-23  (1 blk, 367 src, 3748 payload) … 12.3s  When one has perfected the power of the three sattva
+[12/13] ^a-1,^a-2  (2 blk, 356 src, 3188 payload) … 8.9s  The Tibetan bhikṣu Tsultrim Gyalwa offered fourteen 
+[13/13] ^a-3  (1 blk, 69 src, 3305 payload) … 7.6s  At that time, when rGya brTson seng ge requested per
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGw_-en.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CGw_-en.jsonl
+calls  13 planned for 27 blocks; 27 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^1-1: 1→13, ^1-18: 1→9, ^1-19: 1→2
+
+===== 2026-12-20T13:16:16 --headings
+source     : 1-SOURCES/Commentaries/At_3CGw_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 14.9s  A Condensed Summary of the Meaning of the *Sūtrasamu
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CGw_-en.md  (13 heading(s) translated this run)

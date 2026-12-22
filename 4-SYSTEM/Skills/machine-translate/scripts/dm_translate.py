@@ -165,6 +165,13 @@ class BackendErrorText(ValueError):
     """The endpoint answered 200 with its backend's error as the translation."""
 
 
+# Backend error text that means the model server itself is unreachable (an outage),
+# not that it refused this input: wait and retry, never count it as a refusal.
+BACKEND_DOWN_RE = re.compile(r"Max retries exceeded|Connection refused|"
+                             r"HTTPConnectionPool|NewConnectionError|Failed to establish|50[234] Server Error")
+BACKEND_DOWN_WAITS = [60, 120, 300, 600, 600, 900, 900]  # ~1 h in all
+
+
 class BackendRefused(RuntimeError):
     """The backend keeps refusing this exact input; retrying it unchanged won't help."""
 
@@ -579,8 +586,10 @@ def call_api(body, timeout, retries, verbose=False):
     headers = {"Content-Type": "application/json", "Accept": "application/json"}
     if API_KEY:
         headers["X-API-Key"] = API_KEY
-    last, refusals = None, 0
-    for attempt in range(1, retries + 1):
+    last, refusals, down = None, 0, 0
+    attempt = 0
+    while attempt < retries:
+        attempt += 1
         req = urllib.request.Request(ENDPOINT, data=data, headers=headers, method="POST")
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -616,7 +625,14 @@ def call_api(body, timeout, retries, verbose=False):
             time.sleep(wait)
         except Exception as exc:  # noqa: BLE001 — network/parse failures, then back off
             last = exc
-            if isinstance(exc, BackendErrorText):
+            if isinstance(exc, BackendErrorText) and BACKEND_DOWN_RE.search(str(exc)):
+                if down < len(BACKEND_DOWN_WAITS):
+                    wait = BACKEND_DOWN_WAITS[down]; down += 1
+                    print(f"    ! backend down ({exc}); waiting {wait}s", file=sys.stderr)
+                    time.sleep(wait)
+                    attempt -= 1  # an outage wait does not use up a retry
+                    continue
+            elif isinstance(exc, BackendErrorText):
                 refusals += 1
                 if refusals >= BACKEND_REFUSALS:
                     raise BackendRefused(f"backend refused this input {refusals} times: {exc}") from exc

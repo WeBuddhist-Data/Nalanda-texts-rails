@@ -1,0 +1,38 @@
+
+===== 2026-12-20T19:30:29 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEt_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 41 total, 0 already in ledger, 41 to do
+batching   : 10 calls for 41 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 135 src, 1073 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (Remote end closed connection without response); retrying in 8s
+197.1s  In the language of India: *Ālambanaparīkṣāvṛtti*
+[2/10] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 562 src, 2189 payload) … 17.6s  For those who assert that the objects of consciousne
+[3/10] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11  (6 blk, 609 src, 2661 payload) … 15.2s  Although the aggregate (*saṃghāta*) is indeed what a
+[4/10] ^1-12,^1-13,^1-14,^1-15  (4 blk, 382 src, 2234 payload) … 11.0s  Some assert that the aspects of the composite
+[5/10] ^1-16,^1-17  (2 blk, 331 src, 2526 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+41.9s  According to those [arguments], the cognition of a v
+[6/10] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24  (7 blk, 538 src, 3169 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+109.3s  That [atom] does not exist as a substantial entity (
+[7/10] ^1-25,^1-26,^1-27,^1-28  (4 blk, 354 src, 2406 payload) … 10.6s  The nature of the internal object of knowledge
+[8/10] ^1-29,^1-30,^1-31,^1-32,^1-33  (5 blk, 818 src, 3027 payload) … 12.8s  For the time being, it depends on the fact that it a
+[9/10] ^1-34,^1-35,^1-36,^1-37,^1-38,^1-39  (6 blk, 674 src, 2812 payload) … 10.2s  Furthermore, this is not inconsistent with the theor
+[10/10] ^a-1  (1 blk, 64 src, 2122 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+94.3s  The Commentary on the Examination of the Object of O
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEt_-en.md  (41/41 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEt_-en.jsonl
+calls  10 planned for 41 blocks; 41 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→3, ^1-2: 4→3, ^1-6: 1→4, ^1-7: 1→3, ^1-17: 1→2, ^1-27: 1→2, ^1-29: 1→5, ^1-30: 1→5, ^1-31: 1→2 …
+
+===== 2026-12-20T19:39:09 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEt_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 3.4s  The Commentary on the *Ālambanaparīkṣā* (Examination
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEt_-en.md  (13 heading(s) translated this run)

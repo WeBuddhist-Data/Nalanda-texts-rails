@@ -1,0 +1,65 @@
+
+===== 2026-12-20T19:35:27 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDX.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 102 total, 0 already in ledger, 102 to do
+batching   : 39 calls for 102 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/39] ^I-1  (1 blk, 150 src, 1109 payload) … 5.8s  In the language of India:
+[2/39] ^1-1  (1 blk, 155 src, 1661 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+104.3s  There are four types of misconceptions:
+[3/39] ^1-2,^1-3,^1-4,^1-5,^1-6  (5 blk, 633 src, 2768 payload) … 13.9s  Regarding that, misconceptions concerning the number
+[4/39] ^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (8 blk, 1123 src, 3584 payload) … 25.4s  Regarding misconceptions concerning its essential na
+[5/39] ^1-15  (1 blk, 350 src, 3000 payload) … 3.8s  The Jaiminīyas say: All persons are deluded by attac
+[6/39] ^1-16,^1-17  (2 blk, 411 src, 3924 payload) … 9.9s  Regarding that, misapprehension of the object is as 
+[7/39] ^1-18,^1-19,^1-20  (3 blk, 886 src, 4302 payload) … 13.0s  Regarding that, the misconception concerning the res
+[8/39] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1041 src, 4125 payload) … 28.8s  This is also precisely the intention of the Blessed 
+[9/39] ^2-5,^2-6,^2-7,^2-8  (4 blk, 1031 src, 4701 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+100.0s  In the *Abhidharma*, it is stated: "One endowed with
+[10/39] ^3-1  (1 blk, 142 src, 2206 payload) … 1.7s  Regarding inference as well, misconceptions are obse
+[11/39] ^3-2,^3-3  (2 blk, 1191 src, 3751 payload) … 13.7s  The Proponent (*pīlava*) says: Only the aspect of be
+[12/39] ^3-4,^3-5,^3-6,^3-7  (4 blk, 1045 src, 3000 payload) … 16.8s  The Sāṃkhyas say: “Inference is the establishment of
+[13/39] ^3-8,^3-9  (2 blk, 1025 src, 4398 payload) … 9.7s  The Sāṃkhyas and others, despite seeing that the rea
+[14/39] ^3-10,^3-11,^3-12  (3 blk, 842 src, 4675 payload) … 7.4s  Because the object of inference (*anumeya*) is the g
+[15/39] ^3-13,^3-14,^3-15  (3 blk, 568 src, 4169 payload) … 8.8s  Some describe the classifications of inference (*anu
+[16/39] ^3-16  (1 blk, 172 src, 2766 payload) … 3.8s  The Mīmāṃsakas and others refute omniscience and so 
+[17/39] ^3-17  (1 blk, 163 src, 2578 payload) … 10.7s  The Vātsīputrīyas and other schools assert that even
+[18/39] ^3-18  (1 blk, 199 src, 2683 payload) … 8.4s  Since one observes smoke arising even from things ot
+[19/39] ^3-19,^3-20  (2 blk, 1050 src, 3833 payload) … 14.8s  The Sāṃkhyas assert seven types of relations (*samba
+[20/39] ^3-21,^3-22,^3-23,^3-24  (4 blk, 912 src, 3803 payload) … 9.9s  Because the Mīmāṃsakas do not perceive an omniscient
+[21/39] ^4-1  (1 blk, 397 src, 3659 payload) … 7.9s  The definition of this inference was taught by the B
+[22/39] ^4-2  (1 blk, 197 src, 3487 payload) … 4.2s  Furthermore, that reason is taught exclusively in th
+[23/39] ^4-3,^4-4,^4-5  (3 blk, 179 src, 3352 payload) … 2.4s  Regarding what is called the “result”:
+[24/39] ^4-6  (1 blk, 476 src, 2137 payload) … 6.2s  By refuting the notion that mere non-apprehension is
+[25/39] ^5-1,^5-2  (2 blk, 436 src, 3370 payload) … 13.1s  The Naiyāyikas and others maintain that inference fo
+[26/39] ^5-3,^5-4,^5-5,^5-6,^5-7,^5-8  (6 blk, 1116 src, 4796 payload) … 19.4s  All other logicians [hold that]: “For the time being
+[27/39] ^5-9,^5-10,^5-11,^5-12  (4 blk, 1030 src, 3927 payload) … 15.8s  Regarding those of our own schools who think: “Since
+[28/39] ^5-13,^5-14,^5-15,^5-16,^5-17,^5-18,^5-19  (7 blk, 1080 src, 4012 payload) … 11.4s  To exclude those [faults], the terms "present in the
+[29/39] ^5-20,^5-21  (2 blk, 397 src, 2559 payload) … 5.4s  By means of that, one also expresses contradictions 
+[30/39] ^5-22,^5-23,^5-24,^5-25  (4 blk, 928 src, 3744 payload) … 11.2s  The followers of Jaimini (Mīmāṃsakas) understand tha
+[31/39] ^5-26  (1 blk, 1041 src, 3983 payload) … 7.8s  The Naiyāyikas explain the definitions of fallacious
+[32/39] ^5-27,^5-28,^5-29,^5-30,^5-31,^5-32  (6 blk, 1133 src, 4935 payload) … 9.6s  The Vaiśeṣikas say: “That which is not established i
+[33/39] ^5-33,^5-34,^5-35  (3 blk, 668 src, 2828 payload) … 6.8s  Some of our own schools assert that even in an infer
+[34/39] ^5-36,^5-37  (2 blk, 496 src, 3510 payload) … 15.5s  The Naiyāyikas and others assert that, in addition t
+[35/39] ^5-38  (1 blk, 801 src, 3473 payload) … 9.5s  “Kapila and others possess attachment because they s
+[36/39] ^5-39,^5-40  (2 blk, 1155 src, 4240 payload) … 10.1s  To provide a mere illustration of the types of *jāti
+[37/39] ^5-41  (1 blk, 313 src, 2169 payload) … 4.2s  If one asks, "What then?"
+[38/39] ^b-1  (1 blk, 97 src, 2757 payload) … 3.9s  A Concise Summary of the Opposing Positions in the *
+[39/39] ^b-2  (1 blk, 107 src, 3058 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+90.5s  Translated and finalized by the Indian preceptor Śud
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDX-en.md  (102/102 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Ka_3CDX-en.jsonl
+calls  39 planned for 102 blocks; 102 blocks translated
+note   23 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→7, ^1-1: 1→5, ^1-2: 1→2, ^1-7: 1→2, ^1-16: 1→2, ^1-18: 1→3, ^1-19: 1→6, ^1-20: 1→3, ^2-5: 1→3, ^3-2: 1→11 …
+
+===== 2026-12-20T19:46:32 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDX.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 31 total, 0 already in ledger, 31 to do
+batching   : 2 call(s) for 31 heading(s)
+[1/2] 20 heading(s) ^0… 6.6s  A Brief Summary of the Opposing Positions in the *Ny
+[2/2] 11 heading(s) ^5-0… 2.7s  Inference for Others (*parārthānumāna*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Ka_3CDX-en.md  (31 heading(s) translated this run)

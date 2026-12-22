@@ -1,0 +1,38 @@
+
+===== 2026-12-21T07:03:58 blocks
+source     : 1-SOURCES/Commentaries/Na_3C98.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 48 total, 0 already in ledger, 48 to do
+batching   : 16 calls for 48 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1,^I-2  (2 blk, 293 src, 1447 payload) … 8.2s  In the language of India:
+[2/16] ^II-1  (1 blk, 1111 src, 2974 payload) … 7.3s  Regarding this:
+[3/16] ^1-1  (1 blk, 831 src, 1907 payload) … 6.1s  Now, the meaning of the individual components will b
+[4/16] ^1-2  (1 blk, 1445 src, 4462 payload) … 11.0s  Furthermore, in order to specify its distinction, it
+[5/16] ^1-3,^1-4,^1-5,^1-6  (4 blk, 1182 src, 2452 payload) … 9.8s  Furthermore, in order to specify its particular qual
+[6/16] ^1-7,^1-8,^1-9  (3 blk, 338 src, 2533 payload) … 2.8s  To the peerless Guide,
+[7/16] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1147 src, 3380 payload) … 9.2s  One’s own enrichment (*svasampad*) is characterized 
+[8/16] ^1-19,^1-20  (2 blk, 417 src, 3126 payload) … 3.2s  The so-called *saṃbhogakāya*, or Body of Perfect Enj
+[9/16] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (6 blk, 1035 src, 3692 payload) … 7.5s  Having thus briefly indicated the essential nature o
+[10/16] ^1-27,^1-28,^1-29  (3 blk, 993 src, 3497 payload) … 5.5s  If one asks what the distinction is: it is called "D
+[11/16] ^1-30,^1-31,^1-32,^1-33  (4 blk, 852 src, 4653 payload) … 7.0s  Then, the *nirmāṇakāya* [manifests] all the *tathāga
+[12/16] ^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (7 blk, 1175 src, 3025 payload) … 11.4s  Having thus taught the three bodies (*kāya*) by mean
+[13/16] ^1-41,^1-42  (2 blk, 442 src, 2684 payload) … 4.3s  Regarding the phrase “the seed of virtue called awak
+[14/16] ^a-1  (1 blk, 214 src, 2723 payload) … 3.2s  This King of Praises is the domain of the learned an
+[15/16] ^b-1  (1 blk, 84 src, 3004 payload) … 2.3s  This concludes the commentary on the *Praise to the 
+[16/16] ^b-2  (1 blk, 108 src, 2930 payload) … 1.9s  It was newly translated and edited by the Indian pre
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C98-en.md  (48/48 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3C98-en.jsonl
+calls  16 planned for 48 blocks; 48 blocks translated
+note   9 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^II-1: 1→6, ^1-1: 1→7, ^1-2: 1→18, ^1-3: 1→15, ^1-5: 1→2, ^1-7: 4→5, ^1-21: 1→5, ^1-35: 1→3
+
+===== 2026-12-21T07:05:39 --headings
+source     : 1-SOURCES/Commentaries/Na_3C98.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 5.3s  A Commentary on the Praise to the Three Bodies (*Tri
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C98-en.md  (12 heading(s) translated this run)

@@ -1,0 +1,711 @@
+
+===== 2026-12-20T13:09:40 blocks
+source     : 1-SOURCES/Commentaries/As_3CDx_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1295 total, 0 already in ledger, 1295 to do
+batching   : 624 calls for 1295 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/624] ^I-1  (1 blk, 161 src, 1135 payload) … 8.2s  In the language of India:
+[2/624] ^1-1  (1 blk, 160 src, 1662 payload) … 21.0s  In brief, this noble *Saṃdhinirmocana-sūtra* is taug
+[3/624] ^1-2  (1 blk, 111 src, 2040 payload) … 3.2s  Regarding that, the summarized meaning consists of t
+[4/624] ^1-3  (1 blk, 154 src, 2438 payload) … 6.1s  Regarding that, the presentation of the distinctions
+[5/624] ^1-4,^1-5  (2 blk, 246 src, 2771 payload) … 14.0s  Regarding that, the presentation of the distinctions
+[6/624] ^1-6  (1 blk, 249 src, 2547 payload) … 8.2s  If one asks at what time this was taught: it is from
+[7/624] ^1-7,^1-8  (2 blk, 338 src, 3005 payload) … 21.9s  If one asks by whom it was taught, it was the Perfec
+[8/624] ^1-9,^1-10  (2 blk, 299 src, 3182 payload) … 9.6s  Regarding the presentation of the specific character
+[9/624] ^1-11,^1-12  (2 blk, 399 src, 2940 payload) … 3.0s  If one asks, “In what does he reside?”
+[10/624] ^1-13,^1-14  (2 blk, 261 src, 2989 payload) … 4.2s  If one asks, "In what way does he abide?"
+[11/624] ^1-15  (1 blk, 182 src, 2751 payload) … 7.4s  With what kind of [retinue] does he dwell?
+[12/624] ^1-16,^1-17  (2 blk, 272 src, 2762 payload) … 3.4s  Regarding the excellence of the retinue of śrāvakas,
+[13/624] ^1-18,^1-19,^1-20  (3 blk, 666 src, 3166 payload) … 14.7s  Regarding the excellence of the assembly of bodhisat
+[14/624] ^1-21,^1-22  (2 blk, 490 src, 3487 payload) … 9.6s  Regarding the structural framework of the sūtras:
+[15/624] ^1-23  (1 blk, 927 src, 4095 payload) … 35.8s  Conventional truth should be understood as possessin
+[16/624] ^1-24  (1 blk, 357 src, 3806 payload) … 17.6s  Regarding the purpose: through this teaching of the 
+[17/624] ^1-25  (1 blk, 159 src, 2188 payload) … 11.7s  Regarding that, the "meaning of the words" refers to
+[18/624] ^1-26  (1 blk, 125 src, 2651 payload) … 4.3s  Regarding that, "connection" (saṃdhi) refers to link
+[19/624] ^1-27,^1-28,^1-29,^1-30,^1-31  (5 blk, 983 src, 4100 payload) … 20.7s  The response to objections (*codyaparihāra*) consist
+[20/624] ^1-32  (1 blk, 221 src, 2659 payload) … 20.0s  Following that, if the response to the objection wer
+[21/624] ^2-1  (1 blk, 259 src, 2859 payload) … 4.3s  Regarding this, the title of this sutra, *Ārya-saṃdh
+[22/624] ^2-2  (1 blk, 229 src, 3212 payload) … 5.0s  Regarding that, naming based on the location where i
+[23/624] ^2-3  (1 blk, 296 src, 3438 payload) … 10.9s  Naming based on the occasion of the person refers to
+[24/624] ^2-4  (1 blk, 245 src, 3503 payload) … 7.1s  Designation based on the occasion of an example refe
+[25/624] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (6 blk, 1065 src, 4418 payload) … 26.5s  Designation based on the subject matter refers to th
+[26/624] ^2-11,^2-12,^2-13,^2-14,^2-15  (5 blk, 1054 src, 3277 payload) … 22.8s  Furthermore, regarding the meaning of the title: it 
+[27/624] ^2-16  (1 blk, 171 src, 3332 payload) … 3.5s  Furthermore, just as one maintains a continuous succ
+[28/624] ^2-17  (1 blk, 1104 src, 4156 payload) … 22.6s  Thus, by this very occasion of indicating the title 
+[29/624] ^3-1,^3-2  (2 blk, 429 src, 1713 payload) … 32.6s  Having thus related the discourse on non-deceptivene
+[30/624] ^3-3  (1 blk, 192 src, 2554 payload) … 9.2s  Regarding that, first, the specific characteristics 
+[31/624] ^3-4,^3-5,^3-6  (3 blk, 1158 src, 4278 payload) … 28.5s  ! marker split failed; retrying 3 blocks singly
+    ^3-4 … 3.0s  If one asks at what time it was taught, it was at th
+    ^3-5 … 35.6s  Regarding this, the particle *evam* (translated here
+    ^3-6 … 8.4s  Alternatively, one should resolve: "I shall teach ex
+[32/624] ^3-7,^3-8,^3-9,^3-10,^3-11,^3-12  (6 blk, 1090 src, 2905 payload) … 35.9s  “I” means that I [heard it] directly from the Blesse
+[33/624] ^3-13  (1 blk, 1116 src, 3383 payload) … 19.0s  If that were the case, then periods such as the Age 
+[34/624] ^3-14,^3-15,^3-16,^3-17  (4 blk, 1106 src, 2390 payload) … 42.6s  If one asks, "By whom was it taught?"
+[35/624] ^3-18,^3-19,^3-20  (3 blk, 733 src, 4125 payload) … 33.7s  Furthermore, in another way of explaining the meanin
+[36/624] ^3-21  (1 blk, 252 src, 3529 payload) … 24.5s  Having thus presented the systematic classification 
+[37/624] ^3-22,^3-23  (2 blk, 909 src, 4155 payload) … 21.3s  This is presented by way of three types of perfectio
+[38/624] ^3-24,^3-25  (2 blk, 1029 src, 4557 payload) … 29.4s  Its perfections should be understood as being of eig
+[39/624] ^3-26,^3-27,^3-28,^3-29,^3-30,^3-31,^3-32  (7 blk, 1073 src, 4722 payload) … 14.8s  Regarding that, first, with reference to the teachin
+[40/624] ^3-33  (1 blk, 162 src, 2639 payload) … 36.3s  The term "emerging" (rab tu ’byung ba) signifies tha
+[41/624] ^3-34,^3-35,^3-36,^3-37  (4 blk, 1062 src, 3792 payload) … 26.5s  Having thus shown the excellence of color, one might
+[42/624] ^3-38  (1 blk, 142 src, 3205 payload) … 3.2s  "Abiding in a distinct manner" means abiding in a pa
+[43/624] ^3-39,^3-40,^3-41,^3-42  (4 blk, 512 src, 3821 payload) … 7.2s  Having thus taught the perfection of shape, one migh
+[44/624] ^3-43,^3-44  (2 blk, 1028 src, 3324 payload) … 30.3s  Having thus shown the perfection of measure, one mig
+[45/624] ^3-45,^3-46,^3-47,^3-48  (4 blk, 1018 src, 4139 payload) … 14.5s  Having thus demonstrated the excellence of the place
+[46/624] ^3-49,^3-50,^3-51,^3-52  (4 blk, 754 src, 3483 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+117.0s  If that is so, one might ask: how can that pure mund
+[47/624] ^3-53,^3-54,^3-55  (3 blk, 829 src, 3219 payload) … 18.7s  Having thus demonstrated the excellence of the cause
+[48/624] ^3-56  (1 blk, 930 src, 4085 payload) … 50.3s  What is called the "characteristic of representation
+[49/624] ^3-57,^3-58  (2 blk, 424 src, 4111 payload) … 9.5s  Having thus demonstrated the excellence of the natur
+[50/624] ^3-59,^3-60,^3-61  (3 blk, 819 src, 3195 payload) … 19.4s  Having thus demonstrated the excellence of the maste
+[51/624] ^3-62,^3-63,^3-64  (3 blk, 1108 src, 4473 payload) … 12.2s  Having thus demonstrated the excellence of the retin
+[52/624] ^3-65,^3-66,^3-67,^3-68  (4 blk, 1143 src, 3501 payload) … 18.3s  Having thus demonstrated the excellence of the locat
+[53/624] ^3-69  (1 blk, 424 src, 3927 payload) … 7.9s  It is not tenable to say that these are sustained by
+[54/624] ^3-70,^3-71,^3-72,^3-73,^3-74  (5 blk, 851 src, 4353 payload) … 9.3s  Having thus taught the excellence of resources, one 
+[55/624] ^3-75,^3-76,^3-77,^3-78  (4 blk, 852 src, 3332 payload) … 15.5s  Having thus taught the perfection of accomplishing a
+[56/624] ^3-79,^3-80  (2 blk, 604 src, 3408 payload) … 15.9s  Having thus taught the perfection of the absence of 
+[57/624] ^3-81,^3-82  (2 blk, 521 src, 3916 payload) … 10.0s  Having thus demonstrated the perfection of being wit
+[58/624] ^3-83  (1 blk, 994 src, 4248 payload) … 7.7s  Having thus taught the excellence of the location, i
+[59/624] ^3-84  (1 blk, 485 src, 4104 payload) … 14.6s  Having thus taught the excellence of the specific qu
+[60/624] ^3-85,^3-86,^3-87  (3 blk, 1077 src, 3639 payload) … 29.1s  Having thus taught the excellence of the vehicle, si
+[61/624] ^3-88  (1 blk, 442 src, 2976 payload) … 12.7s  Regarding the term "wishless" (*apraṇihita*): "wish"
+[62/624] ^3-89,^3-90,^3-91  (3 blk, 1039 src, 4383 payload) … 20.4s  Having thus taught the excellence of the gateway, si
+[63/624] ^3-92,^3-93  (2 blk, 610 src, 4330 payload) … 13.3s  “Adorned with infinite qualities” means that it is a
+[64/624] ^3-94  (1 blk, 261 src, 3719 payload) … 9.1s  If one asks, "In what way does he abide?"
+[65/624] ^3-95  (1 blk, 1234 src, 4730 payload) … 28.6s  Its perfection should be understood through twenty-o
+[66/624] ^3-96  (1 blk, 187 src, 1277 payload) … 10.4s  These twenty-one perfections are to be correlated, r
+[67/624] ^3-97  (1 blk, 587 src, 2173 payload) … 6.8s  Regarding that, first, with reference to demonstrati
+[68/624] ^3-98  (1 blk, 784 src, 3884 payload) … 18.0s  Following that, with the aim of demonstrating the sp
+[69/624] ^3-99  (1 blk, 429 src, 3549 payload) … 5.8s  Following that, with the aim of demonstrating the sp
+[70/624] ^3-100  (1 blk, 355 src, 2565 payload) … 9.0s  Following that, with reference to the teaching on th
+[71/624] ^3-101  (1 blk, 388 src, 3502 payload) … 8.4s  Following that, with the aim of demonstrating the di
+[72/624] ^3-102  (1 blk, 403 src, 3375 payload) … 10.2s  Following that, with the aim of demonstrating the sp
+[73/624] ^3-103  (1 blk, 400 src, 3531 payload) … 10.5s  Following that, with the aim of demonstrating the sp
+[74/624] ^3-104  (1 blk, 609 src, 3755 payload) … 5.5s  Following that, with the aim of demonstrating the sp
+[75/624] ^3-105  (1 blk, 582 src, 4134 payload) … 27.0s  Following that, with the aim of demonstrating the sp
+[76/624] ^3-106  (1 blk, 392 src, 3031 payload) … 4.5s  Following that, with the aim of demonstrating the sp
+[77/624] ^3-107  (1 blk, 954 src, 4543 payload) … 14.3s  Following that, with the aim of demonstrating the sp
+[78/624] ^3-108,^3-109,^3-110  (3 blk, 846 src, 4353 payload) … 11.4s  Following that, with the aim of demonstrating the sp
+[79/624] ^3-111  (1 blk, 371 src, 3768 payload) … 4.0s  Following that, with the aim of demonstrating the sp
+[80/624] ^3-112  (1 blk, 645 src, 4087 payload) … 20.4s  Following that, with the aim of demonstrating the sp
+[81/624] ^3-113  (1 blk, 690 src, 3440 payload) … 20.6s  Following that, with the aim of demonstrating the sp
+[82/624] ^3-114  (1 blk, 1183 src, 4081 payload) … 21.0s  Following that, with the aim of demonstrating the sp
+[83/624] ^3-115  (1 blk, 554 src, 1644 payload) … 10.9s  Following that, with the aim of demonstrating the sp
+[84/624] ^3-116,^3-117,^3-118  (3 blk, 794 src, 3435 payload) … 20.2s  Following that, it is said, “abiding in the Buddha’s
+[85/624] ^3-119  (1 blk, 430 src, 3527 payload) … 7.8s  Following that, with the aim of demonstrating the sp
+[86/624] ^3-120  (1 blk, 785 src, 4426 payload) … 21.7s  Following that, with the aim of demonstrating the di
+[87/624] ^3-121  (1 blk, 977 src, 4106 payload) … 19.4s  Following that, with reference to the specific quali
+[88/624] ^3-122  (1 blk, 304 src, 3775 payload) … 12.2s  Furthermore, in another enumeration, these twenty-on
+[89/624] ^3-123  (1 blk, 1216 src, 3117 payload) … 26.4s  Furthermore, what is that like?
+[90/624] ^3-124  (1 blk, 167 src, 1257 payload) … 7.7s  These twenty types of qualities are to be correlated
+[91/624] ^3-125  (1 blk, 696 src, 2241 payload) … 15.4s  In this regard, first, with reference to demonstrati
+[92/624] ^3-126  (1 blk, 655 src, 4015 payload) … 6.2s  Following that, with reference to demonstrating that
+[93/624] ^3-127  (1 blk, 418 src, 3273 payload) … 4.2s  Following that, with reference to demonstrating that
+[94/624] ^3-128  (1 blk, 689 src, 2898 payload) … 10.2s  Following that, with reference to demonstrating that
+[95/624] ^3-129  (1 blk, 599 src, 3469 payload) … 10.0s  Following that, with reference to demonstrating that
+[96/624] ^3-130  (1 blk, 372 src, 2986 payload) … 14.4s  Following that, with reference to demonstrating that
+[97/624] ^3-131  (1 blk, 545 src, 4155 payload) … 6.9s  Following that, with reference to demonstrating that
+[98/624] ^3-132  (1 blk, 432 src, 3834 payload) … 11.8s  Following that, with reference to demonstrating that
+[99/624] ^3-133  (1 blk, 374 src, 3900 payload) … 11.7s  Following that, with reference to demonstrating that
+[100/624] ^3-134  (1 blk, 533 src, 3764 payload) … 10.3s  Following that, with reference to the teaching that 
+[101/624] ^3-135  (1 blk, 344 src, 3746 payload) … 5.9s  Following that, with reference to demonstrating that
+[102/624] ^3-136  (1 blk, 356 src, 3673 payload) … 16.5s  Following that, with reference to demonstrating that
+[103/624] ^3-137  (1 blk, 407 src, 3429 payload) … 16.1s  Following that, with reference to demonstrating that
+[104/624] ^3-138  (1 blk, 551 src, 3718 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+88.0s  Following that, with reference to demonstrating that
+[105/624] ^3-139  (1 blk, 627 src, 4166 payload) … 7.1s  Following that, with reference to demonstrating that
+[106/624] ^3-140  (1 blk, 442 src, 3113 payload) … 4.6s  Following that, with reference to demonstrating that
+[107/624] ^3-141  (1 blk, 502 src, 2738 payload) … 14.5s  Following that, with reference to demonstrating that
+[108/624] ^3-142  (1 blk, 607 src, 4076 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.4s  Following that, with reference to demonstrating that
+[109/624] ^3-143  (1 blk, 566 src, 3199 payload) … 11.5s  Following that, with reference to demonstrating that
+[110/624] ^3-144  (1 blk, 453 src, 3008 payload) … 12.8s  Following that, with reference to demonstrating that
+[111/624] ^3-145  (1 blk, 283 src, 2546 payload) … 8.9s  Furthermore, in another enumeration, these twenty-on
+[112/624] ^3-146,^3-147  (2 blk, 387 src, 3685 payload) … 8.1s  Regarding that, the first limb is unsurpassed primor
+[113/624] ^3-148  (1 blk, 154 src, 3210 payload) … 5.2s  Regarding that, the very intellect that has thorough
+[114/624] ^3-149  (1 blk, 147 src, 2853 payload) … 9.4s  The very intellect that has realized the profound me
+[115/624] ^3-150  (1 blk, 147 src, 2760 payload) … 13.1s  The stainless intellect that has thoroughly realized
+[116/624] ^3-151  (1 blk, 212 src, 2676 payload) … 3.1s  The unsurpassed intellect that has perfectly realize
+[117/624] ^3-152,^3-153  (2 blk, 318 src, 3118 payload) … 3.5s  The second limb is unsurpassed abandonment. This is 
+[118/624] ^3-154  (1 blk, 247 src, 3002 payload) … 20.8s  Regarding that, realization characterized by the abs
+[119/624] ^3-155  (1 blk, 156 src, 2975 payload) … 3.8s  Because they are free from the obscuration of karmic
+[120/624] ^3-156  (1 blk, 233 src, 3030 payload) … 7.5s  This is taught by the statement, "Having no cognitiv
+[121/624] ^3-157,^3-158  (2 blk, 276 src, 3378 payload) … 4.5s  The third limb is my own application, which is taugh
+[122/624] ^3-159  (1 blk, 104 src, 2681 payload) … 17.4s  Regarding that, the purpose is indicated by the stat
+[123/624] ^3-160  (1 blk, 127 src, 2386 payload) … 7.2s  As for the method: it is indicated by the statement,
+[124/624] ^3-161  (1 blk, 171 src, 2387 payload) … 16.5s  The absence of total affliction (*saṃkleśa*) is indi
+[125/624] ^3-162  (1 blk, 191 src, 2560 payload) … 5.1s  This is shown by the statement, “He possesses a body
+[126/624] ^3-163,^3-164  (2 blk, 287 src, 3086 payload) … 23.2s  The fourth limb is the application of others. It is 
+[127/624] ^3-165  (1 blk, 185 src, 2759 payload) … 6.1s  Regarding that, the acceptance [of the position] is 
+[128/624] ^3-166  (1 blk, 171 src, 2658 payload) … 3.7s  Accomplishment is indicated by the statement, "havin
+[129/624] ^3-167,^3-168  (2 blk, 692 src, 3331 payload) … 32.1s  This is taught by the statement, “having realized th
+[130/624] ^3-169  (1 blk, 938 src, 4320 payload) … 32.6s  There is another enumeration by way of the inclusion
+[131/624] ^3-170  (1 blk, 337 src, 1427 payload) … 21.2s  Regarding these twenty-one aspects of excellence, th
+[132/624] ^3-171  (1 blk, 176 src, 2147 payload) … 17.2s  With what kind [of retinue] does he dwell?
+[133/624] ^3-172,^3-173,^3-174,^3-175  (4 blk, 1105 src, 3719 payload) … 40.9s  In that regard, first, with reference to the teachin
+[134/624] ^3-176,^3-177,^3-178,^3-179,^3-180,^3-181,^3-182  (7 blk, 1006 src, 4784 payload) … 38.4s  It is, for example, like seeing gold and the like as
+[135/624] ^3-183  (1 blk, 343 src, 2950 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+106.4s  Furthermore, in another sense, "thoroughbred" (*ājān
+[136/624] ^3-184  (1 blk, 867 src, 3825 payload) … 24.1s  In brief, there are four kinds of trepidation:
+[137/624] ^3-185,^3-186  (2 blk, 805 src, 4213 payload) … 19.0s  The perfections of that thoroughbred horse should be
+[138/624] ^3-187  (1 blk, 546 src, 3391 payload) … 13.9s  Regarding that, first, with reference to the teachin
+[139/624] ^3-188  (1 blk, 1263 src, 4348 payload) … 32.3s  Following that, with the aim of demonstrating the pe
+[140/624] ^3-189  (1 blk, 2540 src, 3630 payload) … long block, 3 parts … 66.7s  Following that, with the intention of demonstrating 
+[141/624] ^3-190  (1 blk, 361 src, 1451 payload) … 21.9s  Alternatively, it is for the sake of attaining untai
+[142/624] ^3-191,^3-192  (2 blk, 800 src, 3081 payload) … 8.8s  Following that, with reference to demonstrating the 
+[143/624] ^3-193  (1 blk, 528 src, 3619 payload) … 6.6s  Following that, with the aim of demonstrating the ex
+[144/624] ^3-194  (1 blk, 554 src, 4035 payload) … 26.1s  Following that, with reference to the teaching on th
+[145/624] ^3-195  (1 blk, 1473 src, 3986 payload) … 27.4s  Following that, with the aim of demonstrating the ex
+[146/624] ^3-196  (1 blk, 573 src, 1663 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+108.2s  Following that, with reference to the teaching on th
+[147/624] ^3-197  (1 blk, 434 src, 3060 payload) … 4.9s  Following that, with reference to teaching the excel
+[148/624] ^3-198  (1 blk, 746 src, 3037 payload) … 28.3s  Following that, with the intention of teaching the e
+[149/624] ^3-199  (1 blk, 381 src, 3217 payload) … 9.6s  Following that, with the aim of demonstrating the pe
+[150/624] ^3-200  (1 blk, 376 src, 2447 payload) … 16.0s  Following that, with the intention of demonstrating 
+[151/624] ^3-201,^3-202  (2 blk, 687 src, 3871 payload) … 21.1s  Following that, with the intention of demonstrating 
+[152/624] ^3-203,^3-204  (2 blk, 584 src, 3653 payload) … 11.4s  Having thus shown the excellence of the assembly of 
+[153/624] ^3-205  (1 blk, 159 src, 3456 payload) … 8.1s  In that regard, the excellence of the bodhisattvas i
+[154/624] ^3-206,^3-207,^3-208  (3 blk, 1182 src, 4352 payload) … 21.5s  Regarding the "great number": this is indicated by t
+[155/624] ^3-209  (1 blk, 201 src, 1669 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+129.0s  Alternatively, "bodhi" (*byang chub*) refers to poss
+[156/624] ^3-210  (1 blk, 243 src, 2234 payload) … 4.6s  Great qualities are to be understood by way of nine 
+[157/624] ^3-211  (1 blk, 428 src, 2982 payload) … 15.0s  Regarding that, "great diligence" is indicated by th
+[158/624] ^3-212  (1 blk, 379 src, 3577 payload) … 4.6s  The "great cause" is indicated by the statement, "de
+[159/624] ^3-213  (1 blk, 331 src, 3433 payload) … 11.6s  The "great object of focus" is taught by the stateme
+[160/624] ^3-214,^3-215  (2 blk, 970 src, 4144 payload) … 33.6s  Regarding the "great time":
+[161/624] ^3-216,^3-217  (2 blk, 853 src, 3033 payload) … 48.4s  What is called "conceptualization" (*vikalpa*) is sp
+[162/624] ^3-218  (1 blk, 1267 src, 4561 payload) … 47.9s  The freedom from all of these is for the sake of per
+[163/624] ^3-219  (1 blk, 510 src, 1600 payload) … 6.7s  The "great absence of desire" is indicated by the st
+[164/624] ^3-220  (1 blk, 360 src, 2643 payload) … 8.5s  Regarding the "great mental engagement," it is taugh
+[165/624] ^3-221  (1 blk, 374 src, 3656 payload) … 7.0s  Regarding "great realization":
+[166/624] ^3-222  (1 blk, 598 src, 3601 payload) … 18.0s  Regarding "great complete purity," it is taught by t
+[167/624] ^3-223  (1 blk, 700 src, 4261 payload) … 19.8s  Regarding "great realization":
+[168/624] ^3-224  (1 blk, 707 src, 3589 payload) … 9.1s  Regarding that, "great activity" is taught by the st
+[169/624] ^3-225,^3-226,^3-227,^3-228,^3-229  (5 blk, 1074 src, 4121 payload) … 19.2s  Furthermore, regarding another enumeration, the perf
+[170/624] ^3-230  (1 blk, 259 src, 2575 payload) … 15.5s  By correctly engaging in the complete abandonment of
+[171/624] ^3-231  (1 blk, 1120 src, 3936 payload) … 33.9s  In this regard, the teaching that "correctly enterin
+[172/624] ^3-232  (1 blk, 937 src, 2027 payload) … 21.1s  Engaging correctly in the complete abandonment of tr
+[173/624] ^3-233  (1 blk, 787 src, 4173 payload) … 25.5s  Engaging correctly in the complete abandonment of tr
+[174/624] ^3-234  (1 blk, 691 src, 3748 payload) … 8.6s  Engaging correctly in the complete abandonment of pr
+[175/624] ^3-235  (1 blk, 855 src, 3636 payload) … 19.8s  This is taught by the statement: “Those who have cor
+[176/624] ^3-236  (1 blk, 1053 src, 4365 payload) … 26.2s  Regarding the statement, “Those who have correctly e
+[177/624] ^3-237  (1 blk, 811 src, 1901 payload) … 12.8s  The teaching that "one who has correctly entered [th
+[178/624] ^3-238  (1 blk, 850 src, 3931 payload) … 42.6s  Engaging correctly in the complete abandonment of pr
+[179/624] ^3-239  (1 blk, 875 src, 4101 payload) … 41.3s  Regarding the phrase "having correctly entered into 
+[180/624] ^3-240  (1 blk, 372 src, 3629 payload) … 13.5s  The phrase “together with” (*sārdham*) means that in
+[181/624] ^4-1  (1 blk, 367 src, 2483 payload) … 8.4s  Having thus presented the summarized meaning by way 
+[182/624] ^4-2  (1 blk, 706 src, 3794 payload) … 21.6s  In that regard, the ultimate truth (*paramārthasatya
+[183/624] ^4-3,^4-4  (2 blk, 732 src, 3940 payload) … 18.6s  Regarding those eleven characteristics, the sūtra st
+[184/624] ^4-5,^4-6,^4-7  (3 blk, 1064 src, 4335 payload) … 18.4s  In this regard, first, the meaning of the words and 
+[185/624] ^4-8,^4-9,^4-10  (3 blk, 864 src, 3684 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+117.3s  With reference to that very [point], the presentatio
+[186/624] ^4-11  (1 blk, 1088 src, 4395 payload) … 42.5s  Regarding that, first, the meaning of the words and 
+[187/624] ^4-12,^4-13,^4-14,^4-15  (4 blk, 1148 src, 2432 payload) … 24.9s  Regarding that, by what reasoning is it established 
+[188/624] ^4-16  (1 blk, 763 src, 4284 payload) … 7.1s  If one asks, "How is it established that there is no
+[189/624] ^4-17  (1 blk, 826 src, 3775 payload) … 8.4s  How is it that non-duality is established because na
+[190/624] ^4-18  (1 blk, 521 src, 3567 payload) … 24.8s  Regarding the question, "In what way are all phenome
+[191/624] ^4-19  (1 blk, 854 src, 3276 payload) … 17.6s  In that regard, the conditioned is neither condition
+[192/624] ^4-20  (1 blk, 1240 src, 4496 payload) … 16.9s  Following that, with reference to that very point, t
+[193/624] ^4-21  (1 blk, 604 src, 1694 payload) … 12.1s  Then, the Noble *Saṃdhinirmocana-sūtra* also, taking
+[194/624] ^4-22  (1 blk, 838 src, 3453 payload) … 10.4s  Furthermore, if one asks what that is like: because 
+[195/624] ^4-23,^4-24  (2 blk, 747 src, 4206 payload) … 17.0s  Having thus presented the general meaning, I shall n
+[196/624] ^4-25,^4-26,^4-27,^4-28  (4 blk, 1162 src, 4478 payload) … 16.3s  “Arising from conceptualization” means that conceptu
+[197/624] ^4-29,^4-30,^4-31,^4-32,^4-33  (5 blk, 1108 src, 4074 payload) … 42.1s  If it is asked, "In that case, would it not be anoth
+[198/624] ^4-34,^4-35,^4-36,^4-37  (4 blk, 1007 src, 4338 payload) … 17.7s  The term "entity" (vastu) refers to the entity that 
+[199/624] ^4-38,^4-39,^4-40,^4-41,^4-42,^4-43  (6 blk, 1174 src, 4734 payload) … 31.8s  “Noble” (*ārya*) should be construed as the “noble u
+[200/624] ^4-44  (1 blk, 218 src, 3215 payload) … 6.2s  "Noble son, even that which is called 'unconditioned
+[201/624] ^4-45  (1 blk, 681 src, 3486 payload) … 37.8s  Below, the meaning of the words and so forth concern
+[202/624] ^4-46,^4-47  (2 blk, 810 src, 4017 payload) … 35.8s  Therefore, with the purpose of introducing that teac
+[203/624] ^4-48,^4-49,^4-50  (3 blk, 927 src, 4322 payload) … 20.2s  Regarding the statement, “In order to bring about th
+[204/624] ^4-51,^4-52  (2 blk, 967 src, 4678 payload) … 15.6s  The meaning illustrated by the examples is also twof
+[205/624] ^4-53,^4-54  (2 blk, 739 src, 4493 payload) … 12.4s  Regarding the two meanings illustrated by the exampl
+[206/624] ^4-55,^4-56,^4-57,^4-58,^4-59,^4-60,^4-61  (7 blk, 946 src, 4741 payload) … 13.8s  Having thus presented the general meaning, the meani
+[207/624] ^4-62,^4-63,^4-64,^4-65,^4-66,^4-67  (6 blk, 840 src, 3245 payload) … 14.1s  In that regard, those sentient beings who are not of
+[208/624] ^4-68,^4-69,^4-70  (3 blk, 660 src, 3420 payload) … 7.2s  The phrase “In this way, one applies subsequent conv
+[209/624] ^4-71,^4-72,^4-73,^4-74,^4-75,^4-76,^4-77  (7 blk, 1035 src, 4056 payload) … 21.3s  Now, the meaning of the words shall be explained thr
+[210/624] ^4-78,^4-79,^4-80,^4-81  (4 blk, 1035 src, 3582 payload) … 25.6s  Here, because [the discussion] is conducted from the
+[211/624] ^4-82,^4-83,^4-84,^4-85,^4-86  (5 blk, 1123 src, 4696 payload) … 29.9s  The statement “this which causes the mind to be delu
+[212/624] ^4-87,^4-88,^4-89  (3 blk, 747 src, 4113 payload) … 10.2s  Following that, the meaning of the words and so fort
+[213/624] ^4-90,^4-91,^4-92  (3 blk, 423 src, 3622 payload) … 19.9s  Regarding that, the first two lines of the root vers
+[214/624] ^4-93,^4-94,^4-95  (3 blk, 436 src, 2931 payload) … 18.2s  Regarding the two preceding root verses:
+[215/624] ^4-96,^4-97,^4-98,^4-99  (4 blk, 625 src, 3243 payload) … 7.9s  These two verses:
+[216/624] ^4-100,^4-101,^4-102  (3 blk, 1065 src, 4027 payload) … 29.9s  Having thus taught the thorough understanding of the
+[217/624] ^4-103,^4-104,^4-105  (3 blk, 924 src, 3826 payload) … 24.5s  Regarding the presentation of the method for establi
+[218/624] ^4-106,^4-107,^4-108  (3 blk, 1114 src, 4767 payload) … 23.6s  First, the meaning of the words and so forth concern
+[219/624] ^4-109,^4-110,^4-111,^4-112,^4-113,^4-114,^4-115,^4-116,^4-117  (9 blk, 1184 src, 3741 payload) … 30.6s  "In a very remote past" refers to the time when the 
+[220/624] ^4-118,^4-119,^4-120,^4-121,^4-122,^4-123,^4-124,^4-125,^4-126,^4-127  (10 blk, 1083 src, 3602 payload) … 21.4s  Regarding the phrase “even though they investigate t
+[221/624] ^4-128,^4-129,^4-130  (3 blk, 1049 src, 4035 payload) … 9.8s  Regarding the passage beginning with, “Bhagavān, I t
+[222/624] ^4-131,^4-132,^4-133  (3 blk, 634 src, 3230 payload) … 11.1s  Following that, the meaning of the words and so fort
+[223/624] ^4-134,^4-135,^4-136  (3 blk, 1186 src, 4252 payload) … 14.0s  By the phrase “It is just so,” the text emphasizes t
+[224/624] ^4-137,^4-138,^4-139,^4-140,^4-141  (5 blk, 745 src, 3580 payload) … 10.1s  “Expounded” (*vyavahṛta*) refers to the words of exp
+[225/624] ^4-142,^4-143  (2 blk, 720 src, 3612 payload) … 29.5s  The five faults are: the fault of seeking, the fault
+[226/624] ^4-144,^4-145,^4-146,^4-147,^4-148  (5 blk, 1140 src, 4437 payload) … 23.7s  Regarding that, I have taught that the ultimate (*pa
+[227/624] ^4-149  (1 blk, 328 src, 2562 payload) … 22.1s  Regarding the passage beginning with “Dharmodgata, t
+[228/624] ^4-150,^4-151  (2 blk, 720 src, 3575 payload) … 18.1s  Furthermore, Dharmodgata, I have explained that the 
+[229/624] ^4-152,^4-153,^4-154  (3 blk, 599 src, 3765 payload) … 6.7s  Furthermore, Dharmodgata, I have taught that the ult
+[230/624] ^4-155,^4-156,^4-157  (3 blk, 833 src, 3671 payload) … 10.1s  Furthermore, Dharmodgata, I have taught that the ult
+[231/624] ^4-158,^4-159,^4-160  (3 blk, 923 src, 4507 payload) … 9.2s  Furthermore, Dharmodgata, I have taught that the ult
+[232/624] ^4-161  (1 blk, 446 src, 3938 payload) … 18.7s  “Dharmodgata, therefore, by this enumeration as well
+[233/624] ^4-162,^4-163,^4-164  (3 blk, 774 src, 4075 payload) … 14.7s  Following that, the words establishing the manner in
+[234/624] ^4-165,^4-166,^4-167  (3 blk, 736 src, 4264 payload) … 15.7s  In this regard, the passage beginning with “a person
+[235/624] ^4-168,^4-169,^4-170  (3 blk, 675 src, 4081 payload) … 11.5s  The passage beginning with “those who have long been
+[236/624] ^4-171,^4-172  (2 blk, 491 src, 3587 payload) … 18.6s  The passage beginning with “those who for a long tim
+[237/624] ^4-173,^4-174  (2 blk, 540 src, 3609 payload) … 11.7s  The passage beginning with “those who for a long tim
+[238/624] ^4-175  (1 blk, 664 src, 3604 payload) … 12.8s  The passage beginning with “because of having long b
+[239/624] ^4-176  (1 blk, 964 src, 4245 payload) … 21.9s  “Dharmodgata, in the same way, no dialectician whats
+[240/624] ^4-177,^4-178,^4-179,^4-180  (4 blk, 972 src, 4595 payload) … 25.3s  ! marker split failed; retrying 4 blocks singly
+    ^4-177 … 7.9s  Following that, the meaning of the words and so fort
+    ^4-178 … 4.6s  Therefore, with the intention of teaching that, [the
+    ^4-179 … 5.6s  Inexpressible and entirely beyond conventional desig
+    ^4-180 … 11.4s  The five points thus spoken should be applied respec
+[241/624] ^4-181,^4-182,^4-183  (3 blk, 1025 src, 3957 payload) … 26.3s  Having thus taught the thorough knowledge of the cha
+[242/624] ^4-184,^4-185,^4-186  (3 blk, 700 src, 3442 payload) … 14.7s  Regarding the presentation of the characteristics of
+[243/624] ^4-187,^4-188,^4-189  (3 blk, 792 src, 3956 payload) … 24.6s  First, the meaning of the words and so forth for the
+[244/624] ^4-190,^4-191,^4-192,^4-193,^4-194  (5 blk, 1186 src, 4505 payload) … 31.9s  Following that, the meaning of the presentation of t
+[245/624] ^4-195  (1 blk, 331 src, 3122 payload) … 13.4s  In this context, "utterly deluded regarding designat
+[246/624] ^4-196  (1 blk, 1239 src, 4327 payload) … 21.0s  Furthermore, if one asks what that is like:
+[247/624] ^4-197  (1 blk, 570 src, 1660 payload) … 25.6s  Regarding the questions, “Which is the one who asser
+[248/624] ^4-198  (1 blk, 480 src, 3056 payload) … 31.8s  Regarding the phrase "those who are utterly deluded 
+[249/624] ^4-199  (1 blk, 1131 src, 3681 payload) … 24.8s  Furthermore, if one asks what that is like:
+[250/624] ^4-200,^4-201  (2 blk, 1039 src, 2323 payload) … 19.9s  Regarding the passage beginning with, “If the charac
+[251/624] ^4-202,^4-203  (2 blk, 1156 src, 3964 payload) … 24.9s  “Those who” refers to the former ones who were utter
+[252/624] ^4-204  (1 blk, 225 src, 1899 payload) … 9.5s  The phrase "one should know that they have not enter
+[253/624] ^4-205,^4-206,^4-207,^4-208  (4 blk, 1003 src, 3521 payload) … 19.8s  Following that, the meaning of the words and so fort
+[254/624] ^4-209  (1 blk, 263 src, 3446 payload) … 6.6s  The meaning of those words is as follows: because th
+[255/624] ^4-210  (1 blk, 1004 src, 4617 payload) … 16.7s  Regarding the passage beginning with “Suviśuddhamati
+[256/624] ^4-211,^4-212,^4-213,^4-214,^4-215,^4-216  (6 blk, 1170 src, 4967 payload) … 8.9s  Following that, the meaning of the words and so fort
+[257/624] ^4-217,^4-218,^4-219,^4-220  (4 blk, 500 src, 3428 payload) … 13.0s  By cultivating vipaśyanā and
+[258/624] ^4-221,^4-222,^4-223  (3 blk, 959 src, 3577 payload) … 21.4s  Having thus taught the thorough understanding of the
+[259/624] ^4-224,^4-225,^4-226  (3 blk, 729 src, 3538 payload) … 11.3s  The presentation of the defining characteristics of 
+[260/624] ^4-227,^4-228,^4-229  (3 blk, 1004 src, 4315 payload) … 8.6s  First, the definition of *abhimāna* (conceited pride
+[261/624] ^4-230,^4-231  (2 blk, 543 src, 4353 payload) … 16.7s  The pride of apprehension (*grāhaka-abhimāna*) consi
+[262/624] ^4-232  (1 blk, 1656 src, 5253 payload) … long block, 2 parts … 36.1s  Having thus presented the general meaning, I shall n
+[263/624] ^4-233,^4-234,^4-235  (3 blk, 1150 src, 2434 payload) … 20.5s  Those sixty-four classes of sentient beings are to b
+[264/624] ^4-236  (1 blk, 902 src, 3862 payload) … 12.2s  "One possessed of manifest pride" (*abhimānika*) ref
+[265/624] ^4-237,^4-238,^4-239  (3 blk, 1075 src, 4538 payload) … 34.0s  Regarding the phrase “by teaching the clear realizat
+[266/624] ^4-240,^4-241  (2 blk, 421 src, 3481 payload) … 11.6s  Having thoroughly realized the ultimate selflessness
+[267/624] ^4-242  (1 blk, 1000 src, 3993 payload) … 16.1s  Through the four—thoroughly knowing the truths, aban
+[268/624] ^4-243,^4-244  (2 blk, 925 src, 2209 payload) … 10.6s  Regarding the cultivation of what is called “the vis
+[269/624] ^4-245,^4-246,^4-247  (3 blk, 965 src, 4669 payload) … 14.2s  Following that, the meaning of the words and so fort
+[270/624] ^4-248,^4-249,^4-250  (3 blk, 721 src, 3850 payload) … 25.1s  Thus, this teaching on the ultimate—which possesses 
+[271/624] ^4-251  (1 blk, 1771 src, 4827 payload) … long block, 2 parts … 59.0s  Now, the meaning of these words will be explained.
+[272/624] ^4-252,^4-253,^4-254  (3 blk, 1139 src, 2423 payload) … 29.0s  Regarding that, what is called “the pride of apprehe
+[273/624] ^4-255,^4-256,^4-257  (3 blk, 1130 src, 4097 payload) … 17.4s  Regarding that, "thoroughly refined" refers to the r
+[274/624] ^4-258,^4-259,^4-260  (3 blk, 1185 src, 4754 payload) … 21.4s  Regarding the phrase, “having thoroughly realized th
+[275/624] ^4-261,^4-262,^4-263  (3 blk, 924 src, 3434 payload) … 26.9s  The phrase “by means of that very support” means “wi
+[276/624] ^4-264,^4-265,^4-266  (3 blk, 1177 src, 4752 payload) … 34.2s  Regarding that, the "conceit of overestimating the d
+[277/624] ^4-267,^4-268,^4-269,^4-270,^4-271,^4-272  (6 blk, 776 src, 3316 payload) … 30.8s  Regarding the statement, “If it were conditioned (*s
+[278/624] ^4-273  (1 blk, 603 src, 2848 payload) … 12.8s  Regarding the phrase “because it is precisely that w
+[279/624] ^4-274,^4-275,^4-276,^4-277,^4-278,^4-279,^4-280  (7 blk, 1139 src, 4692 payload) … 20.3s  Following that, the meaning of the words and so fort
+[280/624] ^4-281,^4-282,^4-283,^4-284,^4-285,^4-286  (6 blk, 1096 src, 3540 payload) … 21.1s  Following that, the meaning of the words and so fort
+[281/624] ^4-287  (1 blk, 166 src, 2746 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+95.9s  The explanation of the meaning of the words and so f
+[282/624] ^4-288,^4-289,^4-290  (3 blk, 1186 src, 3861 payload) … 22.2s  Having thus presented the structural framework of th
+[283/624] ^4-291,^4-292,^4-293,^4-294  (4 blk, 1001 src, 2779 payload) … 9.7s  Following that, because one must become skilled in t
+[284/624] ^4-295  (1 blk, 410 src, 4007 payload) … 5.9s  Following that, since one must become skilled in the
+[285/624] ^4-296,^4-297,^4-298,^4-299  (4 blk, 797 src, 3895 payload) … 12.7s  First, the meaning of the words and so forth for the
+[286/624] ^4-300,^4-301,^4-302,^4-303,^4-304,^4-305,^4-306  (7 blk, 1100 src, 3709 payload) … 18.0s  First, the meaning of the words of the initial inqui
+[287/624] ^4-307,^4-308  (2 blk, 705 src, 3318 payload) … 17.2s  Thus, regarding the statement that a bodhisattva is 
+[288/624] ^4-309,^4-310  (2 blk, 626 src, 4326 payload) … 9.3s  Alternatively, what is called “mind” (*manas*) refer
+[289/624] ^4-311,^4-312  (2 blk, 554 src, 4103 payload) … 8.3s  What are their bases?
+[290/624] ^4-313,^4-314  (2 blk, 690 src, 3783 payload) … 33.1s  What are their objects of observation?
+[291/624] ^4-315  (1 blk, 99 src, 3677 payload) … 3.0s  What are their companions? They are the mental facto
+[292/624] ^4-316,^4-317,^4-318  (3 blk, 1116 src, 4634 payload) … 26.3s  What are their functions? In brief, there are four t
+[293/624] ^4-319,^4-320  (2 blk, 949 src, 4100 payload) … 20.4s  Furthermore, among the other collections of consciou
+[294/624] ^4-321,^4-322  (2 blk, 592 src, 3942 payload) … 15.5s  Regarding that, if one asks how the existence of the
+[295/624] ^4-323,^4-324,^4-325,^4-326  (4 blk, 1176 src, 4128 payload) … 32.9s  In that regard, how is it that without the *ālayavij
+[296/624] ^4-327,^4-328  (2 blk, 569 src, 3979 payload) … 15.6s  Furthermore, the ālayavijñāna takes up the body simu
+[297/624] ^4-329  (1 blk, 641 src, 4086 payload) … 14.1s  If one asks, "How is it that without the *ālayavijñā
+[298/624] ^4-330  (1 blk, 439 src, 3939 payload) … 5.3s  If one asks, "In what way would it be impossible for
+[299/624] ^4-331  (1 blk, 409 src, 2756 payload) … 9.2s  How is it that, if the *ālayavijñāna* did not exist,
+[300/624] ^4-332  (1 blk, 564 src, 4049 payload) … 14.5s  If one asks, "In what way would karma be impossible 
+[301/624] ^4-333  (1 blk, 402 src, 3014 payload) … 5.8s  How is it that, if the *ālaya-vijñāna* did not exist
+[302/624] ^4-334  (1 blk, 377 src, 2511 payload) … 8.6s  If one asks: How is it that, in the absence of the *
+[303/624] ^4-335  (1 blk, 493 src, 3666 payload) … 21.4s  How is it that, if the *ālaya-vijñāna* did not exist
+[304/624] ^4-336  (1 blk, 465 src, 3950 payload) … 5.3s  In that regard, what is the presentation of its enga
+[305/624] ^4-337  (1 blk, 411 src, 2785 payload) … 15.3s  Regarding that, what is the presentation of engageme
+[306/624] ^4-338  (1 blk, 895 src, 4372 payload) … 14.4s  Regarding that, the representation of the external e
+[307/624] ^4-339  (1 blk, 826 src, 4104 payload) … 20.2s  That *ālaya-vijñāna* should be described as having a
+[308/624] ^4-340,^4-341  (2 blk, 1008 src, 4349 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+105.6s  In that regard, what is the presentation of the enga
+[309/624] ^4-342  (1 blk, 752 src, 4297 payload) … 12.9s  Regarding that, since they are mutually conditioning
+[310/624] ^4-343  (1 blk, 1073 src, 4033 payload) … 9.6s  In that regard, the evolving consciousness (*pravṛtt
+[311/624] ^4-344,^4-345  (2 blk, 805 src, 4586 payload) … 26.4s  In that regard, what is the presentation of its enga
+[312/624] ^4-346  (1 blk, 965 src, 4004 payload) … 28.4s  In that regard, among humans, the gods of the desire
+[313/624] ^4-347  (1 blk, 590 src, 3980 payload) … 19.4s  Thus, although the evolving consciousnesses, adventi
+[314/624] ^4-348,^4-349  (2 blk, 879 src, 3532 payload) … 14.7s  In that regard, what is the presentation of the reve
+[315/624] ^4-350  (1 blk, 619 src, 3955 payload) … 14.2s  One should understand that the basis of that *ālayav
+[316/624] ^4-351,^4-352,^4-353  (3 blk, 1080 src, 3958 payload) … 17.6s  The characteristic of the abandonment of that *ālaya
+[317/624] ^4-354,^4-355,^4-356,^4-357  (4 blk, 811 src, 3432 payload) … 24.5s  Regarding the various ways in which *citta* (mind), 
+[318/624] ^4-358,^4-359,^4-360  (3 blk, 1055 src, 3949 payload) … 15.8s  Regarding the question, “To what extent is a bodhisa
+[319/624] ^4-361,^4-362,^4-363,^4-364,^4-365,^4-366  (6 blk, 1032 src, 3802 payload) … 21.8s  Following that, the meaning of the words and so fort
+[320/624] ^4-367,^4-368,^4-369,^4-370,^4-371,^4-372,^4-373,^4-374  (8 blk, 1190 src, 3949 payload) … 20.5s  First, the meaning of the terms and so forth that se
+[321/624] ^4-375  (1 blk, 1662 src, 3720 payload) … long block, 2 parts … 38.3s  Furthermore, regarding the occasion of the womb-born
+[322/624] ^4-376,^4-377,^4-378,^4-379  (4 blk, 1038 src, 2322 payload) … 16.1s  Since those born miraculously (*upapāduka*) possess 
+[323/624] ^4-380,^4-381,^4-382,^4-383,^4-384,^4-385,^4-386  (7 blk, 895 src, 3967 payload) … 21.2s  Regarding the phrase “entering”: at that time, the *
+[324/624] ^4-387,^4-388  (2 blk, 967 src, 3820 payload) … 18.6s  Previously, the two types of objects of the *ālayavi
+[325/624] ^4-389,^4-390  (2 blk, 407 src, 4239 payload) … 17.2s  Thus, based upon these two types of internal appropr
+[326/624] ^4-391,^4-392,^4-393  (3 blk, 1133 src, 4742 payload) … 11.8s  Following that, the meaning of the words and so fort
+[327/624] ^4-394,^4-395,^4-396  (3 blk, 716 src, 3623 payload) … 11.1s  The teaching as an antidote to extreme delusion rega
+[328/624] ^4-397,^4-398  (2 blk, 868 src, 4071 payload) … 11.0s  First, in order to serve as an antidote to extreme c
+[329/624] ^4-399,^4-400,^4-401  (3 blk, 946 src, 4438 payload) … 13.9s  Following that, the meaning of the words and so fort
+[330/624] ^4-402,^4-403,^4-404  (3 blk, 1056 src, 4855 payload) … 24.9s  Why is it called the *ālayavijñāna* (storehouse cons
+[331/624] ^4-405,^4-406,^4-407  (3 blk, 817 src, 3661 payload) … 7.1s  Furthermore, in another sense, because it is the bas
+[332/624] ^4-408,^4-409,^4-410  (3 blk, 1135 src, 4644 payload) … 17.6s  Alternatively, in another sense, these four phrases 
+[333/624] ^4-411,^4-412  (2 blk, 603 src, 3501 payload) … 18.2s  Because it is thoroughly accumulated by the seeds of
+[334/624] ^4-413,^4-414,^4-415,^4-416  (4 blk, 1055 src, 3970 payload) … 21.1s  Following that, the meaning of the words and so fort
+[335/624] ^4-417,^4-418,^4-419,^4-420,^4-421  (5 blk, 1076 src, 3795 payload) … 19.7s  By the phrase “forms,” those forms that are invisibl
+[336/624] ^4-422,^4-423  (2 blk, 1036 src, 4276 payload) … 26.0s  The presentation of the engagement through associati
+[337/624] ^4-424  (1 blk, 836 src, 4422 payload) … 12.0s  If one asks, "Why are they fixed at exactly five?"
+[338/624] ^4-425  (1 blk, 586 src, 3791 payload) … 8.5s  These five omnipresent factors arise simultaneously 
+[339/624] ^4-426,^4-427  (2 blk, 1101 src, 3839 payload) … 27.8s  Those other mental factors (*caitasika*) that arise 
+[340/624] ^4-428,^4-429  (2 blk, 812 src, 2844 payload) … 24.8s  Regarding that, "arisen from presence" refers to the
+[341/624] ^4-430  (1 blk, 476 src, 3743 payload) … 4.0s  In that regard, first, focusing on the specific char
+[342/624] ^4-431  (1 blk, 801 src, 4224 payload) … 21.1s  Regarding the simultaneous observation of the specif
+[343/624] ^4-432  (1 blk, 501 src, 3518 payload) … 12.4s  Those five sensory consciousnesses that arise simult
+[344/624] ^4-433  (1 blk, 749 src, 3119 payload) … 9.7s  Regarding that, "investigation" (*paryeṣaṇā*) refers
+[345/624] ^4-434  (1 blk, 770 src, 3753 payload) … 6.4s  In that regard, when that mental consciousness (*man
+[346/624] ^4-435,^4-436  (2 blk, 947 src, 4096 payload) … 30.3s  Regarding that, "ascertainment" (*niścaya*) occurs a
+[347/624] ^4-437  (1 blk, 419 src, 3962 payload) … 13.8s  Thus, regarding these three types of mind, one shoul
+[348/624] ^4-438  (1 blk, 1006 src, 3893 payload) … 15.7s  Regarding that, it was previously stated that the pa
+[349/624] ^4-439  (1 blk, 443 src, 1533 payload) … 8.1s  In that regard, why is it that the mental consciousn
+[350/624] ^4-440  (1 blk, 1084 src, 3382 payload) … 21.8s  Previously, it was stated that the five sensory cons
+[351/624] ^4-441  (1 blk, 586 src, 1676 payload) … 6.3s  Thus, there is no contradiction in the fact that the
+[352/624] ^4-442  (1 blk, 942 src, 3534 payload) … 9.7s  Regarding that, at the stage when the mind first ari
+[353/624] ^4-443,^4-444  (2 blk, 1088 src, 4698 payload) … 12.3s  At the stage when the mind of seeking (*paryeṣaka-ci
+[354/624] ^4-445  (1 blk, 2874 src, 5539 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+146.7s  In that way, the mental consciousness (*manovijñāna*
+[355/624] ^4-446  (1 blk, 578 src, 1668 payload) … 24.8s  Regarding the statement that “the five door-consciou
+[356/624] ^4-447,^4-448  (2 blk, 1179 src, 4000 payload) … 31.8s  Furthermore, the mental consciousness that arises fr
+[357/624] ^4-449  (1 blk, 1317 src, 3483 payload) … 20.0s  Although the five sense consciousnesses (*pañcavijñā
+[358/624] ^4-450,^4-451  (2 blk, 920 src, 2204 payload) … 8.2s  These have been presented as a general explanation o
+[359/624] ^4-452  (1 blk, 1712 src, 5033 payload) … long block, 2 parts … 28.6s  Regarding this, some might think: "When the Bhagavān
+[360/624] ^4-453  (1 blk, 1437 src, 2527 payload) … 19.4s  Regarding the claim that "induced by the visual cons
+[361/624] ^4-454,^4-455  (2 blk, 714 src, 1998 payload) … 12.8s  Teaching in such a manner, in this context of defini
+[362/624] ^4-456  (1 blk, 601 src, 3567 payload) … 6.0s  The phrase "the conceptual mental consciousness also
+[363/624] ^4-457  (1 blk, 1774 src, 5128 payload) … long block, 2 parts … 23.2s  If a single eye-consciousness (*cakṣurvijñāna*) aris
+[364/624] ^4-458  (1 blk, 1177 src, 2267 payload) … 22.9s  Therefore, that mental consciousness (*manovijñāna*)
+[365/624] ^4-459  (1 blk, 794 src, 1884 payload) … 12.1s  To summarize, the objects of mental consciousness (*
+[366/624] ^4-460  (1 blk, 561 src, 3769 payload) … 8.0s  Thus, regarding this presentation of the specific cl
+[367/624] ^4-461  (1 blk, 669 src, 3321 payload) … 11.8s  That locus is not fixed. To begin with, during the s
+[368/624] ^4-462  (1 blk, 844 src, 3677 payload) … 12.0s  During the states of falling asleep or fainting, whi
+[369/624] ^4-463  (1 blk, 899 src, 4313 payload) … 18.8s  In this regard, if one asks: "Is whoever possesses t
+[370/624] ^4-464,^4-465  (2 blk, 1194 src, 4796 payload) … 13.1s  Regarding this section explaining the manner in whic
+[371/624] ^4-466  (1 blk, 83 src, 2751 payload) … 2.5s  One might ask: "If it were sufficient to show a sing
+[372/624] ^4-467  (1 blk, 3763 src, 6723 payload) … long block, 4 parts … 79.1s  While a single example would suffice to illustrate t
+[373/624] ^4-468  (1 blk, 2010 src, 3100 payload) … long block, 2 parts … 28.7s  The statement, "neither is it completely transformed
+[374/624] ^4-469  (1 blk, 4902 src, 5992 payload) … long block, 5 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+168.1s  Regarding the presentation of reasoning here, for th
+[375/624] ^4-470  (1 blk, 1663 src, 2753 payload) … long block, 2 parts …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+130.7s  Even though it has been established through reasonin
+[376/624] ^4-471,^4-472  (2 blk, 954 src, 2238 payload) … 23.0s  The Bhagavān taught that past, future, and present *
+[377/624] ^4-473  (1 blk, 1870 src, 3970 payload) … long block, 2 parts … 37.8s  Therefore, the Bhagavān taught that past and future 
+[378/624] ^4-474  (1 blk, 845 src, 1935 payload) … 15.2s  Following that, I shall explain the meaning of the w
+[379/624] ^4-475  (1 blk, 1126 src, 4501 payload) … 16.8s  Regarding that which is called "knowing the system o
+[380/624] ^4-476  (1 blk, 490 src, 1580 payload) … 6.6s  Regarding "knowledge": it is the analytical primordi
+[381/624] ^4-477  (1 blk, 758 src, 3012 payload) … 17.3s  "Relying and abiding" means that, having relied upon
+[382/624] ^4-478  (1 blk, 509 src, 3713 payload) … 19.1s  Nevertheless, when the Tathāgata designates a bodhis
+[383/624] ^4-479  (1 blk, 591 src, 3162 payload) … 13.2s  Regarding the phrase "the remedy for extreme delusio
+[384/624] ^4-480  (1 blk, 1254 src, 3950 payload) … 16.4s  In that regard, what is the presentation of the reve
+[385/624] ^4-481,^4-482  (2 blk, 886 src, 2170 payload) … 9.8s  “Realization” (*abhisamaya*) refers to the process o
+[386/624] ^4-483  (1 blk, 334 src, 3691 payload) … 10.6s  What is called "mental engagement" (*manasikāra*) is
+[387/624] ^4-484  (1 blk, 1364 src, 4662 payload) … 30.2s  Immediately upon the transformation of the basis (*ā
+[388/624] ^4-485  (1 blk, 1953 src, 3043 payload) … long block, 2 parts … 33.4s  Thus, by way of establishing the root of total affli
+[389/624] ^4-486,^4-487,^4-488,^4-489  (4 blk, 975 src, 2259 payload) … 22.0s  Having thus presented the general meaning, I shall n
+[390/624] ^4-490,^4-491,^4-492,^4-493,^4-494  (5 blk, 1018 src, 4600 payload) … 17.4s  Furthermore, the phrase “as it truly is” (yathābhūta
+[391/624] ^4-495,^4-496,^4-497,^4-498  (4 blk, 1167 src, 3912 payload) … 25.2s  By the phrase “even though they perceive” (*dmigs ky
+[392/624] ^4-499  (1 blk, 1321 src, 4930 payload) … 36.3s  Following that, I shall explain the meaning of the w
+[393/624] ^4-500,^4-501,^4-502,^4-503,^4-504,^4-505,^4-506  (7 blk, 1050 src, 2334 payload) … 20.9s  In this regard, because the Blessed One taught and e
+[394/624] ^4-507,^4-508,^4-509  (3 blk, 1078 src, 3422 payload) … 17.2s  Regarding the statement, “it flows like the current 
+[395/624] ^4-510,^4-511  (2 blk, 877 src, 4015 payload) … 11.9s  Having thus taught how the definition of conventiona
+[396/624] ^4-512,^4-513,^4-514,^4-515,^4-516  (5 blk, 918 src, 4382 payload) … 27.3s  First, the meaning of the words of the initial inqui
+[397/624] ^4-517,^4-518  (2 blk, 746 src, 3258 payload) … 20.4s  Regarding the question, “To what extent is a bodhisa
+[398/624] ^4-519  (1 blk, 284 src, 3611 payload) … 5.4s  Following that, the meaning of the words and so fort
+[399/624] ^4-520  (1 blk, 1056 src, 4250 payload) … 24.0s  In this extensive teaching, the expertise regarding 
+[400/624] ^4-521,^4-522,^4-523  (3 blk, 1068 src, 2352 payload) … 17.3s  The so-called "characteristic of the dependent" (*pa
+[401/624] ^4-524  (1 blk, 266 src, 3237 payload) … 19.9s  Following that, the meaning of the words and so fort
+[402/624] ^4-525,^4-526,^4-527,^4-528  (4 blk, 1009 src, 3422 payload) … 33.3s  Regarding the presentation of the characteristics of
+[403/624] ^4-529,^4-530,^4-531  (3 blk, 761 src, 3699 payload) … 21.8s  Regarding the purpose of realization: This is taught
+[404/624] ^4-532  (1 blk, 513 src, 3619 payload) … 17.0s  Regarding that, first, the meaning of the words and 
+[405/624] ^4-533,^4-534,^4-535  (3 blk, 915 src, 4229 payload) … 14.9s  First, I shall explain the meaning of the words and 
+[406/624] ^4-536,^4-537,^4-538,^4-539,^4-540  (5 blk, 1070 src, 3296 payload) … 21.4s  Regarding the statement, "The teaching on the charac
+[407/624] ^4-541,^4-542,^4-543  (3 blk, 688 src, 3455 payload) … 6.6s  “Specific distinction” (*viśeṣa*) refers to such con
+[408/624] ^4-544  (1 blk, 557 src, 3452 payload) … 12.3s  What is called "establishment" (vyavasthāna) refers 
+[409/624] ^4-545,^4-546,^4-547  (3 blk, 753 src, 4458 payload) … 9.1s  Following that, I shall explain the meaning of the w
+[410/624] ^4-548  (1 blk, 1045 src, 4327 payload) … 20.0s  Regarding the statement, “The teaching on the charac
+[411/624] ^4-549  (1 blk, 317 src, 3871 payload) … 8.0s  In that case, since the characteristic of the depend
+[412/624] ^4-550  (1 blk, 729 src, 2717 payload) … 7.8s  Following that, the meaning of the words and so fort
+[413/624] ^4-551  (1 blk, 917 src, 3824 payload) … 12.0s  Regarding the phrase "the teaching of the characteri
+[414/624] ^4-552  (1 blk, 727 src, 4063 payload) … 10.2s  Following that, I shall explain the meaning of the w
+[415/624] ^4-553  (1 blk, 1330 src, 4320 payload) … 19.5s  Regarding the statement, “The teaching on the defini
+[416/624] ^4-554  (1 blk, 490 src, 1580 payload) … 10.7s  In that case, the characteristic of the thoroughly e
+[417/624] ^4-555  (1 blk, 338 src, 2890 payload) … 4.1s  Following that, the meaning of the words and so fort
+[418/624] ^4-556  (1 blk, 218 src, 3757 payload) … 3.2s  In this regard, first, the meaning of the words and 
+[419/624] ^4-557  (1 blk, 1029 src, 3833 payload) … 8.1s  Regarding the phrase "teaching the definition of phe
+[420/624] ^4-558  (1 blk, 233 src, 1323 payload) … 3.4s  Following that, the meaning of the words and so fort
+[421/624] ^4-559  (1 blk, 967 src, 2740 payload) … 19.5s  Regarding the statement, “The teaching on the charac
+[422/624] ^4-560,^4-561  (2 blk, 929 src, 2213 payload) … 13.6s  Following that, the meaning of the words and so fort
+[423/624] ^4-562,^4-563  (2 blk, 1077 src, 4898 payload) … 14.4s  Following that, the meaning of the words and so fort
+[424/624] ^4-564,^4-565  (2 blk, 688 src, 4169 payload) … 12.8s  Following that, the meaning of the words and so fort
+[425/624] ^4-566  (1 blk, 561 src, 3549 payload) … 11.9s  Regarding that, first, I shall explain the meaning o
+[426/624] ^4-567  (1 blk, 885 src, 3542 payload) … 9.9s  It is said: "For example, just as a very clear cryst
+[427/624] ^4-568  (1 blk, 804 src, 4099 payload) … 9.1s  Following that, I shall explain the meaning of the w
+[428/624] ^4-569  (1 blk, 1256 src, 4383 payload) … 14.2s  Following that, the meaning of the words and so fort
+[429/624] ^4-570,^4-571  (2 blk, 562 src, 1846 payload) … 13.9s  Following that, the meaning of the words and so fort
+[430/624] ^4-572  (1 blk, 943 src, 3686 payload) … 26.0s  Regarding that, first, I shall explain the meaning o
+[431/624] ^4-573  (1 blk, 763 src, 4297 payload) … 24.2s  Following that, I shall explain the meaning of the w
+[432/624] ^4-574  (1 blk, 942 src, 3942 payload) … 18.6s  Following that, I shall explain the meaning of the w
+[433/624] ^4-575,^4-576  (2 blk, 823 src, 4567 payload) … 14.0s  Following that, the meaning of the words and so fort
+[434/624] ^4-577  (1 blk, 1046 src, 4491 payload) … 26.0s  In this regard, first, I shall explain the meaning o
+[435/624] ^4-578  (1 blk, 1112 src, 2202 payload) … 21.4s  Following that, I shall explain the meaning of the w
+[436/624] ^4-579  (1 blk, 1355 src, 2445 payload) … 28.5s  Following that, I shall explain the meaning of the w
+[437/624] ^4-580,^4-581  (2 blk, 843 src, 2127 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.0s  Following that, the meaning of the words and so fort
+[438/624] ^4-582  (1 blk, 890 src, 4350 payload) … 25.2s  Regarding that, first, the meaning of the words and 
+[439/624] ^4-583  (1 blk, 942 src, 4291 payload) … 10.2s  Following that, I shall explain the meaning of the w
+[440/624] ^4-584  (1 blk, 570 src, 1660 payload) … 16.8s  By means of these points, the meaning of the terms t
+[441/624] ^4-585  (1 blk, 438 src, 2928 payload) … 7.5s  Regarding that, first, thorough knowledge by way of 
+[442/624] ^4-586  (1 blk, 366 src, 2650 payload) … 6.1s  Following that, thorough knowledge by way of cultiva
+[443/624] ^4-587  (1 blk, 1216 src, 4458 payload) … 17.0s  Following that, "the absence of activity as its resu
+[444/624] ^4-588  (1 blk, 238 src, 1328 payload) … 10.2s  The first verse teaches the actual summary of the pu
+[445/624] ^4-589,^4-590,^4-591,^4-592  (4 blk, 1039 src, 2974 payload) … 16.9s  Having thus taught the thorough knowledge of the def
+[446/624] ^4-593  (1 blk, 312 src, 2931 payload) … 7.6s  Regarding that, first the meaning of the words of th
+[447/624] ^4-594  (1 blk, 992 src, 4043 payload) … 11.1s  Regarding this occasion of inquiry, the noble Paramā
+[448/624] ^4-595,^4-596,^4-597,^4-598  (4 blk, 1037 src, 2321 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+123.0s  Following that, the meaning of the words and so fort
+[449/624] ^4-599  (1 blk, 165 src, 3123 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (Remote end closed connection without response); retrying in 4s
+163.2s  Regarding the demonstration of the greatness of the 
+[450/624] ^4-600  (1 blk, 553 src, 3433 payload) … 11.1s  Regarding that, first, the meaning of the words and 
+[451/624] ^4-601  (1 blk, 646 src, 3829 payload) … 10.8s  Regarding the remedy for the waste caused by misappr
+[452/624] ^4-602  (1 blk, 1226 src, 4195 payload) … 21.8s  Regarding this, first, the meaning of the words and 
+[453/624] ^4-603  (1 blk, 2143 src, 3233 payload) … long block, 2 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+119.9s  Following that, I shall explain the meaning of the w
+[454/624] ^4-604  (1 blk, 2358 src, 3448 payload) … long block, 2 parts … 40.1s  Following that, in order to serve as an antidote to 
+[455/624] ^4-605  (1 blk, 2910 src, 4000 payload) … long block, 3 parts … 42.7s  Following that, I shall explain the meaning of the w
+[456/624] ^4-606,^4-607,^4-608  (3 blk, 1080 src, 2364 payload) … 12.7s  Following that, the meaning of the words and so fort
+[457/624] ^4-609  (1 blk, 576 src, 3692 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+101.1s  Regarding that, first, I shall explain the meaning o
+[458/624] ^4-610  (1 blk, 2821 src, 5449 payload) … long block, 3 parts … 99.7s  What is the connection here?
+[459/624] ^4-611  (1 blk, 1203 src, 2293 payload) … 17.8s  Having thus provided the transition and demonstrated
+[460/624] ^4-612  (1 blk, 1114 src, 2204 payload) … 14.0s  If one asks, "In what way do they not perceive the t
+[461/624] ^4-613,^4-614,^4-615,^4-616  (4 blk, 1008 src, 2292 payload) … 21.2s  Following that, the meaning of the words and so fort
+[462/624] ^4-617  (1 blk, 223 src, 2976 payload) … 2.5s  From the passage beginning with, “One who possesses 
+[463/624] ^4-618,^4-619,^4-620,^4-621  (4 blk, 953 src, 3898 payload) … 8.7s  First, I shall explain the meaning of the words and 
+[464/624] ^4-622  (1 blk, 618 src, 3372 payload) … 3.4s  The *paripūrita-gotra* (perfected lineage) is that w
+[465/624] ^4-623  (1 blk, 1132 src, 4773 payload) … 21.1s  "Obscurations that are not completely purified" is i
+[466/624] ^4-624  (1 blk, 1226 src, 2316 payload) … 16.1s  The phrase "the continuum is not fully ripened" indi
+[467/624] ^4-625  (1 blk, 877 src, 1967 payload) … 30.4s  The failure to generate the mind of enlightenment (*
+[468/624] ^4-626  (1 blk, 1118 src, 4542 payload) … 9.5s  The phrase "wisdom that has not fully matured" is ta
+[469/624] ^4-627  (1 blk, 535 src, 1625 payload) … 10.1s  Among these five characteristics of a beginner (*ādi
+[470/624] ^4-628  (1 blk, 3035 src, 5531 payload) … long block, 3 parts …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+135.4s  Regarding the statement, “To them, I teach the Dharm
+[471/624] ^4-629,^4-630  (2 blk, 1102 src, 2386 payload) … 20.8s  Following that, the meaning of the words and so fort
+[472/624] ^4-631  (1 blk, 585 src, 3278 payload) … 13.3s  Regarding that, the naturally abiding lineage exists
+[473/624] ^4-632  (1 blk, 2131 src, 4788 payload) … long block, 2 parts …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+244.5s  Regarding the lineage that is perfectly accomplished
+[474/624] ^4-633  (1 blk, 1817 src, 2907 payload) … long block, 2 parts …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+130.5s  In that regard, what is meant by "those without the 
+[475/624] ^4-634  (1 blk, 1706 src, 2796 payload) … long block, 2 parts … 16.9s  Regarding those of "indeterminate lineage": among th
+[476/624] ^4-635  (1 blk, 1542 src, 2632 payload) … long block, 2 parts … 22.6s  Through that blessing of the body of the Indras, the
+[477/624] ^4-636  (1 blk, 1442 src, 2532 payload) … 14.6s  Once one has thus become a non-learner (*aśaikṣa*) a
+[478/624] ^4-637  (1 blk, 910 src, 2000 payload) … 8.2s  If those sentient beings of indefinite lineage find 
+[479/624] ^4-638  (1 blk, 1166 src, 4664 payload) … 9.1s  The three known as those belonging to the lineage of
+[480/624] ^4-639  (1 blk, 1749 src, 2839 payload) … long block, 2 parts … 16.9s  Specifically, those of the lineage who realize the Ś
+[481/624] ^4-640,^4-641  (2 blk, 1131 src, 2415 payload) … 16.6s  Abiding in suchness, which is the transformation of 
+[482/624] ^4-642,^4-643,^4-644  (3 blk, 1118 src, 3114 payload) … 15.4s  Regarding those who have preceded [their practice] b
+[483/624] ^4-645,^4-646  (2 blk, 1046 src, 4400 payload) … 13.5s  Regarding that, by the first two [types of training]
+[484/624] ^4-647  (1 blk, 432 src, 3578 payload) … 4.1s  Having thus presented the general meaning, I shall n
+[485/624] ^4-648  (1 blk, 1303 src, 3590 payload) … 11.1s  Even if all the Buddhas were to apply themselves wit
+[486/624] ^4-649  (1 blk, 1272 src, 2362 payload) … 22.9s  To demonstrate that very point, he said, “Why is tha
+[487/624] ^4-650  (1 blk, 704 src, 1794 payload) … 12.8s  Following that, I shall explain the meaning of the w
+[488/624] ^4-651,^4-652,^4-653  (3 blk, 1134 src, 4260 payload) … 18.4s  The meaning of the words here shall be explained. Re
+[489/624] ^4-654,^4-655  (2 blk, 837 src, 3439 payload) … 8.9s  Following that, the meaning of the words and so fort
+[490/624] ^4-656  (1 blk, 438 src, 3689 payload) … 5.7s  Regarding the phrase “well-spoken” and so forth, the
+[491/624] ^4-657  (1 blk, 767 src, 3610 payload) … 14.4s  The phrase “by way of expressing sūtras of provision
+[492/624] ^4-658,^4-659,^4-660,^4-661  (4 blk, 1062 src, 4755 payload) … 16.3s  Following that, the meaning of the words and so fort
+[493/624] ^4-662  (1 blk, 271 src, 3358 payload) … 2.7s  The fifth [type of understanding] arises from everyt
+[494/624] ^4-663  (1 blk, 1772 src, 4954 payload) … long block, 2 parts … 30.3s  Regarding that, first, the detailed explanation of t
+[495/624] ^4-664,^4-665  (2 blk, 941 src, 2225 payload) … 21.1s  That which is called “perfection of resolve” (*adhim
+[496/624] ^4-666  (1 blk, 370 src, 3923 payload) … 4.6s  Thus, by means of the aspects just explained, the ex
+[497/624] ^4-667  (1 blk, 2469 src, 5855 payload) … long block, 3 parts … 50.9s  Regarding the phrase “arisen from a perfect lineage,
+[498/624] ^4-668,^4-669,^4-670  (3 blk, 1189 src, 2473 payload) … 19.2s  Following that, the meaning of the words and so fort
+[499/624] ^4-671  (1 blk, 312 src, 2640 payload) … 17.6s  Regarding the phrase "not having a greatly matured c
+[500/624] ^4-672,^4-673,^4-674,^4-675  (4 blk, 1120 src, 4509 payload) … 21.8s  Regarding the phrase "not having great abundance of 
+[501/624] ^4-676,^4-677,^4-678,^4-679  (4 blk, 1121 src, 3117 payload) … 22.9s  Thus, by means of the aspects explained in that way,
+[502/624] ^4-680,^4-681,^4-682,^4-683,^4-684,^4-685,^4-686,^4-687,^4-688  (9 blk, 1097 src, 4445 payload) … 10.2s  However, the passage beginning with “yet they have d
+[503/624] ^4-689,^4-690,^4-691,^4-692,^4-693,^4-694,^4-695  (7 blk, 1152 src, 3341 payload) … 13.7s  “Subtle” (*sūkṣma*) refers to the wisdom that engage
+[504/624] ^4-696,^4-697,^4-698  (3 blk, 558 src, 3093 payload) … 5.5s  By the statement, “One is unable to apply oneself th
+[505/624] ^4-699,^4-700,^4-701  (3 blk, 1195 src, 4031 payload) … 24.7s  I shall now explain the meaning of the words and so 
+[506/624] ^4-702,^4-703,^4-704,^4-705  (4 blk, 1159 src, 4173 payload) … 14.9s  The term “become” (*pariṇata*) should also be applie
+[507/624] ^4-706,^4-707  (2 blk, 1112 src, 4491 payload) … 32.8s  By the statement, “All these phenomena are indeed wi
+[508/624] ^4-708,^4-709,^4-710,^4-711,^4-712  (5 blk, 1017 src, 3462 payload) … 19.5s  One does not adhere to the literal meaning of the Dh
+[509/624] ^4-713,^4-714  (2 blk, 915 src, 4217 payload) … 15.7s  Regarding the phrase, “they perceive what is not the
+[510/624] ^4-715,^4-716,^4-717  (3 blk, 1100 src, 4763 payload) … 20.4s  However, the passage beginning with “but through cli
+[511/624] ^4-718,^4-719,^4-720,^4-721,^4-722  (5 blk, 1135 src, 3168 payload) … 16.1s  Those who take pleasure in [wrong] views will, just 
+[512/624] ^4-723,^4-724,^4-725,^4-726,^4-727  (5 blk, 1100 src, 3641 payload) … 14.3s  Regarding the phrase “on that basis”: it refers to t
+[513/624] ^4-728,^4-729,^4-730,^4-731,^4-732  (5 blk, 946 src, 4362 payload) … 14.5s  Following that, the meaning of the words and so fort
+[514/624] ^4-733,^4-734,^4-735,^4-736,^4-737,^4-738,^4-739  (7 blk, 1162 src, 3861 payload) … 17.3s  What, then, are they?
+[515/624] ^4-740,^4-741,^4-742,^4-743  (4 blk, 1123 src, 3776 payload) … 33.2s  By the statement, “Such gradations of the inclinatio
+[516/624] ^4-744,^4-745  (2 blk, 507 src, 4214 payload) … 10.2s  By means of the latter two root verses, during the s
+[517/624] ^4-746,^4-747,^4-748,^4-749,^4-750  (5 blk, 1190 src, 4428 payload) … 31.7s  Following that, the fifth section, which provides a 
+[518/624] ^4-751,^4-752,^4-753,^4-754,^4-755,^4-756,^4-757  (7 blk, 992 src, 4149 payload) … 20.7s  In this context, the term “distinctions of inclinati
+[519/624] ^4-758,^4-759,^4-760  (3 blk, 850 src, 3442 payload) … 7.5s  What is called the “sign of the conditioned” (*saṃsk
+[520/624] ^4-761,^4-762  (2 blk, 708 src, 4342 payload) … 7.7s  ! marker split failed; retrying 2 blocks singly
+    ^4-761 … 4.1s  Regarding the statement, “Based on that, the Blessed
+    ^4-762 … 13.3s  The meaning of the phrase, “Whatever signs of condit
+[521/624] ^4-763,^4-764,^4-765  (3 blk, 1137 src, 4404 payload) … 18.6s  Regarding the statement, “Based on that, the Bhagavā
+[522/624] ^4-766,^4-767,^4-768,^4-769,^4-770  (5 blk, 967 src, 3504 payload) … 31.8s  Regarding the statement, “The absence of intrinsic n
+[523/624] ^4-771,^4-772,^4-773  (3 blk, 1142 src, 4279 payload) … 12.9s  Regarding the statement, “Based on that, the Bhagavā
+[524/624] ^4-774,^4-775,^4-776,^4-777,^4-778  (5 blk, 931 src, 3833 payload) … 13.4s  By means of these four examples arranged in that seq
+[525/624] ^4-779  (1 blk, 960 src, 3503 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+110.9s  The connection between these four topics is that the
+[526/624] ^4-780,^4-781  (2 blk, 1172 src, 4843 payload) … 16.9s  Following that, the passage beginning with the analo
+[527/624] ^4-782  (1 blk, 682 src, 3531 payload) … 10.2s  Following that, the teaching of the definitive meani
+[528/624] ^4-783,^4-784,^4-785  (3 blk, 1141 src, 4279 payload) … 20.7s  Regarding the phrase, “Furthermore, this teaching of
+[529/624] ^4-786  (1 blk, 123 src, 2750 payload) … 7.7s  The explanation of the meaning of the words and so f
+[530/624] ^4-787,^4-788,^4-789,^4-790,^4-791  (5 blk, 1016 src, 4343 payload) … 21.1s  Following that, the meaning of the words and so fort
+[531/624] ^4-792,^4-793,^4-794  (3 blk, 1162 src, 4011 payload) … 14.3s  First, the meaning of the words and so forth concern
+[532/624] ^4-795,^4-796,^4-797,^4-798,^4-799,^4-800,^4-801  (7 blk, 1126 src, 3324 payload) … 34.1s  Regarding the phrase "the marvelous and wonderful wh
+[533/624] ^4-802,^4-803,^4-804  (3 blk, 521 src, 3545 payload) … 6.6s  Regarding the phrase “exclusively marvelous and extr
+[534/624] ^4-805,^4-806,^4-807,^4-808,^4-809  (5 blk, 1162 src, 3986 payload) … 13.6s  Following that, the meaning of the words and so fort
+[535/624] ^4-810,^4-811,^4-812,^4-813  (4 blk, 490 src, 3008 payload) … 11.0s  A "part" (*aṃśa*) is a limb or component. Furthermor
+[536/624] ^4-814,^4-815,^4-816,^4-817,^4-818,^4-819,^4-820  (7 blk, 1082 src, 3358 payload) … 23.9s  Following that, the meaning of the words and so fort
+[537/624] ^4-821  (1 blk, 911 src, 3277 payload) … 10.5s  Following that, the section titled “Teaching the Gre
+[538/624] ^4-822,^4-823,^4-824,^4-825,^4-826  (5 blk, 991 src, 4515 payload) … 11.8s  Therefore, with reference to that teaching, it is sa
+[539/624] ^4-827,^4-828,^4-829,^4-830,^4-831,^4-832,^4-833,^4-834,^4-835,^4-836  (10 blk, 1068 src, 3729 payload) … 21.4s  Individuals belonging to the Mahāyāna are also of tw
+[540/624] ^4-837  (1 blk, 188 src, 2041 payload) … 28.7s  The phrase "one will attain the patient acceptance o
+[541/624] ^4-838  (1 blk, 464 src, 2696 payload) … 14.1s  Having thus taught how the characteristic of convent
+[542/624] ^4-839,^4-840  (2 blk, 411 src, 3691 payload) … 6.6s  Regarding this, the summarized meaning of this eight
+[543/624] ^4-841  (1 blk, 735 src, 4170 payload) … 24.6s  Regarding that, "thorough knowledge" (*parijñā*) and
+[544/624] ^4-842  (1 blk, 534 src, 3601 payload) … 15.8s  The term "essential nature" (*svabhāva*) is indicate
+[545/624] ^4-843  (1 blk, 1256 src, 3711 payload) … 25.1s  Furthermore, the term "yoga" (*yoga*) also refers to
+[546/624] ^4-844  (1 blk, 230 src, 1320 payload) … 3.3s  The cause of the application is indicated by the phr
+[547/624] ^4-845  (1 blk, 308 src, 2029 payload) … 5.6s  The attainment and the means of attainment, as well 
+[548/624] ^4-846  (1 blk, 240 src, 2778 payload) … 7.9s  Regarding the method for attaining [this], it is sta
+[549/624] ^4-847  (1 blk, 184 src, 3348 payload) … 9.0s  Regarding the determination of the designation for t
+[550/624] ^4-848,^4-849  (2 blk, 377 src, 3664 payload) … 5.5s  First, the meaning of the terms regarding the causes
+[551/624] ^4-850,^4-851  (2 blk, 1077 src, 4076 payload) … 12.3s  First, the meaning of the words and so forth concern
+[552/624] ^4-852  (1 blk, 531 src, 2255 payload) … 13.2s  "The Great Vehicle" (*mahāyāna*) is a term for the p
+[553/624] ^4-853  (1 blk, 967 src, 4055 payload) … 20.7s  Then, the Blessed One, with reference to those very 
+[554/624] ^4-854  (1 blk, 1056 src, 4629 payload) … 16.2s  Regarding the "establishment of the designation of p
+[555/624] ^4-855  (1 blk, 311 src, 1401 payload) … 11.1s  Regarding the term "unsurpassed" (*anuttara*), there
+[556/624] ^4-856  (1 blk, 1410 src, 3309 payload) … 16.8s  Regarding the phrase "not relinquishing the aspirati
+[557/624] ^4-857,^4-858,^4-859,^4-860  (4 blk, 1156 src, 2440 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (The read operation timed out); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+288.4s  Following that, the meaning of the words and so fort
+[558/624] ^4-861  (1 blk, 259 src, 3094 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+106.2s  What is the focal object for purifying the afflictio
+[559/624] ^4-862  (1 blk, 1703 src, 4655 payload) … long block, 2 parts … 17.1s  The objects of observation for purifying the afflict
+[560/624] ^4-863  (1 blk, 511 src, 1601 payload) … 7.5s  In this context, what is called a "conceptual image"
+[561/624] ^4-864,^4-865,^4-866,^4-867,^4-868  (5 blk, 1099 src, 3677 payload) … 18.0s  ! marker split failed; retrying 5 blocks singly
+    ^4-864 … 4.8s  In that regard, what is called "the aspect of vipaśy
+    ^4-865 … 4.7s  In that regard, what is discernment (*vibhaṅga*)? It
+    ^4-866 … 7.7s  What is thorough discrimination (*pravicaya*)?
+    ^4-867 … 5.7s  What is thorough investigation (*parīkṣā*)?
+    ^4-868 … 3.3s  What is thorough investigation (*parimīmāṃsā*)?
+[562/624] ^4-869,^4-870,^4-871,^4-872  (4 blk, 982 src, 3807 payload) … 19.0s  What are the three gateways of vipaśyanā? They are: 
+[563/624] ^4-873,^4-874,^4-875  (3 blk, 927 src, 4308 payload) … 16.0s  In that regard, what is the focus upon the sixfold c
+[564/624] ^4-876,^4-877  (2 blk, 938 src, 4019 payload) … 9.0s  One thoroughly investigates the dark side and the wh
+[565/624] ^4-878,^4-879  (2 blk, 1144 src, 4755 payload) … 14.0s  By means of the reasoning that establishes through p
+[566/624] ^4-880  (1 blk, 258 src, 2916 payload) … 24.1s  Thus, the aspect of *vipaśyanā* (insight) distinguis
+[567/624] ^4-881,^4-882  (2 blk, 980 src, 4531 payload) … 18.9s  ! marker split failed; retrying 2 blocks singly
+    ^4-881 … 14.1s  Regarding the statement, "That which is distinguishe
+    ^4-882 … 35.2s  Regarding the phrase "concordant with that": a yogi 
+[568/624] ^4-883,^4-884  (2 blk, 612 src, 3728 payload) … 11.6s  Regarding the so-called “self-cognizing reflection o
+[569/624] ^4-885  (1 blk, 876 src, 3601 payload) … 12.3s  Regarding the term "reflected image" (*pratibimba*):
+[570/624] ^4-886,^4-887  (2 blk, 1130 src, 4722 payload) … 20.3s  Thus, that mind of vipaśyanā which sees in such a ma
+[571/624] ^4-888  (1 blk, 287 src, 3022 payload) … 14.4s  That reflected image is also called "the reflected i
+[572/624] ^4-889  (1 blk, 903 src, 4473 payload) … 11.0s  The so-called "non-conceptual image" refers to the s
+[573/624] ^4-890  (1 blk, 2660 src, 6013 payload) … long block, 3 parts … 88.3s  What are the nine ways of settling the mind?
+[574/624] ^4-891  (1 blk, 911 src, 2001 payload) … 21.0s  In that regard, what are the six powers? They are: t
+[575/624] ^4-892  (1 blk, 1013 src, 4328 payload) … 26.7s  What are the four mental engagements (*manasikāra*)?
+[576/624] ^4-893  (1 blk, 922 src, 2012 payload) … 26.6s  Regarding the statement: “That which is distinguishe
+[577/624] ^4-894  (1 blk, 800 src, 4277 payload) … 13.0s  Why is it called a “non-conceptual image” (*nirvikal
+[578/624] ^4-895  (1 blk, 1327 src, 4375 payload) … 12.7s  The mind of *śamatha* that sees in such a manner is 
+[579/624] ^4-896  (1 blk, 1748 src, 2838 payload) … long block, 2 parts … 26.4s  The so-called "limit of entities" (*vastuparyanta*) 
+[580/624] ^4-897  (1 blk, 1734 src, 2824 payload) … long block, 2 parts … 43.8s  In that regard, why are the "extent of existence" (*
+[581/624] ^4-898  (1 blk, 1666 src, 2756 payload) … long block, 2 parts … 45.9s  The "fulfillment of the purpose" (*arthasampatti*) r
+[582/624] ^4-899  (1 blk, 1080 src, 2170 payload) … 25.4s  These four objects of observation thus taught are ca
+[583/624] ^4-900  (1 blk, 304 src, 1394 payload) … 9.0s  Regarding this, others might wonder: "If the essenti
+[584/624] ^4-901,^4-902  (2 blk, 986 src, 3123 payload) … 17.8s  Following that, in response to the question, "Which 
+[585/624] ^4-903  (1 blk, 2401 src, 5099 payload) … long block, 3 parts … 45.3s  Following that, through hearing the sublime Dharma, 
+[586/624] ^4-904,^4-905  (2 blk, 737 src, 2021 payload) … 6.1s  By the phrase “one,” the answer to the question “how
+[587/624] ^4-906,^4-907  (2 blk, 780 src, 4004 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+99.4s  The phrase “the image accompanied by conceptualizati
+[588/624] ^4-908  (1 blk, 969 src, 4614 payload) … 25.9s  It is as follows:
+[589/624] ^4-909  (1 blk, 420 src, 1510 payload) … 7.9s  Following that, the meaning of the term "attainment"
+[590/624] ^4-910  (1 blk, 1123 src, 3367 payload) … 12.3s  Regarding that, what is the connection [of the text]
+[591/624] ^4-911  (1 blk, 647 src, 1737 payload) … 10.5s  Then, the Blessed One further taught that *śamatha* 
+[592/624] ^4-912  (1 blk, 188 src, 3114 payload) … 8.9s  In this regard, the so-called "presentation of the d
+[593/624] ^4-913,^4-914  (2 blk, 1106 src, 4793 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+96.3s  The phrase "It is as follows," and so forth, constit
+[594/624] ^4-915,^4-916,^4-917,^4-918,^4-919,^4-920,^4-921,^4-922  (8 blk, 1176 src, 4570 payload) … 16.6s  The class of *geya* (verses in melody) refers to tho
+[595/624] ^4-923,^4-924,^4-925  (3 blk, 667 src, 3037 payload) … 17.6s  The class of texts known as the *Vaipulya* (Extensiv
+[596/624] ^4-926,^4-927  (2 blk, 991 src, 3957 payload) … 11.5s  Among those twelve branches included within the scri
+[597/624] ^4-928,^4-929,^4-930,^4-931,^4-932,^4-933  (6 blk, 965 src, 4555 payload) … 14.8s  Having thus presented the brief exposition and the d
+[598/624] ^4-934,^4-935  (2 blk, 1196 src, 4025 payload) … 19.9s  The causes of application thus explained are the cau
+[599/624] ^4-936,^4-937,^4-938,^4-939,^4-940,^4-941,^4-942,^4-943  (8 blk, 1167 src, 3680 payload) … 26.7s  With reference to the teaching on applying oneself t
+[600/624] ^4-944,^4-945,^4-946,^4-947  (4 blk, 1073 src, 4705 payload) … 14.4s  Furthermore, when there are few unpleasant sights du
+[601/624] ^4-948,^4-949  (2 blk, 1149 src, 4556 payload) … 11.3s  In that regard, what is the perfection of deportment
+[602/624] ^4-950,^4-951,^4-952,^4-953  (4 blk, 1170 src, 3485 payload) … 20.8s  In that regard, what is meant by "holding the body s
+[603/624] ^4-954,^4-955,^4-956,^4-957,^4-958  (5 blk, 1157 src, 4777 payload) … 7.4s  Following that, with reference to the teaching on th
+[604/624] ^4-959,^4-960,^4-961  (3 blk, 546 src, 3937 payload) … 7.2s  The so-called “continuum of mind endowed with faultl
+[605/624] ^4-962  (1 blk, 690 src, 3331 payload) … 11.3s  To that extent, the beginner yogi has thoroughly sou
+[606/624] ^4-963  (1 blk, 733 src, 4332 payload) … 9.2s  Regarding the phrase “mental engagement” (*manasikār
+[607/624] ^4-964  (1 blk, 617 src, 3555 payload) … 7.1s  Following that, with respect to the teaching on the 
+[608/624] ^4-965,^4-966  (2 blk, 1002 src, 3986 payload) … 7.3s  ! marker split failed; retrying 2 blocks singly
+    ^4-965 … 3.8s  Regarding the phrase “one attends by means of contin
+    ^4-966 … 14.7s  Furthermore, for yogis of sharp faculties in whom me
+[609/624] ^4-967  (1 blk, 613 src, 2678 payload) … 10.9s  Yogins of dull faculties whose minds are not particu
+[610/624] ^4-968,^4-969  (2 blk, 1042 src, 4776 payload) … 14.8s  Following that, the path of calm abiding (*śamatha*)
+[611/624] ^4-970,^4-971,^4-972  (3 blk, 713 src, 3066 payload) … 7.9s  Regarding the emergence of what are called physical 
+[612/624] ^4-973  (1 blk, 1020 src, 4122 payload) … 19.8s  Regarding the phrase “that is called *śamatha*”: whe
+[613/624] ^4-974,^4-975,^4-976  (3 blk, 582 src, 1866 payload) … 11.4s  "In that way, the bodhisattva thoroughly seeks *śama
+[614/624] ^4-977  (1 blk, 389 src, 3061 payload) … 6.3s  Having thus taught the thorough seeking of *śamatha*
+[615/624] ^4-978,^4-979,^4-980  (3 blk, 1184 src, 4464 payload) … 15.1s  Regarding the phrase “abiding in that very [state]”:
+[616/624] ^4-981,^4-982  (2 blk, 656 src, 4485 payload) … 5.5s  If, then, during the stage of realization the phenom
+[617/624] ^4-983,^4-984,^4-985,^4-986,^4-987  (5 blk, 1131 src, 4150 payload) … 11.5s  Regarding the phrase “those very phenomena as they w
+[618/624] ^4-988,^4-989,^4-990,^4-991,^4-992  (5 blk, 1159 src, 3456 payload) … 8.1s  Regarding the phrase “one engages in resolve” (*adhi
+[619/624] ^4-993,^4-994,^4-995,^4-996  (4 blk, 1030 src, 4149 payload) … 6.7s  Following that, with respect to teaching the specifi
+[620/624] ^4-997,^4-998  (2 blk, 1092 src, 4705 payload) … 7.8s  Regarding that, "engaging by means of a mere sign" r
+[621/624] ^4-999,^4-1000  (2 blk, 1081 src, 3643 payload) … 15.0s  Regarding the phrase “engaged in the analytical inve
+[622/624] ^4-1001  (1 blk, 368 src, 3010 payload) … 8.6s  That is what is called *vipaśyanā* (insight). Regard
+[623/624] ^4-1002  (1 blk, 919 src, 3020 payload) … 19.1s  Furthermore, when a yogi who is correctly and intens
+[624/624] ^4-1003,^4-1004,^4-1005  (3 blk, 674 src, 4222 payload) … 13.2s  "In this way, a bodhisattva is skilled in *vipaśyanā
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDx_-en.md  (1295/1295 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/As_3CDx_-en.jsonl
+calls  624 planned for 1295 blocks; 1295 blocks translated
+note   6 batch(es) fell back to one-block calls: ^3-4,^3-5,^3-6; ^4-177,^4-178,^4-179,^4-180; ^4-761,^4-762; ^4-864,^4-865,^4-866,^4-867,^4-868; ^4-881,^4-882 …
+note   445 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-3: 1→3, ^1-10: 1→4, ^1-11: 1→3, ^1-13: 1→3, ^1-14: 1→2, ^1-15: 1→5, ^1-16: 1→2, ^1-21: 1→2, ^1-22: 1→6 …
+
+===== 2026-12-20T16:58:25 --headings
+source     : 1-SOURCES/Commentaries/As_3CDx_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 331 total, 0 already in ledger, 331 to do
+batching   : 17 call(s) for 331 heading(s)
+[1/17] 20 heading(s) ^0… 7.3s  The Detailed Explanation of the *Saṃdhinirmocana-sūt
+[2/17] 20 heading(s) ^2-1-0… 19.4s  Designation based on the circumstances of the object
+[3/17] 20 heading(s) ^3-2-1-11-0… 24.8s  Perfection of Accomplishing Activities
+[4/17] 20 heading(s) ^3-2-2-1-11-0… 11.9s  The distinction of qualities consisting in the manif
+[5/17] 20 heading(s) ^3-2-2-2-9-0… 10.2s  The Quality of Bestowing Prophecy
+[6/17] 20 heading(s) ^3-2-2-3-2-2-0… 19.9s  Realization through being free from the obscuration 
+[7/17] 20 heading(s) ^3-2-3-1-7-0… 10.6s  The perfection of swiftness.
+[8/17] 20 heading(s) ^3-2-3-2-1-3-0… 13.3s  **Great Activity**
+[9/17] 20 heading(s) ^4-1-1-3-2-0… 7.7s  The Meaning Illustrated by Examples
+[10/17] 20 heading(s) ^4-1-3-0… 25.0s  The Noble Chapter on Suviśuddhamati
+[11/17] 20 heading(s) ^4-2-1-1-3-0… 26.2s  The Object of Observation (*ālambana*)
+[12/17] 20 heading(s) ^4-2-1-2-2-0… 12.6s  Teaching the Antidote to Extreme Delusion Concerning
+[13/17] 20 heading(s) ^4-2-2-2-2-1-2-2-0… 47.9s  **External Examples**
+[14/17] 20 heading(s) ^4-2-2-2-2-2-2-0… 15.0s  Thorough Knowledge by Way of Meditation
+[15/17] 20 heading(s) ^4-2-3-2-2-2-2-1-0… 10.4s  Arising from the perfection of lineage, inclination,
+[16/17] 20 heading(s) ^4-2-4-2-1-1-0… 6.2s  **The cause of application regarding the basis.**
+[17/17] 11 heading(s) ^4-2-4-3-1-2-0… 7.7s  **Detailed Explanation of the Presentation of the De
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/As_3CDx_-en.md  (331 heading(s) translated this run)

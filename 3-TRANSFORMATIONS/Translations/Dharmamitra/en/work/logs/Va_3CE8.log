@@ -1,0 +1,37 @@
+
+===== 2026-12-21T09:55:15 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE8.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 14 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1  (1 blk, 77 src, 1022 payload) … 2.3s  The Explanation of the Noble Four Dharmas. Homage to
+[2/14] ^1-1  (1 blk, 434 src, 1716 payload) … 3.4s  If one asks, "Why was this sūtra composed, which sta
+[3/14] ^2-1  (1 blk, 210 src, 2501 payload) … 4.3s  The mention of the number "four" is in order to comp
+[4/14] ^3-1  (1 blk, 136 src, 3065 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+95.6s  Although there are many designations for those who h
+[5/14] ^3-2  (1 blk, 116 src, 3235 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+82.8s  If one asks, "How is it through aspiration?" One is 
+[6/14] ^3-3  (1 blk, 161 src, 2619 payload) … 2.3s  If one asks, "How is it through application?" It is 
+[7/14] ^3-4  (1 blk, 204 src, 2453 payload) … 3.0s  If one asks, "How is it through comprehension?" It i
+[8/14] ^4-1  (1 blk, 99 src, 2488 payload) … 2.7s  By stating, "they should not be forsaken for as long
+[9/14] ^5-1  (1 blk, 50 src, 2381 payload) … 2.8s  By stating, "even for the sake of one's life," it in
+[10/14] ^6-1,^6-2  (2 blk, 370 src, 2667 payload) … 3.3s  If one asks, "Why are there four dharmas, neither fe
+[11/14] ^6-3,^6-4,^6-5,^6-6  (4 blk, 766 src, 3255 payload) … 3.5s  Furthermore, there are four dharmas concordant with 
+[12/14] ^7-1  (1 blk, 160 src, 2575 payload) … 2.8s  If one asks: Why is someone who is vigorously strivi
+[13/14] ^8-1  (1 blk, 171 src, 2585 payload) … 2.8s  In brief, the Blessed One has fully taught in this d
+[14/14] ^b-1  (1 blk, 78 src, 2583 payload) … 2.5s  The Explanation of the Noble Four Dharmas, composed 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE8-en.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CE8-en.jsonl
+calls  14 planned for 18 blocks; 18 blocks translated
+
+===== 2026-12-21T09:58:49 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE8.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 4.6s  Explanation of the Noble Four Dharmas
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE8-en.md  (17 heading(s) translated this run)

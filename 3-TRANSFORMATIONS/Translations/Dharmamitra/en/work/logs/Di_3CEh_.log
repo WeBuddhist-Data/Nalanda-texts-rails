@@ -1,0 +1,26 @@
+
+===== 2026-12-20T18:27:32 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEh_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 4 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^1-1  (1 blk, 1006 src, 1941 payload) … 9.2s  Teacher of the three realms of existence, who at all
+[2/4] ^a-1  (1 blk, 251 src, 3856 payload) … 2.4s  Just as I have thus praised Tiṣya, the possessor of 
+[3/4] ^b-1  (1 blk, 54 src, 1795 payload) … 13.2s  This was composed by the venerable master Dignāga.
+[4/4] ^b-2,^b-3  (2 blk, 88 src, 2198 payload) … 2.2s  Translated from the Indian manuscript into the Tibet
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEh_-en.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEh_-en.jsonl
+calls  4 planned for 5 blocks; 5 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→19, ^b-3: 1→2
+
+===== 2026-12-20T18:27:59 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEh_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 14.7s  The Commentary on the Meaning of Ekajaṭī
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEh_-en.md  (6 heading(s) translated this run)

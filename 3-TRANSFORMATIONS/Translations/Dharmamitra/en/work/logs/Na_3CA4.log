@@ -1,0 +1,54 @@
+
+===== 2026-12-21T04:38:03 blocks
+source     : 1-SOURCES/Commentaries/Na_3CA4.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 112 total, 0 already in ledger, 112 to do
+batching   : 31 calls for 112 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/31] ^I-1,^I-2,^I-3  (3 blk, 833 src, 2015 payload) … 6.7s  In the language of India:
+[2/31] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9  (9 blk, 1140 src, 4598 payload) … 11.2s  First, in order to explain the meaning of the title,
+[3/31] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16  (7 blk, 1081 src, 3072 payload) … 6.8s  “Eyes resembling a mass of glowing embers” refers to
+[4/31] ^1-17,^1-18,^1-19,^1-20,^1-21,^1-22,^1-23,^1-24,^1-25  (9 blk, 1111 src, 3860 payload) … 6.3s  Regarding “devouring the blazing, venomous snake”: h
+[5/31] ^1-26,^1-27,^1-28,^1-29,^1-30,^1-31,^1-32  (7 blk, 1185 src, 3256 payload) … 7.1s  Regarding the phrase “having the nāga king Suparṇa b
+[6/31] ^1-33,^1-34  (2 blk, 388 src, 2733 payload) … 6.6s  Regarding the phrase “the one who terrifies the thre
+[7/31] ^2-1,^2-2,^2-3  (3 blk, 641 src, 3234 payload) … 9.3s  Having thus presented the characteristics, in order 
+[8/31] ^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (10 blk, 826 src, 3808 payload) … 5.2s  What are those vidyā-mantras? They are from “tadyath
+[9/31] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22  (9 blk, 891 src, 2772 payload) … 9.9s  What are those essences (*hṛdaya*)? They are introdu
+[10/31] ^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31,^2-32  (10 blk, 955 src, 3170 payload) … 13.9s  Furthermore, in order to demonstrate other powers of
+[11/31] ^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40,^2-41  (9 blk, 804 src, 2737 payload) … 6.3s  *Preta-piśāca-vināśakārāya phaṭ*: This expels the ho
+[12/31] ^3-1,^3-2  (2 blk, 1103 src, 3469 payload) … 8.8s  Having thus explained the stages of Secret Mantra, i
+[13/31] ^3-3,^3-4,^3-5  (3 blk, 435 src, 3604 payload) … 5.5s  Visualize yourself as the Yakṣa Nīlāmbara (Blue-Robe
+[14/31] ^3-6,^3-7  (2 blk, 964 src, 3557 payload) … 10.3s  Regarding the statement, “If one wishes to repel the
+[15/31] ^3-8  (1 blk, 571 src, 4127 payload) … 6.1s  Then, having twisted together a *snyag-shad* twig an
+[16/31] ^3-9  (1 blk, 418 src, 3153 payload) … 3.7s  Regarding the statement, “For *piśācas* and those wh
+[17/31] ^3-10  (1 blk, 227 src, 2471 payload) … 5.5s  To eliminate infectious fevers, for cases of hemiple
+[18/31] ^3-11  (1 blk, 343 src, 3199 payload) … 2.4s  Regarding the instruction, "For children afflicted b
+[19/31] ^3-12  (1 blk, 613 src, 3273 payload) … 8.4s  Regarding the instruction, "If one wishes to repel r
+[20/31] ^3-13  (1 blk, 497 src, 3250 payload) … 4.6s  Regarding the instruction, “One should cleanse the p
+[21/31] ^3-14  (1 blk, 1050 src, 3569 payload) … 5.7s  If you desire wealth, remain in a state of fasting f
+[22/31] ^3-15  (1 blk, 317 src, 1421 payload) … 5.9s  Regarding the statement, "If one wishes to open a lo
+[23/31] ^3-16  (1 blk, 308 src, 2342 payload) … 8.5s  Regarding the statement, "If one wishes to release w
+[24/31] ^3-17,^3-18,^3-19  (3 blk, 723 src, 3854 payload) … 9.5s  Regarding protection from all fears: it is said that
+[25/31] ^3-20,^3-21  (2 blk, 177 src, 3669 payload) … 3.9s  Regarding the statement, “One should protect oneself
+[26/31] ^3-22  (1 blk, 76 src, 2407 payload) … 1.9s  Regarding the statement, "Protection of others shoul
+[27/31] ^4-1,^4-2  (2 blk, 299 src, 2567 payload) … 3.2s  Regarding all those activities, the mantra should be
+[28/31] ^5-1,^5-2,^5-3  (3 blk, 650 src, 3131 payload) … 4.9s  Regarding the instruction to "make offerings of blue
+[29/31] ^a-1,^a-2,^a-3,^a-4,^a-5  (5 blk, 579 src, 3657 payload) … 6.3s  Having beheld sentient beings whose desires are dive
+[30/31] ^b-1  (1 blk, 161 src, 2301 payload) … 1.8s  The *Commentary on the Dhāraṇī of the Noble Vajrapāṇ
+[31/31] ^b-2  (1 blk, 117 src, 2325 payload) … 1.7s  Translated at the gateway of Śrī Nālandā by the Indi
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA4-en.md  (112/112 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Na_3CA4-en.jsonl
+calls  31 planned for 112 blocks; 112 blocks translated
+note   12 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^I-3: 1→9, ^3-8: 1→5, ^3-9: 1→5, ^3-11: 1→3, ^3-12: 1→3, ^3-13: 1→5, ^3-14: 1→7, ^3-15: 1→3, ^3-16: 1→3 …
+
+===== 2026-12-21T04:41:22 --headings
+source     : 1-SOURCES/Commentaries/Na_3CA4.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 27 total, 0 already in ledger, 27 to do
+batching   : 2 call(s) for 27 heading(s)
+[1/2] 20 heading(s) ^0… 7.3s  The Commentary on the Dhāraṇī Entitled *The Ritual o
+[2/2] 7 heading(s) ^3-13-0… 2.0s  Protecting Others
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3CA4-en.md  (27 heading(s) translated this run)

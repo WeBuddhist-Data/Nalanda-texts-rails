@@ -1,0 +1,202 @@
+
+===== 2026-12-20T19:39:13 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFR.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 938 total, 0 already in ledger, 938 to do
+batching   : 110 calls for 938 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/110] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6,^I-7,^I-8  (8 blk, 1030 src, 2167 payload) … 7.0s  In the language of India: *Pañcaskandhavibhaṅga*
+[2/110] ^I-9,^I-10,^I-11,^I-12,^I-13,^I-14,^I-15  (7 blk, 1068 src, 3456 payload) … 7.7s  And as it is said: “The Blessed One also declared: ‘
+[3/110] ^I-16,^I-17,^I-18,^I-19,^I-20,^I-21,^I-22,^I-23,^I-24  (9 blk, 1110 src, 3972 payload) … 9.4s  Etymologically, it is a *śāstra* (treatise) because 
+[4/110] ^I-25,^I-26,^I-27,^I-28,^I-29,^I-30,^I-31,^I-32,^I-33,^I-34  (10 blk, 1144 src, 3587 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+103.1s  Perception (*saṃjñā*) is the grasping of signs (*nim
+[5/110] ^I-35,^I-36,^I-37,^I-38,^I-39,^I-40,^I-41,^I-42,^I-43  (9 blk, 1124 src, 3360 payload) … 10.6s  Therefore, since the afflictions (*saṃkleśa*) first 
+[6/110] ^I-44,^I-45,^I-46,^I-47,^I-48,^I-49,^I-50,^I-51  (8 blk, 1136 src, 3492 payload) … 16.3s  The aggregate of feeling expresses the entity whose 
+[7/110] ^I-52,^I-53,^I-54,^I-55,^I-56,^I-57,^I-58,^I-59,^I-60,^I-61  (10 blk, 1015 src, 4073 payload) … 14.1s  What is the use of the sun rising in the sky?
+[8/110] ^I-62,^I-63,^I-64,^I-65,^I-66,^I-67,^I-68,^I-69,^I-70,^I-71  (10 blk, 859 src, 2804 payload) … 16.3s  It also applies to non-human beings (*amanuṣya*).
+[9/110] ^I-72,^I-73,^I-74,^I-75,^I-76,^I-77,^I-78,^I-79,^I-80,^I-81  (10 blk, 892 src, 3051 payload) … 10.5s  Water, fire, and wind are clearly established as rem
+[10/110] ^I-82,^I-83,^I-84,^I-85,^I-86,^I-87,^I-88,^I-89  (8 blk, 1024 src, 2976 payload) … 11.0s  What is the wind element (*vāyudhātu*)?
+[11/110] ^I-90,^I-91,^I-92,^I-93,^I-94,^I-95,^I-96,^I-97,^I-98  (9 blk, 1103 src, 3314 payload) … 15.8s  These should be regarded as being mutually inseparab
+[12/110] ^I-99,^I-100,^I-101,^I-102,^I-103,^I-104,^I-105,^I-106,^I-107,^I-108  (10 blk, 1029 src, 3338 payload) … 15.2s  The supporting cause (*āśraya-hetu*) is the cause of
+[13/110] ^I-109,^I-110,^I-111,^I-112,^I-113,^I-114,^I-115,^I-116,^I-117,^I-118  (10 blk, 958 src, 3189 payload) … 14.7s  That faculty is of a clear nature. What is called "c
+[14/110] ^I-119,^I-120,^I-121,^I-122,^I-123,^I-124,^I-125,^I-126,^I-127,^I-128  (10 blk, 751 src, 2915 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.3s  The faculties (*indriya*) have been explained.
+[15/110] ^I-129,^I-130,^I-131,^I-132,^I-133,^I-134,^I-135,^I-136,^I-137,^I-138  (10 blk, 1024 src, 2666 payload) … 9.5s  Uneven shape is that which is not level (*aviṣama*).
+[16/110] ^I-139,^I-140,^I-141,^I-142,^I-143,^I-144,^I-145,^I-146,^I-147,^I-148  (10 blk, 988 src, 3429 payload) … 13.6s  Sound arising from the cause of both types of great 
+[17/110] ^I-149,^I-150,^I-151,^I-152,^I-153,^I-154,^I-155,^I-156,^I-157,^I-158  (10 blk, 573 src, 2476 payload) … 10.9s  Furthermore, it is of three types: innate (*sahaja*)
+[18/110] ^I-159,^I-160,^I-161,^I-162,^I-163,^I-164,^I-165,^I-166,^I-167,^I-168  (10 blk, 1052 src, 2990 payload) … 9.9s  The explanation of taste is finished.
+[19/110] ^I-169,^I-170,^I-171,^I-172,^I-173,^I-174,^I-175  (7 blk, 1053 src, 3772 payload) … 8.5s  Thus, these seven types of tangible objects (*spraṣṭ
+[20/110] ^I-176,^I-177,^I-178,^I-179,^I-180,^I-181,^I-182,^I-183  (8 blk, 821 src, 3390 payload) … 9.7s  Non-informative form (*avijñapti*) arising from medi
+[21/110] ^I-184,^I-185,^I-186,^I-187,^I-188,^I-189  (6 blk, 1187 src, 3250 payload) … 11.9s  Why is everything up to and including non-informativ
+[22/110] ^I-190,^I-191,^I-192,^I-193,^I-194,^I-195,^I-196,^I-197,^I-198,^I-199  (10 blk, 945 src, 2893 payload) … 9.2s  ! marker split failed; retrying 10 blocks singly
+    ^I-190 … 4.0s  Thus it was said:
+    ^I-191 … 3.0s  The aggregate of form has been explained.
+    ^I-192 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+95.7s  Feeling shall now be explained.
+    ^I-193 … 2.1s  The phrase "three aspects" is, in brief, a term mean
+    ^I-194 …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+97.2s  That which is called "experience" (anubhava) is so n
+    ^I-195 … 1.3s  Alternatively, it is "experience" (*anubhava*) becau
+    ^I-196 … 11.1s  Regarding the statement, “Pleasure is that which, wh
+    ^I-197 … 2.7s  Regarding the statement, "Suffering is that which, w
+    ^I-198 … 6.2s  Desire is the state of intense longing.
+    ^I-199 … 3.6s  Regarding the statement, “That which is neither suff
+[23/110] ^I-200,^I-201,^I-202,^I-203,^I-204,^I-205,^I-206,^I-207,^I-208,^I-209  (10 blk, 1049 src, 3186 payload) … 6.9s  Feeling is established by way of its basis, its natu
+[24/110] ^I-210,^I-211,^I-212,^I-213,^I-214,^I-215,^I-216  (7 blk, 967 src, 3106 payload) … 18.3s  The feeling that depends upon that is the feeling th
+[25/110] ^I-217,^I-218,^I-219,^I-220,^I-221,^I-222,^I-223,^I-224,^I-225,^I-226  (10 blk, 1021 src, 3554 payload) … 15.7s  The perception of the signless (*animitta-saṃjñā*) i
+[26/110] ^I-227,^I-228,^I-229,^I-230,^I-231,^I-232,^I-233,^I-234,^I-235,^I-236  (10 blk, 1023 src, 3002 payload) … 12.9s  What is the perception of the immeasurable (*apramāṇ
+[27/110] ^I-237,^I-238,^I-239,^I-240,^I-241,^I-242  (6 blk, 1077 src, 3006 payload) … 12.2s  The aggregate of perception (*saṃjñā-skandha*) has b
+[28/110] ^I-243,^I-244,^I-245,^I-246,^I-247,^I-248,^I-249,^I-250  (8 blk, 921 src, 3637 payload) … 11.6s  It is as it has been said: "By reason of attachment 
+[29/110] ^I-251,^I-252,^I-253,^I-254,^I-255,^I-256,^I-257  (7 blk, 1185 src, 3616 payload) … 22.5s  Therefore, it is logical to establish these two as s
+[30/110] ^I-258,^I-259,^I-260,^I-261,^I-262,^I-263,^I-264,^I-265,^I-266,^I-267  (10 blk, 683 src, 2562 payload) … 13.0s  Because they arise equally, simultaneously, and at o
+[31/110] ^I-268,^I-269,^I-270,^I-271,^I-272,^I-273,^I-274,^I-275,^I-276,^I-277  (10 blk, 977 src, 3231 payload) … 10.4s  Non-virtuous [factors] are those associated with att
+[32/110] ^I-278,^I-279,^I-280,^I-281,^I-282,^I-283,^I-284,^I-285,^I-286,^I-287  (10 blk, 767 src, 2931 payload) … 8.1s  What is the definition of contact (*sparśa*)?
+[33/110] ^I-288,^I-289,^I-290,^I-291,^I-292,^I-293,^I-294,^I-295,^I-296,^I-297  (10 blk, 738 src, 2793 payload) … 10.5s  That which directs the mind toward the virtuous, the
+[34/110] ^I-298,^I-299,^I-300,^I-301,^I-302,^I-303,^I-304,^I-305,^I-306,^I-307  (10 blk, 974 src, 2902 payload) … 12.9s  In that case, *adhimukti* (resolute belief) is the c
+[35/110] ^I-308,^I-309,^I-310,^I-311,^I-312,^I-313,^I-314,^I-315,^I-316,^I-317  (10 blk, 830 src, 3298 payload) … 7.3s  Regarding the so-called "object of investigation," i
+[36/110] ^I-318,^I-319,^I-320,^I-321,^I-322,^I-323,^I-324,^I-325,^I-326,^I-327  (10 blk, 856 src, 2848 payload) … 8.7s  Furthermore, those things not included among these a
+[37/110] ^I-328,^I-329,^I-330,^I-331,^I-332,^I-333,^I-334,^I-335,^I-336,^I-337  (10 blk, 829 src, 2898 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+116.6s  ! marker split failed; retrying 10 blocks singly
+    ^I-328 … 2.6s  This is presented from the perspective of cyclic exi
+    ^I-329 … 4.6s  The truth of the path is the cause; it is a term sig
+    ^I-330 … 3.4s  This is presented from the perspective of the side o
+    ^I-331 … 8.0s  What is the meaning of the so-called "Noble Truths"?
+    ^I-332 … 2.6s  Are these false for others? These are true for every
+    ^I-333 … 2.3s  The Noble Ones, however, perceive these things exact
+    ^I-334 … 5.9s  Others, however, do not perceive them in such a way;
+    ^I-335 … 7.5s  This is not the case for those who are not noble bei
+    ^I-336 … 2.3s  Because they perceive things in a distorted way.
+    ^I-337 … 1.2s  "The Noble Ones have realized suffering."
+[38/110] ^I-338,^I-339,^I-340,^I-341,^I-342,^I-343,^I-344,^I-345,^I-346,^I-347  (10 blk, 1181 src, 3153 payload) … 40.8s  In that regard, the five aggregates are suffering by
+[39/110] ^I-348,^I-349,^I-350,^I-351  (4 blk, 1160 src, 3661 payload) … 22.0s  Furthermore, if one asks how many qualities should b
+[40/110] ^I-352,^I-353,^I-354,^I-355,^I-356,^I-357,^I-358,^I-359  (8 blk, 1163 src, 3860 payload) … 18.0s  The Dharma of the path is the Noble Eightfold Path:
+[41/110] ^I-360,^I-361,^I-362,^I-363,^I-364,^I-365,^I-366,^I-367,^I-368,^I-369  (10 blk, 858 src, 2843 payload) … 18.7s  The seventh [category] and those who are born from f
+[42/110] ^I-370,^I-371,^I-372,^I-373,^I-374,^I-375,^I-376,^I-377,^I-378,^I-379  (10 blk, 906 src, 3045 payload) … 26.4s  This is the definition of "one who has entered the f
+[43/110] ^I-380,^I-381,^I-382,^I-383,^I-384,^I-385,^I-386,^I-387,^I-388,^I-389  (10 blk, 693 src, 2785 payload) … 12.3s  Because they are worthy of accomplishing the welfare
+[44/110] ^I-390,^I-391,^I-392,^I-393,^I-394,^I-395,^I-396,^I-397,^I-398,^I-399  (10 blk, 666 src, 2548 payload) … 14.8s  Its function is to serve as the basis for properly r
+[45/110] ^I-400,^I-401,^I-402,^I-403,^I-404,^I-405,^I-406,^I-407,^I-408,^I-409  (10 blk, 530 src, 2404 payload) … 8.1s  This is a synonym for being entirely free from malic
+[46/110] ^I-410,^I-411,^I-412,^I-413,^I-414,^I-415,^I-416,^I-417,^I-418,^I-419  (10 blk, 844 src, 2686 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+83.3s  It is called "discernment" (*pratisaṃkhyāna*). It sh
+[47/110] ^I-420,^I-421,^I-422,^I-423,^I-424,^I-425,^I-426,^I-427  (8 blk, 1147 src, 3462 payload) … 25.3s  Its antidote is conscientiousness (*apramāda*); that
+[48/110] ^I-428,^I-429,^I-430,^I-431,^I-432,^I-433,^I-434,^I-435,^I-436,^I-437  (10 blk, 801 src, 3173 payload) … 16.2s  Its function is to serve as a basis that provides no
+[49/110] ^I-438,^I-439,^I-440,^I-441,^I-442,^I-443,^I-444,^I-445,^I-446,^I-447  (10 blk, 737 src, 2840 payload) … 11.8s  Therefore, whatever are the aggregates of appropriat
+[50/110] ^I-448,^I-449,^I-450,^I-451,^I-452,^I-453  (6 blk, 391 src, 2173 payload) … 6.4s  Thinking, “He has done it; he will do it,” malice ar
+[51/110] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 640 src, 2666 payload) …     ! attempt 1/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 2s
+104.3s  What is pride (*māna*)?
+[52/110] ^1-6,^1-7  (2 blk, 201 src, 2453 payload) … 4.1s  What is the pride of superiority (*adhimāna*)?
+[53/110] ^1-8,^1-9  (2 blk, 248 src, 2841 payload) … 6.9s  What is the pride of pride (*mānātimāna*)?
+[54/110] ^1-10,^1-11,^1-12,^1-13  (4 blk, 591 src, 2971 payload) … 16.8s  What is the pride of thinking “I”? It is the inflati
+[55/110] ^1-14,^1-15,^1-16,^1-17  (4 blk, 403 src, 2920 payload) … 7.3s  What is the pride of overestimation (*abhimāna*)?
+[56/110] ^1-18,^1-19  (2 blk, 310 src, 2527 payload) … 8.1s  What is the pride of thinking one is slightly inferi
+[57/110] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27,^1-28,^1-29  (10 blk, 899 src, 3392 payload) … 24.9s  What is false pride (*mithyāmāna*)?
+[58/110] ^1-30,^1-31,^1-32,^1-33,^1-34,^1-35,^1-36,^1-37,^1-38  (9 blk, 611 src, 2490 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+112.2s  The innate (*sahaja*) is unmixed.
+[59/110] ^2-1  (1 blk, 156 src, 2092 payload) … 3.7s  What is the view?
+[60/110] ^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (6 blk, 559 src, 2935 payload) … 17.9s  What is the view of the transitory collection (*satk
+[61/110] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (6 blk, 550 src, 2625 payload) … 12.6s  What is the view of holding to extremes? It is any a
+[62/110] ^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20,^2-21,^2-22,^2-23  (10 blk, 955 src, 3018 payload) … 17.7s  What is wrong view (*mithyādṛṣṭi*)?
+[63/110] ^2-24,^2-25,^2-26,^2-27,^2-28,^2-29,^2-30,^2-31  (8 blk, 520 src, 2579 payload) … 11.2s  "This world does not exist."
+[64/110] ^2-32,^2-33,^2-34,^2-35  (4 blk, 600 src, 2895 payload) … 10.2s  What is the adherence to views as supreme (*dṛṣṭipar
+[65/110] ^2-36,^2-37,^2-38,^2-39,^2-40,^2-41,^2-42,^2-43,^2-44  (9 blk, 1140 src, 3252 payload) … 26.6s  What is the clinging to ethics and ascetic observanc
+[66/110] ^2-45,^2-46,^2-47,^2-48,^2-49,^2-50,^2-51,^2-52  (8 blk, 1133 src, 3317 payload) … 22.9s  This is a term meaning that one becomes of two minds
+[67/110] ^2-53,^2-54,^2-55,^2-56,^2-57,^2-58,^2-59,^2-60,^2-61,^2-62  (10 blk, 728 src, 3412 payload) … 9.3s  Its function is to serve as a basis for initiating h
+[68/110] ^2-63,^2-64,^2-65,^2-66,^2-67,^2-68,^2-69,^2-70,^2-71,^2-72  (10 blk, 1015 src, 3026 payload) … 18.6s  It is a state of mental malice. Harsh words are fier
+[69/110] ^2-73,^2-74,^2-75,^2-76,^2-77,^2-78,^2-79,^2-80,^2-81,^2-82  (10 blk, 1188 src, 3437 payload) … 40.6s  What is *māyā* (deceit)? It is the demonstration of 
+[70/110] ^2-83,^2-84,^2-85,^2-86,^2-87,^2-88,^2-89,^2-90,^2-91,^2-92  (10 blk, 725 src, 2774 payload) … 17.4s  What is harmfulness (*vihiṃsā*)? It is the act of in
+[71/110] ^2-93,^2-94,^2-95,^2-96,^2-97,^2-98,^2-99,^2-100,^2-101,^2-102  (10 blk, 1085 src, 3040 payload) … 18.5s  Lack of moral dread (*anapatrāpya*) is the absence o
+[72/110] ^2-103,^2-104,^2-105,^2-106,^2-107,^2-108,^2-109,^2-110,^2-111,^2-112  (10 blk, 959 src, 3193 payload) … 26.5s  Its function is to serve as a basis for laziness (*k
+[73/110] ^2-113,^2-114,^2-115,^2-116,^2-117,^2-118,^2-119,^2-120,^2-121  (9 blk, 1045 src, 3061 payload) … 16.6s  That which is called "afflicted mindfulness" (*kliṣṭ
+[74/110] ^2-122,^2-123,^2-124,^2-125,^2-126,^2-127,^2-128  (7 blk, 1090 src, 3611 payload) … 14.7s  What is distraction regarding signs (*nimitta-vikṣep
+[75/110] ^2-129,^2-130,^2-131,^2-132,^2-133,^2-134,^2-135,^2-136,^2-137,^2-138  (10 blk, 775 src, 3374 payload) … 14.9s  Regarding the statement, “The other four also change
+[76/110] ^2-139,^2-140,^2-141,^2-142,^2-143,^2-144,^2-145,^2-146,^2-147,^2-148  (10 blk, 804 src, 2706 payload) … 15.5s  Its function is to obstruct the stability of the min
+[77/110] ^2-149,^2-150,^2-151,^2-152,^2-153,^2-154,^2-155,^2-156  (8 blk, 1122 src, 3207 payload) … 15.0s  The others should be correlated with what was previo
+[78/110] ^2-157,^2-158,^2-159,^2-160,^2-161,^2-162,^2-163,^2-164,^2-165  (9 blk, 1187 src, 4096 payload) … 20.3s  For example, a fist is neither other than the finger
+[79/110] ^2-166,^2-167,^2-168,^2-169,^2-170,^2-171,^2-172,^2-173,^2-174,^2-175  (10 blk, 1082 src, 3002 payload) … 21.2s  The acquisition of what was not previously obtained 
+[80/110] ^2-176,^2-177,^2-178,^2-179,^2-180,^2-181  (6 blk, 917 src, 3440 payload) … 21.4s  Furthermore, there are the eight cold hells of senti
+[81/110] ^2-182,^2-183,^2-184,^2-185,^2-186,^2-187,^2-188,^2-189  (8 blk, 1107 src, 3460 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (Remote end closed connection without response); retrying in 4s
+144.8s  Regarding the six classes of gods born in the desire
+[82/110] ^2-190,^2-191,^2-192,^2-193,^2-194,^2-195,^2-196,^2-197,^2-198  (9 blk, 1144 src, 3915 payload) … 21.9s  By means of which mental engagement does one enter i
+[83/110] ^2-199,^2-200,^2-201,^2-202,^2-203,^2-204,^2-205,^2-206,^2-207,^2-208  (10 blk, 1001 src, 3097 payload) … 24.0s  These and others are the detailed distinctions of th
+[84/110] ^2-209,^2-210,^2-211,^2-212,^2-213,^2-214,^2-215,^2-216,^2-217,^2-218  (10 blk, 807 src, 2952 payload) … 19.5s  It is the cause of a relationship characterized by m
+[85/110] ^2-219,^2-220,^2-221,^2-222,^2-223,^2-224,^2-225,^2-226,^2-227,^2-228  (10 blk, 790 src, 2929 payload) … 12.8s  Therefore, death is established as being of two type
+[86/110] ^2-229,^2-230,^2-231,^2-232,^2-233,^2-234,^2-235,^2-236,^2-237,^2-238  (10 blk, 1148 src, 3076 payload) … 26.4s  By the expression “it was cooked,” the specific temp
+[87/110] ^2-239,^2-240,^2-242,^2-243,^2-244,^2-245,^2-246,^2-247,^2-248,^2-249  (10 blk, 835 src, 3295 payload) … 20.2s  Non-attainment (*aprāpti*) should be viewed here as 
+[88/110] ^2-250,^2-251,^2-252,^2-253,^2-254,^2-255,^2-256,^2-257,^2-258,^2-259  (10 blk, 797 src, 2908 payload) … 11.6s  What is body-consciousness (*kāyavijñāna*)?
+[89/110] ^2-260,^2-261,^2-262,^2-263,^2-264,^2-265,^2-266,^2-267,^2-268,^2-269  (10 blk, 895 src, 2974 payload) … 17.6s  ! marker split failed; retrying 10 blocks singly
+    ^2-260 … 18.3s  Thus it is explained: whatever [consciousness] has j
+    ^2-261 … 6.2s  For example, just as that very same person is called
+    ^2-262 … 5.6s  Thus, the six engaging consciousnesses are taught to
+    ^2-263 … 25.0s  In actual fact,
+    ^2-264 …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error _ssl.c:1126: The handshake operation timed out>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 32s
+
+STOPPED at ^2-264: cat-translate failed after 6 attempts: <urlopen error [Errno 54] Connection reset by peer>
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFR-en.md  (753/938 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFR-en.jsonl
+calls  110 planned for 938 blocks; 753 blocks translated
+note   3 batch(es) fell back to one-block calls: ^I-190,^I-191,^I-192,^I-193,^I-194,^I-195,^I-196,^I-197,^I-198,^I-199; ^I-328,^I-329,^I-330,^I-331,^I-332,^I-333,^I-334,^I-335,^I-336,^I-337; ^2-260,^2-261,^2-262,^2-263,^2-264,^2-265,^2-266,^2-267,^2-268,^2-269
+note   93 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→4, ^I-22: 1→2, ^I-55: 1→3, ^I-57: 1→3, ^I-62: 1→2, ^I-65: 1→2, ^I-66: 1→2, ^I-68: 1→2, ^I-82: 1→4, ^I-86: 1→2 …
+note   run stopped early at ^2-264; re-run to resume
+
+===== 2026-12-20T20:26:14 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFR.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 0 already in ledger, 16 to do
+batching   : 1 call(s) for 16 heading(s)
+[1/1] 16 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 54] Connection reset by peer>); retrying in 16s
+339.1s  The Commentary on the Five Aggregates (*Pañcaskandha
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFR-en.md  (16 heading(s) translated this run)
+
+===== 2026-12-21T01:46:16 blocks
+source     : 1-SOURCES/Commentaries/Gu_3CFR.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 938 total, 753 already in ledger, 185 to do
+batching   : 21 calls for 185 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/21] ^2-264,^2-265,^2-266,^2-267,^2-268,^2-269,^2-270,^2-271,^2-272,^2-273  (10 blk, 1024 src, 3340 payload) … 7.1s  In actual fact, the mind (*citta*) is the *ālayavijñ
+[2/21] ^2-274,^2-275,^2-276,^2-277,^2-278,^2-279,^2-280,^2-281,^2-282  (9 blk, 1074 src, 3397 payload) … 6.7s  It is called *citta* because it accumulates all the 
+[3/21] ^2-283,^2-284,^2-285,^2-286,^2-287,^2-288,^2-289,^2-290  (8 blk, 1164 src, 3519 payload) … 10.6s  If one asks, “How is it to be known that this single
+[4/21] ^2-291,^2-292,^2-293,^2-294,^2-295,^2-296,^2-297,^2-298,^2-299  (9 blk, 1112 src, 3862 payload) … 10.5s  Regarding the phrase “engaging in another aspect”: w
+[5/21] ^2-300,^2-301,^2-302,^2-303,^2-304,^2-305,^2-306,^2-307  (8 blk, 1159 src, 3258 payload) … 8.0s  Profound and subtle is the appropriating consciousne
+[6/21] ^2-308,^2-309,^2-310,^2-311,^2-312,^2-313,^2-314,^2-315,^2-316,^2-317  (10 blk, 1038 src, 3660 payload) … 7.7s  At the time of the noble path and at the time of the
+[7/21] ^2-318,^2-319,^2-320,^2-321,^2-322,^2-323,^2-324,^2-325,^2-326,^2-327  (10 blk, 982 src, 3105 payload) … 8.8s  Future form is that which belongs to the future time
+[8/21] ^2-328,^2-329,^2-330,^2-331,^2-332,^2-333  (6 blk, 1107 src, 3483 payload) … 8.2s  Regarding the statement, “The eye and so forth are e
+[9/21] ^2-334,^2-335,^2-336,^2-337,^2-338,^2-339,^2-340,^2-341  (8 blk, 1116 src, 3950 payload) … 8.4s  Since the unconditioned (*asaṃskṛta*) has not yet be
+[10/21] ^2-342,^2-343,^2-344,^2-345,^2-346,^2-347,^2-348,^2-349,^2-350,^2-351  (10 blk, 1052 src, 3766 payload) … 10.8s  Furthermore, one should view the aggregates (*skandh
+[11/21] ^2-352,^2-353,^2-354,^2-355,^2-356,^2-357,^2-358,^2-359,^2-360,^2-361  (10 blk, 1011 src, 3296 payload) … 7.9s  What is suchness (*tathatā*)?
+[12/21] ^2-362,^2-363,^2-364,^2-365,^2-366,^2-367,^2-368  (7 blk, 1079 src, 3545 payload) … 7.2s  *Āyatana* means expansion; it is a term signifying t
+[13/21] ^2-369,^2-370,^2-371,^2-372,^2-373,^2-374,^2-375,^2-376  (8 blk, 1172 src, 3955 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+102.2s  Regarding the mention of the "mind element" (*manodh
+[14/21] ^2-377,^2-378,^2-379,^2-380,^2-381,^2-382,^2-383,^2-384  (8 blk, 1154 src, 3151 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+71.8s  That which is the aggregate of consciousness (*vijñā
+[15/21] ^2-385,^2-386,^2-387,^2-388,^2-389,^2-390,^2-391,^2-392,^2-393,^2-394  (10 blk, 1157 src, 3274 payload) … 8.7s  The seventeen elements (*dhātu*) should also be view
+[16/21] ^2-395,^2-396,^2-397,^2-398,^2-399,^2-400,^2-401,^2-402,^2-403,^2-404  (10 blk, 779 src, 3020 payload) … 6.9s  There is one [element] that is form (*rūpa*). Regard
+[17/21] ^2-405,^2-406,^2-407,^2-408,^2-409,^2-410,^2-411,^2-412,^2-413,^2-414  (10 blk, 1125 src, 3145 payload) … 10.0s  One portion of these is untainted (*anāsrava*);
+[18/21] ^2-415,^2-416,^2-417,^2-418,^2-419,^2-420,^2-421,^2-422,^2-423,^2-424  (10 blk, 839 src, 2959 payload) … 7.6s  "Possession" (samanvāgama) means being grasped; it i
+[19/21] ^2-425,^2-426,^2-427,^2-428,^2-429,^2-430,^2-431,^2-432,^2-433  (9 blk, 1153 src, 3141 payload) … 9.7s  Regarding the statement, “Ten are of all three types
+[20/21] ^2-434,^2-435,^2-436,^2-437,^2-438,^2-439,^2-440,^2-441,^2-442,^2-443  (10 blk, 1093 src, 3201 payload) … 8.2s  It is also a portion of the *dharmadhātu* (phenomena
+[21/21] ^2-444,^2-445,^2-446,^2-447,^2-448  (5 blk, 518 src, 2776 payload) … 4.5s  In this regard, it will be taught that the eye which
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFR-en.md  (938/938 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Gu_3CFR-en.jsonl
+calls  21 planned for 185 blocks; 185 blocks translated
+note   26 block(s) where the translation's line count differs from the source's (id: source→output): ^2-280: 1→2, ^2-281: 1→2, ^2-282: 1→2, ^2-283: 1→3, ^2-286: 1→3, ^2-312: 1→2, ^2-316: 3→1, ^2-319: 3→1, ^2-334: 1→7, ^2-336: 1→2 …
+
+===== 2026-12-21T01:51:48 --headings
+source     : 1-SOURCES/Commentaries/Gu_3CFR.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 16 total, 16 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Gu_3CFR-en.md  (0 heading(s) translated this run)

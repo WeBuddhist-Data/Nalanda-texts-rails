@@ -1,0 +1,896 @@
+
+===== 2026-12-21T10:47:48 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEI.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 1576 total, 0 already in ledger, 1576 to do
+batching   : 827 calls for 1576 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/827] ^I-1  (1 blk, 251 src, 1196 payload) … 2.6s  The Commentary on the Holy Dharma *Puṇḍarīka*, Trans
+[2/827] ^1-1  (1 blk, 208 src, 1968 payload) … 2.6s  The introductory setting (nidāna) of this sūtra also
+[3/827] ^1-2,^1-3  (2 blk, 494 src, 3078 payload) … 5.8s  The introductory setting (*nidāna*) also consists of
+[4/827] ^1-4  (1 blk, 1000 src, 4049 payload) … 6.9s  Regarding the basis for such conduct, it is as taugh
+[5/827] ^1-5  (1 blk, 386 src, 1447 payload) … 3.6s  Regarding the cause of that aspiration, the Chapter 
+[6/827] ^1-6  (1 blk, 336 src, 2365 payload) … 3.9s  Regarding the causes for seeking [the Dharma], the C
+[7/827] ^1-7  (1 blk, 483 src, 3457 payload) … 3.7s  Regarding the causes for upholding [this teaching], 
+[8/827] ^1-8  (1 blk, 845 src, 4140 payload) … 10.5s  Regarding the omens: after the Buddha, the Bhagavān,
+[9/827] ^1-9  (1 blk, 810 src, 4029 payload) … 9.5s  Regarding the introduction to the explanation, it is
+[10/827] ^1-10  (1 blk, 682 src, 3794 payload) … 4.2s  Regarding the clearing away of doubts: when the Bhag
+[11/827] ^1-11  (1 blk, 428 src, 3059 payload) … 6.1s  Regarding that, as for the prophecy and the conduct:
+[12/827] ^1-12  (1 blk, 233 src, 2478 payload) … 2.9s  Regarding that, its benefit for this life is because
+[13/827] ^1-13  (1 blk, 815 src, 3691 payload) … 9.4s  The prophecy regarding the attainment of the fruit b
+[14/827] ^1-14  (1 blk, 464 src, 3675 payload) … 9.8s  Benefit that manifests immediately is like the accou
+[15/827] ^1-15  (1 blk, 562 src, 2758 payload) … 5.6s  Regarding the benefit for future lives: when the man
+[16/827] ^1-16  (1 blk, 137 src, 3649 payload) … 14.7s  Regarding the teaching on the time and the faculties
+[17/827] ^1-17  (1 blk, 120 src, 2907 payload) … 2.0s  Teaching all at once is for the sake of those with s
+[18/827] ^1-18  (1 blk, 853 src, 4002 payload) … 16.2s  There are also five periods during which the Buddha,
+[19/827] ^1-19  (1 blk, 1914 src, 5507 payload) … long block, 2 parts … 18.9s  As it is stated in the *Saṃdhinirmocana-sūtra*, in r
+[20/827] ^1-20,^1-21,^1-22  (3 blk, 985 src, 2240 payload) … 8.9s  Regarding the faculties, as stated in the *Mahāparin
+[21/827] ^1-23  (1 blk, 515 src, 2905 payload) … 4.4s  In the *Āryalaṅkāvatāra-sūtra*, there are five types
+[22/827] ^2-1  (1 blk, 67 src, 3368 payload) … 2.7s  From this point onward is the second structural head
+[23/827] ^2-2  (1 blk, 476 src, 4024 payload) … 4.9s  Furthermore, all sūtras in general are taught accord
+[24/827] ^2-3  (1 blk, 1073 src, 3686 payload) … 7.4s  Furthermore, although there are many distinct enumer
+[25/827] ^2-4,^2-5  (2 blk, 942 src, 2197 payload) … 10.7s  Second, regarding the explanation of the title of th
+[26/827] ^2-6  (1 blk, 453 src, 4020 payload) … 11.9s  Furthermore, the inconceivable intention of the Tath
+[27/827] ^2-7  (1 blk, 948 src, 4292 payload) … 10.4s  Regarding the enumeration and titles of the chapters
+[28/827] ^2-8  (1 blk, 375 src, 1436 payload) … 2.8s  These chapters are also categorized as follows: four
+[29/827] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1034 src, 3255 payload) … 10.3s  Regarding the explanation of the sequence of the twe
+[30/827] ^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14  (7 blk, 1171 src, 3619 payload) … 14.0s  Those of sharp faculties comprehend the meaning mere
+[31/827] ^3-15,^3-16,^3-17,^3-18  (4 blk, 1012 src, 3667 payload) … 9.8s  When the bodhisattvas, as numerous as the sands of t
+[32/827] ^3-19,^3-20,^3-21,^3-22,^3-23,^3-24,^3-25  (7 blk, 1134 src, 4231 payload) … 11.3s  If even merely rejoicing in the deeds of others resu
+[33/827] ^3-26,^3-27,^3-28  (3 blk, 347 src, 2823 payload) … 3.0s  Because it relies upon the former logical arguments 
+[34/827] ^4-1  (1 blk, 157 src, 2360 payload) … 4.6s  Regarding that, the commentary on the text of the Sū
+[35/827] ^4-2  (1 blk, 663 src, 2937 payload) … 6.3s  Regarding the reason for explaining this: when the B
+[36/827] ^4-3  (1 blk, 349 src, 3880 payload) … 6.8s  In order to demonstrate the intended meaning of what
+[37/827] ^4-4,^4-5,^4-6  (3 blk, 1060 src, 4839 payload) … 9.3s  Furthermore, according to the explanation of another
+[38/827] ^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (6 blk, 1129 src, 3974 payload) … 11.5s  Alternatively, it is called "thus" (*evam*) because 
+[39/827] ^4-13,^4-14  (2 blk, 919 src, 3962 payload) … 10.2s  Regarding the phrase “at one time,” this indicates t
+[40/827] ^4-15  (1 blk, 132 src, 3148 payload) … 2.2s  The mention of “Bhagavān” refers to the perfection o
+[41/827] ^4-16,^4-17  (2 blk, 1084 src, 4668 payload) … 6.2s  The statement, “He was dwelling on Vulture Peak Moun
+[42/827] ^4-18  (1 blk, 296 src, 3408 payload) … 3.5s  The statement in the sutra, “a great saṅgha of bhikṣ
+[43/827] ^4-19  (1 blk, 954 src, 2785 payload) … 6.5s  Regarding the presentation of the logical arguments 
+[44/827] ^4-20  (1 blk, 316 src, 1377 payload) … 2.9s  Regarding the teaching of the provisional and the de
+[45/827] ^4-21  (1 blk, 810 src, 2723 payload) … 8.0s  Regarding the enumeration of their numbers, there we
+[46/827] ^4-22  (1 blk, 533 src, 3620 payload) … 8.5s  The reason the assembly of *pratyekabuddhas* is not 
+[47/827] ^4-23  (1 blk, 603 src, 3181 payload) … 11.7s  Generally, the sequence of these retinues is fourfol
+[48/827] ^4-24,^4-25,^4-26,^4-27,^4-28,^4-29  (6 blk, 1153 src, 3997 payload) … 29.7s  Furthermore, the excellence of the retinue (*parivār
+[49/827] ^4-30  (1 blk, 291 src, 2505 payload) … 4.1s  From the statement, "All of them were exclusively ar
+[50/827] ^4-31,^4-32  (2 blk, 950 src, 3933 payload) … 14.9s  Regarding the manner in which preceding words indica
+[51/827] ^4-33  (1 blk, 744 src, 3927 payload) … 7.2s  The fourth line explains the second: "Because one ha
+[52/827] ^4-34,^4-35  (2 blk, 872 src, 4186 payload) … 11.7s  Because their minds and wisdom are utterly liberated
+[53/827] ^4-36,^4-37,^4-38,^4-39,^4-40,^4-41,^4-42,^4-43,^4-44  (9 blk, 1158 src, 4902 payload) … 10.7s  The second division:
+[54/827] ^4-45,^4-46,^4-47,^4-48,^4-49,^4-50  (6 blk, 713 src, 3220 payload) … 13.5s  Because he has performed his duty by constantly prac
+[55/827] ^4-51,^4-52,^4-53,^4-54,^4-55,^4-56,^4-57,^4-58  (8 blk, 1189 src, 3784 payload) … 11.3s  Regarding the summarized meaning: the fifteen terms 
+[56/827] ^4-59,^4-60,^4-61  (3 blk, 346 src, 3123 payload) … 7.1s  The gathering of qualities that are the most sublime
+[57/827] ^4-62,^4-63,^4-64,^4-65  (4 blk, 1158 src, 3514 payload) … 12.1s  Furthermore, from the passage in the Sūtra beginning
+[58/827] ^4-66,^4-67,^4-68,^4-69,^4-70,^4-71  (6 blk, 778 src, 4620 payload) … 7.4s  Regarding the explanation of the individual names fr
+[59/827] ^4-72,^4-73  (2 blk, 220 src, 2192 payload) … 2.5s  The fifth [section] concerns the mention in the sūtr
+[60/827] ^4-74,^4-75,^4-76,^4-77,^4-78  (5 blk, 625 src, 2702 payload) … 7.9s  Regarding the expression "bodhisattva mahāsattva," t
+[61/827] ^4-79  (1 blk, 205 src, 2370 payload) … 3.8s  Regarding the passage in the Sūtra that states, "exc
+[62/827] ^4-80  (1 blk, 90 src, 2523 payload) … 1.9s  The "branches" (*aṅga*) refer to the parts; by the f
+[63/827] ^4-81,^4-82,^4-83  (3 blk, 814 src, 3397 payload) … 11.9s  The expression “irreversible from unsurpassed, perfe
+[64/827] ^4-84,^4-85,^4-86,^4-87,^4-88  (5 blk, 1023 src, 4496 payload) … 22.5s  Furthermore, in the sūtra, from the passage beginnin
+[65/827] ^4-89,^4-90,^4-91  (3 blk, 825 src, 3299 payload) … 9.4s  ! marker split failed; retrying 3 blocks singly
+    ^4-89 … 16.5s  *Dhāraṇī* is so called because it holds (*dhāraṇa*).
+    ^4-90 … 4.9s  The third is that which is to be accomplished.
+    ^4-91 … 2.6s  Irreversibility in teaching the Dharma is due to pos
+[66/827] ^4-92  (1 blk, 935 src, 4386 payload) … 14.0s  The wheel also has three aspects:
+[67/827] ^4-93  (1 blk, 2013 src, 5607 payload) … long block, 2 parts … 28.2s  From the Sūtra:
+[68/827] ^4-94,^4-95  (2 blk, 741 src, 1996 payload) … 10.6s  Regarding the statement in the sūtra, “from having t
+[69/827] ^4-96  (1 blk, 261 src, 3448 payload) … 10.9s  Regarding the summary of the distinctions of qualiti
+[70/827] ^4-97  (1 blk, 129 src, 2849 payload) … 2.9s  As for the kind of mind upon which one relies: it is
+[71/827] ^4-98  (1 blk, 427 src, 3538 payload) … 6.7s  If one asks, "In what kind of primordial wisdom (*jñ
+[72/827] ^4-99  (1 blk, 169 src, 3738 payload) … 4.6s  If one asks, "In what kind of sphere of activity do 
+[73/827] ^4-100  (1 blk, 165 src, 3393 payload) … 2.9s  If one asks upon what eloquence is based: it is the 
+[74/827] ^4-101  (1 blk, 400 src, 3745 payload) … 7.6s  As stated in the sūtra: "Namely, the Bodhisattva Mah
+[75/827] ^4-102,^4-103,^4-104  (3 blk, 1102 src, 4318 payload) … 18.3s  These first three bodhisattvas possess the power to 
+[76/827] ^4-105,^4-106,^4-107,^4-108  (4 blk, 606 src, 2678 payload) … 8.6s  Ratnacandra and Candrarāja were given their names by
+[77/827] ^4-109  (1 blk, 372 src, 2901 payload) … 10.0s  According to the sūtras, regarding the twenty thousa
+[78/827] ^4-110  (1 blk, 61 src, 3361 payload) … 2.1s  Regarding that, this is the first [division]:
+[79/827] ^4-111,^4-112  (2 blk, 705 src, 4084 payload) … 8.9s  Those who dwell on the earth are Śakra and the Four 
+[80/827] ^4-113  (1 blk, 322 src, 3453 payload) … 8.4s  Regarding the statement in the sutras that the Great
+[81/827] ^4-114  (1 blk, 218 src, 3647 payload) … 7.6s  Regarding the statement in the sūtra, "Brahmā, the l
+[82/827] ^4-115  (1 blk, 284 src, 2978 payload) … 4.5s  In the sūtra, up until the point where the eight nāg
+[83/827] ^4-116  (1 blk, 101 src, 3594 payload) … 3.2s  The statement in the sutra that [the Buddha] was dwe
+[84/827] ^4-117  (1 blk, 136 src, 3055 payload) … 3.9s  Regarding the statement in the sutra that [the Buddh
+[85/827] ^4-118  (1 blk, 289 src, 2943 payload) … 12.7s  Regarding the statement in the sūtras that [the Budd
+[86/827] ^4-119  (1 blk, 481 src, 3244 payload) … 11.3s  Regarding the statement in the sutra that the Lord o
+[87/827] ^4-120  (1 blk, 522 src, 3777 payload) … 17.1s  The statement in the sutra, “together with Ajātaśatr
+[88/827] ^4-121,^4-122  (2 blk, 540 src, 3257 payload) … 10.9s  Furthermore, in the sutra, from the passage beginnin
+[89/827] ^4-123  (1 blk, 626 src, 3191 payload) … 12.3s  From the *Sūtra*: "The Great Teaching of Certainty,"
+[90/827] ^4-124  (1 blk, 606 src, 3517 payload) … 15.2s  The so-called "Mahāyāna" (Great Vehicle) has six asp
+[91/827] ^4-125,^4-126  (2 blk, 1070 src, 4007 payload) … 19.4s  “*Anantanirdeśa*” (The Teaching of the Infinite) is 
+[92/827] ^4-127,^4-128,^4-129,^4-130,^4-131  (5 blk, 1063 src, 2805 payload) … 22.4s  That itself is the authentic reality:
+[93/827] ^4-132,^4-133,^4-134,^4-135,^4-136,^4-137,^4-138  (7 blk, 990 src, 3344 payload) … 20.7s  Furthermore, this is the secret dharma of the Tathāg
+[94/827] ^4-139,^4-140,^4-141,^4-142,^4-143  (5 blk, 1160 src, 3617 payload) … 15.7s  Furthermore, this is skillful means (*upāyakauśalya*
+[95/827] ^4-144,^4-145,^4-146,^4-147,^4-148  (5 blk, 749 src, 4159 payload) … 13.3s  Furthermore, this is the gateway to the unsurpassed 
+[96/827] ^4-149  (1 blk, 447 src, 2734 payload) … 10.6s  In the sūtra, it is said that the Bhagavān, having s
+[97/827] ^4-150,^4-151,^4-152,^4-153  (4 blk, 444 src, 3368 payload) … 5.1s  The sublime deportment is also of three kinds: by ab
+[98/827] ^4-154  (1 blk, 860 src, 3028 payload) … 10.2s  According to the commentary, there are two aspects t
+[99/827] ^4-155  (1 blk, 1237 src, 4867 payload) … 11.9s  It is said that the Blessed One possesses neither a 
+[100/827] ^4-156  (1 blk, 547 src, 1608 payload) … 4.3s  Furthermore, regarding the objection that if one int
+[101/827] ^4-157  (1 blk, 937 src, 3426 payload) … 6.7s  From the sūtra, from the passage beginning with “As 
+[102/827] ^4-158,^4-159,^4-160,^4-161  (4 blk, 907 src, 4643 payload) … 6.6s  Regarding the statement in the sūtras that “all budd
+[103/827] ^4-162  (1 blk, 346 src, 3126 payload) … 3.2s  If one asks what was intended by shaking that [earth
+[104/827] ^4-163  (1 blk, 270 src, 3408 payload) … 2.8s  In the sutra, from the passage beginning with, "At t
+[105/827] ^4-164,^4-165,^4-166,^4-167  (4 blk, 986 src, 4614 payload) … 6.1s  Regarding the statement in the sūtra that “a single 
+[106/827] ^4-168,^4-169  (2 blk, 764 src, 3792 payload) … 7.5s  It emits light and causes objects to appear; it make
+[107/827] ^4-170,^4-171  (2 blk, 621 src, 3985 payload) … 5.5s  From the sūtra’s passage beginning with “In the east
+[108/827] ^4-172,^4-173  (2 blk, 423 src, 3303 payload) … 6.9s  The statement in the sutra, “All sentient beings wha
+[109/827] ^4-174,^4-175,^4-176,^4-177,^4-178,^4-179,^4-180  (7 blk, 959 src, 3639 payload) … 8.6s  The six classes of beings are also divided into six 
+[110/827] ^4-181,^4-182  (2 blk, 1053 src, 3087 payload) … 13.1s  Regarding the statement in the sūtra, “In those budd
+[111/827] ^4-183,^4-184  (2 blk, 648 src, 3617 payload) … 5.4s  The statement in the sūtra, “In those buddhafields, 
+[112/827] ^4-185,^4-186  (2 blk, 964 src, 3863 payload) … 7.6s  From the sūtra: Then the bodhisattva mahāsattva Mait
+[113/827] ^4-187,^4-188,^4-189,^4-190  (4 blk, 807 src, 4508 payload) … 5.8s  Why is this Dharma asked of Mañjuśrī Kumārabhūta alo
+[114/827] ^4-191,^4-192  (2 blk, 341 src, 3144 payload) … 3.7s  In the sūtra, the passage from the Bhagavān’s addres
+[115/827] ^4-193,^4-194  (2 blk, 622 src, 3383 payload) … 10.5s  This verse spoken in the Sūtra constitutes the summa
+[116/827] ^4-195  (1 blk, 259 src, 3550 payload) … 6.8s  Regarding the first, there are also three aspects:
+[117/827] ^4-196,^4-197,^4-198,^4-199  (4 blk, 527 src, 4227 payload) … 10.2s  From the *Sūtra*:
+[118/827] ^4-200  (1 blk, 359 src, 1968 payload) … 3.2s  From the Sūtra:
+[119/827] ^4-201  (1 blk, 636 src, 3105 payload) … 6.5s  From the Sūtra:
+[120/827] ^4-202  (1 blk, 206 src, 3725 payload) … 2.6s  Furthermore, from the Sūtra:
+[121/827] ^4-203,^4-204,^4-205  (3 blk, 323 src, 3662 payload) … 5.9s  “Teaching the Buddha’s Dharma”
+[122/827] ^4-206  (1 blk, 271 src, 2359 payload) … 4.0s  "O Mañjughoṣa, I have seen and heard [these things] 
+[123/827] ^4-207  (1 blk, 389 src, 2861 payload) … 2.6s  From the passage beginning with “As seen in the sūtr
+[124/827] ^4-208  (1 blk, 179 src, 3142 payload) … 2.2s  From the Sūtra:
+[125/827] ^4-209  (1 blk, 325 src, 3680 payload) … 3.3s  The first fifteen verses teach the six *pāramitās*.
+[126/827] ^4-210  (1 blk, 399 src, 3762 payload) … 5.1s  Generosity also has three aspects:
+[127/827] ^4-211,^4-212  (2 blk, 460 src, 4048 payload) … 3.5s  From the *Sūtra*:
+[128/827] ^4-213,^4-214  (2 blk, 402 src, 3935 payload) … 5.5s  From the passage beginning with “I see some bodhisat
+[129/827] ^4-215  (1 blk, 249 src, 2552 payload) … 3.9s  Furthermore, from the Sūtra:
+[130/827] ^4-216,^4-217  (2 blk, 532 src, 3627 payload) … 4.7s  From the Sūtra:
+[131/827] ^4-218,^4-219  (2 blk, 428 src, 3820 payload) … 6.7s  From the *Sūtra*:
+[132/827] ^4-220  (1 blk, 235 src, 3399 payload) … 3.1s  "Some Sons of the Victorious Ones abide in diligence
+[133/827] ^4-221  (1 blk, 320 src, 3232 payload) … 5.3s  Regarding that, the first [section] teaches diligenc
+[134/827] ^4-222  (1 blk, 271 src, 3416 payload) … 2.3s  From the Sūtra:
+[135/827] ^4-223,^4-224  (2 blk, 370 src, 3934 payload) … 3.3s  "Some Sons of the Victorious Ones possess the power 
+[136/827] ^4-225  (1 blk, 274 src, 3156 payload) … 4.8s  From the passage beginning with, “I see some bodhisa
+[137/827] ^4-226  (1 blk, 813 src, 3741 payload) … 5.8s  Furthermore, from a sutra:
+[138/827] ^4-227  (1 blk, 270 src, 3286 payload) … 3.7s  From the *Sūtra*:
+[139/827] ^4-228,^4-229,^4-230,^4-231  (4 blk, 1090 src, 3093 payload) … 14.1s  From the *Sūtra*:
+[140/827] ^4-232,^4-233,^4-234,^4-235,^4-236  (5 blk, 853 src, 4212 payload) … 5.3s  From the *Sūtra*:
+[141/827] ^4-237  (1 blk, 650 src, 3098 payload) … 7.7s  Regarding the passage in the sūtra from “Then...” up
+[142/827] ^4-238  (1 blk, 1744 src, 4847 payload) … long block, 2 parts … 18.0s  The statement in the sutra, "This is the intention o
+[143/827] ^4-239,^4-240  (2 blk, 1020 src, 2275 payload) … 9.4s  This is an answer given by inferring from omens. Acc
+[144/827] ^4-241,^4-242  (2 blk, 397 src, 3827 payload) … 3.7s  In the sutra, the statement, “O sons of noble family
+[145/827] ^4-243  (1 blk, 263 src, 2404 payload) … 4.9s  In the sutra, the passage beginning, “Noble sons, I 
+[146/827] ^4-244,^4-245,^4-246  (3 blk, 1069 src, 4162 payload) … 10.9s  The first also has three aspects:
+[147/827] ^4-247,^4-248,^4-249,^4-250  (4 blk, 700 src, 3685 payload) … 7.4s  Regarding the phrase “Tathāgata, Arhat,” there are t
+[148/827] ^4-251,^4-252  (2 blk, 1123 src, 3974 payload) … 9.4s  The *Sugata* is so called because, possessing the gr
+[149/827] ^4-253,^4-254,^4-255,^4-256,^4-257  (5 blk, 1187 src, 3304 payload) … 11.6s  Alternatively, virtue in the beginning is generosity
+[150/827] ^4-258  (1 blk, 294 src, 3885 payload) … 2.5s  In the sutra, the passage from "Furthermore, noble s
+[151/827] ^4-259,^4-260,^4-261  (3 blk, 1130 src, 4228 payload) … 9.5s  In the Sūtra, from the passage beginning with “In th
+[152/827] ^4-262,^4-263,^4-264,^4-265,^4-266,^4-267  (6 blk, 1037 src, 3991 payload) … 8.4s  From the *Sūtra*, the passage beginning with “Ajita,
+[153/827] ^4-268,^4-269,^4-270,^4-271,^4-272  (5 blk, 985 src, 3823 payload) … 8.7s  From the Sūtra, beginning with “Ajita, it is like th
+[154/827] ^4-273,^4-274,^4-275,^4-276  (4 blk, 990 src, 3779 payload) … 13.1s  In the sutra, from the passage beginning with “O mon
+[155/827] ^4-277,^4-278  (2 blk, 301 src, 3386 payload) … 6.3s  From the sūtra, “Ajita, at that time...” up to “...w
+[156/827] ^4-279  (1 blk, 166 src, 2573 payload) … 2.7s  In the sūtra, from the passage beginning with “Then 
+[157/827] ^4-280,^4-281,^4-282,^4-283,^4-284  (5 blk, 1154 src, 3729 payload) … 15.4s  From the passage in the *Sūtra* beginning with “At t
+[158/827] ^4-285,^4-286,^4-287  (3 blk, 805 src, 3348 payload) … 6.7s  From the *Sūtra*, starting from “the flower of mirac
+[159/827] ^4-288,^4-289,^4-290,^4-291  (4 blk, 990 src, 4442 payload) … 8.1s  From the Sūtra:
+[160/827] ^4-292,^4-293,^4-294,^4-295  (4 blk, 841 src, 3611 payload) … 7.2s  From the *Sūtra*:
+[161/827] ^4-296,^4-297,^4-298  (3 blk, 989 src, 3849 payload) … 6.8s  From the *Sūtra*:
+[162/827] ^4-299,^4-300,^4-301  (3 blk, 740 src, 4373 payload) … 9.5s  From the *Sūtra*:
+[163/827] ^4-302,^4-303  (2 blk, 331 src, 3619 payload) … 2.7s  From the Sūtra:
+[164/827] ^4-304  (1 blk, 99 src, 2848 payload) … 3.0s  From this point onward, the chapter on skillful mean
+[165/827] ^4-305  (1 blk, 976 src, 3381 payload) … 6.6s  Regarding this, there is also a correct commentary o
+[166/827] ^4-306  (1 blk, 656 src, 1717 payload) … 6.1s  The commentary states that from this point onward, t
+[167/827] ^4-307,^4-308,^4-309,^4-310  (4 blk, 894 src, 3905 payload) … 8.5s  Regarding the explanation of these names, the *jñāna
+[168/827] ^4-311,^4-312  (2 blk, 174 src, 3245 payload) … 2.5s  Its nature is the nature of wisdom; it is non-concep
+[169/827] ^4-313  (1 blk, 1190 src, 3163 payload) … 9.2s  In the Sūtra, the passage from “Then the Blessed One
+[170/827] ^4-314,^4-315,^4-316,^4-317  (4 blk, 1102 src, 2357 payload) … 8.4s  The commentary also states that there are two types 
+[171/827] ^4-318,^4-319  (2 blk, 1197 src, 4020 payload) … 10.0s  In the sūtra, from the words “Why is that?” up to “t
+[172/827] ^4-320  (1 blk, 719 src, 3350 payload) … 6.6s  “Possessing the marvelous Dharma” refers to a mind o
+[173/827] ^4-321,^4-322  (2 blk, 929 src, 4044 payload) … 13.9s  In the sutra, from the passage beginning “Śāriputra,
+[174/827] ^4-323,^4-324,^4-325  (3 blk, 902 src, 4709 payload) … 9.6s  “Vision of primordial wisdom” (*jñānadarśana*) indic
+[175/827] ^4-326,^4-327  (2 blk, 929 src, 3712 payload) … 9.9s  Through the various explanations given in the sūtras
+[176/827] ^4-328,^4-329  (2 blk, 836 src, 3398 payload) … 8.2s  In the Sūtra, from the passage beginning with “Śārip
+[177/827] ^4-330,^4-331  (2 blk, 1163 src, 4778 payload) … 8.6s  From the passage in the *Sūtra* beginning with “Śāri
+[178/827] ^4-332,^4-333,^4-334  (3 blk, 1133 src, 3047 payload) … 13.6s  In the sutra, from the passage beginning with “Śārip
+[179/827] ^4-335,^4-336,^4-337,^4-338  (4 blk, 1170 src, 4245 payload) … 8.9s  Furthermore, regarding the question of what those ph
+[180/827] ^4-339  (1 blk, 595 src, 4205 payload) … 4.5s  Furthermore, there are four ways of explaining those
+[181/827] ^4-340  (1 blk, 321 src, 3133 payload) … 4.6s  In the sutra, from the passage beginning with “Then 
+[182/827] ^4-341  (1 blk, 157 src, 3780 payload) … 4.9s  The first [section] is also divided into two parts:
+[183/827] ^4-342,^4-343  (2 blk, 104 src, 2640 payload) … 1.7s  The first verse teaches the qualities of the Teacher
+[184/827] ^4-344  (1 blk, 251 src, 2152 payload) … 3.4s  From the words, “What was previously taught and prac
+[185/827] ^4-345,^4-346  (2 blk, 465 src, 2785 payload) … 4.3s  This first [section] is also divided into five parts
+[186/827] ^4-347,^4-348  (2 blk, 297 src, 3489 payload) … 3.0s  From the words, “Engaging in such conduct,” up to, “
+[187/827] ^4-349,^4-350  (2 blk, 202 src, 2360 payload) … 5.0s  From the words, “That I know perfectly,” up to, “Wha
+[188/827] ^4-351,^4-352,^4-353  (3 blk, 762 src, 2745 payload) … 6.8s  From the passage beginning with “That cannot be show
+[189/827] ^4-354,^4-355  (2 blk, 581 src, 3974 payload) … 5.3s  From the sūtra, beginning with “Because that is know
+[190/827] ^4-356,^4-357,^4-358,^4-359  (4 blk, 744 src, 4000 payload) … 10.8s  Regarding the fact that it is also uncommon even to 
+[191/827] ^4-360,^4-361  (2 blk, 415 src, 3142 payload) … 7.6s  From the passage beginning with, “As much as I know 
+[192/827] ^4-362  (1 blk, 256 src, 2718 payload) … 7.0s  From the words, “Bodhisattvas who have newly entered
+[193/827] ^4-363,^4-364  (2 blk, 172 src, 3415 payload) … 4.0s  Regarding the phrase “generating the mind anew,” it 
+[194/827] ^4-365,^4-366  (2 blk, 225 src, 2750 payload) … 4.6s  From the words, “Whichever bodhisattvas are irrevers
+[195/827] ^4-367,^4-368  (2 blk, 399 src, 2399 payload) … 3.4s  From the words, “Knowing the Dharma that is profound
+[196/827] ^4-369  (1 blk, 212 src, 2392 payload) … 4.0s  From the words, “I command all these śrāvakas,” up t
+[197/827] ^4-370,^4-371,^4-372  (3 blk, 716 src, 3535 payload) … 8.0s  In the sutra, from the passage beginning with “Then,
+[198/827] ^4-373,^4-374,^4-375,^4-376,^4-377,^4-378  (6 blk, 827 src, 4047 payload) … 12.0s  In the sutra, from the words “Then the Venerable Śār
+[199/827] ^4-379,^4-380,^4-381  (3 blk, 1150 src, 3494 payload) …     ! HTTP 530 (attempt 1/6); retrying in 2s
+    ! HTTP 530 (attempt 2/6); retrying in 4s
+15.6s  In the sutra, from the words “Then the Venerable Śār
+[200/827] ^4-382,^4-383,^4-384,^4-385  (4 blk, 980 src, 3799 payload) … 7.5s  From the *Sūtra*:
+[201/827] ^4-386,^4-387  (2 blk, 611 src, 3816 payload) … 8.4s  From the passage in the sūtra beginning with “When h
+[202/827] ^4-388  (1 blk, 716 src, 3733 payload) … 8.3s  There are five types of aversion:
+[203/827] ^4-389,^4-390,^4-391  (3 blk, 925 src, 4169 payload) … 9.5s  Those who are terrified by doubt are those possessin
+[204/827] ^4-392,^4-393  (2 blk, 526 src, 2840 payload) … 6.9s  In the sutra, the passage from “Then the venerable Ś
+[205/827] ^4-394  (1 blk, 128 src, 3171 payload) … 4.3s  In the sutra, the passage from “Then the Venerable Ś
+[206/827] ^4-395  (1 blk, 328 src, 3121 payload) … 5.0s  In the sutra, the passage from “The Blessed One said
+[207/827] ^4-396  (1 blk, 296 src, 3290 payload) … 2.4s  In the sutra, the passage from “Then the Blessed One
+[208/827] ^4-397  (1 blk, 573 src, 3757 payload) … 5.4s  From the Sūtra, starting from “Then, at that time, t
+[209/827] ^4-398,^4-399  (2 blk, 169 src, 3739 payload) … 2.3s  From the Sūtra:
+[210/827] ^4-400  (1 blk, 155 src, 3214 payload) … 6.7s  From the words, “These twelve hundred are like mysel
+[211/827] ^4-401,^4-402  (2 blk, 576 src, 2834 payload) … 5.9s  From the sūtra, from the words “Then the Blessed One
+[212/827] ^4-403,^4-404,^4-405  (3 blk, 1168 src, 4442 payload) … 9.2s  From the passage in the *Sūtra* beginning with “thos
+[213/827] ^4-406,^4-407  (2 blk, 707 src, 2813 payload) … 5.8s  From the sūtra, from the words “Blessed One, we shal
+[214/827] ^4-408,^4-409  (2 blk, 411 src, 4043 payload) … 5.4s  In the sutra, the statement, “Śāriputra, the intenti
+[215/827] ^4-410  (1 blk, 174 src, 2741 payload) … 5.2s  In the sutra, the section from “Why is that?” up to 
+[216/827] ^4-411  (1 blk, 175 src, 2876 payload) … 4.0s  That which is to be relied upon is the Dharma known 
+[217/827] ^4-412  (1 blk, 466 src, 3300 payload) … 6.1s  In the sutra, the passage from “Thus, Śāriputra” up 
+[218/827] ^4-413  (1 blk, 796 src, 4086 payload) … 6.7s  Regarding its divisions, the teaching on the unsurpa
+[219/827] ^4-414,^4-415,^4-416  (3 blk, 1050 src, 4399 payload) … 7.7s  Regarding the vision and engagement of primordial wi
+[220/827] ^4-417  (1 blk, 258 src, 2821 payload) … 4.1s  From the passage in the sutra beginning with “Śāripu
+[221/827] ^4-418  (1 blk, 429 src, 3683 payload) … 4.9s  In the sutra, from the passage beginning, “Śāriputra
+[222/827] ^4-419  (1 blk, 615 src, 3620 payload) … 5.6s  The sūtra states: “Śāriputra, the welfare of all wor
+[223/827] ^4-420  (1 blk, 176 src, 2826 payload) … 2.3s  Regarding the passage in the sutra beginning with “W
+[224/827] ^4-421  (1 blk, 122 src, 3320 payload) … 2.1s  This is in accordance with all the previous teaching
+[225/827] ^4-422  (1 blk, 795 src, 4371 payload) … 5.2s  Each of these three also has two aspects: the consis
+[226/827] ^4-423  (1 blk, 854 src, 4472 payload) … 6.4s  Regarding the example: it is, for instance, like a c
+[227/827] ^4-424  (1 blk, 382 src, 3660 payload) … 3.3s  In the sutra, the passage from “those sentient being
+[228/827] ^4-425  (1 blk, 150 src, 2216 payload) … 2.9s  In the sūtra, the passage beginning with “Śāriputra,
+[229/827] ^4-426  (1 blk, 140 src, 2624 payload) … 1.8s  In the sutra, the passage from “those sentient being
+[230/827] ^4-427  (1 blk, 401 src, 3263 payload) … 5.1s  In the sutra, the passage from “Śāriputra, in the pr
+[231/827] ^4-428,^4-429,^4-430  (3 blk, 952 src, 4042 payload) … 14.2s  From the sūtra, beginning with “Śāriputra, I too...”
+[232/827] ^4-431  (1 blk, 571 src, 4082 payload) … 10.8s  I, too, rely upon this religious system, and thus te
+[233/827] ^4-432,^4-433  (2 blk, 863 src, 3934 payload) … 7.2s  From the sutra, beginning with “Śāriputra” up to “if
+[234/827] ^4-434  (1 blk, 731 src, 4044 payload) … 5.8s  Regarding the five points taught in the commentary—b
+[235/827] ^4-435  (1 blk, 345 src, 3343 payload) … 3.8s  In the sutra, the passage from “However, the Tathāga
+[236/827] ^4-436  (1 blk, 358 src, 2351 payload) … 4.0s  At this point, the first doubt is dispelled. Accordi
+[237/827] ^4-437  (1 blk, 94 src, 3175 payload) … 4.4s  There are five [sections]: the presentation of the n
+[238/827] ^4-438,^4-439,^4-440  (3 blk, 753 src, 4362 payload) … 4.6s  Regarding that, the designation "turbid" refers to b
+[239/827] ^4-441,^4-442  (2 blk, 633 src, 3907 payload) … 5.3s  Regarding the explanation of the characteristics, th
+[240/827] ^4-443,^4-444  (2 blk, 836 src, 3850 payload) … 8.1s  Any sentient being who is attached to what is not th
+[241/827] ^4-445,^4-446,^4-447,^4-448  (4 blk, 563 src, 4074 payload) … 7.0s  Regarding that, the antidotes are taught through the
+[242/827] ^4-449,^4-450  (2 blk, 984 src, 3239 payload) … 9.1s  Regarding that, as for the analysis and refutation, 
+[243/827] ^4-451,^4-452  (2 blk, 1019 src, 3968 payload) … 27.9s  Regarding the inclusion of one within the other, the
+[244/827] ^4-453,^4-454,^4-455  (3 blk, 1032 src, 3673 payload) … 14.1s  According to the commentary, "purity" (*viśuddhi*) h
+[245/827] ^4-456,^4-457  (2 blk, 694 src, 3585 payload) … 10.9s  What is called "turbidity" (kaṣāya) refers to the eo
+[246/827] ^4-458,^4-459  (2 blk, 696 src, 3739 payload) … 7.1s  As for the response: It is true that the king named 
+[247/827] ^4-460,^4-461,^4-462,^4-463,^4-464,^4-465  (6 blk, 1027 src, 4097 payload) … 18.7s  From the sūtra, beginning with “Śāriputra, it is lik
+[248/827] ^4-466,^4-467,^4-468  (3 blk, 687 src, 2867 payload) … 9.9s  To be attached to flourishing and arrogance is calle
+[249/827] ^4-469  (1 blk, 387 src, 3355 payload) … 5.4s  In the sutra, from the passage beginning with “Śārip
+[250/827] ^4-470  (1 blk, 369 src, 3879 payload) … 9.3s  Here, that which is incorrect is shown: although nob
+[251/827] ^4-471  (1 blk, 294 src, 3420 payload) … 4.0s  In the sutra, the passage from “Śāriputra” up to “sh
+[252/827] ^4-472  (1 blk, 400 src, 3285 payload) … 5.1s  In the sūtra, the passage from “Why is that?” up to 
+[253/827] ^4-473,^4-474,^4-475  (3 blk, 869 src, 4064 payload) … 9.2s  Regarding the statement in the sūtra, “except for th
+[254/827] ^4-476  (1 blk, 547 src, 3878 payload) … 4.1s  From the passage in the sutra beginning with “Śāripu
+[255/827] ^4-477  (1 blk, 224 src, 3352 payload) … 2.9s  In the sutra, from the passage beginning with "Then 
+[256/827] ^4-478  (1 blk, 95 src, 3298 payload) … 2.0s  The former is also divided into two parts; by means 
+[257/827] ^4-479  (1 blk, 71 src, 3593 payload) … 4.4s  These three lines demonstrate the clearing away of t
+[258/827] ^4-480,^4-481,^4-482,^4-483  (4 blk, 261 src, 2735 payload) … 2.8s  By the first four phrases, it is shown that those wh
+[259/827] ^4-484,^4-485  (2 blk, 317 src, 2227 payload) … 3.1s  This verse teaches about those who have fallen under
+[260/827] ^4-486,^4-487  (2 blk, 562 src, 3023 payload) … 10.0s  “Not fewer than five thousand,”
+[261/827] ^4-488  (1 blk, 521 src, 3241 payload) … 4.2s  “Listen to me in this way, Śāriputra,” and so forth,
+[262/827] ^4-489  (1 blk, 162 src, 2657 payload) … 2.2s  Regarding the explanation of why [the teaching] is p
+[263/827] ^4-490  (1 blk, 114 src, 3150 payload) … 1.7s  In that regard, one verse teaches various causes. Tw
+[264/827] ^4-491,^4-492  (2 blk, 122 src, 3558 payload) … 2.1s  With one and a half lines, the various phenomena (*n
+[265/827] ^4-493,^4-494  (2 blk, 415 src, 2431 payload) … 3.7s  “Knowing what their intentions and conduct are,”
+[266/827] ^4-495,^4-496  (2 blk, 194 src, 2673 payload) … 4.0s  From the passage in the sūtra beginning with “the sū
+[267/827] ^4-497  (1 blk, 75 src, 2150 payload) … 1.6s  The definition of a sūtra also has two aspects: the 
+[268/827] ^4-498  (1 blk, 142 src, 2095 payload) … 4.0s  Regarding that, the general characteristic refers to
+[269/827] ^4-499,^4-500,^4-501  (3 blk, 1016 src, 3195 payload) … 11.6s  In the commentaries, apart from those instances wher
+[270/827] ^4-502,^4-503,^4-504,^4-505,^4-506,^4-507  (6 blk, 1180 src, 4751 payload) … 12.0s  Regarding the *Gāthā* (Verses): In the *Sūtras*, rat
+[271/827] ^4-508,^4-509,^4-510  (3 blk, 808 src, 3299 payload) … 7.8s  The *Vaipulya* (Extensive) class is of two types:
+[272/827] ^4-511  (1 blk, 55 src, 3245 payload) … 2.1s  Regarding that, the presentation of names refers to 
+[273/827] ^4-512  (1 blk, 76 src, 3069 payload) … 2.5s  In that regard, there are also two types of distinct
+[274/827] ^4-513  (1 blk, 419 src, 2722 payload) … 3.2s  Regarding their specific characteristics: within the
+[275/827] ^4-514  (1 blk, 212 src, 2982 payload) … 2.2s  Regarding the "distinctions of the teachings," these
+[276/827] ^4-515,^4-516  (2 blk, 643 src, 3989 payload) … 9.1s  From the sūtra, beginning with “Those who are unskil
+[277/827] ^4-517  (1 blk, 251 src, 3775 payload) … 2.5s  From the line, “Thus, the Self-Arisen One employs sk
+[278/827] ^4-518  (1 blk, 103 src, 3626 payload) … 1.5s  This is a general presentation; having taught the tw
+[279/827] ^4-519,^4-520  (2 blk, 294 src, 2672 payload) … 3.2s  Regarding the passage in the *sūtra* from “Why is it
+[280/827] ^4-521  (1 blk, 501 src, 2903 payload) … 8.9s  “Those nine classes of teachings that I have taught,
+[281/827] ^4-522  (1 blk, 1078 src, 4499 payload) … 8.6s  From the *Sūtra*:
+[282/827] ^4-523,^4-524  (2 blk, 446 src, 1701 payload) … 4.0s  From the *Sūtra*:
+[283/827] ^4-525,^4-526  (2 blk, 210 src, 2732 payload) … 2.4s  From the passage beginning with, “Among these śrāvak
+[284/827] ^4-527,^4-528  (2 blk, 346 src, 2359 payload) … 5.5s  From the words, “There is but a single vehicle, ther
+[285/827] ^4-529  (1 blk, 303 src, 2403 payload) … 7.7s  From the line, “In order to demonstrate the primordi
+[286/827] ^4-530,^4-531  (2 blk, 121 src, 3110 payload) … 1.5s  The appearance of a Buddha in the world is for a sin
+[287/827] ^4-532  (1 blk, 285 src, 2545 payload) … 3.4s  From the line, “Abiding within the single self-arise
+[288/827] ^4-533,^4-534  (2 blk, 287 src, 2694 payload) … 3.8s  The Teacher is shown by ten phrases.
+[289/827] ^4-535  (1 blk, 366 src, 3025 payload) … 6.2s  "I would be guilty of the fault of stinginess,"
+[290/827] ^4-536,^4-537  (2 blk, 354 src, 3390 payload) … 5.4s  When one has attained the equality of the Buddha’s u
+[291/827] ^4-538  (1 blk, 752 src, 3787 payload) … 6.3s  "I have not the slightest stinginess,"
+[292/827] ^4-539,^4-540  (2 blk, 526 src, 3754 payload) … 4.0s  From the Sūtra:
+[293/827] ^4-541,^4-542  (2 blk, 226 src, 2853 payload) … 5.3s  “Thus I have reflected, Śāriputra,”
+[294/827] ^4-543  (1 blk, 337 src, 2177 payload) … 6.7s  From the line, “Just as they were seen and just as t
+[295/827] ^4-544  (1 blk, 253 src, 2949 payload) … 6.9s  From this point onward, ten lines provide the commen
+[296/827] ^4-545  (1 blk, 211 src, 3033 payload) … 4.5s  From this point onward, six phrases demonstrate the 
+[297/827] ^4-546  (1 blk, 293 src, 3638 payload) … 3.3s  Regarding the phrase, “In previous lifetimes, [they]
+[298/827] ^4-547  (1 blk, 203 src, 3488 payload) … 4.4s  From this point onward, five phrases demonstrate the
+[299/827] ^4-548  (1 blk, 396 src, 3616 payload) … 7.4s  Regarding the former, there are also two aspects: di
+[300/827] ^4-549  (1 blk, 1222 src, 4073 payload) … 9.5s  From the *Sūtra*:
+[301/827] ^4-550,^4-551  (2 blk, 532 src, 1787 payload) … 5.5s  From this point forward, a single verse demonstrates
+[302/827] ^4-552,^4-553  (2 blk, 190 src, 2998 payload) … 7.5s  From the words, “By my skillful means, Śāriputra,” u
+[303/827] ^4-554  (1 blk, 410 src, 2188 payload) … 2.8s  From the passage, “In this way, I have always taught
+[304/827] ^4-555,^4-556  (2 blk, 158 src, 2987 payload) … 5.5s  This is the teaching of the Dharma by the Buddhas of
+[305/827] ^4-557  (1 blk, 310 src, 2925 payload) … 4.2s  From the line, “Whatever Tathāgatas appeared in the 
+[306/827] ^4-558  (1 blk, 263 src, 2659 payload) … 2.8s  The final four lines present the present; regarding 
+[307/827] ^4-559,^4-560  (2 blk, 209 src, 3104 payload) … 3.7s  Regarding the former, there are also four points:
+[308/827] ^4-561,^4-562  (2 blk, 135 src, 2843 payload) … 10.7s  From the words, “Of all those sublime beings,”
+[309/827] ^4-563,^4-564  (2 blk, 133 src, 1947 payload) … 4.5s  "The vehicles of all these are taught as one,"
+[310/827] ^4-565,^4-566  (2 blk, 313 src, 2089 payload) … 4.2s  From the passage, “By means of the various and diver
+[311/827] ^4-567  (1 blk, 362 src, 2441 payload) … 3.2s  From the passage beginning with, “Whichever sentient
+[312/827] ^4-568,^4-569  (2 blk, 252 src, 3357 payload) … 3.1s  This is the beginning: having met a Buddha and heard
+[313/827] ^4-570  (1 blk, 415 src, 3163 payload) … 6.5s  From the words, “Of those Victorious Ones who have p
+[314/827] ^4-571,^4-572  (2 blk, 502 src, 3485 payload) … 6.0s  This is the beginning:
+[315/827] ^4-573,^4-574,^4-575,^4-576,^4-577,^4-578,^4-579  (7 blk, 907 src, 4572 payload) … 5.8s  From the line, “Whoever makes offerings to the *śarī
+[316/827] ^4-580,^4-581  (2 blk, 615 src, 3237 payload) … 4.8s  From the *Sūtra*:
+[317/827] ^4-582,^4-583,^4-584,^4-585,^4-586,^4-587,^4-588  (7 blk, 1076 src, 4502 payload) … 9.4s  From the line, “Some likewise fashioned images of pr
+[318/827] ^4-589,^4-590  (2 blk, 255 src, 2751 payload) … 2.7s  From the words, “The relics of the Tathāgatas,”
+[319/827] ^4-591,^4-592  (2 blk, 441 src, 2474 payload) … 3.8s  In this regard, one verse teaches the performance of
+[320/827] ^4-593,^4-594  (2 blk, 257 src, 2902 payload) … 4.3s  From the passage beginning with, “There, whoever cau
+[321/827] ^4-595,^4-596,^4-597  (3 blk, 464 src, 2636 payload) … 4.3s  From the words, “In order to make offerings to that 
+[322/827] ^4-598,^4-599  (2 blk, 303 src, 2855 payload) … 2.5s  From the line, “Whoever joins their palms before tha
+[323/827] ^4-600  (1 blk, 259 src, 2328 payload) … 5.9s  From the line, “Prostrating to the Buddha, even sayi
+[324/827] ^4-601,^4-602  (2 blk, 186 src, 3043 payload) … 7.3s  From the words, “At that time, those Sugatas,” up to
+[325/827] ^4-603,^4-604  (2 blk, 285 src, 2812 payload) … 5.4s  From the words, “The many tens of millions of Buddha
+[326/827] ^4-605,^4-606,^4-607,^4-608,^4-609  (5 blk, 605 src, 2791 payload) … 5.7s  The former also has two parts: 
+[327/827] ^4-610  (1 blk, 280 src, 2601 payload) … 2.6s  “Many thousands of millions of doors of Dharma,”
+[328/827] ^4-611,^4-612  (2 blk, 1141 src, 3896 payload) … 10.6s  From the *Sūtra*:
+[329/827] ^4-613,^4-614,^4-615,^4-616  (4 blk, 1002 src, 2354 payload) … 8.0s  From the words, “The offerings of all gods and human
+[330/827] ^4-617,^4-618,^4-619  (3 blk, 264 src, 3835 payload) … 4.3s  From the words, “I, the Victor, the Lord of Guides, 
+[331/827] ^4-620,^4-621  (2 blk, 436 src, 2537 payload) … 6.4s  From the words, “I see those sentient beings who are
+[332/827] ^4-622,^4-623,^4-624,^4-625  (4 blk, 276 src, 2818 payload) … 3.3s  Regarding the former, there are also four aspects; b
+[333/827] ^4-626,^4-627  (2 blk, 112 src, 2029 payload) … 2.7s  Regarding the former, there are also two parts: by a
+[334/827] ^4-628  (1 blk, 321 src, 2000 payload) … 3.6s  "What I see" refers to what is perceived by the Budd
+[335/827] ^4-629,^4-630  (2 blk, 230 src, 2754 payload) … 3.5s  From here on, these two and a half verses demonstrat
+[336/827] ^4-631,^4-632  (2 blk, 137 src, 2935 payload) … 1.6s  Just as in the world there are those who are attache
+[337/827] ^4-633  (1 blk, 518 src, 2322 payload) … 7.1s  "They do not seek even the Buddhas of great power,"
+[338/827] ^4-634,^4-635,^4-636  (3 blk, 257 src, 3412 payload) … 2.3s  From this point onward, the contemplation of those w
+[339/827] ^4-637,^4-638  (2 blk, 112 src, 2255 payload) … 1.6s  This is the first [point], which demonstrates: "Beca
+[340/827] ^4-639,^4-640  (2 blk, 450 src, 2324 payload) … 4.8s  From the words, “I contemplated those at the heart o
+[341/827] ^4-641,^4-642  (2 blk, 306 src, 2985 payload) … 5.0s  "This primordial wisdom is sublime and most wonderfu
+[342/827] ^4-643,^4-644,^4-645,^4-646  (4 blk, 396 src, 2738 payload) … 3.9s  From the passage: “At that time, Brahmā made a reque
+[343/827] ^4-647,^4-648  (2 blk, 137 src, 1971 payload) … 5.9s  This refers to the teaching of the Dharma of the thr
+[344/827] ^4-649,^4-650,^4-651,^4-652,^4-653  (5 blk, 906 src, 2866 payload) … 13.1s  “From ‘How should I act toward those who reject [the
+[345/827] ^4-654,^4-655,^4-656,^4-657,^4-658,^4-659  (6 blk, 826 src, 3906 payload) … 7.6s  From the words, “When I had reflected on that matter
+[346/827] ^4-660,^4-661,^4-662  (3 blk, 441 src, 3030 payload) … 3.8s  From the line, “Hearing that sound, they became joyf
+[347/827] ^4-663,^4-664,^4-665,^4-666  (4 blk, 338 src, 2867 payload) … 6.0s  From the Sūtra, starting from the words “In this way
+[348/827] ^4-667,^4-668  (2 blk, 144 src, 1966 payload) … 3.1s  Vārāṇasī is the place where fearlessness was granted
+[349/827] ^4-669,^4-670  (2 blk, 618 src, 2570 payload) … 5.0s  From the passage, “Then I turned the wheel of Dharma
+[350/827] ^4-671,^4-672  (2 blk, 274 src, 3213 payload) … 4.4s  “...I have taught for no small number of years,”
+[351/827] ^4-673,^4-674  (2 blk, 382 src, 2586 payload) … 3.9s  “Śāriputra, at that time, I...”
+[352/827] ^4-675,^4-676  (2 blk, 150 src, 2554 payload) … 2.6s  Even my teaching of mere skillful means is because I
+[353/827] ^4-677,^4-678  (2 blk, 254 src, 2561 payload) … 3.6s  Immediately thereafter, I thought to myself:
+[354/827] ^4-679  (1 blk, 276 src, 2239 payload) … 6.0s  From the line, “Today, it is difficult to have faith
+[355/827] ^4-680,^4-681  (2 blk, 274 src, 3067 payload) … 4.9s  There are five defects that prevent one from being a
+[356/827] ^4-682,^4-683  (2 blk, 629 src, 3515 payload) … 12.5s  From the passage beginning with, “At that, I too am 
+[357/827] ^4-684,^4-685  (2 blk, 266 src, 3511 payload) … 3.4s  From the passage beginning with, “In this way, those
+[358/827] ^4-686,^4-687  (2 blk, 401 src, 2563 payload) … 8.2s  From the line, “At certain times, in certain places,
+[359/827] ^4-688,^4-689  (2 blk, 461 src, 2874 payload) … 4.9s  Regarding the four difficulties: the difficulty of a
+[360/827] ^4-690,^4-691  (2 blk, 362 src, 3622 payload) … 3.6s  “Like the *udumbara* flower, which is difficult to f
+[361/827] ^4-692,^4-693  (2 blk, 162 src, 2535 payload) … 4.1s  “Thus, completely abandon doubt and hesitation,”
+[362/827] ^4-694,^4-695  (2 blk, 156 src, 2021 payload) … 2.9s  “Śāriputra, you too must keep this secret,” and so f
+[363/827] ^4-696  (1 blk, 176 src, 1825 payload) … 2.0s  "How so? During the time of the five degenerations..
+[364/827] ^4-697,^4-698  (2 blk, 316 src, 2592 payload) … 6.2s  First, with one verse, it is shown that after attain
+[365/827] ^4-699,^4-700  (2 blk, 219 src, 2835 payload) … 6.0s  From the words, “Having heard this, my sole vehicle,
+[366/827] ^4-701,^4-702  (2 blk, 205 src, 2180 payload) … 3.7s  From the words, “Sentient beings who are beautiful a
+[367/827] ^4-703,^4-704  (2 blk, 398 src, 2396 payload) … 4.4s  “Such is what the Guides have taught,”
+[368/827] ^4-705  (1 blk, 110 src, 2345 payload) … 1.7s  From this point onward is the chapter on analogies, 
+[369/827] ^4-706  (1 blk, 341 src, 2852 payload) … 2.4s  Why is the teaching also twofold? Śāriputra, there a
+[370/827] ^4-707  (1 blk, 142 src, 2725 payload) … 1.9s  To indicate the name of this chapter: it is the "Cha
+[371/827] ^4-708  (1 blk, 304 src, 3132 payload) … 4.0s  Regarding the clearing of doubts: If, based on the q
+[372/827] ^4-709  (1 blk, 208 src, 3645 payload) … 4.6s  In the sutra, from the passage beginning with "Then 
+[373/827] ^4-710  (1 blk, 110 src, 3201 payload) … 2.4s  From this point onward, there are two ways in which 
+[374/827] ^4-711  (1 blk, 518 src, 3545 payload) … 5.5s  Hearing that which does not contradict their minds, 
+[375/827] ^4-712  (1 blk, 282 src, 3816 payload) … 3.2s  In the sutra, from the words "For what reason..." up
+[376/827] ^4-713  (1 blk, 217 src, 3585 payload) … 3.2s  This demonstrates the anguish caused by the decline 
+[377/827] ^4-714,^4-715,^4-716,^4-717  (4 blk, 1059 src, 3732 payload) … 9.1s  From the sūtra, from the words “Bhagavān” up to “the
+[378/827] ^4-718  (1 blk, 293 src, 3817 payload) … 2.9s  In the sūtra, the passage from "Bhagavān" up to "att
+[379/827] ^4-719  (1 blk, 291 src, 3856 payload) … 10.1s  Having heard this, his sorrow was exhausted, and he 
+[380/827] ^4-720  (1 blk, 1129 src, 3785 payload) … 7.5s  In the sūtra, the passage from "the eldest son of th
+[381/827] ^4-721  (1 blk, 266 src, 1327 payload) … 3.3s  From the Sūtra, starting from the words "Then, the V
+[382/827] ^4-722  (1 blk, 162 src, 1941 payload) … 2.3s  Regarding the presentation of the introductory narra
+[383/827] ^4-723  (1 blk, 327 src, 2596 payload) … 4.6s  From the words, “The speech of the Sugata is marvelo
+[384/827] ^4-724  (1 blk, 7 src, 3178 payload) … 1.5s  As it is said in the Sūtra:
+[385/827] ^4-725  (1 blk, 284 src, 2844 payload) … 5.0s  From the line, “Moving under the parasols and dying 
+[386/827] ^4-726,^4-727  (2 blk, 260 src, 3302 payload) … 5.1s  From the Sūtra:
+[387/827] ^4-728,^4-729  (2 blk, 294 src, 3087 payload) … 6.5s  From the Sūtra:
+[388/827] ^4-730  (1 blk, 186 src, 2726 payload) … 3.2s  Regarding the teaching on which dharmas have decline
+[389/827] ^4-731  (1 blk, 102 src, 2485 payload) … 1.7s  Regarding the adornment of the marks, there are also
+[390/827] ^4-732  (1 blk, 195 src, 2814 payload) … 9.4s  One verse teaches the unshared qualities through the
+[391/827] ^4-733,^4-734  (2 blk, 379 src, 3034 payload) … 6.1s  From the Sūtra:
+[392/827] ^4-735,^4-736  (2 blk, 229 src, 3172 payload) … 6.8s  From the Sūtra:
+[393/827] ^4-737,^4-738,^4-739  (3 blk, 324 src, 3286 payload) … 5.5s  From the Sūtra:
+[394/827] ^4-740,^4-741,^4-742,^4-743  (4 blk, 304 src, 2505 payload) … 4.3s  From the Sūtra:
+[395/827] ^4-744,^4-745  (2 blk, 127 src, 2292 payload) … 7.7s  Regarding the former, there are two parts:
+[396/827] ^4-746,^4-747  (2 blk, 114 src, 2020 payload) … 2.3s  Regarding the former, there are also two parts: by m
+[397/827] ^4-748,^4-749  (2 blk, 201 src, 2111 payload) … 5.1s  Here, it is shown that through hearing the Dharma, s
+[398/827] ^4-750,^4-751,^4-752,^4-753  (4 blk, 335 src, 2472 payload) … 12.0s  From the Sūtra:
+[399/827] ^4-754  (1 blk, 216 src, 2211 payload) … 4.6s  Here, the transition from wrong view to right view i
+[400/827] ^4-755,^4-756,^4-757,^4-758,^4-759,^4-760  (6 blk, 583 src, 2930 payload) … 6.0s  From the Sūtra:
+[401/827] ^4-761  (1 blk, 330 src, 2464 payload) … 4.0s  From the line, “When I was prophesied for supreme en
+[402/827] ^4-762,^4-763  (2 blk, 499 src, 3598 payload) … 4.3s  From the Sūtra:
+[403/827] ^4-764  (1 blk, 7 src, 3286 payload) … 2.1s  As it is said in the Sūtra:
+[404/827] ^4-765  (1 blk, 544 src, 3064 payload) … 6.6s  "...taught by means of tens of millions of billions 
+[405/827] ^4-766,^4-767,^4-768  (3 blk, 794 src, 3638 payload) … 9.6s  From the Sūtra:
+[406/827] ^4-769  (1 blk, 190 src, 3429 payload) … 3.4s  From the Sūtra:
+[407/827] ^4-770,^4-771  (2 blk, 620 src, 3473 payload) … 10.5s  From the *Sūtra*:
+[408/827] ^4-772  (1 blk, 302 src, 3662 payload) … 9.4s  In the sutra, from the passage beginning with "When 
+[409/827] ^4-773  (1 blk, 239 src, 3845 payload) … 4.2s  Śāriputra, in the past, while practicing the conduct
+[410/827] ^4-774  (1 blk, 325 src, 3577 payload) … 5.3s  In the sutra, the passage from “Śāriputra, you [were
+[411/827] ^4-775,^4-776  (2 blk, 686 src, 4308 payload) … 11.0s  In the sutra, from the passage beginning with “Śārip
+[412/827] ^4-777  (1 blk, 271 src, 3272 payload) … 2.7s  In the sutra, from the passage beginning with “Śārip
+[413/827] ^4-778  (1 blk, 229 src, 2974 payload) … 14.7s  Regarding the first of those, there are also four po
+[414/827] ^4-779  (1 blk, 151 src, 3535 payload) … 3.7s  From the passage in the sutra beginning with "the on
+[415/827] ^4-780  (1 blk, 222 src, 3079 payload) … 3.3s  There are also six aspects to the individual verses:
+[416/827] ^4-781  (1 blk, 483 src, 3312 payload) … 7.5s  Regarding the bestowing of names upon Buddhas, some 
+[417/827] ^4-782  (1 blk, 104 src, 3644 payload) … 2.8s  In that regard, there are four aspects to the prophe
+[418/827] ^4-783  (1 blk, 681 src, 4092 payload) … 10.4s  Why are there five types of prophecy?
+[419/827] ^4-784  (1 blk, 103 src, 3234 payload) … 2.9s  The one who bestows the prophecy is divided into thr
+[420/827] ^4-785  (1 blk, 513 src, 3973 payload) … 17.9s  Regarding the basis upon which prophecy is granted, 
+[421/827] ^4-786  (1 blk, 74 src, 2749 payload) … 2.2s  The nature of prophetic revelation consists of the s
+[422/827] ^4-787  (1 blk, 131 src, 3122 payload) … 8.0s  The activity of prophecy consists of verbal expressi
+[423/827] ^4-788  (1 blk, 601 src, 3702 payload) … 8.9s  Regarding that upon which the very act of prophecy d
+[424/827] ^4-789  (1 blk, 596 src, 3969 payload) … 6.4s  **Dispelling Doubts:** Is it certain that the noble 
+[425/827] ^4-790,^4-791  (2 blk, 898 src, 3759 payload) … 14.1s  From the sūtra’s passage beginning with “At that tim
+[426/827] ^4-792  (1 blk, 292 src, 3736 payload) … 16.6s  From the sūtra, from the words “Śāriputra, the Tathā
+[427/827] ^4-793  (1 blk, 340 src, 3210 payload) … 7.3s  In the sutra, the passage from “Furthermore, Śāriput
+[428/827] ^4-794  (1 blk, 134 src, 2900 payload) … 3.4s  In the sutra, from the passage beginning with “Śārip
+[429/827] ^4-795,^4-796,^4-797,^4-798  (4 blk, 1192 src, 4521 payload) … 16.2s  In the sutra, from the words “at that time, at that 
+[430/827] ^4-799  (1 blk, 269 src, 3788 payload) … 4.6s  In the sutra, from the passage beginning with “Furth
+[431/827] ^4-800  (1 blk, 256 src, 3542 payload) … 3.9s  Because the sentient beings [in our world] have litt
+[432/827] ^4-801  (1 blk, 202 src, 3614 payload) … 4.5s  From the sūtra, beginning with “Śāriputra, Padmaprab
+[433/827] ^4-802  (1 blk, 229 src, 3354 payload) … 4.5s  From the sūtra, from the words "having passed into p
+[434/827] ^4-803  (1 blk, 168 src, 3132 payload) … 2.8s  In the sutra, from the words "Śāriputra" up to "they
+[435/827] ^4-804  (1 blk, 583 src, 3312 payload) … 24.5s  In the sutra, from the passage beginning with “Furth
+[436/827] ^4-805  (1 blk, 315 src, 3420 payload) … 11.1s  In the sūtra, from the words “Then the Bhagavān...” 
+[437/827] ^4-806  (1 blk, 215 src, 3699 payload) … 5.0s  From the sutra:
+[438/827] ^4-807  (1 blk, 7 src, 2535 payload) … 1.4s  As it is said in the sutra:
+[439/827] ^4-808  (1 blk, 261 src, 2898 payload) … 4.0s  From the words, “In immeasurable and inconceivable e
+[440/827] ^4-809  (1 blk, 129 src, 2736 payload) … 4.4s  The presentation of the ornaments of the external re
+[441/827] ^4-810  (1 blk, 232 src, 2633 payload) … 3.1s  From the sutra:
+[442/827] ^4-811,^4-812  (2 blk, 498 src, 3639 payload) … 7.5s  From the Sūtra:
+[443/827] ^4-813  (1 blk, 163 src, 3177 payload) … 3.2s  In the sutra, the passage from “Then, the fourfold a
+[444/827] ^4-814,^4-815  (2 blk, 288 src, 3305 payload) … 8.6s  Previously, he was honored by the fourfold assembly 
+[445/827] ^4-816,^4-817,^4-818  (3 blk, 564 src, 3171 payload) … 7.4s  From the sutra’s passage beginning with “Śakra, Lord
+[446/827] ^4-819  (1 blk, 231 src, 2928 payload) … 8.9s  From the words “In the sūtra it is said thus” up to 
+[447/827] ^4-820  (1 blk, 7 src, 2782 payload) … 1.5s  As it is said in the Sūtra:
+[448/827] ^4-821,^4-822  (2 blk, 563 src, 3080 payload) … 11.3s  From the words, “Of those sons of the gods,”
+[449/827] ^4-823  (1 blk, 155 src, 2923 payload) … 5.0s  From the sutra:
+[450/827] ^4-824  (1 blk, 162 src, 3225 payload) … 3.2s  From the sutra:
+[451/827] ^4-825,^4-826  (2 blk, 992 src, 3588 payload) … 13.8s  In the sūtra, from the words “Then the Venerable Śār
+[452/827] ^4-827  (1 blk, 178 src, 3729 payload) … 6.5s  In the sutra, the passage from "Bhagavān, so that th
+[453/827] ^4-828  (1 blk, 437 src, 2779 payload) … 6.2s  From the passage in the sutra beginning with "When h
+[454/827] ^4-829  (1 blk, 136 src, 3703 payload) … 2.2s  In the sutra, from the words “Furthermore, Śāriputra
+[455/827] ^4-830  (1 blk, 179 src, 3424 payload) … 4.4s  In the sutra, from the passage beginning with "Śārip
+[456/827] ^4-831  (1 blk, 67 src, 3271 payload) … 2.7s  Furthermore, the examples previously given were thos
+[457/827] ^4-832  (1 blk, 235 src, 2529 payload) … 4.3s  Regarding the examples of the provisional meaning (*
+[458/827] ^4-833,^4-834,^4-835,^4-836,^4-837,^4-838,^4-839  (7 blk, 1011 src, 3845 payload) … 18.3s  The first analogy is also divided into six aspects:
+[459/827] ^4-840  (1 blk, 277 src, 2418 payload) … 7.0s  From the passage in the sutra beginning with “a dila
+[460/827] ^4-841  (1 blk, 360 src, 3054 payload) … 7.7s  From the sūtra’s passage beginning with “the houses 
+[461/827] ^4-842  (1 blk, 340 src, 3683 payload) … 7.4s  Regarding the passage in the sutra, “a great mass of
+[462/827] ^4-843  (1 blk, 337 src, 3308 payload) … 13.0s  In the sutras, from the passage beginning with "Furt
+[463/827] ^4-844,^4-845,^4-846  (3 blk, 960 src, 4063 payload) … 18.0s  In the sutra, the passage from “Then, Śāriputra, tha
+[464/827] ^4-847  (1 blk, 271 src, 3751 payload) … 2.8s  From the Sūtra, from the passage beginning with “Śār
+[465/827] ^4-848  (1 blk, 521 src, 4092 payload) … 6.3s  The fruit of the Mahāyāna is endowed with the two ty
+[466/827] ^4-849  (1 blk, 314 src, 3959 payload) … 5.2s  In the sutra, the passage stating, “He also thinks t
+[467/827] ^4-850  (1 blk, 220 src, 3624 payload) … 3.4s  Because the Mahāyāna is the single path that leads o
+[468/827] ^4-851  (1 blk, 432 src, 3074 payload) … 3.2s  From the passage in the sutra beginning with “These 
+[469/827] ^4-852,^4-853  (2 blk, 580 src, 3660 payload) … 5.6s  From the sutra’s passage beginning with “In this hou
+[470/827] ^4-854  (1 blk, 210 src, 2862 payload) … 2.9s  In the sūtra, the passage from “that person knew the
+[471/827] ^4-855  (1 blk, 179 src, 3473 payload) … 2.5s  “Having understood the intentions and faith of those
+[472/827] ^4-856  (1 blk, 919 src, 4066 payload) … 8.0s  From the passage in the sutra beginning with "those 
+[473/827] ^4-857  (1 blk, 364 src, 3856 payload) … 3.4s  In the sutra, the passage from “Then those children.
+[474/827] ^4-858  (1 blk, 379 src, 2422 payload) … 3.7s  From the Sūtra, from the passage beginning with “The
+[475/827] ^4-859  (1 blk, 295 src, 3405 payload) … 5.2s  In the sutra, the passage from “Then those children.
+[476/827] ^4-860,^4-861  (2 blk, 404 src, 3631 payload) … 4.0s  Although those of the two vehicles have attained lib
+[477/827] ^4-862  (1 blk, 263 src, 3359 payload) … 5.2s  In the sutra, the passage from “Then, Śāriputra, tha
+[478/827] ^4-863  (1 blk, 539 src, 3450 payload) … 6.0s  The elephant chariot illustrates the fruit of the Ma
+[479/827] ^4-864  (1 blk, 818 src, 4382 payload) … 5.4s  In the sutra, the description of the chariot as bein
+[480/827] ^4-865  (1 blk, 942 src, 4048 payload) … 5.3s  In the sutra, from the passage beginning with “beaut
+[481/827] ^4-866,^4-867,^4-868  (3 blk, 1051 src, 4653 payload) … 9.6s  In the sutra, from the passage beginning with “a whi
+[482/827] ^4-869,^4-870,^4-871  (3 blk, 826 src, 3695 payload) … 6.1s  In the sutra, from the passage beginning with “Śārip
+[483/827] ^4-872  (1 blk, 206 src, 3472 payload) … 2.8s  From the passage in the sutra beginning with “At tha
+[484/827] ^4-873,^4-874,^4-875,^4-876,^4-877  (5 blk, 1126 src, 4593 payload) … 9.0s  From the sūtra, “That man [spoke to] those children.
+[485/827] ^4-878  (1 blk, 132 src, 2605 payload) … 2.2s  “Śāriputra, excellent, excellent! It is just so; it 
+[486/827] ^4-879  (1 blk, 158 src, 2222 payload) … 3.6s  In the sutra, from the passage beginning with “Śārip
+[487/827] ^4-880,^4-881,^4-882  (3 blk, 1092 src, 3453 payload) … 7.1s  Regarding this, six points are shown: its location, 
+[488/827] ^4-883,^4-884  (2 blk, 1195 src, 3821 payload) … 7.9s  From the sūtra’s passage beginning with “great compa
+[489/827] ^4-885  (1 blk, 1064 src, 3990 payload) … 7.8s  In the Sūtra, from the passage beginning with “As so
+[490/827] ^4-886,^4-887  (2 blk, 796 src, 2051 payload) … 6.8s  In the sutra, the passage from “because of seeking a
+[491/827] ^4-888,^4-889,^4-890  (3 blk, 1082 src, 4494 payload) … 12.9s  In the sutra, from the passage beginning with “Śārip
+[492/827] ^4-891  (1 blk, 372 src, 3418 payload) … 2.7s  From the passage in the sutra beginning with “Śāripu
+[493/827] ^4-892  (1 blk, 412 src, 3179 payload) … 5.2s  From the Sūtra, beginning with “You [are like] a bur
+[494/827] ^4-893  (1 blk, 109 src, 3359 payload) … 7.3s  In the sutra, the passage from "the vehicle of the ś
+[495/827] ^4-894  (1 blk, 234 src, 3819 payload) … 3.0s  From the passage in the sutra beginning with, “In th
+[496/827] ^4-895,^4-896  (2 blk, 975 src, 4352 payload) … 9.1s  From the Sūtra, beginning with “Alas, O sentient bei
+[497/827] ^4-897  (1 blk, 845 src, 4323 payload) … 7.1s  Regarding the passage from the Sūtra beginning with,
+[498/827] ^4-898,^4-899  (2 blk, 986 src, 4497 payload) … 6.5s  From the sūtra’s passage beginning with “other senti
+[499/827] ^4-900  (1 blk, 405 src, 4042 payload) … 7.0s  Alternatively, the nature of that primordial wisdom 
+[500/827] ^4-901,^4-902,^4-903  (3 blk, 935 src, 4537 payload) … 7.5s  From the sutra, beginning with “Śāriputra, it is jus
+[501/827] ^4-904,^4-905  (2 blk, 514 src, 4303 payload) … 7.5s  From the sūtra’s passage beginning with “To whicheve
+[502/827] ^4-906,^4-907,^4-908,^4-909,^4-910  (5 blk, 930 src, 4279 payload) … 6.5s  In the sutra, the passage beginning with “Śāriputra,
+[503/827] ^4-911  (1 blk, 470 src, 3156 payload) … 3.9s  From the Sūtra: “Then, at that time, the Bhagavat sp
+[504/827] ^4-912  (1 blk, 361 src, 3601 payload) … 2.6s  Regarding the first [section], there are also three 
+[505/827] ^4-913  (1 blk, 31 src, 3372 payload) … 5.4s  The first is also divided into four aspects.
+[506/827] ^4-914  (1 blk, 435 src, 3746 payload) … 2.8s  First, by means of half a verse, the analogy of the 
+[507/827] ^4-915  (1 blk, 154 src, 3434 payload) … 2.2s  With thirty-two and a half verses, the teaching on t
+[508/827] ^4-916  (1 blk, 829 src, 3586 payload) … 7.4s  The first three verses demonstrate a house that is c
+[509/827] ^4-917  (1 blk, 785 src, 4433 payload) … 5.9s  From the Sūtra:
+[510/827] ^4-918,^4-919  (2 blk, 316 src, 3496 payload) … 3.0s  From the sutra: “No fewer than five hundred.”
+[511/827] ^4-920  (1 blk, 520 src, 2437 payload) … 3.8s  From the *Sūtra*:
+[512/827] ^4-921  (1 blk, 196 src, 3351 payload) … 1.8s  The omen of the former creature signifies that the p
+[513/827] ^4-922  (1 blk, 487 src, 3885 payload) … 3.4s  The following one and a half verses teach the summar
+[514/827] ^4-923  (1 blk, 252 src, 3048 payload) … 5.4s  There are four types of attachment: manifest attachm
+[515/827] ^4-924  (1 blk, 444 src, 3957 payload) … 3.8s  Regarding hatred (*dveṣa*), there are also eleven ty
+[516/827] ^4-925  (1 blk, 169 src, 3074 payload) … 5.1s  From the Sūtra:
+[517/827] ^4-926  (1 blk, 57 src, 3462 payload) … 1.4s  The wolf, the dog, and the fox are to be associated 
+[518/827] ^4-927  (1 blk, 105 src, 3018 payload) … 1.9s  From the sutra:
+[519/827] ^4-928  (1 blk, 7 src, 2113 payload) … 1.5s  As it is said in the Sūtra:
+[520/827] ^4-929,^4-930,^4-931  (3 blk, 1004 src, 2913 payload) … 9.1s  In various places, they gnaw and devour;
+[521/827] ^4-932,^4-933  (2 blk, 1075 src, 4728 payload) … 13.7s  From the Sūtra:
+[522/827] ^4-934  (1 blk, 523 src, 2823 payload) … 4.6s  From the *Sūtra*:
+[523/827] ^4-935  (1 blk, 120 src, 2707 payload) … 4.1s  From a sutra:
+[524/827] ^4-936,^4-937,^4-938,^4-939  (4 blk, 782 src, 3959 payload) … 4.4s  From the *Sūtra*:
+[525/827] ^4-940  (1 blk, 456 src, 2719 payload) … 4.0s  From the *Sūtra*:
+[526/827] ^4-941  (1 blk, 645 src, 3936 payload) … 6.6s  From the *Sūtra*:
+[527/827] ^4-942,^4-943  (2 blk, 1116 src, 4065 payload) … 8.1s  From the *Sūtra*:
+[528/827] ^4-944,^4-945  (2 blk, 931 src, 3280 payload) … 10.4s  From the *Sūtra*:
+[529/827] ^4-946  (1 blk, 569 src, 4135 payload) … 5.4s  From the *Sūtra*:
+[530/827] ^4-947  (1 blk, 789 src, 3346 payload) … 10.3s  From the *Sūtra*:
+[531/827] ^4-948,^4-949,^4-950,^4-951  (4 blk, 1115 src, 4495 payload) … 9.3s  ! marker split failed; retrying 4 blocks singly
+    ^4-948 … 4.7s  From the *Sūtra*:
+    ^4-949 … 3.2s  From the Sūtra:
+    ^4-950 … 2.2s  This means that one will not be liberated quickly.
+    ^4-951 … 6.7s  This indicates that [samsara] is possessed of great 
+[532/827] ^4-952,^4-953,^4-954,^4-955  (4 blk, 1095 src, 4220 payload) … 8.0s  From the *Sūtra*:
+[533/827] ^4-956  (1 blk, 161 src, 3151 payload) … 3.4s  The statement, “I have prepared [this] for your sake
+[534/827] ^4-957  (1 blk, 7 src, 3135 payload) … 1.5s  As it is said in the sutra:
+[535/827] ^4-958,^4-959  (2 blk, 350 src, 2828 payload) … 2.6s  From the words, “Having known that such vehicles exi
+[536/827] ^4-960,^4-961  (2 blk, 408 src, 2815 payload) … 3.2s  From the *Sūtra*:
+[537/827] ^4-962,^4-963,^4-964,^4-965  (4 blk, 1132 src, 3939 payload) … 12.6s  From the *Sūtra*:
+[538/827] ^4-966  (1 blk, 193 src, 3638 payload) … 2.5s  From the phrase [beginning with] “...up to”
+[539/827] ^4-967,^4-968  (2 blk, 980 src, 3161 payload) … 11.8s  From the *Sūtra*:
+[540/827] ^4-969,^4-970,^4-971,^4-972  (4 blk, 1175 src, 3777 payload) … 9.5s  From the Sūtra:
+[541/827] ^4-973  (1 blk, 7 src, 3255 payload) … 2.2s  As it is said in the Sūtra:
+[542/827] ^4-974,^4-975,^4-976  (3 blk, 632 src, 3890 payload) … 7.1s  From the words, “I am your father, you are my son,”
+[543/827] ^4-977  (1 blk, 1027 src, 3857 payload) … 6.4s  Because it is free from the two types of obscuration
+[544/827] ^4-978  (1 blk, 570 src, 4095 payload) … 6.3s  From the *Sūtra*:
+[545/827] ^4-979  (1 blk, 7 src, 2639 payload) … 1.7s  As it is said in the Sūtra:
+[546/827] ^4-980,^4-981,^4-982  (3 blk, 1097 src, 4032 payload) … 9.4s  From the words, “This is my Dharma King, Śāriputra,”
+[547/827] ^4-983,^4-984,^4-985,^4-986,^4-987  (5 blk, 918 src, 3056 payload) … 7.1s  From the *Sūtra*:
+[548/827] ^4-988  (1 blk, 363 src, 2531 payload) … 8.2s  From the *Sūtra*:
+[549/827] ^4-989  (1 blk, 7 src, 3064 payload) … 1.8s  As it is said in the Sūtra:
+[550/827] ^4-990  (1 blk, 280 src, 3208 payload) … 3.0s  From the passage: “Having passed away from among hum
+[551/827] ^4-991  (1 blk, 574 src, 3470 payload) … 6.3s  In that regard, twenty-two phrases demonstrate the r
+[552/827] ^4-992  (1 blk, 603 src, 4068 payload) … 6.6s  From the *Sūtra*:
+[553/827] ^4-993,^4-994,^4-995,^4-996  (4 blk, 1092 src, 4031 payload) … 10.4s  From the *Sūtra*:
+[554/827] ^4-997,^4-998  (2 blk, 378 src, 3016 payload) … 3.7s  From the *Sūtra*:
+[555/827] ^4-999,^4-1000,^4-1001  (3 blk, 689 src, 3486 payload) … 4.9s  From the *Sūtra*:
+[556/827] ^4-1002  (1 blk, 168 src, 3076 payload) … 2.2s  From the Sūtra:
+[557/827] ^4-1003  (1 blk, 7 src, 2721 payload) … 1.2s  As it is said in the Sūtra:
+[558/827] ^4-1004  (1 blk, 611 src, 2713 payload) … 4.8s  From the words, “In this way, those who are lucid an
+[559/827] ^4-1005,^4-1006,^4-1007,^4-1008,^4-1009  (5 blk, 1018 src, 4541 payload) … 10.3s  From the *Sūtra*:
+[560/827] ^4-1010  (1 blk, 202 src, 2816 payload) … 2.2s  From the Sūtra:
+[561/827] ^4-1011,^4-1012,^4-1013  (3 blk, 538 src, 3396 payload) … 4.1s  From this point onward, the Chapter on Faith is taug
+[562/827] ^4-1014  (1 blk, 569 src, 3320 payload) … 5.3s  In the sutra, the passage from “Then the Venerable S
+[563/827] ^4-1015  (1 blk, 786 src, 4239 payload) … 5.5s  In the sutra, the passage from "At that time, rising
+[564/827] ^4-1016  (1 blk, 547 src, 3775 payload) … 9.0s  In the sutra, the passage from “Bhagavān, we are old
+[565/827] ^4-1017,^4-1018  (2 blk, 991 src, 3690 payload) … 15.4s  From the sūtra, beginning with “When the Blessed One
+[566/827] ^4-1019,^4-1020,^4-1021  (3 blk, 956 src, 2952 payload) … 18.3s  The playful manifestations of a bodhisattva are also
+[567/827] ^4-1022  (1 blk, 250 src, 3041 payload) … 4.4s  In the sutra, the passage from “Bhagavān, in the pre
+[568/827] ^4-1023,^4-1024  (2 blk, 995 src, 4644 payload) … 17.2s  In the sutra, the phrase “For example, O Bhagavān, s
+[569/827] ^4-1025  (1 blk, 650 src, 3047 payload) … 11.2s  From the Sūtra, starting from “Then, O Bhagavān, tha
+[570/827] ^4-1026  (1 blk, 940 src, 3697 payload) … 15.3s  From the passage in the sutra beginning with “His fa
+[571/827] ^4-1027,^4-1028  (2 blk, 846 src, 2101 payload) … 9.9s  From the passage beginning with “Then the Blessed On
+[572/827] ^4-1029,^4-1030  (2 blk, 1142 src, 4749 payload) … 12.1s  Regarding the passage in the *sūtra* from “being old
+[573/827] ^4-1031,^4-1032  (2 blk, 1047 src, 3803 payload) … 10.8s  From the sutra: “Then, the Blessed One [said], ‘That
+[574/827] ^4-1033,^4-1034  (2 blk, 764 src, 3484 payload) … 8.0s  Regarding the passage in the *Sūtra* from “The Bless
+[575/827] ^4-1035  (1 blk, 930 src, 3966 payload) … 15.4s  From the sutra, from the passage beginning with “The
+[576/827] ^4-1036,^4-1037,^4-1038  (3 blk, 1134 src, 4728 payload) … 11.0s  From the sutra’s passage beginning with “His father 
+[577/827] ^4-1039,^4-1040,^4-1041,^4-1042  (4 blk, 981 src, 4183 payload) … 9.3s  In the sutra, the passage from “Then, in order to su
+[578/827] ^4-1043  (1 blk, 1522 src, 4369 payload) … long block, 2 parts … 20.5s  In the sutra, it is said that when the householder s
+[579/827] ^4-1044  (1 blk, 476 src, 1537 payload) … 4.9s  Regarding the passage in the sutra from “twenty year
+[580/827] ^4-1045  (1 blk, 906 src, 3312 payload) … 10.2s  In the sutra, the passage from “Then the Blessed One
+[581/827] ^4-1046,^4-1047,^4-1048,^4-1049,^4-1050  (5 blk, 1052 src, 4651 payload) … 17.2s  In the sūtra, from the passage beginning with “Why i
+[582/827] ^4-1051,^4-1052,^4-1053,^4-1054,^4-1055  (5 blk, 830 src, 3680 payload) … 14.7s  Regarding the phrase “the time of death has arrived,
+[583/827] ^4-1056,^4-1057  (2 blk, 691 src, 3557 payload) … 11.7s  From the sutra’s passage beginning with “Its name is
+[584/827] ^4-1058,^4-1059  (2 blk, 1168 src, 4978 payload) … 13.7s  In the Sūtra, the passage from “Blessed One, we like
+[585/827] ^4-1060,^4-1061  (2 blk, 681 src, 4354 payload) … 10.0s  Regarding the passage from the *Sūtra* stating, “In 
+[586/827] ^4-1062  (1 blk, 537 src, 3474 payload) … 9.4s  From the passage in the sutra beginning with, “Bhaga
+[587/827] ^4-1063  (1 blk, 276 src, 2893 payload) … 5.9s  In the sūtra, from the passage beginning with "The B
+[588/827] ^4-1064,^4-1065  (2 blk, 551 src, 4165 payload) … 12.2s  From the sūtra, beginning with “O Bhagavān, we [do n
+[589/827] ^4-1066,^4-1067  (2 blk, 697 src, 4249 payload) … 9.6s  From the sūtra, from the words “the Bhagavat...” up 
+[590/827] ^4-1068  (1 blk, 427 src, 3878 payload) … 5.6s  According to the Sūtra: “Then, at that time, the Ven
+[591/827] ^4-1069  (1 blk, 249 src, 2526 payload) … 6.9s  The first section is also divided into three parts:
+[592/827] ^4-1070  (1 blk, 85 src, 3060 payload) … 3.6s  In that regard, one and a half lines teach two point
+[593/827] ^4-1071  (1 blk, 255 src, 3315 payload) … 4.0s  Regarding the passage from the Sūtra, “Just as a per
+[594/827] ^4-1072  (1 blk, 362 src, 3053 payload) … 6.9s  Regarding that, the first half-verse illustrates the
+[595/827] ^4-1073  (1 blk, 185 src, 3197 payload) … 4.4s  From the sutra:
+[596/827] ^4-1074,^4-1075  (2 blk, 922 src, 4418 payload) … 14.4s  From the Sūtra:
+[597/827] ^4-1076  (1 blk, 621 src, 3963 payload) … 14.0s  From the *Sūtra*:
+[598/827] ^4-1077  (1 blk, 300 src, 3033 payload) … 4.6s  From the *Sūtra*:
+[599/827] ^4-1078,^4-1079  (2 blk, 457 src, 4179 payload) … 7.4s  From the *Sūtra*:
+[600/827] ^4-1080  (1 blk, 199 src, 3363 payload) … 4.6s  From the *Sūtra*:
+[601/827] ^4-1081  (1 blk, 239 src, 3216 payload) … 5.6s  Understanding the thoughts of the poor and so forth 
+[602/827] ^4-1082,^4-1083,^4-1084  (3 blk, 716 src, 3813 payload) … 14.1s  From the *Sūtra*:
+[603/827] ^4-1085,^4-1086  (2 blk, 911 src, 4074 payload) … 16.8s  From the *Sūtra*:
+[604/827] ^4-1087,^4-1088,^4-1089  (3 blk, 906 src, 4514 payload) … 16.7s  From the *Sūtra*:
+[605/827] ^4-1090  (1 blk, 184 src, 2824 payload) … 3.7s  From the sutra:
+[606/827] ^4-1091  (1 blk, 707 src, 3908 payload) … 13.0s  From the Sūtra:
+[607/827] ^4-1092  (1 blk, 163 src, 3652 payload) … 4.8s  From the sutra:
+[608/827] ^4-1093  (1 blk, 255 src, 3709 payload) … 5.1s  From the Sūtra:
+[609/827] ^4-1094  (1 blk, 111 src, 2421 payload) … 2.9s  From this point onward is the chapter illustrating t
+[610/827] ^4-1095  (1 blk, 1187 src, 3884 payload) … 19.3s  Previously, for the sake of those with dull facultie
+[611/827] ^4-1096  (1 blk, 273 src, 1334 payload) … 6.5s  Just as a name indicates that medicine cures illness
+[612/827] ^4-1097  (1 blk, 289 src, 2135 payload) … 4.9s  In the sutra, the passage from “Then the Blessed One
+[613/827] ^4-1098  (1 blk, 7 src, 2628 payload) … 1.6s  As it is said in the Sūtra:
+[614/827] ^4-1099  (1 blk, 312 src, 3044 payload) … 7.5s  From the words, “Kāśyapa, the Tathāgata...” up to, “
+[615/827] ^4-1100  (1 blk, 332 src, 3060 payload) … 11.8s  In the sutra, from the passage beginning with “Kāśya
+[616/827] ^4-1101  (1 blk, 504 src, 3481 payload) … 10.9s  From the sūtra’s passage beginning with “the sequent
+[617/827] ^4-1102  (1 blk, 1223 src, 4744 payload) … 16.7s  In the *Sūtra*, from the passage beginning with “Kāś
+[618/827] ^4-1103,^4-1104  (2 blk, 682 src, 1937 payload) … 8.0s  Alternatively, scripture is inclined toward reasonin
+[619/827] ^4-1105  (1 blk, 429 src, 3265 payload) … 7.7s  Regarding the passage in the *Sūtra* from “Kāśyapa, 
+[620/827] ^4-1106  (1 blk, 278 src, 3875 payload) … 5.2s  From the sūtra, beginning with “a great cloud of wat
+[621/827] ^4-1107  (1 blk, 45 src, 3007 payload) … 2.1s  The phrase "dense clouds arise" is correlated with t
+[622/827] ^4-1108  (1 blk, 372 src, 3525 payload) … 5.2s  The following point is to be connected with the seco
+[623/827] ^4-1109,^4-1110,^4-1111,^4-1112,^4-1113  (5 blk, 1038 src, 4215 payload) … 18.8s  In the sutra, the passage from “the grass and wood o
+[624/827] ^4-1114  (1 blk, 510 src, 2322 payload) … 7.0s  In the Sūtra, the passage from “likewise, the flower
+[625/827] ^4-1115  (1 blk, 363 src, 3299 payload) … 4.5s  The passage in the sutra from “many medicinal plants
+[626/827] ^4-1116  (1 blk, 356 src, 3791 payload) … 3.1s  In the sūtra, from the passage beginning with “Kāśya
+[627/827] ^4-1117  (1 blk, 164 src, 3157 payload) … 3.2s  The first is also introduced from the perspective of
+[628/827] ^4-1118  (1 blk, 370 src, 3880 payload) … 7.3s  From the sūtra’s statement, “I shall ferry across th
+[629/827] ^4-1119,^4-1120  (2 blk, 523 src, 4322 payload) … 9.1s  In the sūtra, from the passage beginning with “I [kn
+[630/827] ^4-1121  (1 blk, 911 src, 3658 payload) … 8.6s  From the *Sūtra*, starting from the passage “Thus, K
+[631/827] ^4-1122,^4-1123,^4-1124,^4-1125,^4-1126  (5 blk, 1085 src, 4896 payload) … 14.7s  As it is said in the Sūtra: “Kāśyapa, it is, for exa
+[632/827] ^4-1127,^4-1128,^4-1129  (3 blk, 723 src, 3671 payload) … 7.9s  Seeing directly and seeing according to the way thin
+[633/827] ^4-1130,^4-1131,^4-1132,^4-1133  (4 blk, 966 src, 4181 payload) … 11.2s  In the sutra, from the words “Then at that time, the
+[634/827] ^4-1134,^4-1135  (2 blk, 1193 src, 4070 payload) … 12.5s  From the passage in the *Sūtra* beginning with “The 
+[635/827] ^4-1136,^4-1137,^4-1138  (3 blk, 699 src, 4149 payload) … 10.4s  From the *Sūtra*:
+[636/827] ^4-1139  (1 blk, 233 src, 3241 payload) … 3.3s  From the *Sūtra*:
+[637/827] ^4-1140  (1 blk, 7 src, 2883 payload) … 1.4s  As it is said in the Sūtra:
+[638/827] ^4-1141  (1 blk, 335 src, 2678 payload) … 4.8s  From the passage beginning with, “In this way, the G
+[639/827] ^4-1142  (1 blk, 95 src, 2892 payload) … 2.0s  From the sutra:
+[640/827] ^4-1143,^4-1144  (2 blk, 110 src, 2744 payload) … 4.0s  From the Sūtra:
+[641/827] ^4-1145  (1 blk, 180 src, 1911 payload) … 5.4s  Up to this point, it concerns the conferring of bene
+[642/827] ^4-1146  (1 blk, 233 src, 2210 payload) … 7.9s  From the Sūtra:
+[643/827] ^4-1147  (1 blk, 277 src, 2723 payload) … 7.8s  From the Sūtra:
+[644/827] ^4-1148  (1 blk, 381 src, 3351 payload) … 5.8s  From the *Sūtra*:
+[645/827] ^4-1149  (1 blk, 181 src, 3726 payload) … 3.3s  From the Sūtra:
+[646/827] ^4-1150,^4-1151  (2 blk, 884 src, 4516 payload) … 15.0s  From the sutra: “I have let fall the rain of the aut
+[647/827] ^4-1152,^4-1153,^4-1154,^4-1155,^4-1156  (5 blk, 1086 src, 4738 payload) … 18.3s  From the *Sūtra*:
+[648/827] ^4-1157  (1 blk, 485 src, 2986 payload) … 9.0s  From the sutra:
+[649/827] ^4-1158  (1 blk, 102 src, 3369 payload) … 2.3s  From here onwards is the chapter on prophecies (*vyā
+[650/827] ^4-1159,^4-1160,^4-1161  (3 blk, 1089 src, 4517 payload) … 16.4s  Regarding that, the logical reason is as follows: be
+[651/827] ^4-1162  (1 blk, 96 src, 3576 payload) … 3.9s  To explain the name: by performing whatever causes, 
+[652/827] ^4-1163  (1 blk, 1202 src, 4690 payload) … 19.0s  In the sutra, from the words “Then the Bhagavān, hav
+[653/827] ^4-1164,^4-1165,^4-1166  (3 blk, 772 src, 2027 payload) … 14.6s  In the sutra, from the passage beginning with “At th
+[654/827] ^4-1167,^4-1168,^4-1169,^4-1170,^4-1171  (5 blk, 999 src, 4413 payload) … 14.5s  From the Sūtra, starting from “Then the Blessed One.
+[655/827] ^4-1172  (1 blk, 274 src, 2440 payload) … 5.8s  In the sutra, the passage from “Then the Venerable E
+[656/827] ^4-1173  (1 blk, 247 src, 2908 payload) … 4.3s  From the Sūtra:
+[657/827] ^4-1174  (1 blk, 294 src, 3278 payload) … 5.8s  Regarding the passage in the sutra from "When famine
+[658/827] ^4-1175  (1 blk, 63 src, 3340 payload) … 3.2s  "Great Hero, grant your prophecy!" This is the summa
+[659/827] ^4-1176  (1 blk, 204 src, 2981 payload) … 6.0s  In the sutra, the section from “Then the Blessed One
+[660/827] ^4-1177  (1 blk, 94 src, 2693 payload) … 2.2s  Even within a single line of verse, there are two as
+[661/827] ^4-1178,^4-1179  (2 blk, 404 src, 2714 payload) … 5.1s  From the sūtra’s passage beginning with “Having perf
+[662/827] ^4-1180  (1 blk, 248 src, 2716 payload) … 4.7s  In the sutra, from the words "Then at that time, the
+[663/827] ^4-1181  (1 blk, 7 src, 2803 payload) … 3.3s  As it is said in the sutra:
+[664/827] ^4-1182  (1 blk, 231 src, 2626 payload) … 5.6s  From the words, “This elder Subhūti, my śrāvaka,” up
+[665/827] ^4-1183  (1 blk, 148 src, 2574 payload) … 3.2s  From the sutra:
+[666/827] ^4-1184,^4-1185  (2 blk, 373 src, 2778 payload) … 5.1s  From the Sūtra:
+[667/827] ^4-1186  (1 blk, 107 src, 2598 payload) … 4.6s  From the sutra:
+[668/827] ^4-1187,^4-1188,^4-1189,^4-1190  (4 blk, 1101 src, 3699 payload) … 18.6s  From the sūtra, the passage beginning with “Then the
+[669/827] ^4-1191  (1 blk, 125 src, 3546 payload) … 2.5s  In the sutra, the passage from "Then at that time, t
+[670/827] ^4-1192,^4-1193,^4-1194  (3 blk, 507 src, 3115 payload) … 11.9s  From the sutra, beginning with “My śrāvaka, the Elde
+[671/827] ^4-1195  (1 blk, 185 src, 2634 payload) … 3.7s  In the sutra, the passage from “Then again, the Bles
+[672/827] ^4-1196  (1 blk, 45 src, 2643 payload) … 6.3s  Prophecies also pertain to the earlier time and the 
+[673/827] ^4-1197  (1 blk, 102 src, 2368 payload) … 2.6s  In former times as well, there were those who dwelt 
+[674/827] ^4-1198  (1 blk, 220 src, 2355 payload) … 4.3s  Regarding the passage in the sutra from “even after 
+[675/827] ^4-1199  (1 blk, 99 src, 2313 payload) … 2.6s  In the sutra, the passage from “further beyond that”
+[676/827] ^4-1200,^4-1201,^4-1202  (3 blk, 455 src, 2966 payload) … 7.0s  In the sutra, the section from “thereafter, in his f
+[677/827] ^4-1203  (1 blk, 329 src, 2619 payload) … 4.9s  In the sutra, the passage from “Then at that time, t
+[678/827] ^4-1204  (1 blk, 91 src, 2984 payload) … 3.2s  Then, from the passage beginning "Thus, at the end, 
+[679/827] ^4-1205  (1 blk, 216 src, 3000 payload) … 3.9s  From here on, the chapter concerning past events wil
+[680/827] ^4-1206  (1 blk, 953 src, 3873 payload) … 12.1s  This presents three aspects: the basis upon which th
+[681/827] ^4-1207  (1 blk, 523 src, 3981 payload) … 7.1s  This is the second of the ten unsurpassed qualities.
+[682/827] ^4-1208  (1 blk, 214 src, 2703 payload) … 4.1s  If this chapter teaches the conduct of the Tathāgata
+[683/827] ^4-1209  (1 blk, 147 src, 3226 payload) … 9.6s  This was taught by means of the analogy of the city 
+[684/827] ^4-1210,^4-1211  (2 blk, 460 src, 4183 payload) … 6.2s  In the sūtra, the passage from “Monks, in the past” 
+[685/827] ^4-1212,^4-1213,^4-1214  (3 blk, 596 src, 3530 payload) … 10.4s  In the sutra, from the passage beginning with “Monks
+[686/827] ^4-1215,^4-1216  (2 blk, 347 src, 3317 payload) … 6.1s  In the sutra, from the passage beginning with “Then 
+[687/827] ^4-1217  (1 blk, 126 src, 3183 payload) … 3.4s  From the sutra:
+[688/827] ^4-1218  (1 blk, 160 src, 2700 payload) … 2.7s  In the sutra, the passage from “Furthermore, monks, 
+[689/827] ^4-1219  (1 blk, 110 src, 2402 payload) … 2.7s  These are three: the lifespan of the Tathāgata, the 
+[690/827] ^4-1220,^4-1221  (2 blk, 1033 src, 3458 payload) … 12.2s  In the sutra, from the passage beginning with “That 
+[691/827] ^4-1222,^4-1223  (2 blk, 364 src, 2136 payload) … 6.7s  In the sutra, from the passage beginning with “As so
+[692/827] ^4-1224  (1 blk, 100 src, 2757 payload) … 2.6s  In the sutra, the passage from "Then, to the bhikṣus
+[693/827] ^4-1225  (1 blk, 267 src, 2701 payload) … 4.3s  In the sutra, the section beginning from “immediatel
+[694/827] ^4-1226  (1 blk, 252 src, 2830 payload) … 6.0s  Regarding the first, there is the previous occasion 
+[695/827] ^4-1227,^4-1228  (2 blk, 232 src, 3335 payload) … 3.7s  It is shown that they proceeded to the presence of t
+[696/827] ^4-1229  (1 blk, 282 src, 2823 payload) … 5.2s  From the Sūtra, beginning with “Having paid honor to
+[697/827] ^4-1230,^4-1231  (2 blk, 1137 src, 3872 payload) … 15.2s  Regarding the phrase “seated upon that single seat,”
+[698/827] ^4-1232,^4-1233,^4-1234,^4-1235,^4-1236  (5 blk, 1150 src, 2879 payload) … 14.3s  From the *Sūtra*:
+[699/827] ^4-1237  (1 blk, 262 src, 2962 payload) … 5.9s  From the passage in the sutra beginning with “the om
+[700/827] ^4-1238,^4-1239,^4-1240,^4-1241,^4-1242  (5 blk, 934 src, 3931 payload) … 11.9s  In the sutra, from the words “Then the bhikṣus...” u
+[701/827] ^4-1243,^4-1244,^4-1245,^4-1246,^4-1247,^4-1248,^4-1249  (7 blk, 1165 src, 3948 payload) … 23.0s  In the sutra, from the passage beginning with “Then 
+[702/827] ^4-1250,^4-1251,^4-1252,^4-1253,^4-1254,^4-1255,^4-1256  (7 blk, 945 src, 3242 payload) … 10.1s  From the passage in the *sūtra* beginning with “Then
+[703/827] ^4-1257,^4-1258  (2 blk, 458 src, 2864 payload) … 7.6s  In the sutra, from the passage beginning with “Then,
+[704/827] ^4-1259,^4-1260,^4-1261  (3 blk, 765 src, 3798 payload) … 12.3s  Regarding the passage in the *Sūtra* from “Then the 
+[705/827] ^4-1262  (1 blk, 757 src, 3937 payload) … 10.9s  In the sutras, the passage from "This is suffering" 
+[706/827] ^4-1263  (1 blk, 1157 src, 4473 payload) … 14.8s  In the sūtras, the passage from "dependent originati
+[707/827] ^4-1264,^4-1265,^4-1266  (3 blk, 444 src, 1699 payload) … 7.6s  In the sūtra, the passage from “Thus, the bhikṣus...
+[708/827] ^4-1267,^4-1268,^4-1269,^4-1270  (4 blk, 913 src, 3387 payload) … 16.7s  In the sūtra, the passage from “Then, at that time, 
+[709/827] ^4-1271,^4-1272,^4-1273  (3 blk, 923 src, 3703 payload) … 16.4s  In the sutra, from the passage beginning with “Then,
+[710/827] ^4-1274,^4-1275,^4-1276,^4-1277,^4-1278  (5 blk, 1159 src, 4935 payload) … 20.1s  In the sutra, from the passage beginning with “Then,
+[711/827] ^4-1279  (1 blk, 596 src, 3446 payload) … 9.4s  Regarding the passage in the sutra from “After I hav
+[712/827] ^4-1280  (1 blk, 368 src, 3327 payload) … 6.7s  In the sutra, the passage from “Furthermore, monks, 
+[713/827] ^4-1281,^4-1282,^4-1283,^4-1284  (4 blk, 716 src, 4547 payload) … 18.4s  In the sutra, from the passage beginning with “Then 
+[714/827] ^4-1285  (1 blk, 143 src, 2236 payload) … 4.0s  From the Sūtra, the passage beginning with “Monks, a
+[715/827] ^4-1286,^4-1287  (2 blk, 763 src, 2935 payload) … 10.0s  Regarding the first, there are also two aspects:
+[716/827] ^4-1288  (1 blk, 334 src, 3669 payload) … 5.2s  In the sūtra, from the passage beginning with “O mon
+[717/827] ^4-1289  (1 blk, 350 src, 3353 payload) … 5.8s  In the sutra, the passage from “Monks, it is like th
+[718/827] ^4-1290  (1 blk, 452 src, 3470 payload) … 9.2s  “Five hundred *yojanas*” refers to wandering through
+[719/827] ^4-1291  (1 blk, 251 src, 3569 payload) … 4.7s  In the sutra, the passage from "those many beings" u
+[720/827] ^4-1292,^4-1293  (2 blk, 901 src, 4107 payload) … 14.7s  In the sutra, the passage from “Then, the monks...” 
+[721/827] ^4-1294  (1 blk, 441 src, 3807 payload) … 11.5s  In the sutra, the passage from “Then, the monks...” 
+[722/827] ^4-1295  (1 blk, 345 src, 3233 payload) … 5.9s  Regarding the passage in the sūtra from “knowing the
+[723/827] ^4-1296,^4-1297,^4-1298,^4-1299  (4 blk, 808 src, 4191 payload) … 9.8s  In the sutra, the passage from “monks” up to “should
+[724/827] ^4-1300,^4-1301,^4-1302,^4-1303,^4-1304,^4-1305  (6 blk, 1024 src, 4031 payload) … 14.3s  In the *Sūtra*, from the words “Then the Blessed One
+[725/827] ^4-1306,^4-1307,^4-1308,^4-1309  (4 blk, 1139 src, 3657 payload) … 14.1s  From the Sūtra:
+[726/827] ^4-1310,^4-1311,^4-1312,^4-1313,^4-1314,^4-1315,^4-1316,^4-1317  (8 blk, 1042 src, 4475 payload) … 11.7s  From the *Sūtra*:
+[727/827] ^4-1318  (1 blk, 105 src, 2087 payload) … 2.6s  From this point onward is the chapter on the prophec
+[728/827] ^4-1319  (1 blk, 592 src, 2736 payload) … 11.3s  There are four reasons for assigning the title to th
+[729/827] ^4-1320,^4-1321,^4-1322  (3 blk, 107 src, 3695 payload) … 2.9s  “Five hundred” refers to the number.
+[730/827] ^4-1323,^4-1324  (2 blk, 536 src, 2261 payload) … 9.1s  If the meaning within this chapter is shown by the a
+[731/827] ^4-1325,^4-1326,^4-1327,^4-1328,^4-1329  (5 blk, 1025 src, 4029 payload) … 16.7s  In the sūtra, from the passage beginning with “Then 
+[732/827] ^4-1330  (1 blk, 182 src, 2909 payload) … 6.3s  In the sutra, the passage from “This is [the one] I 
+[733/827] ^4-1331,^4-1332,^4-1333,^4-1334,^4-1335,^4-1336  (6 blk, 1129 src, 4240 payload) … 16.7s  In the sutra, from the passage beginning with “In ma
+[734/827] ^4-1337,^4-1338,^4-1339,^4-1340  (4 blk, 820 src, 3626 payload) … 8.9s  From the passage in the sūtra beginning with “consta
+[735/827] ^4-1341,^4-1342,^4-1343,^4-1344  (4 blk, 1023 src, 4122 payload) … 10.2s  In the *Sūtra*, from the passage beginning with “At 
+[736/827] ^4-1345  (1 blk, 7 src, 2446 payload) … 1.7s  As it is said in the Sūtra:
+[737/827] ^4-1346,^4-1347,^4-1348,^4-1349  (4 blk, 915 src, 3167 payload) … 6.3s  From the words, “O Bhikṣu, show me this meaning,” up
+[738/827] ^4-1350  (1 blk, 284 src, 2991 payload) … 5.3s  From the Sūtra:
+[739/827] ^4-1351  (1 blk, 277 src, 3143 payload) … 3.4s  From the sūtra, starting from “In the future time, l
+[740/827] ^4-1352,^4-1353  (2 blk, 470 src, 3883 payload) … 4.7s  From the *Sūtra*:
+[741/827] ^4-1354  (1 blk, 7 src, 2996 payload) … 2.2s  As it is said in the Sūtra:
+[742/827] ^4-1355  (1 blk, 196 src, 2593 payload) … 3.2s  From the passage beginning with “having attained mas
+[743/827] ^4-1356  (1 blk, 100 src, 2365 payload) … 9.3s  From the words "Then the Blessed One" up to "gave th
+[744/827] ^4-1357,^4-1358  (2 blk, 359 src, 2615 payload) … 5.5s  In the sūtra, from the words “In that regard, Mahākā
+[745/827] ^4-1359,^4-1360,^4-1361,^4-1362  (4 blk, 709 src, 3275 payload) … 5.4s  From the *Sūtra*:
+[746/827] ^4-1363,^4-1364  (2 blk, 310 src, 2832 payload) … 6.0s  In the sūtra, from the passage beginning with “Then 
+[747/827] ^4-1365,^4-1366  (2 blk, 846 src, 3427 payload) … 6.5s  From the Sūtra:
+[748/827] ^4-1367,^4-1368,^4-1369  (3 blk, 714 src, 4252 payload) … 7.4s  In the sutra, the section from “Then the Blessed One
+[749/827] ^4-1370,^4-1371,^4-1372,^4-1373  (4 blk, 557 src, 3793 payload) … 4.0s  In the sūtra, the section from “Thus, O Bhagavān” up
+[750/827] ^4-1374,^4-1375,^4-1376,^4-1377  (4 blk, 798 src, 3220 payload) … 11.1s  In the sutra, from the words “Thus, O Bhagavān” up t
+[751/827] ^4-1378  (1 blk, 146 src, 2941 payload) … 2.8s  From this point onward, the chapter on the prophecy 
+[752/827] ^4-1379  (1 blk, 182 src, 2744 payload) … 1.8s  The reasons for this are also twofold: first, becaus
+[753/827] ^4-1380  (1 blk, 113 src, 2655 payload) … 2.2s  As for the explanation of the names: it is because t
+[754/827] ^4-1381,^4-1382,^4-1383  (3 blk, 515 src, 3167 payload) … 6.6s  From the *Sūtra*:
+[755/827] ^4-1384,^4-1385,^4-1386,^4-1387,^4-1388  (5 blk, 1166 src, 3935 payload) … 7.6s  From the passage in the *sūtra* beginning with “cont
+[756/827] ^4-1389,^4-1390,^4-1391,^4-1392  (4 blk, 625 src, 3508 payload) … 6.0s  From the Sūtra:
+[757/827] ^4-1393,^4-1394,^4-1395  (3 blk, 520 src, 2974 payload) … 5.8s  In the sūtra, from the words “Then the Bhagavān...” 
+[758/827] ^4-1396  (1 blk, 283 src, 2712 payload) … 4.9s  In the sutra, the section from "Then the Blessed One
+[759/827] ^4-1397  (1 blk, 148 src, 3092 payload) … 2.4s  In the sutra, from the words “Bhagavān” up to “the s
+[760/827] ^4-1398  (1 blk, 118 src, 2857 payload) … 2.2s  In the sutra, from the passage beginning with “Then,
+[761/827] ^4-1399  (1 blk, 87 src, 2768 payload) … 1.8s  From this point onward, the chapter on the Proponent
+[762/827] ^4-1400,^4-1401  (2 blk, 442 src, 2841 payload) … 4.6s  Regarding the logical structure (*hetu*): first, the
+[763/827] ^4-1402,^4-1403  (2 blk, 1038 src, 3978 payload) … 8.2s  Furthermore, in order to demonstrate the meaning of 
+[764/827] ^4-1404  (1 blk, 96 src, 1718 payload) … 2.1s  As for the title, "The Teacher of Dharma" refers to 
+[765/827] ^4-1405,^4-1406  (2 blk, 432 src, 2635 payload) … 4.9s  To clear away doubts: regarding the term "Dharma tea
+[766/827] ^4-1407  (1 blk, 137 src, 2819 payload) … 1.6s  In the sutra, from the passage beginning with "Then 
+[767/827] ^4-1408,^4-1409,^4-1410  (3 blk, 386 src, 3275 payload) … 5.4s  There are also two kinds of Dharma-preachers:
+[768/827] ^4-1411  (1 blk, 272 src, 2480 payload) … 2.8s  In the Sūtra, the passage from “Bhaiṣajyarāja, whoev
+[769/827] ^4-1412,^4-1413,^4-1414  (3 blk, 863 src, 3569 payload) … 6.6s  From the Sūtra:
+[770/827] ^4-1415,^4-1416  (2 blk, 1143 src, 4686 payload) … 8.1s  From the passage in the *Sūtra* beginning with “O Bh
+[771/827] ^4-1417,^4-1418  (2 blk, 1135 src, 4023 payload) … 7.1s  In the sutra, from the passage beginning with “Bhaiṣ
+[772/827] ^4-1419  (1 blk, 451 src, 2284 payload) … 3.3s  From the passage in the sūtra beginning with “wherev
+[773/827] ^4-1420  (1 blk, 300 src, 3297 payload) … 2.2s  From the Sūtra:
+[774/827] ^4-1421  (1 blk, 383 src, 3448 payload) … 3.4s  Regarding that first phrase, there are also two aspe
+[775/827] ^4-1422  (1 blk, 7 src, 3079 payload) … 0.9s  As it is said in the Sūtra:
+[776/827] ^4-1423  (1 blk, 355 src, 3538 payload) … 2.7s  From the line, “The birth of the Protector of the Wo
+[777/827] ^4-1424  (1 blk, 7 src, 3231 payload) … 1.4s  As it is said in the sutra:
+[778/827] ^4-1425,^4-1426  (2 blk, 636 src, 2994 payload) … 3.9s  From the line, “One should honor the magical flowers
+[779/827] ^4-1427,^4-1428,^4-1429  (3 blk, 462 src, 3523 payload) … 5.0s  From the *Sūtra*:
+[780/827] ^4-1430  (1 blk, 109 src, 2537 payload) … 2.1s  From the sutra:
+[781/827] ^4-1431  (1 blk, 7 src, 2235 payload) … 1.7s  As it is said in the Sūtra:
+[782/827] ^4-1432,^4-1433,^4-1434  (3 blk, 1142 src, 3306 payload) … 9.7s  From the passage beginning with “O Bhaiṣajyarāja, th
+[783/827] ^4-1435  (1 blk, 378 src, 3765 payload) … 5.0s  In the sutra, from the passage beginning with "O Bha
+[784/827] ^4-1436,^4-1437,^4-1438  (3 blk, 731 src, 3028 payload) … 6.6s  From the *Sūtra*, from the passage beginning with “O
+[785/827] ^4-1439,^4-1440,^4-1441  (3 blk, 1099 src, 4330 payload) … 9.2s  Alternatively, the commentary states: "Water is the 
+[786/827] ^4-1442  (1 blk, 269 src, 3068 payload) … 6.6s  From the passage in the *Sūtra* beginning with "O Ki
+[787/827] ^4-1443,^4-1444  (2 blk, 593 src, 4385 payload) … 7.9s  In the sutra, from the passage beginning with “O Bha
+[788/827] ^4-1445  (1 blk, 114 src, 2978 payload) … 2.5s  From the sūtra’s passage beginning with “with a mind
+[789/827] ^4-1446  (1 blk, 247 src, 3466 payload) … 2.5s  From the sutra:
+[790/827] ^4-1447  (1 blk, 355 src, 3932 payload) … 2.8s  In the sutra, from the words "At that time, the Bhag
+[791/827] ^4-1448,^4-1449  (2 blk, 326 src, 3577 payload) … 3.7s  From the *Sūtra*:
+[792/827] ^4-1450,^4-1451  (2 blk, 664 src, 3798 payload) … 3.8s  From the Sūtra:
+[793/827] ^4-1452  (1 blk, 84 src, 3155 payload) … 2.7s  From this point onward, the chapter explaining the p
+[794/827] ^4-1453  (1 blk, 1033 src, 4056 payload) … 8.3s  The logical reasons of this chapter, its name, and t
+[795/827] ^4-1454,^4-1455  (2 blk, 168 src, 1423 payload) … 1.8s  Regarding the explanation of the name: because it is
+[796/827] ^4-1456  (1 blk, 231 src, 1811 payload) … 2.6s  If this chapter, which dispels doubts, teaches the g
+[797/827] ^4-1457  (1 blk, 7 src, 2240 payload) … 1.4s  As it is said in the Sūtra:
+[798/827] ^4-1458  (1 blk, 418 src, 2499 payload) … 3.2s  From the words "Then the Bhagavān" up to "remained s
+[799/827] ^4-1459,^4-1460,^4-1461  (3 blk, 1098 src, 4198 payload) … 7.2s  From that precious stūpa, various musical instrument
+[800/827] ^4-1462,^4-1463,^4-1464,^4-1465,^4-1466,^4-1467,^4-1468,^4-1469  (8 blk, 1157 src, 2862 payload) … 11.4s  From the passage in the sūtra beginning with “variou
+[801/827] ^4-1470  (1 blk, 107 src, 3020 payload) … 1.8s  In the sutra, the section from "Then, at that time, 
+[802/827] ^4-1471  (1 blk, 7 src, 2824 payload) … 1.5s  As it is said in the Sūtra:
+[803/827] ^4-1472,^4-1473  (2 blk, 329 src, 3069 payload) … 4.1s  From the words “When he had spoken thus” up to “he u
+[804/827] ^4-1474  (1 blk, 599 src, 2705 payload) … 7.7s  From the sūtra, beginning with “O Mahāpratibhāna, in
+[805/827] ^4-1475  (1 blk, 122 src, 3666 payload) … 1.4s  In the sutra, the passage from “The Blessed One had 
+[806/827] ^4-1476  (1 blk, 110 src, 3572 payload) … 1.5s  In the sutra, the passage from "Furthermore, Mahāpra
+[807/827] ^4-1477  (1 blk, 118 src, 3403 payload) … 1.6s  In the sutra, the passage from “Another stūpa shall 
+[808/827] ^4-1478  (1 blk, 107 src, 2221 payload) … 2.7s  In the sūtra, the passage from “Therefore, Mahāprati
+[809/827] ^4-1479  (1 blk, 192 src, 2298 payload) … 2.9s  In the sutra, the section from "Then, [the one] name
+[810/827] ^4-1480  (1 blk, 439 src, 2762 payload) … 3.0s  From the Sūtra:
+[811/827] ^4-1481  (1 blk, 96 src, 3241 payload) … 1.9s  In the sutra, from the passage beginning with “Then,
+[812/827] ^4-1482,^4-1483,^4-1484,^4-1485,^4-1486,^4-1487  (6 blk, 1176 src, 4501 payload) … 8.7s  In the sutra, from the words, “Then, at that time, f
+[813/827] ^4-1488,^4-1489,^4-1490,^4-1491  (4 blk, 865 src, 3785 payload) … 7.3s  From the *Sūtra*:
+[814/827] ^4-1492,^4-1493  (2 blk, 701 src, 3669 payload) … 6.2s  From the *Sūtra*:
+[815/827] ^4-1494  (1 blk, 224 src, 3861 payload) … 2.5s  In the sutra, the passage from “Then the Blessed One
+[816/827] ^4-1495  (1 blk, 121 src, 3694 payload) … 2.1s  The passage from the sutra stating, "Those four asse
+[817/827] ^4-1496,^4-1497,^4-1498,^4-1499,^4-1500,^4-1501,^4-1502  (7 blk, 1095 src, 4173 payload) … 8.3s  In the sutra, from the words “Then the Blessed One..
+[818/827] ^4-1503  (1 blk, 114 src, 2613 payload) … 1.7s  From the Sūtra:
+[819/827] ^4-1504  (1 blk, 360 src, 2574 payload) … 2.9s  From the Sūtra:
+[820/827] ^4-1505,^4-1506,^4-1507,^4-1508,^4-1509  (5 blk, 990 src, 3918 payload) … 6.0s  From the Sūtra:
+[821/827] ^4-1510  (1 blk, 148 src, 2661 payload) … 2.4s  From the sutra:
+[822/827] ^4-1511  (1 blk, 169 src, 2480 payload) … 1.6s  Furthermore, this is divided into three parts:
+[823/827] ^4-1512  (1 blk, 233 src, 2713 payload) … 4.9s  Regarding the first, there are also three aspects:
+[824/827] ^4-1513  (1 blk, 159 src, 2907 payload) … 2.1s  From the sutra:
+[825/827] ^4-1514  (1 blk, 156 src, 2984 payload) … 2.2s  From the sutra:
+[826/827] ^4-1515  (1 blk, 387 src, 3121 payload) … 2.5s  Up to the words, “Even many thousands of sūtras,” th
+[827/827] ^b-1  (1 blk, 85 src, 3096 payload) … 1.9s  The commentary on the *Saddharmapuṇḍarīka-sūtra* com
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEI-en.md  (1576/1576 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEI-en.jsonl
+calls  827 planned for 1576 blocks; 1576 blocks translated
+note   2 batch(es) fell back to one-block calls: ^4-89,^4-90,^4-91; ^4-948,^4-949,^4-950,^4-951
+note   569 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→8, ^1-1: 1→7, ^1-2: 1→6, ^1-3: 1→5, ^1-4: 1→7, ^1-5: 1→3, ^1-6: 1→3, ^1-8: 1→3, ^1-9: 1→3, ^1-11: 1→3 …
+
+===== 2026-12-21T12:21:55 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEI.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 743 total, 0 already in ledger, 743 to do
+batching   : 38 call(s) for 743 heading(s)
+[1/38] 20 heading(s) ^0… 4.1s  A Commentary on the *Saddharmapuṇḍarīka-sūtra* (The 
+[2/38] 20 heading(s) ^1-6-1-2-0… 4.9s  The Time of Gradual Teaching
+[3/38] 20 heading(s) ^4-1-5-4-0… 3.6s  The presentation of the sequence of the retinue.
+[4/38] 20 heading(s) ^4-1-5-5-4-0… 3.9s  The Outer Retinue
+[5/38] 20 heading(s) ^4-1-8-0… 3.5s  The Perfect Causes of the Explanation
+[6/38] 20 heading(s) ^4-1-9-2-1-3-5-2-0… 3.9s  **Entity**
+[7/38] 20 heading(s) ^4-1-10-2-1-0… 4.8s  Answering by inferring from omens.
+[8/38] 20 heading(s) ^4-2-4-2-1-2-0… 5.2s  **The Distinction Between the Two Sublime [Teachings
+[9/38] 20 heading(s) ^4-2-7-2-0… 4.4s  Summary in Verse
+[10/38] 20 heading(s) ^4-2-10-1-4-2-2-1-0… 6.2s  **Consistency of Religious Tradition**
+[11/38] 20 heading(s) ^4-2-10-2-3-0… 5.9s  How one becomes a vessel for the teaching.
+[12/38] 20 heading(s) ^4-2-11-1-1-2-1-1-3-3-2-0… 3.5s  **The Distinction of the Teaching**
+[13/38] 20 heading(s) ^4-2-11-1-1-2-4-2-4-1-2-0… 4.6s  **Incompatibility due to being accompanied by sin an
+[14/38] 20 heading(s) ^4-2-11-1-1-2-5-2-1-2-2-4-1-0… 5.6s  **Offering with the Four Substances**
+[15/38] 20 heading(s) ^4-2-11-1-1-2-5-3-2-1-2-1-0… 3.9s  **Reflecting on the causes of previous conduct.**
+[16/38] 20 heading(s) ^4-2-11-1-1-2-6-1-0… 4.5s  **The Four Extremely Difficult Tasks**
+[17/38] 20 heading(s) ^4-3-4-1-1-2-3-0… 5.0s  **Joy through the exhaustion of sorrow upon hearing 
+[18/38] 20 heading(s) ^4-3-4-1-2-2-4-1-1-2-0… 6.1s  **The Actual Dispelling of Doubts**
+[19/38] 20 heading(s) ^4-3-4-2-4-2-1-1-1-0… 4.2s  **Bestowing Prophecy**
+[20/38] 20 heading(s) ^4-3-4-2-4-2-1-6-3-0… 6.9s  **How Long the Teaching Will Remain**
+[21/38] 20 heading(s) ^4-3-5-3-0… 5.6s  The Response to the Summary Introduction
+[22/38] 20 heading(s) ^4-3-5-4-1-1-1-3-2-2-0… 4.6s  **Direct Instruction**
+[23/38] 20 heading(s) ^4-3-5-4-1-2-1-2-4-0… 5.3s  **Praise of the Mahāyāna**
+[24/38] 20 heading(s) ^4-3-5-4-2-1-1-1-2-3-1-1-3-0… 12.2s  **Ignorance**
+[25/38] 20 heading(s) ^4-3-5-4-2-2-2-1-0… 7.0s  **Do not bestow the Dharma upon those who have not b
+[26/38] 20 heading(s) ^4-4-2-1-1-0… 6.6s  Introduction by means of the Dharma
+[27/38] 20 heading(s) ^4-4-2-2-2-1-0… 5.3s  Teaching the Dharma in accordance with the inclinati
+[28/38] 20 heading(s) ^4-5-4-3-0… 6.2s  Application of the Example to the Meaning
+[29/38] 20 heading(s) ^4-6-1-0… 5.7s  Why is it designated as “the Prophecy”?
+[30/38] 20 heading(s) ^4-6-4-2-1-2-2-3-0… 5.8s  **Retinue**
+[31/38] 20 heading(s) ^4-7-2-0… 10.5s  Title
+[32/38] 20 heading(s) ^4-7-7-0… 3.1s  Teaching the Dharma in accordance [with the disciple
+[33/38] 20 heading(s) ^4-8-1-0… 6.3s  Logical Reasoning (*hetu*)
+[34/38] 20 heading(s) ^4-8-8-4-1-0… 6.5s  An analogy of the provisional meaning (*neyārtha*).
+[35/38] 20 heading(s) ^4-10-4-1-0… 9.3s  The Teacher of Dharma while the Buddha is residing i
+[36/38] 20 heading(s) ^4-10-6-1-3-1-1-0… 7.9s  **Question:**
+[37/38] 20 heading(s) ^4-11-4-1-2-2-3-0… 10.1s  **The Bestowal of the Oral Transmission**
+[38/38] 3 heading(s) ^4-11-5-2-2-0… 3.1s  The distinctions of reading, reciting, memorizing, a
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEI-en.md  (743 heading(s) translated this run)

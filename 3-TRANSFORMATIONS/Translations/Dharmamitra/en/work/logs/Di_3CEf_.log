@@ -1,0 +1,61 @@
+
+===== 2026-12-20T18:22:10 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEf_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 68 total, 0 already in ledger, 68 to do
+batching   : 37 calls for 68 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/37] ^I-1  (1 blk, 127 src, 1075 payload) … 9.4s  In the language of India:
+[2/37] ^1-1  (1 blk, 231 src, 1642 payload) … 2.2s  By means of this introductory verse stating, “The qu
+[3/37] ^1-2  (1 blk, 49 src, 2058 payload) … 1.5s  Regarding that, the first [point] demonstrates the f
+[4/37] ^1-3  (1 blk, 87 src, 2304 payload) … 5.7s  The phrase, "Because even though these beings offer 
+[5/37] ^1-4  (1 blk, 52 src, 2205 payload) … 4.1s  By the phrase "even though it is extremely small," i
+[6/37] ^1-5,^1-6  (2 blk, 261 src, 2223 payload) … 5.2s  "In this matter, although my intelligence is exceedi
+[7/37] ^2-1  (1 blk, 463 src, 2482 payload) … 10.2s  Furthermore, these three stages consist of the causa
+[8/37] ^2-2  (1 blk, 101 src, 3182 payload) … 2.8s  In that regard, the causal stages consist of the sta
+[9/37] ^2-3  (1 blk, 73 src, 3131 payload) … 2.1s  The stage of intention is whatever aspiration there 
+[10/37] ^2-4,^2-5,^2-6,^2-7,^2-8  (5 blk, 492 src, 3549 payload) … 7.3s  Its detailed exposition also consists of four points
+[11/37] ^2-9  (1 blk, 135 src, 2070 payload) … 4.3s  There are four close examinations of that: first, re
+[12/37] ^2-10  (1 blk, 64 src, 2016 payload) … 2.8s  The phrase "blinded by ignorance" refers to the anal
+[13/37] ^2-11  (1 blk, 67 src, 2049 payload) … 9.6s  "These things called 'previously in saṃsāra' refer t
+[14/37] ^2-12,^2-13,^2-14,^2-15,^2-16,^2-17  (6 blk, 587 src, 2723 payload) … 7.1s  These lines, beginning with “Having enjoyed [the wor
+[15/37] ^2-18  (1 blk, 144 src, 2219 payload) … 2.8s  What is called the "stage of application" comprises 
+[16/37] ^2-19  (1 blk, 222 src, 2470 payload) … 20.9s  In that regard, for those practicing through aspirat
+[17/37] ^2-20  (1 blk, 121 src, 2714 payload) … 2.1s  Regarding this, the passage beginning with, “Even wh
+[18/37] ^2-21  (1 blk, 90 src, 2570 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 60] Operation timed out>); retrying in 2s
+69.7s  By the phrase "speaking words endowed with reason," 
+[19/37] ^2-22  (1 blk, 130 src, 2430 payload) … 4.5s  By the words, “For what reason even the non-virtuous
+[20/37] ^2-23  (1 blk, 88 src, 2178 payload) … 2.4s  By the phrase "in order to bring myself to peace," t
+[21/37] ^2-24  (1 blk, 118 src, 2088 payload) … 6.3s  By the phrase "not abandoning the intention to give,
+[22/37] ^2-25  (1 blk, 112 src, 2165 payload) … 23.5s  By means of these lines beginning with "Do not prais
+[23/37] ^2-26  (1 blk, 165 src, 2194 payload) … 2.2s  Through these two verses—“By weariness with existenc
+[24/37] ^2-27  (1 blk, 118 src, 2321 payload) … 7.8s  By the phrase "never having occurred even at any tim
+[25/37] ^2-28  (1 blk, 80 src, 2294 payload) … 6.7s  By these [verses], such as "The autumn moon at night
+[26/37] ^2-29  (1 blk, 158 src, 2293 payload) … 2.1s  The phrase "when the world is wounded by sufferings"
+[27/37] ^2-30,^2-31,^2-32,^2-33  (4 blk, 446 src, 2802 payload) … 6.7s  The generosity of those who have attained the *bhūmi
+[28/37] ^2-34,^2-35,^2-36,^2-37,^2-38,^2-39,^2-40  (7 blk, 1010 src, 3039 payload) … 12.4s  These lines, “Wealth, subjects, and consorts,” demon
+[29/37] ^2-41  (1 blk, 113 src, 2677 payload) … 6.5s  There are five ways in which he exercises mastery: m
+[30/37] ^2-42,^2-43  (2 blk, 158 src, 2986 payload) … 3.2s  In this regard, the phrase “awakening through the af
+[31/37] ^2-44,^2-45  (2 blk, 178 src, 2309 payload) … 2.4s  By the phrase “the world has become afflicted,” [it 
+[32/37] ^2-46,^2-47  (2 blk, 138 src, 2189 payload) … 2.8s  By these so-called "former non-virtuous activities,"
+[33/37] ^2-48,^2-49  (2 blk, 153 src, 2189 payload) … 12.3s  By the phrase “sometimes never being separated from 
+[34/37] ^2-50,^2-51,^2-52  (3 blk, 336 src, 2353 payload) … 5.1s  Regarding the statement, “Some have entered the thre
+[35/37] ^2-53,^2-54,^2-55  (3 blk, 342 src, 2681 payload) … 11.5s  Regarding the statement, “The world has become blind
+[36/37] ^2-56,^2-57,^2-58,^2-59,^2-60  (5 blk, 551 src, 2875 payload) … 16.8s  By the phrase “In the midst of space,” the turning o
+[37/37] ^a-1  (1 blk, 88 src, 2255 payload) … 1.8s  The Commentary on the Praise of Infinite Qualities.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEf_-en.md  (68/68 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Di_3CEf_-en.jsonl
+calls  37 planned for 68 blocks; 68 blocks translated
+note   10 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→5, ^1-5: 1→2, ^2-1: 1→7, ^2-4: 1→5, ^2-29: 1→3, ^2-30: 1→5, ^2-40: 1→3, ^2-52: 1→3, ^2-55: 1→3, ^a-1: 1→2
+
+===== 2026-12-20T18:27:17 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEf_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 39 total, 0 already in ledger, 39 to do
+batching   : 2 call(s) for 39 heading(s)
+[1/2] 20 heading(s) ^0… 9.5s  A Commentary on the *Praise of Infinite Qualities* (
+[2/2] 19 heading(s) ^2-1-2-1-4-0… 5.9s  Diligence (*vīrya*)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Di_3CEf_-en.md  (39 heading(s) translated this run)

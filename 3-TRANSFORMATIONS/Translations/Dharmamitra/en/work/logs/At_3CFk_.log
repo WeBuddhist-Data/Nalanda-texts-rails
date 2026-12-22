@@ -1,0 +1,37 @@
+
+===== 2026-12-20T13:17:23 blocks
+source     : 1-SOURCES/Commentaries/At_3CFk_.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 55 total, 0 already in ledger, 55 to do
+batching   : 15 calls for 55 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2,^I-3  (3 blk, 500 src, 1629 payload) … 26.9s  In the language of India: *Caryāgītivṛtti*
+[2/15] ^1-1  (1 blk, 86 src, 2581 payload) … 10.6s  Here, there are two objects to be viewed with the ey
+[3/15] ^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (7 blk, 1127 src, 3754 payload) … 18.8s  That which is non-existent appears as something else
+[4/15] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 453 src, 3248 payload) … 17.6s  Likewise, since the self and the three realms appear
+[5/15] ^1-15  (1 blk, 211 src, 2053 payload) … 11.3s  Now, with respect to seeing the nature of existence:
+[6/15] ^1-16  (1 blk, 264 src, 2568 payload) … 32.6s  In that way, once the notion of non-existent objects
+[7/15] ^1-17  (1 blk, 94 src, 2962 payload) … 2.8s  Furthermore, this is because [the buddha-nature] wou
+[8/15] ^1-18  (1 blk, 139 src, 2907 payload) … 5.0s  Furthermore, by relying on a genuine spiritual frien
+[9/15] ^1-19  (1 blk, 40 src, 2698 payload) … 2.6s  Furthermore, there is meditation performed under the
+[10/15] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (8 blk, 825 src, 3035 payload) … 31.8s  From that, the blessing arises as the certain knowle
+[11/15] ^1-28  (1 blk, 431 src, 2331 payload) … 17.6s  If one asks what the cause of that is:
+[12/15] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (7 blk, 1044 src, 3835 payload) … 22.2s  Having properly received the four uncommon empowerme
+[13/15] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43  (8 blk, 1116 src, 4062 payload) … 28.5s  Now, until one has purified the arising of karma and
+[14/15] ^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51  (8 blk, 958 src, 3458 payload) … 51.2s  O mind, understand this thoroughly: look within your
+[15/15] ^a-1  (1 blk, 35 src, 2118 payload) … 1.1s  The commentary on the Song of Conduct is complete.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFk_-en.md  (55/55 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/At_3CFk_-en.jsonl
+calls  15 planned for 55 blocks; 55 blocks translated
+note   8 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^I-3: 1→4, ^1-1: 1→3, ^1-4: 1→3, ^1-15: 1→3, ^1-25: 4→5, ^1-28: 1→14, ^1-36: 1→3
+
+===== 2026-12-20T13:22:03 --headings
+source     : 1-SOURCES/Commentaries/At_3CFk_.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 12.7s  A Commentary on the Song of Conduct
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/At_3CFk_-en.md  (15 heading(s) translated this run)
