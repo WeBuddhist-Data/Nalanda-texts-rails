@@ -1,0 +1,54 @@
+
+===== 2026-12-22T17:05:19 blocks
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 149 total, 0 already in ledger, 149 to do
+batching   : 31 calls for 149 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/31] ^I-1,^I-2,^I-3,^I-4,^I-5  (5 blk, 652 src, 2116 payload) … 5.2s  梵语云：Vajrāsana-vajragīti-vṛtti；藏语云：金刚座金刚歌释。顶礼文殊师利童子！
+[2/31] ^1-1,^1-2  (2 blk, 159 src, 2396 payload) … 4.2s  其对境有二，即三宝与彼之因上师。
+[3/31] ^1-3,^1-4,^1-5,^1-6,^1-7  (5 blk, 612 src, 2697 payload) … 7.8s  彼等因果与所依为自性故，而其所依止者即是上师，由此缘故，说“上师持金刚真体”，盖由自性无二且为其因之故。
+[4/31] ^2-1,^2-2,^2-3  (3 blk, 275 src, 2384 payload) … 6.7s  此中依退止与趣入之别而有二种：枯竭此身与令心烦恼之因，即外道苦行之受五火等；
+[5/31] ^2-4,^2-5,^2-6,^2-7,^2-8,^2-9  (6 blk, 524 src, 2655 payload) … 12.5s  若舍弃如是过度之作为而趣入，善加表征并修持彼俱生光明之自性，
+[6/31] ^3-1,^3-2,^3-3,^3-4,^3-5  (5 blk, 275 src, 2452 payload) … 3.2s  此中喻有四种，即佳人、江河、菩提树与金刚。
+[7/31] ^3-6,^3-7,^3-8,^3-9,^3-10,^3-11,^3-12,^3-13,^3-14,^3-15  (10 blk, 581 src, 2549 payload) … 4.5s  “携持殊胜美姝极速修”一句中，若就表征之密意无我母而言，“美姝”即身；
+[8/31] ^3-16,^3-17,^3-18,^3-19  (4 blk, 397 src, 2439 payload) … 10.2s  第二喻者，“于尼连禅河畔，由安乐趣入而会合”一句中，尼连禅河具有二法，即：相续不断，以及不溢二岸而流。
+[9/31] ^3-20,^3-21,^3-22  (3 blk, 455 src, 2580 payload) … 9.1s  依第三喻而言，“于菩提树根座金刚座”一句中，菩提树具有五事，即：根、干、叶、花与果。
+[10/31] ^3-23,^3-24,^3-25,^3-26,^3-27,^3-28,^3-29,^3-30,^3-31  (9 blk, 1154 src, 3505 payload) … 9.9s  为显明第四喻之义，谓“以金刚为喻住等持”等。金刚具二法，即：不可坏与能破。
+[11/31] ^3-32,^3-33,^3-34,^3-35  (4 blk, 1074 src, 3224 payload) … 6.1s  “寂静”者，谓彼等出入息断灭。
+[12/31] ^3-36,^3-37,^3-38,^3-39,^3-40,^3-41,^3-42  (7 blk, 1184 src, 4280 payload) … 7.2s  心与具如是相者无二无别之喻，即说“如虚空之本体”，谓如清净虚空之轮般显现。
+[13/31] ^3-43,^3-44,^3-45,^3-46  (4 blk, 1183 src, 3242 payload) … 8.7s  对此，此处的次第如下：瑜伽士初从座起，观见自无始以来于意自性身本无我及我所而起计度，以此执著分别之力，于
+[14/31] ^3-47,^3-48,^3-49,^3-50,^3-51,^3-52,^3-53,^3-54,^3-55  (9 blk, 1184 src, 3640 payload) … 10.0s  以正念无散而观之喻，如手中捧持积聚白芥子之人。
+[15/31] ^3-56,^3-57,^3-58,^3-59,^3-60,^3-61  (6 blk, 462 src, 2823 payload) … 6.2s  是故若无彼方便，则彼智慧亦不生起。
+[16/31] ^4-1  (1 blk, 43 src, 1883 payload) … 4.1s  其所观之境有二，即无与有。
+[17/31] ^4-2  (1 blk, 129 src, 1935 payload) … 2.9s  所谓见无，谓此岸之知见及一切所知；即当了知所谓见无，譬如瞖目者所见之毛发等。
+[18/31] ^4-3  (1 blk, 88 src, 2043 payload) … 8.4s  见有之自性亦有二种，即见能依之光明与所依之无漏功德。
+[19/31] ^4-4  (1 blk, 119 src, 2053 payload) … 4.6s  若问如何见光明？以无生无相之方式而见，故说：“无生无住诸众生真实”。
+[20/31] ^4-5,^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12,^4-13,^4-14  (10 blk, 1046 src, 3273 payload) … 7.8s  若问如何见无漏功德？如幻、如梦、如幻术、如水中月，离于增益与损减，以唯显现、唯体验之自性而见。
+[21/31] ^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21,^4-22,^4-23,^4-24  (10 blk, 1166 src, 3328 payload) … 7.5s  若问所教导之内容为何？即是心要，亦即光明。
+[22/31] ^4-25,^4-26  (2 blk, 321 src, 2500 payload) … 4.1s  今为开示若识自性则为解脱之因，颂云：“若知体性无所去，三昧游戏演难思。”此谓若了知诸法皆为心风之幻变，且
+[23/31] ^5-1  (1 blk, 99 src, 2195 payload) … 3.7s  对此有二喻，即秃鹰所依之树喻，与见蜂吸空中花之喻。
+[24/31] ^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9  (8 blk, 876 src, 3196 payload) … 5.5s  初者有二，谓系缚与放舍之喻。
+[25/31] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16  (7 blk, 1187 src, 3567 payload) … 8.6s  犹如秃鹰自系缚中释放而饮啖血肉故无复饥渴，彼宛若水中月之意生身，由般若摧毁见二分之边执故，此即是助伴。
+[26/31] ^5-17,^5-18,^5-19,^5-20,^5-21,^5-22  (6 blk, 1099 src, 3688 payload) … 7.3s  依于第二颠倒之喻，
+[27/31] ^5-23,^5-24,^5-25,^5-26,^5-27,^5-28,^5-29,^5-30,^5-31  (9 blk, 1129 src, 3786 payload) … 9.5s  若问：既唯修一切空之光明，何须戏论？答曰：虽现似戏论，实与世间者之住于戏论相违。
+[28/31] ^5-32,^5-33,^5-34  (3 blk, 412 src, 2772 payload) … 4.7s  是故，求自善之智者应当依止善士。
+[29/31] ^a-1,^a-2,^a-3,^a-4,^a-5  (5 blk, 544 src, 2850 payload) … 5.4s  此甚深如海法理，
+[30/31] ^b-1  (1 blk, 89 src, 2035 payload) … 3.5s  大智者阿底峡（Atiśa）所造《金刚歌义明释》圆满终。
+[31/31] ^b-2  (1 blk, 73 src, 1981 payload) … 3.6s  即由此班智达与比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）翻译并校订
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFi_-zh.md  (149/149 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFi_-zh.jsonl
+calls  31 planned for 149 blocks; 149 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^4-19: 1→2
+
+===== 2026-12-22T17:08:42 --headings
+source     : 1-SOURCES/Commentaries/At_3CFi_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 27 total, 0 already in ledger, 27 to do
+batching   : 2 call(s) for 27 heading(s)
+[1/2] 20 heading(s) ^0… 7.2s  金刚座金刚歌释
+[2/2] 7 heading(s) ^5-1-1-0… 5.8s  系缚之喻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFi_-zh.md  (27 heading(s) translated this run)

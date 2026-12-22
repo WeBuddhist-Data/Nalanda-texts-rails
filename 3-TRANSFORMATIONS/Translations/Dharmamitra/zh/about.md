@@ -13,7 +13,7 @@ seeded: 2026-12-20
 
 # DharmaMitra zero-shot Chinese — about this track
 
-A **machine baseline** of the Nālandā root texts in modern Chinese (simplified characters): every root text in `1-SOURCES/Text/` (442), translated from the Tibetan by DharmaMitra's `cat-translate` model with no human in the loop. It is the Chinese sibling of [`../en/about.md`](../en/about.md) and was made with the same scripts and settings; only what differs is spelled out here.
+A **machine baseline** of the Nālandā root texts and commentaries in modern Chinese (simplified characters): every root text in `1-SOURCES/Text/` (442), and the commentaries in `1-SOURCES/Commentaries/` (121, in progress: see Run history), translated from the Tibetan by DharmaMitra's `cat-translate` model with no human in the loop. It is the Chinese sibling of [`../en/about.md`](../en/about.md) and was made with the same scripts and settings; only what differs is spelled out here.
 
 It is **not** a rails-governed translation track:
 
@@ -35,10 +35,11 @@ Fluency is what a machine baseline does best and accuracy what it does worst. Re
 
 | Path | What it is |
 |---|---|
-| `<source stem>-zh.md` | One translation per root text, named after the Tibetan file (`Na_3CAN.md` → `Na_3CAN-zh.md`). Same shape as the English files: every source block and heading ID once, in order, with the Tibetan transcluded above each block. |
-| `style.md` | The instruction sent verbatim to the API with every block (simplified characters, Chinese-canon terminology, established Chinese forms of Indian names, verse kept line for line). |
+| `<source stem>-zh.md` | One translation per source text, named after the Tibetan file (`Na_3CAN.md` → `Na_3CAN-zh.md`). Same shape as the English files: every source block and heading ID once, in order, with the Tibetan transcluded above each block. |
+| `style.md` | The instruction sent verbatim to the API with every block (simplified characters, Chinese-canon terminology, established Chinese forms of Indian names, verse kept line for line). Since 2026-12-22 it also forbids Tibetan script in the output; all commentaries are made with this version. |
+| `style-root-run.md` | `style.md` as it stood for the root run, without the Tibetan-script sentence. Kept for the record; not used by any script. |
 | `heading-style.md` | The instruction for headings and titles. Without it the default heading instruction gave traditional characters (金剛亥母度母讚); with it, simplified (金刚亥母度母赞). Passed with `--heading-style`. |
-| `style-no-tibetan.md` | `style.md` plus one sentence forbidding Tibetan script in the output. Used only for the 57 blocks re-translated on 2026-12-21 (see Run history); the ledger records which instruction each block was sent with. |
+| `style-no-tibetan.md` | The root run's instruction plus one sentence forbidding Tibetan script; now identical to `style.md`. Used for the 57 blocks re-translated on 2026-12-21 (see Run history); the ledger records which instruction each block was sent with. |
 | `context-header.md` | The work-neutral preamble, identical to the English track's. |
 | `work/<source stem>-zh.jsonl` | The append-only ledger per text (compact format v2). The audit trail and the resume point. Never edit it by hand. |
 | `work/logs/`, `work/verify-report.json`, `work/corpus-run.log` | Run logs, the latest `dm_verify.py` output, and the driver's log. |
@@ -68,6 +69,8 @@ python3 4-SYSTEM/Skills/machine-translate/scripts/dm_corpus.py --set root --tag 
 python3 4-SYSTEM/Skills/machine-translate/scripts/dm_verify.py --set root --tag zh --track $T
 ```
 
+For the commentaries, use `--set commentary` in place of `--set root`.
+
 Re-running resumes: blocks and headings already in a ledger are skipped. To re-translate particular blocks, use `dm_translate.py --source <file> --lang "modern chinese" --out $T --force --only <ids>` (add `--style-file $T/style-no-tibetan.md` if Tibetan script leaks into the output). The newest ledger record wins when the file is rendered.
 
 ## Checks
@@ -89,3 +92,4 @@ After verification, the next steps are `translation-qa` and `commentary-fact-che
 | 2026-12-20 | Pilot: Na_3CA1, Va_3CE0, Ch_3CCP translated; `dm_verify.py` 3/3 passing, no line-count differences. Titles and headings came back in traditional characters, so `heading-style.md` was added and the pilot headings re-translated with `--headings --force`. |
 | 2026-12-20 | Full root run started in the main checkout, then stopped after about 190 blocks and moved to branch `dharmamitra-zero-shot-zh` in its own worktree, so as not to clash with the English run. Restarted at 20:40 with 4 workers alongside the English commentary run. |
 | 2026-12-21 | Root run finished (two passes): 442 texts, 53,971/53,971 blocks, 3,592/3,592 headings. `dm_verify.py`: 415/442 passing. 57 blocks in 27 texts kept Tibetan script, mostly as a gloss in brackets after a transliterated syllable (hrīḥ（ཧྲཱིཿ）) or a reproduced Tibetan title. A separate scan found that Na_3CA6 ^8-6 had come back as about 22,000 characters, mostly the model's own English working notes on how to render mantras; it was among the 57. All 57 were re-translated with `style-no-tibetan.md` (`--force --only`); Na_3C9N ^1-4 needed one more try. `dm_verify.py --set root --tag zh`: 442/442 passing. |
+| 2026-12-22 | Commentary run started (121 texts, 4 workers) after a two-text pilot, As_3CDh_ and Di_3CEh_. It stopped at 09:11 when the session that launched it ended, and was restarted at 16:38. First 14 finished commentaries committed, all passing `dm_verify.py`. Ar_3CBb_ is finished but held back: ^14-10 and ^14-11 kept Tibetan script. The run is still going. |

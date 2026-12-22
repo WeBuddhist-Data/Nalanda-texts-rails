@@ -1,0 +1,38 @@
+
+===== 2026-12-22T09:09:26 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CC0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 16 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1  (1 blk, 160 src, 1441 payload) … 4.0s  梵语云：Hastavāsanāmaprakaraṇavṛtti；藏语云：分肢论释。顶礼圣妙吉祥智慧萨埵！
+[2/16] ^1-1  (1 blk, 220 src, 1898 payload) … 4.9s  为令于三界唯假名中遍计为真实义、未能通达真如义的有情，由极辨析事物体性之门，真实成就无颠倒智，故造此论。
+[3/16] ^2-1,^2-2,^2-3  (3 blk, 422 src, 2637 payload) … 6.4s  于绳执为蛇，若见绳无义。
+[4/16] ^2-4,^2-5,^2-6,^2-7  (4 blk, 438 src, 2756 payload) … 4.5s  若见彼之分，
+[5/16] ^2-8,^2-9,^2-10  (3 blk, 540 src, 2812 payload) … 5.1s  若于所析一切事，
+[6/16] ^2-11,^2-12,^2-13,^2-14,^2-15  (5 blk, 972 src, 3459 payload) … 8.2s  无分非所析，
+[7/16] ^2-16,^2-17  (2 blk, 188 src, 2829 payload) … 5.2s  是故智者观，唯错乱妄现，
+[8/16] ^2-18,^2-19  (2 blk, 309 src, 2510 payload) … 3.3s  若作是念：瓶等诸外物，以不得自性故无，乃由遍计所成，此实固然；
+[9/16] ^2-20,^2-21,^2-22  (3 blk, 563 src, 2900 payload) … 5.4s  若错乱亦不净故，
+[10/16] ^2-23,^2-24  (2 blk, 619 src, 3117 payload) … 5.5s  若以微细慧，
+[11/16] ^2-25  (1 blk, 126 src, 2840 payload) … 4.0s  了达世间之义故，
+[12/16] ^2-26,^2-27,^2-28  (3 blk, 172 src, 2899 payload) … 6.0s  譬如世人于瓶等义分别执为实事，而施设言说“此是瓶”、
+[13/16] ^2-29  (1 blk, 249 src, 2077 payload) … 3.3s  此后，欲断贪等烦恼者，当依如前所说胜义之相遍求诸事。如是遍寻诸事之后，彼之贪等烦恼之网后时不复得生。
+[14/16] ^2-30,^2-31  (2 blk, 325 src, 2543 payload) … 4.4s  如是遍知自性者，
+[15/16] ^a-1  (1 blk, 89 src, 2400 payload) … 7.7s  阿阇梨圣天（Phags pa lha）所造《分支论释》圆满。
+[16/16] ^a-2  (1 blk, 84 src, 2213 payload) … 6.7s  由印度堪布Shrad+d+ha ka ra warma与西藏译师仁钦桑布（Rin chen bzang 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC0-zh.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC0-zh.jsonl
+calls  16 planned for 35 blocks; 35 blocks translated
+
+===== 2026-12-22T09:10:50 --headings
+source     : 1-SOURCES/Commentaries/Ar_3CC0.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 22 total, 0 already in ledger, 22 to do
+batching   : 2 call(s) for 22 heading(s)
+[1/2] 20 heading(s) ^0… 4.3s  分支论释
+[2/2] 2 heading(s) ^a-1-0… 3.2s  作者跋
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC0-zh.md  (22 heading(s) translated this run)

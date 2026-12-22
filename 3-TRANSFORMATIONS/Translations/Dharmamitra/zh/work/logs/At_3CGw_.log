@@ -1,0 +1,34 @@
+
+===== 2026-12-22T17:08:55 blocks
+source     : 1-SOURCES/Commentaries/At_3CGw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 13 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/13] ^I-1  (1 blk, 145 src, 1409 payload) … 6.4s  梵语云：Sūtrasamuccayasañcayārthaḥ。藏语云：大乘集经义摄。顶礼一切诸佛及菩萨！
+[2/13] ^1-1  (1 blk, 590 src, 2236 payload) … 5.3s  龙树阿阇梨（nā gārdzu nas）所造《宝语大乘集经》之义，当由七种教授经典通达修持殊胜方便。修习
+[3/13] ^1-2  (1 blk, 201 src, 2671 payload) … 3.8s  譬如一切草木、花卉、灌木及药草等皆依大地而得生长，如是一切守护与增上功德之法，亦皆依于根本之信心而得增广
+[4/13] ^1-3,^1-4  (2 blk, 629 src, 3618 payload) … 9.1s  譬如依于无误之根或种子，茎干、枝条、树叶、花朵及一切果实方得渐次增茂成熟；如是依于发一切智心之根本，方能
+[5/13] ^1-5,^1-6,^1-7  (3 blk, 889 src, 3696 payload) … 11.3s  譬如大麦、小麦及稻谷等种子虽已善加播植、根须善加坚立，然若中途遭霜冻、雹霰与锈病等作障，则谷物诸聚不能成
+[6/13] ^1-8,^1-9  (2 blk, 307 src, 3198 payload) … 4.8s  譬如如意宝珠，若守护者不善加护持，则有因放逸而遭毁失之虞。
+[7/13] ^1-10,^1-11  (2 blk, 240 src, 2538 payload) … 6.3s  譬如行至歧路之人，对于所趋之方心生扰乱而起狐疑。
+[8/13] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17  (6 blk, 764 src, 3100 payload) … 7.8s  如希求外在庄稼丰收者必勉力于农作，如是，若欲获得佛陀一切广大功德，却不行走于能得彼果之因道，则恐无法超拔
+[9/13] ^1-18,^1-19  (2 blk, 1048 src, 3372 payload) … 7.7s  所谓“于如来圣教生信难得”，乃开示基础之信心；所谓“发菩提心难得”等，乃开示缘佛之发心；所谓“于一切有情
+[10/13] ^1-20,^1-21,^1-22  (3 blk, 887 src, 4113 payload) … 14.1s  复次，最初依种子、时节、见闻功德以及加持护法诸缘，如火遇草般，于彼士夫之基上由修习具足大悲而如上弦月般渐
+[11/13] ^1-23  (1 blk, 367 src, 3071 payload) … 5.4s  若有圆满三萨埵力者，如日出障蔽般成为究竟之心时，其心受大悲所摄，故如七种幻喻般于一切事物皆无贪着、无所执
+[12/13] ^a-1,^a-2  (2 blk, 356 src, 3392 payload) … 9.4s  西藏比丘Tsultrim Gyalwa（Tshul khrims rgyal ba）向阿底峡（Atiśa
+[13/13] ^a-3  (1 blk, 69 src, 2622 payload) … 4.6s  彼时，因Gya Tsöndrü Senge（rGya brtson seng ge）祈请翻译，遂蒙开许并
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGw_-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGw_-zh.jsonl
+calls  13 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-22T17:10:31 --headings
+source     : 1-SOURCES/Commentaries/At_3CGw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 4.3s  大乘集菩萨学论摄义
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGw_-zh.md  (13 heading(s) translated this run)

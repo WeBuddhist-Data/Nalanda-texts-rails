@@ -1,0 +1,66 @@
+
+===== 2026-12-22T09:09:26 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CBd_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 141 total, 0 already in ledger, 141 to do
+batching   : 36 calls for 141 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1,^I-2,^I-3  (3 blk, 288 src, 1766 payload) … 3.9s  顶礼吉祥金刚勇识！
+[2/36] ^I-4  (1 blk, 125 src, 2093 payload) … 3.4s  随顺四座续教义，
+[3/36] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7  (7 blk, 801 src, 3063 payload) … 8.6s  三昧耶女与修者，
+[4/36] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (10 blk, 1004 src, 3202 payload) … 8.7s  一俱卢舍范围中，
+[5/36] ^2-11  (1 blk, 124 src, 2111 payload) … 5.7s  安住彼处之瑜伽，
+[6/36] ^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (7 blk, 627 src, 2896 payload) … 5.5s  所谓父者说为精，
+[7/36] ^2-19,^2-20,^2-21,^2-22,^2-23,^2-24,^2-25  (7 blk, 709 src, 2899 payload) … 6.2s  以执持兽之方式，
+[8/36] ^2-26,^2-27,^2-28,^2-29,^2-30  (5 blk, 417 src, 2675 payload) … 5.3s  九根之门诸处所，
+[9/36] ^2-31,^2-32,^2-33,^2-34  (4 blk, 450 src, 2560 payload) … 4.7s  如是宣说彼幽壑。
+[10/36] ^2-35,^2-36,^2-37,^2-38  (4 blk, 488 src, 2709 payload) … 4.6s  士夫住处村落边，
+[11/36] ^2-39,^2-40,^2-41,^2-42,^2-43,^2-44,^2-45,^2-46  (8 blk, 715 src, 2987 payload) … 8.6s  先陈天尊之供养，
+[12/36] ^3-1,^3-2,^3-3,^3-4  (4 blk, 470 src, 2700 payload) … 4.5s  如是当知为一道，
+[13/36] ^3-5,^3-6,^3-7,^3-8,^3-9  (5 blk, 504 src, 2757 payload) … 4.9s  由师尊前之恩德，我当如次而解说：
+[14/36] ^3-10,^3-11,^3-12,^3-13,^3-14,^3-15,^3-16  (7 blk, 511 src, 2759 payload) … 5.4s  田母应当善了知，
+[15/36] ^3-17  (1 blk, 112 src, 1908 payload) … 12.6s  名为法生之舍宅，
+[16/36] ^3-18  (1 blk, 120 src, 2028 payload) … 4.1s  修者为获诸悉地，
+[17/36] ^3-19,^3-20  (2 blk, 217 src, 2361 payload) … 3.9s  亦以此等为住因，
+[18/36] ^3-21,^3-22,^3-23,^3-24,^3-25,^3-26,^3-27,^3-28  (8 blk, 723 src, 2960 payload) … 7.9s  当知九刹之主宰，
+[19/36] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10  (10 blk, 1087 src, 3229 payload) … 11.3s  第八次第当了知：
+[20/36] ^4-11,^4-12,^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20  (10 blk, 964 src, 3219 payload) … 5.7s  膝与小腿黑色等，
+[21/36] ^4-21,^4-22  (2 blk, 160 src, 2351 payload) … 3.4s  能伏一切诸作障，
+[22/36] ^4-23,^4-24  (2 blk, 244 src, 2328 payload) … 3.4s  金刚萨埵周遍主，
+[23/36] ^4-25,^4-26,^4-27,^4-28,^4-29  (5 blk, 294 src, 2567 payload) … 9.4s  宣说彼之食子业轨：血为最胜供祭品，
+[24/36] ^5-1  (1 blk, 156 src, 1918 payload) … 3.1s  随后当宣说诸刹土主：于东方极喜笑处，具寂静目，身如炼金色，手持金刚杵，安住于合欢树（kadamba）。
+[25/36] ^5-2  (1 blk, 93 src, 1986 payload) … 
+===== 2026-12-22T16:38:37 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CBd_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 141 total, 115 already in ledger, 26 to do
+batching   : 12 calls for 26 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^5-2  (1 blk, 93 src, 1986 payload) … 3.7s  于火方为黑行天女，身色赤红，手持槊（śakti），安住于水黄黄树（karanja）。
+[2/12] ^5-3  (1 blk, 79 src, 2071 payload) … 3.1s  于南方为基利吉里（Kiligiri）相之大天，身色黝黑，手持杖。
+[3/12] ^5-4  (1 blk, 97 src, 2161 payload) … 3.7s  于西南方（bden bral）为胜者，安住于宁巴树（nimba），手持剑，身如烟色，面容炽燃。
+[4/12] ^5-5  (1 blk, 89 src, 2090 payload) … 2.9s  于西方为近胜（Upa-jaya），具大幻化，安住于阿说他树（aśvattha），手持羂索。
+[5/12] ^5-6  (1 blk, 112 src, 2112 payload) … 8.8s  于西北风方为具祭祀风力者，手持幡旗，身呈风色，安住于优昙婆罗树（udumbara）。
+[6/12] ^5-7  (1 blk, 80 src, 2123 payload) … 4.0s  于北方为商迦罗（Śaṅkara），手持棍棒，身呈黄色，安住于多罗树（tāla）。
+[7/12] ^5-8,^5-9  (2 blk, 177 src, 2390 payload) … 9.7s  于东北自在方为雨顶之大耳（Mahākarṇa），身呈红色，手持三叉戟，安住于婆多树（vaṭa）。
+[8/12] ^5-10,^5-11,^5-12,^5-13,^5-14,^5-15,^5-16,^5-17  (8 blk, 656 src, 2819 payload) … 4.7s  巨蟹与罗醯多（rohita）于鼻之上部。摩竭与摩醯多（mohita）于鼻之下部。尾婆（vibhā）与遮婆
+[9/12] ^6-1  (1 blk, 65 src, 1952 payload) … 4.5s  此上师口授之次第，为欲求成就故应当保密。
+[10/12] ^6-2,^6-3,^6-4  (3 blk, 221 src, 2315 payload) … 4.3s  第一应当布施财物，
+[11/12] ^6-5,^6-6,^6-7,^6-8,^6-9  (5 blk, 477 src, 2569 payload) … 3.9s  已去者皆不退转，
+[12/12] ^b-1  (1 blk, 73 src, 1952 payload) … 8.0s  阿阇梨Phags pa'i lha（'phags pa'i lha）所造《独树难释》圆满终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBd_-zh.md  (141/141 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CBd_-zh.jsonl
+calls  12 planned for 26 blocks; 26 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^6-7: 1→2
+
+===== 2026-12-22T16:39:38 --headings
+source     : 1-SOURCES/Commentaries/Ar_3CBd_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 40 total, 0 already in ledger, 40 to do
+batching   : 2 call(s) for 40 heading(s)
+[1/2] 20 heading(s) ^0… 4.3s  吉祥四座显明甚深义独树难释
+[2/2] 20 heading(s) ^3-7-0… 4.5s  九刹土之主
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CBd_-zh.md  (40 heading(s) translated this run)

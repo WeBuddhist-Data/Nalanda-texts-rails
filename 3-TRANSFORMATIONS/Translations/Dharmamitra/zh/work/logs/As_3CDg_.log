@@ -1,0 +1,42 @@
+
+===== 2026-12-22T16:39:47 blocks
+source     : 1-SOURCES/Commentaries/As_3CDg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 85 total, 0 already in ledger, 85 to do
+batching   : 20 calls for 85 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6  (6 blk, 1138 src, 2596 payload) … 8.1s  梵语云：Buddhānusmṛtivṛtti，华言：随念佛注释。顶礼妙吉祥童子！
+[2/20] ^I-7,^I-8  (2 blk, 281 src, 2651 payload) … 9.3s  其中，所谓“世尊”，显说了断除系缚；以摧伏且具足故，名为“薄伽梵”（世尊），当知此为词源释义。
+[3/20] ^1-1  (1 blk, 205 src, 2245 payload) … 3.6s  以“如来、应供、正等觉”等语显说了圆满的大师。彼圆满的大师复有二种，即宣说的相与证悟的相。
+[4/20] ^1-2  (1 blk, 169 src, 2372 payload) … 5.9s  宣说亦因无倒而作宣说，是以称作“薄伽梵如来”，意即如实无倒宣说诸法。
+[5/20] ^1-3  (1 blk, 85 src, 2306 payload) … 3.5s  证悟亦有二种，即断圆满与智圆满。
+[6/20] ^1-4,^1-5  (2 blk, 125 src, 2464 payload) … 9.6s  因具足断圆满，故称“薄伽梵”。
+[7/20] ^1-6,^1-7,^1-8,^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (9 blk, 1163 src, 3202 payload) … 6.1s  因断除一切不善法故，具足智圆满，是以称为“正等觉者”。
+[8/20] ^1-15,^1-16,^1-17,^1-18,^1-19  (5 blk, 850 src, 3182 payload) … 5.8s  其余支分即是“行”。
+[9/20] ^1-20,^1-21,^1-22  (3 blk, 1025 src, 3658 payload) … 9.3s  又于彼三者之中，“明”即以宿住随念智而作证、以死生智而作证，以及以无漏智而作证。彼之知见，亦即此中世尊于
+[10/20] ^1-23,^1-24,^1-25,^1-26,^1-27,^1-28  (6 blk, 1184 src, 4225 payload) … 5.9s  于此，依四种圆满者，谓威仪正知而住且行圆满，故眼等诸识于色等因相不取相执，守护诸根，如是安住于极清净戒与
+[11/20] ^1-29,^1-30,^1-31,^1-32  (4 blk, 534 src, 2787 payload) … 4.8s  又具足彼义者，即是超胜外道与声闻等之义。何以故？诸外道辈非由善通达而不退转故。
+[12/20] ^2-1  (1 blk, 224 src, 2261 payload) … 4.1s  宣说“世间解、无上调御丈夫”此二句，即是将“导师”配以业用，此复有二：谓观见彼等具缘与非具缘之世间后，调
+[13/20] ^2-2,^2-3,^2-4  (3 blk, 560 src, 2906 payload) … 4.4s  于此，以“世间解”所示者，即是观其具缘与否。
+[14/20] ^2-5,^2-6,^2-7,^2-8,^2-9,^2-10  (6 blk, 1160 src, 3641 payload) … 6.2s  以“调御士”所示者，即是调伏具缘者。谓观照具缘与否之世间后，加行于调伏所应调伏之士夫，并以调伏而行，故能
+[15/20] ^2-11,^2-12,^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19  (9 blk, 1141 src, 3637 payload) … 10.0s  复次，亦令具缘且决定种姓者，随其所应种姓而安置于声闻等菩提。
+[16/20] ^2-20,^2-21,^2-22,^2-23,^2-24,^2-25,^2-26,^2-27,^2-28,^2-29  (10 blk, 902 src, 3112 payload) … 5.4s  此成立之声名，即“佛、薄伽梵”此语，亦与“如来”及“天人师”等以声名所成立之佛陀九句一一紧密相连。
+[17/20] ^2-30,^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37,^2-38,^2-39  (10 blk, 857 src, 2897 payload) … 5.7s  以智慧即是通达故。
+[18/20] ^2-40,^2-41,^2-42,^2-43  (4 blk, 281 src, 2466 payload) … 7.8s  第二，以救护一切故，即是悲圆满。
+[19/20] ^a-1  (1 blk, 77 src, 1929 payload) … 3.0s  《念佛释》，阿阇梨无著（Thogs med）造毕。
+[20/20] ^a-2  (1 blk, 107 src, 1960 payload) … 3.1s  由印度堪布阿吉达室利跋陀罗（Ajitaśrībhadra）与西藏译师比丘释迦光（Śākya 'od）翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDg_-zh.md  (85/85 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDg_-zh.jsonl
+calls  20 planned for 85 blocks; 85 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^a-1: 2→1
+
+===== 2026-12-22T16:41:49 --headings
+source     : 1-SOURCES/Commentaries/As_3CDg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 4.5s  随念佛释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDg_-zh.md  (13 heading(s) translated this run)

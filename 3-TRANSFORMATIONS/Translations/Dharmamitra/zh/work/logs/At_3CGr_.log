@@ -1,0 +1,60 @@
+
+===== 2026-12-22T17:07:17 blocks
+source     : 1-SOURCES/Commentaries/At_3CGr_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 117 total, 0 already in ledger, 117 to do
+batching   : 36 calls for 117 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/36] ^I-1  (1 blk, 48 src, 1308 payload) … 7.5s  顶礼般若波罗蜜多！
+[2/36] ^II-1,^II-2,^II-3,^II-4,^II-5,^II-6  (6 blk, 704 src, 2400 payload) … 4.9s  善逝所宣说的第二转法轮之一切义理，若予以摄略，则有二种：即现观义与心要义。
+[3/36] ^1-1,^1-2  (2 blk, 166 src, 2415 payload) … 4.3s  对此，陈那（Dignāga）阿阇梨等人对经义亦有其他解释，即：生起经文之因，以及经文正文。
+[4/36] ^1-3,^1-4  (2 blk, 133 src, 2229 payload) … 3.4s  此二者的差别为：产生言说之缘，以及生起经文之因。
+[5/36] ^1-5,^1-6  (2 blk, 153 src, 2160 payload) … 4.6s  序分分二，即：共通序分与不共序分。
+[6/36] ^1-7  (1 blk, 26 src, 1880 payload) … 6.3s  共通序分分四，即：时与
+[7/36] ^1-8  (1 blk, 11 src, 1830 payload) … 7.6s  导师与
+[8/36] ^1-9  (1 blk, 7 src, 1768 payload) … 7.6s  处与
+[9/36] ^1-10  (1 blk, 10 src, 1657 payload) … 3.7s  眷属。
+[10/36] ^1-11  (1 blk, 41 src, 1666 payload) … 4.6s  殊胜序分有二：主与
+[11/36] ^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18,^1-19,^1-20,^1-21  (10 blk, 866 src, 2725 payload) … 7.3s  眷属入于定。
+[12/36] ^2-1  (1 blk, 148 src, 1944 payload) … 8.3s  此处，Dri ma med pa'i bshes gnyen破斥彼说，在显明自宗之时，首先予以驳斥；对此
+[13/36] ^2-2,^2-3,^2-4,^2-5,^2-6,^2-7  (6 blk, 645 src, 2782 payload) … 6.2s  其中所谓无能破力，是指不能成办彼所需；如今说彼，是为了成立自身为量士夫，以作为令随信行者趣入的分支。
+[14/36] ^2-8,^2-9,^2-10,^2-11,^2-12,^2-13  (6 blk, 1155 src, 3089 payload) … 9.4s  有人辩难说：即使那第二种过失能够成办其必要，亦不能成为见证。若认为成为见证须指明“有如是如是诸眷属”等眷
+[15/36] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 805 src, 3241 payload) … 6.4s  若问：以此二种序分为因而发起的正宗分经典为何？以问与答二者开示，即自“尔时”起至“当如是学”之间所示明。
+[16/36] ^3-8,^3-9,^3-10,^3-11,^3-12  (5 blk, 487 src, 2551 payload) … 6.5s  其中所问，即“尔时”等句。
+[17/36] ^3-13,^3-14,^3-15,^3-16,^3-17,^3-18,^3-19,^3-20  (8 blk, 1019 src, 3227 payload) … 6.8s  其答复若于五种道分别开示，则成十一处。
+[18/36] ^3-21,^3-22  (2 blk, 465 src, 2763 payload) … 9.5s  对此，首先经中依具种姓之补特伽罗而发殊胜菩提心，即是生起道之所依补特伽罗，故对此解说道：呼唤“舍利子（S
+[19/36] ^3-23,^3-24,^3-25  (3 blk, 675 src, 3220 payload) … 7.4s  对于依钝根而作之十答，当以圣《解深密经》所说之四种所缘来建构其义理框架，即：有分别影像之毗钵舍那所缘、无
+[20/36] ^3-26,^3-27,^3-28,^3-29,^3-30,^3-31,^3-32  (7 blk, 798 src, 3425 payload) … 8.4s  其中，有分别影像之毗钵舍那所缘，是由“应如是正观”一句所开示。
+[21/36] ^3-33,^3-34  (2 blk, 535 src, 2753 payload) … 8.6s  如是生起资粮道者，以无余心间断而生起暖等抉择分故，经中此语亦即说明了“无分别影像之奢摩他所缘”。
+[22/36] ^3-35,^3-36,^3-37,^3-38  (4 blk, 323 src, 2824 payload) … 5.1s  如是解说二种所缘已，今当开示第三“事边际所缘”。其中所谓“事”，指色等诸法。
+[23/36] ^3-39,^3-40  (2 blk, 225 src, 2276 payload) … 4.8s  其中，“照见五蕴皆自性空”一句，如上所述，通过宣说事物、边际以及缘于彼者此三事，开示了见道之所缘。
+[24/36] ^3-41,^3-42  (2 blk, 220 src, 2417 payload) … 4.0s  若问：以何种行相趣入彼所缘，方能成为如实照见之无倒观见？即“色即是空”等文。
+[25/36] ^3-43  (1 blk, 23 src, 1930 payload) … 4.9s  其中第一者已极明了。
+[26/36] ^3-44,^3-45,^3-46,^3-47,^3-48,^3-49,^3-50  (7 blk, 941 src, 3033 payload) … 15.6s  所谓定数，此处乃是宣说心要之义，而心要之义的主体亦即三解脱门。
+[27/36] ^3-51,^3-52,^3-53,^3-54  (4 blk, 448 src, 2433 payload) … 5.8s  定序者，即于一切经藏中，善逝皆先宣说空性解脱门，次说无相，最后宣说无愿。
+[28/36] ^3-55,^3-56,^3-57,^3-58  (4 blk, 640 src, 2848 payload) … 8.8s  现在，为了开示通过这八种行相对彼所缘作观察之果将生起如何的智慧显现，故说“ShA ri'i bu，是故彼
+[29/36] ^3-59  (1 blk, 121 src, 2176 payload) … 4.5s  如是生起见道后，因修道亦当生起，故开示此者即是“舍利子，是故”等文，此于注疏中已明了开演。
+[30/36] ^3-60,^3-61,^3-62,^3-63,^3-64,^3-65,^3-66  (7 blk, 839 src, 3180 payload) … 5.7s  其后本应生起无间道金刚喻定，但此处未先宣说彼者，而开示佛地之大断德，乃是若许断除修道之二障为大断德，则为
+[31/36] ^3-67  (1 blk, 235 src, 2275 payload) … 6.4s  如是开示断德之自性已，为开示二种证德之自性，故云“无上”等。于中分二，即尽所有智与如所有智；因是大士夫与
+[32/36] ^3-68  (1 blk, 256 src, 2395 payload) … 3.7s  其中，“无上”者，谓所缘之境、随顺修持之因，以及所证之果皆悉无上。以此三者宣说了尽所有智；具足此三者故，
+[33/36] ^3-69,^3-70  (2 blk, 376 src, 2942 payload) … 6.8s  以“现正等觉阿耨多罗三藐三菩提”宣说了如所有智，这在释论中已有明示。
+[34/36] ^3-71,^3-72  (2 blk, 419 src, 2998 payload) … 5.2s  今依利根之情形，总摄般若波罗蜜多之义而释为密咒义者，即“舍利子，是故……”等文。此中宣说了了知彼五道之义
+[35/36] ^a-1,^a-2,^a-3  (3 blk, 367 src, 2980 payload) … 6.8s  比丘勒巴喜绕（Legs pa'i shes rab）
+[36/36] ^a-4  (1 blk, 115 src, 2206 payload) … 5.5s  印度亲教师阿底峡（Dīpaṃkaraśrījñāna）与译师比丘措臣杰瓦（Tshul khrims rg
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGr_-zh.md  (117/117 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CGr_-zh.jsonl
+calls  36 planned for 117 blocks; 117 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^a-1: 4→3
+
+===== 2026-12-22T17:11:11 --headings
+source     : 1-SOURCES/Commentaries/At_3CGr_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 41 total, 0 already in ledger, 41 to do
+batching   : 3 call(s) for 41 heading(s)
+[1/3] 20 heading(s) ^0… 4.3s  般若波罗蜜多心经释
+[2/3] 20 heading(s) ^3-2-0… 4.3s  答
+[3/3] 1 heading(s) ^a-2-0… 5.2s  译跋
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CGr_-zh.md  (41 heading(s) translated this run)

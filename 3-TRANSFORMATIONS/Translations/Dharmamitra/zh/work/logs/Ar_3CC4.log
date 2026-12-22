@@ -1,0 +1,38 @@
+
+===== 2026-12-22T09:09:26 blocks
+source     : 1-SOURCES/Commentaries/Ar_3CC4.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 37 total, 0 already in ledger, 37 to do
+batching   : 15 calls for 37 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1  (1 blk, 120 src, 1374 payload) … 3.7s  梵语云：Hastābhavavṛtti；藏语云：手量释（Lag pa'i tshad kyi 'grel
+[2/15] ^1-1  (1 blk, 222 src, 1848 payload) … 5.1s  为令那些于唯名言之三界遍计分别作真实义、未证悟真实性义之有情，由善加分别诸法事相本性之门，真实成立无颠倒
+[3/15] ^2-1,^2-2,^2-3  (3 blk, 435 src, 2607 payload) … 5.5s  于绳执为蛇，
+[4/15] ^2-4,^2-5,^2-6,^2-7  (4 blk, 458 src, 2766 payload) … 5.7s  见彼支分时，
+[5/15] ^2-8,^2-9,^2-10  (3 blk, 526 src, 2796 payload) … 5.0s  于一切所分别事，
+[6/15] ^2-11,^2-12,^2-13,^2-14,^2-15  (5 blk, 961 src, 3397 payload) … 8.6s  无分不可观察故，
+[7/15] ^2-16,^2-17  (2 blk, 187 src, 2773 payload) … 5.0s  是故智者观，唯是诸错乱，
+[8/15] ^2-18,^2-19  (2 blk, 325 src, 2492 payload) … 7.2s  若作此念：瓶等外在事相，因不见自性故非有，乃是遍计所执，固然属实；
+[9/15] ^2-20,^2-21,^2-22,^2-23,^2-24  (5 blk, 599 src, 2934 payload) … 6.3s  若错乱者彼亦非真实故，
+[10/15] ^2-25,^2-26,^2-27  (3 blk, 621 src, 2986 payload) … 5.2s  若以微细慧，
+[11/15] ^2-28,^2-29  (2 blk, 131 src, 2675 payload) … 7.0s  通达世间事，
+[12/15] ^2-30,^2-31,^2-32  (3 blk, 178 src, 2724 payload) … 5.2s  犹如世人于瓶等事物，分别其为实有体性，而安立名言谓“此是瓶”、
+[13/15] ^2-33  (1 blk, 253 src, 2062 payload) … 3.4s  此后，欲断除贪等烦恼者，当于诸事中遍求如前所说之胜义相。若如是于诸事遍求，彼之贪等烦恼垢染后便不复生起。
+[14/15] ^a-1  (1 blk, 77 src, 2076 payload) … 6.1s  导师Phags pa'i lha（'phags pa'i lha）所作《掌量论释》圆满。
+[15/15] ^a-2  (1 blk, 152 src, 2254 payload) … 8.0s  印度堪布Dānaśīla与译师比丘Paljor Nyingpo（Dpal 'byor snying po
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC4-zh.md  (37/37 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ar_3CC4-zh.jsonl
+calls  15 planned for 37 blocks; 37 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-9: 1→2
+
+===== 2026-12-22T09:10:53 --headings
+source     : 1-SOURCES/Commentaries/Ar_3CC4.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 21 total, 0 already in ledger, 21 to do
+batching   : 2 call(s) for 21 heading(s)
+[1/2] 20 heading(s) ^0… 7.1s  掌量论释
+[2/2] 1 heading(s) ^a-2-0… 2.7s  译跋
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ar_3CC4-zh.md  (21 heading(s) translated this run)

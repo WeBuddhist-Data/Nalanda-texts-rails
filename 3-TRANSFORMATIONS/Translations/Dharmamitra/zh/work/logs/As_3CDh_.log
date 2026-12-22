@@ -1,0 +1,24 @@
+
+===== 2026-12-22T09:08:35 blocks
+source     : 1-SOURCES/Commentaries/As_3CDh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 3 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/3] ^I-1,^I-2,^I-3,^I-4,^I-5,^I-6,^I-7,^I-8,^I-9  (9 blk, 1140 src, 2593 payload) … 6.8s  梵语云：Dharmānusmṛtivṛtti；华言：随念法论释。礼敬文殊师利童子！
+[2/3] ^I-10,^I-11,^I-12,^I-13  (4 blk, 581 src, 2713 payload) … 5.9s  不共之“请看于此”是就真实事而言，即谓：“对此具法者请看于此，并于此当下照见真如。”
+[3/3] ^a-1  (1 blk, 69 src, 2211 payload) … 8.0s  无著阿阇梨所造《随念法释》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDh_-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDh_-zh.jsonl
+calls  3 planned for 14 blocks; 14 blocks translated
+
+===== 2026-12-22T09:08:56 --headings
+source     : 1-SOURCES/Commentaries/As_3CDh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 4 total, 0 already in ledger, 4 to do
+batching   : 1 call(s) for 4 heading(s)
+[1/1] 4 heading(s) ^0… 5.1s  随念法释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDh_-zh.md  (4 heading(s) translated this run)

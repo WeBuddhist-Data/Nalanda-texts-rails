@@ -1,0 +1,30 @@
+
+===== 2026-12-22T16:41:54 blocks
+source     : 1-SOURCES/Commentaries/As_3CDi_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 64 total, 0 already in ledger, 64 to do
+batching   : 9 calls for 64 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2,^I-3  (3 blk, 1071 src, 2527 payload) … 5.3s  梵语云：Saṅghānusmṛtivyākhyā；藏语云：《僧伽随念解说》。顶礼文殊师利童子！
+[2/9] ^I-4,^I-5,^I-6,^I-7,^I-8,^I-9,^I-10,^I-11,^I-12,^I-13  (10 blk, 1098 src, 4151 payload) … 6.9s  “应受供养、应受极供养、应受合掌、无上福田、世间应供处”，此即《僧伽随念经》。
+[3/9] ^I-14,^I-15,^I-16,^I-17,^I-18,^I-19,^I-20,^I-21,^I-22,^I-23  (10 blk, 748 src, 2747 payload) … 4.8s  此言“理”者，即是涅槃之法之义。
+[4/9] ^I-24,^I-25,^I-26,^I-27,^I-28,^I-29,^I-30,^I-31,^I-32,^I-33  (10 blk, 1165 src, 3181 payload) … 6.4s  依相而为沙门开示；
+[5/9] ^I-34,^I-35,^I-36,^I-37,^I-38,^I-39,^I-40,^I-41,^I-42,^I-43  (10 blk, 1157 src, 3315 payload) … 7.6s  于前述四双之中，预流果与向预流为第一双。
+[6/9] ^I-44,^I-45,^I-46,^I-47,^I-48,^I-49,^I-50,^I-51,^I-52,^I-53  (10 blk, 1186 src, 3636 payload) … 7.3s  所言“多闻圆满”者，谓若受持与断除随眠相顺之多闻，即是多闻圆满。
+[7/9] ^I-54,^I-55,^I-56,^I-57,^I-58,^I-59,^I-60,^I-61,^I-62  (9 blk, 783 src, 2853 payload) … 5.0s  所谓“应合掌”者，谓以具大福德且应受供养故，堪合掌顶礼。
+[8/9] ^a-1  (1 blk, 74 src, 1931 payload) … 5.7s  无著（Thogs med）阿阇梨所造《随念僧伽释》终。
+[9/9] ^a-2  (1 blk, 112 src, 1920 payload) … 3.9s  印度堪布比丘阿吉达师利跋陀罗（Ajitaśrībhadra）与西藏译师比丘释迦光（Śākya'od）翻译
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDi_-zh.md  (64/64 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/As_3CDi_-zh.jsonl
+calls  9 planned for 64 blocks; 64 blocks translated
+
+===== 2026-12-22T16:42:47 --headings
+source     : 1-SOURCES/Commentaries/As_3CDi_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 5 total, 0 already in ledger, 5 to do
+batching   : 1 call(s) for 5 heading(s)
+[1/1] 5 heading(s) ^0… 3.4s  随念僧伽释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDi_-zh.md  (5 heading(s) translated this run)

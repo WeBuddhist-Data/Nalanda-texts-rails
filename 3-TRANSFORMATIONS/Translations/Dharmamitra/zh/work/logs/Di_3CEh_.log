@@ -1,0 +1,26 @@
+
+===== 2026-12-22T09:08:35 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEh_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 5 total, 0 already in ledger, 5 to do
+batching   : 4 calls for 5 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/4] ^1-1  (1 blk, 1006 src, 2260 payload) … 7.2s  三界之师恒常利益诸众生，
+[2/4] ^a-1  (1 blk, 251 src, 2910 payload) … 4.7s  如是赞叹具十力者底沙佛，
+[3/4] ^b-1  (1 blk, 54 src, 3087 payload) … 9.1s  此乃陈那（Dignāga）论师所造。
+[4/4] ^b-2,^b-3  (2 blk, 88 src, 3458 payload) … 4.9s  夏鲁译师（Zha lu lo tsA ba）由梵文原本译为藏文。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEh_-zh.md  (5/5 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEh_-zh.jsonl
+calls  4 planned for 5 blocks; 5 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→16, ^a-1: 1→4
+
+===== 2026-12-22T09:09:01 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEh_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 6 total, 0 already in ledger, 6 to do
+batching   : 1 call(s) for 6 heading(s)
+[1/1] 6 heading(s) ^0… 7.4s  一怙主义释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEh_-zh.md  (6 heading(s) translated this run)

@@ -1,0 +1,37 @@
+
+===== 2026-12-22T17:05:34 blocks
+source     : 1-SOURCES/Commentaries/At_3CFk_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 55 total, 0 already in ledger, 55 to do
+batching   : 15 calls for 55 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/15] ^I-1,^I-2,^I-3  (3 blk, 500 src, 1948 payload) … 8.6s  梵语云：Caryāgītivṛtti；藏语云：行歌释。顶礼文殊童子！
+[2/15] ^1-1  (1 blk, 86 src, 2280 payload) … 4.5s  此处以慧眼所观照的对境有二，即无自性与有自性。
+[3/15] ^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8  (7 blk, 1127 src, 3473 payload) … 9.2s  所谓“无”，即非实有而显现为彼，犹如患翳翳者的识觉。
+[4/15] ^1-9,^1-10,^1-11,^1-12,^1-13,^1-14  (6 blk, 453 src, 2913 payload) … 4.7s  同理，对于如影像般显现之我与三界，为何迷乱而执为自与他？故云“切莫迷乱”。
+[5/15] ^1-15  (1 blk, 211 src, 2085 payload) … 7.7s  今就见于有之自性而言，所谓“令修习坛城轮坚固”，对此有五者，即：缘起具力、是彼、知彼、修彼以及生起加持。
+[6/15] ^1-16  (1 blk, 264 src, 2383 payload) … 6.8s  如是遣除无有之境后，当心与气二者以无漏功德而殊胜时，即显现为能依与所依之本尊轮坛城；由于近取因之心、俱生
+[7/15] ^1-17  (1 blk, 94 src, 2441 payload) … 4.0s  彼亦以自性为一切无漏功德之自性，若不知此，则不具足故。
+[8/15] ^1-18  (1 blk, 139 src, 2452 payload) … 6.5s  彼亦须依于作为能令了知之正善知识，通过三喻及十二种方式来表征并了知其为自身加持之自性；
+[9/15] ^1-19  (1 blk, 40 src, 2272 payload) … 4.2s  彼亦依五根为主而修习；
+[10/15] ^1-20,^1-21,^1-22,^1-23,^1-24,^1-25,^1-26,^1-27  (8 blk, 825 src, 2960 payload) … 5.4s  由此加持，生起诸法如幻显现之定解。
+[11/15] ^1-28  (1 blk, 431 src, 2380 payload) … 4.9s  若问其因为何？即于世间八法平等无二，并安住于最胜三摩地。此中分二：共同之资粮具足戒律、不贪着受用、具足忍
+[12/15] ^1-29,^1-30,^1-31,^1-32,^1-33,^1-34,^1-35  (7 blk, 1044 src, 3517 payload) … 6.5s  不共之资粮为善得四灌顶、菩提心坚固，以及恭敬上师。
+[13/15] ^1-36,^1-37,^1-38,^1-39,^1-40,^1-41,^1-42,^1-43  (8 blk, 1116 src, 3620 payload) … 8.7s  今为开示在以光明三摩地净治业、烦恼与生之前，即便于极微细之业果亦当防护，故云“见罪异熟如贼怖”等，易于了
+[14/15] ^1-44,^1-45,^1-46,^1-47,^1-48,^1-49,^1-50,^1-51  (8 blk, 958 src, 3241 payload) … 7.1s  汝心当善了悟已，
+[15/15] ^a-1  (1 blk, 35 src, 2093 payload) … 7.1s  《行道歌释》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFk_-zh.md  (55/55 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/At_3CFk_-zh.jsonl
+calls  15 planned for 55 blocks; 55 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-4: 1→4
+
+===== 2026-12-22T17:07:10 --headings
+source     : 1-SOURCES/Commentaries/At_3CFk_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 15 total, 0 already in ledger, 15 to do
+batching   : 1 call(s) for 15 heading(s)
+[1/1] 15 heading(s) ^0… 6.4s  行道歌释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/At_3CFk_-zh.md  (15 heading(s) translated this run)
