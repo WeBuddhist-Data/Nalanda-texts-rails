@@ -1,0 +1,901 @@
+
+===== 2026-12-21T11:33:04 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3616 total, 0 already in ledger, 3616 to do
+batching   : 726 calls for 3616 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/726] ^I-1  (1 blk, 137 src, 1078 payload) … 2.1s  In the language of India: *Sūtrālaṃkāra-vyākhyā*
+[2/726] ^1-1,^1-2,^1-3,^1-4  (4 blk, 1118 src, 2736 payload) … 11.4s  Through stainless speech and words, this treatise th
+[3/726] ^1-5,^1-6,^1-7,^1-8  (4 blk, 321 src, 3677 payload) … 4.5s  The particle *la* here signifies purpose; it is a te
+[4/726] ^1-9,^1-10,^1-11,^1-12  (4 blk, 690 src, 2675 payload) … 7.1s  Now, the second verse demonstrates that very nature 
+[5/726] ^1-13  (1 blk, 710 src, 3425 payload) … 6.5s  If that Dharma is naturally endowed with qualities, 
+[6/726] ^1-14,^1-15,^1-16,^1-17,^1-18  (5 blk, 461 src, 3851 payload) … 8.8s  Following that, three verses demonstrate three kinds
+[7/726] ^1-19  (1 blk, 125 src, 1963 payload) … 3.6s  Regarding the three types of benefits:
+[8/726] ^1-20  (1 blk, 132 src, 2180 payload) … 4.0s  By way of the analogy of a king, it is the very caus
+[9/726] ^1-21,^1-22  (2 blk, 180 src, 2458 payload) … 2.1s  By way of the analogy of a priceless jewel of noble 
+[10/726] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1099 src, 3302 payload) … 12.7s  Some have entered into error, thinking: "If this Mah
+[11/726] ^2-5,^2-6,^2-7,^2-8,^2-9  (5 blk, 742 src, 4503 payload) … 9.1s  "If it exists or does not exist, then [it is] existe
+[12/726] ^2-10,^2-11,^2-12  (3 blk, 640 src, 2950 payload) … 5.4s  Regarding the thought of some who say, “The Blessed 
+[13/726] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18  (6 blk, 1132 src, 4171 payload) … 15.3s  Regarding the statement, "Because if some exist or d
+[14/726] ^2-19  (1 blk, 184 src, 2643 payload) … 3.1s  If it is argued that the manner in which a bodhisatt
+[15/726] ^2-20,^2-21,^2-22,^2-23,^2-24  (5 blk, 715 src, 2993 payload) … 10.1s  Since the Śrāvaka vehicle and the Mahāyāna are stric
+[16/726] ^2-25,^2-26,^2-27,^2-28,^2-29,^2-30  (6 blk, 841 src, 3486 payload) … 13.2s  Some hold that the definition of the Buddha’s word (
+[17/726] ^2-31,^2-32,^2-33,^2-34,^2-35,^2-36,^2-37  (7 blk, 689 src, 2959 payload) … 9.2s  Since it has been stated that [the Mahāyāna] is not 
+[18/726] ^2-38,^2-39,^2-40,^2-41,^2-42  (5 blk, 713 src, 2917 payload) … 13.3s  It has been stated: “Because it is not the [proper] 
+[19/726] ^2-43,^2-44,^2-45,^2-46,^2-47,^2-48  (6 blk, 900 src, 3295 payload) … 12.9s  Because some are terrified by this, there is a verse
+[20/726] ^2-49,^2-50,^2-51,^2-52,^2-53,^2-54,^2-55,^2-56  (8 blk, 1124 src, 3564 payload) … 17.5s  Having explained the causes of fear, the causes of f
+[21/726] ^2-57,^2-58  (2 blk, 246 src, 2494 payload) … 4.5s  Regarding the statement, “The intention of the Bless
+[22/726] ^2-59,^2-60,^2-61  (3 blk, 752 src, 3065 payload) … 13.2s  A verse concerning the fact that this is the domain 
+[23/726] ^2-62,^2-63,^2-64,^2-65,^2-66,^2-67  (6 blk, 699 src, 3992 payload) … 12.1s  A verse on the fact that [this] is not a ground for 
+[24/726] ^2-68,^2-69,^2-70  (3 blk, 502 src, 2909 payload) … 7.0s  A verse establishing [this point] through the very a
+[25/726] ^2-71,^2-72,^2-73  (3 blk, 576 src, 3281 payload) … 10.4s  Verses on the Impropriety of Rejecting Sūtras Not Ye
+[26/726] ^2-74,^2-75,^2-76,^2-77,^2-78,^2-79  (6 blk, 651 src, 3451 payload) … 10.7s  Whatever one has heard, that too should be reflected
+[27/726] ^2-80,^2-81,^2-82,^2-83,^2-84  (5 blk, 514 src, 2706 payload) … 24.5s  Since it is not appropriate to feel anger even when 
+[28/726] ^3-1,^3-2,^3-3,^3-4,^3-5,^3-6,^3-7  (7 blk, 1059 src, 3126 payload) … 16.5s  A Verse Summarizing the Distinctions of Going for Re
+[29/726] ^3-8,^3-9  (2 blk, 230 src, 2810 payload) … 4.5s  The verse concerning the meaning of "pervasiveness" 
+[30/726] ^3-10  (1 blk, 122 src, 2304 payload) … 5.1s  This demonstrates the four aspects of the meaning of
+[31/726] ^3-11  (1 blk, 69 src, 2221 payload) … 3.3s  The meaning of the "universal vehicle" (sarvagāminī-
+[32/726] ^3-12  (1 blk, 83 src, 2279 payload) … 3.9s  The meaning of all-pervading primordial wisdom (*jñā
+[33/726] ^3-13  (1 blk, 176 src, 2183 payload) … 3.9s  The meaning of the omnipresence of *nirvāṇa* is that
+[34/726] ^3-14  (1 blk, 32 src, 2107 payload) … 1.9s  A verse for the purpose of making a formal commitmen
+[35/726] ^3-15  (1 blk, 177 src, 2157 payload) … 3.0s  Those who, with great joy, seek supreme enlightenmen
+[36/726] ^3-16  (1 blk, 234 src, 2427 payload) … 5.5s  Here, the specific nature of the commitment itself i
+[37/726] ^3-17  (1 blk, 61 src, 2431 payload) … 2.0s  The distinction of practice is as follows: practicin
+[38/726] ^3-18  (1 blk, 99 src, 2528 payload) … 2.3s  The distinction of attainment is as follows: having 
+[39/726] ^3-19,^3-20,^3-21,^3-22,^3-23,^3-24  (6 blk, 640 src, 3062 payload) … 8.8s  Furthermore, the specific excellence of that very co
+[40/726] ^3-25,^3-26  (2 blk, 213 src, 2219 payload) … 3.7s  That very same noble birth is distinguished by the e
+[41/726] ^3-27,^3-28  (2 blk, 270 src, 2317 payload) … 3.7s  The Buddha has attained infinite, peaceful great bli
+[42/726] ^3-29  (1 blk, 83 src, 2244 payload) … 5.5s  As for the distinction of power: it is because one h
+[43/726] ^3-30  (1 blk, 77 src, 2250 payload) … 1.7s  The distinction of bliss is due to having attained t
+[44/726] ^3-31,^3-32  (2 blk, 306 src, 2376 payload) … 2.6s  The distinction of primordial wisdom (*jñāna*) is du
+[45/726] ^3-33,^3-34,^3-35,^3-36  (4 blk, 775 src, 3099 payload) … 10.6s  Furthermore, that very same "well-born" [status] is 
+[46/726] ^3-37,^3-38  (2 blk, 839 src, 3837 payload) … 11.2s  Furthermore, that very distinction of the commitment
+[47/726] ^3-39,^3-40,^3-41,^3-42,^3-43,^3-44,^3-45,^3-46,^3-47,^3-48  (10 blk, 1176 src, 4626 payload) … 19.3s  A Verse on the Meaning of Realization:
+[48/726] ^3-49,^3-50,^3-51,^3-52  (4 blk, 806 src, 2993 payload) … 9.0s  A verse on the meaning of outshining:
+[49/726] ^3-53  (1 blk, 457 src, 2644 payload) … 10.3s  Verses on the Expression of Taking Refuge:
+[50/726] ^3-54  (1 blk, 51 src, 2885 payload) … 4.5s  Furthermore, the statement "it should be understood 
+[51/726] ^3-55  (1 blk, 55 src, 2934 payload) … 2.5s  From among those, that which is called "omniscience"
+[52/726] ^3-56  (1 blk, 77 src, 2763 payload) … 3.7s  To bring benefit and happiness to sentient beings an
+[53/726] ^3-57  (1 blk, 79 src, 1835 payload) … 2.3s  To possess the qualities upon which all vehicles rel
+[54/726] ^3-58  (1 blk, 99 src, 1907 payload) … 5.6s  The definition of the classification is the differen
+[55/726] ^3-59,^3-60  (2 blk, 209 src, 2416 payload) … 3.1s  Verses on the Distinctive Qualities of Taking Refuge
+[56/726] ^3-61,^3-62,^3-63  (3 blk, 358 src, 2674 payload) … 4.7s  Here, the great significance of going for refuge is 
+[57/726] ^3-64,^3-65,^3-66  (3 blk, 224 src, 2528 payload) … 3.5s  Furthermore, the accomplishment of the welfare of ot
+[58/726] ^4-1,^4-2,^4-3  (3 blk, 357 src, 2391 payload) … 11.2s  A Verse Summarizing the Detailed Classification of t
+[59/726] ^4-4,^4-5,^4-6,^4-7,^4-8,^4-9,^4-10,^4-11,^4-12  (9 blk, 865 src, 3185 payload) … 7.5s  A verse on the analysis of the actual existence [of 
+[60/726] ^4-13,^4-14,^4-15,^4-16,^4-17,^4-18,^4-19  (7 blk, 618 src, 2842 payload) … 13.3s  The Verse on the Analysis of Supremacy:
+[61/726] ^4-20,^4-21,^4-22,^4-23,^4-24,^4-25  (6 blk, 484 src, 2436 payload) … 6.7s  A verse on the differentiation of characteristics:
+[62/726] ^4-26,^4-27,^4-28  (3 blk, 409 src, 2260 payload) … 5.2s  Verses on the Classification of the Signs:
+[63/726] ^4-29,^4-30,^4-31  (3 blk, 290 src, 2658 payload) … 3.1s  Verses on the Detailed Classification:
+[64/726] ^4-32,^4-33,^4-34  (3 blk, 378 src, 2460 payload) … 8.2s  Verses on the Classification of Faults
+[65/726] ^4-35,^4-36,^4-37  (3 blk, 403 src, 2723 payload) … 3.4s  Verses on the Classification of Benefits:
+[66/726] ^4-38,^4-39,^4-40,^4-41  (4 blk, 528 src, 3007 payload) … 4.2s  A verse on the resemblance to a great gold mine:
+[67/726] ^4-42,^4-43,^4-44,^4-45  (4 blk, 697 src, 3256 payload) … 7.7s  A verse on the resemblance to a great vein of precio
+[68/726] ^4-46,^4-47,^4-48,^4-49  (4 blk, 373 src, 3379 payload) … 4.4s  Verses on the Classification of Those Who Abide in t
+[69/726] ^4-50  (1 blk, 221 src, 2413 payload) … 2.0s  At that time, there are also four types of those who
+[70/726] ^4-51  (1 blk, 110 src, 2450 payload) … 2.7s  Those whose nature is such that they will never ulti
+[71/726] ^4-52,^4-53,^4-54,^4-55  (4 blk, 780 src, 3367 payload) … 5.7s  Verses on the distinction between the natural and de
+[72/726] ^4-56,^4-57,^4-58,^4-59  (4 blk, 403 src, 2717 payload) … 4.6s  A verse distinguishing the spiritual lineage (*gotra
+[73/726] ^5-1,^5-2,^5-3,^5-4,^5-5,^5-6,^5-7,^5-8,^5-9,^5-10  (10 blk, 820 src, 3116 payload) … 6.4s  A verse on the definition of the generation of the m
+[74/726] ^5-11,^5-12  (2 blk, 162 src, 2226 payload) … 1.9s  Verses on the Classification of the Generation of th
+[75/726] ^5-13  (1 blk, 103 src, 2025 payload) … 2.4s  The generation of the mind of enlightenment by bodhi
+[76/726] ^5-14  (1 blk, 42 src, 2002 payload) … 2.0s  On the [first] seven grounds, the extraordinary reso
+[77/726] ^5-15  (1 blk, 42 src, 2004 payload) … 2.0s  On the eighth bhūmi and so forth, it is the fully ma
+[78/726] ^5-16  (1 blk, 38 src, 1814 payload) … 1.2s  On the level of a Buddha, there are no obscurations.
+[79/726] ^5-17,^5-18,^5-19,^5-20,^5-21  (5 blk, 533 src, 2339 payload) … 9.4s  There are four verses for the definitive determinati
+[80/726] ^5-22  (1 blk, 297 src, 2456 payload) … 6.2s  Regarding that, the definitive analysis is as follow
+[81/726] ^5-23  (1 blk, 34 src, 2763 payload) … 1.5s  It is to constantly intend the welfare of sentient b
+[82/726] ^5-24  (1 blk, 31 src, 2549 payload) … 2.1s  It is to have devotion for the teachings of the Mahā
+[83/726] ^5-25  (1 blk, 83 src, 2402 payload) … 1.3s  It takes as its object the seeking of that primordia
+[84/726] ^5-26  (1 blk, 35 src, 1720 payload) … 2.0s  The movement [of the mind] is the aspiration for eve
+[85/726] ^5-27  (1 blk, 52 src, 1750 payload) … 1.4s  The vow of the bodhisattva’s ethical discipline is t
+[86/726] ^5-28  (1 blk, 113 src, 1841 payload) … 3.2s  The obstruction of the path is a fault; and what is 
+[87/726] ^5-29  (1 blk, 70 src, 1862 payload) … 1.4s  The benefit is the increase of the roots of virtue, 
+[88/726] ^5-30  (1 blk, 54 src, 1918 payload) … 1.8s  Constant familiarization with the perfections is def
+[89/726] ^5-31  (1 blk, 103 src, 1973 payload) … 1.9s  The *bhūmi* is the ultimate; by applying oneself to 
+[90/726] ^5-32,^5-33,^5-34,^5-35,^5-36,^5-37,^5-38,^5-39,^5-40,^5-41  (10 blk, 867 src, 2873 payload) … 5.5s  Verses on the generation of the mind through formal 
+[91/726] ^5-42,^5-43,^5-44,^5-45,^5-46,^5-47,^5-48,^5-49  (8 blk, 881 src, 2888 payload) … 11.5s  There are seven verses concerning the generation of 
+[92/726] ^5-50  (1 blk, 116 src, 2338 payload) … 1.4s  By the first verse, the generation of the mind of aw
+[93/726] ^5-51,^5-52,^5-53,^5-54  (4 blk, 474 src, 2857 payload) … 6.1s  Furthermore, since that generation of the ultimate m
+[94/726] ^5-55  (1 blk, 166 src, 2116 payload) … 2.8s  That very generation of the ultimate mind of enlight
+[95/726] ^5-56  (1 blk, 67 src, 2269 payload) … 2.7s  In that regard, birth should be understood through t
+[96/726] ^5-57  (1 blk, 62 src, 2196 payload) … 1.1s  It is "vast" because it brings to full accomplishmen
+[97/726] ^5-58  (1 blk, 50 src, 2082 payload) … 6.5s  Enthusiasm is so called because one does not become 
+[98/726] ^5-59,^5-60  (2 blk, 83 src, 2038 payload) … 1.9s  Purity of intention:
+[99/726] ^5-61  (1 blk, 39 src, 1663 payload) … 1.2s  Skillfulness regarding the remainder refers to skill
+[100/726] ^5-62  (1 blk, 227 src, 1817 payload) … 4.8s  Definite emergence is [attained] by means of mental 
+[101/726] ^5-63,^5-64,^5-65,^5-66,^5-67,^5-68,^5-69,^5-70,^5-71,^5-72  (10 blk, 1133 src, 3444 payload) … 7.6s  There are six verses regarding the greatness of the 
+[102/726] ^5-73,^5-74,^5-75,^5-76,^5-77,^5-78,^5-79,^5-80,^5-81  (9 blk, 1123 src, 3389 payload) … 10.5s  That which is endowed with the superior intention (*
+[103/726] ^5-82,^5-83,^5-84,^5-85,^5-86,^5-87,^5-88,^5-89,^5-90,^5-91  (10 blk, 1150 src, 3804 payload) … 11.5s  The four means of attraction (*saṃgrahavastu*) are l
+[104/726] ^5-92,^5-93,^5-94,^5-95  (4 blk, 374 src, 2663 payload) … 4.2s  Possessing skillful means is like a cloud. Just as a
+[105/726] ^5-96,^5-97,^5-98  (3 blk, 565 src, 2485 payload) … 5.8s  Verses disparaging the failure to generate the mind 
+[106/726] ^5-99,^5-100,^5-101,^5-102,^5-103  (5 blk, 755 src, 3588 payload) … 7.7s  Because there is no fear of the miserable realms or 
+[107/726] ^5-104,^5-105,^5-106  (3 blk, 390 src, 3042 payload) … 7.7s  A Verse on Attaining the Vow of Non-Engagement
+[108/726] ^5-107,^5-108,^5-109  (3 blk, 899 src, 3250 payload) … 8.0s  There are two verses concerning the non-reversal of 
+[109/726] ^5-110,^5-111,^5-112  (3 blk, 464 src, 4043 payload) … 4.9s  A Verse to Refute Fear of Suffering
+[110/726] ^5-113,^5-114,^5-115  (3 blk, 398 src, 2925 payload) … 6.2s  A Verse Prohibiting the Abandonment of Sentient Bein
+[111/726] ^5-116,^5-117,^5-118,^5-119  (4 blk, 503 src, 2947 payload) … 4.0s  Verses on the Censure of Laziness
+[112/726] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6,^6-7,^6-8  (8 blk, 631 src, 3275 payload) … 5.1s  Verses on the Characteristics of Practice
+[113/726] ^6-9,^6-10,^6-11  (3 blk, 588 src, 2608 payload) … 9.5s  A Verse on the Lack of Distinction Between One’s Own
+[114/726] ^6-12,^6-13,^6-14  (3 blk, 374 src, 3339 payload) … 6.2s  Verses on the Excellence of the Welfare of Others
+[115/726] ^6-15,^6-16,^6-17,^6-18,^6-19  (5 blk, 1145 src, 3427 payload) … 11.3s  There are two verses that analyze the accomplishment
+[116/726] ^6-20,^6-21,^6-22,^6-23,^6-24,^6-25,^6-26  (7 blk, 1053 src, 4755 payload) … 8.7s  Verses on the Perfection of Accomplishing the Welfar
+[117/726] ^6-27,^6-28,^6-29,^6-30,^6-31,^6-32,^6-33,^6-34  (8 blk, 964 src, 3160 payload) … 7.0s  There are two verses concerning the excellence of pr
+[118/726] ^6-35,^6-36,^6-37  (3 blk, 499 src, 2711 payload) … 4.6s  Verses on the Complete Dedication of the Sphere of A
+[119/726] ^6-38,^6-39,^6-40  (3 blk, 478 src, 3173 payload) … 7.4s  Verses on Refuting Impatience Toward Sentient Beings
+[120/726] ^6-41,^6-42,^6-43,^6-44,^6-45,^6-46,^6-47  (7 blk, 827 src, 3302 payload) … 8.9s  Verses on the Greatness of Practice
+[121/726] ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10  (10 blk, 827 src, 2790 payload) … 6.8s  ! marker split failed; retrying 10 blocks singly
+    ^7-1 … 2.2s  A verse on the definition of the ultimate truth:
+    ^7-2 … 1.7s  Neither existent nor non-existent, neither thus nor 
+    ^7-3 … 2.3s  The meaning of non-duality is the ultimate truth; fu
+    ^7-4 … 1.9s  It does not exist by way of the characteristics of t
+    ^7-5 … 3.0s  It is not non-existent by way of the thoroughly esta
+    ^7-6 … 2.8s  Because the imputed (parikalpita) and the dependent 
+    ^7-7 … 1.9s  Because there is no identity or otherness between th
+    ^7-8 … 1.2s  Because the dharmadhātu is unconditioned, it neither
+    ^7-9 … 2.3s  Because the thoroughly afflicted and the completely 
+    ^7-10 … 2.0s  Because it is not inherently afflicted, it does not 
+[122/726] ^7-11  (1 blk, 148 src, 1979 payload) … 2.4s  Because it is free from adventitious afflictions, it
+[123/726] ^7-12,^7-13,^7-14,^7-15,^7-16,^7-17,^7-18  (7 blk, 691 src, 2917 payload) … 9.9s  Verses Refuting the Distortion of the View of Self:
+[124/726] ^7-19,^7-20,^7-21,^7-22,^7-23,^7-24  (6 blk, 835 src, 3128 payload) … 7.7s  There are two verses disparaging misconceptions:
+[125/726] ^7-25  (1 blk, 448 src, 2348 payload) … 5.7s  Furthermore, when the world directly perceives the d
+[126/726] ^7-26,^7-27,^7-28,^7-29  (4 blk, 386 src, 3181 payload) … 9.2s  Verses on the Suitability of Peace in the Absence of
+[127/726] ^7-30,^7-31,^7-32,^7-33,^7-34,^7-35,^7-36  (7 blk, 1163 src, 3470 payload) … 10.5s  Having deprecated the erroneous, there are four vers
+[128/726] ^7-37,^7-38,^7-39,^7-40,^7-41  (5 blk, 935 src, 4010 payload) … 11.0s  Beyond that, one directly realizes the *dharmadhātu*
+[129/726] ^7-42,^7-43,^7-44,^7-45  (4 blk, 616 src, 3490 payload) … 6.7s  Verses on the Greatness of Ultimate Gnosis (*paramār
+[130/726] ^8-1  (1 blk, 43 src, 2659 payload) … 4.9s  A verse analyzing the characteristics of power:
+[131/726] ^8-2,^8-3,^8-4,^8-5,^8-6,^8-7,^8-8,^8-9  (8 blk, 915 src, 3391 payload) … 7.4s  Birth, speech, and mind, and the production of the v
+[132/726] ^8-10,^8-11,^8-12  (3 blk, 276 src, 2756 payload) … 4.4s  A verse concerning the meaning of the cause:
+[133/726] ^8-13,^8-14,^8-15  (3 blk, 394 src, 2567 payload) … 6.6s  A verse concerning the meaning of the result:
+[134/726] ^8-16,^8-17,^8-18  (3 blk, 585 src, 3019 payload) … 6.9s  There are four verses concerning the meaning of the 
+[135/726] ^8-19,^8-20,^8-21  (3 blk, 372 src, 3253 payload) … 3.2s  Verses concerning the activity of light rays:
+[136/726] ^8-22,^8-23,^8-24  (3 blk, 554 src, 2886 payload) … 6.5s  Verses concerning the activity of miraculous play an
+[137/726] ^8-25,^8-26,^8-27,^8-28  (4 blk, 623 src, 3389 payload) … 5.8s  Verses concerning the activity of completely purifyi
+[138/726] ^8-29,^8-30,^8-31  (3 blk, 329 src, 3222 payload) … 3.8s  A verse concerning the meaning of possession:
+[139/726] ^8-32,^8-33,^8-34  (3 blk, 415 src, 2667 payload) … 4.9s  A verse concerning the meaning of engagement:
+[140/726] ^8-35,^8-36,^8-37,^8-38  (4 blk, 589 src, 3061 payload) … 8.0s  Having thus explained power through the six points o
+[141/726] ^9-1,^9-2,^9-3,^9-4,^9-5,^9-6,^9-7,^9-8,^9-9,^9-10  (10 blk, 554 src, 3173 payload) … 7.0s  Verses summarizing the maturation of the bodhisattva
+[142/726] ^9-11,^9-12,^9-13  (3 blk, 218 src, 2007 payload) … 5.6s  Regarding "possessing the limbs":
+[143/726] ^9-14,^9-15,^9-16,^9-17,^9-18,^9-19,^9-20,^9-21,^9-22  (9 blk, 926 src, 2872 payload) … 7.3s  A verse concerning the full maturation of joy:
+[144/726] ^9-23,^9-24,^9-25,^9-26,^9-27  (5 blk, 539 src, 2870 payload) … 4.3s  A verse concerning the full maturation of faith:
+[145/726] ^9-28,^9-29,^9-30,^9-31,^9-32,^9-33  (6 blk, 525 src, 2789 payload) … 3.6s  Verses concerning the full maturation of profound tr
+[146/726] ^9-34,^9-35,^9-36,^9-37,^9-38  (5 blk, 510 src, 2433 payload) … 5.5s  Regarding the characteristics of the complete matura
+[147/726] ^9-39,^9-40,^9-41,^9-42,^9-43  (5 blk, 480 src, 2624 payload) … 8.9s  Verses concerning the characteristics of the full ma
+[148/726] ^9-44,^9-45,^9-46,^9-47,^9-48  (5 blk, 537 src, 2641 payload) … 4.3s  A verse concerning the full maturation of mental acu
+[149/726] ^9-49,^9-50,^9-51,^9-52,^9-53,^9-54  (6 blk, 473 src, 2718 payload) … 4.8s  A verse concerning the full maturation of the attain
+[150/726] ^9-55,^9-56,^9-57,^9-58,^9-59  (5 blk, 439 src, 2511 payload) … 6.5s  A verse concerning the full maturation of being unas
+[151/726] ^9-60,^9-61,^9-62,^9-63,^9-64  (5 blk, 381 src, 2373 payload) … 7.3s  A verse concerning the full maturation of being endo
+[152/726] ^9-65,^9-66,^9-67,^9-68  (4 blk, 417 src, 2245 payload) … 3.7s  A verse concerning the greatness of the ninefold com
+[153/726] ^9-69  (1 blk, 77 src, 2148 payload) … 2.2s  There are eleven verses concerning the classificatio
+[154/726] ^9-70,^9-71  (2 blk, 529 src, 2568 payload) … 7.4s  Just as a wound and food are considered ripe
+[155/726] ^9-72,^9-73,^9-74,^9-75,^9-76,^9-77,^9-78,^9-79,^9-80,^9-81  (10 blk, 979 src, 3911 payload) … 6.2s  ! marker split failed; retrying 10 blocks singly
+    ^9-72 … 1.0s  The second verse.
+    ^9-73 … 6.7s  Just as it brings embodied beings to maturity throug
+    ^9-74 … 2.0s  This demonstrates the classification of complete mat
+    ^9-75 … 2.7s  To bring all beings to maturity through the three ve
+    ^9-76 … 2.1s  Because it is superior to the complete ripening of o
+    ^9-77 … 1.3s  Because one teaches the Dharma in accordance with th
+    ^9-78 … 1.2s  Maturing with respect is thorough maturing.
+    ^9-79 … 1.1s  Maturing through realization is what brings about ma
+    ^9-80 … 3.0s  To bring [beings] to maturity at all times through t
+    ^9-81 … 4.9s  To bring about ripening progressively higher and hig
+[156/726] ^9-82,^9-83,^9-84,^9-85,^9-86  (5 blk, 705 src, 2931 payload) … 14.5s  ! marker split failed; retrying 5 blocks singly
+    ^9-82 … 1.8s  The third and fourth verses.
+    ^9-83 … 3.4s  Just as the Sons of the Victorious Ones abide here w
+    ^9-84 … 2.8s  Just as those possessed of compassion desire to act 
+    ^9-85 … 3.5s  If one asks what these two demonstrate:
+    ^9-86 … 3.2s  Worldly affection for oneself leads one to what is n
+[157/726] ^9-87,^9-88,^9-89  (3 blk, 714 src, 3401 payload) … 8.3s  The remaining verses correctly demonstrate the appli
+[158/726] ^9-90,^9-91,^9-92,^9-93,^9-94  (5 blk, 902 src, 3967 payload) … 13.3s  Regarding how and by means of what kind of ethical d
+[159/726] ^9-95,^9-96,^9-97  (3 blk, 717 src, 3769 payload) … 8.6s  Regarding how and by what kind of patience sentient 
+[160/726] ^9-98,^9-99,^9-100,^9-101  (4 blk, 599 src, 3757 payload) … 13.7s  Regarding the manner in which sentient beings are br
+[161/726] ^9-102,^9-103,^9-104  (3 blk, 489 src, 3213 payload) … 4.9s  Regarding how and by means of what kind of meditativ
+[162/726] ^9-105,^9-106,^9-107,^9-108  (4 blk, 546 src, 3239 payload) … 9.6s  Regarding the kind of wisdom and the manner in which
+[163/726] ^9-109,^9-110,^9-111,^9-112,^9-113,^9-114,^9-115,^9-116  (8 blk, 781 src, 3400 payload) … 13.2s  Concluding Verse:
+[164/726] ^10-1,^10-2,^10-3,^10-4,^10-5,^10-6,^10-7,^10-8,^10-9  (9 blk, 880 src, 2761 payload) … 11.4s  There are two verses concerning omniscience (*sarvaj
+[165/726] ^10-10,^10-11,^10-12,^10-13,^10-14,^10-15,^10-16  (7 blk, 1050 src, 3398 payload) … 11.3s  Regarding the non-dual characteristic of Buddhahood 
+[166/726] ^10-17,^10-18,^10-19  (3 blk, 613 src, 3556 payload) … 10.7s  Buddhahood itself is either endowed with all phenome
+[167/726] ^10-20,^10-21,^10-22,^10-23,^10-24,^10-25,^10-26,^10-27,^10-28,^10-29  (10 blk, 1180 src, 4150 payload) … 14.9s  There are five verses concerning the fact that the B
+[168/726] ^10-30,^10-31,^10-32,^10-33,^10-34,^10-35,^10-36,^10-37  (8 blk, 1189 src, 3385 payload) … 12.4s  Buddhahood itself is held to be the peerless and sup
+[169/726] ^10-38,^10-39,^10-40,^10-41,^10-42,^10-43  (6 blk, 1120 src, 3338 payload) … 16.6s  The sixth verse concerning the complete transformati
+[170/726] ^10-44,^10-45,^10-46,^10-47,^10-48,^10-49,^10-50,^10-51,^10-52,^10-53  (10 blk, 893 src, 3375 payload) … 7.0s  Entering the basis, thoroughly entering, not enterin
+[171/726] ^10-54,^10-55,^10-56,^10-57,^10-58,^10-59,^10-60,^10-61,^10-62  (9 blk, 1131 src, 3247 payload) … 16.5s  It engages in a state of excellence because it is pe
+[172/726] ^10-63  (1 blk, 75 src, 2358 payload) … 1.9s  There are four verses concerning the uninterrupted a
+[173/726] ^10-64,^10-65,^10-66  (3 blk, 372 src, 2713 payload) … 3.5s  Just as the sound of drums
+[174/726] ^10-67,^10-68,^10-69  (3 blk, 440 src, 2757 payload) … 7.5s  Just as the activities of the world
+[175/726] ^10-70  (1 blk, 55 src, 2358 payload) … 2.2s  There are sixteen verses concerning the profound, un
+[176/726] ^10-71,^10-72,^10-73,^10-74,^10-75,^10-76,^10-77,^10-78,^10-79  (9 blk, 1122 src, 3453 payload) … 19.8s  Although there is no difference between the former a
+[177/726] ^10-80,^10-81,^10-82,^10-83,^10-84,^10-85  (6 blk, 790 src, 3376 payload) … 12.9s  Because Buddhahood is of the very nature of that [su
+[178/726] ^10-86,^10-87  (2 blk, 276 src, 3058 payload) … 3.9s  In the untainted realm (*anāsravadhātu*), the Buddha
+[179/726] ^10-88,^10-89,^10-90,^10-91,^10-92,^10-93,^10-94,^10-95,^10-96,^10-97  (10 blk, 1116 src, 3385 payload) … 16.5s  Regarding the qualities of a Buddha, such as the pow
+[180/726] ^10-98,^10-99,^10-100,^10-101,^10-102,^10-103,^10-104  (7 blk, 1126 src, 3099 payload) … 14.6s  Just as the rays of the sun,
+[181/726] ^10-105,^10-106,^10-107,^10-108,^10-109,^10-110,^10-111,^10-112  (8 blk, 1101 src, 4116 payload) … 15.4s  To explain the Buddha’s profound
+[182/726] ^10-113,^10-114  (2 blk, 280 src, 3635 payload) … 8.3s  Although suchness is without distinction in all,
+[183/726] ^10-115  (1 blk, 52 src, 2345 payload) … 1.9s  There are eleven verses on the classification of the
+[184/726] ^10-116,^10-117,^10-118  (3 blk, 336 src, 2559 payload) … 6.6s  By means of the prosperity of the śrāvakas,
+[185/726] ^10-119,^10-120  (2 blk, 386 src, 2635 payload) … 11.2s  The sovereign power (*vibhūti*) of the Buddhas—
+[186/726] ^10-121,^10-122,^10-123,^10-124,^10-125,^10-126,^10-127,^10-128  (8 blk, 1102 src, 3719 payload) … 13.4s  The remaining verses demonstrate the classifications
+[187/726] ^10-129,^10-130,^10-131,^10-132,^10-133,^10-134,^10-135,^10-136  (8 blk, 1039 src, 3424 payload) … 14.0s  When conceptual thought is transformed, one attains 
+[188/726] ^10-137  (1 blk, 224 src, 2436 payload) … 7.2s  The wealth that accomplishes inconceivable activitie
+[189/726] ^10-138,^10-139,^10-140,^10-141,^10-142,^10-143,^10-144,^10-145,^10-146,^10-147  (10 blk, 1074 src, 3795 payload) … 14.2s  There are seven verses concerning the causes by whic
+[190/726] ^10-148,^10-149,^10-150,^10-151,^10-152,^10-153,^10-154,^10-155  (8 blk, 1131 src, 3608 payload) … 13.5s  “Practicing excellent conduct” means engaging in act
+[191/726] ^10-156,^10-157,^10-158,^10-159,^10-160  (5 blk, 760 src, 3603 payload) … 14.2s  This fifth [verse] demonstrates the analogy of bring
+[192/726] ^10-161  (1 blk, 51 src, 2452 payload) … 2.1s  There are four verses on the utterly pure *dharmadhā
+[193/726] ^10-162,^10-163  (2 blk, 343 src, 2895 payload) … 6.6s  The suchness of all phenomena
+[194/726] ^10-164,^10-165,^10-166,^10-167  (4 blk, 423 src, 2927 payload) … 8.3s  From the thorough cultivation of the knowledge of su
+[195/726] ^10-168,^10-169,^10-170  (3 blk, 352 src, 2543 payload) … 8.6s  It functions through the methods of application
+[196/726] ^10-171,^10-172  (2 blk, 259 src, 2657 payload) … 6.1s  Through the nature, the complete enjoyment, and
+[197/726] ^10-173,^10-174,^10-175,^10-176,^10-177  (5 blk, 436 src, 2885 payload) … 6.5s  There are seven verses concerning the classification
+[198/726] ^10-178,^10-179  (2 blk, 308 src, 2387 payload) … 15.1s  The *saṃbhogakāya* is differentiated in all realms
+[199/726] ^10-180,^10-181  (2 blk, 370 src, 2678 payload) … 7.2s  The nature body (*svabhāvakāya*) is equal,
+[200/726] ^10-182,^10-183,^10-184,^10-185,^10-186,^10-187,^10-188,^10-189  (8 blk, 819 src, 3569 payload) … 14.3s  The immeasurable emanations of the Buddha
+[201/726] ^10-190,^10-191,^10-192  (3 blk, 389 src, 2906 payload) … 8.0s  One should understand that the bodies of the Buddha
+[202/726] ^10-193,^10-194,^10-195,^10-196,^10-197,^10-198,^10-199  (7 blk, 785 src, 3238 payload) … 13.2s  They are equal in terms of their basis, their intent
+[203/726] ^10-200,^10-201,^10-202,^10-203,^10-204  (5 blk, 413 src, 2820 payload) … 8.5s  There are ten verses concerning the classification o
+[204/726] ^10-205,^10-206,^10-207,^10-208,^10-209  (5 blk, 738 src, 2726 payload) … 20.7s  Mirror-like wisdom is without "mine."
+[205/726] ^10-210,^10-211,^10-212,^10-213  (4 blk, 724 src, 3086 payload) … 13.5s  Through the purity of meditation upon sentient being
+[206/726] ^10-214,^10-215,^10-216  (3 blk, 302 src, 3194 payload) … 4.1s  The wisdom of individual discernment
+[207/726] ^10-217,^10-218,^10-219,^10-220  (4 blk, 523 src, 2690 payload) … 7.9s  The wisdom that accomplishes activities
+[208/726] ^10-221,^10-222,^10-223,^10-224  (4 blk, 278 src, 2685 payload) … 6.3s  Because of upholding [the Dharma], because of equani
+[209/726] ^10-225,^10-226,^10-227,^10-228,^10-229,^10-230,^10-231  (7 blk, 1071 src, 2942 payload) … 13.6s  The Verse on the Unity and Non-Multiplicity of the B
+[210/726] ^10-232,^10-233,^10-234,^10-235,^10-236,^10-237,^10-238,^10-239,^10-240  (9 blk, 1169 src, 3641 payload) … 16.3s  Entering into Buddhahood itself.
+[211/726] ^10-241  (1 blk, 248 src, 2651 payload) … 4.4s  It is definitively stated that they attain enlighten
+[212/726] ^10-242,^10-243,^10-244,^10-245,^10-246,^10-247,^10-248,^10-249,^10-250  (9 blk, 880 src, 3981 payload) … 13.4s  There are four verses concerning the fact that the a
+[213/726] ^10-251,^10-252,^10-253,^10-254  (4 blk, 583 src, 2498 payload) … 10.4s  Verses to Inspire Enthusiasm for Buddhahood
+[214/726] ^10-255,^10-256  (2 blk, 246 src, 3048 payload) … 3.9s  The summary is: first, accomplishment, refuge, and l
+[215/726] ^11-1,^11-2,^11-3,^11-4,^11-5,^11-6,^11-7,^11-8,^11-9,^11-10  (10 blk, 573 src, 2721 payload) … 5.7s  There are two verses concerning the classification o
+[216/726] ^11-11,^11-12,^11-13,^11-14,^11-15,^11-16,^11-17,^11-18,^11-19,^11-20  (10 blk, 513 src, 2283 payload) … 7.0s  Because the conditions are proximate.
+[217/726] ^11-21,^11-22,^11-23,^11-24,^11-25,^11-26,^11-27,^11-28,^11-29  (9 blk, 368 src, 2068 payload) … 8.3s  The "vast" refers to the Mahāyāna.
+[218/726] ^11-30,^11-31,^11-32,^11-33,^11-34,^11-35,^11-36,^11-37,^11-38,^11-39  (10 blk, 746 src, 2457 payload) … 8.5s  There are three verses concerning the obstacles to *
+[219/726] ^11-40,^11-41,^11-42,^11-43,^11-44,^11-45,^11-46,^11-47,^11-48,^11-49  (10 blk, 602 src, 2717 payload) … 7.1s  That which arises from sound is having little learni
+[220/726] ^11-50,^11-51,^11-52,^11-53,^11-54,^11-55,^11-56,^11-57,^11-58,^11-59  (10 blk, 737 src, 2487 payload) … 10.9s  There are five verses concerning the benefits of *ad
+[221/726] ^11-60,^11-61,^11-62,^11-63,^11-64,^11-65,^11-66,^11-67  (8 blk, 1025 src, 2960 payload) … 12.1s  Regarding the vast [vehicle], it is the supreme atta
+[222/726] ^11-68,^11-69,^11-70  (3 blk, 276 src, 2165 payload) … 9.1s  A verse to prevent discouragement regarding aspirati
+[223/726] ^11-71,^11-72,^11-73,^11-74,^11-75,^11-76  (6 blk, 637 src, 2795 payload) … 13.7s  There are two verses concerning the distinction of t
+[224/726] ^11-77,^11-78,^11-79,^11-80  (4 blk, 593 src, 2790 payload) … 11.2s  A verse summarizing the results of resolute belief (
+[225/726] ^12-1  (1 blk, 28 src, 2661 payload) … 2.1s  From the section on the thorough seeking of the Dhar
+[226/726] ^12-2  (1 blk, 46 src, 2329 payload) … 2.9s  There are four verses on the thorough investigation 
+[227/726] ^12-3,^12-4,^12-5,^12-6,^12-7,^12-8,^12-9  (7 blk, 1188 src, 2937 payload) … 17.7s  The scriptural collections (*piṭaka*) are either thr
+[228/726] ^12-10,^12-11,^12-12,^12-13,^12-14,^12-15,^12-16,^12-17,^12-18  (9 blk, 711 src, 3472 payload) … 14.3s  The Abhidharma accomplishes higher wisdom (*adhipraj
+[229/726] ^12-19,^12-20,^12-21  (3 blk, 354 src, 2259 payload) … 10.6s  The Sūtras, Abhidharma, and Vinaya—
+[230/726] ^12-22,^12-23,^12-24,^12-25,^12-26  (5 blk, 501 src, 2764 payload) … 8.3s  Because they express the locations, the characterist
+[231/726] ^12-27,^12-28,^12-29,^12-30  (4 blk, 615 src, 2562 payload) … 12.1s  It should be understood that *Abhidharma* is so call
+[232/726] ^12-31,^12-32,^12-33,^12-34,^12-35,^12-36,^12-37,^12-38  (8 blk, 1154 src, 3459 payload) … 15.9s  Because it definitively determines downfalls, their 
+[233/726] ^12-39  (1 blk, 89 src, 2052 payload) … 4.0s  Regarding the *Viniścaya* (Ascertainment), it is for
+[234/726] ^12-40,^12-41,^12-42,^12-43,^12-44,^12-45,^12-46,^12-47,^12-48,^12-49  (10 blk, 799 src, 2971 payload) … 16.3s  There are three verses concerning the thorough inves
+[235/726] ^12-50,^12-51,^12-52,^12-53,^12-54,^12-55,^12-56,^12-57  (8 blk, 1065 src, 3584 payload) … 16.9s  Through the three types of knowledge, such as that a
+[236/726] ^12-58,^12-59,^12-60,^12-61,^12-62,^12-63,^12-64,^12-65,^12-66,^12-67  (10 blk, 1190 src, 3975 payload) … 18.6s  There are five verses on the thorough investigation 
+[237/726] ^12-68  (1 blk, 64 src, 2467 payload) … 1.9s  In that regard, "certainty of lineage" refers to bei
+[238/726] ^12-69  (1 blk, 42 src, 2354 payload) … 2.0s  One who performs the activity is whoever has accumul
+[239/726] ^12-70  (1 blk, 116 src, 2350 payload) … 2.7s  The classification of the bases is as follows:
+[240/726] ^12-71  (1 blk, 69 src, 1946 payload) … 3.2s  To cultivate devotion is to possess the recollection
+[241/726] ^12-72  (1 blk, 63 src, 1901 payload) … 1.7s  To generate aspiration is to possess conviction in t
+[242/726] ^12-73  (1 blk, 185 src, 2027 payload) … 9.1s  Relying on meditative concentration (*samādhi*) refe
+[243/726] ^12-74  (1 blk, 170 src, 2322 payload) … 3.2s  That which is associated with knowledge is the cause
+[244/726] ^12-75  (1 blk, 137 src, 2550 payload) … 2.8s  There are five ways of focusing on the integrated: f
+[245/726] ^12-76,^12-77,^12-78  (3 blk, 379 src, 3217 payload) … 13.5s  There are seven types of focal objects that are unmi
+[246/726] ^12-79,^12-80,^12-81,^12-82,^12-83  (5 blk, 442 src, 2720 payload) … 14.2s  Certainty regarding thorough knowledge consists of:
+[247/726] ^12-84  (1 blk, 84 src, 1684 payload) … 5.3s  Engaging in the aspects of meditation consists of:
+[248/726] ^12-85  (1 blk, 157 src, 1911 payload) … 4.1s  Regarding that, the cultivation of the four aspects 
+[249/726] ^12-86,^12-87,^12-88,^12-89,^12-90,^12-91,^12-92  (7 blk, 1117 src, 3399 payload) … 12.6s  Regarding the cultivation of the thirty-seven aspect
+[250/726] ^12-93,^12-94,^12-95  (3 blk, 736 src, 3542 payload) … 12.6s  When those very five mental engagements have abandon
+[251/726] ^12-96  (1 blk, 71 src, 3189 payload) … 2.2s  Regarding the nature of the path, which consists of 
+[252/726] ^12-97  (1 blk, 83 src, 3208 payload) … 2.0s  Mental engagement with the benefits is of two kinds:
+[253/726] ^12-98  (1 blk, 109 src, 2962 payload) … 4.5s  Receiving refers to whatever constitutes receiving t
+[254/726] ^12-99  (1 blk, 175 src, 2136 payload) … 2.4s  The mental engagement of application is of five type
+[255/726] ^12-100,^12-101  (2 blk, 161 src, 2577 payload) … 2.8s  The application of the investigation of abiding is t
+[256/726] ^12-102,^12-103  (2 blk, 272 src, 2588 payload) … 5.2s  The practitioner engaged in the close investigation 
+[257/726] ^12-104  (1 blk, 116 src, 2194 payload) … 2.4s  The practitioner engaged in the application of exami
+[258/726] ^12-105  (1 blk, 404 src, 2670 payload) … 6.6s  The application of realization should be understood 
+[259/726] ^12-106  (1 blk, 179 src, 2883 payload) … 4.7s  Mental engagement of mastery is threefold: the compl
+[260/726] ^12-107,^12-108,^12-109,^12-110,^12-111,^12-112,^12-113,^12-114  (8 blk, 1002 src, 4205 payload) … 18.7s  There are two verses concerning the thorough investi
+[261/726] ^12-115,^12-116  (2 blk, 337 src, 2596 payload) … 7.4s  Within the world of beings, there is not the slighte
+[262/726] ^12-117,^12-118,^12-119,^12-120,^12-121,^12-122,^12-123,^12-124  (8 blk, 1070 src, 3901 payload) … 17.2s  There are fifteen verses on the thorough investigati
+[263/726] ^12-125,^12-126,^12-127,^12-128,^12-129,^12-130,^12-131,^12-132,^12-133  (9 blk, 1062 src, 3441 payload) … 16.6s  Likewise, when the state is transformed,
+[264/726] ^12-134,^12-135,^12-136,^12-137,^12-138,^12-139,^12-140,^12-141,^12-142,^12-143  (10 blk, 977 src, 3047 payload) … 15.7s  In that regard, that which exists in such a manner i
+[265/726] ^12-144,^12-145,^12-146,^12-147,^12-148,^12-149,^12-150,^12-151  (8 blk, 1112 src, 3401 payload) … 15.4s  Why is it asserted here that existence and non-exist
+[266/726] ^12-152,^12-153,^12-154,^12-155,^12-156,^12-157,^12-158,^12-159,^12-160  (9 blk, 1058 src, 3395 payload) … 12.8s  From the error of perceiving the form of an illusory
+[267/726] ^12-161,^12-162  (2 blk, 376 src, 2673 payload) … 6.2s  Why is that?
+[268/726] ^12-163,^12-164,^12-165,^12-166,^12-167,^12-168  (6 blk, 1167 src, 3819 payload) … 17.2s  A verse regarding the meaning of the analogy:
+[269/726] ^12-169,^12-170,^12-171,^12-172,^12-173,^12-174,^12-175  (7 blk, 679 src, 4130 payload) … 8.8s  That which is like a mirage consists of the mind and
+[270/726] ^12-176,^12-177,^12-178,^12-179,^12-180,^12-181  (6 blk, 600 src, 2856 payload) … 8.4s  Verses on the Thorough Investigation of Objects of K
+[271/726] ^12-182  (1 blk, 74 src, 2124 payload) … 4.4s  Regarding the thorough investigation of affliction a
+[272/726] ^12-183,^12-184,^12-185,^12-186,^12-187  (5 blk, 543 src, 2675 payload) … 7.7s  From one’s own constituent (*dhātu*), duality appear
+[273/726] ^12-188,^12-189,^12-190,^12-191,^12-192,^12-193,^12-194  (7 blk, 832 src, 3160 payload) … 16.2s  Having attained the distinction of the object of obs
+[274/726] ^12-195,^12-196,^12-197,^12-198,^12-199,^12-200,^12-201  (7 blk, 1043 src, 3697 payload) … 11.4s  There are two verses concerning the thorough investi
+[275/726] ^12-202  (1 blk, 70 src, 2461 payload) … 2.9s  There are eight verses concerning the thorough inves
+[276/726] ^12-203,^12-204  (2 blk, 167 src, 2654 payload) … 1.7s  ! marker split failed; retrying 2 blocks singly
+    ^12-203 … 4.5s  The remaining [verses] explain:
+    ^12-204 … 1.5s  The detailed classifications have been correctly exp
+[277/726] ^12-205,^12-206,^12-207,^12-208,^12-209,^12-210,^12-211  (7 blk, 460 src, 2557 payload) … 4.8s  Whatever is the mind together with its views,
+[278/726] ^12-212,^12-213,^12-214,^12-215,^12-216,^12-217,^12-218,^12-219,^12-220,^12-221  (10 blk, 937 src, 2897 payload) … 10.9s  The cause of the perception of an object as it is ex
+[279/726] ^12-222  (1 blk, 209 src, 2041 payload) … 6.4s  If an object appears according to its name, or a nam
+[280/726] ^12-223,^12-224,^12-225,^12-226,^12-227,^12-228,^12-229,^12-230  (8 blk, 677 src, 2971 payload) … 14.1s  That which possesses a threefold and a threefold app
+[281/726] ^12-231,^12-232,^12-233,^12-234,^12-235,^12-236,^12-237,^12-238,^12-239  (9 blk, 770 src, 2760 payload) … 12.4s  That which is non-existence and existence,
+[282/726] ^12-240,^12-241,^12-242,^12-243,^12-244,^12-245,^12-246,^12-247  (8 blk, 1072 src, 3322 payload) … 15.5s  By focusing on the phenomena that are concordant wit
+[283/726] ^12-248,^12-249,^12-250,^12-251,^12-252,^12-253,^12-254  (7 blk, 720 src, 3527 payload) … 10.7s  It is also distinguished by five specific excellence
+[284/726] ^12-255,^12-256,^12-257,^12-258,^12-259,^12-260,^12-261,^12-262  (8 blk, 843 src, 3210 payload) … 16.8s  There are six verses concerning the thorough seeking
+[285/726] ^12-263,^12-264,^12-265  (3 blk, 1009 src, 3462 payload) … 16.5s  Furthermore, those masteries should be understood as
+[286/726] ^12-266,^12-267,^12-268,^12-269,^12-270,^12-271,^12-272,^12-273,^12-274,^12-275  (10 blk, 984 src, 3264 payload) … 10.9s  Then, because the mind abides in that suchness which
+[287/726] ^12-276,^12-277,^12-278  (3 blk, 347 src, 2487 payload) … 8.4s  Furthermore, in another way, this mind functions thr
+[288/726] ^12-279,^12-280,^12-281,^12-282,^12-283,^12-284,^12-285,^12-286,^12-287,^12-288  (10 blk, 1085 src, 3411 payload) … 14.3s  There are two verses concerning the thorough investi
+[289/726] ^12-289,^12-290,^12-291  (3 blk, 249 src, 2317 payload) … 5.0s  That which is unarisen and unceasing is primordially
+[290/726] ^12-292,^12-293,^12-294,^12-295,^12-296,^12-297,^12-298,^12-299,^12-300,^12-301  (10 blk, 937 src, 3013 payload) … 14.2s  There is an exalted verse concerning the thorough se
+[291/726] ^12-302  (1 blk, 59 src, 2134 payload) … 2.1s  In that way, it is explained as the patient acceptan
+[292/726] ^12-303,^12-304,^12-305,^12-306,^12-307,^12-308,^12-309,^12-310  (8 blk, 1137 src, 3212 payload) … 12.5s  There are seven verses concerning the thorough inves
+[293/726] ^12-311,^12-312,^12-313,^12-314,^12-315,^12-316,^12-317,^12-318,^12-319,^12-320  (10 blk, 1085 src, 3958 payload) … 14.3s  Because of emanation, there is but a single vehicle 
+[294/726] ^12-321,^12-322,^12-323,^12-324,^12-325,^12-326,^12-327,^12-328,^12-329,^12-330  (10 blk, 1063 src, 3251 payload) … 15.6s  Those who have not seen the meaning of the vehicle a
+[295/726] ^12-331,^12-332,^12-333,^12-334,^12-335  (5 blk, 951 src, 3116 payload) … 12.7s  Because both of them repeatedly experience a mind of
+[296/726] ^12-336,^12-337,^12-338,^12-339,^12-340,^12-341,^12-342  (7 blk, 755 src, 3674 payload) … 10.8s  Verses on the Thorough Investigation of the Fields o
+[297/726] ^12-343,^12-344,^12-345,^12-346,^12-347,^12-348  (6 blk, 1079 src, 3186 payload) … 12.8s  There are thirteen verses concerning the thorough in
+[298/726] ^12-349,^12-350,^12-351,^12-352,^12-353,^12-354  (6 blk, 1051 src, 4125 payload) … 16.5s  The generation of the mind of enlightenment (*cittot
+[299/726] ^12-355,^12-356,^12-357,^12-358,^12-359,^12-360,^12-361,^12-362  (8 blk, 1177 src, 3542 payload) … 15.6s  Regarding sentient beings: the mental engagement of 
+[300/726] ^12-363,^12-364,^12-365,^12-366  (4 blk, 919 src, 3152 payload) … 14.9s  Mental engagement of manifest delight (*abhirati-man
+[301/726] ^12-367,^12-368,^12-369,^12-370,^12-371,^12-372,^12-373,^12-374  (8 blk, 1113 src, 4441 payload) … 17.4s  Mental engagement of affection (*anukampā-manasikāra
+[302/726] ^12-375,^12-376,^12-377,^12-378,^12-379,^12-380,^12-381,^12-382,^12-383  (9 blk, 1177 src, 3534 payload) … 26.3s  Generosity and the rest are the basis for perfect en
+[303/726] ^12-384,^12-385,^12-386,^12-387  (4 blk, 884 src, 3222 payload) … 8.9s  Mental engagement with the desire to encounter the c
+[304/726] ^12-388,^12-389,^12-390,^12-391,^12-392,^12-393,^12-394  (7 blk, 1174 src, 4660 payload) … 8.8s  One also applies the four types of perception regard
+[305/726] ^12-395,^12-396,^12-397,^12-398,^12-399,^12-400,^12-401,^12-402,^12-403,^12-404  (10 blk, 936 src, 3329 payload) … 7.4s  In order to accomplish the Buddha’s teaching,
+[306/726] ^12-405,^12-406,^12-407,^12-408,^12-409,^12-410,^12-411  (7 blk, 742 src, 2979 payload) … 6.3s  In order to view the engaged mind as equal,
+[307/726] ^12-412,^12-413,^12-414,^12-415,^12-416,^12-417,^12-418,^12-419,^12-420,^12-421  (10 blk, 707 src, 2567 payload) … 6.7s  There are two verses concerning the classification o
+[308/726] ^12-422,^12-423,^12-424,^12-425,^12-426,^12-427  (6 blk, 262 src, 2052 payload) … 8.5s  That which is accompanied by the body pertains to th
+[309/726] ^12-428,^12-429,^12-430,^12-431,^12-432,^12-433,^12-434,^12-435,^12-436,^12-437  (10 blk, 1017 src, 2790 payload) … 8.6s  Verses on the Thorough Investigation of the Dharmas 
+[310/726] ^12-438,^12-439  (2 blk, 189 src, 2716 payload) … 2.2s  Because they are the cause of mastery through the su
+[311/726] ^12-440,^12-441,^12-442,^12-443,^12-444,^12-445,^12-446,^12-447,^12-448,^12-449  (10 blk, 1058 src, 3080 payload) … 10.6s  Verses on the Thorough Investigation of Conceptual C
+[312/726] ^12-450,^12-451,^12-452,^12-453  (4 blk, 626 src, 2868 payload) … 4.6s  Conceptualization regarding specific characteristics
+[313/726] ^12-454,^12-455,^12-456,^12-457,^12-458  (5 blk, 672 src, 3288 payload) … 5.4s  Thus, having relied upon virtuous intelligence and i
+[314/726] ^13-1  (1 blk, 609 src, 2448 payload) … 6.4s  Verses on Refuting Stinginess in Teaching the Dharma
+[315/726] ^13-2,^13-3,^13-4,^13-5,^13-6,^13-7  (6 blk, 1187 src, 4603 payload) … 11.0s  There are two verses concerning the fact that the Dh
+[316/726] ^13-8,^13-9,^13-10,^13-11,^13-12  (5 blk, 336 src, 2379 payload) … 2.6s  Verses on the Classification of the Teacher
+[317/726] ^13-13,^13-14,^13-15,^13-16,^13-17,^13-18,^13-19,^13-20,^13-21,^13-22  (10 blk, 1092 src, 3004 payload) … 7.0s  There are two verses concerning the excellence of th
+[318/726] ^13-23,^13-24,^13-25,^13-26,^13-27,^13-28,^13-29,^13-30  (8 blk, 431 src, 2379 payload) … 6.0s  It is free from arrogance because one does not becom
+[319/726] ^13-31,^13-32,^13-33,^13-34,^13-35,^13-36,^13-37,^13-38,^13-39,^13-40  (10 blk, 652 src, 2506 payload) … 6.2s  Verses on the Perfection of Speech
+[320/726] ^13-41,^13-42,^13-43,^13-44,^13-45,^13-46,^13-47,^13-48,^13-49,^13-50  (10 blk, 707 src, 2609 payload) … 6.8s  There are two verses concerning the perfection of th
+[321/726] ^13-51,^13-52,^13-53,^13-54,^13-55,^13-56,^13-57,^13-58,^13-59,^13-60  (10 blk, 802 src, 2852 payload) … 6.1s  In brief, these are said to be the
+[322/726] ^13-61,^13-62,^13-63,^13-64,^13-65,^13-66,^13-67,^13-68,^13-69,^13-70  (10 blk, 637 src, 2546 payload) … 4.3s  It is clear because its words and syllables are well
+[323/726] ^13-71,^13-72,^13-73,^13-74,^13-75,^13-76,^13-77,^13-78,^13-79,^13-80  (10 blk, 748 src, 2678 payload) … 5.4s  It refreshes the body because it generates meditativ
+[324/726] ^13-81,^13-82,^13-83,^13-84,^13-85,^13-86,^13-87,^13-88,^13-89,^13-90  (10 blk, 583 src, 2610 payload) … 6.4s  It makes [the truth] fully known because it perfectl
+[325/726] ^13-91,^13-92,^13-93,^13-94,^13-95,^13-96,^13-97,^13-98,^13-99,^13-100  (10 blk, 754 src, 2561 payload) … 5.0s  It is like the melodic voice of the *kalaviṅka* beca
+[326/726] ^13-101,^13-102,^13-103,^13-104,^13-105,^13-106,^13-107,^13-108,^13-109,^13-110  (10 blk, 641 src, 2658 payload) … 4.0s  It is undaunted because it does not rely on gain and
+[327/726] ^13-111,^13-112,^13-113,^13-114  (4 blk, 275 src, 2250 payload) … 2.5s  It is unchanging because it is applied at the approp
+[328/726] ^13-115,^13-116,^13-117,^13-118,^13-119,^13-120,^13-121,^13-122,^13-123,^13-124  (10 blk, 991 src, 2971 payload) … 6.5s  There are four verses concerning the greatness of th
+[329/726] ^13-125,^13-126,^13-127,^13-128,^13-129  (5 blk, 529 src, 2977 payload) … 6.0s  Not providing the opportunity, being uncertain,
+[330/726] ^13-130,^13-131,^13-132,^13-133,^13-134,^13-135,^13-136,^13-137,^13-138,^13-139  (10 blk, 1006 src, 3108 payload) … 9.3s  There are two verses concerning the excellence of th
+[331/726] ^13-140,^13-141,^13-142  (3 blk, 257 src, 2390 payload) … 5.0s  It is "complete" because it fully accomplishes the a
+[332/726] ^13-143,^13-144,^13-145,^13-146,^13-147  (5 blk, 501 src, 2562 payload) … 4.1s  There are two verses that analyze the intentional me
+[333/726] ^13-148  (1 blk, 164 src, 2178 payload) … 1.6s  In that regard, the intentional language of introduc
+[334/726] ^13-149  (1 blk, 157 src, 2310 payload) … 2.2s  The intentional meaning regarding characteristics (*
+[335/726] ^13-150  (1 blk, 193 src, 2526 payload) … 2.7s  The intentional meaning regarding the remedies (prat
+[336/726] ^13-151,^13-152,^13-153,^13-154,^13-155,^13-156  (6 blk, 720 src, 3586 payload) … 6.7s  The intentional language of transformation (*pariṇām
+[337/726] ^13-157,^13-158  (2 blk, 153 src, 2837 payload) … 1.9s  Verses on the Analysis of Intention
+[338/726] ^13-159  (1 blk, 180 src, 2142 payload) … 4.8s  Regarding the four types of intentional meaning (*sa
+[339/726] ^13-160  (1 blk, 146 src, 2300 payload) … 3.1s  Intention regarding another meaning is, for example,
+[340/726] ^13-161  (1 blk, 148 src, 2589 payload) … 2.3s  Regarding the intention concerning another time:
+[341/726] ^13-162  (1 blk, 121 src, 2582 payload) … 5.7s  Regarding the intention directed toward the disposit
+[342/726] ^13-163,^13-164,^13-165,^13-166,^13-167,^13-168,^13-169,^13-170,^13-171  (9 blk, 1069 src, 3629 payload) … 9.0s  From the *Mahāyānasūtrālaṃkāra*, a compendium of the
+[343/726] ^13-172,^13-173,^13-174,^13-175,^13-176,^13-177,^13-178  (7 blk, 1136 src, 3417 payload) … 7.4s  As an antidote to the obscuration of disparaging the
+[344/726] ^13-179,^13-180,^13-181,^13-182  (4 blk, 359 src, 2881 payload) … 4.3s  The complete expansion of the element (*dhātu*) refe
+[345/726] ^13-183,^13-184,^13-185,^13-186,^13-187  (5 blk, 514 src, 2494 payload) … 3.7s  Verses on the Benefits of Teaching
+[346/726] ^14-1,^14-2,^14-3,^14-4,^14-5,^14-6,^14-7,^14-8  (8 blk, 1164 src, 3353 payload) … 10.0s  There are six verses concerning the classification o
+[347/726] ^14-9,^14-10,^14-11,^14-12,^14-13,^14-14,^14-15,^14-16,^14-17  (9 blk, 1113 src, 3479 payload) … 6.8s  One thoroughly accomplishes the concordant dharmas.
+[348/726] ^14-18  (1 blk, 87 src, 2079 payload) … 2.2s  The phrase "by way of concurrent practice" refers to
+[349/726] ^14-19  (1 blk, 49 src, 2187 payload) … 2.3s  There are four verses on practicing conscientiousnes
+[350/726] ^14-20,^14-21,^14-22,^14-23,^14-24,^14-25,^14-26  (7 blk, 655 src, 2849 payload) … 4.4s  The place where the wise practitioner dwells
+[351/726] ^14-27,^14-28  (2 blk, 279 src, 2266 payload) … 3.6s  A bodhisattva who is learned,
+[352/726] ^14-29,^14-30  (2 blk, 400 src, 2825 payload) … 3.8s  An excellent object of focus and an excellent teache
+[353/726] ^14-31,^14-32,^14-33,^14-34  (4 blk, 454 src, 3324 payload) … 5.3s  Joy, birth in a state of leisure,
+[354/726] ^14-35,^14-36,^14-37,^14-38,^14-39,^14-40,^14-41  (7 blk, 1113 src, 3416 payload) … 6.7s  There are three verses concerning how one emerges fr
+[355/726] ^14-42  (1 blk, 95 src, 2307 payload) … 1.5s  Therefore, since the thorough knowledge of those ver
+[356/726] ^14-43,^14-44,^14-45,^14-46  (4 blk, 548 src, 2781 payload) … 3.8s  There are two verses on the complete abandonment of 
+[357/726] ^14-47,^14-48,^14-49,^14-50,^14-51,^14-52,^14-53,^14-54  (8 blk, 1050 src, 3615 payload) … 7.9s  Regarding the absence of intrinsic nature (*niḥsvabh
+[358/726] ^14-55,^14-56  (2 blk, 399 src, 2987 payload) … 3.8s  By the third verse, the mind is established as being
+[359/726] ^14-57,^14-58,^14-59,^14-60,^14-61,^14-62,^14-63,^14-64  (8 blk, 945 src, 3538 payload) … 7.4s  There are four verses refuting downfalls born of att
+[360/726] ^14-65  (1 blk, 253 src, 2304 payload) … 1.9s  Because Bodhisattvas possess loving-kindness and the
+[361/726] ^14-66,^14-67,^14-68,^14-69,^14-70,^14-71,^14-72  (7 blk, 753 src, 3172 payload) … 6.1s  There are five verses on the classification of pract
+[362/726] ^14-73  (1 blk, 526 src, 2632 payload) … 6.0s  “Where” refers to cyclic existence (*saṃsāra*) and s
+[363/726] ^14-74,^14-75,^14-76,^14-77,^14-78  (5 blk, 471 src, 3824 payload) … 4.0s  Verses on the Complete Purity of the Three Spheres o
+[364/726] ^15-1,^15-2,^15-3,^15-4,^15-5,^15-6,^15-7,^15-8,^15-9,^15-10  (10 blk, 814 src, 2984 payload) … 5.4s  There are fifty-one verses analyzing the instruction
+[365/726] ^15-11  (1 blk, 38 src, 1808 payload) … 1.7s  The meaning of this verse is thus understood.
+[366/726] ^15-12,^15-13,^15-14,^15-15,^15-16,^15-17,^15-18,^15-19,^15-20,^15-21  (10 blk, 1181 src, 3142 payload) … 8.2s  Then, at the outset, that practitioner of discipline
+[367/726] ^15-22,^15-23,^15-24,^15-25,^15-26,^15-27,^15-28,^15-29,^15-30  (9 blk, 1051 src, 3178 payload) … 5.8s  “Feeling is the collection of the six feelings,” and
+[368/726] ^15-31,^15-32,^15-33,^15-34,^15-35,^15-36  (6 blk, 907 src, 3711 payload) … 6.7s  Through continuous mental verbalization,
+[369/726] ^15-37,^15-38,^15-39,^15-40,^15-41,^15-42,^15-43,^15-44  (8 blk, 1109 src, 3898 payload) … 7.5s  Having fixed the mind upon the object of observation
+[370/726] ^15-45,^15-46,^15-47,^15-48  (4 blk, 360 src, 2767 payload) … 2.4s  They travel throughout the various world systems.
+[371/726] ^15-49,^15-50,^15-51,^15-52,^15-53,^15-54,^15-55,^15-56,^15-57,^15-58  (10 blk, 870 src, 2880 payload) … 6.8s  Prior to those,
+[372/726] ^15-59  (1 blk, 161 src, 1758 payload) … 2.2s  Three are concordant with the side of śamatha, and t
+[373/726] ^15-60,^15-61,^15-62,^15-63,^15-64  (5 blk, 472 src, 2448 payload) … 2.9s  Then, having become thus,
+[374/726] ^15-65,^15-66,^15-67  (3 blk, 437 src, 2540 payload) … 3.6s  Following that are the stages conducive to penetrati
+[375/726] ^15-68  (1 blk, 131 src, 2492 payload) … 1.8s  When, in order to increase that very illumination of
+[376/726] ^15-69,^15-70,^15-71  (3 blk, 333 src, 2515 payload) … 2.6s  As the light of the Dharma increases, one abides in 
+[377/726] ^15-72,^15-73,^15-74  (3 blk, 375 src, 2671 payload) … 3.6s  At that time, one will also swiftly attain the unint
+[378/726] ^15-75,^15-76,^15-77,^15-78,^15-79,^15-80,^15-81,^15-82,^15-83,^15-84  (10 blk, 1152 src, 3496 payload) … 7.6s  Then, by means of that unsurpassed primordial wisdom
+[379/726] ^15-85,^15-86,^15-87,^15-88,^15-89,^15-90,^15-91,^15-92,^15-93,^15-94  (10 blk, 1118 src, 3832 payload) … 10.9s  Because of the equality of the task, the suffering o
+[380/726] ^15-95,^15-96,^15-97,^15-98,^15-99,^15-100,^15-101,^15-102,^15-103  (9 blk, 867 src, 3168 payload) … 6.1s  The emptiness of non-existence is the imputed nature
+[381/726] ^15-104,^15-105,^15-106,^15-107,^15-108,^15-109,^15-110,^15-111,^15-112  (9 blk, 1136 src, 3322 payload) … 6.7s  Those who, through their intelligence, understand th
+[382/726] ^15-113,^15-114,^15-115,^15-116,^15-117,^15-118,^15-119  (7 blk, 960 src, 3581 payload) … 5.6s  To hold a view of self without a view of self, by vi
+[383/726] ^15-120,^15-121,^15-122,^15-123,^15-124,^15-125,^15-126  (7 blk, 883 src, 3262 payload) … 6.0s  Then, regarding these remaining
+[384/726] ^15-127  (1 blk, 486 src, 2684 payload) … 4.5s  Having reached the culmination of the final stage of
+[385/726] ^15-128,^15-129,^15-130,^15-131,^15-132  (5 blk, 909 src, 4271 payload) … 10.7s  Thus, constantly beholding the Sage who is so diffic
+[386/726] ^15-133,^15-134,^15-135,^15-136,^15-137,^15-138,^15-139,^15-141,^15-142,^15-143  (10 blk, 1136 src, 4031 payload) … 7.2s  The four types of subsequent instruction (*anuśāsana
+[387/726] ^16-1  (1 blk, 56 src, 1737 payload) … 1.7s  There are four verses that distinguish actions endow
+[388/726] ^16-2,^16-3,^16-4,^16-5,^16-6  (5 blk, 564 src, 2540 payload) … 5.0s  Just as the earth is the universal support
+[389/726] ^16-7,^16-8,^16-9,^16-10,^16-11,^16-12  (6 blk, 841 src, 2696 payload) … 5.9s  Extremely difficult deeds are of various natures;
+[390/726] ^16-13,^16-14,^16-15,^16-16  (4 blk, 406 src, 2981 payload) … 3.5s  Always non-conceptual, it is neither an agent nor an
+[391/726] ^17-1,^17-2  (2 blk, 205 src, 2207 payload) … 2.8s  The summary verse for the classification of the *pār
+[392/726] ^17-3  (1 blk, 53 src, 1988 payload) … 1.1s  There are six verses that analyze the enumerations. 
+[393/726] ^17-4,^17-5,^17-6,^17-7,^17-8,^17-9,^17-10,^17-11,^17-12  (9 blk, 890 src, 3027 payload) … 6.1s  The excellence of wealth and body,
+[394/726] ^17-13,^17-14,^17-15,^17-16  (4 blk, 692 src, 2965 payload) … 5.2s  Those who are intensely diligent in the welfare of s
+[395/726] ^17-17,^17-18,^17-19,^17-20  (4 blk, 692 src, 3435 payload) … 4.2s  Because of not depriving others of their needs, not 
+[396/726] ^17-21,^17-22,^17-23,^17-24,^17-25,^17-26  (6 blk, 684 src, 3412 payload) … 4.3s  Not delighting in enjoyments,
+[397/726] ^17-27,^17-28,^17-29,^17-30,^17-31,^17-32,^17-33,^17-34  (8 blk, 876 src, 3165 payload) … 7.3s  The path of non-attachment to objects,
+[398/726] ^17-35,^17-36,^17-37,^17-38,^17-39,^17-40,^17-41  (7 blk, 708 src, 2948 payload) … 6.0s  With reference to the three trainings,
+[399/726] ^17-42,^17-43,^17-44,^17-45,^17-46,^17-47,^17-48  (7 blk, 1107 src, 3463 payload) … 6.1s  There are six verses that distinguish the characteri
+[400/726] ^17-49,^17-50,^17-51,^17-52,^17-53  (5 blk, 726 src, 3105 payload) … 10.2s  Wisdom is the elimination of its opposing factors,
+[401/726] ^17-54,^17-55,^17-56,^17-57,^17-58,^17-59,^17-60,^17-61,^17-62  (9 blk, 895 src, 3434 payload) … 8.6s  Verse on the Analysis of the Sequence:
+[402/726] ^17-63,^17-64,^17-65,^17-66,^17-67,^17-68,^17-69,^17-70  (8 blk, 568 src, 3126 payload) … 6.4s  The Verse on the Analysis of Etymologies
+[403/726] ^17-71,^17-72,^17-73  (3 blk, 260 src, 2178 payload) … 5.8s  Verses on the Classification of Meditation
+[404/726] ^17-74,^17-75,^17-76,^17-77  (4 blk, 392 src, 2433 payload) … 5.5s  In that regard, there are also four ways of relying 
+[405/726] ^17-78,^17-79,^17-80,^17-81  (4 blk, 509 src, 2604 payload) … 5.6s  There are also four types of mental engagement based
+[406/726] ^17-82,^17-83,^17-84  (3 blk, 1068 src, 3361 payload) … 7.3s  The cultivation of the *pāramitās* based on intentio
+[407/726] ^17-85,^17-86,^17-87,^17-88,^17-89  (5 blk, 1162 src, 4525 payload) … 9.6s  When a bodhisattva sustains sentient beings in such 
+[408/726] ^17-90  (1 blk, 1061 src, 3799 payload) … 9.1s  In that regard, the insatiable intention—from the cu
+[409/726] ^17-91,^17-92,^17-93  (3 blk, 1047 src, 4855 payload) … 7.4s  In this way, from the continuous cultivation of the 
+[410/726] ^17-94,^17-95,^17-96  (3 blk, 1035 src, 3996 payload) … 7.7s  Whatever intention such as that may be, it is the be
+[411/726] ^17-97  (1 blk, 209 src, 3790 payload) … 4.8s  The cultivation of the *pāramitās* based on skillful
+[412/726] ^17-98,^17-99,^17-100,^17-101  (4 blk, 548 src, 3623 payload) … 4.4s  The cultivation of the perfections (*pāramitā*) base
+[413/726] ^17-102,^17-103  (2 blk, 209 src, 2520 payload) … 6.1s  There are twelve verses summarizing the classificati
+[414/726] ^17-104,^17-105,^17-106,^17-107,^17-108,^17-109,^17-110,^17-111  (8 blk, 775 src, 2975 payload) … 8.8s  Regarding the classification of generosity, there ar
+[415/726] ^17-112,^17-113,^17-114,^17-115,^17-116,^17-117,^17-118,^17-119,^17-120,^17-121  (10 blk, 985 src, 3015 payload) … 10.9s  There are two verses concerning the classification o
+[416/726] ^17-122,^17-123,^17-124,^17-125,^17-126,^17-127  (6 blk, 504 src, 2560 payload) … 5.6s  “Endowed with the accumulation of merit” means being
+[417/726] ^17-128,^17-129,^17-130,^17-131,^17-132,^17-133,^17-134,^17-135,^17-136,^17-137  (10 blk, 1118 src, 3154 payload) … 8.5s  There are two verses concerning the classification o
+[418/726] ^17-138,^17-139,^17-140,^17-141,^17-142,^17-143  (6 blk, 430 src, 2845 payload) … 7.4s  "One who, knowing that another is provoked,
+[419/726] ^17-144,^17-145,^17-146,^17-147,^17-148,^17-149,^17-150,^17-151,^17-152,^17-153  (10 blk, 1052 src, 3027 payload) … 12.5s  There are two verses concerning the classifications 
+[420/726] ^17-154  (1 blk, 173 src, 2228 payload) … 4.2s  Regarding the phrase "those seven types," this refer
+[421/726] ^17-155,^17-156,^17-157,^17-158,^17-159,^17-160,^17-161,^17-162,^17-163,^17-164  (10 blk, 1116 src, 3429 payload) … 8.9s  There are two verses concerning the classification o
+[422/726] ^17-165  (1 blk, 99 src, 2253 payload) … 4.1s  Furthermore, it is associated with joy, associated w
+[423/726] ^17-166,^17-167,^17-168,^17-169,^17-170,^17-171,^17-172,^17-173  (8 blk, 1136 src, 3449 payload) … 14.7s  There are two verses concerning the classifications 
+[424/726] ^17-174,^17-175,^17-176  (3 blk, 287 src, 3270 payload) … 7.8s  "It exists in them in three ways" refers to engageme
+[425/726] ^17-177,^17-178,^17-179,^17-180,^17-181,^17-182,^17-183  (7 blk, 684 src, 2885 payload) … 10.5s  Verses on the Classification of the Compendium
+[426/726] ^17-184,^17-185,^17-186,^17-187,^17-188,^17-189,^17-190,^17-191,^17-192  (9 blk, 1124 src, 3672 payload) … 11.8s  There are six verses distinguishing the discordant f
+[427/726] ^17-193,^17-194,^17-195,^17-196,^17-197,^17-198  (6 blk, 614 src, 2968 payload) … 12.4s  The meditative concentration (*dhyāna*) of a bodhisa
+[428/726] ^17-199,^17-200,^17-201,^17-202  (4 blk, 1154 src, 3316 payload) … 11.0s  There are twenty-three verses on the classification 
+[429/726] ^17-203,^17-204,^17-205  (3 blk, 1154 src, 4913 payload) … 10.0s  The Sons of the Victors exert incomparable diligence
+[430/726] ^17-206,^17-207,^17-208,^17-209,^17-210,^17-211,^17-212,^17-213,^17-214  (9 blk, 879 src, 4526 payload) … 9.8s  Generosity and the other perfections are inexhaustib
+[431/726] ^17-215,^17-216,^17-217,^17-218,^17-219,^17-220,^17-221  (7 blk, 1172 src, 3294 payload) … 8.4s  When a petitioner sees a donor, and when their menta
+[432/726] ^17-222,^17-223,^17-224,^17-225,^17-226  (5 blk, 1131 src, 3557 payload) … 14.4s  A bodhisattva is indifferent to their own body and l
+[433/726] ^17-227,^17-228,^17-229,^17-230,^17-231,^17-232  (6 blk, 992 src, 4006 payload) … 12.3s  Because this possesses the specific qualities of the
+[434/726] ^17-233,^17-234,^17-235,^17-236,^17-237,^17-238,^17-239,^17-240,^17-241,^17-242  (10 blk, 1014 src, 3800 payload) … 12.0s  If one asks, “In what way is it not difficult?”
+[435/726] ^17-243,^17-244,^17-245,^17-246,^17-247,^17-248,^17-249,^17-250,^17-251,^17-252  (10 blk, 954 src, 3260 payload) … 7.7s  It is free from delusion.
+[436/726] ^17-253,^17-254,^17-255,^17-256,^17-257,^17-258,^17-259,^17-260,^17-261,^17-262  (10 blk, 856 src, 2678 payload) … 9.9s  Dedication (*pariṇāmanā*) is that by which one seeks
+[437/726] ^17-263,^17-264,^17-265,^17-266,^17-267,^17-268,^17-269,^17-270,^17-271,^17-272  (10 blk, 1062 src, 3291 payload) … 12.8s  Thus, generosity is supreme by virtue of its supreme
+[438/726] ^17-273,^17-274,^17-275,^17-276,^17-277,^17-278,^17-279,^17-280  (8 blk, 1096 src, 3010 payload) … 12.4s  The meditative concentrations of the bodhisattvas ar
+[439/726] ^17-281,^17-282,^17-283,^17-284,^17-285,^17-286,^17-287,^17-288  (8 blk, 1120 src, 3599 payload) … 9.8s  That he becomes happy through that suffering is itse
+[440/726] ^17-289,^17-290,^17-291,^17-292,^17-293,^17-294,^17-295  (7 blk, 1073 src, 3938 payload) … 12.2s  The remainder is merely to be understood by the sens
+[441/726] ^17-296,^17-297,^17-298,^17-299,^17-300,^17-301,^17-302  (7 blk, 1180 src, 3496 payload) … 7.1s  It also accomplishes everything mundane.
+[442/726] ^17-303,^17-304,^17-305,^17-306,^17-307,^17-308,^17-309,^17-310,^17-311,^17-312  (10 blk, 788 src, 3277 payload) … 6.4s  Thoroughly entering into reality (*tattva*) refers t
+[443/726] ^17-313,^17-314,^17-315,^17-316,^17-317,^17-318,^17-319  (7 blk, 1142 src, 2967 payload) … 9.1s  Endowed with power,
+[444/726] ^17-320,^17-321,^17-322,^17-323,^17-324  (5 blk, 497 src, 3062 payload) … 4.4s  ! marker split failed; retrying 5 blocks singly
+    ^17-320 … 2.2s  This explains the classification of the remedies for
+    ^17-321 … 4.4s  The afflictions [are obstacles] because of the exces
+    ^17-322 … 2.0s  Weariness is due to becoming completely exhausted by
+    ^17-323 … 1.6s  Attainment is so called because one holds [the pract
+    ^17-324 … 3.3s  These four types of diligence are explained accordin
+[445/726] ^17-325,^17-326,^17-327,^17-328,^17-329,^17-330,^17-331,^17-332  (8 blk, 1187 src, 3233 payload) … 11.6s  The Verse on the Analysis of Mutual Determination
+[446/726] ^17-333,^17-334  (2 blk, 379 src, 3646 payload) … 4.2s  Ethical discipline (*śīla*) is also the basis for ge
+[447/726] ^17-335,^17-336,^17-337,^17-338,^17-339,^17-340,^17-341,^17-342,^17-343,^17-344  (10 blk, 1002 src, 3847 payload) … 10.0s  There are seven verses analyzing the articles of att
+[448/726] ^17-345,^17-346,^17-347,^17-348,^17-349,^17-350,^17-351,^17-352,^17-353,^17-354  (10 blk, 1150 src, 3304 payload) … 22.3s  Pleasant speech is that which causes [others] to gra
+[449/726] ^17-355,^17-356,^17-357,^17-358,^17-359,^17-360,^17-361,^17-362,^17-363,^17-364  (10 blk, 820 src, 3305 payload) … 15.5s  ! marker split failed; retrying 10 blocks singly
+    ^17-355 … 9.6s  The first is by means of gathering through material 
+    ^17-356 … 1.1s  The remaining ones are gathered through the Dharma.
+    ^17-357 … 6.7s  These also correspond, in their respective order, to
+    ^17-358 … 1.5s  In terms of the classification of their aspects:
+    ^17-359 … 1.4s  One should understand that [the means of attraction]
+    ^17-360 … 3.1s  In that regard, the inferior, middling, and supreme 
+    ^17-361 … 2.2s  For the most part, [virtuous activity] is without pu
+    ^17-362 … 1.2s  For the most part, it is effective for those who hav
+    ^17-363 … 1.9s  Being effective in every respect pertains to the eig
+    ^17-364 … 2.0s  Those who possess the power to gather a retinue
+[450/726] ^17-365,^17-366,^17-367,^17-368,^17-369,^17-370  (6 blk, 903 src, 3052 payload) … 10.7s  All those who engage in gathering a circle of follow
+[451/726] ^18-1  (1 blk, 64 src, 2288 payload) … 3.7s  There are seven verses on the classification of offe
+[452/726] ^18-2,^18-3,^18-4,^18-5,^18-6,^18-7  (6 blk, 647 src, 2907 payload) … 16.3s  With a mind of supreme faith,
+[453/726] ^18-8  (1 blk, 64 src, 1988 payload) … 2.9s  It should be understood as follows:
+[454/726] ^18-9  (1 blk, 75 src, 1859 payload) … 2.8s  As for the complete dedication: it is that which bri
+[455/726] ^18-10  (1 blk, 56 src, 1975 payload) … 4.0s  The supports are the Buddhas, both those who are per
+[456/726] ^18-11  (1 blk, 28 src, 1823 payload) … 1.9s  "Things" refers to clothing and so forth.
+[457/726] ^18-12  (1 blk, 71 src, 1770 payload) … 1.5s  The cause is the previous aspiration: "May the appea
+[458/726] ^18-13  (1 blk, 94 src, 1759 payload) … 8.8s  Wisdom is non-conceptual because the one who offers,
+[459/726] ^18-14  (1 blk, 124 src, 1851 payload) … 2.6s  The field consists of immeasurable sentient beings; 
+[460/726] ^18-15,^18-16,^18-17,^18-18,^18-19  (5 blk, 826 src, 2963 payload) … 15.7s  The bases are material substances and the mind. Amon
+[461/726] ^18-20,^18-21,^18-22,^18-23,^18-24,^18-25,^18-26,^18-27,^18-28,^18-29  (10 blk, 616 src, 2760 payload) … 6.0s  By way of cause and effect,
+[462/726] ^18-30,^18-31,^18-32,^18-33,^18-34,^18-35,^18-36,^18-37,^18-38  (9 blk, 447 src, 2103 payload) … 9.2s  Practice is subtle.
+[463/726] ^18-39,^18-40,^18-41,^18-42  (4 blk, 834 src, 2631 payload) … 14.7s  ! marker split failed; retrying 4 blocks singly
+    ^18-39 … 8.7s  Furthermore, if one asks what should be understood a
+    ^18-40 … 2.9s  Offering to the Buddhas with one’s own mind is supre
+    ^18-41 … 5.1s  Thus it is said:
+    ^18-42 … 7.2s  That is to say: interest in the Mahāyāna Dharma acco
+[464/726] ^18-43  (1 blk, 103 src, 3258 payload) … 3.3s  There are seven verses analyzing reliance upon a spi
+[465/726] ^18-44  (1 blk, 118 src, 3147 payload) … 1.9s  Reliance is thoroughly taught by way of its support,
+[466/726] ^18-45,^18-46,^18-47,^18-48,^18-49,^18-50,^18-51,^18-52,^18-53,^18-54  (10 blk, 749 src, 4018 payload) … 14.5s  A spiritual friend (*kalyāṇamitra*) is disciplined, 
+[467/726] ^18-55  (1 blk, 47 src, 1754 payload) … 2.6s  Abandoning weariness is for the sake of constantly t
+[468/726] ^18-56,^18-57  (2 blk, 97 src, 1956 payload) … 4.3s  Through honor, material gain, service,
+[469/726] ^18-58,^18-59  (2 blk, 191 src, 2012 payload) … 3.8s  Likewise, regarding the Dharma, the wise,
+[470/726] ^18-60,^18-61  (2 blk, 186 src, 2165 payload) … 2.8s  He has no desire for honor or gain;
+[471/726] ^18-62,^18-63,^18-64  (3 blk, 188 src, 2306 payload) … 5.8s  By practicing the teaching exactly as it was taught,
+[472/726] ^18-65,^18-66  (2 blk, 128 src, 2037 payload) … 2.4s  Having realized through the intellect expertise in t
+[473/726] ^18-67,^18-68  (2 blk, 231 src, 2129 payload) … 3.6s  In order to bring immeasurable sentient beings to fu
+[474/726] ^18-69,^18-70  (2 blk, 232 src, 2404 payload) … 4.4s  One should rely thoroughly upon a spiritual friend (
+[475/726] ^18-71,^18-72,^18-73,^18-74,^18-75,^18-76,^18-77,^18-78,^18-79  (9 blk, 890 src, 3342 payload) … 9.9s  From this point forward, the classification of the m
+[476/726] ^18-80,^18-81,^18-82  (3 blk, 241 src, 2410 payload) … 7.8s  What is the supreme teaching?
+[477/726] ^18-83  (1 blk, 51 src, 1869 payload) … 1.6s  There are twelve verses on the classification of the
+[478/726] ^18-84,^18-85,^18-86,^18-87,^18-88,^18-89,^18-90,^18-91,^18-92,^18-93  (10 blk, 1155 src, 3194 payload) … 16.4s  The steadfast have abandoned the discordant factors 
+[479/726] ^18-94,^18-95,^18-96  (3 blk, 226 src, 2143 payload) … 3.6s  Regarding the objective support of phenomena (*dharm
+[480/726] ^18-97,^18-98  (2 blk, 498 src, 2621 payload) … 8.7s  Because its object is suchness,
+[481/726] ^18-99,^18-100,^18-101,^18-102,^18-103,^18-104,^18-105,^18-106,^18-107  (9 blk, 653 src, 3491 payload) … 5.9s  These should be known as wavering and unwavering,
+[482/726] ^18-108,^18-109,^18-110,^18-111  (4 blk, 604 src, 2337 payload) … 8.6s  That which is not of the nature of meditative equipo
+[483/726] ^18-112,^18-113,^18-114,^18-115,^18-116,^18-117,^18-118,^18-119,^18-120,^18-121  (10 blk, 866 src, 3475 payload) … 11.9s  Those who dwell in the sublime abodes (*brahmavihāra
+[484/726] ^18-122  (1 blk, 53 src, 1999 payload) … 5.8s  The other four verses distinguish between faults and
+[485/726] ^18-123,^18-124,^18-125,^18-126,^18-127  (5 blk, 1192 src, 3225 payload) … 11.6s  ! marker split failed; retrying 5 blocks singly
+    ^18-123 … 2.9s  Bodhisattvas who possess malice,
+    ^18-124 … 2.0s  This refers to a fault; for if the divine abidings (
+    ^18-125 … 11.3s  In that regard, malice and the others are, respectiv
+    ^18-126 … 7.9s  The first three [points] show that [such conduct] ha
+    ^18-127 … 4.8s  Furthermore, an unpleasant reputation and ill-repute
+[486/726] ^18-128  (1 blk, 213 src, 2774 payload) … 2.7s  By means of the three remaining phrases, it is shown
+[487/726] ^18-129,^18-130,^18-131,^18-132  (4 blk, 513 src, 3847 payload) … 9.6s  All these faults do not arise
+[488/726] ^18-133  (1 blk, 90 src, 2352 payload) … 2.8s  Regarding the classification of compassion:
+[489/726] ^18-134,^18-135,^18-136,^18-137,^18-138,^18-139,^18-140,^18-141,^18-142,^18-143  (10 blk, 1108 src, 3301 payload) … 12.5s  Blazing and fallen under the power of the enemy,
+[490/726] ^18-144,^18-145,^18-146  (3 blk, 310 src, 2699 payload) … 6.6s  Those who have utterly lost the path are those posse
+[491/726] ^18-147,^18-148,^18-149,^18-150,^18-151,^18-152,^18-153  (7 blk, 749 src, 2985 payload) … 16.0s  Verses Teaching the Five Results of Compassion
+[492/726] ^18-154,^18-155,^18-156,^18-157  (4 blk, 505 src, 2644 payload) … 6.6s  Verses on Not Abiding in Either Saṃsāra or Nirvāṇa
+[493/726] ^18-158,^18-159,^18-160,^18-161  (4 blk, 581 src, 2994 payload) … 11.7s  Verses on the Thorough Knowledge of Saṃsāra:
+[494/726] ^18-162,^18-163,^18-164,^18-165,^18-166,^18-167,^18-168,^18-169,^18-170,^18-171  (10 blk, 1138 src, 3550 payload) … 17.8s  There are two verses on the classification of compas
+[495/726] ^18-172,^18-173,^18-174,^18-175,^18-176,^18-177,^18-178,^18-179,^18-180,^18-181  (10 blk, 793 src, 2797 payload) … 12.5s  There are five verses on compassion being like a tre
+[496/726] ^18-182,^18-183,^18-184,^18-185,^18-186,^18-187,^18-188,^18-189,^18-190  (9 blk, 1174 src, 3295 payload) … 19.8s  One will not bring sentient beings to full maturity.
+[497/726] ^18-191,^18-192  (2 blk, 242 src, 2459 payload) … 3.4s  The internal condition is established: one should un
+[498/726] ^18-193,^18-194,^18-195  (3 blk, 284 src, 2730 payload) … 3.1s  Verses on the Benefits of Compassion:
+[499/726] ^18-196,^18-197,^18-198,^18-199,^18-200  (5 blk, 482 src, 2589 payload) … 10.1s  Verses on Non-Attachment through Compassion
+[500/726] ^18-201,^18-202,^18-203,^18-204,^18-205,^18-206,^18-207,^18-208,^18-209,^18-210  (10 blk, 963 src, 3167 payload) … 15.0s  There are three verses on how love is distinguished 
+[501/726] ^18-211,^18-212  (2 blk, 95 src, 2519 payload) … 2.7s  As for those who have individually awakened to enlig
+[502/726] ^18-213,^18-214,^18-215,^18-216,^18-217  (5 blk, 534 src, 2549 payload) … 8.1s  A Verse on the Reason for Delighting in Fear
+[503/726] ^18-218,^18-219,^18-220  (3 blk, 500 src, 2886 payload) … 6.6s  Verses on how the suffering of compassion outshines 
+[504/726] ^18-221,^18-222,^18-223  (3 blk, 381 src, 2929 payload) … 7.1s  Verses on the Benefits of Giving Motivated by Compas
+[505/726] ^18-224,^18-225,^18-226  (3 blk, 323 src, 2601 payload) … 6.1s  Verses on Accepting Suffering through Compassion
+[506/726] ^18-227,^18-228,^18-229,^18-230  (4 blk, 584 src, 2767 payload) … 6.9s  Verses on the Three and the Increase of Their Result
+[507/726] ^18-231,^18-232,^18-233  (3 blk, 529 src, 3182 payload) … 8.7s  Verses to Inspire Joy in Generosity
+[508/726] ^18-234,^18-235,^18-236  (3 blk, 443 src, 3201 payload) … 6.0s  Verses on Experiencing Happiness through the Happine
+[509/726] ^18-237,^18-238,^18-239,^18-240,^18-241,^18-242,^18-243  (7 blk, 1122 src, 3633 payload) … 12.5s  There are six verses of instruction on giving with a
+[510/726] ^18-244,^18-245,^18-246,^18-247,^18-248,^18-249,^18-250,^18-251,^18-252  (9 blk, 1026 src, 3859 payload) … 12.2s  I do not desire the happiness that consists in the p
+[511/726] ^18-253,^18-254,^18-255,^18-256,^18-257,^18-258,^18-259,^18-260,^18-261,^18-262  (10 blk, 879 src, 2802 payload) … 11.8s  There are two verses on giving with compassion:
+[512/726] ^18-263,^18-264,^18-265,^18-266,^18-267,^18-268,^18-269,^18-270,^18-271  (9 blk, 486 src, 2448 payload) … 5.9s  In that regard, it is "complete" because it gives bo
+[513/726] ^18-272,^18-273,^18-274,^18-275  (4 blk, 341 src, 2196 payload) … 6.6s  Verses on the Distinction of Enjoyment
+[514/726] ^18-276,^18-277,^18-278,^18-279,^18-280,^18-281,^18-282,^18-283,^18-284,^18-285  (10 blk, 820 src, 3028 payload) … 11.7s  Verses on Compassion for the Full Realization of the
+[515/726] ^18-286,^18-287,^18-288,^18-289,^18-290  (5 blk, 579 src, 2898 payload) … 6.7s  Verse Teaching the Conditions for Compassion
+[516/726] ^18-291,^18-292,^18-293,^18-294,^18-295,^18-296,^18-297,^18-298  (8 blk, 645 src, 3158 payload) … 11.4s  Verses on Great Compassion Itself
+[517/726] ^18-299,^18-300  (2 blk, 195 src, 2274 payload) … 3.7s  Because of meditating on one’s own mind’s love and s
+[518/726] ^18-301,^18-302,^18-303,^18-304,^18-305,^18-306  (6 blk, 776 src, 2945 payload) … 8.8s  Thus, having developed supreme faith in the Bhagavān
+[519/726] ^19-1,^19-2,^19-3,^19-4,^19-5,^19-6,^19-7  (7 blk, 1174 src, 3256 payload) … 11.8s  There are sixteen verses on the classification of a 
+[520/726] ^19-8,^19-9,^19-10  (3 blk, 342 src, 2902 payload) … 10.6s  That which is not of the nature of meditative equipo
+[521/726] ^19-11,^19-12,^19-13,^19-14,^19-15  (5 blk, 451 src, 2763 payload) … 5.9s  The classification of qualities is shown:
+[522/726] ^19-16,^19-17,^19-18,^19-19,^19-20,^19-21,^19-22,^19-23  (8 blk, 1075 src, 3074 payload) … 17.4s  Through regret, one will become impaired,
+[523/726] ^19-24,^19-25,^19-26,^19-27,^19-28,^19-29,^19-30,^19-31,^19-32,^19-33  (10 blk, 721 src, 2969 payload) … 9.4s  For the Sons of the Conquerors who possess a sense o
+[524/726] ^19-34,^19-35,^19-36,^19-37,^19-38,^19-39,^19-40,^19-41,^19-42,^19-43  (10 blk, 898 src, 2986 payload) … 12.2s  Thus, the Son of the Conqueror who possesses a sense
+[525/726] ^19-44,^19-45,^19-46,^19-47,^19-48,^19-49,^19-50,^19-51  (8 blk, 847 src, 2821 payload) … 17.7s  A sense of shame (*hrī*) protects one from all fault
+[526/726] ^19-52,^19-53  (2 blk, 167 src, 1993 payload) … 4.4s  There are seven verses on the analysis of steadfastn
+[527/726] ^19-54,^19-55,^19-56,^19-57,^19-58,^19-59,^19-60,^19-61,^19-62,^19-63  (10 blk, 837 src, 2755 payload) … 18.7s  Diligence, meditative concentration, and wisdom
+[528/726] ^19-64  (1 blk, 51 src, 2009 payload) … 1.4s  The term "innate" (gnyug ma) refers to that which fu
+[529/726] ^19-65,^19-66,^19-67,^19-68,^19-69,^19-70  (6 blk, 802 src, 2871 payload) … 9.5s  By nature and by aspiration,
+[530/726] ^19-71,^19-72  (2 blk, 246 src, 2782 payload) … 2.6s  Just as Mount Meru is not moved
+[531/726] ^19-73,^19-74,^19-75,^19-76,^19-77,^19-78,^19-79,^19-80,^19-81  (9 blk, 827 src, 3166 payload) … 12.8s  There are two verses on the classification of indefa
+[532/726] ^19-82,^19-83,^19-84,^19-85,^19-86,^19-87,^19-88,^19-89,^19-90,^19-91  (10 blk, 801 src, 2648 payload) … 13.3s  There are two verses concerning the knowledge of tre
+[533/726] ^19-92,^19-93,^19-94,^19-95,^19-96  (5 blk, 807 src, 2680 payload) … 9.3s  The definition of the knowledge of the treatises (*ś
+[534/726] ^19-97,^19-98,^19-99,^19-100,^19-101,^19-102,^19-103,^19-104,^19-105  (9 blk, 1147 src, 3537 payload) … 13.5s  There are four verses concerning the knowledge of th
+[535/726] ^19-106  (1 blk, 47 src, 2190 payload) … 9.9s  That which is to be attained are the truths of cessa
+[536/726] ^19-107,^19-108,^19-109,^19-110,^19-111,^19-112,^19-113,^19-114,^19-115,^19-116  (10 blk, 780 src, 2972 payload) … 9.4s  There are three verses that differentiate the Teache
+[537/726] ^19-117,^19-118,^19-119,^19-120,^19-121,^19-122  (6 blk, 478 src, 2468 payload) … 6.6s  Regarding the fourth, a cognition accompanied by ver
+[538/726] ^19-123,^19-124,^19-125,^19-126,^19-127,^19-128,^19-129,^19-130,^19-131,^19-132  (10 blk, 814 src, 2746 payload) … 16.0s  There are four verses analyzing the specific perfect
+[539/726] ^19-133,^19-134,^19-135,^19-136,^19-137,^19-138,^19-139,^19-140  (8 blk, 897 src, 3112 payload) … 8.2s  For one who is intensely diligent in the teaching, w
+[540/726] ^19-141,^19-142,^19-143,^19-144,^19-145,^19-146,^19-147,^19-148,^19-149,^19-150  (10 blk, 878 src, 3426 payload) … 12.6s  There are four verses on the classification of the a
+[541/726] ^19-151,^19-152,^19-153,^19-154,^19-155,^19-156,^19-157,^19-158,^19-159,^19-160  (10 blk, 862 src, 2991 payload) … 13.5s  Having attained continuous meditation,
+[542/726] ^19-161  (1 blk, 68 src, 1963 payload) … 2.3s  That collection is the ultimate, because it is subsu
+[543/726] ^19-162,^19-163,^19-164,^19-165,^19-166  (5 blk, 454 src, 2443 payload) … 9.6s  There are three verses analyzing the applications of
+[544/726] ^19-167  (1 blk, 209 src, 2091 payload) … 3.4s  By means of these fourteen aspects, the bodhisattvas
+[545/726] ^19-168  (1 blk, 201 src, 2565 payload) … 6.9s  What is the nature of the antidote? It is because, b
+[546/726] ^19-169  (1 blk, 230 src, 2826 payload) … 2.3s  What is meant by "entering"? It refers to entering t
+[547/726] ^19-170  (1 blk, 78 src, 2929 payload) … 3.0s  What is it like in terms of the focal object?
+[548/726] ^19-171  (1 blk, 65 src, 2589 payload) … 1.6s  What is meant by "mental engagement"? It is because 
+[549/726] ^19-172  (1 blk, 104 src, 2294 payload) … 3.9s  What is it like in terms of attainment?
+[550/726] ^19-173  (1 blk, 103 src, 2031 payload) … 3.2s  What is meant by "in accordance"? It is because, bei
+[551/726] ^19-174  (1 blk, 177 src, 2138 payload) … 4.9s  What is meant by "following after"? It is because on
+[552/726] ^19-175,^19-176,^19-177,^19-178  (4 blk, 429 src, 2863 payload) … 4.7s  What is thorough knowledge? It is the thorough knowl
+[553/726] ^19-179  (1 blk, 180 src, 2083 payload) … 3.0s  What is it like in terms of birth?
+[554/726] ^19-180  (1 blk, 129 src, 2304 payload) … 5.2s  What is meant by "great"? It is because, due to the 
+[555/726] ^19-181  (1 blk, 117 src, 2473 payload) … 2.4s  What is meant by "supremacy"? It is because those wh
+[556/726] ^19-182  (1 blk, 108 src, 2508 payload) … 5.4s  What is it like through cultivation?
+[557/726] ^19-183  (1 blk, 93 src, 2273 payload) … 1.9s  What is meant by "perfectly accomplishing"? It is be
+[558/726] ^19-184,^19-185,^19-186,^19-187,^19-188,^19-189,^19-190,^19-191,^19-192  (9 blk, 1069 src, 3342 payload) … 13.1s  There are five verses analyzing the right abandonmen
+[559/726] ^19-193,^19-194,^19-195,^19-196,^19-197,^19-198,^19-199,^19-200,^19-201,^19-202  (10 blk, 915 src, 3489 payload) … 15.5s  Regarding the tenth [ground], the conferral of empow
+[560/726] ^19-203,^19-204,^19-205,^19-206  (4 blk, 256 src, 2448 payload) … 4.7s  One correctly and thoroughly settles [the mind].
+[561/726] ^19-207,^19-208,^19-209,^19-210,^19-211,^19-212  (6 blk, 568 src, 2610 payload) … 15.1s  There are five verses analyzing the bases of miracul
+[562/726] ^19-213,^19-214,^19-215  (3 blk, 208 src, 2461 payload) … 5.4s  Based upon the perfection of meditative concentratio
+[563/726] ^19-216,^19-217  (2 blk, 143 src, 2152 payload) … 6.7s  What are the four types of methods?
+[564/726] ^19-218  (1 blk, 118 src, 1845 payload) … 2.1s  Among the eight formative factors of abandonment (*p
+[565/726] ^19-219  (1 blk, 41 src, 2007 payload) … 1.9s  Pliancy is that which provides benefit.
+[566/726] ^19-220  (1 blk, 141 src, 2130 payload) … 5.5s  Mindfulness and vigilant awareness serve to closely 
+[567/726] ^19-221  (1 blk, 133 src, 2197 payload) … 2.6s  Volition and equanimity are the methods of the remed
+[568/726] ^19-222,^19-223  (2 blk, 155 src, 2399 payload) … 3.5s  What are the six modes of actualization?
+[569/726] ^19-224  (1 blk, 124 src, 2055 payload) … 4.8s  In that regard, "seeing" refers to the five types of
+[570/726] ^19-225  (1 blk, 167 src, 2053 payload) … 3.2s  The instructions consist of the six superknowledges 
+[571/726] ^19-226  (1 blk, 122 src, 2393 payload) … 2.7s  As for "sporting through abiding": it is in this way
+[572/726] ^19-227,^19-228  (2 blk, 232 src, 2726 payload) … 2.7s  Aspiration refers to that knowledge of aspiration by
+[573/726] ^19-229,^19-230  (2 blk, 61 src, 2316 payload) … 7.4s  Regarding mastery (*vaśitā*), it is also from that s
+[574/726] ^19-231  (1 blk, 148 src, 1832 payload) … 2.9s  The attainment of the Dharma refers to the attainmen
+[575/726] ^19-232,^19-233,^19-234,^19-235,^19-236,^19-237  (6 blk, 548 src, 2602 payload) … 10.8s  ! marker split failed; retrying 6 blocks singly
+    ^19-232 … 1.9s  Verses on the Classification of the Faculties:
+    ^19-233 … 2.3s  One should know it to be the basis,
+    ^19-234 … 7.1s  The basis of the faculty of faith is awakening; this
+    ^19-235 … 2.3s  The basis of the faculty of diligence is the conduct
+    ^19-236 … 2.4s  The basis of the faculty of mindfulness is the learn
+    ^19-237 … 4.0s  The basis of the faculty of concentration is calm ab
+[576/726] ^19-238,^19-239,^19-240  (3 blk, 199 src, 2457 payload) … 7.1s  Verses on the Analysis of the Powers
+[577/726] ^19-241,^19-242,^19-243,^19-244,^19-245,^19-246,^19-247,^19-248,^19-249,^19-250  (10 blk, 1167 src, 3119 payload) … 17.3s  There are seven verses analyzing the branches of enl
+[578/726] ^19-251,^19-252,^19-253,^19-254,^19-255,^19-256,^19-257,^19-258  (8 blk, 1117 src, 3220 payload) … 17.6s  Therefore, his entire body is constantly satiated wi
+[579/726] ^19-259,^19-260,^19-261,^19-262,^19-263,^19-264,^19-265,^19-266,^19-267,^19-268  (10 blk, 1011 src, 4069 payload) … 13.4s  A bodhisattva endowed with such qualities proceeds l
+[580/726] ^19-269,^19-270,^19-271,^19-272,^19-273,^19-274,^19-275,^19-276,^19-277  (9 blk, 1107 src, 3491 payload) … 14.8s  There are two verses on the analysis of the branches
+[581/726] ^19-278,^19-279  (2 blk, 161 src, 2911 payload) … 6.2s  Through right samādhi, one cultivates the antidote t
+[582/726] ^19-280,^19-281,^19-282,^19-283,^19-284,^19-285,^19-286,^19-287,^19-288,^19-289  (10 blk, 958 src, 3193 payload) … 23.9s  There are three verses distinguishing *śamatha* and 
+[583/726] ^19-290,^19-291,^19-292,^19-293,^19-294,^19-295,^19-296,^19-297,^19-298,^19-299  (10 blk, 926 src, 2874 payload) … 19.0s  The *śamatha* and *vipaśyanā* of Bodhisattvas are he
+[584/726] ^19-300,^19-301,^19-302,^19-303,^19-304,^19-305,^19-306,^19-307,^19-308,^19-309  (10 blk, 1094 src, 3359 payload) … 12.5s  There are two verses on the classification of skill 
+[585/726] ^19-310,^19-311,^19-312,^19-313,^19-314,^19-315,^19-316,^19-317,^19-318,^19-319  (10 blk, 946 src, 2958 payload) … 11.9s  There are three verses on the classification of *dhā
+[586/726] ^19-320  (1 blk, 86 src, 1872 payload) … 1.5s  This is the classification of dhāraṇī; its function 
+[587/726] ^19-321,^19-322,^19-323,^19-324,^19-325,^19-326,^19-327,^19-328,^19-329,^19-330  (10 blk, 1054 src, 3068 payload) … 11.6s  There are three verses on the classification of aspi
+[588/726] ^19-331,^19-332,^19-333  (3 blk, 223 src, 2733 payload) … 6.7s  “Great” refers to the ten great aspirations of those
+[589/726] ^19-334,^19-335,^19-336,^19-337,^19-338,^19-339,^19-340,^19-341,^19-342,^19-343  (10 blk, 1100 src, 3140 payload) … 10.7s  There are three verses that distinguish the three *s
+[590/726] ^19-344,^19-345,^19-346,^19-347  (4 blk, 362 src, 2403 payload) … 6.4s  For the sake of thorough knowledge, abandonment,
+[591/726] ^19-348,^19-349,^19-350,^19-351,^19-352,^19-353,^19-354,^19-355,^19-356,^19-357  (10 blk, 908 src, 2963 payload) … 15.7s  There are two verses on the analysis of the summarie
+[592/726] ^19-358,^19-359  (2 blk, 339 src, 2734 payload) … 10.3s  The meaning of selflessness (*anātman*) is the meani
+[593/726] ^19-360  (1 blk, 170 src, 2670 payload) … 3.3s  Furthermore, the meaning of the dependent nature (*p
+[594/726] ^19-361,^19-362,^19-363,^19-364,^19-365,^19-366,^19-367  (7 blk, 1096 src, 3985 payload) … 15.2s  Because they arise from unsuitable causes,
+[595/726] ^19-368,^19-369,^19-370,^19-371,^19-372,^19-373  (6 blk, 1148 src, 3530 payload) … 16.3s  Furthermore, no other cause is observed. Therefore, 
+[596/726] ^19-374,^19-375,^19-376,^19-377,^19-378  (5 blk, 1009 src, 3714 payload) … 15.8s  Furthermore, if a produced conditioned phenomenon (*
+[597/726] ^19-379,^19-380,^19-381,^19-382,^19-383  (5 blk, 937 src, 3603 payload) … 18.7s  The Blessed One has taught that conditioned phenomen
+[598/726] ^19-384,^19-385,^19-386,^19-387  (4 blk, 1113 src, 3736 payload) … 25.7s  Therefore, just as in the case of yogurt, if it deve
+[599/726] ^19-388,^19-389,^19-390,^19-391,^19-392  (5 blk, 1138 src, 3821 payload) … 23.8s  The mind is also the master of the *saṃskāras* (form
+[600/726] ^19-393,^19-394,^19-395,^19-396,^19-397,^19-398,^19-399,^19-400,^19-401,^19-402  (10 blk, 1151 src, 4240 payload) … 16.7s  Furthermore, in order to establish the internal [con
+[601/726] ^19-403,^19-404,^19-405,^19-406,^19-407,^19-408,^19-409,^19-410,^19-411,^19-412  (10 blk, 1107 src, 3140 payload) … 21.7s  Transformation (*vipariṇāma*) refers to that which o
+[602/726] ^19-413,^19-414,^19-415,^19-416,^19-417,^19-418,^19-419,^19-420,^19-421,^19-422  (10 blk, 1094 src, 3518 payload) … 15.0s  If that [cause] were not characterized by a distinct
+[603/726] ^19-423,^19-424,^19-425,^19-426,^19-427,^19-428  (6 blk, 1166 src, 3190 payload) … 12.7s  If something were indestructible from the very begin
+[604/726] ^19-429,^19-430,^19-431,^19-432,^19-433,^19-434,^19-435,^19-436,^19-437,^19-438  (10 blk, 1039 src, 3933 payload) … 13.2s  Furthermore, it is also untenable to claim that [the
+[605/726] ^19-439,^19-440,^19-441,^19-442,^19-443  (5 blk, 761 src, 3053 payload) … 14.1s  Because it is untenable for that which arises in the
+[606/726] ^19-444,^19-445,^19-446,^19-447,^19-448,^19-449,^19-450,^19-451,^19-452,^19-453  (10 blk, 1149 src, 3235 payload) … 14.2s  ! marker split failed; retrying 10 blocks singly
+    ^19-444 … 2.1s  Now, the momentariness of external phenomena will be
+    ^19-445 … 3.1s  The elements and the six types of objects
+    ^19-446 … 3.8s  Because it is related to those elements,
+    ^19-447 … 4.5s  Because it functions in dependence upon fuel,
+    ^19-448 … 8.0s  What is that external [matter]?
+    ^19-449 … 2.4s  In both of those cases, it would not be possible for
+    ^19-450 … 2.2s  Furthermore, this is because there is no subsequent 
+    ^19-451 … 1.5s  Because of increase and decrease.
+    ^19-452 … 2.9s  That which abides does not become something that mov
+    ^19-453 … 5.1s  There is neither increase nor decrease, for it remai
+[607/726] ^19-454,^19-455,^19-456,^19-457,^19-458,^19-459,^19-460,^19-461,^19-462,^19-463  (10 blk, 966 src, 2881 payload) … 14.0s  Earth is [momentary] because it is connected to thos
+[608/726] ^19-464,^19-465,^19-466,^19-467,^19-468  (5 blk, 486 src, 2786 payload) … 6.9s  For the sake of the metrical composition, color and 
+[609/726] ^19-469,^19-470,^19-471,^19-472  (4 blk, 1166 src, 3333 payload) … 13.3s  Furthermore, through questioning as well, all condit
+[610/726] ^19-473,^19-474,^19-475,^19-476,^19-477  (5 blk, 1024 src, 4721 payload) … 14.7s  Furthermore, in this regard, one should ask: “Do you
+[611/726] ^19-478,^19-479,^19-480,^19-481,^19-482,^19-483,^19-484,^19-485,^19-486  (9 blk, 1077 src, 3846 payload) … 12.5s  In order to thoroughly establish the selflessness of
+[612/726] ^19-487,^19-488,^19-489,^19-490,^19-491,^19-492,^19-493,^19-494  (8 blk, 967 src, 3435 payload) … 15.3s  Likewise, as for abiding and disintegration,
+[613/726] ^19-495,^19-496,^19-497,^19-498,^19-499,^19-500  (6 blk, 1192 src, 3669 payload) … 17.5s  If "observation" (*upalabdhi*) means being apprehend
+[614/726] ^19-501,^19-502,^19-503,^19-504,^19-505,^19-506,^19-507,^19-508,^19-509,^19-510  (10 blk, 1024 src, 3678 payload) …     ! attempt 1/6 failed (The read operation timed out); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^19-501: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEU-en.md  (2990/3616 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEU-en.jsonl
+calls  726 planned for 3616 blocks; 2990 blocks translated
+note   10 batch(es) fell back to one-block calls: ^7-1,^7-2,^7-3,^7-4,^7-5,^7-6,^7-7,^7-8,^7-9,^7-10; ^9-72,^9-73,^9-74,^9-75,^9-76,^9-77,^9-78,^9-79,^9-80,^9-81; ^9-82,^9-83,^9-84,^9-85,^9-86; ^12-203,^12-204; ^17-320,^17-321,^17-322,^17-323,^17-324 …
+note   558 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^1-1: 1→8, ^1-2: 1→6, ^1-3: 1→7, ^1-4: 1→5, ^1-11: 1→6, ^1-13: 1→8, ^1-16: 1→2, ^1-19: 1→4, ^1-21: 1→3 …
+note   run stopped early at ^19-501; re-run to resume
+
+===== 2026-12-21T13:13:49 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 557 total, 0 already in ledger, 557 to do
+batching   : 28 call(s) for 557 heading(s)
+[1/28] 20 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^0: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEU-en.md  (0 heading(s) translated this run)
+
+===== 2026-12-22T16:38:48 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3616 total, 2990 already in ledger, 626 to do
+batching   : 113 calls for 626 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/113] ^19-501,^19-502,^19-503,^19-504,^19-505,^19-506,^19-507,^19-508,^19-509,^19-510  (10 blk, 1024 src, 3678 payload) … 17.2s  If they were identical, it would follow that the agg
+[2/113] ^19-511,^19-512,^19-513,^19-514  (4 blk, 581 src, 2820 payload) … 8.2s  In the world, fuel such as wood is seen even without
+[3/113] ^19-515,^19-516  (2 blk, 1036 src, 3315 payload) … 10.9s  If it is argued that the person—whoever they may be,
+[4/113] ^19-517,^19-518,^19-519,^19-520,^19-521,^19-522  (6 blk, 1112 src, 3375 payload) … 20.0s  If one asserts that [the person] exists substantiall
+[5/113] ^19-523,^19-524,^19-525,^19-526,^19-527,^19-528,^19-529,^19-530  (8 blk, 1185 src, 3521 payload) … 
+===== 2026-12-22T17:45:10 blocks
+source     : 1-SOURCES/Commentaries/Va_3CEU.md
+target     : english (en)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+blocks     : 3616 total, 3012 already in ledger, 604 to do
+batching   : 109 calls for 604 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/109] ^19-523,^19-524,^19-525,^19-526,^19-527,^19-528,^19-529,^19-530  (8 blk, 1185 src, 3521 payload) … 16.1s  Because it is not an agent, because it is impermanen
+[2/109] ^19-531,^19-532,^19-533,^19-534,^19-535,^19-536,^19-537  (7 blk, 1112 src, 3804 payload) … 16.7s  In this way, all phenomena
+[3/109] ^19-538,^19-539,^19-540,^19-541,^19-542,^19-543  (6 blk, 1096 src, 3552 payload) … 18.2s  The states of affliction (*saṃkleśa*) and purificati
+[4/109] ^19-544,^19-545,^19-546,^19-547,^19-548,^19-549  (6 blk, 786 src, 4231 payload) … 13.4s  Nor is it for the sake of becoming habituated to tha
+[5/109] ^19-550,^19-551,^19-552  (3 blk, 251 src, 2777 payload) … 3.6s  Thus, the bodhisattva who is
+[6/109] ^20-1,^20-2,^20-3,^20-4,^20-5  (5 blk, 421 src, 2458 payload) … 5.8s  There are three verses that analyze the great wonder
+[7/109] ^20-6,^20-7  (2 blk, 255 src, 2302 payload) … 4.1s  Regarding this, by means of two verses, the great wo
+[8/109] ^20-8  (1 blk, 212 src, 2297 payload) … 3.2s  The third verse explains the great wonder of the fru
+[9/109] ^20-9,^20-10,^20-11,^20-12,^20-13  (5 blk, 629 src, 3170 payload) … 9.1s  Verses Analyzing What Is Not Wondrous
+[10/109] ^20-14,^20-15,^20-16,^20-17,^20-18,^20-19  (6 blk, 514 src, 3067 payload) … 8.0s  There are three verses on the equality of the mind:
+[11/109] ^20-20,^20-21  (2 blk, 226 src, 2217 payload) … 6.4s  Sentient beings do not possess an equal love for the
+[12/109] ^20-22,^20-23,^20-24,^20-25,^20-26  (5 blk, 379 src, 2424 payload) … 5.4s  Regarding the perfections, equanimity of mind in gen
+[13/109] ^20-27  (1 blk, 58 src, 1894 payload) … 1.2s  There are sixteen verses that analyze the nature of 
+[14/109] ^20-28,^20-29,^20-30,^20-31  (4 blk, 500 src, 2474 payload) … 13.5s  Making [beings] into suitable vessels,
+[15/109] ^20-32  (1 blk, 82 src, 2225 payload) … 1.6s  The remaining verses demonstrate that the act of ben
+[16/109] ^20-33,^20-34,^20-35,^20-36,^20-37  (5 blk, 610 src, 2893 payload) … 5.7s  Those who always sustain sentient beings
+[17/109] ^20-38,^20-39,^20-40,^20-41,^20-42,^20-43,^20-44,^20-45  (8 blk, 812 src, 3166 payload) … 9.8s  Because they constantly inspire faith in all sentien
+[18/109] ^20-46,^20-47,^20-48,^20-49,^20-50  (5 blk, 753 src, 2573 payload) … 7.4s  They keep secret from sentient beings those things t
+[19/109] ^20-51,^20-52,^20-53,^20-54,^20-55  (5 blk, 660 src, 3334 payload) … 6.3s  Regarding thorough affliction and complete purificat
+[20/109] ^20-56,^20-57,^20-58,^20-59  (4 blk, 598 src, 3010 payload) … 7.5s  Those who, in order to bring sentient beings to matu
+[21/109] ^20-60,^20-61,^20-62,^20-63  (4 blk, 522 src, 3081 payload) … 13.4s  Those who desire to attain
+[22/109] ^20-64,^20-65,^20-66,^20-67  (4 blk, 544 src, 2939 payload) … 5.6s  They are intensely diligent in the welfare of sentie
+[23/109] ^20-68,^20-69,^20-70,^20-71,^20-72,^20-73,^20-74,^20-75  (8 blk, 720 src, 3136 payload) … 11.3s  There are two verses on the classification of return
+[24/109] ^20-76,^20-77,^20-78  (3 blk, 364 src, 2558 payload) … 9.2s  Verses on the Classification of the Aspiration
+[25/109] ^20-79,^20-80,^20-81  (3 blk, 448 src, 2760 payload) … 3.5s  The Verse Analyzing the Non-Wastage of Application
+[26/109] ^20-82,^20-83,^20-84,^20-85,^20-86,^20-87  (6 blk, 434 src, 2973 payload) … 3.7s  There are two verses concerning the classification o
+[27/109] ^20-88,^20-89,^20-90,^20-91  (4 blk, 484 src, 2422 payload) … 9.9s  There are two verses distinguishing the dharmas that
+[28/109] ^20-92,^20-93,^20-94,^20-95,^20-96,^20-97,^20-98  (7 blk, 542 src, 2917 payload) … 6.3s  There are two verses distinguishing between artifici
+[29/109] ^20-99,^20-100,^20-101,^20-102  (4 blk, 383 src, 2373 payload) … 3.3s  Verses on the Classification of Discipline
+[30/109] ^20-103,^20-104,^20-105,^20-106,^20-107,^20-108,^20-109,^20-110  (8 blk, 1064 src, 3241 payload) … 8.2s  There are three verses analyzing the prophecy:
+[31/109] ^20-111,^20-112  (2 blk, 255 src, 2937 payload) … 2.9s  Furthermore, the prophecy concerning the field and s
+[32/109] ^20-113,^20-114,^20-115,^20-116,^20-117,^20-118,^20-119,^20-120,^20-121  (9 blk, 992 src, 3752 payload) … 8.6s  The sixth root verse concerning the classification o
+[33/109] ^20-122,^20-123,^20-124,^20-125  (4 blk, 363 src, 2682 payload) … 4.6s  There are six root verses that analyze the things th
+[34/109] ^20-126,^20-127,^20-128,^20-129  (4 blk, 391 src, 2630 payload) … 6.3s  There are two verses that analyze the constant pract
+[35/109] ^20-130,^20-131,^20-132,^20-133,^20-134  (5 blk, 491 src, 2663 payload) … 6.6s  The sixth root verse, which analyzes the primary ent
+[36/109] ^20-135,^20-136,^20-137,^20-138,^20-139,^20-140  (6 blk, 637 src, 2895 payload) … 7.8s  There are four verses on the analysis of the present
+[37/109] ^20-141,^20-142  (2 blk, 263 src, 2604 payload) … 4.1s  In that regard, the systematic presentation of the f
+[38/109] ^20-143  (1 blk, 275 src, 2453 payload) … 4.0s  The presentation of the truths is established in rel
+[39/109] ^20-144,^20-145,^20-146,^20-147,^20-148,^20-149  (6 blk, 792 src, 3499 payload) … 11.5s  The presentation of the designation of reasoning (*y
+[40/109] ^20-150,^20-151,^20-152,^20-153,^20-154,^20-155  (6 blk, 482 src, 2923 payload) … 10.1s  The presentation of the three vehicles should be und
+[41/109] ^20-156,^20-157,^20-158,^20-159,^20-160,^20-161,^20-162,^20-163  (8 blk, 674 src, 2468 payload) … 10.3s  Verses on the Classification of Thorough Investigati
+[42/109] ^20-164,^20-165,^20-166,^20-167,^20-168,^20-169,^20-170,^20-171,^20-172,^20-173  (10 blk, 1065 src, 3460 payload) … 9.5s  There are eight verses that analyze the thorough kno
+[43/109] ^20-174,^20-175,^20-176,^20-177,^20-178,^20-179,^20-180,^20-181,^20-182  (9 blk, 983 src, 3097 payload) … 21.2s  Whatever constitutes one’s own abiding,
+[44/109] ^20-183,^20-184,^20-185,^20-186,^20-187,^20-188  (6 blk, 1083 src, 3654 payload) … 12.9s  This fully demonstrates how, by thoroughly knowing t
+[45/109] ^20-189,^20-190,^20-191,^20-192,^20-193,^20-194,^20-195,^20-196  (8 blk, 1145 src, 3773 payload) … 12.2s  ! marker split failed; retrying 8 blocks singly
+    ^20-189 … 8.4s  Because one attains mastery over conceptualization b
+    ^20-190 … 1.4s  Having obscured reality itself for the childish,
+    ^20-191 … 4.8s  The unreal appears everywhere;
+    ^20-192 … 2.7s  This demonstrates how, for ordinary beings, only unr
+    ^20-193 … 3.2s  One should understand that the non-apparent and the 
+    ^20-194 … 4.6s  One should understand that the non-appearance of non
+    ^20-195 … 2.5s  One should also understand that this very state is l
+    ^20-196 … 2.2s  In every respect, for the sake of the great purpose,
+[46/109] ^20-197,^20-198  (2 blk, 354 src, 2995 payload) … 4.6s  This is the thorough knowledge of the authentic meth
+[47/109] ^20-199,^20-200,^20-201,^20-202,^20-203,^20-204,^20-205  (7 blk, 542 src, 3170 payload) … 8.8s  Verses on the Analysis of the Immeasurables
+[48/109] ^20-206,^20-207,^20-208,^20-209,^20-210,^20-211,^20-212,^20-213,^20-214  (9 blk, 887 src, 2762 payload) … 11.0s  There are two verses that analyze the fruits of the 
+[49/109] ^20-215,^20-216,^20-217,^20-218,^20-219,^20-220,^20-221,^20-222,^20-223,^20-224  (10 blk, 963 src, 2932 payload) … 11.7s  There are two verses that analyze the Great Vehicle 
+[50/109] ^20-225  (1 blk, 129 src, 2114 payload) … 2.4s  The very nature of the great enlightened activity of
+[51/109] ^20-226,^20-227,^20-228,^20-229,^20-230,^20-231,^20-232  (7 blk, 708 src, 2974 payload) … 10.9s  There are two verses that analyze the *Mahāyānasaṃgr
+[52/109] ^20-233,^20-234,^20-235,^20-236,^20-237,^20-238,^20-239,^20-240,^20-241,^20-242  (10 blk, 851 src, 2931 payload) … 15.4s  There are ten verses classifying the bodhisattvas:
+[53/109] ^20-243,^20-244,^20-245,^20-246,^20-247,^20-248,^20-249,^20-250,^20-251,^20-252  (10 blk, 961 src, 3558 payload) … 16.4s  In that regard, “steadfast” means that once diligenc
+[54/109] ^20-253,^20-254,^20-255,^20-256,^20-257,^20-258,^20-259,^20-260,^20-261,^20-262  (10 blk, 1013 src, 3091 payload) … 11.6s  Dispelling suffering and not creating suffering;
+[55/109] ^20-263,^20-264,^20-265,^20-266,^20-267,^20-268,^20-269,^20-270,^20-271,^20-272  (10 blk, 910 src, 3230 payload) … 10.3s  Heedfulness regarding the Dharma is for the purpose 
+[56/109] ^20-273,^20-274,^20-275,^20-276  (4 blk, 289 src, 2429 payload) … 5.5s  “Endowed with application” means being endowed with 
+[57/109] ^20-277,^20-278,^20-279,^20-280,^20-281,^20-282,^20-283  (7 blk, 1016 src, 3015 payload) … 7.4s  There are eight verses that generally classify the n
+[58/109] ^20-284,^20-285,^20-286,^20-287,^20-288,^20-289,^20-290  (7 blk, 1150 src, 4016 payload) … 11.0s  Here, by way of realizing mind (*citta*), mentation 
+[59/109] ^20-291,^20-292,^20-293,^20-294,^20-295,^20-296,^20-297,^20-298,^20-299,^20-300  (10 blk, 1038 src, 4262 payload) … 14.4s  Through realizing what has been accomplished and rea
+[60/109] ^20-301,^20-302,^20-303,^20-304,^20-305  (5 blk, 357 src, 2802 payload) … 4.1s  “Subsequent realization” (*anvaya-prativedha*) is so
+[61/109] ^21-1,^21-2,^21-3,^21-4,^21-5,^21-6,^21-7,^21-8,^21-9,^21-10  (10 blk, 764 src, 2717 payload) … 6.1s  There are two verses on the classification of the si
+[62/109] ^21-11,^21-12  (2 blk, 98 src, 2193 payload) … 1.9s  Among these five signs, compassion is to be understo
+[63/109] ^21-13,^21-14,^21-15,^21-16,^21-17,^21-18,^21-19,^21-20,^21-21  (9 blk, 855 src, 2821 payload) … 8.9s  There are three verses distinguishing between househ
+[64/109] ^21-22,^21-23,^21-24,^21-25,^21-26,^21-27  (6 blk, 647 src, 2812 payload) … 5.7s  The sixth root verse, which analyzes the *adhyāśaya*
+[65/109] ^21-28,^21-29,^21-30,^21-31,^21-32,^21-33  (6 blk, 596 src, 2798 payload) … 6.8s  The Verse on the Classification of Embracing
+[66/109] ^21-34,^21-35,^21-36,^21-37,^21-38,^21-39,^21-40  (7 blk, 654 src, 2689 payload) … 8.1s  Verses on the Classification of Birth
+[67/109] ^21-41,^21-42  (2 blk, 164 src, 2223 payload) … 5.1s  The Summary Verses for the Analysis of the Abidings 
+[68/109] ^21-43,^21-44,^21-45,^21-46,^21-47,^21-48,^21-49,^21-50,^21-51,^21-52  (10 blk, 977 src, 3129 payload) … 9.0s  There are five verses concerning the classification 
+[69/109] ^21-53,^21-54,^21-55,^21-56,^21-57,^21-58,^21-59,^21-60,^21-61  (9 blk, 1146 src, 3309 payload) … 17.2s  Regarding the third: while abiding in the supreme bl
+[70/109] ^21-62  (1 blk, 81 src, 2074 payload) … 1.2s  Enlightenment is itself utterly pure, because all fo
+[71/109] ^21-63,^21-64,^21-65,^21-66,^21-67,^21-68,^21-69,^21-70  (8 blk, 956 src, 2963 payload) … 11.5s  Regarding the classification of individuals specific
+[72/109] ^21-71,^21-72,^21-73,^21-74,^21-75,^21-76,^21-77,^21-78  (8 blk, 1147 src, 3470 payload) … 9.4s  Regarding the sixth:
+[73/109] ^21-79,^21-80,^21-81,^21-82,^21-83,^21-84,^21-85,^21-86,^21-87,^21-88  (10 blk, 1158 src, 3411 payload) … 11.5s  There are five verses concerning the presentation of
+[74/109] ^21-89,^21-90,^21-91,^21-92  (4 blk, 413 src, 2869 payload) … 4.0s  The engagement of knowing that and so forth consists
+[75/109] ^21-93,^21-94,^21-95,^21-96,^21-97,^21-98,^21-99  (7 blk, 713 src, 3010 payload) … 6.8s  Beginning from the presentation of the aggregates (*
+[76/109] ^21-100,^21-101,^21-102,^21-103,^21-104,^21-105,^21-106,^21-107,^21-108  (9 blk, 1033 src, 3607 payload) … 8.6s  There are three verses concerning the establishment 
+[77/109] ^21-109  (1 blk, 200 src, 2861 payload) … 1.9s  Furthermore, both the cultivation of the stages (*bh
+[78/109] ^21-110,^21-111,^21-112,^21-113,^21-114,^21-115,^21-116,^21-117,^21-118,^21-119  (10 blk, 840 src, 4040 payload) … 6.6s  There are two verses concerning the classification o
+[79/109] ^21-120,^21-121,^21-122  (3 blk, 278 src, 2229 payload) … 4.3s  Being without attachment refers to [being free from 
+[80/109] ^21-123  (1 blk, 1506 src, 3470 payload) … long block, 2 parts … 15.1s  There are two verses that distinguish the signs of a
+[81/109] ^21-124,^21-125,^21-126,^21-127  (4 blk, 267 src, 1518 payload) … 5.6s  Regarding that, loving-kindness (*maitrī*) is the an
+[82/109] ^21-128,^21-129,^21-130,^21-131,^21-132,^21-133  (6 blk, 915 src, 2879 payload) … 11.1s  Verses Analyzing the Benefits of That Very [Attainme
+[83/109] ^21-134,^21-135,^21-136,^21-137,^21-138,^21-139,^21-140,^21-141,^21-142,^21-143  (10 blk, 1140 src, 3033 payload) … 13.4s  There are nine verses analyzing the etymological def
+[84/109] ^21-144,^21-145,^21-146,^21-147,^21-148,^21-149,^21-150,^21-151,^21-152,^21-153  (10 blk, 959 src, 3511 payload) … 12.2s  In this [stage], although one is intensely diligent 
+[85/109] ^21-154,^21-155,^21-156,^21-157,^21-158,^21-159,^21-160,^21-161  (8 blk, 1027 src, 3144 payload) … 11.8s  Because the two, like clouds, pervade the space-like
+[86/109] ^21-162,^21-163,^21-164,^21-165,^21-166,^21-167,^21-168  (7 blk, 447 src, 2868 payload) … 6.8s  Table of Contents
+[87/109] ^21-169,^21-170,^21-171,^21-172,^21-173,^21-174,^21-175  (7 blk, 658 src, 2718 payload) … 8.4s  The sixth root verse on the classification of conduc
+[88/109] ^21-176,^21-177,^21-178,^21-179,^21-180  (5 blk, 647 src, 2945 payload) … 9.5s  ! marker split failed; retrying 5 blocks singly
+    ^21-176 … 2.2s  There are many verses that analyze the qualities of 
+    ^21-177 … 2.0s  This is a single verse:
+    ^21-178 … 3.1s  I prostrate to you who intend the benefit and happin
+    ^21-179 … 2.6s  The intention for happiness itself is demonstrated b
+    ^21-180 … 2.1s  The intention of benefit itself is demonstrated thro
+[89/109] ^21-181,^21-182,^21-183,^21-184,^21-185  (5 blk, 756 src, 3358 payload) … 8.8s  Verses on the Classification of the Liberations (*vi
+[90/109] ^21-186,^21-187,^21-188  (3 blk, 584 src, 3296 payload) … 7.7s  Verses on the Classification of the Absence of Affli
+[91/109] ^21-189,^21-190,^21-191,^21-192,^21-193,^21-194  (6 blk, 749 src, 3638 payload) … 7.8s  Verses on the Analysis of Knowledge Resulting from A
+[92/109] ^21-195,^21-196,^21-197,^21-198  (4 blk, 493 src, 2364 payload) … 6.0s  Verses on the Analysis of the Perfect Specific Under
+[93/109] ^21-199,^21-200,^21-201  (3 blk, 618 src, 3281 payload) … 9.8s  Verses on the Analysis of the Superknowledges (Abhij
+[94/109] ^21-202,^21-203,^21-204  (3 blk, 334 src, 3379 payload) … 4.2s  Verses on the Analysis of the Major and Minor Marks
+[95/109] ^21-205,^21-206,^21-207,^21-208,^21-209,^21-210  (6 blk, 538 src, 2779 payload) … 5.9s  Verses on the Analysis of Complete Purity
+[96/109] ^21-211,^21-212,^21-213,^21-214,^21-215,^21-216,^21-217  (7 blk, 952 src, 2894 payload) … 12.3s  Verses on the Analysis of the Powers (*bala-vibhāga-
+[97/109] ^21-218,^21-219,^21-220  (3 blk, 416 src, 2726 payload) … 4.7s  Verses on the Classification of the Fearlessnesses
+[98/109] ^21-221,^21-222,^21-223  (3 blk, 558 src, 3020 payload) … 6.3s  The Three Ways of Being Unprotected and the Verse on
+[99/109] ^21-224,^21-225,^21-226,^21-227  (4 blk, 666 src, 3512 payload) … 5.2s  The Verse on the Complete Destruction of Latent Tend
+[100/109] ^21-228,^21-229,^21-230  (3 blk, 384 src, 3262 payload) … 4.2s  The Verse Analyzing the State of Being Without Forge
+[101/109] ^21-231,^21-232,^21-233,^21-234  (4 blk, 469 src, 2824 payload) … 5.2s  Verses on the Analysis of Great Compassion
+[102/109] ^21-235,^21-236,^21-237,^21-238,^21-239,^21-240  (6 blk, 1080 src, 3483 payload) … 7.8s  Verses on the Classification of the Unshared Qualiti
+[103/109] ^21-241  (1 blk, 195 src, 3574 payload) … 2.2s  All the physical activities of the Tathāgata, all th
+[104/109] ^21-242,^21-243,^21-244  (3 blk, 557 src, 3206 payload) … 6.0s  Verses on the Analysis of Omniscience (*sarvākārajña
+[105/109] ^21-245,^21-246,^21-247,^21-248,^21-249,^21-250,^21-251,^21-252  (8 blk, 786 src, 3579 payload) … 6.1s  Verses on the Analysis of the Complete Perfection of
+[106/109] ^21-253,^21-254,^21-255,^21-256,^21-257,^21-258,^21-259,^21-260,^21-261,^21-262  (10 blk, 914 src, 2902 payload) … 8.0s  There are two verses that analyze the characteristic
+[107/109] ^21-263,^21-264,^21-265  (3 blk, 254 src, 2194 payload) … 3.8s  Total non-appearance in every respect is by way of t
+[108/109] ^b-1  (1 blk, 51 src, 1860 payload) … 1.2s  The commentary on the *Mahāyānasūtrālaṃkāra* is comp
+[109/109] ^b-2,^b-3,^b-4  (3 blk, 241 src, 2140 payload) … 2.1s  Translated, edited, and finalized by the Indian prec
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEU-en.md  (3616/3616 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/en/work/Va_3CEU-en.jsonl
+calls  109 planned for 604 blocks; 604 blocks translated
+note   2 batch(es) fell back to one-block calls: ^20-189,^20-190,^20-191,^20-192,^20-193,^20-194,^20-195,^20-196; ^21-176,^21-177,^21-178,^21-179,^21-180
+note   107 block(s) where the translation's line count differs from the source's (id: source→output): ^19-524: 1→4, ^19-528: 1→3, ^19-529: 1→4, ^19-530: 1→2, ^19-532: 1→2, ^19-533: 1→2, ^19-534: 1→10, ^19-542: 1→3, ^19-544: 1→3, ^20-4: 4→5 …
+
+===== 2026-12-22T18:00:23 --headings
+source     : 1-SOURCES/Commentaries/Va_3CEU.md
+target     : english (en)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/en
+headings   : 557 total, 0 already in ledger, 557 to do
+batching   : 28 call(s) for 557 heading(s)
+[1/28] 20 heading(s) ^0… 7.8s  The Explanation of the *Sūtrālaṃkāra*
+[2/28] 20 heading(s) ^2-10-0… 5.7s  The sphere of activity of primordial wisdom (*jñāna*
+[3/28] 20 heading(s) ^3-1-2-3-1-0… 4.2s  The distinction of excellent form.
+[4/28] 20 heading(s) ^4-1-1-0… 8.1s  Classification of Existence
+[5/28] 20 heading(s) ^5-2-3-0… 10.3s  Ripening (*vipāka*)
+[6/28] 20 heading(s) ^5-5-3-3-0… 5.8s  Enthusiasm
+[7/28] 20 heading(s) ^6-8-0… 6.5s  Refutation of Intolerance Toward Sentient Beings
+[8/28] 20 heading(s) ^8-1-6-0… 6.1s  The Meaning of Engagement
+[9/28] 20 heading(s) ^9-2-4-2-0… 6.7s  Bringing to full maturity through ethical discipline
+[10/28] 20 heading(s) ^10-7-2-0… 7.6s  The classification of aspects and the distinction of
+[11/28] 20 heading(s) ^10-12-0… 6.7s  The Unity and Non-Multiplicity of the Buddhas
+[12/28] 20 heading(s) ^12-3-0… 5.7s  Thorough Investigation of Mental Engagement (*manasi
+[13/28] 20 heading(s) ^12-3-15-3-0… 9.2s  Application of the close investigation of conceptual
+[14/28] 20 heading(s) ^12-10-2-3-0… 6.9s  Indication
+[15/28] 20 heading(s) ^13-9-0… 7.7s  The Classification of Intentional Language (*abhisan
+[16/28] 20 heading(s) ^14-4-0… 8.2s  Complete abandonment of the mental engagement of the
+[17/28] 20 heading(s) ^16-1-0… 7.1s  The Method of Motivation
+[18/28] 20 heading(s) ^17-6-0… 5.3s  Summary of the Classifications
+[19/28] 20 heading(s) ^18-1-1-6-0… 5.7s  Primordial Wisdom (jñāna)
+[20/28] 20 heading(s) ^18-3-3-0… 6.4s  Classification of types, such as those subject to de
+[21/28] 20 heading(s) ^18-3-7-14-0… 6.7s  The Three and the Increase of Their Results
+[22/28] 20 heading(s) ^19-3-0… 4.5s  Classification of Tirelessness
+[23/28] 20 heading(s) ^19-9-14-0… 4.8s  Perfect Accomplishment
+[24/28] 20 heading(s) ^19-16-0… 6.6s  The Differentiation of Śamatha and Vipaśyanā
+[25/28] 20 heading(s) ^20-3-2-0… 6.5s  Equanimity of mind toward the *pāramitās*.
+[26/28] 20 heading(s) ^20-14-0… 12.6s  Analysis of What Must Be Done Without Exception
+[27/28] 20 heading(s) ^21-4-0… 11.1s  Classification of Appropriation (*parigraha*)
+[28/28] 17 heading(s) ^21-8-5-0… 9.3s  Analysis of the Specific Perfect Knowledges (*pratis
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEU-en.md  (557 heading(s) translated this run)

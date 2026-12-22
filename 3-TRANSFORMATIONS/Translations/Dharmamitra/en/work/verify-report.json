@@ -1,60 +1,18 @@
 {
  "set": "commentary",
  "texts": 121,
- "passing": 116,
+ "passing": 121,
  "texts_with_problem": {
   "missing_file": 0,
   "ids": 0,
-  "untranslated": 5,
-  "title": 3,
-  "headings": 3,
+  "untranslated": 0,
+  "title": 0,
+  "headings": 0,
   "tibetan": 0,
   "markers": 0,
   "api_error": 0
  },
- "parity_blocks": 25075,
- "split_blocks": 208,
- "failing": [
-  {
-   "text": "Na_3C9l_",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9l_-en.md",
-   "untranslated": 1235,
-   "title": "untranslated",
-   "headings": 268,
-   "parity": 77,
-   "split_blocks": 1
-  },
-  {
-   "text": "Na_3C9m_",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Na_3C9m_-en.md",
-   "untranslated": 1448,
-   "title": "untranslated",
-   "headings": 275,
-   "parity": 67,
-   "split_blocks": 0
-  },
-  {
-   "text": "Va_3CE2",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CE2-en.md",
-   "untranslated": 1887,
-   "parity": 62,
-   "split_blocks": 1
-  },
-  {
-   "text": "Va_3CEC",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEC-en.md",
-   "untranslated": 1754,
-   "parity": 0,
-   "split_blocks": 2
-  },
-  {
-   "text": "Va_3CEU",
-   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/en/Va_3CEU-en.md",
-   "untranslated": 626,
-   "title": "untranslated",
-   "headings": 556,
-   "parity": 558,
-   "split_blocks": 0
-  }
- ]
+ "parity_blocks": 26374,
+ "split_blocks": 228,
+ "failing": []
 }
