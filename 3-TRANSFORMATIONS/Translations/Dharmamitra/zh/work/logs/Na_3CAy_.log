@@ -1,0 +1,33 @@
+
+===== 2026-12-23T01:35:24 blocks
+source     : 1-SOURCES/Commentaries/Na_3CAy_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 11 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/11] ^I-1,^I-2  (2 blk, 165 src, 1644 payload) … 3.7s  梵语云：Pratītyasamutpādahṛdayavyākhyāna，藏语云：缘起心要释。
+[2/11] ^1-1,^1-2,^1-3,^1-4,^1-5  (5 blk, 1191 src, 3140 payload) … 7.6s  此处，有一位乐于闻法的沙门弟子，具足能听闻、能受持、能悟入、能思择与能除疑的德相，来到阿阇梨面前，依于如
+[3/11] ^1-6  (1 blk, 1051 src, 3804 payload) … 5.7s  问曰：“何者为烦恼？何者为业？何者为痛苦？此等支差别如何归摄于何处？”答曰：“初、八与九为烦恼。”十二支
+[4/11] ^1-7  (1 blk, 732 src, 4671 payload) … 5.8s  问曰：“此等固已知晓，然烦恼、业与痛苦此等法，何者从何而生？唯愿宣说。”答曰：“从三生于二”，谓从三烦恼
+[5/11] ^1-8,^1-9,^1-10,^1-11  (4 blk, 510 src, 4511 payload) … 5.7s  问曰：“若尔，所谓一切身之主宰‘有情’者为何？其作者又复如何？”答曰：“诸趣皆因果，除假立之外，此中无有
+[6/11] ^1-12,^1-13  (2 blk, 704 src, 2853 payload) … 5.5s  此意谓：从无我及我所、称为烦恼与业之五种因位空法中，产生无我及我所、称为苦之假立为果位的七种空法。此即是
+[7/11] ^1-14,^1-15  (2 blk, 904 src, 3674 payload) … 6.8s  譬如上师口中所诵迁移于弟子，并非是迁移，若迁移则上师当成无可诵故；弟子所说亦非从余处而来，若从余来则成无
+[8/11] ^1-16  (1 blk, 888 src, 4009 payload) … 6.5s  其中“诸蕴”，即色蕴、受蕴、想蕴、行蕴与识蕴。所谓“结生相续”，谓灭已复从彼因生起余者，从今世至后世无有
+[9/11] ^1-17,^1-18  (2 blk, 153 src, 4255 payload) … 3.8s  对此有二偈诵：
+[10/11] ^1-19,^1-20  (2 blk, 109 src, 3250 payload) … 3.9s  于此无有少分遣，
+[11/11] ^b-1  (1 blk, 93 src, 1923 payload) … 3.2s  阿阇梨龙树所造《缘起心释》圆满毕。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAy_-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAy_-zh.jsonl
+calls  11 planned for 23 blocks; 23 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-13: 1→4, ^1-17: 1→3
+
+===== 2026-12-23T01:36:22 --headings
+source     : 1-SOURCES/Commentaries/Na_3CAy_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 3.7s  缘起心要释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAy_-zh.md  (12 heading(s) translated this run)

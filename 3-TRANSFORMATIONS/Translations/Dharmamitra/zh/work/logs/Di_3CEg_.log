@@ -1,0 +1,31 @@
+
+===== 2026-12-22T20:09:16 blocks
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 19 total, 0 already in ledger, 19 to do
+batching   : 9 calls for 19 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1,^I-2,^I-3,^I-4  (4 blk, 287 src, 1764 payload) … 7.3s  梵语云：Guṇa-aparyanta-stotra-padārtha-kārikā；藏语云：《赞叹无边功
+[2/9] ^1-1,^1-2  (2 blk, 196 src, 2195 payload) … 10.3s  以因与果利他事，
+[3/9] ^1-3,^1-4,^1-5  (3 blk, 286 src, 2410 payload) … 6.3s  利他菩提发愿心，
+[4/9] ^1-6,^1-7,^1-8  (3 blk, 335 src, 2492 payload) … 9.2s  此中立为二加行，
+[5/9] ^1-9,^1-10  (2 blk, 125 src, 2349 payload) … 20.7s  五种主宰具必要，
+[6/9] ^2-1  (1 blk, 62 src, 1935 payload) … 4.9s  果有三种谓菩提，
+[7/9] ^3-1,^3-2  (2 blk, 125 src, 2162 payload) … 8.4s  利他有三谓说法，
+[8/9] ^a-1  (1 blk, 105 src, 1946 payload) … 7.3s  大阿阇梨陈那（Dignāga）所造《赞无边功德义颂》圆满。
+[9/9] ^a-2  (1 blk, 138 src, 2034 payload) … 6.0s  印度堪布萨婆若提婆（Sarvajñadeva）与译师班第仁钦巧（Rin chen mchog）翻译，主校
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEg_-zh.md  (19/19 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Di_3CEg_-zh.jsonl
+calls  9 planned for 19 blocks; 19 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^2-1: 1→2
+
+===== 2026-12-22T20:10:37 --headings
+source     : 1-SOURCES/Commentaries/Di_3CEg_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 3.8s  赞无边功德义颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Di_3CEg_-zh.md  (11 heading(s) translated this run)

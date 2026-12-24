@@ -1,0 +1,42 @@
+
+===== 2026-12-23T01:44:03 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCo_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 72 total, 0 already in ledger, 72 to do
+batching   : 20 calls for 72 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/20] ^I-1,^I-2,^I-3  (3 blk, 344 src, 1828 payload) … 4.1s  梵语云：Ārya-ati-jñāna-mahāyāna-sūtra-vṛtti
+[2/20] ^1-1,^1-2,^1-3,^1-4,^1-5,^1-6,^1-7,^1-8,^1-9,^1-10  (10 blk, 1069 src, 3319 payload) … 7.6s  经云“如是我闻一时”等。于此，为遣除部分声闻之邪分别，故说具足四分句。
+[3/20] ^1-11,^1-12  (2 blk, 339 src, 2529 payload) … 4.7s  为开示说法及宣说其余白净法之请问者能依补特伽罗，故经云“复于彼时，虚空藏菩萨摩诃萨”。
+[4/20] ^2-1,^2-2,^2-3,^2-4,^2-5,^2-6  (6 blk, 992 src, 3279 payload) … 8.6s  请问之辞，谓经云“白世尊言：‘云何观菩提萨埵临终之心？’”于此，“世尊”等句，无须过多戏论。
+[5/20] ^3-1,^3-2,^3-3  (3 blk, 621 src, 3318 payload) … 5.2s  世尊告曰：“虚空藏，汝问于我甚善！当以清净心谛听，我当为汝善说。”佛言：因无始以来未证自心而流转轮回，故
+[6/20] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 941 src, 3532 payload) … 6.7s  此中，若欲具戏论而说明彼等之自性，故设问云“所谓临终智慧者何？”如是发问已，经云“于彼”，即以此为所缘而
+[7/20] ^4-6,^4-7,^4-8,^4-9,^4-10  (5 blk, 1178 src, 3389 payload) … 7.1s  由是阐明事于胜义相中安住之后，为示观待补特伽罗故，为示世俗无有边际故，为断除于世俗因果无有损减故，宣说“
+[8/20] ^4-11,^4-12,^4-13  (3 blk, 1077 src, 3367 payload) … 7.2s  以此遮遣断见等之后，今当宣说实义——修习一切显现之法性义。谓“诸法自性光明故，当修无所得想”，此即开示：
+[9/20] ^4-14,^4-15,^4-16,^4-17,^4-18,^4-19,^4-20,^4-21  (8 blk, 1172 src, 4383 payload) … 7.2s  如是宣说。由是，于诸事无所得，唯显现时即是空故，境无所得；能取之识亦无所得故，于所缘与能缘二者，皆无成立
+[10/20] ^4-22,^4-23  (2 blk, 149 src, 2660 payload) … 3.7s  但得生时成办业，
+[11/20] ^4-24,^4-25,^4-26  (3 blk, 837 src, 3149 payload) … 6.7s  既说自身本性为空或安住之义，次为开示对于内外亲友、资财等物亦不应贪著，故说“以诸法无常，当极修习于一切无
+[12/20] ^4-27,^4-28,^4-29,^4-30  (4 blk, 832 src, 3733 payload) … 6.0s  又依根机上中之别，智者宣说有次第显现于心：施予他者由无所得所摄之无贪；虽不贪著事物，然贪其所欲之境；以及
+[13/20] ^4-31,^4-32,^4-33,^4-34  (4 blk, 988 src, 3366 payload) … 6.9s  若作此念：能依与所依之因聚集成办故果法得生，于此是否亦如是而生？答曰：胜义之中暂无此显现。经云“了达心即
+[14/20] ^4-35,^4-36,^4-37,^4-38  (4 blk, 1191 src, 3443 payload) … 7.5s  又说“以何心而通达者彼亦空，彼通达者亦空”等故，说是无所得通达之事。证达彼者，即名无上智慧；佛非向外他求
+[15/20] ^4-39,^4-40  (2 blk, 179 src, 3099 payload) … 3.7s  若人安住于法性，
+[16/20] ^5-1  (1 blk, 413 src, 3150 payload) … 5.7s  是故，彼等摄义之偈颂，自“世尊以偈颂曰”等起，至“莫向他处寻觅佛”之间，乃统摄义理之后，为令虚空藏铭记于
+[17/20] ^6-1  (1 blk, 205 src, 2591 payload) … 4.3s  所谓“大众心生欢喜”，意指虚空藏菩萨等大众，乃至天龙八部等众皆随喜悦意，于世尊所说深生随喜而起赞叹等。
+[18/20] ^a-1,^a-2,^a-3,^a-4  (4 blk, 283 src, 2972 payload) … 4.7s  我虽不具明晰之韵律，
+[19/20] ^b-1  (1 blk, 88 src, 2002 payload) … 4.0s  《圣临终智经明义》，阿阇梨寂天（Śāntideva）所造圆满。
+[20/20] ^b-2  (1 blk, 81 src, 2011 payload) … 3.8s  由印度亲教师达摩罗阇（Dharmarāja）与西藏译师帕巴协饶（'Phags pa shes rab）翻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCo_-zh.md  (72/72 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCo_-zh.jsonl
+calls  20 planned for 72 blocks; 72 blocks translated
+note   4 block(s) where the translation's line count differs from the source's (id: source→output): ^I-1: 1→3, ^I-2: 1→2, ^3-2: 3→4, ^4-13: 4→5
+
+===== 2026-12-23T01:45:58 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCo_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 4.4s  圣临终智大乘经释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCo_-zh.md  (17 heading(s) translated this run)

@@ -1,0 +1,31 @@
+
+===== 2026-12-23T02:05:38 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE1.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 10 total, 0 already in ledger, 10 to do
+batching   : 10 calls for 10 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 148 src, 1435 payload) … 3.4s  梵语云：Ārya-mukha-ṣaṭ-dhāraṇī-vyākhyāta；华语云：圣六门总持释。顶礼文殊
+[2/10] ^1-1  (1 blk, 271 src, 1948 payload) … 4.1s  显见此陀罗尼乃依六义而说，即：智慧圆满、悲力清净、自相续清净、遍知他所作之障碍、摄集菩提资粮，以及其果真
+[3/10] ^2-1  (1 blk, 258 src, 2336 payload) … 4.3s  复有异门：依于苦时与乐时摄受有情界、断除自他所生资粮之一切障碍、积集诸相资粮，以及积集资粮亦由自利圆满与
+[4/10] ^3-1  (1 blk, 905 src, 3373 payload) … 6.3s  亦可由另一门径而了知：退失一切智性之因有六种，即：不向有情且于轮回之苦无所动心、于世间圆满执着之心、积集
+[5/10] ^4-1  (1 blk, 405 src, 3772 payload) … 4.8s  又有一门，亦由四种清净意乐而作开示：以通达法无我故，不为邪行有情及轮回众苦所动摇；于圆满位观照有情而不生
+[6/10] ^5-1  (1 blk, 87 src, 3610 payload) … 3.1s  加行清净者，谓加行修习具足波罗蜜多之善根。
+[7/10] ^6-1  (1 blk, 1062 src, 4374 payload) … 5.8s  加行清净之果，即解脱亦即转依。无上智慧与解脱乃加行清净之果，以此中说“凡所有具足波罗蜜多之善根，若世间或
+[8/10] ^7-1  (1 blk, 159 src, 3676 payload) … 4.7s  为获得如是功德，菩萨应回向一切善根。是故，此名为大善根回向。
+[9/10] ^8-1  (1 blk, 771 src, 3991 payload) … 5.8s  如是当知，自己所修习之此六种相依次有六种功德利益：具足此善根之菩萨，流转生死时唯受微劣之苦，不为其所逼迫
+[10/10] ^b-1  (1 blk, 87 src, 2769 payload) … 3.0s  世亲（Vasubandhu）阿阇梨所造《圣六门陀罗尼释》终。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE1-zh.md  (10/10 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CE1-zh.jsonl
+calls  10 planned for 10 blocks; 10 blocks translated
+
+===== 2026-12-23T02:06:23 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE1.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 4.4s  圣六门陀罗尼广释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE1-zh.md  (12 heading(s) translated this run)

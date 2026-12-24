@@ -1,0 +1,32 @@
+
+===== 2026-12-23T02:53:42 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE6.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 14 total, 0 already in ledger, 14 to do
+batching   : 10 calls for 14 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1  (1 blk, 112 src, 1376 payload) … 3.1s  梵语云：Ekagāthābhāṣya，藏语云：《一偈释》。顶礼一切智者！
+[2/10] ^1-1  (1 blk, 292 src, 1889 payload) … 5.0s  天上人间皆无有，如汝丈夫大牛王，如是大沙门难寻；
+[3/10] ^2-1  (1 blk, 411 src, 2455 payload) … 4.7s  此偈颂是为了令世尊释迦牟尼于往昔作菩萨时，超胜于随应作为种种不定处所之主宰而自许为丈夫牛王之人；菩萨历经
+[4/10] ^2-2  (1 blk, 708 src, 3348 payload) … 5.6s  此处作为决定处所之主宰者，即世间所许之殊胜者：天界之梵天、夜摩天、兜率天、化乐天与他化自在天。因与地相接
+[5/10] ^2-3  (1 blk, 527 src, 3958 payload) … 6.2s  作为不定处所之殊胜主宰者，乃世间所许之最胜丈夫，在此世间即干闼婆（Skem byed / 枯渴者）、自在
+[6/10] ^2-4,^2-5,^2-6  (3 blk, 519 src, 4471 payload) … 6.1s  凡普遍获得解脱之独觉与声闻，以及居于露地、尸林与林莽中之如来所赞诸大士，皆不能以神足示现、说示与教诫之神
+[7/10] ^3-1  (1 blk, 216 src, 2452 payload) … 5.1s  复次，藉由示现与阐说世尊之功德，随应开示其为一切有情之上首。所谓“大人牛王汝等同，天界地上无余大沙门”，
+[8/10] ^3-2,^3-3,^3-4  (3 blk, 439 src, 2615 payload) … 4.9s  其余部分则是对该二者的分别阐释：所谓“于此世间亦非有”，是指于地上。
+[9/10] ^4-1  (1 blk, 222 src, 2373 payload) … 3.5s  摄义而言，以此颂开示了世尊超胜于三界：以“天界地中亦非有”表明超胜于三地；以其余文句则开示了超胜于欲界。
+[10/10] ^b-1  (1 blk, 126 src, 2427 payload) … 3.2s  出自《集颂论》之《一颂释》，阿阇梨世亲论师所造圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE6-zh.md  (14/14 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CE6-zh.jsonl
+calls  10 planned for 14 blocks; 14 blocks translated
+note   1 block(s) where the translation's line count differs from the source's (id: source→output): ^1-1: 1→5
+
+===== 2026-12-23T02:54:30 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE6.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 4.2s  一偈释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE6-zh.md  (13 heading(s) translated this run)

@@ -1,0 +1,34 @@
+
+===== 2026-12-22T19:06:23 blocks
+source     : 1-SOURCES/Commentaries/Ch_3CCQ.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 35 total, 0 already in ledger, 35 to do
+batching   : 12 calls for 35 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1  (1 blk, 135 src, 1413 payload) … 4.5s  梵语云：Ṣaḍ-aṅga-yoga-nāma-ṭīkā；藏语云：六支瑜伽释。顶礼吉祥金刚萨埵！
+[2/12] ^1-1,^1-2,^1-3  (3 blk, 505 src, 2344 payload) … 4.7s  诸根与诸根之境二者之根，即彼十根作为所缘与能缘之自身运转，随其作为能取与所取自性而运转，即是自身运转。安
+[3/12] ^2-1,^2-2,^2-3,^2-4  (4 blk, 1013 src, 3452 payload) … 6.9s  为了净治别摄，为宣说第二支故，说“五欲”等。所谓五欲，即作为五根之境的色等，此为“略摄”，谓与诸根合而为
+[4/12] ^2-5  (1 blk, 474 src, 2787 payload) … 6.1s  如是由修治而达于极究竟之故，能知即眼等六种转识，所知即从色等乃至法界，彼等生起即是“能知与所知生起”。其
+[5/12] ^3-1,^3-2,^3-3  (3 blk, 706 src, 3684 payload) … 8.2s  所谓“具五智”等，即具有五智自性之气息；又以此自身作为地等大种之自性，从自身金刚孔隙而出，在莲花鼻端以团
+[6/12] ^4-1,^4-2,^4-3,^4-4,^4-5,^4-6  (6 blk, 1166 src, 3872 payload) … 6.5s  自身之色等。根即眼等，于此将二根遮止并决定隐没后，其后作为境与根之所依之宝——即心之宝，连同命与勤俱被遮
+[7/12] ^4-7,^4-8,^4-9,^4-10  (4 blk, 442 src, 2979 payload) … 4.0s  初时地大融入水，
+[8/12] ^5-1  (1 blk, 434 src, 2454 payload) …     ! HTTP 500 (attempt 1/6); retrying in 2s
+11.2s  如是修习并现前自性趣入光明之后，应与先前随念如阳焰等相而证得实际之相类似，且依彼之次第放射并生起。当知并
+[9/12] ^6-1,^6-2,^6-3,^6-4,^6-5,^6-6  (6 blk, 1107 src, 3794 payload) … 8.0s  关于“方便与”等，是指方便与智慧等至，即以世俗与胜义二谛之加行，令住于动与不动的一切诸法聚为一体，以大印
+[10/12] ^6-7,^6-8,^6-9,^6-10  (4 blk, 685 src, 2963 payload) … 5.4s  如是所说。于《毗卢遮那现证菩提经》中亦显说二种本尊瑜伽士：秘密主，本尊之身亦有二种，即极清净与非极清净。
+[11/12] ^a-1  (1 blk, 89 src, 1956 payload) … 4.1s  大阿阇梨月称所造《六支瑜伽释》圆满。
+[12/12] ^a-2  (1 blk, 123 src, 1949 payload) … 3.6s  由印度堪布圣信铠（Āryaśraddhākaravarman）与总校译师比丘仁钦桑布（Rin chen 
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCQ-zh.md  (35/35 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ch_3CCQ-zh.jsonl
+calls  12 planned for 35 blocks; 35 blocks translated
+
+===== 2026-12-22T19:07:37 --headings
+source     : 1-SOURCES/Commentaries/Ch_3CCQ.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 3.6s  六加行释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ch_3CCQ-zh.md  (11 heading(s) translated this run)

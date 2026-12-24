@@ -1,0 +1,31 @@
+
+===== 2026-12-23T01:13:11 blocks
+source     : 1-SOURCES/Commentaries/Na_3CAa_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 23 total, 0 already in ledger, 23 to do
+batching   : 10 calls for 23 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/10] ^I-1,^I-2  (2 blk, 398 src, 1887 payload) … 5.1s  梵语云：Yakṣiṇī-kuṇḍalī-sādhana-nāma，藏语云：《普旋药叉女密意要略释》。顶礼
+[2/10] ^1-1  (1 blk, 778 src, 2852 payload) … 5.7s  首先依止所依者：于尸布或树皮上涂敷红花水，其上绘制普旋药叉女主从三尊。其中主尊身色蓝黑，右侧侍尊绿色，左
+[3/10] ^2-1,^2-2,^2-3  (3 blk, 1105 src, 4485 payload) … 8.0s  其二，观修本尊并作近修者：复次，首先于前方一箭长之曼荼罗上陈设鲜花聚堆，将上述所依安放于彼，陈设随力所得
+[4/10] ^2-4  (1 blk, 106 src, 3231 payload) … 3.6s  继而由意之天女赐予财物者：Oṃ namo śukramukhi mahāpiśāciniye svāhā
+[5/10] ^3-1  (1 blk, 172 src, 2304 payload) … 4.2s  受持其命石者：以三枚重咔尔夏巴那钱、三枚珊瑚、青金石、三颗珍珠，以红绢包裹，并与所依之骨饰一同佩于左腋下
+[6/10] ^4-1,^4-2,^4-3,^4-4,^4-5  (5 blk, 989 src, 3381 payload) … 6.5s  座间奉献食子者：陈设以果品及血肉庄严之食子三座，观想三尊天女真实现前于前方，复以三字明加持彼等食子化为甘
+[7/10] ^5-1,^5-2,^5-3  (3 blk, 946 src, 3164 payload) … 5.9s  恒常修持加行者：自身进食之时，具足菩提心，供养三宝。其后，于前方观想三尊天女，其身色深蓝，右者身绿，左者
+[8/10] ^b-1,^b-2,^b-3  (3 blk, 680 src, 3781 payload) … 6.0s  《普盘夜叉女成就法》，由阿阇梨Klu grub所造，其释论由上师金刚座主所造，经译师Rin chen g
+[9/10] ^b-4,^b-5,^b-6  (3 blk, 1119 src, 3841 payload) … 7.6s  阿阇梨Klu grub所造圆满。
+[10/10] ^b-7  (1 blk, 356 src, 3516 payload) … 4.3s  又有一类：怀爱轮为四辐，逆时针书写“oṃ a bha śi bha a / oṃ ma pi / a d
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAa_-zh.md  (23/23 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3CAa_-zh.jsonl
+calls  10 planned for 23 blocks; 23 blocks translated
+
+===== 2026-12-23T01:14:08 --headings
+source     : 1-SOURCES/Commentaries/Na_3CAa_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 10 total, 0 already in ledger, 10 to do
+batching   : 1 call(s) for 10 heading(s)
+[1/1] 10 heading(s) ^0… 3.8s  普旋夜叉女随求法摄义释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3CAa_-zh.md  (10 heading(s) translated this run)

@@ -1,0 +1,35 @@
+
+===== 2026-12-23T02:55:19 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE8.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 18 total, 0 already in ledger, 18 to do
+batching   : 14 calls for 18 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/14] ^I-1  (1 blk, 77 src, 1341 payload) … 3.7s  《圣四法释》。顶礼文殊师利童子！
+[2/14] ^1-1  (1 blk, 434 src, 1976 payload) … 4.4s  若问：为何宣说此“菩萨摩诃萨尽其形寿，乃至为命亦不应舍此四法”之经？答曰：乃为对正入大乘而于证得无上菩提
+[3/14] ^2-1  (1 blk, 210 src, 2360 payload) … 4.7s  标明“四”这一数目，是为了遣除因畏其广博而不愿听闻之过；标明数目，亦是为了易于忆持；又因下文所出的忍辱与
+[4/14] ^3-1  (1 blk, 136 src, 2635 payload) … 3.7s  虽然正入大乘者的分类众多，却仅举二名（菩萨与摩诃萨）者，是由三因而立：即信解、加行与通达。
+[5/14] ^3-2  (1 blk, 116 src, 2703 payload) … 4.0s  若问依信解而言如何？答曰：因信解甚深所知故，名为“菩萨”；因信解广大威力故，名为“摩诃萨”。
+[6/14] ^3-3  (1 blk, 161 src, 2373 payload) … 3.3s  若问依加行而言如何？答曰：因自身亦为无上正等菩提而精进勇悍故，以及为令一切有情彻底解脱苦难故。
+[7/14] ^3-4  (1 blk, 204 src, 2346 payload) … 3.2s  若问依通达而言如何？答曰：因由二力而证悟菩提故。何为二力？即慧力与精进力。无知者与微劣精进者，皆不能证悟
+[8/14] ^4-1  (1 blk, 99 src, 2319 payload) … 3.6s  所谓“尽形寿不应舍离”，乃开示对于彼等诸法应当恒常行持。
+[9/14] ^5-1  (1 blk, 50 src, 2235 payload) … 3.7s  所谓“乃至为生命故”，乃指应当恭敬行持。
+[10/14] ^6-1,^6-2  (2 blk, 370 src, 2611 payload) … 4.3s  若问：何故称四法，不多亦不少？答曰：障于菩提资粮者有四法，为作彼等之对治故亦有四种。何为障道之四法？即：
+[11/14] ^6-3,^6-4,^6-5,^6-6  (4 blk, 766 src, 3087 payload) … 4.9s  又顺于菩提资粮者有四法，为此等之依处故有四种。何为顺于菩提资粮之四法？即：愿求教授与教诫、得彼教授教诫、
+[12/14] ^7-1  (1 blk, 160 src, 2412 payload) … 3.8s  若问：何以对声闻与独觉菩提精勤策励者，不名菩萨？答曰：因唯于无上者安立此名故，犹如日轮。
+[13/14] ^8-1  (1 blk, 171 src, 2413 payload) … 4.5s  总摄其义，世尊于此经中，圆满宣说了正入大乘者随顺之业，以及其果如何不归于空无之理。
+[14/14] ^b-1  (1 blk, 78 src, 2379 payload) … 3.7s  世亲论师所造《圣四法释》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE8-zh.md  (18/18 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CE8-zh.jsonl
+calls  14 planned for 18 blocks; 18 blocks translated
+
+===== 2026-12-23T02:56:15 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE8.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 17 total, 0 already in ledger, 17 to do
+batching   : 1 call(s) for 17 heading(s)
+[1/1] 17 heading(s) ^0… 4.5s  圣四法经释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE8-zh.md  (17 heading(s) translated this run)

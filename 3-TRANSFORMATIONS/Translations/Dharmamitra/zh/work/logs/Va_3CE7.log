@@ -1,0 +1,30 @@
+
+===== 2026-12-23T02:54:34 blocks
+source     : 1-SOURCES/Commentaries/Va_3CE7.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 9 total, 0 already in ledger, 9 to do
+batching   : 9 calls for 9 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/9] ^I-1  (1 blk, 88 src, 1376 payload) … 3.1s  《圣六门陀罗尼释》。顶礼文殊师利童子！
+[2/9] ^1-1  (1 blk, 271 src, 1851 payload) … 3.9s  此陀罗尼显系依于六义而说，即：圆满智慧、清净悲力、清净自相续、了知他人修持之障碍、摄集菩提资粮，以及其果
+[3/9] ^2-1  (1 blk, 256 src, 2238 payload) … 3.6s  又有一门，依于受苦之时与安乐之时摄持有情界、彻底遣除自他资粮之障碍、积聚一切资粮之相，以及所积资粮亦依自
+[4/9] ^3-1  (1 blk, 916 src, 3289 payload) … 6.7s  复由另一门而思择：退转于一切智智之因有六种，即：不向有情且于轮回痛苦不能堪忍、执着一切世间圆满之心、诸盖
+[5/9] ^4-1  (1 blk, 323 src, 3718 payload) … 4.5s  或以另一门而言，亦依四相显示清净意乐：即由通达法无我故，于邪入有情及轮回诸苦不为动摇；于圆满之时，于具有
+[6/9] ^5-1  (1 blk, 997 src, 4460 payload) … 5.9s  无上智慧与解脱，乃加行清净之果，以经中宣说“若有具足波罗蜜多之善根，无论世间或出世间，愿此一切皆成无上智
+[7/9] ^6-1  (1 blk, 163 src, 3342 payload) … 3.5s  为证得如是功德，菩萨应将一切善根悉皆回向。是故，此即名为大善根回向。
+[8/9] ^7-1  (1 blk, 747 src, 4194 payload) … 5.6s  如是，当知依于修习彼等六相，如其次第而有六种胜利：具足此善根之菩萨，流转轮回之时唯受微薄之苦；以无有穷尽
+[9/9] ^b-1  (1 blk, 89 src, 2751 payload) … 3.6s  世亲论师所造《圣六门陀罗尼释》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE7-zh.md  (9/9 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Va_3CE7-zh.jsonl
+calls  9 planned for 9 blocks; 9 blocks translated
+
+===== 2026-12-23T02:55:15 --headings
+source     : 1-SOURCES/Commentaries/Va_3CE7.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 11 total, 0 already in ledger, 11 to do
+batching   : 1 call(s) for 11 heading(s)
+[1/1] 11 heading(s) ^0… 4.2s  圣六门陀罗尼释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Va_3CE7-zh.md  (11 heading(s) translated this run)

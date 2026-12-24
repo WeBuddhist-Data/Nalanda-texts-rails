@@ -1,0 +1,39 @@
+
+===== 2026-12-22T23:31:14 blocks
+source     : 1-SOURCES/Commentaries/Ka_3CDI.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 48 total, 0 already in ledger, 48 to do
+batching   : 18 calls for 48 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2,^I-3  (3 blk, 400 src, 1882 payload) … 4.4s  莲花戒（Jayasena）所造《般若波罗蜜多心经释》安住。
+[2/18] ^II-1,^II-2,^II-3,^II-4,^II-5,^II-6,^II-7,^II-8,^II-9  (9 blk, 1076 src, 3397 payload) … 7.0s  薄伽梵宣说圣般若波罗蜜多时，为上、中、下三品根机之三种眷属——即比丘、菩萨，以及欲界与色界天主帝释天等两
+[3/18] ^II-10,^II-11,^II-12,^II-13,^II-14  (5 blk, 1178 src, 3469 payload) … 8.5s  如是十种相即是一切相智，此是为上、中、下根之菩萨眷属境所作的利益。
+[4/18] ^1-1,^1-2  (2 blk, 279 src, 3329 payload) … 4.6s  于此，首先以宣示所说之时、能说之师、处所、眷属与正法此五种圆满的序分之语，开示了文义相属。
+[5/18] ^2-1,^2-2,^2-3,^2-4,^2-5  (5 blk, 913 src, 3240 payload) … 6.7s  于此，在世尊圣观自在菩萨以出世间后得智观照法门之后，舍利弗（Śāriputra）为了令三类眷属证悟，承佛
+[6/18] ^3-1  (1 blk, 194 src, 2439 payload) … 5.2s  为了宣示五道，即指从“彼五蕴自性皆空”起，乃至“现前圆满成办阿耨多罗三藐三菩提”之间。
+[7/18] ^3-2,^3-3,^3-4,^3-5,^3-6,^3-7,^3-8  (7 blk, 878 src, 3531 payload) … 5.7s  此回答之义为：Śāriputra，菩萨众等三类眷属当以比量智修学胜义谛境。
+[8/18] ^3-9  (1 blk, 156 src, 2332 payload) … 4.6s  于此，从“照见五蕴皆自性空”起，至“识亦是空”为止，此文句宣说了资粮道与加行道。
+[9/18] ^3-10  (1 blk, 166 src, 2414 payload) … 4.3s  从“舍利子，如是”起，至“无增”为止，以此八句自性宣说了具无间道与解脱道体性的见道。
+[10/18] ^3-11  (1 blk, 92 src, 2181 payload) … 3.7s  从“舍利子，是故”起，至“无无得”为止，宣说了修道。
+[11/18] ^3-12  (1 blk, 150 src, 2291 payload) … 3.7s  从“舍利子，是故”起，至“依”为止，宣说了金刚喻定——即无学道之加行相的最初一道。
+[12/18] ^3-13  (1 blk, 95 src, 2233 payload) … 3.5s  以“心无所缘故，远离颠倒”宣说了正行的第二种相。
+[13/18] ^3-14,^3-15  (2 blk, 202 src, 2445 payload) … 5.1s  “究竟涅槃。”
+[14/18] ^4-1  (1 blk, 108 src, 2096 payload) … 4.3s  以“故应了知”等文，由功德之门以五句密咒宣说了彼五种道。
+[15/18] ^5-1,^5-2,^5-3,^5-4,^5-5  (5 blk, 557 src, 2754 payload) … 5.0s  此五种道即是般若波罗蜜多之义。
+[16/18] ^6-1  (1 blk, 79 src, 2142 payload) … 5.1s  从“彼等比丘与……”至“一切大众”为止，宣说了究竟总结趣入。
+[17/18] ^b-1  (1 blk, 90 src, 2160 payload) … 4.1s  阿阇梨莲花戒（Jayasena）造《般若波罗蜜多心经释》圆满。
+[18/18] ^b-2  (1 blk, 108 src, 2275 payload) … 4.1s  印度堪布俱摩罗室利跋陀罗（Kumāraśrībhadra）与西藏译师帕巴协饶（'Phags pa she
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDI-zh.md  (48/48 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Ka_3CDI-zh.jsonl
+calls  18 planned for 48 blocks; 48 blocks translated
+
+===== 2026-12-22T23:32:43 --headings
+source     : 1-SOURCES/Commentaries/Ka_3CDI.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 20 total, 0 already in ledger, 20 to do
+batching   : 1 call(s) for 20 heading(s)
+[1/1] 20 heading(s) ^0… 4.6s  般若波罗蜜多心经释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Ka_3CDI-zh.md  (20 heading(s) translated this run)

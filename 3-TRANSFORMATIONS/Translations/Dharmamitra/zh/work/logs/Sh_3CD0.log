@@ -1,0 +1,57 @@
+
+===== 2026-12-23T01:48:29 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CD0.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 74 total, 0 already in ledger, 74 to do
+batching   : 35 calls for 74 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/35] ^I-1,^I-2,^I-3  (3 blk, 291 src, 1772 payload) … 4.2s  梵语云：Vajravidāraṇā-nāma-dhāraṇī-ṭīkā；华语云：金刚摧碎陀罗尼释。顶礼文
+[2/35] ^1-1,^1-2  (2 blk, 647 src, 2827 payload) … 5.6s  于此，欲宣说此经者，当知其摄义有二，即圆满序分与正说经文。其中经文分四：宣说作为功德生起之因的殊胜三摩地
+[3/35] ^1-3,^1-4,^1-5  (3 blk, 1010 src, 3747 payload) … 6.9s  对此，经义为何？乃由名称差别所示，即称《金刚摧碎陀罗尼》。其中，“金刚”如同以外在有为之实物为喻，智慧自
+[4/35] ^1-6,^1-7  (2 blk, 632 src, 3730 payload) … 5.0s  今结集者为生起恭敬，故说“顶礼一切诸佛菩萨”。断除烦恼结缚且圆满一切智智者，称为“佛”；若能令烦恼灭尽且
+[5/35] ^1-8  (1 blk, 103 src, 2715 payload) … 3.5s  彼等言句并非展转传闻而来，故说“我”；以自身并非本师故，说“闻”。
+[6/35] ^1-9  (1 blk, 115 src, 2661 payload) … 3.6s  非如住于广严城与王舍城等地，因于住金刚处之时而闻，故说“一时”。
+[7/35] ^1-10,^1-11  (2 blk, 110 src, 2378 payload) … 4.2s  所谓“薄伽梵”（bcom ldan 'das），即破除四种（魔），且具足六种（功德）。
+[8/35] ^1-12,^1-13  (2 blk, 244 src, 2365 payload) … 4.5s  所谓“住于金刚”，是指宣说经藏之时，虽安坐于外在座席之上，内里则住于正受。
+[9/35] ^2-1  (1 blk, 108 src, 2094 payload) … 3.3s  以下为总义第二部分。其中由四种所阐明之初者分二：加持与等至。
+[10/35] ^2-2  (1 blk, 910 src, 2969 payload) … 6.1s  此由“尔时，以佛神力，金刚手（Lag na rdo rje）全身加持为金刚已，等至于金刚三摩地”所明示。
+[11/35] ^2-3  (1 blk, 162 src, 3239 payload) … 5.0s  以证悟诸法真如为体、如金刚般无碍之智慧专一等持之故，故言“等至于金刚三摩地”。
+[12/35] ^2-4  (1 blk, 579 src, 3713 payload) … 5.9s  今依总义第二部分中由四种所阐明之此契经功德自性之正行而宣说，此中亦有三门：诸功德从加持而生、陀罗尼相之差
+[13/35] ^2-5  (1 blk, 789 src, 4588 payload) … 5.0s  “尔时，金刚手（Lag na rdo rje）以佛神力、佛之加持，以及一切菩萨之加持，由金刚忿怒所生，金
+[14/35] ^2-6,^2-7,^2-8,^2-9,^2-10,^2-11,^2-12  (7 blk, 1034 src, 4865 payload) … 5.7s  由于彼智慧即是精华之故，为“不可断”；由于成为根本之故，为“不可坏”。
+[15/35] ^2-13,^2-14,^2-15,^2-16,^2-17,^2-18,^2-19,^2-20  (8 blk, 1085 src, 3448 payload) … 6.7s  问曰：菩萨既是一切时中行利益事，为何说“令自恶趣因无余”耶？答曰：以如金刚之智慧加持，亦能令他人恶趣之因
+[16/35] ^2-21,^2-22,^2-23,^2-24  (4 blk, 945 src, 3226 payload) … 6.8s  若有人谓：唯守护具大乘种姓者及向己归依者。若是如此，则于“一切”之言便有过失，成于种姓有所简别。
+[17/35] ^2-25,^2-26  (2 blk, 598 src, 3442 payload) … 5.1s  问曰：从“不可截断”乃至“令昏昧”之间，前文称“金刚藏所说”，而此处则称“令昏昧之密咒威力”，何以前文诸
+[18/35] ^2-27  (1 blk, 319 src, 3185 payload) … 4.0s  今已至陀罗尼坛城诸尊功德自性之正行体性。此中宣说了加持为金刚藏之密咒、生起陀罗尼坛城诸尊之密咒、加持坚固
+[19/35] ^2-28,^2-29,^2-30,^2-31,^2-32  (5 blk, 584 src, 3576 payload) … 5.0s  其中，“namo ratnatrayāya”即皈命三宝。
+[20/35] ^2-33,^2-34,^2-35,^2-36  (4 blk, 537 src, 2944 payload) … 5.5s  从“he phullu niru phullu”乃至“prahara prahara vajraprab
+[21/35] ^2-37  (1 blk, 205 src, 2449 payload) … 3.5s  从“mati sthira”至“amukaṃ māraya phaṭ”之间，是令坚固加持之密咒，用以令陀
+[22/35] ^2-38  (1 blk, 189 src, 2344 payload) … 6.8s  从“namaḥ samantavajrāṇām”至“vajrāṅkuśa jvālāya svāhā”之
+[23/35] ^2-39  (1 blk, 544 src, 2869 payload) … 5.2s  从“namo ratnatrayāya”至“amṛte hūṃ phaṭ”之间，宣说了陀罗尼坛城诸本尊各
+[24/35] ^2-40  (1 blk, 200 src, 3185 payload) … 4.0s  现在阐释以二种总义所阐示中之第二门、由四门所阐示中之第三门——功德利益之果。此中亦分为二：除灭痛苦与生起
+[25/35] ^2-41,^2-42,^2-43  (3 blk, 593 src, 3752 payload) … 6.1s  若如是作陀罗尼坛城而修持，则自无量往昔生中所积聚之罪业，以及现前所造作者皆得清净；又因若造作罪业之因，则
+[26/35] ^2-44  (1 blk, 122 src, 2503 payload) … 4.3s  是故，若如是修持此陀罗尼，则能获证佛陀所具一切功德之故，云“一切吉祥善庄严”。
+[27/35] ^2-45,^2-46  (2 blk, 869 src, 3313 payload) … 5.5s  今于由二总义所示之第二中，由四门所示之第四门，宣说息除痛苦之方便。此中亦有三门：痛苦之类别、痛苦生起之征
+[28/35] ^2-47,^2-48,^2-49,^2-50  (4 blk, 526 src, 3632 payload) … 5.0s  于此，宝瓶具五门：瓶内之物、宝瓶之质、颈缦之质、诵念之数，以及沐浴之方便与教授。其中，从“宝珠白芥及俱胝
+[29/35] ^2-51  (1 blk, 529 src, 2355 payload) … 5.3s  所谓“诸根衰退”，是指意根衰退；有人则谓亦指眼等诸根衰退。所谓“寿命耗尽”，是指往昔异熟之寿命已尽；而因
+[30/35] ^2-52  (1 blk, 187 src, 2628 payload) … 3.5s  “若见恶梦者”一句，意指有情若见诸根衰退之恶梦，或自寿尽之梦乃至“忧恼徐徐生，若见恶梦者”。其余文义易解
+[31/35] ^2-53  (1 blk, 213 src, 2848 payload) … 4.0s  “彼等意善心清净”一句，由身语意三门不作恶业即是“意善”；不随顺他者弃舍善法而行善即是“心清净”。“净衣
+[32/35] ^2-54,^2-55  (2 blk, 488 src, 3509 payload) … 4.7s  “甚深佛境界”一句，是指此经因以智慧为体性故甚深；此乃唯佛之行境，故余者不能宣说。问：若尔，何故经云“L
+[33/35] ^2-56  (1 blk, 138 src, 2661 payload) … 3.4s  “王当常沐浴”一句中，“王”为呼格之词。此即如数诵持陀罗尼而作沐浴之教授。
+[34/35] ^b-1  (1 blk, 58 src, 2478 payload) … 3.3s  Śāntirakṣita阿阇梨所造之后释毕。
+[35/35] ^b-2  (1 blk, 48 src, 2124 payload) … 2.9s  译师Paltsek（Dpal brtsegs）翻译并审定。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CD0-zh.md  (74/74 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CD0-zh.jsonl
+calls  35 planned for 74 blocks; 74 blocks translated
+
+===== 2026-12-23T01:51:19 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CD0.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 34 total, 0 already in ledger, 34 to do
+batching   : 2 call(s) for 34 heading(s)
+[1/2] 20 heading(s) ^0… 4.7s  金刚摧碎陀罗尼释
+[2/2] 14 heading(s) ^2-2-3-5-0… 3.6s  陀罗尼坛城诸尊根本咒
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CD0-zh.md  (34 heading(s) translated this run)

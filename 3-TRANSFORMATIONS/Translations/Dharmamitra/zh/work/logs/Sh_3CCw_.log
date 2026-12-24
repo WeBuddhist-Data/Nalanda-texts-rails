@@ -1,0 +1,44 @@
+
+===== 2026-12-23T01:46:03 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCw_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 63 total, 0 already in ledger, 63 to do
+batching   : 22 calls for 63 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/22] ^I-1,^I-2  (2 blk, 359 src, 1858 payload) … 3.7s  梵语云：Śrīvajradharasaṃgītibhagavatstotraṭīkā；藏语云：薄伽梵赞吉
+[2/22] ^1-1  (1 blk, 1406 src, 3430 payload) … 7.4s  “无等不动等性具胜法”等赞颂，亦主要是祈请，如文末赞云：“愿赐诸三昧耶胜悉地。”复次，何等堪为祈请胜悉地
+[3/22] ^1-2,^1-3,^1-4,^1-5  (4 blk, 934 src, 4948 payload) … 5.9s  释词云：彼既无等亦复不动，故为“无等不动”；彼既无等、不动，亦是等性，故作是说；如是等性即是胜法。具足彼
+[4/22] ^1-6,^1-7,^1-8,^1-9,^1-10  (5 blk, 1103 src, 3683 payload) … 7.5s  此既是胜亦是法，故为“胜法”。以由正理与圣教显明所应了知故，真如非离于理。云何然耶？谓任持远离所知与能知
+[5/22] ^1-11,^1-12,^1-13,^1-14  (4 blk, 810 src, 3503 payload) … 5.7s  “等”者，同等之事物也。“际”者，究竟也。凡力与菩提分等一切功德皆等而无边际者，即是“等无际”。“成就”
+[6/22] ^1-15,^1-16,^1-17  (3 blk, 994 src, 3234 payload) … 6.9s  “无垢、不动”等诸言句，皆为差别词之摄集。凡具足利他之圆满因——如是之四无碍解等诸法者，即名如是。于中，
+[7/22] ^1-18,^1-19,^1-20,^1-21,^1-22,^1-23  (6 blk, 1109 src, 4181 payload) … 7.3s  除此以外，其余三偈则是为了彻底遣除恶诤。于中恶诤者，谓：“云何平等性及四无碍解等诸法为无等？盖与彼等相等
+[8/22] ^1-24,^1-25,^1-26,^1-27,^1-28  (5 blk, 1148 src, 3662 payload) … 7.7s  若问虚空如何？即便功德微细之分亦不相埒。功德之少分即微少之分；其极细者即极微之分；其极微之分者，即自此以
+[9/22] ^1-29,^1-30,^1-31,^1-32,^1-33  (5 blk, 1142 src, 3711 payload) … 7.2s  若问彼等何以如是？盖彼等乃具平等且无边之成就者也。
+[10/22] ^1-34  (1 blk, 57 src, 2647 payload) … 3.2s  如是与虚空相似者，自此以下唯作彼说而已。
+[11/22] ^1-35,^1-36,^1-37,^1-38  (4 blk, 1049 src, 3778 payload) … 7.4s  复有恶难云：设若三界怙主具大悲自性者，彼云何成无垢之法？悲愍者，乃欲令有情离苦之分别自性故，若具彼者则无
+[12/22] ^1-39  (1 blk, 957 src, 3291 payload) … 8.9s  若问成就彼誓愿之果为何？故说“众生”等语。众生之义即利益，谓获得二种善趣，以及遣除众生之一切痛苦。成就彼
+[13/22] ^1-40,^1-41  (2 blk, 1186 src, 4885 payload) … 6.8s  此中摄义之真实性乃是如此：谓处于菩萨位时所有之悲心，即欲周遍救护一切众生脱离痛苦之体性、具分别者，此乃由
+[14/22] ^1-42  (1 blk, 2166 src, 5205 payload) … long block, 2 parts … 16.8s  若对此生起恶难诘难：何以说此愿力成就具有不灭之法性？何以说无边大士之大悲常恒显现？若诸救护者皆般涅槃，则
+[15/22] ^1-43,^1-44,^1-45  (3 blk, 236 src, 1851 payload) … 3.7s  或者，因为无有定准，故不应对假名安立之义生起执著。如云：
+[16/22] ^1-46,^1-47  (2 blk, 1069 src, 3195 payload) … 6.4s  此即祈请而说“施胜”等。因依有情各自之缘分，赐予其随心所求之殊胜妙果，故名为“施胜”。此亦是祈请之因缘，
+[17/22] ^1-48,^1-49  (2 blk, 714 src, 3944 payload) … 5.5s  或者，因向有情施予殊胜布施，故为“胜施”。以此因缘而成为自利之助缘。由此出生极位性，即唯以利益诸所依有情
+[18/22] ^1-50,^1-51,^1-52  (3 blk, 1076 src, 4841 payload) … 6.8s  所谓善逝，因趣于极寂灭、不退转且无余而逝故。若人具足于三世无碍之了达智慧，即得如是称呼，意谓于过去、未来
+[19/22] ^1-53,^1-54,^1-55,^1-56,^1-57,^1-58  (6 blk, 693 src, 3894 payload) … 5.4s  为令一切义利得成就，
+[20/22] ^a-1  (1 blk, 186 src, 2290 payload) … 4.0s  由剖析密咒主所说赞王，
+[21/22] ^b-1  (1 blk, 173 src, 2478 payload) … 4.1s  多闻阿阇梨Śāntirakṣita依止圣妙吉祥足下莲尘所造《世尊赞吉祥持金刚音广释》圆满。
+[22/22] ^b-2  (1 blk, 110 src, 2489 payload) … 3.4s  由印度堪布Vidyākaraprabha与总校译师比丘Paltseg（Dpal brtsegs）翻译、校
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCw_-zh.md  (63/63 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCw_-zh.jsonl
+calls  22 planned for 63 blocks; 63 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^I-2: 1→4, ^1-47: 1→3
+
+===== 2026-12-23T01:48:25 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCw_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 4.3s  薄伽梵赞·吉祥金刚持之音广释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCw_-zh.md  (12 heading(s) translated this run)

@@ -1,0 +1,33 @@
+
+===== 2026-12-23T01:42:59 blocks
+source     : 1-SOURCES/Commentaries/Sh_3CCk_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 22 total, 0 already in ledger, 22 to do
+batching   : 12 calls for 22 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/12] ^I-1,^I-2,^I-3  (3 blk, 281 src, 1730 payload) … 5.1s  布苏库阿阇梨所造论著。
+[2/12] ^1-1  (1 blk, 112 src, 2045 payload) … 3.9s  此《胜乐轮成就法》分二义：缘起缘由与正文。初者亦分二：略说与广说。
+[3/12] ^1-2  (1 blk, 107 src, 2126 payload) … 3.2s  初者：此阿阇梨之种姓为王族，其成就乃蒙圣文殊欢喜摄受而获，所居之处为那烂陀寺。
+[4/12] ^1-3  (1 blk, 22 src, 2021 payload) … 3.1s  广说则当从上师口传中得知。
+[5/12] ^2-1  (1 blk, 113 src, 2021 payload) … 3.4s  第二正文分三：依外而言之生起次第、依内而言之圆满次第，以及依密而言之行持，共为三门。
+[6/12] ^2-2  (1 blk, 79 src, 1997 payload) … 3.3s  其中，第一、依外而言生起次第之修法，于余处已明示，故于此不赘述。
+[7/12] ^2-3  (1 blk, 1187 src, 3070 payload) … 7.9s  第二、依内而言分二：念诵仪轨与正文义理。其中第一：于安乐座上端坐，结跏趺坐，观想自身中空如须弥山王，于脐
+[8/12] ^2-4,^2-5,^2-6,^2-7  (4 blk, 1066 src, 4747 payload) … 5.5s  第二、正文义理：“须弥中央杂色莲华饰”，所谓“须弥”，即指与其相似之自身；所谓“中央”，即指于自身中空之
+[9/12] ^2-8,^2-9,^2-10  (3 blk, 1092 src, 4048 payload) … 6.3s  若问具何种功德？“裂象皮已持虚空”，意谓象即无明之昏暗；所谓“裂已”，开示依修持而净除愚痴；所谓“持于虚
+[10/12] ^2-11,^2-12,^2-13,^2-14  (4 blk, 888 src, 4069 payload) … 5.9s  所谓“于护方近树、外在诸尸林，居于骷髅白骨之垫”，开示自身所住之十近聚、八护方、八树、八尸林，头部颅鬘即
+[11/12] ^2-15  (1 blk, 990 src, 3375 payload) … 7.0s  第三依密行者，由生起次第门积聚福智二资粮后，于自身前方现起法界，其上由yaṃ、raṃ、thaṃ、suṃ化
+[12/12] ^b-1  (1 blk, 66 src, 3630 payload) … 4.1s  阿阇梨布苏库所作《胜乐轮注》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCk_-zh.md  (22/22 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Sh_3CCk_-zh.jsonl
+calls  12 planned for 22 blocks; 22 blocks translated
+
+===== 2026-12-23T01:43:58 --headings
+source     : 1-SOURCES/Commentaries/Sh_3CCk_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 13 total, 0 already in ledger, 13 to do
+batching   : 1 call(s) for 13 heading(s)
+[1/1] 13 heading(s) ^0… 4.6s  胜乐轮释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Sh_3CCk_-zh.md  (13 heading(s) translated this run)

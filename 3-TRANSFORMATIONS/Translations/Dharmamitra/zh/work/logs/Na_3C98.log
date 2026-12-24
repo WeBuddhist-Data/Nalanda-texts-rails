@@ -1,0 +1,38 @@
+
+===== 2026-12-23T00:03:10 blocks
+source     : 1-SOURCES/Commentaries/Na_3C98.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 48 total, 0 already in ledger, 48 to do
+batching   : 16 calls for 48 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/16] ^I-1,^I-2  (2 blk, 293 src, 1766 payload) … 5.8s  梵语云：Kāyatrayastotranāmavivaraṇa-nāma；华言：三身赞释。顶礼圣文殊师利
+[2/16] ^II-1  (1 blk, 1111 src, 3022 payload) … 8.0s  于此，以“非一亦非多”等三颂宣说所诠、必要、关联以及必要之必要。盖凡无所诠、无必要且无关联者，有审思先导
+[3/16] ^1-1  (1 blk, 831 src, 4239 payload) … 8.8s  今当宣说支分义。“非一亦非多”等句中，“一”与“多”即谓一者与多者；“二”即无二性，“多”即众多性。意谓
+[4/16] ^1-2  (1 blk, 1445 src, 3941 payload) … 8.7s  复次，为显差别故，论云“为自他大利圆满之依处”。“自他”即自与他；“为彼等利乐圆满之依处”，义谓作为具增
+[5/16] ^1-3,^1-4,^1-5,^1-6  (4 blk, 1182 src, 4631 payload) … 6.9s  复次，为显差别故，论云“非事非无事”。“事”者，即色法等有体；彼若无，则为“无事”。以双离二者故，云“非
+[6/16] ^1-7,^1-8,^1-9  (3 blk, 338 src, 2507 payload) … 5.0s  导师已成无与等，
+[7/16] ^1-10,^1-11,^1-12,^1-13,^1-14,^1-15,^1-16,^1-17,^1-18  (9 blk, 1147 src, 3376 payload) … 7.1s  “自圆满”者，即为一切三界大自在之相。
+[8/16] ^1-19,^1-20  (2 blk, 417 src, 2853 payload) … 4.8s  所谓“圆满受用身”，即圆满受用之身，是以向十地自在菩萨摩诃萨开演种种法门等而作受用。
+[9/16] ^1-21,^1-22,^1-23,^1-24,^1-25,^1-26  (6 blk, 1035 src, 3459 payload) … 7.7s  如是以两颂阐明二身的自性之后，为示化身之自性，故说“为令有情得成熟，或现烈火炽燃相”等。所谓“有情”，即
+[10/16] ^1-27,^1-28,^1-29  (3 blk, 993 src, 3379 payload) … 6.7s  若问有何殊胜？即所谓“除三有怖”，意谓令欲界、色界与无色界之三有有情远离生等过患，此即遣除怖畏。
+[11/16] ^1-30,^1-31,^1-32,^1-33  (4 blk, 852 src, 3914 payload) … 7.0s  其后，以化身安住于一切如来受用圆满身，诣于大须弥山顶金刚宝宫殿之颠，化现为四种坛城已，复与安住于睹史多胜
+[12/16] ^1-34,^1-35,^1-36,^1-37,^1-38,^1-39,^1-40  (7 blk, 1175 src, 3193 payload) … 8.1s  如是以三偈宣说三身已，复因欲发愿故，言“常作有情唯一利”等。所谓有情之利，即是圆满成办诸含识之所愿，故恒
+[13/16] ^1-41,^1-42  (2 blk, 442 src, 2639 payload) … 5.4s  所谓“我以此善菩提种”，菩提之种子即菩提心之义，谓修集积聚彼菩提心。
+[14/16] ^a-1  (1 blk, 214 src, 2462 payload) … 4.0s  赞中之王智者胜德之行境，
+[15/16] ^b-1  (1 blk, 84 src, 2516 payload) … 3.6s  导师龙树所造《三身赞释》圆满。
+[16/16] ^b-2  (1 blk, 108 src, 2479 payload) … 3.6s  印度亲教师Shraddhākaravarma与吐蕃译师比丘仁钦桑布（Rin chen bzang po）
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C98-zh.md  (48/48 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C98-zh.jsonl
+calls  16 planned for 48 blocks; 48 blocks translated
+note   2 block(s) where the translation's line count differs from the source's (id: source→output): ^1-2: 1→6, ^a-1: 1→4
+
+===== 2026-12-23T00:04:51 --headings
+source     : 1-SOURCES/Commentaries/Na_3C98.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 12 total, 0 already in ledger, 12 to do
+batching   : 1 call(s) for 12 heading(s)
+[1/1] 12 heading(s) ^0… 3.2s  三身赞释
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C98-zh.md  (12 heading(s) translated this run)

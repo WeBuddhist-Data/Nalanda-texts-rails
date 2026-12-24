@@ -1,0 +1,40 @@
+
+===== 2026-12-23T00:24:09 blocks
+source     : 1-SOURCES/Commentaries/Na_3C9f_.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 27 total, 0 already in ledger, 27 to do
+batching   : 18 calls for 27 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/18] ^I-1,^I-2  (2 blk, 172 src, 1623 payload) … 3.4s  梵语云：Bodhicittavivaraṇa；藏语云：菩提心释。顶礼圣文殊师利！
+[2/18] ^1-1,^1-2,^1-3,^1-4  (4 blk, 333 src, 2259 payload) … 4.0s  世尊说一切法皆唯心所分别。既如此，若审察心之真实自性究竟为何，
+[3/18] ^1-5  (1 blk, 544 src, 2373 payload) … 6.0s  若问：此言何义？答曰：“远离一切诸事法”，此中“事法”之言，意指我等。此意谓：彼心非是我、有情、命者、养
+[4/18] ^1-6,^1-7,^1-8  (3 blk, 248 src, 2805 payload) … 4.3s  若问：既然一切烦恼皆由执我而真实现起，那么心岂不就成了彼之自性？答曰：彼心非是蕴、界、处之自性故，
+[5/18] ^1-9  (1 blk, 682 src, 2574 payload) … 5.9s  此中，首先若于胜义中不可得蕴等自性事实，心又岂能成为彼之自性？若问如何不成？且色等诸蕴实无事体，色蕴乃大
+[6/18] ^1-10  (1 blk, 848 src, 3376 payload) … 6.8s  如是，受蕴亦非真实成立。若问如何？受有三种，即乐、苦、不苦不乐，彼等乃互相观待故，即观待苦而安立为乐，观
+[7/18] ^1-11  (1 blk, 322 src, 3829 payload) … 4.4s  想蕴亦唯由假名而有事体。想乃以取相为体性，如是，且凡所应取相之事体皆无所有，是故无相故，具相者亦非存在。
+[8/18] ^1-12  (1 blk, 626 src, 4511 payload) … 4.3s  行蕴亦非真实成立，以唯是聚合物故。若谓行蕴乃指受、思、想、欲、触、慧、念、作意、胜解等相应法，以及地、水
+[9/18] ^1-13  (1 blk, 919 src, 4712 payload) … 6.3s  识蕴亦非真实成立。盖识蕴即是眼识、耳识、鼻识、舌识、身识与意识，而彼等眼识等各各自体亦不可得。若问何故？
+[10/18] ^1-14,^1-15  (2 blk, 287 src, 4350 payload) … 10.1s  如是，彼蕴即显示为界与处故，无须另行破斥。如无种子则无苗芽，依蕴之自性无所有，彼等亦成立为无自性。是故说
+[11/18] ^1-16  (1 blk, 710 src, 3782 payload) … 5.6s  此谓正等觉者于《如来秘密经》中所说：“未见心有青、黄、赤、茜、水晶与白银之色，长、短、圆、三角、方等形相
+[12/18] ^1-17  (1 blk, 401 src, 3219 payload) … 5.0s  复次当说其亦非能取之理：世尊如是宣说：“秘密主！彼心不在内，不在外，亦不在二者之间。何以故？秘密主！以此
+[13/18] ^1-18  (1 blk, 338 src, 3380 payload) … 4.7s  “法无我平等故”者，谓如蕴等一切法无我，彼心亦复如是。如世尊所说：“如一切法空，心亦是空相；如一切法无我
+[14/18] ^1-19  (1 blk, 102 src, 3486 payload) … 3.5s  是故，由于法无我平等性故彼心亦平等，自心本初无生。
+[15/18] ^1-20,^1-21,^1-22  (3 blk, 830 src, 3659 payload) … 5.6s  是故为空性之自性。
+[16/18] ^2-1  (1 blk, 710 src, 3335 payload) … 6.4s  是故，若人如实了知自心，彼便以大悲方便，作是念言：“嗟乎！此等有情受诸苦楚，彼等于自心法性之本性未能通达
+[17/18] ^b-1  (1 blk, 69 src, 3435 payload) … 3.9s  导师龙树所造《菩提心释》圆满。
+[18/18] ^b-2  (1 blk, 78 src, 3162 payload) … 3.1s  由迦湿弥罗班智达Jayānanda与西藏译师Khu Dodebar（khu mdo sde 'bar）翻
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9f_-zh.md  (27/27 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Na_3C9f_-zh.jsonl
+calls  18 planned for 27 blocks; 27 blocks translated
+
+===== 2026-12-23T00:25:43 --headings
+source     : 1-SOURCES/Commentaries/Na_3C9f_.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 21 total, 0 already in ledger, 21 to do
+batching   : 2 call(s) for 21 heading(s)
+[1/2] 20 heading(s) ^0… 4.2s  菩提心释
+[2/2] 1 heading(s) ^b-2-0… 3.6s  译跋
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Na_3C9f_-zh.md  (21 heading(s) translated this run)

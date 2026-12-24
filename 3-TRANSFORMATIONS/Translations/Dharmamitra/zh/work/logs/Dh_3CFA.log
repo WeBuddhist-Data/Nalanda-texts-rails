@@ -1,0 +1,83 @@
+
+===== 2026-12-22T20:01:33 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CFA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 27 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/27] ^I-1  (1 blk, 112 src, 1375 payload) …     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+
+STOPPED at ^I-1: cat-translate failed after 6 attempts: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Ledger is intact; nothing done so far is lost. Resume with the same command (already-translated blocks are skipped), or raise --sleep.
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFA-zh.md  (0/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CFA-zh.jsonl
+calls  27 planned for 31 blocks; 0 blocks translated
+note   run stopped early at ^I-1; re-run to resume
+
+===== 2026-12-22T20:05:35 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CFA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 30 total, 0 already in ledger, 30 to do
+batching   : 2 call(s) for 30 heading(s)
+[1/2] 20 heading(s) ^0…     ! attempt 1/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 2s
+    ! attempt 2/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 4s
+    ! attempt 3/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 8s
+    ! attempt 4/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 16s
+    ! attempt 5/6 failed (<urlopen error [Errno 8] nodename nor servname provided, or not known>); retrying in 32s
+214.2s  观系属论释
+[2/2] 10 heading(s) ^1-18-0… 5.8s  第十八颂
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFA-zh.md  (30 heading(s) translated this run)
+
+===== 2026-12-23T06:52:17 blocks
+source     : 1-SOURCES/Commentaries/Dh_3CFA.md
+target     : modern chinese (zh)   focus=tibetan
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+blocks     : 31 total, 0 already in ledger, 31 to do
+batching   : 27 calls for 31 blocks (<=10 blocks, <=1200 chars, <=64 lines per call)
+[1/27] ^I-1  (1 blk, 112 src, 1375 payload) … 3.7s  梵语云：Sambandhaparīkṣāvṛtti；藏语云：关系检视论释。顶礼文殊师利！
+[2/27] ^1-1  (1 blk, 744 src, 2348 payload) … 5.6s  为破除关系为实事，故说“唯依他”等。依他即依赖于他者。若此即是关系，则关系者或是已成，或是未成之一者。若
+[3/27] ^1-2  (1 blk, 957 src, 3590 payload) … 7.0s  若谓“体性混融即是关系，非唯依他”，此亦非理。若具二数，即属两关系者之体性，则具自体同一相之体性混融又焉
+[4/27] ^1-3  (1 blk, 458 src, 4398 payload) … 4.5s  若谓“观待于他即是关系，非体性混融”，于此若观待于他，则由观待而成为具关系者：究竟是依于存在而观待，抑或
+[5/27] ^1-4  (1 blk, 1634 src, 5010 payload) … long block, 2 parts … 12.0s  若为避免此过而谓：两具关系者乃是由单一关系所显说之结合，此关系或为一义各异，或为无异之法，或为不可说之实
+[6/27] ^1-5,^1-6  (2 blk, 508 src, 4272 payload) … 4.6s  是故，如是分别关系既不应理，故彼所承许为具关系者之二事实，以及异于彼二、如前所说名为“关系”者，彼等一切
+[7/27] ^1-7,^1-8,^1-9,^1-10  (4 blk, 304 src, 2678 payload) … 4.4s  为了了达各别实事，所谓各别实事即显现为他法。
+[8/27] ^1-11  (1 blk, 773 src, 2658 payload) … 5.8s  若谓因果之事之关系当可成立，此亦非理。且此因果之事的关系统究如何？若谓“依于二者云何成”，实决不成。何以
+[9/27] ^1-12  (1 blk, 494 src, 3280 payload) … 5.6s  若谓关系乃次第依于因或果而住，此亦非理。盖若纵由次第，于一事实中所谓关系仅依于因或果之一者而住，则无所希
+[10/27] ^1-13  (1 blk, 512 src, 3889 payload) … 5.2s  若谓为免此过，改称此关系虽次第依于因或果而住，然于彼因果二者之中，由观待因或果之一者而具所希求故，承许其
+[11/27] ^1-14  (1 blk, 485 src, 4382 payload) … 4.9s  复次，若谓以“系属于同一实事故”为因，所许之彼二者即得成为因果者；尔时以所说数字之“系属于二性等故”为因
+[12/27] ^1-15  (1 blk, 535 src, 4052 payload) … 5.1s  若谓：“然则如何？岂非关系之相即是如此？”此亦非理。若谓某实事之义依二者而住乃是关系，而除却明显系属于二
+[13/27] ^1-16  (1 blk, 614 src, 4169 payload) … 5.6s  尔时，具结合差别之有与无本身，在此何故非为因果？依何而令了知非有且无实义之关系？所谓“异”者，若谓思忖“
+[14/27] ^1-17  (1 blk, 1208 src, 4886 payload) … 7.6s  是故，有与无本身合宜为因果。犹如若唯见所许之因，随见成立为所了知相之果，即是见随何者有而见者；若未见彼，
+[15/27] ^1-18  (1 blk, 281 src, 4102 payload) … 4.8s  是故，由见与不见之具境而开示其境故，除彼有与无之外，于果之觉知绝无可能，以此为因故。世人纵不言说如是众多
+[16/27] ^1-19  (1 blk, 557 src, 3966 payload) … 6.1s  若问：因果既非异于随顺与还灭，又如何由有与无二者成立？答：以“彼有则有”为因（或因相）而了悟其果，即谓随
+[17/27] ^1-20  (1 blk, 896 src, 3500 payload) … 5.6s  若谓：倘若有与无二者即是因与果，则唯因抑或唯果亦当观待有与无而俱被了悟。否则，何以仅是有便成因与果？若谓
+[18/27] ^1-21  (1 blk, 402 src, 4219 payload) … 4.2s  是故，且唯此亦是实事，且唯此即是有与无。彼等即是真实与谛实，此凡是何者之义，彼等即是真实。彼境即是诸分别
+[19/27] ^1-22  (1 blk, 858 src, 4041 payload) … 6.6s  若问：彼等是否宣示了非真实关联之一义？何以故为颠倒之境？答：事实即是如此。盖此处当观察者有二：因与果于真
+[20/27] ^1-23  (1 blk, 1133 src, 4302 payload) … 7.0s  言“具结合及具和合等”等，乃指主仆等关系。由于刚已解释之故，以彼破斥关联之论理亦考察了一切，即具结合等相
+[21/27] ^1-24  (1 blk, 765 src, 3638 payload) … 5.6s  若谓：“有某种具和合者能生被称为果的有支体性，因此由能作饶益故，并非无有关联。”若如是承许某种具和合者能
+[22/27] ^1-25  (1 blk, 288 src, 4208 payload) … 4.4s  若谓彼二与和合，以及其他不作饶益者，何以承许为关联？若是如此，彼时一切互无关联之世间万物，皆应成互相具关
+[23/27] ^1-26  (1 blk, 801 src, 3691 payload) … 6.3s  复次，结合因是果法之故，若因彼二者生彼结合，彼二便成具结合者；彼时，纵然能生结合，亦不承许以此能生结合之
+[24/27] ^1-27  (1 blk, 1010 src, 3972 payload) … 7.0s  若谓无有结合等而有结合等之觉心，则何为分离之自性，彼亦应成具结合之自性；同理，何为具结合之自性，亦应成分
+[25/27] ^1-28  (1 blk, 293 src, 4175 payload) … 5.5s  是故，“由离具解等”者，谓当以结合与分离之业的恰当言词宣说时，已定然宣说此事物之自性，彼时何须妄计无义之
+[26/27] ^1-29  (1 blk, 845 src, 4060 payload) … 6.0s  何以故？盖纵妄计去等诸法为有，亦不能成立“此之……”之联系；以由“依他起”等语已于一切门中遮破联系，故“
+[27/27] ^a-1  (1 blk, 102 src, 3085 payload) … 3.5s  论说之狮子大阿阇梨法称所造《观联系论释》圆满。
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFA-zh.md  (31/31 blocks)
+ledger 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/work/Dh_3CFA-zh.jsonl
+calls  27 planned for 31 blocks; 31 blocks translated
+
+===== 2026-12-23T06:54:52 --headings
+source     : 1-SOURCES/Commentaries/Dh_3CFA.md
+target     : modern chinese (zh)   mode=headings
+track      : 3-TRANSFORMATIONS/Translations/Dharmamitra/zh
+headings   : 30 total, 30 already in ledger, 0 to do
+batching   : 0 call(s) for 0 heading(s)
+
+wrote 3-TRANSFORMATIONS/Translations/Dharmamitra/zh/Dh_3CFA-zh.md  (0 heading(s) translated this run)

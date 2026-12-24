@@ -1,18 +1,29 @@
 {
- "set": "root",
- "texts": 442,
- "passing": 442,
+ "set": "commentary",
+ "texts": 121,
+ "passing": 120,
  "texts_with_problem": {
   "missing_file": 0,
   "ids": 0,
   "untranslated": 0,
   "title": 0,
   "headings": 0,
-  "tibetan": 0,
+  "tibetan": 1,
   "markers": 0,
   "api_error": 0
  },
- "parity_blocks": 1084,
- "split_blocks": 648,
- "failing": []
+ "parity_blocks": 1786,
+ "split_blocks": 228,
+ "failing": [
+  {
+   "text": "As_3CDx_",
+   "file": "3-TRANSFORMATIONS/Translations/Dharmamitra/zh/As_3CDx_-zh.md",
+   "tibetan": 1,
+   "tibetan_examples": [
+    "3-5"
+   ],
+   "parity": 2,
+   "split_blocks": 31
+  }
+ ]
 }
